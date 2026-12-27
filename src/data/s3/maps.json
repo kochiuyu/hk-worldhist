@@ -1,0 +1,898 @@
+[
+  {
+    "id": "wwi-alliances-fronts",
+    "topicId": "two-world-wars",
+    "section": "wwi-outbreak",
+    "base": "wwi-europe",
+    "label": {
+      "en": "WWI alliances and fronts",
+      "zh-HK": "一戰同盟與戰線",
+      "zh-CN": "一战同盟与战线"
+    },
+    "era": {
+      "en": "1914–1918",
+      "zh-HK": "1914–1918 年",
+      "zh-CN": "1914–1918 年"
+    },
+    "title": {
+      "en": "Europe in the First World War",
+      "zh-HK": "第一次世界大戰中的歐洲",
+      "zh-CN": "第一次世界大战中的欧洲"
+    },
+    "reading": {
+      "en": "Britain and France lie west of Germany. Austria-Hungary and the Balkans lie to the south-east. The Western Front ran through Belgium and northern France.",
+      "zh-HK": "英國和法國位於德國以西。奧匈帝國和巴爾幹位於東南。西線經過比利時和法國北部。",
+      "zh-CN": "英国和法国位于德国以西。奥匈帝国和巴尔干位于东南。西线经过比利时和法国北部。"
+    },
+    "question": {
+      "en": "Which marked city was the starting point of the July Crisis in 1914?",
+      "zh-HK": "哪一個標示城市是 1914 年七月危機的起點？",
+      "zh-CN": "哪一个标示城市是 1914 年七月危机的起点？"
+    },
+    "answer": {
+      "en": "Sarajevo, where Archduke Franz Ferdinand was assassinated.",
+      "zh-HK": "薩拉熱窩。奧匈帝國皇儲弗朗茨．斐迪南在此遇刺。",
+      "zh-CN": "萨拉热窝。奥匈帝国皇储弗朗茨·斐迪南在此遇刺。"
+    },
+    "paths": [
+      {
+        "type": "move",
+        "d": "M168 92 L176 118 L188 142"
+      }
+    ],
+    "points": [
+      {
+        "type": "capital",
+        "x": 91.3,
+        "y": 105.3,
+        "dx": -10,
+        "dy": -10,
+        "label": {
+          "en": "London",
+          "zh-HK": "倫敦",
+          "zh-CN": "伦敦"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 110.4,
+        "y": 138.1,
+        "dx": -12,
+        "dy": 14,
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 195.4,
+        "y": 92.8,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 218.2,
+        "y": 146.2,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Vienna",
+          "zh-HK": "維也納",
+          "zh-CN": "维也纳"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 233.9,
+        "y": 200.1,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Sarajevo",
+          "zh-HK": "薩拉熱窩",
+          "zh-CN": "萨拉热窝"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 133.7,
+        "y": 134.4,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Verdun",
+          "zh-HK": "凡爾登",
+          "zh-CN": "凡尔登"
+        }
+      },
+      {
+        "type": "site",
+        "x": 125.8,
+        "y": 113.5,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Brussels",
+          "zh-HK": "布魯塞爾",
+          "zh-CN": "布鲁塞尔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wwii-europe-theatre",
+    "topicId": "two-world-wars",
+    "section": "totalitarianism-wwii",
+    "base": "wwii-europe",
+    "label": {
+      "en": "WWII Europe",
+      "zh-HK": "二戰歐洲戰場",
+      "zh-CN": "二战欧洲战场"
+    },
+    "era": {
+      "en": "1939–1945",
+      "zh-HK": "1939–1945 年",
+      "zh-CN": "1939–1945 年"
+    },
+    "title": {
+      "en": "The European theatre of the Second World War",
+      "zh-HK": "第二次世界大戰歐洲戰場",
+      "zh-CN": "第二次世界大战欧洲战场"
+    },
+    "reading": {
+      "en": "Germany lies in central Europe. Britain is an island to the west. The Soviet Union lies to the east. Normandy is on the French coast.",
+      "zh-HK": "德國位於歐洲中部。英國是西面的島國。蘇聯位於東方。諾曼第在法國海岸。",
+      "zh-CN": "德国位于欧洲中部。英国是西面的岛国。苏联位于东方。诺曼底在法国海岸。"
+    },
+    "question": {
+      "en": "Which marked landing place opened a western front against Germany in 1944?",
+      "zh-HK": "哪一個標示登陸地點在 1944 年向德國開闢西線？",
+      "zh-CN": "哪一个标示登陆地点在 1944 年向德国开辟西线？"
+    },
+    "answer": {
+      "en": "Normandy.",
+      "zh-HK": "諾曼第。",
+      "zh-CN": "诺曼底。"
+    },
+    "paths": [
+      {
+        "type": "move",
+        "d": "M78 168 L92 154"
+      }
+    ],
+    "points": [
+      {
+        "type": "capital",
+        "x": 79.1,
+        "y": 116.1,
+        "dx": -10,
+        "dy": -10,
+        "label": {
+          "en": "London",
+          "zh-HK": "倫敦",
+          "zh-CN": "伦敦"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 169.3,
+        "y": 105.0,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 330.8,
+        "y": 69.1,
+        "dx": -12,
+        "dy": 14,
+        "label": {
+          "en": "Moscow",
+          "zh-HK": "莫斯科",
+          "zh-CN": "莫斯科"
+        }
+      },
+      {
+        "type": "site",
+        "x": 220.1,
+        "y": 108.2,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Warsaw",
+          "zh-HK": "華沙",
+          "zh-CN": "华沙"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 74.7,
+        "y": 140.6,
+        "dx": 8,
+        "dy": 14,
+        "label": {
+          "en": "Normandy",
+          "zh-HK": "諾曼第",
+          "zh-CN": "诺曼底"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 376.8,
+        "y": 147.1,
+        "dx": -12,
+        "dy": 14,
+        "label": {
+          "en": "Stalingrad",
+          "zh-HK": "斯大林格勒",
+          "zh-CN": "斯大林格勒"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wwii-pacific-theatre",
+    "topicId": "two-world-wars",
+    "section": "totalitarianism-wwii",
+    "base": "wwii-pacific",
+    "label": {
+      "en": "WWII Pacific and Asia",
+      "zh-HK": "二戰太平洋與亞洲",
+      "zh-CN": "二战太平洋与亚洲"
+    },
+    "era": {
+      "en": "1937–1945",
+      "zh-HK": "1937–1945 年",
+      "zh-CN": "1937–1945 年"
+    },
+    "title": {
+      "en": "War in China, Southeast Asia and the Pacific",
+      "zh-HK": "中國、東南亞與太平洋的戰爭",
+      "zh-CN": "中国、东南亚与太平洋的战争"
+    },
+    "reading": {
+      "en": "Japan is an island chain in the north-east. China lies to the west. Hong Kong, Manila and Singapore are coastal ports further south.",
+      "zh-HK": "日本是東北面的島鏈。中國位於西方。香港、馬尼拉和新加坡是更南的沿岸港口。",
+      "zh-CN": "日本是东北面的岛链。中国位于西方。香港、马尼拉和新加坡是更南的沿岸港口。"
+    },
+    "question": {
+      "en": "Which marked Japanese city was hit by an atomic bomb in August 1945?",
+      "zh-HK": "哪一個標示的日本城市在 1945 年 8 月遭受原子彈襲擊？",
+      "zh-CN": "哪一个标示的日本城市在 1945 年 8 月遭受原子弹袭击？"
+    },
+    "answer": {
+      "en": "Hiroshima.",
+      "zh-HK": "廣島。",
+      "zh-CN": "广岛。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "capital",
+        "x": 325.0,
+        "y": 71.6,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Tokyo",
+          "zh-HK": "東京",
+          "zh-CN": "东京"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 272.4,
+        "y": 78.0,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Hiroshima",
+          "zh-HK": "廣島",
+          "zh-CN": "广岛"
+        }
+      },
+      {
+        "type": "site",
+        "x": 173.1,
+        "y": 89.7,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Nanjing",
+          "zh-HK": "南京",
+          "zh-CN": "南京"
+        }
+      },
+      {
+        "type": "site",
+        "x": 139.4,
+        "y": 138.4,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        }
+      },
+      {
+        "type": "site",
+        "x": 188.9,
+        "y": 177.0,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Manila",
+          "zh-HK": "馬尼拉",
+          "zh-CN": "马尼拉"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 64.1,
+        "y": 243.2,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Singapore",
+          "zh-HK": "新加坡",
+          "zh-CN": "新加坡"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cold-war-divided-europe",
+    "topicId": "cold-war",
+    "section": "cold-war-developments",
+    "base": "cold-war-europe",
+    "label": {
+      "en": "Divided Cold War Europe",
+      "zh-HK": "冷戰分裂的歐洲",
+      "zh-CN": "冷战分裂的欧洲"
+    },
+    "era": {
+      "en": "1949–1989",
+      "zh-HK": "1949–1989 年",
+      "zh-CN": "1949–1989 年"
+    },
+    "title": {
+      "en": "NATO, the Warsaw Pact and divided Berlin",
+      "zh-HK": "北約、華沙條約組織與分裂的柏林",
+      "zh-CN": "北约、华沙条约组织与分裂的柏林"
+    },
+    "reading": {
+      "en": "Berlin lies inside East Germany. Bonn was the West German capital. Warsaw, Prague and Budapest were Warsaw Pact capitals. Brussels later hosted NATO headquarters.",
+      "zh-HK": "柏林位於東德境內。波恩是西德首都。華沙、布拉格和布達佩斯是華沙條約組織成員國首都。布魯塞爾後來成為北約總部所在地。",
+      "zh-CN": "柏林位于东德境内。波恩是西德首都。华沙、布拉格和布达佩斯是华沙条约组织成员国首都。布鲁塞尔后来成为北约总部所在地。"
+    },
+    "question": {
+      "en": "Which marked city was divided by a wall from 1961 to 1989?",
+      "zh-HK": "哪一個標示城市在 1961 至 1989 年被圍牆分隔？",
+      "zh-CN": "哪一个标示城市在 1961 至 1989 年被围墙分隔？"
+    },
+    "answer": {
+      "en": "Berlin.",
+      "zh-HK": "柏林。",
+      "zh-CN": "柏林。"
+    },
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M188 78 L196 92"
+      }
+    ],
+    "points": [
+      {
+        "type": "capital",
+        "x": 188.1,
+        "y": 108.8,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 141.5,
+        "y": 129.4,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Bonn",
+          "zh-HK": "波恩",
+          "zh-CN": "波恩"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 244.5,
+        "y": 112.2,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Warsaw",
+          "zh-HK": "華沙",
+          "zh-CN": "华沙"
+        }
+      },
+      {
+        "type": "site",
+        "x": 195.7,
+        "y": 136.7,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Prague",
+          "zh-HK": "布拉格",
+          "zh-CN": "布拉格"
+        }
+      },
+      {
+        "type": "site",
+        "x": 229.9,
+        "y": 166.5,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Budapest",
+          "zh-HK": "布達佩斯",
+          "zh-CN": "布达佩斯"
+        }
+      },
+      {
+        "type": "site",
+        "x": 121.1,
+        "y": 128.0,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Brussels",
+          "zh-HK": "布魯塞爾",
+          "zh-CN": "布鲁塞尔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cold-war-crises-world",
+    "topicId": "cold-war",
+    "section": "cold-war-developments",
+    "base": "cold-war-world",
+    "label": {
+      "en": "Cold War crises",
+      "zh-HK": "冷戰危機",
+      "zh-CN": "冷战危机"
+    },
+    "era": {
+      "en": "1950–1979",
+      "zh-HK": "1950–1979 年",
+      "zh-CN": "1950–1979 年"
+    },
+    "title": {
+      "en": "Korea, Cuba, Vietnam and Afghanistan",
+      "zh-HK": "韓戰、古巴、越南與阿富汗",
+      "zh-CN": "韩战、古巴、越南与阿富汗"
+    },
+    "reading": {
+      "en": "The United States and the Soviet Union faced each other across Europe and Asia. Cuba lies close to Florida. Korea and Vietnam are in East and Southeast Asia.",
+      "zh-HK": "美國和蘇聯在歐洲和亞洲對峙。古巴接近佛羅里達。朝鮮半島和越南位於東亞和東南亞。",
+      "zh-CN": "美国和苏联在欧洲和亚洲对峙。古巴接近佛罗里达。朝鲜半岛和越南位于东亚和东南亚。"
+    },
+    "question": {
+      "en": "Which marked island was the centre of the 1962 missile crisis?",
+      "zh-HK": "哪一個標示島嶼是 1962 年導彈危機的中心？",
+      "zh-CN": "哪一个标示岛屿是 1962 年导弹危机的中心？"
+    },
+    "answer": {
+      "en": "Cuba.",
+      "zh-HK": "古巴。",
+      "zh-CN": "古巴。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "capital",
+        "x": 106.2,
+        "y": 91.6,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Washington",
+          "zh-HK": "華盛頓",
+          "zh-CN": "华盛顿"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 237.3,
+        "y": 45.0,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Moscow",
+          "zh-HK": "莫斯科",
+          "zh-CN": "莫斯科"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 100.1,
+        "y": 135.3,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Cuba",
+          "zh-HK": "古巴",
+          "zh-CN": "古巴"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 339.4,
+        "y": 95.3,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Seoul",
+          "zh-HK": "漢城",
+          "zh-CN": "汉城"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 316.2,
+        "y": 169.3,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Saigon",
+          "zh-HK": "西貢",
+          "zh-CN": "西贡"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 273.4,
+        "y": 103.7,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Kabul",
+          "zh-HK": "喀布爾",
+          "zh-CN": "喀布尔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "international-orgs-map",
+    "topicId": "international-cooperation",
+    "section": "united-nations",
+    "base": "international-orgs",
+    "label": {
+      "en": "Centres of cooperation",
+      "zh-HK": "國際合作中心",
+      "zh-CN": "国际合作中心"
+    },
+    "era": {
+      "en": "20th century",
+      "zh-HK": "20 世紀",
+      "zh-CN": "20 世纪"
+    },
+    "title": {
+      "en": "UN, EU and ASEAN centres",
+      "zh-HK": "聯合國、歐盟與東盟中心",
+      "zh-CN": "联合国、欧盟与东盟中心"
+    },
+    "reading": {
+      "en": "New York hosts UN Headquarters. Geneva hosts the UN Office and the Red Cross. Brussels is a centre of the EU. Jakarta hosts the ASEAN Secretariat.",
+      "zh-HK": "紐約是聯合國總部所在地。日內瓦有聯合國辦事處和紅十字會。布魯塞爾是歐盟中心。雅加達是東盟秘書處所在地。",
+      "zh-CN": "纽约是联合国总部所在地。日内瓦有联合国办事处和红十字会。布鲁塞尔是欧盟中心。雅加达是东盟秘书处所在地。"
+    },
+    "question": {
+      "en": "Which marked city is the headquarters of the United Nations?",
+      "zh-HK": "哪一個標示城市是聯合國總部所在地？",
+      "zh-CN": "哪一个标示城市是联合国总部所在地？"
+    },
+    "answer": {
+      "en": "New York.",
+      "zh-HK": "紐約。",
+      "zh-CN": "纽约。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "capital",
+        "x": 80.0,
+        "y": 64.7,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "New York",
+          "zh-HK": "紐約",
+          "zh-CN": "纽约"
+        }
+      },
+      {
+        "type": "site",
+        "x": 194.5,
+        "y": 48.0,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Geneva",
+          "zh-HK": "日內瓦",
+          "zh-CN": "日内瓦"
+        }
+      },
+      {
+        "type": "site",
+        "x": 191.9,
+        "y": 33.9,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Brussels",
+          "zh-HK": "布魯塞爾",
+          "zh-CN": "布鲁塞尔"
+        }
+      },
+      {
+        "type": "site",
+        "x": 338.4,
+        "y": 207.3,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Jakarta",
+          "zh-HK": "雅加達",
+          "zh-CN": "雅加达"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hong-kong-new-towns",
+    "topicId": "hong-kong-20th-century",
+    "section": "postwar-return",
+    "base": "hong-kong-20c",
+    "label": {
+      "en": "New towns and airports",
+      "zh-HK": "新市鎮與機場",
+      "zh-CN": "新市镇与机场"
+    },
+    "era": {
+      "en": "1950s–1998",
+      "zh-HK": "1950 至 1998 年",
+      "zh-CN": "1950 至 1998 年"
+    },
+    "title": {
+      "en": "Post-war Hong Kong: housing and transport",
+      "zh-HK": "戰後香港：房屋與交通",
+      "zh-CN": "战后香港：房屋与交通"
+    },
+    "reading": {
+      "en": "Victoria Harbour separates Hong Kong Island and Kowloon. Sha Tin, Tsuen Wan and Tuen Mun are new towns. Kai Tak was in Kowloon; Chek Lap Kok is west of Lantau.",
+      "zh-HK": "維多利亞港分隔香港島和九龍。沙田、荃灣和屯門是新市鎮。啟德在九龍；赤鱲角在大嶼山以西。",
+      "zh-CN": "维多利亚港分隔香港岛和九龙。沙田、荃湾和屯门是新市镇。启德在九龙；赤鱲角在大屿山以西。"
+    },
+    "question": {
+      "en": "Which marked airport replaced Kai Tak in 1998?",
+      "zh-HK": "哪一個標示機場在 1998 年取代啟德？",
+      "zh-CN": "哪一个标示机场在 1998 年取代启德？"
+    },
+    "answer": {
+      "en": "Chek Lap Kok.",
+      "zh-HK": "赤鱲角。",
+      "zh-CN": "赤鱲角。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "x": 234.9,
+        "y": 144.2,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Sha Tin",
+          "zh-HK": "沙田",
+          "zh-CN": "沙田"
+        }
+      },
+      {
+        "type": "site",
+        "x": 184.1,
+        "y": 151.4,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Tsuen Wan",
+          "zh-HK": "荃灣",
+          "zh-CN": "荃湾"
+        }
+      },
+      {
+        "type": "site",
+        "x": 95.2,
+        "y": 137.0,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Tuen Mun",
+          "zh-HK": "屯門",
+          "zh-CN": "屯门"
+        }
+      },
+      {
+        "type": "site",
+        "x": 241.3,
+        "y": 194.7,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Kai Tak",
+          "zh-HK": "啟德",
+          "zh-CN": "启德"
+        }
+      },
+      {
+        "type": "site",
+        "x": 63.5,
+        "y": 194.7,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Chek Lap Kok",
+          "zh-HK": "赤鱲角",
+          "zh-CN": "赤鱲角"
+        }
+      },
+      {
+        "type": "site",
+        "x": 222.2,
+        "y": 180.2,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Shek Kip Mei",
+          "zh-HK": "石硤尾",
+          "zh-CN": "石硖尾"
+        }
+      },
+      {
+        "type": "water",
+        "x": 222.2,
+        "y": 209.1,
+        "dx": -12,
+        "dy": 14,
+        "label": {
+          "en": "Victoria Harbour",
+          "zh-HK": "維多利亞港",
+          "zh-CN": "维多利亚港"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pearl-river-delta-links",
+    "topicId": "hong-kong-20th-century",
+    "section": "postwar-return",
+    "base": "pearl-river-delta",
+    "label": {
+      "en": "Pearl River Delta links",
+      "zh-HK": "珠江三角洲聯繫",
+      "zh-CN": "珠江三角洲联系"
+    },
+    "era": {
+      "en": "Late 20th century",
+      "zh-HK": "20 世紀後期",
+      "zh-CN": "20 世纪后期"
+    },
+    "title": {
+      "en": "Hong Kong and the Pearl River Delta",
+      "zh-HK": "香港與珠江三角洲",
+      "zh-CN": "香港与珠江三角洲"
+    },
+    "reading": {
+      "en": "Hong Kong lies at the mouth of the Pearl River. Shenzhen is immediately north. Guangzhou is further inland. Macau and Zhuhai lie on the west side of the estuary.",
+      "zh-HK": "香港位於珠江口。深圳緊貼北面。廣州更深入內陸。澳門和珠海在河口西側。",
+      "zh-CN": "香港位于珠江口。深圳紧贴北面。广州更深入内陆。澳门和珠海在河口西侧。"
+    },
+    "question": {
+      "en": "Which marked mainland city is immediately north of Hong Kong?",
+      "zh-HK": "哪一個標示的內地城市緊貼香港北面？",
+      "zh-CN": "哪一个标示的内地城市紧贴香港北面？"
+    },
+    "answer": {
+      "en": "Shenzhen.",
+      "zh-HK": "深圳。",
+      "zh-CN": "深圳。"
+    },
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M304 232 L280 176"
+      }
+    ],
+    "points": [
+      {
+        "type": "capital",
+        "x": 304.4,
+        "y": 231.5,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        }
+      },
+      {
+        "type": "site",
+        "x": 280.0,
+        "y": 177.7,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Shenzhen",
+          "zh-HK": "深圳",
+          "zh-CN": "深圳"
+        }
+      },
+      {
+        "type": "site",
+        "x": 102.2,
+        "y": 55.8,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Guangzhou",
+          "zh-HK": "廣州",
+          "zh-CN": "广州"
+        }
+      },
+      {
+        "type": "site",
+        "x": 164.4,
+        "y": 248.0,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Macau",
+          "zh-HK": "澳門",
+          "zh-CN": "澳门"
+        }
+      },
+      {
+        "type": "site",
+        "x": 173.3,
+        "y": 233.5,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Zhuhai",
+          "zh-HK": "珠海",
+          "zh-CN": "珠海"
+        }
+      }
+    ]
+  }
+]

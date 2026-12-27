@@ -1,0 +1,104 @@
+[
+  {
+    "id": "main-july-crisis",
+    "topicId": "two-world-wars",
+    "section": "wwi-outbreak",
+    "kind": "flow",
+    "title": { "en": "From MAIN causes to the July Crisis", "zh-HK": "由遠因到七月危機", "zh-CN": "由远因到七月危机" },
+    "caption": { "en": "Read left to right, or top to bottom on a narrow screen. The assassination was the spark, not the only cause.", "zh-HK": "由左至右閱讀；窄屏幕則由上而下。遇刺是導火線，但不是唯一原因。", "zh-CN": "由左至右阅读；窄屏幕则由上而下。遇刺是导火线，但不是唯一原因。" },
+    "labels": {
+      "s1": { "en": "Militarism and arms races", "zh-HK": "軍國主義與軍備競賽", "zh-CN": "军国主义与军备竞赛" },
+      "s2": { "en": "Alliance systems", "zh-HK": "同盟體系", "zh-CN": "同盟体系" },
+      "s3": { "en": "Imperial rivalry", "zh-HK": "帝國爭奪", "zh-CN": "帝国争夺" },
+      "s4": { "en": "Nationalism in the Balkans", "zh-HK": "巴爾幹民族主義", "zh-CN": "巴尔干民族主义" },
+      "s5": { "en": "July Crisis and war, 1914", "zh-HK": "七月危機與 1914 年開戰", "zh-CN": "七月危机与 1914 年开战" }
+    }
+  },
+  {
+    "id": "interwar-wwii-chain",
+    "topicId": "two-world-wars",
+    "section": "versailles-interwar",
+    "kind": "causes",
+    "title": { "en": "From Versailles and depression to the Second World War", "zh-HK": "由凡爾賽條約與經濟衰退到第二次世界大戰", "zh-CN": "由凡尔赛条约与经济衰退到第二次世界大战" },
+    "caption": { "en": "Read the three pressures first, then the combined result below.", "zh-HK": "先讀三項壓力，再讀下方的綜合結果。", "zh-CN": "先读三项压力，再读下方的综合结果。" },
+    "labels": {
+      "c1": { "en": "Treaty of Versailles bitterness", "zh-HK": "《凡爾賽條約》引起的怨恨", "zh-CN": "《凡尔赛条约》引起的怨恨" },
+      "c2": { "en": "Great Depression after 1929", "zh-HK": "1929 年後的經濟大衰退", "zh-CN": "1929 年后的经济大衰退" },
+      "c3": { "en": "Totalitarianism and failed collective security", "zh-HK": "極權主義與集體安全失敗", "zh-CN": "极权主义与集体安全失败" },
+      "impact": { "en": "Axis aggression and the outbreak of the Second World War", "zh-HK": "軸心國侵略與第二次世界大戰爆發", "zh-CN": "轴心国侵略与第二次世界大战爆发" }
+    }
+  },
+  {
+    "id": "cold-war-bipolar",
+    "topicId": "cold-war",
+    "section": "cold-war-causes",
+    "kind": "bipolar",
+    "title": { "en": "Bipolar Cold War structure", "zh-HK": "冷戰兩極格局", "zh-CN": "冷战两极格局" },
+    "caption": { "en": "The two blocs competed in ideology, alliances and regional crises without a direct full-scale war.", "zh-HK": "兩大陣營在意識形態、同盟和地區危機上競爭，但沒有直接全面開戰。", "zh-CN": "两大阵营在意识形态、同盟和地区危机上竞争，但没有直接全面开战。" },
+    "labels": {
+      "west": { "en": "US-led Western bloc: NATO, Marshall Plan, containment", "zh-HK": "美國領導的西方陣營：北約、馬歇爾計劃、圍堵", "zh-CN": "美国领导的西方阵营：北约、马歇尔计划、围堵" },
+      "east": { "en": "Soviet-led Eastern bloc: Warsaw Pact, Molotov Plan, one-party rule", "zh-HK": "蘇聯領導的東方陣營：華沙條約組織、莫洛托夫計劃、一黨領導", "zh-CN": "苏联领导的东方阵营：华沙条约组织、莫洛托夫计划、一党领导" },
+      "mid": { "en": "Iron Curtain, arms race and crises in Berlin, Korea, Cuba and Vietnam", "zh-HK": "鐵幕、軍備競賽，以及柏林、韓戰、古巴和越南危機", "zh-CN": "铁幕、军备竞赛，以及柏林、韩战、古巴和越南危机" }
+    }
+  },
+  {
+    "id": "un-organs-diagram",
+    "topicId": "international-cooperation",
+    "section": "united-nations",
+    "kind": "organs",
+    "title": { "en": "United Nations main organs", "zh-HK": "聯合國主要機關", "zh-CN": "联合国主要机关" },
+    "caption": { "en": "The Security Council has special power over peace and security. Other organs cover debate, law, social work and daily administration.", "zh-HK": "安全理事會在和平與安全上有特殊權力。其他機關負責辯論、法律、社會工作和日常行政。", "zh-CN": "安全理事会在和平与安全上有特殊权力。其他机关负责辩论、法律、社会工作和日常行政。" },
+    "labels": {
+      "ga": { "en": "General Assembly", "zh-HK": "大會", "zh-CN": "大会" },
+      "sc": { "en": "Security Council", "zh-HK": "安全理事會", "zh-CN": "安全理事会" },
+      "esc": { "en": "Economic and Social Council", "zh-HK": "經濟及社會理事會", "zh-CN": "经济及社会理事会" },
+      "icj": { "en": "International Court of Justice", "zh-HK": "國際法院", "zh-CN": "国际法院" },
+      "sec": { "en": "Secretariat", "zh-HK": "秘書處", "zh-CN": "秘书处" },
+      "tc": { "en": "Trusteeship Council", "zh-HK": "托管理事會", "zh-CN": "托管理事会" }
+    }
+  },
+  {
+    "id": "cooperation-challenges",
+    "topicId": "international-cooperation",
+    "section": "cooperation-background",
+    "kind": "pillars",
+    "title": { "en": "Shared challenges behind international cooperation", "zh-HK": "國際合作背後的共同挑戰", "zh-CN": "国际合作背后的共同挑战" },
+    "caption": { "en": "No single country can solve these problems alone.", "zh-HK": "這些問題不是個別國家可以獨自解決的。", "zh-CN": "这些问题不是个别国家可以独自解决的。" },
+    "labels": {
+      "p1": { "en": "War and peace", "zh-HK": "戰爭與和平", "zh-CN": "战争与和平" },
+      "p2": { "en": "Poverty and development", "zh-HK": "貧窮與發展", "zh-CN": "贫穷与发展" },
+      "p3": { "en": "Environment", "zh-HK": "環境", "zh-CN": "环境" },
+      "p4": { "en": "Disease and medicine", "zh-HK": "疾病與醫療", "zh-CN": "疾病与医疗" },
+      "p5": { "en": "Human rights", "zh-HK": "人權", "zh-CN": "人权" }
+    }
+  },
+  {
+    "id": "hk-economy-flow",
+    "topicId": "hong-kong-20th-century",
+    "section": "postwar-return",
+    "kind": "flow",
+    "title": { "en": "Stages of Hong Kong’s post-war economy", "zh-HK": "戰後香港經濟的階段", "zh-CN": "战后香港经济的阶段" },
+    "caption": { "en": "Hong Kong did not stay an entrepôt. Industry, then finance and services, changed work and the city.", "zh-HK": "香港沒有停留在轉口港。工業，其後是金融和服務業，改變了工作和城市。", "zh-CN": "香港没有停留在转口港。工业，其后是金融和服务业，改变了工作和城市。" },
+    "labels": {
+      "s1": { "en": "Entrepôt harbour", "zh-HK": "轉口港", "zh-CN": "转口港" },
+      "s2": { "en": "Post-war factories", "zh-HK": "戰後工廠", "zh-CN": "战后工厂" },
+      "s3": { "en": "Industrial centre", "zh-HK": "工業中心", "zh-CN": "工业中心" },
+      "s4": { "en": "Finance and services", "zh-HK": "金融與服務業", "zh-CN": "金融与服务业" },
+      "s5": { "en": "Links with the mainland", "zh-HK": "與內地的聯繫", "zh-CN": "与内地的联系" }
+    }
+  },
+  {
+    "id": "hk-modernisation-causes",
+    "topicId": "hong-kong-20th-century",
+    "section": "postwar-return",
+    "kind": "causes",
+    "title": { "en": "Factors behind Hong Kong’s post-war modernisation", "zh-HK": "香港戰後現代化的因素", "zh-CN": "香港战后现代化的因素" },
+    "caption": { "en": "The curriculum asks students to link international conditions, mainland changes and Hong Kong’s own advantages.", "zh-HK": "課程要求學生把國際環境、內地變化和香港本身的條件連起來。", "zh-CN": "课程要求学生把国际环境、内地变化和香港本身的条件连起来。" },
+    "labels": {
+      "c1": { "en": "Favourable world markets and industrial relocation", "zh-HK": "有利的世界市場與工業外移", "zh-CN": "有利的世界市场与工业外移" },
+      "c2": { "en": "Labour, capital and later reform links with the mainland", "zh-HK": "勞動力、資金，以及後來與內地改革的聯繫", "zh-CN": "劳动力、资金，以及后来与内地改革的联系" },
+      "c3": { "en": "Harbour, law, trade networks and infrastructure", "zh-HK": "港口、法制、貿易網絡與基建", "zh-CN": "港口、法制、贸易网络与基建" },
+      "impact": { "en": "A modern city: housing, education, governance and the 1997 return", "zh-HK": "現代城市：房屋、教育、管治與 1997 年回歸", "zh-CN": "现代城市：房屋、教育、管治与 1997 年回归" }
+    }
+  }
+]

@@ -18,6 +18,15 @@ import s2MapsJson from '../data/s2/maps.json';
 import s2TablesJson from '../data/s2/tables.json';
 import s2PicturesJson from '../data/s2/pictures.json';
 import s2DiagramsJson from '../data/s2/diagrams.json';
+import s3TopicsJson from '../data/s3/topics.json';
+import s3FiguresJson from '../data/s3/figures.json';
+import s3GlossaryJson from '../data/s3/glossary.json';
+import s3TimelineJson from '../data/s3/timeline.json';
+import s3QuizzesJson from '../data/s3/quizzes.json';
+import s3MapsJson from '../data/s3/maps.json';
+import s3TablesJson from '../data/s3/tables.json';
+import s3PicturesJson from '../data/s3/pictures.json';
+import s3DiagramsJson from '../data/s3/diagrams.json';
 import type {
   CurriculumFile,
   CurriculumTopic,
@@ -60,13 +69,24 @@ export const s2Tables = s2TablesJson as LessonTable[];
 export const s2Pictures = s2PicturesJson as PictureStudy[];
 export const s2Diagrams = s2DiagramsJson as unknown as StudyDiagram[];
 
-export const allTopics = [...s1Topics, ...s2Topics];
-export const allFigures = [...s1Figures, ...s2Figures];
-export const allGlossary = [...s1Glossary, ...s2Glossary];
-export const allTimeline = [...s1Timeline, ...s2Timeline].sort((a, b) => a.year - b.year || (a.month ?? 0) - (b.month ?? 0));
-export const allQuestions = [...s1Questions, ...s2Questions];
-export const allQuizSets = [...s1QuizSets, ...s2QuizSets];
-export const studyMaps = [...s1Maps, ...s2Maps];
+export const s3Topics = s3TopicsJson as TopicContent[];
+export const s3Figures = s3FiguresJson as FigureRecord[];
+export const s3Glossary = s3GlossaryJson as GlossaryTerm[];
+export const s3Timeline = s3TimelineJson as TimelineEvent[];
+export const s3Questions = s3QuizzesJson.questions as QuizQuestion[];
+export const s3QuizSets = s3QuizzesJson.sets as QuizSet[];
+export const s3Maps = s3MapsJson as StudyMap[];
+export const s3Tables = s3TablesJson as LessonTable[];
+export const s3Pictures = s3PicturesJson as PictureStudy[];
+export const s3Diagrams = s3DiagramsJson as unknown as StudyDiagram[];
+
+export const allTopics = [...s1Topics, ...s2Topics, ...s3Topics];
+export const allFigures = [...s1Figures, ...s2Figures, ...s3Figures];
+export const allGlossary = [...s1Glossary, ...s2Glossary, ...s3Glossary];
+export const allTimeline = [...s1Timeline, ...s2Timeline, ...s3Timeline].sort((a, b) => a.year - b.year || (a.month ?? 0) - (b.month ?? 0));
+export const allQuestions = [...s1Questions, ...s2Questions, ...s3Questions];
+export const allQuizSets = [...s1QuizSets, ...s2QuizSets, ...s3QuizSets];
+export const studyMaps = [...s1Maps, ...s2Maps, ...s3Maps];
 export const mapsById = new Map(studyMaps.map((map) => [map.id, map]));
 export const mapsByTopic = new Map<string, StudyMap[]>();
 for (const map of studyMaps) {
@@ -75,20 +95,20 @@ for (const map of studyMaps) {
   mapsByTopic.set(map.topicId, list);
 }
 export const tablesByTopic = new Map<string, LessonTable[]>();
-for (const table of [...s1Tables, ...s2Tables]) {
+for (const table of [...s1Tables, ...s2Tables, ...s3Tables]) {
   const list = tablesByTopic.get(table.topicId) ?? [];
   list.push(table);
   tablesByTopic.set(table.topicId, list);
 }
 export const picturesByTopic = new Map<string, PictureStudy[]>();
-export const picturesById = new Map([...s1Pictures, ...s2Pictures].map((picture) => [picture.id, picture]));
-for (const picture of [...s1Pictures, ...s2Pictures]) {
+export const picturesById = new Map([...s1Pictures, ...s2Pictures, ...s3Pictures].map((picture) => [picture.id, picture]));
+for (const picture of [...s1Pictures, ...s2Pictures, ...s3Pictures]) {
   const list = picturesByTopic.get(picture.topicId) ?? [];
   list.push(picture);
   picturesByTopic.set(picture.topicId, list);
 }
 export const diagramsByTopic = new Map<string, StudyDiagram[]>();
-for (const diagram of [...s1Diagrams, ...s2Diagrams]) {
+for (const diagram of [...s1Diagrams, ...s2Diagrams, ...s3Diagrams]) {
   const list = diagramsByTopic.get(diagram.topicId) ?? [];
   list.push(diagram);
   diagramsByTopic.set(diagram.topicId, list);

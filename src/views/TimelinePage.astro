@@ -10,6 +10,7 @@ interface Props { locale: Locale }
 const { locale } = Astro.props;
 const s1Set = getQuizSet('s1-timeline');
 const s2Set = getQuizSet('s2-timeline');
+const s3Set = getQuizSet('s3-timeline');
 ---
 
 <Base locale={locale} current="timeline" title={`${uiText('navTimeline', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('timelineIntro', locale)}>
@@ -20,6 +21,8 @@ const s2Set = getQuizSet('s2-timeline');
     <a href={localeHref(locale, `revision/${s1Set.id}`, import.meta.env.BASE_URL)}>{uiText('timelinePractice', locale)} · {uiText('s1', locale)} ({s1Set.questionIds.length}) →</a>
     {' · '}
     <a href={localeHref(locale, `revision/${s2Set.id}`, import.meta.env.BASE_URL)}>{uiText('timelinePractice', locale)} · {uiText('s2', locale)} ({s2Set.questionIds.length}) →</a>
+    {' · '}
+    <a href={localeHref(locale, `revision/${s3Set.id}`, import.meta.env.BASE_URL)}>{uiText('timelinePractice', locale)} · {uiText('s3', locale)} ({s3Set.questionIds.length}) →</a>
   </p>
   <TimelineList locale={locale} events={allTimeline} />
 </Base>

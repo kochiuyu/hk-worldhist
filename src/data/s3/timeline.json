@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "sarajevo-1914",
+    "grade": "s3",
+    "year": 1914,
+    "yearLabel": {
+      "en": "28 June 1914",
+      "zh-HK": "1914 年 6 月 28 日",
+      "zh-CN": "1914 年 6 月 28 日"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "Alliance camps and Balkan nationalism had already raised tension.",
+      "zh-HK": "同盟陣營和巴爾幹民族主義早已加劇緊張。",
+      "zh-CN": "同盟阵营和巴尔干民族主义早已加剧紧张。"
+    },
+    "title": {
+      "en": "Assassination in Sarajevo",
+      "zh-HK": "薩拉熱窩遇刺",
+      "zh-CN": "萨拉热窝遇刺"
+    },
+    "detail": {
+      "en": "The murder of Archduke Franz Ferdinand opened the July Crisis.",
+      "zh-HK": "弗朗茨．斐迪南大公遇刺揭開七月危機。",
+      "zh-CN": "弗朗茨·斐迪南大公遇刺揭开七月危机。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "wwi-outbreak",
+    "month": 6
+  },
+  {
+    "id": "wwi-1914",
+    "grade": "s3",
+    "year": 1914,
+    "yearLabel": {
+      "en": "1914",
+      "zh-HK": "1914 年",
+      "zh-CN": "1914 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "The July Crisis could not be contained.",
+      "zh-HK": "七月危機未能收拾。",
+      "zh-CN": "七月危机未能收拾。"
+    },
+    "title": {
+      "en": "First World War begins",
+      "zh-HK": "第一次世界大戰爆發",
+      "zh-CN": "第一次世界大战爆发"
+    },
+    "detail": {
+      "en": "The great powers entered a war that became a total war of trenches and industry.",
+      "zh-HK": "列強投入一場變成戰壕和工業總體戰的戰爭。",
+      "zh-CN": "列强投入一场变成战壕和工业总体战的战争。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "wwi-outbreak",
+    "month": 8
+  },
+  {
+    "id": "versailles-1919",
+    "grade": "s3",
+    "year": 1919,
+    "yearLabel": {
+      "en": "1919",
+      "zh-HK": "1919 年",
+      "zh-CN": "1919 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "Germany had asked for an armistice in November 1918.",
+      "zh-HK": "德國已在 1918 年 11 月要求停戰。",
+      "zh-CN": "德国已在 1918 年 11 月要求停战。"
+    },
+    "title": {
+      "en": "Treaty of Versailles signed",
+      "zh-HK": "《凡爾賽條約》簽署",
+      "zh-CN": "《凡尔赛条约》签署"
+    },
+    "detail": {
+      "en": "The treaty blamed Germany and created the League of Nations.",
+      "zh-HK": "和約歸咎德國，並成立國際聯盟。",
+      "zh-CN": "和约归咎德国，并成立国际联盟。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "versailles-interwar",
+    "month": 6
+  },
+  {
+    "id": "depression-1929",
+    "grade": "s3",
+    "year": 1929,
+    "yearLabel": {
+      "en": "1929",
+      "zh-HK": "1929 年",
+      "zh-CN": "1929 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "The post-war economy remained fragile.",
+      "zh-HK": "戰後經濟仍然脆弱。",
+      "zh-CN": "战后经济仍然脆弱。"
+    },
+    "title": {
+      "en": "Great Depression begins",
+      "zh-HK": "經濟大衰退開始",
+      "zh-CN": "经济大衰退开始"
+    },
+    "detail": {
+      "en": "Unemployment and fear weakened democracies and helped extremist parties.",
+      "zh-HK": "失業和恐懼削弱民主政體，並幫助極端政黨。",
+      "zh-CN": "失业和恐惧削弱民主政体，并帮助极端政党。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "versailles-interwar",
+    "month": 10
+  },
+  {
+    "id": "manchuria-1931",
+    "grade": "s3",
+    "year": 1931,
+    "yearLabel": {
+      "en": "1931",
+      "zh-HK": "1931 年",
+      "zh-CN": "1931 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Japanese militarists sought expansion in China.",
+      "zh-HK": "日本軍國主義者謀求在中國擴張。",
+      "zh-CN": "日本军国主义者谋求在中国扩张。"
+    },
+    "title": {
+      "en": "Japan seizes Manchuria",
+      "zh-HK": "日本侵佔東北",
+      "zh-CN": "日本侵占东北"
+    },
+    "detail": {
+      "en": "The League of Nations failed to stop the aggression.",
+      "zh-HK": "國際聯盟未能阻止這次侵略。",
+      "zh-CN": "国际联盟未能阻止这次侵略。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "totalitarianism-wwii",
+    "month": 9
+  },
+  {
+    "id": "hitler-1933",
+    "grade": "s3",
+    "year": 1933,
+    "yearLabel": {
+      "en": "1933",
+      "zh-HK": "1933 年",
+      "zh-CN": "1933 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Depression had shaken German democracy.",
+      "zh-HK": "經濟衰退動搖德國民主。",
+      "zh-CN": "经济衰退动摇德国民主。"
+    },
+    "title": {
+      "en": "Hitler becomes German chancellor",
+      "zh-HK": "希特拉出任德國總理",
+      "zh-CN": "希特勒出任德国总理"
+    },
+    "detail": {
+      "en": "The Nazi Party began building a totalitarian state.",
+      "zh-HK": "納粹黨開始建立極權國家。",
+      "zh-CN": "纳粹党开始建立极权国家。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "totalitarianism-wwii",
+    "month": 1
+  },
+  {
+    "id": "munich-1938",
+    "grade": "s3",
+    "year": 1938,
+    "yearLabel": {
+      "en": "1938",
+      "zh-HK": "1938 年",
+      "zh-CN": "1938 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "Britain and France hoped to avoid another war.",
+      "zh-HK": "英法希望避免再戰。",
+      "zh-CN": "英法希望避免再战。"
+    },
+    "title": {
+      "en": "Munich Agreement",
+      "zh-HK": "《慕尼黑協定》",
+      "zh-CN": "《慕尼黑协定》"
+    },
+    "detail": {
+      "en": "Appeasement accepted German demands on Czechoslovakia.",
+      "zh-HK": "綏靖政策接受德國對捷克斯洛伐克的要求。",
+      "zh-CN": "绥靖政策接受德国对捷克斯洛伐克的要求。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "totalitarianism-wwii",
+    "month": 9
+  },
+  {
+    "id": "wwii-1939",
+    "grade": "s3",
+    "year": 1939,
+    "yearLabel": {
+      "en": "1 September 1939",
+      "zh-HK": "1939 年 9 月 1 日",
+      "zh-CN": "1939 年 9 月 1 日"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "Appeasement had failed to stop German expansion.",
+      "zh-HK": "綏靖政策未能阻止德國擴張。",
+      "zh-CN": "绥靖政策未能阻止德国扩张。"
+    },
+    "title": {
+      "en": "Germany invades Poland",
+      "zh-HK": "德國入侵波蘭",
+      "zh-CN": "德国入侵波兰"
+    },
+    "detail": {
+      "en": "The Second World War began in Europe.",
+      "zh-HK": "第二次世界大戰在歐洲爆發。",
+      "zh-CN": "第二次世界大战在欧洲爆发。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "totalitarianism-wwii",
+    "month": 9
+  },
+  {
+    "id": "pearl-harbor-1941",
+    "grade": "s3",
+    "year": 1941,
+    "yearLabel": {
+      "en": "December 1941",
+      "zh-HK": "1941 年 12 月",
+      "zh-CN": "1941 年 12 月"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "Japan was at war in China and expanding in Asia-Pacific.",
+      "zh-HK": "日本正在中國作戰，並在亞太擴張。",
+      "zh-CN": "日本正在中国作战，并在亚太扩张。"
+    },
+    "title": {
+      "en": "Pearl Harbor attacked",
+      "zh-HK": "珍珠港遇襲",
+      "zh-CN": "珍珠港遇袭"
+    },
+    "detail": {
+      "en": "The attack brought the United States fully into the war.",
+      "zh-HK": "這次襲擊使美國全面參戰。",
+      "zh-CN": "这次袭击使美国全面参战。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "totalitarianism-wwii",
+    "month": 12
+  },
+  {
+    "id": "hk-attack-1941",
+    "grade": "s3",
+    "year": 1941,
+    "yearLabel": {
+      "en": "8 December 1941",
+      "zh-HK": "1941 年 12 月 8 日",
+      "zh-CN": "1941 年 12 月 8 日"
+    },
+    "era": {
+      "en": "Hong Kong in the 20th century",
+      "zh-HK": "20 世紀的香港",
+      "zh-CN": "20 世纪的香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Pacific War had begun.",
+      "zh-HK": "太平洋戰爭已經開始。",
+      "zh-CN": "太平洋战争已经开始。"
+    },
+    "title": {
+      "en": "Japan attacks Hong Kong",
+      "zh-HK": "日本進攻香港",
+      "zh-CN": "日本进攻香港"
+    },
+    "detail": {
+      "en": "The colony surrendered on 25 December 1941.",
+      "zh-HK": "殖民地在 1941 年 12 月 25 日投降。",
+      "zh-CN": "殖民地在 1941 年 12 月 25 日投降。"
+    },
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "japanese-occupation",
+    "month": 12
+  },
+  {
+    "id": "un-1945",
+    "grade": "s3",
+    "year": 1945,
+    "yearLabel": {
+      "en": "1945",
+      "zh-HK": "1945 年",
+      "zh-CN": "1945 年"
+    },
+    "era": {
+      "en": "International cooperation",
+      "zh-HK": "國際合作",
+      "zh-CN": "国际合作"
+    },
+    "level": "core",
+    "background": {
+      "en": "Wartime planning had prepared a new world organisation.",
+      "zh-HK": "戰時籌劃已為新的世界組織作準備。",
+      "zh-CN": "战时筹划已为新的世界组织作准备。"
+    },
+    "title": {
+      "en": "United Nations begins work",
+      "zh-HK": "聯合國開始工作",
+      "zh-CN": "联合国开始工作"
+    },
+    "detail": {
+      "en": "The UN Charter had been signed at San Francisco earlier in 1945.",
+      "zh-HK": "《聯合國憲章》已在 1945 年較早時於三藩市簽署。",
+      "zh-CN": "《联合国宪章》已在 1945 年较早时于旧金山签署。"
+    },
+    "topicId": "international-cooperation",
+    "noteAnchor": "united-nations",
+    "month": 10
+  },
+  {
+    "id": "wwii-end-1945",
+    "grade": "s3",
+    "year": 1945,
+    "yearLabel": {
+      "en": "1945",
+      "zh-HK": "1945 年",
+      "zh-CN": "1945 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "Germany had surrendered in May 1945.",
+      "zh-HK": "德國已在 1945 年 5 月投降。",
+      "zh-CN": "德国已在 1945 年 5 月投降。"
+    },
+    "title": {
+      "en": "Japan surrenders; Hong Kong liberated",
+      "zh-HK": "日本投降；香港重光",
+      "zh-CN": "日本投降；香港重光"
+    },
+    "detail": {
+      "en": "Atomic bombs fell on Hiroshima and Nagasaki. Hong Kong was liberated in August 1945.",
+      "zh-HK": "原子彈投在廣島和長崎。香港在 1945 年 8 月重光。",
+      "zh-CN": "原子弹投在广岛和长崎。香港在 1945 年 8 月重光。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "totalitarianism-wwii",
+    "month": 8
+  },
+  {
+    "id": "iron-curtain-1946",
+    "grade": "s3",
+    "year": 1946,
+    "yearLabel": {
+      "en": "1946",
+      "zh-HK": "1946 年",
+      "zh-CN": "1946 年"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "core",
+    "background": {
+      "en": "Wartime alliance was giving way to US–Soviet distrust.",
+      "zh-HK": "戰時同盟正轉為美蘇互不信任。",
+      "zh-CN": "战时同盟正转为美苏互不信任。"
+    },
+    "title": {
+      "en": "Churchill’s Iron Curtain speech",
+      "zh-HK": "邱吉爾的鐵幕演說",
+      "zh-CN": "丘吉尔的铁幕演说"
+    },
+    "detail": {
+      "en": "Churchill warned that Europe was dividing into East and West.",
+      "zh-HK": "邱吉爾警告歐洲正分裂為東西兩方。",
+      "zh-CN": "丘吉尔警告欧洲正分裂为东西两方。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-causes",
+    "month": 3
+  },
+  {
+    "id": "india-1947",
+    "grade": "s3",
+    "year": 1947,
+    "yearLabel": {
+      "en": "1947",
+      "zh-HK": "1947 年",
+      "zh-CN": "1947 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "European empires were weaker after the wars.",
+      "zh-HK": "戰後歐洲帝國轉弱。",
+      "zh-CN": "战后欧洲帝国转弱。"
+    },
+    "title": {
+      "en": "India becomes independent",
+      "zh-HK": "印度獨立",
+      "zh-CN": "印度独立"
+    },
+    "detail": {
+      "en": "Indian independence became a landmark of Asian decolonisation.",
+      "zh-HK": "印度獨立成為亞洲非殖民地化的里程碑。",
+      "zh-CN": "印度独立成为亚洲非殖民地化的里程碑。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "decolonisation",
+    "month": 8
+  },
+  {
+    "id": "marshall-1947",
+    "grade": "s3",
+    "year": 1947,
+    "yearLabel": {
+      "en": "1947",
+      "zh-HK": "1947 年",
+      "zh-CN": "1947 年"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "core",
+    "background": {
+      "en": "Western Europe was exhausted after the war.",
+      "zh-HK": "戰後西歐筋疲力盡。",
+      "zh-CN": "战后西欧筋疲力尽。"
+    },
+    "title": {
+      "en": "Marshall Plan announced",
+      "zh-HK": "馬歇爾計劃宣布",
+      "zh-CN": "马歇尔计划宣布"
+    },
+    "detail": {
+      "en": "US aid aimed to rebuild Western Europe and support containment.",
+      "zh-HK": "美國援助旨在重建西歐並支持圍堵。",
+      "zh-CN": "美国援助旨在重建西欧并支持围堵。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-causes",
+    "month": 6
+  },
+  {
+    "id": "berlin-blockade-1948",
+    "grade": "s3",
+    "year": 1948,
+    "yearLabel": {
+      "en": "1948–1949",
+      "zh-HK": "1948–1949 年",
+      "zh-CN": "1948–1949 年"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "core",
+    "background": {
+      "en": "Germany and Berlin were divided among the wartime Allies.",
+      "zh-HK": "德國和柏林由戰時盟國分區佔領。",
+      "zh-CN": "德国和柏林由战时盟国分区占领。"
+    },
+    "title": {
+      "en": "Berlin Blockade and airlift",
+      "zh-HK": "柏林封鎖與空運",
+      "zh-CN": "柏林封锁与空运"
+    },
+    "detail": {
+      "en": "The Soviet blockade of West Berlin was answered by a Western airlift.",
+      "zh-HK": "蘇聯封鎖西柏林，西方以空運回應。",
+      "zh-CN": "苏联封锁西柏林，西方以空运回应。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "month": 6
+  },
+  {
+    "id": "nato-1949",
+    "grade": "s3",
+    "year": 1949,
+    "yearLabel": {
+      "en": "1949",
+      "zh-HK": "1949 年",
+      "zh-CN": "1949 年"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Western bloc was organising collective defence.",
+      "zh-HK": "西方陣營正在組織集體防禦。",
+      "zh-CN": "西方阵营正在组织集体防御。"
+    },
+    "title": {
+      "en": "NATO founded",
+      "zh-HK": "北約成立",
+      "zh-CN": "北约成立"
+    },
+    "detail": {
+      "en": "The North Atlantic Treaty created the Western military alliance.",
+      "zh-HK": "《北大西洋公約》建立西方軍事同盟。",
+      "zh-CN": "《北大西洋公约》建立西方军事同盟。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "month": 4
+  },
+  {
+    "id": "prc-1949",
+    "grade": "s3",
+    "year": 1949,
+    "yearLabel": {
+      "en": "1949",
+      "zh-HK": "1949 年",
+      "zh-CN": "1949 年"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Chinese Civil War was ending in communist victory.",
+      "zh-HK": "國共內戰以共產黨勝利告終。",
+      "zh-CN": "国共内战以共产党胜利告终。"
+    },
+    "title": {
+      "en": "People’s Republic of China founded",
+      "zh-HK": "中華人民共和國成立",
+      "zh-CN": "中华人民共和国成立"
+    },
+    "detail": {
+      "en": "The new government changed the Cold War balance in East Asia.",
+      "zh-HK": "新政府改變東亞的冷戰力量對比。",
+      "zh-CN": "新政府改变东亚的冷战力量对比。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-leaders",
+    "month": 10
+  },
+  {
+    "id": "korean-war-1950",
+    "grade": "s3",
+    "year": 1950,
+    "yearLabel": {
+      "en": "1950–1953",
+      "zh-HK": "1950–1953 年",
+      "zh-CN": "1950–1953 年"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "core",
+    "background": {
+      "en": "Korea had been divided after 1945.",
+      "zh-HK": "朝鮮半島在 1945 年後分裂。",
+      "zh-CN": "朝鲜半岛在 1945 年后分裂。"
+    },
+    "title": {
+      "en": "Korean War",
+      "zh-HK": "韓戰",
+      "zh-CN": "韩战"
+    },
+    "detail": {
+      "en": "The war ended in an armistice, not a peace treaty.",
+      "zh-HK": "戰爭以停戰而非和平條約結束。",
+      "zh-CN": "战争以停战而非和平条约结束。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "month": 6
+  },
+  {
+    "id": "shek-kip-mei-1953",
+    "grade": "s3",
+    "year": 1953,
+    "yearLabel": {
+      "en": "1953",
+      "zh-HK": "1953 年",
+      "zh-CN": "1953 年"
+    },
+    "era": {
+      "en": "Hong Kong in the 20th century",
+      "zh-HK": "20 世紀的香港",
+      "zh-CN": "20 世纪的香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "Post-war refugees had crowded into squatter areas.",
+      "zh-HK": "戰後難民擠在寮屋區。",
+      "zh-CN": "战后难民挤在寮屋区。"
+    },
+    "title": {
+      "en": "Shek Kip Mei fire",
+      "zh-HK": "石硤尾大火",
+      "zh-CN": "石硖尾大火"
+    },
+    "detail": {
+      "en": "The fire led to a public housing programme.",
+      "zh-HK": "大火促成公營房屋計劃。",
+      "zh-CN": "大火促成公营房屋计划。"
+    },
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "postwar-return",
+    "month": 12
+  },
+  {
+    "id": "bandung-1955",
+    "grade": "s3",
+    "year": 1955,
+    "yearLabel": {
+      "en": "1955",
+      "zh-HK": "1955 年",
+      "zh-CN": "1955 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Many Asian and African states were newly independent.",
+      "zh-HK": "許多亞非國家剛取得獨立。",
+      "zh-CN": "许多亚非国家刚取得独立。"
+    },
+    "title": {
+      "en": "Bandung Conference",
+      "zh-HK": "萬隆會議",
+      "zh-CN": "万隆会议"
+    },
+    "detail": {
+      "en": "The meeting marked Afro-Asian cooperation and the rise of the Third World.",
+      "zh-HK": "會議標誌亞非合作和第三世界的冒起。",
+      "zh-CN": "会议标志亚非合作和第三世界的冒起。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "decolonisation",
+    "month": 4
+  },
+  {
+    "id": "warsaw-1955",
+    "grade": "s3",
+    "year": 1955,
+    "yearLabel": {
+      "en": "1955",
+      "zh-HK": "1955 年",
+      "zh-CN": "1955 年"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "NATO had already organised the Western alliance.",
+      "zh-HK": "北約已組織西方同盟。",
+      "zh-CN": "北约已组织西方同盟。"
+    },
+    "title": {
+      "en": "Warsaw Treaty Organisation founded",
+      "zh-HK": "華沙條約組織成立",
+      "zh-CN": "华沙条约组织成立"
+    },
+    "detail": {
+      "en": "The Soviet-led alliance bound the Eastern bloc together.",
+      "zh-HK": "蘇聯領導的同盟把東方陣營連結起來。",
+      "zh-CN": "苏联领导的同盟把东方阵营连结起来。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "month": 5
+  },
+  {
+    "id": "berlin-wall-1961",
+    "grade": "s3",
+    "year": 1961,
+    "yearLabel": {
+      "en": "1961",
+      "zh-HK": "1961 年",
+      "zh-CN": "1961 年"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "core",
+    "background": {
+      "en": "Many East Germans were leaving through Berlin.",
+      "zh-HK": "許多東德人經柏林離開。",
+      "zh-CN": "许多东德人经柏林离开。"
+    },
+    "title": {
+      "en": "Berlin Wall built",
+      "zh-HK": "柏林圍牆築起",
+      "zh-CN": "柏林墙筑起"
+    },
+    "detail": {
+      "en": "The Wall turned Berlin into a Cold War frontier.",
+      "zh-HK": "圍牆使柏林成為冷戰前線。",
+      "zh-CN": "围墙使柏林成为冷战前线。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "month": 8
+  },
+  {
+    "id": "cuban-1962",
+    "grade": "s3",
+    "year": 1962,
+    "yearLabel": {
+      "en": "October 1962",
+      "zh-HK": "1962 年 10 月",
+      "zh-CN": "1962 年 10 月"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "core",
+    "background": {
+      "en": "Cuba had become a Cold War ally of the Soviet Union.",
+      "zh-HK": "古巴已成為蘇聯的冷戰盟友。",
+      "zh-CN": "古巴已成为苏联的冷战盟友。"
+    },
+    "title": {
+      "en": "Cuban Missile Crisis",
+      "zh-HK": "古巴導彈危機",
+      "zh-CN": "古巴导弹危机"
+    },
+    "detail": {
+      "en": "The superpowers came close to nuclear war before the missiles were withdrawn.",
+      "zh-HK": "超級大國瀕臨核戰，其後導彈被撤走。",
+      "zh-CN": "超级大国濒临核战，其后导弹被撤走。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "month": 10
+  },
+  {
+    "id": "asean-1967",
+    "grade": "s3",
+    "year": 1967,
+    "yearLabel": {
+      "en": "1967",
+      "zh-HK": "1967 年",
+      "zh-CN": "1967 年"
+    },
+    "era": {
+      "en": "International cooperation",
+      "zh-HK": "國際合作",
+      "zh-CN": "国际合作"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Southeast Asian states sought regional cooperation.",
+      "zh-HK": "東南亞國家尋求區域合作。",
+      "zh-CN": "东南亚国家寻求区域合作。"
+    },
+    "title": {
+      "en": "ASEAN founded",
+      "zh-HK": "東盟成立",
+      "zh-CN": "东盟成立"
+    },
+    "detail": {
+      "en": "ASEAN became a regional organisation of Southeast Asian governments.",
+      "zh-HK": "東盟成為東南亞各國政府的區域性組織。",
+      "zh-CN": "东盟成为东南亚各国政府的区域性组织。"
+    },
+    "topicId": "international-cooperation",
+    "noteAnchor": "regional-ngos",
+    "month": 8
+  },
+  {
+    "id": "icac-1974",
+    "grade": "s3",
+    "year": 1974,
+    "yearLabel": {
+      "en": "1974",
+      "zh-HK": "1974 年",
+      "zh-CN": "1974 年"
+    },
+    "era": {
+      "en": "Hong Kong in the 20th century",
+      "zh-HK": "20 世紀的香港",
+      "zh-CN": "20 世纪的香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "Public concern about corruption had grown.",
+      "zh-HK": "公眾對貪污的關注增加。",
+      "zh-CN": "公众对贪污的关注增加。"
+    },
+    "title": {
+      "en": "ICAC established",
+      "zh-HK": "廉政公署成立",
+      "zh-CN": "廉政公署成立"
+    },
+    "detail": {
+      "en": "The ICAC marked a major change in Hong Kong governance.",
+      "zh-HK": "廉政公署標誌香港管治的重大轉變。",
+      "zh-CN": "廉政公署标志香港管治的重大转变。"
+    },
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "postwar-return",
+    "month": 2
+  },
+  {
+    "id": "joint-declaration-1984",
+    "grade": "s3",
+    "year": 1984,
+    "yearLabel": {
+      "en": "1984",
+      "zh-HK": "1984 年",
+      "zh-CN": "1984 年"
+    },
+    "era": {
+      "en": "Hong Kong in the 20th century",
+      "zh-HK": "20 世紀的香港",
+      "zh-CN": "20 世纪的香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "The New Territories lease was due to expire in 1997.",
+      "zh-HK": "新界租約將在 1997 年屆滿。",
+      "zh-CN": "新界租约将在 1997 年届满。"
+    },
+    "title": {
+      "en": "Sino-British Joint Declaration",
+      "zh-HK": "《中英聯合聲明》",
+      "zh-CN": "《中英联合声明》"
+    },
+    "detail": {
+      "en": "The agreement set Hong Kong’s return to China for 1 July 1997.",
+      "zh-HK": "協議訂明香港在 1997 年 7 月 1 日回歸中國。",
+      "zh-CN": "协议订明香港在 1997 年 7 月 1 日回归中国。"
+    },
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "postwar-return",
+    "month": 12
+  },
+  {
+    "id": "wall-open-1989",
+    "grade": "s3",
+    "year": 1989,
+    "yearLabel": {
+      "en": "November 1989",
+      "zh-HK": "1989 年 11 月",
+      "zh-CN": "1989 年 11 月"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "core",
+    "background": {
+      "en": "Communist governments in Eastern Europe were collapsing.",
+      "zh-HK": "東歐共產黨政府正在倒台。",
+      "zh-CN": "东欧共产党政府正在倒台。"
+    },
+    "title": {
+      "en": "Berlin Wall opened",
+      "zh-HK": "柏林圍牆開放",
+      "zh-CN": "柏林墙开放"
+    },
+    "detail": {
+      "en": "The opening became a public symbol of the end of the Cold War in Europe.",
+      "zh-HK": "開放成為歐洲冷戰結束的公共象徵。",
+      "zh-CN": "开放成为欧洲冷战结束的公共象征。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "end-and-post",
+    "month": 11
+  },
+  {
+    "id": "ussr-1991",
+    "grade": "s3",
+    "year": 1991,
+    "yearLabel": {
+      "en": "1991",
+      "zh-HK": "1991 年",
+      "zh-CN": "1991 年"
+    },
+    "era": {
+      "en": "Cold War and after",
+      "zh-HK": "冷戰及其後",
+      "zh-CN": "冷战及其后"
+    },
+    "level": "core",
+    "background": {
+      "en": "Gorbachev’s reforms had loosened Soviet control.",
+      "zh-HK": "戈巴卓夫的改革已鬆動蘇聯控制。",
+      "zh-CN": "戈尔巴乔夫的改革已松动苏联控制。"
+    },
+    "title": {
+      "en": "Soviet Union collapses",
+      "zh-HK": "蘇聯解體",
+      "zh-CN": "苏联解体"
+    },
+    "detail": {
+      "en": "The Cold War bipolar order ended.",
+      "zh-HK": "冷戰兩極秩序結束。",
+      "zh-CN": "冷战两极秩序结束。"
+    },
+    "topicId": "cold-war",
+    "noteAnchor": "end-and-post",
+    "month": 12
+  },
+  {
+    "id": "handover-1997",
+    "grade": "s3",
+    "year": 1997,
+    "yearLabel": {
+      "en": "1 July 1997",
+      "zh-HK": "1997 年 7 月 1 日",
+      "zh-CN": "1997 年 7 月 1 日"
+    },
+    "era": {
+      "en": "Hong Kong in the 20th century",
+      "zh-HK": "20 世紀的香港",
+      "zh-CN": "20 世纪的香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Joint Declaration and the Basic Law had prepared the handover.",
+      "zh-HK": "《聯合聲明》和《基本法》已為交接作準備。",
+      "zh-CN": "《联合声明》和《基本法》已为交接作准备。"
+    },
+    "title": {
+      "en": "HKSAR established",
+      "zh-HK": "香港特別行政區成立",
+      "zh-CN": "香港特别行政区成立"
+    },
+    "detail": {
+      "en": "Hong Kong returned to China under ‘one country, two systems’.",
+      "zh-HK": "香港在「一國兩制」下回歸中國。",
+      "zh-CN": "香港在「一国两制」下回归中国。"
+    },
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "postwar-return",
+    "month": 7
+  },
+  {
+    "id": "triple-alliance-1882",
+    "grade": "s3",
+    "year": 1882,
+    "yearLabel": {
+      "en": "1882",
+      "zh-HK": "1882 年",
+      "zh-CN": "1882 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "The great powers were competing for security and prestige.",
+      "zh-HK": "列強正爭奪安全和威望。",
+      "zh-CN": "列强正争夺安全和威望。"
+    },
+    "title": {
+      "en": "Triple Alliance formed",
+      "zh-HK": "三國同盟成立",
+      "zh-CN": "三国同盟成立"
+    },
+    "detail": {
+      "en": "Germany, Austria-Hungary and Italy formed a military alliance.",
+      "zh-HK": "德國、奧匈帝國和意大利組成軍事同盟。",
+      "zh-CN": "德国、奥匈帝国和意大利组成军事同盟。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "pre-wwi-relations",
+    "month": 5
+  },
+  {
+    "id": "triple-entente-1907",
+    "grade": "s3",
+    "year": 1907,
+    "yearLabel": {
+      "en": "1907",
+      "zh-HK": "1907 年",
+      "zh-CN": "1907 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "France and Russia were already linked; Britain then settled disputes with Russia.",
+      "zh-HK": "法國和俄國早已連結；英國其後與俄國解決爭端。",
+      "zh-CN": "法国和俄国早已连结；英国其后与俄国解决争端。"
+    },
+    "title": {
+      "en": "Triple Entente completed",
+      "zh-HK": "三個協約完成",
+      "zh-CN": "三个协约完成"
+    },
+    "detail": {
+      "en": "France, Russia and Britain were linked by friendly understandings, not one single treaty.",
+      "zh-HK": "法國、俄國和英國以友好諒解連結，並非單一條約。",
+      "zh-CN": "法国、俄国和英国以友好谅解连结，并非单一条约。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "pre-wwi-relations",
+    "month": 8
+  },
+  {
+    "id": "tanks-somme-1916",
+    "grade": "s3",
+    "year": 1916,
+    "yearLabel": {
+      "en": "1916",
+      "zh-HK": "1916 年",
+      "zh-CN": "1916 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Western Front had become a war of trenches.",
+      "zh-HK": "西線已成為壕溝戰。",
+      "zh-CN": "西线已成为壕沟战。"
+    },
+    "title": {
+      "en": "Tanks first used on the Somme",
+      "zh-HK": "坦克首次用於索姆河",
+      "zh-CN": "坦克首次用于索姆河"
+    },
+    "detail": {
+      "en": "Britain used tanks in battle for the first time during the Battle of the Somme.",
+      "zh-HK": "英國在索姆河戰役中首次把坦克投入戰鬥。",
+      "zh-CN": "英国在索姆河战役中首次把坦克投入战斗。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "wars-inventions",
+    "month": 9
+  },
+  {
+    "id": "penicillin-1928",
+    "grade": "s3",
+    "year": 1928,
+    "yearLabel": {
+      "en": "1928",
+      "zh-HK": "1928 年",
+      "zh-CN": "1928 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "core",
+    "background": {
+      "en": "Medical research continued between the wars.",
+      "zh-HK": "兩次大戰之間醫學研究仍在進行。",
+      "zh-CN": "两次大战之间医学研究仍在进行。"
+    },
+    "title": {
+      "en": "Fleming discovers penicillin",
+      "zh-HK": "弗萊明發現盤尼西林",
+      "zh-CN": "弗莱明发现盘尼西林"
+    },
+    "detail": {
+      "en": "Alexander Fleming discovered penicillin, later mass-produced as a wartime and civilian medicine.",
+      "zh-HK": "亞歷山大．弗萊明發現盤尼西林，後來大量生產，成為戰時和民用藥物。",
+      "zh-CN": "亚历山大·弗莱明发现盘尼西林，后来大量生产，成为战时和民用药物。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "wars-inventions",
+    "month": 9
+  },
+  {
+    "id": "nuremberg-laws-1935",
+    "grade": "s3",
+    "year": 1935,
+    "yearLabel": {
+      "en": "1935",
+      "zh-HK": "1935 年",
+      "zh-CN": "1935 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "extension",
+    "background": {
+      "en": "The Nazi state was turning antisemitism into law.",
+      "zh-HK": "納粹國家正把反猶太主義變成法律。",
+      "zh-CN": "纳粹国家正把反犹太主义变成法律。"
+    },
+    "title": {
+      "en": "Nuremberg Laws",
+      "zh-HK": "紐倫堡法案",
+      "zh-CN": "纽伦堡法案"
+    },
+    "detail": {
+      "en": "The laws stripped German Jews of civil rights.",
+      "zh-HK": "這些法案剝奪德國猶太人的公民權利。",
+      "zh-CN": "这些法案剥夺德国犹太人的公民权利。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "holocaust",
+    "month": 9
+  },
+  {
+    "id": "genocide-convention-1951",
+    "grade": "s3",
+    "year": 1951,
+    "yearLabel": {
+      "en": "1951",
+      "zh-HK": "1951 年",
+      "zh-CN": "1951 年"
+    },
+    "era": {
+      "en": "The two world wars",
+      "zh-HK": "兩次世界大戰",
+      "zh-CN": "两次世界大战"
+    },
+    "level": "extension",
+    "background": {
+      "en": "After the Holocaust, states wrote a shared legal rule against genocide.",
+      "zh-HK": "猶太大屠殺之後，各國訂立反對種族滅絕的共同法律規則。",
+      "zh-CN": "犹太大屠杀之后，各国订立反对种族灭绝的共同法律规则。"
+    },
+    "title": {
+      "en": "Genocide Convention in force",
+      "zh-HK": "《防止及懲治種族滅絕罪公約》生效",
+      "zh-CN": "《防止及惩治种族灭绝罪公约》生效"
+    },
+    "detail": {
+      "en": "The United Nations convention adopted in 1948 came into force.",
+      "zh-HK": "聯合國在 1948 年通過的公約開始生效。",
+      "zh-CN": "联合国在 1948 年通过的公约开始生效。"
+    },
+    "topicId": "two-world-wars",
+    "noteAnchor": "holocaust",
+    "month": 1
+  },
+  {
+    "id": "geneva-conventions-1949",
+    "grade": "s3",
+    "year": 1949,
+    "yearLabel": {
+      "en": "1949",
+      "zh-HK": "1949 年",
+      "zh-CN": "1949 年"
+    },
+    "era": {
+      "en": "International cooperation",
+      "zh-HK": "國際合作",
+      "zh-CN": "国际合作"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Second World War had shown the need for shared rules on the treatment of victims of war.",
+      "zh-HK": "第二次世界大戰顯示需要共同規則保護戰爭受害者。",
+      "zh-CN": "第二次世界大战显示需要共同规则保护战争受害者。"
+    },
+    "title": {
+      "en": "Geneva Conventions signed",
+      "zh-HK": "簽署《日內瓦公約》",
+      "zh-CN": "签署《日内瓦公约》"
+    },
+    "detail": {
+      "en": "States agreed common rules for protecting wounded soldiers, prisoners and civilians in war.",
+      "zh-HK": "各國同意共同規則，保護戰時傷兵、戰俘和平民。",
+      "zh-CN": "各国同意共同规则，保护战时伤兵、战俘和平民。"
+    },
+    "topicId": "international-cooperation",
+    "noteAnchor": "cooperation-background",
+    "month": 8
+  },
+  {
+    "id": "heung-yee-kuk-1926",
+    "grade": "s3",
+    "year": 1926,
+    "yearLabel": {
+      "en": "1926",
+      "zh-HK": "1926 年",
+      "zh-CN": "1926 年"
+    },
+    "era": {
+      "en": "Hong Kong in the 20th century",
+      "zh-HK": "20 世紀的香港",
+      "zh-CN": "20 世纪的香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "Rural leaders in the New Territories wanted a recognised voice.",
+      "zh-HK": "新界鄉紳希望有獲承認的發言渠道。",
+      "zh-CN": "新界乡绅希望有获承认的发言渠道。"
+    },
+    "title": {
+      "en": "Heung Yee Kuk founded",
+      "zh-HK": "鄉議局成立",
+      "zh-CN": "乡议局成立"
+    },
+    "detail": {
+      "en": "The Heung Yee Kuk became a New Territories organisation for rural interests and social work.",
+      "zh-HK": "鄉議局成為代表新界鄉郊利益並承擔社會工作的組織。",
+      "zh-CN": "乡议局成为代表新界乡郊利益并承担社会工作的组织。"
+    },
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "interwar-hk",
+    "month": 1
+  },
+  {
+    "id": "tvb-1967",
+    "grade": "s3",
+    "year": 1967,
+    "yearLabel": {
+      "en": "1967",
+      "zh-HK": "1967 年",
+      "zh-CN": "1967 年"
+    },
+    "era": {
+      "en": "Hong Kong in the 20th century",
+      "zh-HK": "20 世紀的香港",
+      "zh-CN": "20 世纪的香港"
+    },
+    "level": "extension",
+    "background": {
+      "en": "Post-war Hong Kong already had radio, cinema and a growing urban audience.",
+      "zh-HK": "戰後香港已有電台、電影和不斷擴大的城市觀眾。",
+      "zh-CN": "战后香港已有电台、电影和不断扩大的城市观众。"
+    },
+    "title": {
+      "en": "TVB begins broadcasting",
+      "zh-HK": "無線電視啟播",
+      "zh-CN": "无线电视启播"
+    },
+    "detail": {
+      "en": "Television Broadcasts Limited began free-to-air television, widening popular culture in the home.",
+      "zh-HK": "電視廣播有限公司開始免費電視廣播，普及文化進入家庭。",
+      "zh-CN": "电视广播有限公司开始免费电视广播，普及文化进入家庭。"
+    },
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "popular-culture",
+    "month": 11
+  }
+]

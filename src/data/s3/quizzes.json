@@ -1,0 +1,3240 @@
+{
+  "questions": [
+    {
+      "id": "t9-01",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "pre-wwi-relations",
+      "stem": {
+        "en": "Which group belonged to the Triple Alliance before 1914?",
+        "zh-HK": "1914 年前哪一組屬於三國同盟？",
+        "zh-CN": "1914 年前哪一组属于三国同盟？"
+      },
+      "options": [
+        {
+          "en": "Germany, Austria-Hungary and Italy",
+          "zh-HK": "德國、奧匈帝國和意大利",
+          "zh-CN": "德国、奥匈帝国和意大利"
+        },
+        {
+          "en": "France, Russia and Britain",
+          "zh-HK": "法國、俄國和英國",
+          "zh-CN": "法国、俄国和英国"
+        },
+        {
+          "en": "The United States, Japan and China",
+          "zh-HK": "美國、日本和中國",
+          "zh-CN": "美国、日本和中国"
+        },
+        {
+          "en": "Spain, Portugal and the Netherlands",
+          "zh-HK": "西班牙、葡萄牙和荷蘭",
+          "zh-CN": "西班牙、葡萄牙和荷兰"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Triple Alliance joined Germany, Austria-Hungary and Italy.",
+        "zh-HK": "三國同盟結合德國、奧匈帝國和意大利。",
+        "zh-CN": "三国同盟结合德国、奥匈帝国和意大利。"
+      }
+    },
+    {
+      "id": "t9-02",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "wwi-outbreak",
+      "stem": {
+        "en": "What was the spark of the July Crisis in 1914?",
+        "zh-HK": "1914 年七月危機的導火線是甚麼？",
+        "zh-CN": "1914 年七月危机的导火线是什么？"
+      },
+      "options": [
+        {
+          "en": "The assassination of Archduke Franz Ferdinand in Sarajevo",
+          "zh-HK": "弗朗茨．斐迪南大公在薩拉熱窩遇刺",
+          "zh-CN": "弗朗茨·斐迪南大公在萨拉热窝遇刺"
+        },
+        {
+          "en": "The signing of the Treaty of Versailles",
+          "zh-HK": "《凡爾賽條約》簽署",
+          "zh-CN": "《凡尔赛条约》签署"
+        },
+        {
+          "en": "The Japanese attack on Pearl Harbor",
+          "zh-HK": "日本偷襲珍珠港",
+          "zh-CN": "日本偷袭珍珠港"
+        },
+        {
+          "en": "The building of the Berlin Wall",
+          "zh-HK": "柏林圍牆築起",
+          "zh-CN": "柏林墙筑起"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Sarajevo assassination opened the July Crisis.",
+        "zh-HK": "薩拉熱窩遇刺揭開七月危機。",
+        "zh-CN": "萨拉热窝遇刺揭开七月危机。"
+      }
+    },
+    {
+      "id": "t9-03",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "versailles-interwar",
+      "stem": {
+        "en": "Which statement about the Treaty of Versailles is correct?",
+        "zh-HK": "關於《凡爾賽條約》，哪一項正確？",
+        "zh-CN": "关于《凡尔赛条约》，哪一项正确？"
+      },
+      "options": [
+        {
+          "en": "It blamed Germany and imposed territory, army and reparation terms",
+          "zh-HK": "它歸咎德國，並規定領土、軍備和賠款條款",
+          "zh-CN": "它归咎德国，并规定领土、军备和赔款条款"
+        },
+        {
+          "en": "It made Germany the leader of the League of Nations",
+          "zh-HK": "它使德國成為國際聯盟領袖",
+          "zh-CN": "它使德国成为国际联盟领袖"
+        },
+        {
+          "en": "It ended the Cold War",
+          "zh-HK": "它結束冷戰",
+          "zh-CN": "它结束冷战"
+        },
+        {
+          "en": "It created the European Union",
+          "zh-HK": "它成立歐洲聯盟",
+          "zh-CN": "它成立欧洲联盟"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The 1919 treaty punished Germany and left many Germans resentful.",
+        "zh-HK": "1919 年和約懲罰德國，使許多德國人怨恨。",
+        "zh-CN": "1919 年和约惩罚德国，使许多德国人怨恨。"
+      }
+    },
+    {
+      "id": "t9-04",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "versailles-interwar",
+      "stem": {
+        "en": "Why was the League of Nations weak?",
+        "zh-HK": "國際聯盟為甚麼軟弱？",
+        "zh-CN": "国际联盟为什么软弱？"
+      },
+      "options": [
+        {
+          "en": "The United States did not join, and the League had little power to stop aggression",
+          "zh-HK": "美國沒有加入，聯盟也缺乏阻止侵略的力量",
+          "zh-CN": "美国没有加入，联盟也缺乏阻止侵略的力量"
+        },
+        {
+          "en": "It had a strong army of its own",
+          "zh-HK": "它擁有強大的自己軍隊",
+          "zh-CN": "它拥有强大的自己军队"
+        },
+        {
+          "en": "It was led by Nazi Germany",
+          "zh-HK": "它由納粹德國領導",
+          "zh-CN": "它由纳粹德国领导"
+        },
+        {
+          "en": "It replaced the United Nations in 1945",
+          "zh-HK": "它在 1945 年取代聯合國",
+          "zh-CN": "它在 1945 年取代联合国"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Collective security failed when members would not act together.",
+        "zh-HK": "成員不願共同行動時，集體安全便失敗。",
+        "zh-CN": "成员不愿共同行动时，集体安全便失败。"
+      }
+    },
+    {
+      "id": "t9-05",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "totalitarianism-wwii",
+      "stem": {
+        "en": "What was the Munich Agreement of 1938?",
+        "zh-HK": "1938 年《慕尼黑協定》是甚麼？",
+        "zh-CN": "1938 年《慕尼黑协定》是什么？"
+      },
+      "options": [
+        {
+          "en": "An example of appeasement that accepted German demands on Czechoslovakia",
+          "zh-HK": "接受德國對捷克斯洛伐克要求的綏靖例子",
+          "zh-CN": "接受德国对捷克斯洛伐克要求的绥靖例子"
+        },
+        {
+          "en": "The founding treaty of NATO",
+          "zh-HK": "北約的成立條約",
+          "zh-CN": "北约的成立条约"
+        },
+        {
+          "en": "The peace treaty that ended the Korean War",
+          "zh-HK": "結束韓戰的和平條約",
+          "zh-CN": "结束韩战的和平条约"
+        },
+        {
+          "en": "The Basic Law of Hong Kong",
+          "zh-HK": "香港《基本法》",
+          "zh-CN": "香港《基本法》"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Britain and France hoped to avoid war by conceding to Hitler.",
+        "zh-HK": "英法希望以向希特拉讓步避免戰爭。",
+        "zh-CN": "英法希望以向希特勒让步避免战争。"
+      }
+    },
+    {
+      "id": "t9-06",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "totalitarianism-wwii",
+      "stem": {
+        "en": "When did the Second World War begin in Europe?",
+        "zh-HK": "第二次世界大戰何時在歐洲爆發？",
+        "zh-CN": "第二次世界大战何时在欧洲爆发？"
+      },
+      "options": [
+        {
+          "en": "When Germany invaded Poland on 1 September 1939",
+          "zh-HK": "1939 年 9 月 1 日德國入侵波蘭",
+          "zh-CN": "1939 年 9 月 1 日德国入侵波兰"
+        },
+        {
+          "en": "When the Berlin Wall opened in 1989",
+          "zh-HK": "1989 年柏林圍牆開放",
+          "zh-CN": "1989 年柏林墙开放"
+        },
+        {
+          "en": "When India became independent in 1947",
+          "zh-HK": "1947 年印度獨立",
+          "zh-CN": "1947 年印度独立"
+        },
+        {
+          "en": "When the UN was founded in 1945",
+          "zh-HK": "1945 年聯合國成立",
+          "zh-CN": "1945 年联合国成立"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Germany’s invasion of Poland started the war in Europe.",
+        "zh-HK": "德國入侵波蘭使戰爭在歐洲爆發。",
+        "zh-CN": "德国入侵波兰使战争在欧洲爆发。"
+      }
+    },
+    {
+      "id": "t9-07",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "decolonisation",
+      "stem": {
+        "en": "Which event is a landmark of Asian decolonisation?",
+        "zh-HK": "哪一事件是亞洲非殖民地化的里程碑？",
+        "zh-CN": "哪一事件是亚洲非殖民地化的里程碑？"
+      },
+      "options": [
+        {
+          "en": "Indian independence in 1947",
+          "zh-HK": "1947 年印度獨立",
+          "zh-CN": "1947 年印度独立"
+        },
+        {
+          "en": "The building of the Berlin Wall in 1961",
+          "zh-HK": "1961 年柏林圍牆築起",
+          "zh-CN": "1961 年柏林墙筑起"
+        },
+        {
+          "en": "The Munich Agreement in 1938",
+          "zh-HK": "1938 年《慕尼黑協定》",
+          "zh-CN": "1938 年《慕尼黑协定》"
+        },
+        {
+          "en": "The founding of NATO in 1949",
+          "zh-HK": "1949 年北約成立",
+          "zh-CN": "1949 年北约成立"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "India’s independence in 1947 is a key example of decolonisation.",
+        "zh-HK": "1947 年印度獨立是非殖民地化的重要例子。",
+        "zh-CN": "1947 年印度独立是非殖民地化的重要例子。"
+      }
+    },
+    {
+      "id": "t9-08",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "holocaust",
+      "stem": {
+        "en": "What did the Nuremberg Laws of 1935 do?",
+        "zh-HK": "1935 年《紐倫堡法案》做了甚麼？",
+        "zh-CN": "1935 年《纽伦堡法案》做了什么？"
+      },
+      "options": [
+        {
+          "en": "They stripped German Jews of civil rights",
+          "zh-HK": "它們剝奪德國猶太人的公民權利",
+          "zh-CN": "它们剥夺德国犹太人的公民权利"
+        },
+        {
+          "en": "They created the United Nations",
+          "zh-HK": "它們成立聯合國",
+          "zh-CN": "它们成立联合国"
+        },
+        {
+          "en": "They ended the First World War",
+          "zh-HK": "它們結束第一次世界大戰",
+          "zh-CN": "它们结束第一次世界大战"
+        },
+        {
+          "en": "They granted Hong Kong independence",
+          "zh-HK": "它們給予香港獨立",
+          "zh-CN": "它们给予香港独立"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The laws show legal persecution before wartime mass murder.",
+        "zh-HK": "這些法律顯示戰時大屠殺之前的法律迫害。",
+        "zh-CN": "这些法律显示战时大屠杀之前的法律迫害。"
+      }
+    },
+    {
+      "id": "t10-01",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-causes",
+      "stem": {
+        "en": "What did Churchill mean by the Iron Curtain in 1946?",
+        "zh-HK": "邱吉爾在 1946 年所說的鐵幕是甚麼意思？",
+        "zh-CN": "丘吉尔在 1946 年所说的铁幕是什么意思？"
+      },
+      "options": [
+        {
+          "en": "The divide between Soviet-controlled Eastern Europe and the West",
+          "zh-HK": "蘇聯控制的東歐與西方之間的分裂",
+          "zh-CN": "苏联控制的东欧与西方之间的分裂"
+        },
+        {
+          "en": "A trade agreement between Britain and France",
+          "zh-HK": "英法之間的貿易協定",
+          "zh-CN": "英法之间的贸易协定"
+        },
+        {
+          "en": "The wall around the Forbidden City",
+          "zh-HK": "紫禁城的城牆",
+          "zh-CN": "紫禁城的城墙"
+        },
+        {
+          "en": "The frontier of the Roman Empire",
+          "zh-HK": "羅馬帝國的邊疆",
+          "zh-CN": "罗马帝国的边疆"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Iron Curtain described a political and military division of Europe.",
+        "zh-HK": "鐵幕描述歐洲的政治和軍事分裂。",
+        "zh-CN": "铁幕描述欧洲的政治和军事分裂。"
+      }
+    },
+    {
+      "id": "t10-02",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-causes",
+      "stem": {
+        "en": "What was the main aim of the Marshall Plan?",
+        "zh-HK": "馬歇爾計劃的主要目的是甚麼？",
+        "zh-CN": "马歇尔计划的主要目的是什么？"
+      },
+      "options": [
+        {
+          "en": "To rebuild Western European economies with US aid",
+          "zh-HK": "以美國援助重建西歐經濟",
+          "zh-CN": "以美国援助重建西欧经济"
+        },
+        {
+          "en": "To create the Warsaw Treaty Organisation",
+          "zh-HK": "成立華沙條約組織",
+          "zh-CN": "成立华沙条约组织"
+        },
+        {
+          "en": "To divide Hong Kong into new towns",
+          "zh-HK": "把香港分成新市鎮",
+          "zh-CN": "把香港分成新市镇"
+        },
+        {
+          "en": "To end the First World War",
+          "zh-HK": "結束第一次世界大戰",
+          "zh-CN": "结束第一次世界大战"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Marshall Aid supported recovery and containment in Western Europe.",
+        "zh-HK": "馬歇爾援助支持西歐復甦和圍堵。",
+        "zh-CN": "马歇尔援助支持西欧复苏和围堵。"
+      }
+    },
+    {
+      "id": "t10-03",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-developments",
+      "stem": {
+        "en": "Which pair of alliances organised the two Cold War blocs?",
+        "zh-HK": "哪一對同盟組織冷戰兩大陣營？",
+        "zh-CN": "哪一对同盟组织冷战两大阵营？"
+      },
+      "options": [
+        {
+          "en": "NATO and the Warsaw Treaty Organisation",
+          "zh-HK": "北約與華沙條約組織",
+          "zh-CN": "北约与华沙条约组织"
+        },
+        {
+          "en": "The Triple Alliance and the Triple Entente",
+          "zh-HK": "三國同盟與三個協約",
+          "zh-CN": "三国同盟与三个协约"
+        },
+        {
+          "en": "ASEAN and the Heung Yee Kuk",
+          "zh-HK": "東盟與鄉議局",
+          "zh-CN": "东盟与乡议局"
+        },
+        {
+          "en": "The League of Nations and the ICAC",
+          "zh-HK": "國際聯盟與廉政公署",
+          "zh-CN": "国际联盟与廉政公署"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "NATO was formed in 1949 and the Warsaw Treaty Organisation in 1955.",
+        "zh-HK": "北約在 1949 年成立，華沙條約組織在 1955 年成立。",
+        "zh-CN": "北约在 1949 年成立，华沙条约组织在 1955 年成立。"
+      }
+    },
+    {
+      "id": "t10-04",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-developments",
+      "stem": {
+        "en": "How did the Korean War end?",
+        "zh-HK": "韓戰如何結束？",
+        "zh-CN": "韩战如何结束？"
+      },
+      "options": [
+        {
+          "en": "With an armistice in 1953, not a peace treaty",
+          "zh-HK": "1953 年停戰，而不是和平條約",
+          "zh-CN": "1953 年停战，而不是和平条约"
+        },
+        {
+          "en": "With German reunification in 1990",
+          "zh-HK": "1990 年德國統一",
+          "zh-CN": "1990 年德国统一"
+        },
+        {
+          "en": "With the Treaty of Versailles",
+          "zh-HK": "以《凡爾賽條約》結束",
+          "zh-CN": "以《凡尔赛条约》结束"
+        },
+        {
+          "en": "With the handover of Hong Kong",
+          "zh-HK": "以香港政權交接結束",
+          "zh-CN": "以香港政权交接结束"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Korean peninsula remained divided after the armistice.",
+        "zh-HK": "停戰後朝鮮半島仍然分裂。",
+        "zh-CN": "停战后朝鲜半岛仍然分裂。"
+      }
+    },
+    {
+      "id": "t10-05",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-developments",
+      "stem": {
+        "en": "Why is the Cuban Missile Crisis remembered?",
+        "zh-HK": "古巴導彈危機為甚麼被記住？",
+        "zh-CN": "古巴导弹危机为什么被记住？"
+      },
+      "options": [
+        {
+          "en": "The superpowers came close to nuclear war in 1962",
+          "zh-HK": "1962 年超級大國瀕臨核戰",
+          "zh-CN": "1962 年超级大国濒临核战"
+        },
+        {
+          "en": "It founded the League of Nations",
+          "zh-HK": "它成立國際聯盟",
+          "zh-CN": "它成立国际联盟"
+        },
+        {
+          "en": "It ended the Japanese occupation of Hong Kong",
+          "zh-HK": "它結束香港日佔時期",
+          "zh-CN": "它结束香港日占时期"
+        },
+        {
+          "en": "It created the European Union",
+          "zh-HK": "它成立歐洲聯盟",
+          "zh-CN": "它成立欧洲联盟"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Soviet missiles in Cuba brought a thirteen-day nuclear crisis.",
+        "zh-HK": "蘇聯在古巴的導彈造成十三天核危機。",
+        "zh-CN": "苏联在古巴的导弹造成十三天核危机。"
+      }
+    },
+    {
+      "id": "t10-06",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "end-and-post",
+      "stem": {
+        "en": "Which sequence is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Berlin Wall opened, Germany reunified, Soviet Union collapsed",
+          "zh-HK": "柏林圍牆開放、德國統一、蘇聯解體",
+          "zh-CN": "柏林墙开放、德国统一、苏联解体"
+        },
+        {
+          "en": "Soviet Union collapsed, Berlin Wall built, NATO founded",
+          "zh-HK": "蘇聯解體、柏林圍牆築起、北約成立",
+          "zh-CN": "苏联解体、柏林墙筑起、北约成立"
+        },
+        {
+          "en": "NATO founded, Soviet Union collapsed, Berlin Wall built",
+          "zh-HK": "北約成立、蘇聯解體、柏林圍牆築起",
+          "zh-CN": "北约成立、苏联解体、柏林墙筑起"
+        },
+        {
+          "en": "Germany reunified, Korean War began, Berlin Wall built",
+          "zh-HK": "德國統一、韓戰開始、柏林圍牆築起",
+          "zh-CN": "德国统一、韩战开始、柏林墙筑起"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1989, 1990 and 1991 give that order.",
+        "zh-HK": "1989、1990 和 1991 年構成這個次序。",
+        "zh-CN": "1989、1990 和 1991 年构成这个次序。"
+      }
+    },
+    {
+      "id": "t10-07",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "end-and-post",
+      "stem": {
+        "en": "What changed after the Cold War ended?",
+        "zh-HK": "冷戰結束後有何轉變？",
+        "zh-CN": "冷战结束后有何转变？"
+      },
+      "options": [
+        {
+          "en": "The world became more multi-polar, but regional wars and terrorism continued",
+          "zh-HK": "世界更趨多極，但區域戰爭和恐怖主義仍然存在",
+          "zh-CN": "世界更趋多极，但区域战争和恐怖主义仍然存在"
+        },
+        {
+          "en": "All conflict disappeared",
+          "zh-HK": "所有衝突消失",
+          "zh-CN": "所有冲突消失"
+        },
+        {
+          "en": "The League of Nations was restored",
+          "zh-HK": "國際聯盟恢復",
+          "zh-CN": "国际联盟恢复"
+        },
+        {
+          "en": "Hong Kong became a British colony for the first time",
+          "zh-HK": "香港首次成為英國殖民地",
+          "zh-CN": "香港首次成为英国殖民地"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Yugoslav wars and 11 September 2001 showed new dangers.",
+        "zh-HK": "南斯拉夫內戰和 2001 年 911 事件顯示新的危險。",
+        "zh-CN": "南斯拉夫内战和 2001 年 911 事件显示新的危险。"
+      }
+    },
+    {
+      "id": "t10-08",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-leaders",
+      "stem": {
+        "en": "Which leader is linked with reforms that helped end the Cold War?",
+        "zh-HK": "哪一位領袖與有助結束冷戰的改革有關？",
+        "zh-CN": "哪一位领袖与有助结束冷战的改革有关？"
+      },
+      "options": [
+        {
+          "en": "Mikhail Gorbachev",
+          "zh-HK": "戈巴卓夫",
+          "zh-CN": "戈尔巴乔夫"
+        },
+        {
+          "en": "Archduke Franz Ferdinand",
+          "zh-HK": "弗朗茨．斐迪南大公",
+          "zh-CN": "弗朗茨·斐迪南大公"
+        },
+        {
+          "en": "Ho Kai",
+          "zh-HK": "何啟",
+          "zh-CN": "何启"
+        },
+        {
+          "en": "Woodrow Wilson",
+          "zh-HK": "伍德羅．威爾遜",
+          "zh-CN": "伍德罗·威尔逊"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Gorbachev’s reforms weakened Soviet control.",
+        "zh-HK": "戈巴卓夫的改革削弱蘇聯控制。",
+        "zh-CN": "戈尔巴乔夫的改革削弱苏联控制。"
+      }
+    },
+    {
+      "id": "t11-01",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "cooperation-background",
+      "stem": {
+        "en": "Why did international cooperation grow in the 20th century?",
+        "zh-HK": "20 世紀國際合作為甚麼發展？",
+        "zh-CN": "20 世纪国际合作为什么发展？"
+      },
+      "options": [
+        {
+          "en": "Some problems such as war, poverty, environment and disease cross borders",
+          "zh-HK": "戰爭、貧窮、環境和疾病等問題跨越邊界",
+          "zh-CN": "战争、贫穷、环境和疾病等问题跨越边界"
+        },
+        {
+          "en": "Every country could solve all problems alone",
+          "zh-HK": "每個國家都可以獨自解決所有問題",
+          "zh-CN": "每个国家都可以独自解决所有问题"
+        },
+        {
+          "en": "The League of Nations had already ended all wars",
+          "zh-HK": "國際聯盟已結束所有戰爭",
+          "zh-CN": "国际联盟已结束所有战争"
+        },
+        {
+          "en": "Hong Kong refused all foreign trade",
+          "zh-HK": "香港拒絕所有對外貿易",
+          "zh-CN": "香港拒绝所有对外贸易"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Shared challenges made cooperation a practical need.",
+        "zh-HK": "共同挑戰使合作成為實際需要。",
+        "zh-CN": "共同挑战使合作成为实际需要。"
+      }
+    },
+    {
+      "id": "t11-02",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "Where was the United Nations Charter signed in 1945?",
+        "zh-HK": "《聯合國憲章》在 1945 年於何處簽署？",
+        "zh-CN": "《联合国宪章》在 1945 年于何处签署？"
+      },
+      "options": [
+        {
+          "en": "San Francisco",
+          "zh-HK": "三藩市",
+          "zh-CN": "旧金山"
+        },
+        {
+          "en": "Sarajevo",
+          "zh-HK": "薩拉熱窩",
+          "zh-CN": "萨拉热窝"
+        },
+        {
+          "en": "Munich",
+          "zh-HK": "慕尼黑",
+          "zh-CN": "慕尼黑"
+        },
+        {
+          "en": "Bandung",
+          "zh-HK": "萬隆",
+          "zh-CN": "万隆"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Charter was signed at San Francisco in 1945.",
+        "zh-HK": "憲章在 1945 年於三藩市簽署。",
+        "zh-CN": "宪章在 1945 年于旧金山签署。"
+      }
+    },
+    {
+      "id": "t11-03",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "Which UN organ has primary responsibility for peace and security?",
+        "zh-HK": "哪一個聯合國機關主要負責和平與安全？",
+        "zh-CN": "哪一个联合国机关主要负责和平与安全？"
+      },
+      "options": [
+        {
+          "en": "The Security Council",
+          "zh-HK": "安全理事會",
+          "zh-CN": "安全理事会"
+        },
+        {
+          "en": "The Heung Yee Kuk",
+          "zh-HK": "鄉議局",
+          "zh-CN": "乡议局"
+        },
+        {
+          "en": "The Triple Alliance",
+          "zh-HK": "三國同盟",
+          "zh-CN": "三国同盟"
+        },
+        {
+          "en": "The ICAC",
+          "zh-HK": "廉政公署",
+          "zh-CN": "廉政公署"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Security Council can be limited by the veto of permanent members.",
+        "zh-HK": "安全理事會可受常任理事國否決權限制。",
+        "zh-CN": "安全理事会可受常任理事国否决权限制。"
+      }
+    },
+    {
+      "id": "t11-04",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "How did the UN differ from the League of Nations?",
+        "zh-HK": "聯合國與國際聯盟有何不同？",
+        "zh-CN": "联合国与国际联盟有何不同？"
+      },
+      "options": [
+        {
+          "en": "It had wider membership and stronger organs, but still depended on states",
+          "zh-HK": "成員更廣、機關更強，但仍依靠各國",
+          "zh-CN": "成员更广、机关更强，但仍依靠各国"
+        },
+        {
+          "en": "It was only a Hong Kong charity",
+          "zh-HK": "它只是香港慈善團體",
+          "zh-CN": "它只是香港慈善团体"
+        },
+        {
+          "en": "It was founded in 1919",
+          "zh-HK": "它在 1919 年成立",
+          "zh-CN": "它在 1919 年成立"
+        },
+        {
+          "en": "It replaced all national governments",
+          "zh-HK": "它取代所有國家政府",
+          "zh-CN": "它取代所有国家政府"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The UN was stronger than the League, but not a world government.",
+        "zh-HK": "聯合國比國際聯盟更強，但不是世界政府。",
+        "zh-CN": "联合国比国际联盟更强，但不是世界政府。"
+      }
+    },
+    {
+      "id": "t11-05",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "regional-ngos",
+      "stem": {
+        "en": "What is ASEAN?",
+        "zh-HK": "東盟是甚麼？",
+        "zh-CN": "东盟是什么？"
+      },
+      "options": [
+        {
+          "en": "A regional organisation of Southeast Asian governments founded in 1967",
+          "zh-HK": "1967 年成立的東南亞各國政府區域性組織",
+          "zh-CN": "1967 年成立的东南亚各国政府区域性组织"
+        },
+        {
+          "en": "A Hong Kong public housing estate",
+          "zh-HK": "香港公營房屋屋邨",
+          "zh-CN": "香港公营房屋屋邨"
+        },
+        {
+          "en": "A First World War alliance",
+          "zh-HK": "第一次世界大戰同盟",
+          "zh-CN": "第一次世界大战同盟"
+        },
+        {
+          "en": "A Nazi law of 1935",
+          "zh-HK": "1935 年的納粹法律",
+          "zh-CN": "1935 年的纳粹法律"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "ASEAN promotes cooperation among Southeast Asian states.",
+        "zh-HK": "東盟推動東南亞國家合作。",
+        "zh-CN": "东盟推动东南亚国家合作。"
+      }
+    },
+    {
+      "id": "t11-06",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "regional-ngos",
+      "stem": {
+        "en": "Which of these is an international NGO?",
+        "zh-HK": "下列哪一個是國際非政府組織？",
+        "zh-CN": "下列哪一个是国际非政府组织？"
+      },
+      "options": [
+        {
+          "en": "The International Committee of the Red Cross",
+          "zh-HK": "紅十字國際委員會",
+          "zh-CN": "红十字国际委员会"
+        },
+        {
+          "en": "NATO",
+          "zh-HK": "北約",
+          "zh-CN": "北约"
+        },
+        {
+          "en": "The Security Council",
+          "zh-HK": "安全理事會",
+          "zh-CN": "安全理事会"
+        },
+        {
+          "en": "The European Union",
+          "zh-HK": "歐洲聯盟",
+          "zh-CN": "欧洲联盟"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The ICRC is a non-governmental relief organisation.",
+        "zh-HK": "紅十字國際委員會是非政府救援組織。",
+        "zh-CN": "红十字国际委员会是非政府救援组织。"
+      }
+    },
+    {
+      "id": "t11-07",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "When did the United Nations begin work?",
+        "zh-HK": "聯合國何時開始工作？",
+        "zh-CN": "联合国何时开始工作？"
+      },
+      "options": [
+        {
+          "en": "October 1945",
+          "zh-HK": "1945 年 10 月",
+          "zh-CN": "1945 年 10 月"
+        },
+        {
+          "en": "June 1914",
+          "zh-HK": "1914 年 6 月",
+          "zh-CN": "1914 年 6 月"
+        },
+        {
+          "en": "July 1997",
+          "zh-HK": "1997 年 7 月",
+          "zh-CN": "1997 年 7 月"
+        },
+        {
+          "en": "August 1961",
+          "zh-HK": "1961 年 8 月",
+          "zh-CN": "1961 年 8 月"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The UN began work in October 1945 after the Charter was signed.",
+        "zh-HK": "憲章簽署後，聯合國在 1945 年 10 月開始工作。",
+        "zh-CN": "宪章签署后，联合国在 1945 年 10 月开始工作。"
+      }
+    },
+    {
+      "id": "t11-08",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "regional-ngos",
+      "stem": {
+        "en": "How do regional organisations differ from NGOs?",
+        "zh-HK": "區域性組織與非政府組織有何不同？",
+        "zh-CN": "区域性组织与非政府组织有何不同？"
+      },
+      "options": [
+        {
+          "en": "Regional organisations are official bodies of governments; NGOs are non-profit groups",
+          "zh-HK": "區域性組織是政府官方機構；非政府組織是非牟利團體",
+          "zh-CN": "区域性组织是政府官方机构；非政府组织是非牟利团体"
+        },
+        {
+          "en": "They are exactly the same kind of body",
+          "zh-HK": "它們是完全相同的機構",
+          "zh-CN": "它们是完全相同的机构"
+        },
+        {
+          "en": "NGOs always command national armies",
+          "zh-HK": "非政府組織總是指揮國家軍隊",
+          "zh-CN": "非政府组织总是指挥国家军队"
+        },
+        {
+          "en": "Regional organisations cannot discuss trade",
+          "zh-HK": "區域性組織不能討論貿易",
+          "zh-CN": "区域性组织不能讨论贸易"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The EU and ASEAN are governmental; the ICRC is an NGO.",
+        "zh-HK": "歐盟和東盟屬政府組織；紅十字國際委員會是非政府組織。",
+        "zh-CN": "欧盟和东盟属政府组织；红十字国际委员会是非政府组织。"
+      }
+    },
+    {
+      "id": "t12-01",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "interwar-hk",
+      "stem": {
+        "en": "What was Hong Kong’s main economic role between the wars?",
+        "zh-HK": "兩次大戰之間香港的主要經濟角色是甚麼？",
+        "zh-CN": "两次大战之间香港的主要经济角色是什么？"
+      },
+      "options": [
+        {
+          "en": "It remained an entrepôt, while local industry also grew",
+          "zh-HK": "它仍是轉口港，但本地工業也有發展",
+          "zh-CN": "它仍是转口港，但本地工业也有发展"
+        },
+        {
+          "en": "It was already a fully industrial welfare state",
+          "zh-HK": "它已是完全工業化的福利國家",
+          "zh-CN": "它已是完全工业化的福利国家"
+        },
+        {
+          "en": "It had no harbour trade",
+          "zh-HK": "它沒有港口貿易",
+          "zh-CN": "它没有港口贸易"
+        },
+        {
+          "en": "It was the headquarters of NATO",
+          "zh-HK": "它是北約總部",
+          "zh-CN": "它是北约总部"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Inter-war Hong Kong combined entrepôt trade with growing local industry.",
+        "zh-HK": "兩次大戰之間的香港結合轉口貿易和本地工業發展。",
+        "zh-CN": "两次大战之间的香港结合转口贸易和本地工业发展。"
+      }
+    },
+    {
+      "id": "t12-02",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "japanese-occupation",
+      "stem": {
+        "en": "When did Hong Kong surrender to Japanese forces?",
+        "zh-HK": "香港何時向日軍投降？",
+        "zh-CN": "香港何时向日军投降？"
+      },
+      "options": [
+        {
+          "en": "25 December 1941",
+          "zh-HK": "1941 年 12 月 25 日",
+          "zh-CN": "1941 年 12 月 25 日"
+        },
+        {
+          "en": "1 July 1997",
+          "zh-HK": "1997 年 7 月 1 日",
+          "zh-CN": "1997 年 7 月 1 日"
+        },
+        {
+          "en": "28 June 1914",
+          "zh-HK": "1914 年 6 月 28 日",
+          "zh-CN": "1914 年 6 月 28 日"
+        },
+        {
+          "en": "9 November 1989",
+          "zh-HK": "1989 年 11 月 9 日",
+          "zh-CN": "1989 年 11 月 9 日"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Japanese forces attacked on 8 December 1941; the colony surrendered on 25 December.",
+        "zh-HK": "日軍在 1941 年 12 月 8 日進攻；殖民地在 12 月 25 日投降。",
+        "zh-CN": "日军在 1941 年 12 月 8 日进攻；殖民地在 12 月 25 日投降。"
+      }
+    },
+    {
+      "id": "t12-03",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "japanese-occupation",
+      "stem": {
+        "en": "What was military yen?",
+        "zh-HK": "軍票是甚麼？",
+        "zh-CN": "军票是什么？"
+      },
+      "options": [
+        {
+          "en": "Japanese military currency imposed in occupied Hong Kong",
+          "zh-HK": "日佔香港強制使用的日本軍用貨幣",
+          "zh-CN": "日占香港强制使用的日本军用货币"
+        },
+        {
+          "en": "A United Nations peacekeeping force",
+          "zh-HK": "聯合國維和部隊",
+          "zh-CN": "联合国维和部队"
+        },
+        {
+          "en": "A Hong Kong new town",
+          "zh-HK": "香港新市鎮",
+          "zh-CN": "香港新市镇"
+        },
+        {
+          "en": "A Cold War alliance",
+          "zh-HK": "冷戰同盟",
+          "zh-CN": "冷战同盟"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Military yen disrupted money and became worthless after the war.",
+        "zh-HK": "軍票擾亂貨幣，戰後變成廢紙。",
+        "zh-CN": "军票扰乱货币，战后变成废纸。"
+      }
+    },
+    {
+      "id": "t12-04",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "What event led to the start of Hong Kong’s public housing programme?",
+        "zh-HK": "哪一事件促成香港公營房屋計劃開始？",
+        "zh-CN": "哪一事件促成香港公营房屋计划开始？"
+      },
+      "options": [
+        {
+          "en": "The Shek Kip Mei fire of 1953",
+          "zh-HK": "1953 年石硤尾大火",
+          "zh-CN": "1953 年石硖尾大火"
+        },
+        {
+          "en": "The Cuban Missile Crisis",
+          "zh-HK": "古巴導彈危機",
+          "zh-CN": "古巴导弹危机"
+        },
+        {
+          "en": "The Munich Agreement",
+          "zh-HK": "《慕尼黑協定》",
+          "zh-CN": "《慕尼黑协定》"
+        },
+        {
+          "en": "The Bandung Conference",
+          "zh-HK": "萬隆會議",
+          "zh-CN": "万隆会议"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The 1953 fire led the government to build resettlement housing.",
+        "zh-HK": "1953 年大火促使政府興建徙置房屋。",
+        "zh-CN": "1953 年大火促使政府兴建徙置房屋。"
+      }
+    },
+    {
+      "id": "t12-05",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "Which set of places are Hong Kong new towns?",
+        "zh-HK": "哪一組地方是香港新市鎮？",
+        "zh-CN": "哪一组地方是香港新市镇？"
+      },
+      "options": [
+        {
+          "en": "Tsuen Wan, Sha Tin and Tuen Mun",
+          "zh-HK": "荃灣、沙田和屯門",
+          "zh-CN": "荃湾、沙田和屯门"
+        },
+        {
+          "en": "Sarajevo, Munich and Bandung",
+          "zh-HK": "薩拉熱窩、慕尼黑和萬隆",
+          "zh-CN": "萨拉热窝、慕尼黑和万隆"
+        },
+        {
+          "en": "Hiroshima, Nagasaki and Pearl Harbor",
+          "zh-HK": "廣島、長崎和珍珠港",
+          "zh-CN": "广岛、长崎和珍珠港"
+        },
+        {
+          "en": "San Francisco, Geneva and Strasbourg",
+          "zh-HK": "三藩市、日內瓦和斯特拉斯堡",
+          "zh-CN": "旧金山、日内瓦和斯特拉斯堡"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "These new towns housed a growing post-war population.",
+        "zh-HK": "這些新市鎮安置戰後增長的人口。",
+        "zh-CN": "这些新市镇安置战后增长的人口。"
+      }
+    },
+    {
+      "id": "t12-06",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "When was the ICAC set up?",
+        "zh-HK": "廉政公署何時成立？",
+        "zh-CN": "廉政公署何时成立？"
+      },
+      "options": [
+        {
+          "en": "1974",
+          "zh-HK": "1974 年",
+          "zh-CN": "1974 年"
+        },
+        {
+          "en": "1914",
+          "zh-HK": "1914 年",
+          "zh-CN": "1914 年"
+        },
+        {
+          "en": "1941",
+          "zh-HK": "1941 年",
+          "zh-CN": "1941 年"
+        },
+        {
+          "en": "1997",
+          "zh-HK": "1997 年",
+          "zh-CN": "1997 年"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The ICAC was established in 1974.",
+        "zh-HK": "廉政公署在 1974 年成立。",
+        "zh-CN": "廉政公署在 1974 年成立。"
+      }
+    },
+    {
+      "id": "t12-07",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "What did the Sino-British Joint Declaration of 1984 decide?",
+        "zh-HK": "1984 年《中英聯合聲明》決定了甚麼？",
+        "zh-CN": "1984 年《中英联合声明》决定了什么？"
+      },
+      "options": [
+        {
+          "en": "Hong Kong would return to China on 1 July 1997",
+          "zh-HK": "香港將在 1997 年 7 月 1 日回歸中國",
+          "zh-CN": "香港将在 1997 年 7 月 1 日回归中国"
+        },
+        {
+          "en": "Hong Kong would join NATO",
+          "zh-HK": "香港將加入北約",
+          "zh-CN": "香港将加入北约"
+        },
+        {
+          "en": "The Berlin Wall would be built",
+          "zh-HK": "柏林圍牆將會築起",
+          "zh-CN": "柏林墙将会筑起"
+        },
+        {
+          "en": "The League of Nations would be restored",
+          "zh-HK": "國際聯盟將會恢復",
+          "zh-CN": "国际联盟将会恢复"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Joint Declaration set the handover date and framework.",
+        "zh-HK": "《聯合聲明》訂下交接日期和框架。",
+        "zh-CN": "《联合声明》订下交接日期和框架。"
+      }
+    },
+    {
+      "id": "t12-08",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "popular-culture",
+      "stem": {
+        "en": "What can post-war Hong Kong films and songs show historians?",
+        "zh-HK": "戰後香港電影和歌曲能向史家顯示甚麼？",
+        "zh-CN": "战后香港电影和歌曲能向史家显示什么？"
+      },
+      "options": [
+        {
+          "en": "Taste, leisure and identity, though not a complete record of wages or housing",
+          "zh-HK": "品味、消閒和身份，但不是工資或房屋的完整紀錄",
+          "zh-CN": "品味、消闲和身份，但不是工资或房屋的完整纪录"
+        },
+        {
+          "en": "The exact text of the Treaty of Versailles",
+          "zh-HK": "《凡爾賽條約》的準確文本",
+          "zh-CN": "《凡尔赛条约》的准确文本"
+        },
+        {
+          "en": "The membership list of NATO",
+          "zh-HK": "北約成員名單",
+          "zh-CN": "北约成员名单"
+        },
+        {
+          "en": "The minutes of the Security Council",
+          "zh-HK": "安全理事會會議紀錄",
+          "zh-CN": "安全理事会会议纪录"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Popular culture is useful evidence, but it must be read with other sources.",
+        "zh-HK": "普及文化是有用史料，但須與其他史料一起閱讀。",
+        "zh-CN": "普及文化是有用史料，但须与其他史料一起阅读。"
+      }
+    },
+    {
+      "id": "s3tl-01",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "wwi-outbreak",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Sarajevo assassination, Treaty of Versailles, Hitler becomes chancellor",
+          "zh-HK": "薩拉熱窩遇刺、《凡爾賽條約》、希特拉出任總理",
+          "zh-CN": "萨拉热窝遇刺、《凡尔赛条约》、希特勒出任总理"
+        },
+        {
+          "en": "Hitler becomes chancellor, Sarajevo assassination, Treaty of Versailles",
+          "zh-HK": "希特拉出任總理、薩拉熱窩遇刺、《凡爾賽條約》",
+          "zh-CN": "希特勒出任总理、萨拉热窝遇刺、《凡尔赛条约》"
+        },
+        {
+          "en": "Treaty of Versailles, Hitler becomes chancellor, Sarajevo assassination",
+          "zh-HK": "《凡爾賽條約》、希特拉出任總理、薩拉熱窩遇刺",
+          "zh-CN": "《凡尔赛条约》、希特勒出任总理、萨拉热窝遇刺"
+        },
+        {
+          "en": "Hitler becomes chancellor, Treaty of Versailles, Sarajevo assassination",
+          "zh-HK": "希特拉出任總理、《凡爾賽條約》、薩拉熱窩遇刺",
+          "zh-CN": "希特勒出任总理、《凡尔赛条约》、萨拉热窝遇刺"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1914, 1919 and 1933 give that order.",
+        "zh-HK": "1914、1919 和 1933 年構成這個次序。",
+        "zh-CN": "1914、1919 和 1933 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "sarajevo-1914",
+          "versailles-1919",
+          "hitler-1933"
+        ]
+      }
+    },
+    {
+      "id": "s3tl-02",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "totalitarianism-wwii",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Munich Agreement, invasion of Poland, Pearl Harbor",
+          "zh-HK": "《慕尼黑協定》、入侵波蘭、珍珠港",
+          "zh-CN": "《慕尼黑协定》、入侵波兰、珍珠港"
+        },
+        {
+          "en": "Pearl Harbor, Munich Agreement, invasion of Poland",
+          "zh-HK": "珍珠港、《慕尼黑協定》、入侵波蘭",
+          "zh-CN": "珍珠港、《慕尼黑协定》、入侵波兰"
+        },
+        {
+          "en": "Invasion of Poland, Pearl Harbor, Munich Agreement",
+          "zh-HK": "入侵波蘭、珍珠港、《慕尼黑協定》",
+          "zh-CN": "入侵波兰、珍珠港、《慕尼黑协定》"
+        },
+        {
+          "en": "Pearl Harbor, invasion of Poland, Munich Agreement",
+          "zh-HK": "珍珠港、入侵波蘭、《慕尼黑協定》",
+          "zh-CN": "珍珠港、入侵波兰、《慕尼黑协定》"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1938, 1939 and 1941 give that order.",
+        "zh-HK": "1938、1939 和 1941 年構成這個次序。",
+        "zh-CN": "1938、1939 和 1941 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "munich-1938",
+          "wwii-1939",
+          "pearl-harbor-1941"
+        ]
+      }
+    },
+    {
+      "id": "s3tl-03",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-causes",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Iron Curtain speech, Marshall Plan, NATO",
+          "zh-HK": "鐵幕演說、馬歇爾計劃、北約",
+          "zh-CN": "铁幕演说、马歇尔计划、北约"
+        },
+        {
+          "en": "NATO, Iron Curtain speech, Marshall Plan",
+          "zh-HK": "北約、鐵幕演說、馬歇爾計劃",
+          "zh-CN": "北约、铁幕演说、马歇尔计划"
+        },
+        {
+          "en": "Marshall Plan, NATO, Iron Curtain speech",
+          "zh-HK": "馬歇爾計劃、北約、鐵幕演說",
+          "zh-CN": "马歇尔计划、北约、铁幕演说"
+        },
+        {
+          "en": "NATO, Marshall Plan, Iron Curtain speech",
+          "zh-HK": "北約、馬歇爾計劃、鐵幕演說",
+          "zh-CN": "北约、马歇尔计划、铁幕演说"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1946, 1947 and 1949 give that order.",
+        "zh-HK": "1946、1947 和 1949 年構成這個次序。",
+        "zh-CN": "1946、1947 和 1949 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "iron-curtain-1946",
+          "marshall-1947",
+          "nato-1949"
+        ]
+      }
+    },
+    {
+      "id": "s3tl-04",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-developments",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Berlin Wall built, Cuban Missile Crisis, Berlin Wall opened",
+          "zh-HK": "柏林圍牆築起、古巴導彈危機、柏林圍牆開放",
+          "zh-CN": "柏林墙筑起、古巴导弹危机、柏林墙开放"
+        },
+        {
+          "en": "Berlin Wall opened, Cuban Missile Crisis, Berlin Wall built",
+          "zh-HK": "柏林圍牆開放、古巴導彈危機、柏林圍牆築起",
+          "zh-CN": "柏林墙开放、古巴导弹危机、柏林墙筑起"
+        },
+        {
+          "en": "Cuban Missile Crisis, Berlin Wall opened, Berlin Wall built",
+          "zh-HK": "古巴導彈危機、柏林圍牆開放、柏林圍牆築起",
+          "zh-CN": "古巴导弹危机、柏林墙开放、柏林墙筑起"
+        },
+        {
+          "en": "Berlin Wall opened, Berlin Wall built, Cuban Missile Crisis",
+          "zh-HK": "柏林圍牆開放、柏林圍牆築起、古巴導彈危機",
+          "zh-CN": "柏林墙开放、柏林墙筑起、古巴导弹危机"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1961, 1962 and 1989 give that order.",
+        "zh-HK": "1961、1962 和 1989 年構成這個次序。",
+        "zh-CN": "1961、1962 和 1989 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "berlin-wall-1961",
+          "cuban-1962",
+          "wall-open-1989"
+        ]
+      }
+    },
+    {
+      "id": "s3tl-05",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Shek Kip Mei fire, ICAC, Joint Declaration, HKSAR",
+          "zh-HK": "石硤尾大火、廉政公署、《聯合聲明》、香港特區",
+          "zh-CN": "石硖尾大火、廉政公署、《联合声明》、香港特区"
+        },
+        {
+          "en": "HKSAR, ICAC, Shek Kip Mei fire, Joint Declaration",
+          "zh-HK": "香港特區、廉政公署、石硤尾大火、《聯合聲明》",
+          "zh-CN": "香港特区、廉政公署、石硖尾大火、《联合声明》"
+        },
+        {
+          "en": "Joint Declaration, Shek Kip Mei fire, HKSAR, ICAC",
+          "zh-HK": "《聯合聲明》、石硤尾大火、香港特區、廉政公署",
+          "zh-CN": "《联合声明》、石硖尾大火、香港特区、廉政公署"
+        },
+        {
+          "en": "ICAC, HKSAR, Joint Declaration, Shek Kip Mei fire",
+          "zh-HK": "廉政公署、香港特區、《聯合聲明》、石硤尾大火",
+          "zh-CN": "廉政公署、香港特区、《联合声明》、石硖尾大火"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1953, 1974, 1984 and 1997 give that order.",
+        "zh-HK": "1953、1974、1984 和 1997 年構成這個次序。",
+        "zh-CN": "1953、1974、1984 和 1997 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "shek-kip-mei-1953",
+          "icac-1974",
+          "joint-declaration-1984",
+          "handover-1997"
+        ]
+      }
+    },
+    {
+      "id": "s3tl-06",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "Which link is strongest?",
+        "zh-HK": "哪一項聯繫最強？",
+        "zh-CN": "哪一项联系最强？"
+      },
+      "options": [
+        {
+          "en": "The failure of the League helped later plans for a stronger UN",
+          "zh-HK": "國際聯盟的失敗促成後來建立更強聯合國的計劃",
+          "zh-CN": "国际联盟的失败促成后来建立更强联合国的计划"
+        },
+        {
+          "en": "The UN was founded before the First World War",
+          "zh-HK": "聯合國在第一次世界大戰前成立",
+          "zh-CN": "联合国在第一次世界大战前成立"
+        },
+        {
+          "en": "ASEAN replaced the United Nations in 1945",
+          "zh-HK": "東盟在 1945 年取代聯合國",
+          "zh-CN": "东盟在 1945 年取代联合国"
+        },
+        {
+          "en": "The ICAC wrote the UN Charter",
+          "zh-HK": "廉政公署撰寫《聯合國憲章》",
+          "zh-CN": "廉政公署撰写《联合国宪章》"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Wartime planners wanted a stronger organisation than the League.",
+        "zh-HK": "戰時籌劃者希望有比國際聯盟更強的組織。",
+        "zh-CN": "战时筹划者希望有比国际联盟更强的组织。"
+      },
+      "timeline": {
+        "skill": "connection",
+        "eventIds": [
+          "versailles-1919",
+          "un-1945"
+        ]
+      }
+    },
+    {
+      "id": "s3tl-07",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "japanese-occupation",
+      "stem": {
+        "en": "Which link is strongest?",
+        "zh-HK": "哪一項聯繫最強？",
+        "zh-CN": "哪一项联系最强？"
+      },
+      "options": [
+        {
+          "en": "The Pacific War brought the Japanese occupation of Hong Kong",
+          "zh-HK": "太平洋戰爭帶來香港日佔時期",
+          "zh-CN": "太平洋战争带来香港日占时期"
+        },
+        {
+          "en": "The handover of 1997 caused the attack of 1941",
+          "zh-HK": "1997 年交接造成 1941 年的進攻",
+          "zh-CN": "1997 年交接造成 1941 年的进攻"
+        },
+        {
+          "en": "The ICAC began the Japanese occupation",
+          "zh-HK": "廉政公署開始日佔時期",
+          "zh-CN": "廉政公署开始日占时期"
+        },
+        {
+          "en": "NATO occupied Hong Kong in 1941",
+          "zh-HK": "北約在 1941 年佔領香港",
+          "zh-CN": "北约在 1941 年占领香港"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Japan attacked Hong Kong on 8 December 1941, after Pearl Harbor.",
+        "zh-HK": "日本在珍珠港事件後，於 1941 年 12 月 8 日進攻香港。",
+        "zh-CN": "日本在珍珠港事件后，于 1941 年 12 月 8 日进攻香港。"
+      },
+      "timeline": {
+        "skill": "connection",
+        "eventIds": [
+          "pearl-harbor-1941",
+          "hk-attack-1941"
+        ]
+      }
+    },
+    {
+      "id": "s3tl-08",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "end-and-post",
+      "stem": {
+        "en": "Which link is strongest?",
+        "zh-HK": "哪一項聯繫最強？",
+        "zh-CN": "哪一项联系最强？"
+      },
+      "options": [
+        {
+          "en": "The opening of the Berlin Wall was part of the collapse of the Soviet bloc",
+          "zh-HK": "柏林圍牆開放是蘇聯陣營瓦解的一部分",
+          "zh-CN": "柏林墙开放是苏联阵营瓦解的一部分"
+        },
+        {
+          "en": "The Wall opened because of the Treaty of Versailles",
+          "zh-HK": "圍牆因《凡爾賽條約》而開放",
+          "zh-CN": "围墙因《凡尔赛条约》而开放"
+        },
+        {
+          "en": "The Wall opened in 1914",
+          "zh-HK": "圍牆在 1914 年開放",
+          "zh-CN": "围墙在 1914 年开放"
+        },
+        {
+          "en": "The Wall opened because Hong Kong became a colony",
+          "zh-HK": "圍牆因香港成為殖民地而開放",
+          "zh-CN": "围墙因香港成为殖民地而开放"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1989 in Eastern Europe and the opening of the Wall belong to the end of the Cold War.",
+        "zh-HK": "1989 年東歐劇變和圍牆開放屬於冷戰結束。",
+        "zh-CN": "1989 年东欧剧变和围墙开放属于冷战结束。"
+      },
+      "timeline": {
+        "skill": "connection",
+        "eventIds": [
+          "wall-open-1989",
+          "ussr-1991"
+        ]
+      }
+    },
+    {
+      "id": "s3mp-01",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "wwi-outbreak",
+      "stem": {
+        "en": "On the First World War map, which city is marked as the start of the July Crisis?",
+        "zh-HK": "在第一次世界大戰地圖上，哪一個城市標示為七月危機的起點？",
+        "zh-CN": "在第一次世界大战地图上，哪一个城市标示为七月危机的起点？"
+      },
+      "options": [
+        {
+          "en": "Sarajevo",
+          "zh-HK": "薩拉熱窩",
+          "zh-CN": "萨拉热窝"
+        },
+        {
+          "en": "New York",
+          "zh-HK": "紐約",
+          "zh-CN": "纽约"
+        },
+        {
+          "en": "Sha Tin",
+          "zh-HK": "沙田",
+          "zh-CN": "沙田"
+        },
+        {
+          "en": "Jakarta",
+          "zh-HK": "雅加達",
+          "zh-CN": "雅加达"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Franz Ferdinand was assassinated in Sarajevo.",
+        "zh-HK": "弗朗茨．斐迪南在薩拉熱窩遇刺。",
+        "zh-CN": "弗朗茨·斐迪南在萨拉热窝遇刺。"
+      },
+      "map": "wwi-alliances-fronts"
+    },
+    {
+      "id": "s3mp-02",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "totalitarianism-wwii",
+      "stem": {
+        "en": "On the Second World War Europe map, which marked city is the capital of Poland, invaded by Germany in 1939?",
+        "zh-HK": "在第二次世界大戰歐洲地圖上，哪一個標示城市是 1939 年被德國入侵的波蘭首都？",
+        "zh-CN": "在第二次世界大战欧洲地图上，哪一个标示城市是 1939 年被德国入侵的波兰首都？"
+      },
+      "options": [
+        {
+          "en": "Warsaw",
+          "zh-HK": "華沙",
+          "zh-CN": "华沙"
+        },
+        {
+          "en": "Lisbon",
+          "zh-HK": "里斯本",
+          "zh-CN": "里斯本"
+        },
+        {
+          "en": "Dublin",
+          "zh-HK": "都柏林",
+          "zh-CN": "都柏林"
+        },
+        {
+          "en": "Reykjavik",
+          "zh-HK": "雷克雅未克",
+          "zh-CN": "雷克雅未克"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Warsaw is marked east of Berlin. Germany invaded Poland in 1939.",
+        "zh-HK": "華沙標示在柏林以東。德國在 1939 年入侵波蘭。",
+        "zh-CN": "华沙标示在柏林以东。德国在 1939 年入侵波兰。"
+      },
+      "map": "wwii-europe-theatre"
+    },
+    {
+      "id": "s3mp-03",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "totalitarianism-wwii",
+      "stem": {
+        "en": "On the Pacific theatre map, which marked city was attacked by Japan on 8 December 1941?",
+        "zh-HK": "在太平洋戰場地圖上，哪一個標示城市在 1941 年 12 月 8 日被日本進攻？",
+        "zh-CN": "在太平洋战场地图上，哪一个标示城市在 1941 年 12 月 8 日被日本进攻？"
+      },
+      "options": [
+        {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        {
+          "en": "Lisbon",
+          "zh-HK": "里斯本",
+          "zh-CN": "里斯本"
+        },
+        {
+          "en": "Dublin",
+          "zh-HK": "都柏林",
+          "zh-CN": "都柏林"
+        },
+        {
+          "en": "Reykjavik",
+          "zh-HK": "雷克雅未克",
+          "zh-CN": "雷克雅未克"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Hong Kong is marked on the Pacific map. Japan attacked the colony on 8 December 1941.",
+        "zh-HK": "香港標示在太平洋地圖上。日本在 1941 年 12 月 8 日進攻這殖民地。",
+        "zh-CN": "香港标示在太平洋地图上。日本在 1941 年 12 月 8 日进攻这殖民地。"
+      },
+      "map": "wwii-pacific-theatre"
+    },
+    {
+      "id": "s3mp-04",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-developments",
+      "stem": {
+        "en": "On the Cold War Europe map, which city was divided by a wall from 1961?",
+        "zh-HK": "在冷戰歐洲地圖上，哪一座城市從 1961 年起被圍牆分隔？",
+        "zh-CN": "在冷战欧洲地图上，哪一座城市从 1961 年起被围墙分隔？"
+      },
+      "options": [
+        {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        },
+        {
+          "en": "Lisbon",
+          "zh-HK": "里斯本",
+          "zh-CN": "里斯本"
+        },
+        {
+          "en": "Dublin",
+          "zh-HK": "都柏林",
+          "zh-CN": "都柏林"
+        },
+        {
+          "en": "Reykjavik",
+          "zh-HK": "雷克雅未克",
+          "zh-CN": "雷克雅未克"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Berlin Wall divided East and West Berlin.",
+        "zh-HK": "柏林圍牆分隔東柏林和西柏林。",
+        "zh-CN": "柏林墙分隔东柏林和西柏林。"
+      },
+      "map": "cold-war-divided-europe"
+    },
+    {
+      "id": "s3mp-05",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-developments",
+      "stem": {
+        "en": "On the Cold War world map, which island lies south of Florida and was the centre of the 1962 crisis?",
+        "zh-HK": "在冷戰世界地圖上，哪一個島位於佛羅里達以南，並是 1962 年危機的中心？",
+        "zh-CN": "在冷战世界地图上，哪一个岛位于佛罗里达以南，并是 1962 年危机的中心？"
+      },
+      "options": [
+        {
+          "en": "Cuba",
+          "zh-HK": "古巴",
+          "zh-CN": "古巴"
+        },
+        {
+          "en": "Iceland",
+          "zh-HK": "冰島",
+          "zh-CN": "冰岛"
+        },
+        {
+          "en": "Taiwan",
+          "zh-HK": "台灣",
+          "zh-CN": "台湾"
+        },
+        {
+          "en": "Madagascar",
+          "zh-HK": "馬達加斯加",
+          "zh-CN": "马达加斯加"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Soviet missiles in Cuba caused the 1962 crisis.",
+        "zh-HK": "蘇聯在古巴的導彈造成 1962 年危機。",
+        "zh-CN": "苏联在古巴的导弹造成 1962 年危机。"
+      },
+      "map": "cold-war-crises-world"
+    },
+    {
+      "id": "s3mp-06",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "On the international organisations map, where is the UN headquarters marked?",
+        "zh-HK": "在國際組織地圖上，聯合國總部標示在何處？",
+        "zh-CN": "在国际组织地图上，联合国总部标示在何处？"
+      },
+      "options": [
+        {
+          "en": "New York",
+          "zh-HK": "紐約",
+          "zh-CN": "纽约"
+        },
+        {
+          "en": "Sarajevo",
+          "zh-HK": "薩拉熱窩",
+          "zh-CN": "萨拉热窝"
+        },
+        {
+          "en": "Sha Tin",
+          "zh-HK": "沙田",
+          "zh-CN": "沙田"
+        },
+        {
+          "en": "Panmunjom",
+          "zh-HK": "板門店",
+          "zh-CN": "板门店"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The UN Secretariat is in New York.",
+        "zh-HK": "聯合國秘書處位於紐約。",
+        "zh-CN": "联合国秘书处位于纽约。"
+      },
+      "map": "international-orgs-map"
+    },
+    {
+      "id": "s3mp-07",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "On the Hong Kong new towns map, which new town lies in the eastern New Territories?",
+        "zh-HK": "在香港新市鎮地圖上，哪一個新市鎮位於新界東部？",
+        "zh-CN": "在香港新市镇地图上，哪一个新市镇位于新界东部？"
+      },
+      "options": [
+        {
+          "en": "Sha Tin",
+          "zh-HK": "沙田",
+          "zh-CN": "沙田"
+        },
+        {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        },
+        {
+          "en": "Munich",
+          "zh-HK": "慕尼黑",
+          "zh-CN": "慕尼黑"
+        },
+        {
+          "en": "Bandung",
+          "zh-HK": "萬隆",
+          "zh-CN": "万隆"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Sha Tin is a major post-war new town.",
+        "zh-HK": "沙田是主要的戰後新市鎮。",
+        "zh-CN": "沙田是主要的战后新市镇。"
+      },
+      "map": "hong-kong-new-towns"
+    },
+    {
+      "id": "s3mp-08",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "On the Pearl River Delta map, which city lies north-west of Hong Kong across the boundary?",
+        "zh-HK": "在珠江三角洲地圖上，哪一座城市位於香港西北、邊界另一側？",
+        "zh-CN": "在珠江三角洲地图上，哪一座城市位于香港西北、边界另一侧？"
+      },
+      "options": [
+        {
+          "en": "Shenzhen",
+          "zh-HK": "深圳",
+          "zh-CN": "深圳"
+        },
+        {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        },
+        {
+          "en": "Havana",
+          "zh-HK": "哈瓦那",
+          "zh-CN": "哈瓦那"
+        },
+        {
+          "en": "Sarajevo",
+          "zh-HK": "薩拉熱窩",
+          "zh-CN": "萨拉热窝"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Shenzhen became a key mainland neighbour after reform and opening.",
+        "zh-HK": "改革開放後，深圳成為重要的內地鄰近城市。",
+        "zh-CN": "改革开放后，深圳成为重要的内地邻近城市。"
+      },
+      "map": "pearl-river-delta-links"
+    },
+    {
+      "id": "s3sc-01",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "versailles-interwar",
+      "stem": {
+        "en": "Read the source. What does it propose?",
+        "zh-HK": "閱讀史料。它提出甚麼？",
+        "zh-CN": "阅读史料。它提出什么？"
+      },
+      "options": [
+        {
+          "en": "A general association of nations",
+          "zh-HK": "一個普遍性的國際組織",
+          "zh-CN": "一个普遍性的国际组织"
+        },
+        {
+          "en": "The abolition of all trade",
+          "zh-HK": "廢除所有貿易",
+          "zh-CN": "废除所有贸易"
+        },
+        {
+          "en": "The building of the Berlin Wall",
+          "zh-HK": "築起柏林圍牆",
+          "zh-CN": "筑起柏林墙"
+        },
+        {
+          "en": "The occupation of Hong Kong",
+          "zh-HK": "佔領香港",
+          "zh-CN": "占领香港"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Point 14 of Wilson’s Fourteen Points called for a League of Nations.",
+        "zh-HK": "威爾遜十四項建議的第 14 點呼籲成立國際聯盟。",
+        "zh-CN": "威尔逊十四项建议的第 14 点呼吁成立国际联盟。"
+      },
+      "source": {
+        "citation": {
+          "en": "Woodrow Wilson, Fourteen Points, 8 January 1918",
+          "zh-HK": "伍德羅．威爾遜，《十四項建議》，1918 年 1 月 8 日",
+          "zh-CN": "伍德罗·威尔逊，《十四项建议》，1918 年 1 月 8 日"
+        },
+        "reading": {
+          "en": "The sentence is about a new international organisation.",
+          "zh-HK": "這句話關乎一個新的國際組織。",
+          "zh-CN": "这句话关乎一个新的国际组织。"
+        },
+        "original": "A general association of nations must be formed under specific covenants for the purpose of affording mutual guarantees of political independence and territorial integrity to great and small states alike.",
+        "hint": {
+          "en": "Look for the words association of nations.",
+          "zh-HK": "找出 association of nations 等字眼。",
+          "zh-CN": "找出 association of nations 等字眼。"
+        }
+      }
+    },
+    {
+      "id": "s3sc-02",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-causes",
+      "stem": {
+        "en": "Read the source. What image does Churchill use?",
+        "zh-HK": "閱讀史料。邱吉爾使用甚麼意象？",
+        "zh-CN": "阅读史料。丘吉尔使用什么意象？"
+      },
+      "options": [
+        {
+          "en": "An iron curtain across the Continent",
+          "zh-HK": "橫跨歐洲大陸的鐵幕",
+          "zh-CN": "横跨欧洲大陆的铁幕"
+        },
+        {
+          "en": "A silk road across Asia",
+          "zh-HK": "橫跨亞洲的絲綢之路",
+          "zh-CN": "横跨亚洲的丝绸之路"
+        },
+        {
+          "en": "A free port in Hong Kong",
+          "zh-HK": "香港的自由港",
+          "zh-CN": "香港的自由港"
+        },
+        {
+          "en": "A medieval manor",
+          "zh-HK": "中古莊園",
+          "zh-CN": "中古庄园"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Churchill said an iron curtain had descended across the Continent.",
+        "zh-HK": "邱吉爾說鐵幕已降臨歐洲大陸。",
+        "zh-CN": "丘吉尔说铁幕已降临欧洲大陆。"
+      },
+      "source": {
+        "citation": {
+          "en": "Winston Churchill, Fulton, 5 March 1946",
+          "zh-HK": "溫斯頓．邱吉爾，富爾頓，1946 年 3 月 5 日",
+          "zh-CN": "温斯顿·丘吉尔，富尔顿，1946 年 3 月 5 日"
+        },
+        "reading": {
+          "en": "The speech describes a divided Europe.",
+          "zh-HK": "演說描述分裂的歐洲。",
+          "zh-CN": "演说描述分裂的欧洲。"
+        },
+        "original": "From Stettin in the Baltic to Trieste in the Adriatic, an iron curtain has descended across the Continent.",
+        "hint": {
+          "en": "Look for the words iron curtain.",
+          "zh-HK": "找出 iron curtain 等字眼。",
+          "zh-CN": "找出 iron curtain 等字眼。"
+        }
+      }
+    },
+    {
+      "id": "s3sc-03",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-causes",
+      "stem": {
+        "en": "Read the source. What policy does Truman state?",
+        "zh-HK": "閱讀史料。杜魯門提出甚麼政策？",
+        "zh-CN": "阅读史料。杜鲁门提出什么政策？"
+      },
+      "options": [
+        {
+          "en": "The United States should support free peoples resisting subjugation",
+          "zh-HK": "美國應支援抵抗征服的自由人民",
+          "zh-CN": "美国应支援抵抗征服的自由人民"
+        },
+        {
+          "en": "The United States should leave Europe at once",
+          "zh-HK": "美國應立即離開歐洲",
+          "zh-CN": "美国应立即离开欧洲"
+        },
+        {
+          "en": "Hong Kong should become a new town",
+          "zh-HK": "香港應成為新市鎮",
+          "zh-CN": "香港应成为新市镇"
+        },
+        {
+          "en": "Germany should join the Triple Entente",
+          "zh-HK": "德國應加入三個協約",
+          "zh-CN": "德国应加入三个协约"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Truman Doctrine promised support against communist pressure.",
+        "zh-HK": "杜魯門主義承諾支援抵抗共產主義壓力。",
+        "zh-CN": "杜鲁门主义承诺支援抵抗共产主义压力。"
+      },
+      "source": {
+        "citation": {
+          "en": "Harry S. Truman, address to Congress, 12 March 1947",
+          "zh-HK": "哈里．杜魯門，國會演說，1947 年 3 月 12 日",
+          "zh-CN": "哈里·杜鲁门，国会演说，1947 年 3 月 12 日"
+        },
+        "reading": {
+          "en": "The sentence states a US foreign-policy pledge.",
+          "zh-HK": "這句話提出美國外交承諾。",
+          "zh-CN": "这句话提出美国外交承诺。"
+        },
+        "original": "I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.",
+        "hint": {
+          "en": "Look for the words support free peoples.",
+          "zh-HK": "找出 support free peoples 等字眼。",
+          "zh-CN": "找出 support free peoples 等字眼。"
+        }
+      }
+    },
+    {
+      "id": "s3sc-04",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "Read the source. What purpose does it give for the United Nations?",
+        "zh-HK": "閱讀史料。它為聯合國提出甚麼目的？",
+        "zh-CN": "阅读史料。它为联合国提出什么目的？"
+      },
+      "options": [
+        {
+          "en": "To save succeeding generations from the scourge of war",
+          "zh-HK": "使後世免再遭戰禍",
+          "zh-CN": "使后世免再遭战祸"
+        },
+        {
+          "en": "To restore the Triple Alliance",
+          "zh-HK": "恢復三國同盟",
+          "zh-CN": "恢复三国同盟"
+        },
+        {
+          "en": "To build Hong Kong new towns",
+          "zh-HK": "興建香港新市鎮",
+          "zh-CN": "兴建香港新市镇"
+        },
+        {
+          "en": "To start the Korean War",
+          "zh-HK": "發動韓戰",
+          "zh-CN": "发动韩战"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Charter preamble begins with the aim of preventing another world war.",
+        "zh-HK": "憲章序言以防止再一次世界大戰為目標。",
+        "zh-CN": "宪章序言以防止再一次世界大战为目标。"
+      },
+      "source": {
+        "citation": {
+          "en": "Charter of the United Nations, Preamble, 1945",
+          "zh-HK": "《聯合國憲章》序言，1945 年",
+          "zh-CN": "《联合国宪章》序言，1945 年"
+        },
+        "reading": {
+          "en": "The opening words state the UN’s first purpose.",
+          "zh-HK": "開篇文字說明聯合國的首要宗旨。",
+          "zh-CN": "开篇文字说明联合国的首要宗旨。"
+        },
+        "original": "WE THE PEOPLES OF THE UNITED NATIONS DETERMINED to save succeeding generations from the scourge of war, which twice in our lifetime has brought untold sorrow to mankind.",
+        "hint": {
+          "en": "Look for the words scourge of war.",
+          "zh-HK": "找出 scourge of war 等字眼。",
+          "zh-CN": "找出 scourge of war 等字眼。"
+        }
+      }
+    },
+    {
+      "id": "s3sc-05",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "Read the source. What does China declare?",
+        "zh-HK": "閱讀史料。中國宣布甚麼？",
+        "zh-CN": "阅读史料。中国宣布什么？"
+      },
+      "options": [
+        {
+          "en": "It will resume sovereignty over Hong Kong on 1 July 1997",
+          "zh-HK": "將在 1997 年 7 月 1 日對香港恢復行使主權",
+          "zh-CN": "将在 1997 年 7 月 1 日对香港恢复行使主权"
+        },
+        {
+          "en": "It will join NATO",
+          "zh-HK": "將加入北約",
+          "zh-CN": "将加入北约"
+        },
+        {
+          "en": "It will rebuild the Berlin Wall",
+          "zh-HK": "將重建柏林圍牆",
+          "zh-CN": "将重建柏林墙"
+        },
+        {
+          "en": "It will restore the League of Nations",
+          "zh-HK": "將恢復國際聯盟",
+          "zh-CN": "将恢复国际联盟"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Joint Declaration set the date of the handover.",
+        "zh-HK": "《聯合聲明》訂下交接日期。",
+        "zh-CN": "《联合声明》订下交接日期。"
+      },
+      "source": {
+        "citation": {
+          "en": "Sino-British Joint Declaration, 1984, paragraph 1",
+          "zh-HK": "《中英聯合聲明》，1984 年，第一段",
+          "zh-CN": "《中英联合声明》，1984 年，第一段"
+        },
+        "reading": {
+          "en": "The paragraph states the date of the return.",
+          "zh-HK": "這一段訂明回歸日期。",
+          "zh-CN": "这一段订明回归日期。"
+        },
+        "original": "The Government of the People’s Republic of China declares that to recover the Hong Kong area is the common aspiration of the entire Chinese people, and that it has decided to resume the exercise of sovereignty over Hong Kong with effect from 1 July 1997.",
+        "hint": {
+          "en": "Look for the date 1 July 1997.",
+          "zh-HK": "找出 1 July 1997 這個日期。",
+          "zh-CN": "找出 1 July 1997 这个日期。"
+        }
+      }
+    },
+    {
+      "id": "s3sc-06",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "Read the source. What does the Basic Law say about Hong Kong?",
+        "zh-HK": "閱讀史料。《基本法》對香港說了甚麼？",
+        "zh-CN": "阅读史料。《基本法》对香港说了什么？"
+      },
+      "options": [
+        {
+          "en": "Hong Kong is an inalienable part of the People’s Republic of China",
+          "zh-HK": "香港是中華人民共和國不可分離的部分",
+          "zh-CN": "香港是中华人民共和国不可分离的部分"
+        },
+        {
+          "en": "Hong Kong is a member of NATO",
+          "zh-HK": "香港是北約成員",
+          "zh-CN": "香港是北约成员"
+        },
+        {
+          "en": "Hong Kong is an independent state outside China",
+          "zh-HK": "香港是中國以外的獨立國家",
+          "zh-CN": "香港是中国以外的独立国家"
+        },
+        {
+          "en": "Hong Kong is part of the Warsaw Treaty Organisation",
+          "zh-HK": "香港是華沙條約組織的一部分",
+          "zh-CN": "香港是华沙条约组织的一部分"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Article 1 states Hong Kong’s constitutional position.",
+        "zh-HK": "第一條訂明香港的憲制地位。",
+        "zh-CN": "第一条订明香港的宪制地位。"
+      },
+      "source": {
+        "citation": {
+          "en": "Basic Law of the HKSAR, Article 1",
+          "zh-HK": "《香港特別行政區基本法》第一條",
+          "zh-CN": "《香港特别行政区基本法》第一条"
+        },
+        "reading": {
+          "en": "The article defines Hong Kong’s place in China.",
+          "zh-HK": "這一條界定香港在中國的位置。",
+          "zh-CN": "这一条界定香港在中国的位置。"
+        },
+        "original": "The Hong Kong Special Administrative Region is an inalienable part of the People’s Republic of China.",
+        "hint": {
+          "en": "Look for the words inalienable part.",
+          "zh-HK": "找出 inalienable part 等字眼。",
+          "zh-CN": "找出 inalienable part 等字眼。"
+        }
+      }
+    },
+    {
+      "id": "s3sc-07",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "Read the source. What will remain unchanged for 50 years?",
+        "zh-HK": "閱讀史料。甚麼將保持五十年不變？",
+        "zh-CN": "阅读史料。什么将保持五十年不变？"
+      },
+      "options": [
+        {
+          "en": "The previous capitalist system and way of life",
+          "zh-HK": "原有資本主義制度和生活方式",
+          "zh-CN": "原有资本主义制度和生活方式"
+        },
+        {
+          "en": "The Japanese military government",
+          "zh-HK": "日本軍政府",
+          "zh-CN": "日本军政府"
+        },
+        {
+          "en": "The Triple Alliance",
+          "zh-HK": "三國同盟",
+          "zh-CN": "三国同盟"
+        },
+        {
+          "en": "The League of Nations",
+          "zh-HK": "國際聯盟",
+          "zh-CN": "国际联盟"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Article 5 states that the socialist system shall not be practised and the previous capitalist system shall remain unchanged for 50 years.",
+        "zh-HK": "第五條訂明不實行社會主義制度和政策，原有資本主義制度五十年不變。",
+        "zh-CN": "第五条订明不实行社会主义制度和政策，原有资本主义制度五十年不变。"
+      },
+      "source": {
+        "citation": {
+          "en": "Basic Law of the HKSAR, Article 5",
+          "zh-HK": "《香港特別行政區基本法》第五條",
+          "zh-CN": "《香港特别行政区基本法》第五条"
+        },
+        "reading": {
+          "en": "The article explains ‘one country, two systems’ in daily life.",
+          "zh-HK": "這一條說明日常生活中的「一國兩制」。",
+          "zh-CN": "这一条说明日常生活中的「一国两制」。"
+        },
+        "original": "The socialist system and policies shall not be practised in the Hong Kong Special Administrative Region, and the previous capitalist system and way of life shall remain unchanged for 50 years.",
+        "hint": {
+          "en": "Look for the words 50 years.",
+          "zh-HK": "找出 50 years 等字眼。",
+          "zh-CN": "找出 50 years 等字眼。"
+        }
+      }
+    },
+    {
+      "id": "s3sc-08",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "versailles-interwar",
+      "stem": {
+        "en": "Read the source. Whom does the treaty hold responsible?",
+        "zh-HK": "閱讀史料。條約認為誰應負責？",
+        "zh-CN": "阅读史料。条约认为谁应负责？"
+      },
+      "options": [
+        {
+          "en": "Germany and her allies",
+          "zh-HK": "德國及其盟國",
+          "zh-CN": "德国及其盟国"
+        },
+        {
+          "en": "The United Nations",
+          "zh-HK": "聯合國",
+          "zh-CN": "联合国"
+        },
+        {
+          "en": "The Heung Yee Kuk",
+          "zh-HK": "鄉議局",
+          "zh-CN": "乡议局"
+        },
+        {
+          "en": "ASEAN",
+          "zh-HK": "東盟",
+          "zh-CN": "东盟"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Article 231 is the war-guilt clause of the Treaty of Versailles.",
+        "zh-HK": "第 231 條是《凡爾賽條約》的戰爭罪責條款。",
+        "zh-CN": "第 231 条是《凡尔赛条约》的战争罪责条款。"
+      },
+      "source": {
+        "citation": {
+          "en": "Treaty of Versailles, Article 231, 1919",
+          "zh-HK": "《凡爾賽條約》第 231 條，1919 年",
+          "zh-CN": "《凡尔赛条约》第 231 条，1919 年"
+        },
+        "reading": {
+          "en": "The article assigns responsibility for wartime loss and damage.",
+          "zh-HK": "這一條判定戰爭損失和破壞的責任。",
+          "zh-CN": "这一条判定战争损失和破坏的责任。"
+        },
+        "original": "The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.",
+        "hint": {
+          "en": "Look for the words Germany accepts the responsibility.",
+          "zh-HK": "找出 Germany accepts the responsibility 等字眼。",
+          "zh-CN": "找出 Germany accepts the responsibility 等字眼。"
+        }
+      }
+    },
+    {
+      "id": "s3ca-01",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "pre-wwi-relations",
+      "stem": {
+        "en": "Why did alliances make a Balkan crisis more dangerous?",
+        "zh-HK": "同盟為甚麼使巴爾幹危機更危險？",
+        "zh-CN": "同盟为什么使巴尔干危机更危险？"
+      },
+      "options": [
+        {
+          "en": "A local quarrel could pull several great powers into war",
+          "zh-HK": "局部爭執可以把幾個列強捲入戰爭",
+          "zh-CN": "局部争执可以把几个列强卷入战争"
+        },
+        {
+          "en": "Alliances ended all nationalism",
+          "zh-HK": "同盟結束所有民族主義",
+          "zh-CN": "同盟结束所有民族主义"
+        },
+        {
+          "en": "Alliances created the United Nations",
+          "zh-HK": "同盟成立聯合國",
+          "zh-CN": "同盟成立联合国"
+        },
+        {
+          "en": "Alliances built Hong Kong new towns",
+          "zh-HK": "同盟興建香港新市鎮",
+          "zh-CN": "同盟兴建香港新市镇"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Alliance ties made it harder to contain the July Crisis.",
+        "zh-HK": "同盟關係使七月危機更難收拾。",
+        "zh-CN": "同盟关系使七月危机更难收拾。"
+      }
+    },
+    {
+      "id": "s3ca-02",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "versailles-interwar",
+      "stem": {
+        "en": "How did the Great Depression help extremist parties?",
+        "zh-HK": "經濟大衰退如何幫助極端政黨？",
+        "zh-CN": "经济大衰退如何帮助极端政党？"
+      },
+      "options": [
+        {
+          "en": "Unemployment and fear made promises of national revival more attractive",
+          "zh-HK": "失業和恐懼使民族復興的承諾更有吸引力",
+          "zh-CN": "失业和恐惧使民族复兴的承诺更有吸引力"
+        },
+        {
+          "en": "It made every democracy stronger",
+          "zh-HK": "它使每個民主政體更強",
+          "zh-CN": "它使每个民主政体更强"
+        },
+        {
+          "en": "It ended all reparations debates",
+          "zh-HK": "它結束所有賠款爭論",
+          "zh-CN": "它结束所有赔款争论"
+        },
+        {
+          "en": "It founded NATO",
+          "zh-HK": "它成立北約",
+          "zh-CN": "它成立北约"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Economic crisis did not by itself cause the next war, but it weakened democracies.",
+        "zh-HK": "經濟危機本身並沒有造成下一場戰爭，但削弱了民主政體。",
+        "zh-CN": "经济危机本身并没有造成下一场战争，但削弱了民主政体。"
+      }
+    },
+    {
+      "id": "s3ca-03",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "totalitarianism-wwii",
+      "stem": {
+        "en": "Why is appeasement criticised?",
+        "zh-HK": "綏靖政策為甚麼受到批評？",
+        "zh-CN": "绥靖政策为什么受到批评？"
+      },
+      "options": [
+        {
+          "en": "Concessions did not stop Hitler and only delayed a stronger war",
+          "zh-HK": "讓步未能阻止希特拉，只是延遲一場更強大的戰爭",
+          "zh-CN": "让步未能阻止希特勒，只是延迟一场更强大的战争"
+        },
+        {
+          "en": "It created the ICAC",
+          "zh-HK": "它成立廉政公署",
+          "zh-CN": "它成立廉政公署"
+        },
+        {
+          "en": "It ended the Cold War",
+          "zh-HK": "它結束冷戰",
+          "zh-CN": "它结束冷战"
+        },
+        {
+          "en": "It liberated Hong Kong in 1945",
+          "zh-HK": "它在 1945 年使香港重光",
+          "zh-CN": "它在 1945 年使香港重光"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Munich Agreement is the usual example of failed appeasement.",
+        "zh-HK": "《慕尼黑協定》是綏靖失敗的常見例子。",
+        "zh-CN": "《慕尼黑协定》是绥靖失败的常见例子。"
+      }
+    },
+    {
+      "id": "s3ca-04",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-causes",
+      "stem": {
+        "en": "Why did the wartime alliance break down after 1945?",
+        "zh-HK": "戰時同盟為甚麼在 1945 年後破裂？",
+        "zh-CN": "战时同盟为什么在 1945 年后破裂？"
+      },
+      "options": [
+        {
+          "en": "The US and USSR disagreed about Germany, Eastern Europe and ideology",
+          "zh-HK": "美蘇在德國、東歐和意識形態上意見分歧",
+          "zh-CN": "美苏在德国、东欧和意识形态上意见分歧"
+        },
+        {
+          "en": "They agreed on every post-war question",
+          "zh-HK": "他們在所有戰後問題上意見一致",
+          "zh-CN": "他们在所有战后问题上意见一致"
+        },
+        {
+          "en": "The League of Nations forced them apart",
+          "zh-HK": "國際聯盟迫使他們分開",
+          "zh-CN": "国际联盟迫使他们分开"
+        },
+        {
+          "en": "Hong Kong declared war on both",
+          "zh-HK": "香港向雙方宣戰",
+          "zh-CN": "香港向双方宣战"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Power, security fears and ideology all mattered.",
+        "zh-HK": "實力、安全恐懼和意識形態都重要。",
+        "zh-CN": "实力、安全恐惧和意识形态都重要。"
+      }
+    },
+    {
+      "id": "s3ca-05",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "end-and-post",
+      "stem": {
+        "en": "How did Gorbachev’s reforms help end the Cold War?",
+        "zh-HK": "戈巴卓夫的改革如何有助結束冷戰？",
+        "zh-CN": "戈尔巴乔夫的改革如何有助结束冷战？"
+      },
+      "options": [
+        {
+          "en": "They weakened Soviet control and encouraged change in Eastern Europe",
+          "zh-HK": "它們削弱蘇聯控制，並鼓勵東歐轉變",
+          "zh-CN": "它们削弱苏联控制，并鼓励东欧转变"
+        },
+        {
+          "en": "They rebuilt the Berlin Wall",
+          "zh-HK": "它們重建柏林圍牆",
+          "zh-CN": "它们重建柏林墙"
+        },
+        {
+          "en": "They founded the Triple Alliance",
+          "zh-HK": "它們成立三國同盟",
+          "zh-CN": "它们成立三国同盟"
+        },
+        {
+          "en": "They started the Japanese occupation of Hong Kong",
+          "zh-HK": "它們開始香港日佔時期",
+          "zh-CN": "它们开始香港日占时期"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The reforms loosened the Soviet system and the Eastern bloc.",
+        "zh-HK": "改革鬆動蘇聯體制和東方陣營。",
+        "zh-CN": "改革松动苏联体制和东方阵营。"
+      }
+    },
+    {
+      "id": "s3ca-06",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "Why can the Security Council fail to act?",
+        "zh-HK": "安全理事會為甚麼可能無法行動？",
+        "zh-CN": "安全理事会为什么可能无法行动？"
+      },
+      "options": [
+        {
+          "en": "A permanent member can use the veto",
+          "zh-HK": "常任理事國可以使用否決權",
+          "zh-CN": "常任理事国可以使用否决权"
+        },
+        {
+          "en": "It has no members",
+          "zh-HK": "它沒有成員",
+          "zh-CN": "它没有成员"
+        },
+        {
+          "en": "It is a Hong Kong kaifong association",
+          "zh-HK": "它是香港街坊會",
+          "zh-CN": "它是香港街坊会"
+        },
+        {
+          "en": "It meets only in Sarajevo",
+          "zh-HK": "它只在薩拉熱窩開會",
+          "zh-CN": "它只在萨拉热窝开会"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Great-power disagreement can block UN action.",
+        "zh-HK": "大國分歧可以阻止聯合國行動。",
+        "zh-CN": "大国分歧可以阻止联合国行动。"
+      }
+    },
+    {
+      "id": "s3ca-07",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "Why did Hong Kong industrialise after 1945?",
+        "zh-HK": "香港為甚麼在 1945 年後工業化？",
+        "zh-CN": "香港为什么在 1945 年后工业化？"
+      },
+      "options": [
+        {
+          "en": "World markets, mainland labour and capital, and Hong Kong’s harbour and trade networks",
+          "zh-HK": "世界市場、內地勞動力和資金，以及香港的港口和貿易網絡",
+          "zh-CN": "世界市场、内地劳动力和资金，以及香港的港口和贸易网络"
+        },
+        {
+          "en": "The Treaty of Versailles ordered factories to move to Sha Tin",
+          "zh-HK": "《凡爾賽條約》命令工廠遷往沙田",
+          "zh-CN": "《凡尔赛条约》命令工厂迁往沙田"
+        },
+        {
+          "en": "NATO banned all trade",
+          "zh-HK": "北約禁止所有貿易",
+          "zh-CN": "北约禁止所有贸易"
+        },
+        {
+          "en": "The League of Nations closed the harbour",
+          "zh-HK": "國際聯盟關閉港口",
+          "zh-CN": "国际联盟关闭港口"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The curriculum asks students to link international, mainland and local factors.",
+        "zh-HK": "課程要求學生把國際、內地和本地因素連起來。",
+        "zh-CN": "课程要求学生把国际、内地和本地因素连起来。"
+      }
+    },
+    {
+      "id": "s3ca-08",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "Why did Hong Kong later shift towards finance and services?",
+        "zh-HK": "香港後來為甚麼轉向金融和服務業？",
+        "zh-CN": "香港后来为什么转向金融和服务业？"
+      },
+      "options": [
+        {
+          "en": "Industry faced rising costs, and later mainland reform opened new links",
+          "zh-HK": "工業面對成本上升，後來內地改革開放新的聯繫",
+          "zh-CN": "工业面对成本上升，后来内地改革开放新的联系"
+        },
+        {
+          "en": "The Berlin Wall closed Victoria Harbour",
+          "zh-HK": "柏林圍牆關閉維多利亞港",
+          "zh-CN": "柏林墙关闭维多利亚港"
+        },
+        {
+          "en": "The Munich Agreement banned banks",
+          "zh-HK": "《慕尼黑協定》禁止銀行",
+          "zh-CN": "《慕尼黑协定》禁止银行"
+        },
+        {
+          "en": "The Korean War ended all shipping",
+          "zh-HK": "韓戰結束所有航運",
+          "zh-CN": "韩战结束所有航运"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "From the 1970s Hong Kong moved from factories towards finance and services.",
+        "zh-HK": "1970 年代起香港由工廠轉向金融和服務業。",
+        "zh-CN": "1970 年代起香港由工厂转向金融和服务业。"
+      }
+    },
+    {
+      "id": "s3ps-01",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "wwi-outbreak",
+      "stem": {
+        "en": "What does this photograph mainly show?",
+        "zh-HK": "這張照片主要顯示甚麼？",
+        "zh-CN": "这张照片主要显示什么？"
+      },
+      "options": [
+        {
+          "en": "Soldiers in a trench on the Western Front",
+          "zh-HK": "西線戰壕中的士兵",
+          "zh-CN": "西线战壕中的士兵"
+        },
+        {
+          "en": "The UN headquarters in New York",
+          "zh-HK": "紐約的聯合國總部",
+          "zh-CN": "纽约的联合国总部"
+        },
+        {
+          "en": "A Hong Kong new town",
+          "zh-HK": "香港新市鎮",
+          "zh-CN": "香港新市镇"
+        },
+        {
+          "en": "The Berlin Wall in 1989",
+          "zh-HK": "1989 年的柏林圍牆",
+          "zh-CN": "1989 年的柏林墙"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The 1916 Somme photograph shows trench warfare.",
+        "zh-HK": "1916 年索姆河照片顯示戰壕戰。",
+        "zh-CN": "1916 年索姆河照片显示战壕战。"
+      },
+      "pictureId": "somme-trench"
+    },
+    {
+      "id": "s3ps-02",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "versailles-interwar",
+      "stem": {
+        "en": "What does this photograph mainly show?",
+        "zh-HK": "這張照片主要顯示甚麼？",
+        "zh-CN": "这张照片主要显示什么？"
+      },
+      "options": [
+        {
+          "en": "The Hall of Mirrors where the Treaty of Versailles was signed",
+          "zh-HK": "簽署《凡爾賽條約》的鏡廳",
+          "zh-CN": "签署《凡尔赛条约》的镜厅"
+        },
+        {
+          "en": "A Cuban missile site",
+          "zh-HK": "古巴導彈基地",
+          "zh-CN": "古巴导弹基地"
+        },
+        {
+          "en": "Kai Tak Airport",
+          "zh-HK": "啟德機場",
+          "zh-CN": "启德机场"
+        },
+        {
+          "en": "The ASEAN headquarters",
+          "zh-HK": "東盟總部",
+          "zh-CN": "东盟总部"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The palace room is a surviving place of the 1919 peace.",
+        "zh-HK": "這宮殿房間是 1919 年和約的現存地點。",
+        "zh-CN": "这宫殿房间是 1919 年和约的现存地点。"
+      },
+      "pictureId": "versailles-hall-of-mirrors"
+    },
+    {
+      "id": "s3ps-03",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "totalitarianism-wwii",
+      "stem": {
+        "en": "What can this photograph support?",
+        "zh-HK": "這張照片能支持甚麼？",
+        "zh-CN": "这张照片能支持什么？"
+      },
+      "options": [
+        {
+          "en": "The United States entered a Pacific war after Pearl Harbor",
+          "zh-HK": "珍珠港事件後美國投入太平洋戰爭",
+          "zh-CN": "珍珠港事件后美国投入太平洋战争"
+        },
+        {
+          "en": "The founding of the ICAC",
+          "zh-HK": "廉政公署成立",
+          "zh-CN": "廉政公署成立"
+        },
+        {
+          "en": "The opening of the Berlin Wall",
+          "zh-HK": "柏林圍牆開放",
+          "zh-CN": "柏林墙开放"
+        },
+        {
+          "en": "The Bandung Conference",
+          "zh-HK": "萬隆會議",
+          "zh-CN": "万隆会议"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Arizona memorial recalls the 1941 attack.",
+        "zh-HK": "亞利桑那號紀念館追憶 1941 年的襲擊。",
+        "zh-CN": "亚利桑那号纪念馆追忆 1941 年的袭击。"
+      },
+      "pictureId": "pearl-harbor-arizona"
+    },
+    {
+      "id": "s3ps-04",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-developments",
+      "stem": {
+        "en": "What does this photograph mainly show?",
+        "zh-HK": "這張照片主要顯示甚麼？",
+        "zh-CN": "这张照片主要显示什么？"
+      },
+      "options": [
+        {
+          "en": "The Berlin Wall as a Cold War barrier",
+          "zh-HK": "作為冷戰屏障的柏林圍牆",
+          "zh-CN": "作为冷战屏障的柏林墙"
+        },
+        {
+          "en": "The Hall of Mirrors",
+          "zh-HK": "鏡廳",
+          "zh-CN": "镜厅"
+        },
+        {
+          "en": "Mei Ho House",
+          "zh-HK": "美荷樓",
+          "zh-CN": "美荷楼"
+        },
+        {
+          "en": "The Palace of Nations",
+          "zh-HK": "萬國宮",
+          "zh-CN": "万国宫"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Wall divided Berlin from 1961.",
+        "zh-HK": "圍牆從 1961 年起分隔柏林。",
+        "zh-CN": "围墙从 1961 年起分隔柏林。"
+      },
+      "pictureId": "berlin-wall"
+    },
+    {
+      "id": "s3ps-05",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "end-and-post",
+      "stem": {
+        "en": "What public moment does this photograph record?",
+        "zh-HK": "這張照片記錄哪一個公共時刻？",
+        "zh-CN": "这张照片记录哪一个公共时刻？"
+      },
+      "options": [
+        {
+          "en": "Crowds at the Berlin Wall in 1989",
+          "zh-HK": "1989 年柏林圍牆前的人群",
+          "zh-CN": "1989 年柏林墙前的人群"
+        },
+        {
+          "en": "The signing of the Treaty of Versailles",
+          "zh-HK": "《凡爾賽條約》簽署",
+          "zh-CN": "《凡尔赛条约》签署"
+        },
+        {
+          "en": "The Shek Kip Mei fire",
+          "zh-HK": "石硤尾大火",
+          "zh-CN": "石硖尾大火"
+        },
+        {
+          "en": "The founding of NATO",
+          "zh-HK": "北約成立",
+          "zh-CN": "北约成立"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The 1989 photograph records the opening of the Wall.",
+        "zh-HK": "1989 年照片記錄圍牆開放。",
+        "zh-CN": "1989 年照片记录围墙开放。"
+      },
+      "pictureId": "berlin-wall-1989"
+    },
+    {
+      "id": "s3ps-06",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "What does this photograph mainly show?",
+        "zh-HK": "這張照片主要顯示甚麼？",
+        "zh-CN": "这张照片主要显示什么？"
+      },
+      "options": [
+        {
+          "en": "The United Nations headquarters in New York",
+          "zh-HK": "紐約的聯合國總部",
+          "zh-CN": "纽约的联合国总部"
+        },
+        {
+          "en": "A Somme trench",
+          "zh-HK": "索姆河戰壕",
+          "zh-CN": "索姆河战壕"
+        },
+        {
+          "en": "Checkpoint Charlie",
+          "zh-HK": "查理檢查站",
+          "zh-CN": "查理检查站"
+        },
+        {
+          "en": "Kai Tak Airport",
+          "zh-HK": "啟德機場",
+          "zh-CN": "启德机场"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Secretariat tower is a public symbol of the UN.",
+        "zh-HK": "秘書處大樓是聯合國的公共象徵。",
+        "zh-CN": "秘书处大楼是联合国的公共象征。"
+      },
+      "pictureId": "un-headquarters"
+    },
+    {
+      "id": "s3ps-07",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "What does this photograph mainly show?",
+        "zh-HK": "這張照片主要顯示甚麼？",
+        "zh-CN": "这张照片主要显示什么？"
+      },
+      "options": [
+        {
+          "en": "Sha Tin as a post-war Hong Kong new town",
+          "zh-HK": "作為戰後香港新市鎮的沙田",
+          "zh-CN": "作为战后香港新市镇的沙田"
+        },
+        {
+          "en": "The Western Front in 1916",
+          "zh-HK": "1916 年的西線",
+          "zh-CN": "1916 年的西线"
+        },
+        {
+          "en": "The Cuban Missile Crisis",
+          "zh-HK": "古巴導彈危機",
+          "zh-CN": "古巴导弹危机"
+        },
+        {
+          "en": "The Munich conference hall",
+          "zh-HK": "慕尼黑會議廳",
+          "zh-CN": "慕尼黑会议厅"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Sha Tin’s towers show planned housing and a new town.",
+        "zh-HK": "沙田的高樓顯示規劃房屋和新市鎮。",
+        "zh-CN": "沙田的高楼显示规划房屋和新市镇。"
+      },
+      "pictureId": "sha-tin-new-town"
+    },
+    {
+      "id": "s3ps-08",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "What does this photograph mainly show?",
+        "zh-HK": "這張照片主要顯示甚麼？",
+        "zh-CN": "这张照片主要显示什么？"
+      },
+      "options": [
+        {
+          "en": "Victoria Harbour and Hong Kong’s later financial skyline",
+          "zh-HK": "維多利亞港和香港後來的金融天際線",
+          "zh-CN": "维多利亚港和香港后来的金融天际线"
+        },
+        {
+          "en": "The Iron Curtain in Germany",
+          "zh-HK": "德國的鐵幕",
+          "zh-CN": "德国的铁幕"
+        },
+        {
+          "en": "The League of Nations assembly",
+          "zh-HK": "國際聯盟大會",
+          "zh-CN": "国际联盟大会"
+        },
+        {
+          "en": "A First World War trench",
+          "zh-HK": "第一次世界大戰戰壕",
+          "zh-CN": "第一次世界大战战壕"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The harbour skyline shows the later financial city.",
+        "zh-HK": "維港天際線顯示後來的金融城市。",
+        "zh-CN": "维港天际线显示后来的金融城市。"
+      },
+      "pictureId": "victoria-harbour-finance"
+    }
+  ],
+  "sets": [
+    {
+      "id": "topic-two-world-wars",
+      "kind": "topic",
+      "grade": "s3",
+      "topicId": "two-world-wars",
+      "title": {
+        "en": "Topic 9 self-check",
+        "zh-HK": "課題 9 自測",
+        "zh-CN": "课题 9 自测"
+      },
+      "questionIds": [
+        "t9-01",
+        "t9-02",
+        "t9-03",
+        "t9-04",
+        "t9-05",
+        "t9-06",
+        "t9-07",
+        "t9-08"
+      ]
+    },
+    {
+      "id": "topic-cold-war",
+      "kind": "topic",
+      "grade": "s3",
+      "topicId": "cold-war",
+      "title": {
+        "en": "Topic 10 self-check",
+        "zh-HK": "課題 10 自測",
+        "zh-CN": "课题 10 自测"
+      },
+      "questionIds": [
+        "t10-01",
+        "t10-02",
+        "t10-03",
+        "t10-04",
+        "t10-05",
+        "t10-06",
+        "t10-07",
+        "t10-08"
+      ]
+    },
+    {
+      "id": "topic-international-cooperation",
+      "kind": "topic",
+      "grade": "s3",
+      "topicId": "international-cooperation",
+      "title": {
+        "en": "Topic 11 self-check",
+        "zh-HK": "課題 11 自測",
+        "zh-CN": "课题 11 自测"
+      },
+      "questionIds": [
+        "t11-01",
+        "t11-02",
+        "t11-03",
+        "t11-04",
+        "t11-05",
+        "t11-06",
+        "t11-07",
+        "t11-08"
+      ]
+    },
+    {
+      "id": "topic-hong-kong-20th-century",
+      "kind": "topic",
+      "grade": "s3",
+      "topicId": "hong-kong-20th-century",
+      "title": {
+        "en": "Topic 12 self-check",
+        "zh-HK": "課題 12 自測",
+        "zh-CN": "课题 12 自测"
+      },
+      "questionIds": [
+        "t12-01",
+        "t12-02",
+        "t12-03",
+        "t12-04",
+        "t12-05",
+        "t12-06",
+        "t12-07",
+        "t12-08"
+      ]
+    },
+    {
+      "id": "s3-mixed",
+      "kind": "grade",
+      "grade": "s3",
+      "title": {
+        "en": "S3 mixed self-check",
+        "zh-HK": "中三綜合自測",
+        "zh-CN": "中三综合自测"
+      },
+      "questionIds": [
+        "t9-01",
+        "t9-06",
+        "t9-07",
+        "t10-03",
+        "t10-05",
+        "t11-03",
+        "t12-04",
+        "t12-07"
+      ]
+    },
+    {
+      "id": "s3-timeline",
+      "kind": "skill",
+      "grade": "s3",
+      "title": {
+        "en": "S3 timeline skills",
+        "zh-HK": "中三年表技能",
+        "zh-CN": "中三年表技能"
+      },
+      "questionIds": [
+        "s3tl-01",
+        "s3tl-02",
+        "s3tl-03",
+        "s3tl-04",
+        "s3tl-05",
+        "s3tl-06",
+        "s3tl-07",
+        "s3tl-08"
+      ]
+    },
+    {
+      "id": "s3-maps",
+      "kind": "skill",
+      "grade": "s3",
+      "title": {
+        "en": "S3 map reading",
+        "zh-HK": "中三讀圖",
+        "zh-CN": "中三读图"
+      },
+      "questionIds": [
+        "s3mp-01",
+        "s3mp-02",
+        "s3mp-03",
+        "s3mp-04",
+        "s3mp-05",
+        "s3mp-06",
+        "s3mp-07",
+        "s3mp-08"
+      ]
+    },
+    {
+      "id": "s3-sources",
+      "kind": "skill",
+      "grade": "s3",
+      "title": {
+        "en": "S3 source analysis",
+        "zh-HK": "中三史料分析",
+        "zh-CN": "中三史料分析"
+      },
+      "questionIds": [
+        "s3sc-01",
+        "s3sc-02",
+        "s3sc-03",
+        "s3sc-04",
+        "s3sc-05",
+        "s3sc-06",
+        "s3sc-07",
+        "s3sc-08"
+      ]
+    },
+    {
+      "id": "s3-causes",
+      "kind": "skill",
+      "grade": "s3",
+      "title": {
+        "en": "S3 cause and effect",
+        "zh-HK": "中三因果",
+        "zh-CN": "中三因果"
+      },
+      "questionIds": [
+        "s3ca-01",
+        "s3ca-02",
+        "s3ca-03",
+        "s3ca-04",
+        "s3ca-05",
+        "s3ca-06",
+        "s3ca-07",
+        "s3ca-08"
+      ]
+    },
+    {
+      "id": "s3-picture-study",
+      "kind": "skill",
+      "grade": "s3",
+      "title": {
+        "en": "S3 picture study",
+        "zh-HK": "中三圖像研習",
+        "zh-CN": "中三图像研习"
+      },
+      "questionIds": [
+        "s3ps-01",
+        "s3ps-02",
+        "s3ps-03",
+        "s3ps-04",
+        "s3ps-05",
+        "s3ps-06",
+        "s3ps-07",
+        "s3ps-08"
+      ]
+    }
+  ]
+}

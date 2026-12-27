@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "wwi-nationalism",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "pre-wwi-relations",
+    "term": {
+      "en": "Nationalism",
+      "zh-HK": "民族主義",
+      "zh-CN": "民族主义"
+    },
+    "short": {
+      "en": "The belief that a people should have its own state and put its nation first.",
+      "zh-HK": "相信一個民族應有自己的國家，並把本民族放在首位。",
+      "zh-CN": "相信一个民族应有自己的国家，并把本民族放在首位。"
+    },
+    "definition": {
+      "en": "In the early 20th century nationalism stirred rivalries among the great powers and independence hopes in the Balkans.",
+      "zh-HK": "20 世紀初，民族主義激化列強對立，也激起巴爾幹的獨立願望。",
+      "zh-CN": "20 世纪初，民族主义激化列强对立，也激起巴尔干的独立愿望。"
+    },
+    "example": {
+      "en": "Serbian nationalism formed part of the background to the 1914 Sarajevo assassination.",
+      "zh-HK": "塞爾維亞民族主義是 1914 年薩拉熱窩遇刺的背景之一。",
+      "zh-CN": "塞尔维亚民族主义是 1914 年萨拉热窝遇刺的背景之一。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "triple-alliance",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "pre-wwi-relations",
+    "term": {
+      "en": "Triple Alliance",
+      "zh-HK": "三國同盟",
+      "zh-CN": "三国同盟"
+    },
+    "short": {
+      "en": "The military alliance of Germany, Austria-Hungary and Italy before 1914.",
+      "zh-HK": "1914 年前德國、奧匈帝國和意大利的軍事同盟。",
+      "zh-CN": "1914 年前德国、奥匈帝国和意大利的军事同盟。"
+    },
+    "definition": {
+      "en": "The Triple Alliance was a formal defensive pact. Italy later left it and joined the Allied side in 1915.",
+      "zh-HK": "三國同盟是正式防禦條約。意大利後來退出，並在 1915 年加入協約國一方。",
+      "zh-CN": "三国同盟是正式防御条约。意大利后来退出，并在 1915 年加入协约国一方。"
+    },
+    "example": {
+      "en": "When war began in 1914, Germany and Austria-Hungary fought as the core of the Central Powers.",
+      "zh-HK": "1914 年開戰時，德國和奧匈帝國成為同盟國的核心。",
+      "zh-CN": "1914 年开战时，德国和奥匈帝国成为同盟国的核心。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "triple-entente",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "pre-wwi-relations",
+    "term": {
+      "en": "Triple Entente",
+      "zh-HK": "三個協約",
+      "zh-CN": "三个协约"
+    },
+    "short": {
+      "en": "The friendly understandings linking France, Russia and Britain before 1914.",
+      "zh-HK": "1914 年前連結法國、俄國和英國的友好諒解。",
+      "zh-CN": "1914 年前连结法国、俄国和英国的友好谅解。"
+    },
+    "definition": {
+      "en": "Unlike the Triple Alliance, the Triple Entente was not one single treaty, but it still drew the three powers together in a crisis.",
+      "zh-HK": "與三國同盟不同，三個協約並非單一條約，但仍使三國在危機中靠攏。",
+      "zh-CN": "与三国同盟不同，三个协约并非单一条约，但仍使三国在危机中靠拢。"
+    },
+    "example": {
+      "en": "In 1914 France, Russia and Britain formed the core of the Allied side.",
+      "zh-HK": "1914 年法國、俄國和英國成為協約國一方的核心。",
+      "zh-CN": "1914 年法国、俄国和英国成为协约国一方的核心。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "july-crisis",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wwi-outbreak",
+    "term": {
+      "en": "July Crisis",
+      "zh-HK": "七月危機",
+      "zh-CN": "七月危机"
+    },
+    "short": {
+      "en": "The diplomatic crisis after the Sarajevo assassination that led to war in 1914.",
+      "zh-HK": "薩拉熱窩遇刺後導致 1914 年開戰的外交危機。",
+      "zh-CN": "萨拉热窝遇刺后导致 1914 年开战的外交危机。"
+    },
+    "definition": {
+      "en": "Austria-Hungary blamed Serbia, Russia backed Serbia, and alliance ties pulled in Germany, France and Britain.",
+      "zh-HK": "奧匈帝國指責塞爾維亞，俄國支持塞爾維亞，同盟關係把德國、法國和英國捲入。",
+      "zh-CN": "奥匈帝国指责塞尔维亚，俄国支持塞尔维亚，同盟关系把德国、法国和英国卷入。"
+    },
+    "example": {
+      "en": "The July Crisis turned a Balkan murder into a European war.",
+      "zh-HK": "七月危機把巴爾幹的暗殺變成歐洲戰爭。",
+      "zh-CN": "七月危机把巴尔干的暗杀变成欧洲战争。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "first-world-war",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wwi-outbreak",
+    "term": {
+      "en": "First World War",
+      "zh-HK": "第一次世界大戰",
+      "zh-CN": "第一次世界大战"
+    },
+    "short": {
+      "en": "The global war of 1914–1918 between the Allies and the Central Powers.",
+      "zh-HK": "1914–1918 年協約國與同盟國之間的全球戰爭。",
+      "zh-CN": "1914–1918 年协约国与同盟国之间的全球战争。"
+    },
+    "definition": {
+      "en": "The First World War became a total war of trenches, industry and huge casualties. It ended with the armistice of November 1918.",
+      "zh-HK": "第一次世界大戰變成戰壕、工業和巨大傷亡的總體戰，並以 1918 年 11 月停戰結束。",
+      "zh-CN": "第一次世界大战变成战壕、工业和巨大伤亡的总体战，并以 1918 年 11 月停战结束。"
+    },
+    "example": {
+      "en": "Battles such as Verdun and the Somme showed the cost of the Western Front.",
+      "zh-HK": "凡爾登和索姆河等戰役顯示西線的代價。",
+      "zh-CN": "凡尔登和索姆河等战役显示西线的代价。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "total-war",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wwi-outbreak",
+    "term": {
+      "en": "total war",
+      "zh-HK": "總體戰",
+      "zh-CN": "总体战"
+    },
+    "short": {
+      "en": "A war that mobilises a whole society, including factories, food and civilians.",
+      "zh-HK": "動員整個社會，包括工廠、糧食和平民的戰爭。",
+      "zh-CN": "动员整个社会，包括工厂、粮食和平民的战争。"
+    },
+    "definition": {
+      "en": "In a total war the home front is as important as the battlefield. Governments rationed goods and directed industry.",
+      "zh-HK": "在總體戰中，後方與前線同樣重要。政府配給物資並指揮工業。",
+      "zh-CN": "在总体战中，后方与前线同样重要。政府配给物资并指挥工业。"
+    },
+    "example": {
+      "en": "Both world wars were total wars.",
+      "zh-HK": "兩次世界大戰都是總體戰。",
+      "zh-CN": "两次世界大战都是总体战。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "treaty-versailles",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "Treaty of Versailles",
+      "zh-HK": "凡爾賽條約",
+      "zh-CN": "凡尔赛条约"
+    },
+    "short": {
+      "en": "The 1919 peace treaty that blamed Germany and imposed territory, army and reparation terms.",
+      "zh-HK": "1919 年歸咎德國，並規定領土、軍備和賠款條款的和約。",
+      "zh-CN": "1919 年归咎德国，并规定领土、军备和赔款条款的和约。"
+    },
+    "definition": {
+      "en": "The Treaty of Versailles was signed in the Hall of Mirrors. Many Germans regarded it as unjust, which later fed extremist politics.",
+      "zh-HK": "《凡爾賽條約》在鏡廳簽署。許多德國人認為它不公，後來助長極端政治。",
+      "zh-CN": "《凡尔赛条约》在镜厅签署。许多德国人认为它不公，后来助长极端政治。"
+    },
+    "example": {
+      "en": "Germany lost colonies and Alsace-Lorraine and had to limit its army.",
+      "zh-HK": "德國失去殖民地和阿爾薩斯－洛林，並須限制軍隊。",
+      "zh-CN": "德国失去殖民地和阿尔萨斯－洛林，并须限制军队。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "league-of-nations",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "League of Nations",
+      "zh-HK": "國際聯盟",
+      "zh-CN": "国际联盟"
+    },
+    "short": {
+      "en": "The post-1919 organisation created to keep peace through collective security.",
+      "zh-HK": "1919 年後為以集體安全維持和平而成立的組織。",
+      "zh-CN": "1919 年后为以集体安全维持和平而成立的组织。"
+    },
+    "definition": {
+      "en": "The League of Nations lacked the United States and had little power to stop aggression in Manchuria, Abyssinia or later crises.",
+      "zh-HK": "國際聯盟缺少美國，也缺乏力量阻止在中國東北、阿比西尼亞及後來危機中的侵略。",
+      "zh-CN": "国际联盟缺少美国，也缺乏力量阻止在中国东北、阿比西尼亚及后来危机中的侵略。"
+    },
+    "example": {
+      "en": "The League’s failure is often compared with the later United Nations.",
+      "zh-HK": "國際聯盟的失敗常與後來的聯合國比較。",
+      "zh-CN": "国际联盟的失败常与后来的联合国比较。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "great-depression",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "Great Depression",
+      "zh-HK": "經濟大衰退",
+      "zh-CN": "经济大衰退"
+    },
+    "short": {
+      "en": "The worldwide economic slump that began in 1929.",
+      "zh-HK": "1929 年開始的全球經濟衰退。",
+      "zh-CN": "1929 年开始的全球经济衰退。"
+    },
+    "definition": {
+      "en": "Unemployment and fear weakened democracies and helped extremist parties promise national revival.",
+      "zh-HK": "失業和恐懼削弱民主政體，並幫助極端政黨承諾民族復興。",
+      "zh-CN": "失业和恐惧削弱民主政体，并帮助极端政党承诺民族复兴。"
+    },
+    "example": {
+      "en": "The Great Depression did not by itself cause the Second World War, but it made angry politics more attractive.",
+      "zh-HK": "經濟大衰退本身並沒有造成第二次世界大戰，但使憤怒的政治更有吸引力。",
+      "zh-CN": "经济大衰退本身并没有造成第二次世界大战，但使愤怒的政治更有吸引力。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "collective-security",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "collective security",
+      "zh-HK": "集體安全",
+      "zh-CN": "集体安全"
+    },
+    "short": {
+      "en": "The idea that states should act together to stop aggression.",
+      "zh-HK": "各國應共同行動以阻止侵略的構想。",
+      "zh-CN": "各国应共同行动以阻止侵略的构想。"
+    },
+    "definition": {
+      "en": "Collective security depends on members being willing to punish an aggressor. The League often failed this test.",
+      "zh-HK": "集體安全取決於成員是否願意懲罰侵略者。國際聯盟常常未能通過這項考驗。",
+      "zh-CN": "集体安全取决于成员是否愿意惩罚侵略者。国际联盟常常未能通过这项考验。"
+    },
+    "example": {
+      "en": "The League of Nations was built around collective security.",
+      "zh-HK": "國際聯盟以集體安全為核心。",
+      "zh-CN": "国际联盟以集体安全为核心。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "totalitarianism",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "totalitarianism",
+      "zh-HK": "極權主義",
+      "zh-CN": "极权主义"
+    },
+    "short": {
+      "en": "A system in which the state seeks total control of politics, society and ideas.",
+      "zh-HK": "國家試圖全面控制政治、社會和思想的制度。",
+      "zh-CN": "国家试图全面控制政治、社会和思想的制度。"
+    },
+    "definition": {
+      "en": "Inter-war totalitarian regimes used propaganda, secret police and one-party rule. Fascist Italy, Nazi Germany and militarist Japan are the usual school examples.",
+      "zh-HK": "兩次大戰之間的極權政權使用宣傳、秘密警察和一黨統治。法西斯意大利、納粹德國和軍國主義日本是常見的課堂例子。",
+      "zh-CN": "两次大战之间的极权政权使用宣传、秘密警察和一党统治。法西斯意大利、纳粹德国和军国主义日本是常见的课堂例子。"
+    },
+    "example": {
+      "en": "Hitler’s Nazi Party took power in Germany in 1933.",
+      "zh-HK": "希特拉的納粹黨在 1933 年於德國掌權。",
+      "zh-CN": "希特勒的纳粹党在 1933 年于德国掌权。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "axis-powers",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Axis Powers",
+      "zh-HK": "軸心國",
+      "zh-CN": "轴心国"
+    },
+    "short": {
+      "en": "The wartime grouping led by Germany, Italy and Japan.",
+      "zh-HK": "由德國、意大利和日本領導的戰時集團。",
+      "zh-CN": "由德国、意大利和日本领导的战时集团。"
+    },
+    "definition": {
+      "en": "The Axis Powers challenged the post-1919 order and fought the Allies in the Second World War.",
+      "zh-HK": "軸心國挑戰 1919 年後的秩序，並在第二次世界大戰中與同盟國作戰。",
+      "zh-CN": "轴心国挑战 1919 年后的秩序，并在第二次世界大战中与同盟国作战。"
+    },
+    "example": {
+      "en": "Japan’s expansion in China and Germany’s invasion of Poland were Axis acts of aggression.",
+      "zh-HK": "日本在中國擴張和德國入侵波蘭都是軸心國的侵略行動。",
+      "zh-CN": "日本在中国扩张和德国入侵波兰都是轴心国的侵略行动。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "appeasement",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "appeasement policy",
+      "zh-HK": "綏靖政策",
+      "zh-CN": "绥靖政策"
+    },
+    "short": {
+      "en": "The British and French policy of conceding to Hitler in the hope of avoiding war.",
+      "zh-HK": "英法為避免戰爭而向希特拉讓步的政策。",
+      "zh-CN": "英法为避免战争而向希特勒让步的政策。"
+    },
+    "definition": {
+      "en": "The Munich Agreement of 1938 accepted German demands on Czechoslovakia. Critics later argued that appeasement only delayed a stronger war.",
+      "zh-HK": "1938 年《慕尼黑協定》接受德國對捷克斯洛伐克的要求。批評者後來認為綏靖只是延遲一場更強大的戰爭。",
+      "zh-CN": "1938 年《慕尼黑协定》接受德国对捷克斯洛伐克的要求。批评者后来认为绥靖只是延迟一场更强大的战争。"
+    },
+    "example": {
+      "en": "Appeasement is a key reason why 1939 is studied as a failure of collective security.",
+      "zh-HK": "綏靖政策是把 1939 年視為集體安全失敗的重要原因。",
+      "zh-CN": "绥靖政策是把 1939 年视为集体安全失败的重要原因。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "second-world-war",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Second World War",
+      "zh-HK": "第二次世界大戰",
+      "zh-CN": "第二次世界大战"
+    },
+    "short": {
+      "en": "The global war of 1939–1945 between the Allies and the Axis Powers.",
+      "zh-HK": "1939–1945 年同盟國與軸心國之間的全球戰爭。",
+      "zh-CN": "1939–1945 年同盟国与轴心国之间的全球战争。"
+    },
+    "definition": {
+      "en": "The Second World War began in Europe when Germany invaded Poland on 1 September 1939. Japan’s attack on Pearl Harbor in 1941 widened the war. It ended in 1945.",
+      "zh-HK": "第二次世界大戰在 1939 年 9 月 1 日德國入侵波蘭時於歐洲爆發。1941 年日本偷襲珍珠港使戰爭擴大。戰爭在 1945 年結束。",
+      "zh-CN": "第二次世界大战在 1939 年 9 月 1 日德国入侵波兰时于欧洲爆发。1941 年日本偷袭珍珠港使战争扩大。战争在 1945 年结束。"
+    },
+    "example": {
+      "en": "Atomic bombs were dropped on Hiroshima and Nagasaki in August 1945.",
+      "zh-HK": "1945 年 8 月原子彈投在廣島和長崎。",
+      "zh-CN": "1945 年 8 月原子弹投在广岛和长崎。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "decolonisation",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "decolonisation",
+    "term": {
+      "en": "decolonisation",
+      "zh-HK": "非殖民地化",
+      "zh-CN": "非殖民地化"
+    },
+    "short": {
+      "en": "The process by which colonies gained independence from European empires.",
+      "zh-HK": "殖民地脫離歐洲帝國、取得獨立的過程。",
+      "zh-CN": "殖民地脱离欧洲帝国、取得独立的过程。"
+    },
+    "definition": {
+      "en": "After 1945 weakened empires, wartime promises and nationalist movements sped decolonisation in Asia and Africa.",
+      "zh-HK": "1945 年後，轉弱的帝國、戰時承諾和民族主義運動加快亞非非殖民地化。",
+      "zh-CN": "1945 年后，转弱的帝国、战时承诺和民族主义运动加快亚非非殖民地化。"
+    },
+    "example": {
+      "en": "India became independent in 1947.",
+      "zh-HK": "印度在 1947 年獨立。",
+      "zh-CN": "印度在 1947 年独立。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "self-determination",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "decolonisation",
+    "term": {
+      "en": "self-determination",
+      "zh-HK": "民族自決",
+      "zh-CN": "民族自决"
+    },
+    "short": {
+      "en": "The principle that a people should decide its own political future.",
+      "zh-HK": "一個民族應自行決定政治前途的原則。",
+      "zh-CN": "一个民族应自行决定政治前途的原则。"
+    },
+    "definition": {
+      "en": "US President Wilson spoke of national self-determination after the First World War. Colonial peoples later used the idea to demand independence.",
+      "zh-HK": "美國總統威爾遜在第一次世界大戰後提出民族自決。殖民地人民後來用這理念要求獨立。",
+      "zh-CN": "美国总统威尔逊在第一次世界大战后提出民族自决。殖民地人民后来用这理念要求独立。"
+    },
+    "example": {
+      "en": "Self-determination became a slogan of many independence movements.",
+      "zh-HK": "民族自決成為許多獨立運動的口號。",
+      "zh-CN": "民族自决成为许多独立运动的口号。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "third-world",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "decolonisation",
+    "term": {
+      "en": "Third World",
+      "zh-HK": "第三世界",
+      "zh-CN": "第三世界"
+    },
+    "short": {
+      "en": "A Cold War label for many newly independent states that joined neither superpower camp.",
+      "zh-HK": "冷戰中對許多不加入任何超級大國陣營的新獨立國家的稱呼。",
+      "zh-CN": "冷战中对许多不加入任何超级大国阵营的新独立国家的称呼。"
+    },
+    "definition": {
+      "en": "The Third World described a political position, not a judgement that these countries were unimportant.",
+      "zh-HK": "「第三世界」描述政治位置，並非判定這些國家不重要。",
+      "zh-CN": "「第三世界」描述政治位置，并非判定这些国家不重要。"
+    },
+    "example": {
+      "en": "The Bandung Conference of 1955 is linked with the rise of the Third World.",
+      "zh-HK": "1955 年萬隆會議與第三世界的冒起有關。",
+      "zh-CN": "1955 年万隆会议与第三世界的冒起有关。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "bandung",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "decolonisation",
+    "term": {
+      "en": "Bandung Conference",
+      "zh-HK": "萬隆會議",
+      "zh-CN": "万隆会议"
+    },
+    "short": {
+      "en": "The 1955 meeting of Asian and African states in Bandung, Indonesia.",
+      "zh-HK": "1955 年亞非國家在印尼萬隆舉行的會議。",
+      "zh-CN": "1955 年亚非国家在印尼万隆举行的会议。"
+    },
+    "definition": {
+      "en": "The Bandung Conference promoted Afro-Asian cooperation and is linked with the later non-aligned movement.",
+      "zh-HK": "萬隆會議推動亞非合作，並與後來的不結盟運動有關。",
+      "zh-CN": "万隆会议推动亚非合作，并与后来的不结盟运动有关。"
+    },
+    "example": {
+      "en": "Bandung showed that newly independent states could speak outside the two Cold War blocs.",
+      "zh-HK": "萬隆顯示新獨立國家可以在冷戰兩大陣營以外發聲。",
+      "zh-CN": "万隆显示新独立国家可以在冷战两大阵营以外发声。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "penicillin",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wars-inventions",
+    "term": {
+      "en": "Penicillin",
+      "zh-HK": "盤尼西林",
+      "zh-CN": "盘尼西林"
+    },
+    "short": {
+      "en": "An antibiotic developed for wartime medicine and later used widely by civilians.",
+      "zh-HK": "為戰時醫療而發展、後來廣泛用於平民的抗生素。",
+      "zh-CN": "为战时医疗而发展、后来广泛用于平民的抗生素。"
+    },
+    "definition": {
+      "en": "Penicillin is a famous example of a wartime invention that later entered daily life. Students should still remember the human cost of the wars.",
+      "zh-HK": "盤尼西林是戰時發明後來進入日常生活的著名例子。學生仍應記住戰爭的人命代價。",
+      "zh-CN": "盘尼西林是战时发明后来进入日常生活的著名例子。学生仍应记住战争的人命代价。"
+    },
+    "example": {
+      "en": "Penicillin helped treat infected wounds.",
+      "zh-HK": "盤尼西林有助治療受感染的傷口。",
+      "zh-CN": "盘尼西林有助治疗受感染的伤口。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "genocide",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "holocaust",
+    "term": {
+      "en": "Genocide",
+      "zh-HK": "種族滅絕",
+      "zh-CN": "种族灭绝"
+    },
+    "short": {
+      "en": "The deliberate destruction of a national, ethnic, racial or religious group.",
+      "zh-HK": "蓄意消滅一個民族、族裔、種族或宗教群體。",
+      "zh-CN": "蓄意消灭一个民族、族裔、种族或宗教群体。"
+    },
+    "definition": {
+      "en": "After 1945 the United Nations adopted the Genocide Convention. The term is used for crimes that target a whole group, not only individual murders.",
+      "zh-HK": "1945 年後聯合國通過《防止及懲治種族滅絕罪公約》。這詞用於針對整個群體的罪行，而不只是個別謀殺。",
+      "zh-CN": "1945 年后联合国通过《防止及惩治种族灭绝罪公约》。这词用于针对整个群体的罪行，而不只是个别谋杀。"
+    },
+    "example": {
+      "en": "The Holocaust is studied as genocide.",
+      "zh-HK": "猶太大屠殺被視為種族滅絕。",
+      "zh-CN": "犹太大屠杀被视为种族灭绝。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "holocaust",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "holocaust",
+    "term": {
+      "en": "Holocaust",
+      "zh-HK": "猶太大屠殺",
+      "zh-CN": "犹太大屠杀"
+    },
+    "short": {
+      "en": "The Nazi genocide of Jews and the persecution of other victims during the Second World War.",
+      "zh-HK": "第二次世界大戰期間納粹對猶太人的種族滅絕，以及其他受害者所受的迫害。",
+      "zh-CN": "第二次世界大战期间纳粹对犹太人的种族灭绝，以及其他受害者所受的迫害。"
+    },
+    "definition": {
+      "en": "Nazi Germany turned antisemitism into law and then into mass murder. After 1945 remembrance became a public duty in many countries.",
+      "zh-HK": "納粹德國把反猶太主義變成法律，再變成大規模屠殺。1945 年後，許多國家把記憶視為公共責任。",
+      "zh-CN": "纳粹德国把反犹太主义变成法律，再变成大规模屠杀。1945 年后，许多国家把记忆视为公共责任。"
+    },
+    "example": {
+      "en": "Auschwitz-Birkenau is a preserved memorial site of the Holocaust.",
+      "zh-HK": "奧斯威辛－比克瑙是猶太大屠殺的保存紀念遺址。",
+      "zh-CN": "奥斯威辛－比克瑙是犹太大屠杀的保存纪念遗址。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "nuremberg-laws",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "holocaust",
+    "term": {
+      "en": "Nuremberg Laws",
+      "zh-HK": "紐倫堡法案",
+      "zh-CN": "纽伦堡法案"
+    },
+    "short": {
+      "en": "The 1935 Nazi laws that stripped German Jews of civil rights.",
+      "zh-HK": "1935 年剝奪德國猶太人公民權利的納粹法律。",
+      "zh-CN": "1935 年剥夺德国犹太人公民权利的纳粹法律。"
+    },
+    "definition": {
+      "en": "The Nuremberg Laws show how persecution began with legal discrimination before wartime mass murder.",
+      "zh-HK": "《紐倫堡法案》顯示迫害先從法律歧視開始，其後才出現戰時大屠殺。",
+      "zh-CN": "《纽伦堡法案》显示迫害先从法律歧视开始，其后才出现战时大屠杀。"
+    },
+    "example": {
+      "en": "Jews lost citizenship rights under the Nuremberg Laws.",
+      "zh-HK": "猶太人在《紐倫堡法案》下失去公民權利。",
+      "zh-CN": "犹太人在《纽伦堡法案》下失去公民权利。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "cold-war",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "cold-war-causes",
+    "term": {
+      "en": "Cold War",
+      "zh-HK": "冷戰",
+      "zh-CN": "冷战"
+    },
+    "short": {
+      "en": "The long US–Soviet confrontation after 1945 without direct full-scale war between the two superpowers.",
+      "zh-HK": "1945 年後美蘇之間沒有直接全面開戰的長期對峙。",
+      "zh-CN": "1945 年后美苏之间没有直接全面开战的长期对峙。"
+    },
+    "definition": {
+      "en": "The Cold War mixed ideology, security fears, alliances, propaganda and regional crises. It ended with the collapse of the Soviet bloc around 1989–1991.",
+      "zh-HK": "冷戰混合意識形態、安全恐懼、同盟、宣傳和地區危機。它隨蘇聯陣營在 1989–1991 年前後瓦解而結束。",
+      "zh-CN": "冷战混合意识形态、安全恐惧、同盟、宣传和地区危机。它随苏联阵营在 1989–1991 年前后瓦解而结束。"
+    },
+    "example": {
+      "en": "The Korean War was a hot war inside the Cold War.",
+      "zh-HK": "韓戰是冷戰中的熱戰。",
+      "zh-CN": "韩战是冷战中的热战。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "iron-curtain",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "cold-war-causes",
+    "term": {
+      "en": "Iron Curtain",
+      "zh-HK": "鐵幕",
+      "zh-CN": "铁幕"
+    },
+    "short": {
+      "en": "Churchill’s 1946 image of the divide between Soviet-controlled Eastern Europe and the West.",
+      "zh-HK": "邱吉爾在 1946 年形容蘇聯控制的東歐與西方之間分裂的說法。",
+      "zh-CN": "丘吉尔在 1946 年形容苏联控制的东欧与西方之间分裂的说法。"
+    },
+    "definition": {
+      "en": "The Iron Curtain described a political and military division, not a literal metal wall across the whole continent.",
+      "zh-HK": "鐵幕描述政治和軍事分裂，並非整個大陸真的築起金屬牆。",
+      "zh-CN": "铁幕描述政治和军事分裂，并非整个大陆真的筑起金属墙。"
+    },
+    "example": {
+      "en": "Churchill said an Iron Curtain had descended across the Continent.",
+      "zh-HK": "邱吉爾說鐵幕已降臨歐洲大陸。",
+      "zh-CN": "丘吉尔说铁幕已降临欧洲大陆。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "truman-doctrine",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "cold-war-causes",
+    "term": {
+      "en": "Truman Doctrine",
+      "zh-HK": "杜魯門主義",
+      "zh-CN": "杜鲁门主义"
+    },
+    "short": {
+      "en": "The 1947 US pledge to support countries resisting communism.",
+      "zh-HK": "1947 年美國承諾支援抵抗共產主義的國家。",
+      "zh-CN": "1947 年美国承诺支援抵抗共产主义的国家。"
+    },
+    "definition": {
+      "en": "President Truman announced the doctrine when asking Congress to aid Greece and Turkey. It became a foundation of containment.",
+      "zh-HK": "杜魯門總統在要求國會援助希臘和土耳其時提出這主義。它成為圍堵政策的基礎。",
+      "zh-CN": "杜鲁门总统在要求国会援助希腊和土耳其时提出这主义。它成为围堵政策的基础。"
+    },
+    "example": {
+      "en": "The Truman Doctrine linked US security with resisting Soviet influence.",
+      "zh-HK": "杜魯門主義把美國安全與抵抗蘇聯影響力連在一起。",
+      "zh-CN": "杜鲁门主义把美国安全与抵抗苏联影响力连在一起。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "marshall-plan",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "cold-war-causes",
+    "term": {
+      "en": "Marshall Plan",
+      "zh-HK": "馬歇爾計劃",
+      "zh-CN": "马歇尔计划"
+    },
+    "short": {
+      "en": "The US aid programme to rebuild Western European economies after 1947.",
+      "zh-HK": "1947 年後重建西歐經濟的美國援助計劃。",
+      "zh-CN": "1947 年后重建西欧经济的美国援助计划。"
+    },
+    "definition": {
+      "en": "The Marshall Plan aimed to restore production and reduce the appeal of communism. The Soviet Union refused the aid and promoted the Molotov Plan in the East.",
+      "zh-HK": "馬歇爾計劃旨在恢復生產，並削弱共產主義的吸引力。蘇聯拒絕援助，並在東方推動莫洛托夫計劃。",
+      "zh-CN": "马歇尔计划旨在恢复生产，并削弱共产主义的吸引力。苏联拒绝援助，并在东方推动莫洛托夫计划。"
+    },
+    "example": {
+      "en": "Western European recovery is often linked with Marshall Aid.",
+      "zh-HK": "西歐復甦常與馬歇爾援助連在一起。",
+      "zh-CN": "西欧复苏常与马歇尔援助连在一起。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "containment",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "cold-war-causes",
+    "term": {
+      "en": "containment policy",
+      "zh-HK": "圍堵政策",
+      "zh-CN": "围堵政策"
+    },
+    "short": {
+      "en": "The US strategy of stopping the spread of Soviet influence without necessarily invading the USSR.",
+      "zh-HK": "美國阻止蘇聯影響力擴張、而不一定入侵蘇聯的策略。",
+      "zh-CN": "美国阻止苏联影响力扩张、而不一定入侵苏联的策略。"
+    },
+    "definition": {
+      "en": "Containment used alliances, aid and, in some crises, military force. NATO and the Marshall Plan were part of this strategy.",
+      "zh-HK": "圍堵政策使用同盟、援助，並在某些危機中使用武力。北約和馬歇爾計劃是這策略的一部分。",
+      "zh-CN": "围堵政策使用同盟、援助，并在某些危机中使用武力。北约和马歇尔计划是这策略的一部分。"
+    },
+    "example": {
+      "en": "Containment shaped US policy from the late 1940s.",
+      "zh-HK": "圍堵政策從 1940 年代後期塑造美國政策。",
+      "zh-CN": "围堵政策从 1940 年代后期塑造美国政策。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "nato",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "cold-war-developments",
+    "term": {
+      "en": "NATO",
+      "zh-HK": "北大西洋公約組織",
+      "zh-CN": "北大西洋公约组织"
+    },
+    "short": {
+      "en": "The 1949 Western military alliance led by the United States.",
+      "zh-HK": "1949 年由美國領導的西方軍事同盟。",
+      "zh-CN": "1949 年由美国领导的西方军事同盟。"
+    },
+    "definition": {
+      "en": "NATO treated an attack on one member as an attack on all. It organised the Western bloc in the Cold War.",
+      "zh-HK": "北約把對一個成員的攻擊視為對全體的攻擊。它在冷戰中組織西方陣營。",
+      "zh-CN": "北约把对一个成员的攻击视为对全体的攻击。它在冷战中组织西方阵营。"
+    },
+    "example": {
+      "en": "NATO was formed in 1949, before the Warsaw Treaty Organisation.",
+      "zh-HK": "北約在 1949 年成立，早於華沙條約組織。",
+      "zh-CN": "北约在 1949 年成立，早于华沙条约组织。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "warsaw-pact",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "cold-war-developments",
+    "term": {
+      "en": "Warsaw Treaty Organisation",
+      "zh-HK": "華沙條約組織",
+      "zh-CN": "华沙条约组织"
+    },
+    "short": {
+      "en": "The 1955 Soviet-led military alliance of Eastern European communist states.",
+      "zh-HK": "1955 年由蘇聯領導、東歐共產黨國家組成的軍事同盟。",
+      "zh-CN": "1955 年由苏联领导、东欧共产党国家组成的军事同盟。"
+    },
+    "definition": {
+      "en": "The Warsaw Treaty Organisation answered NATO and bound the Eastern bloc together. It ended with the collapse of communist rule in Eastern Europe.",
+      "zh-HK": "華沙條約組織回應北約，並把東方陣營連結起來。它隨東歐共產黨統治瓦解而結束。",
+      "zh-CN": "华沙条约组织回应北约，并把东方阵营连结起来。它随东欧共产党统治瓦解而结束。"
+    },
+    "example": {
+      "en": "The alliance is often shortened to the Warsaw Pact in English.",
+      "zh-HK": "這同盟在英文中常簡稱 Warsaw Pact。",
+      "zh-CN": "这同盟在英文中常简称 Warsaw Pact。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "berlin-blockade",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "cold-war-developments",
+    "term": {
+      "en": "Berlin Blockade",
+      "zh-HK": "柏林封鎖",
+      "zh-CN": "柏林封锁"
+    },
+    "short": {
+      "en": "The 1948–49 Soviet blockade of land routes into West Berlin.",
+      "zh-HK": "1948–49 年蘇聯封鎖通往西柏林的陸上通道。",
+      "zh-CN": "1948–49 年苏联封锁通往西柏林的陆上通道。"
+    },
+    "definition": {
+      "en": "The Western powers answered with an airlift. The blockade showed that divided Germany had become a Cold War flashpoint.",
+      "zh-HK": "西方國家以空運回應。封鎖顯示分裂的德國已成為冷戰熱點。",
+      "zh-CN": "西方国家以空运回应。封锁显示分裂的德国已成为冷战热点。"
+    },
+    "example": {
+      "en": "The Berlin airlift supplied West Berlin without a shooting war.",
+      "zh-HK": "柏林空運在沒有爆發槍戰的情況下供應西柏林。",
+      "zh-CN": "柏林空运在没有爆发枪战的情况下供应西柏林。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "korean-war",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "cold-war-developments",
+    "term": {
+      "en": "Korean War",
+      "zh-HK": "韓戰",
+      "zh-CN": "韩战"
+    },
+    "short": {
+      "en": "The 1950–53 war on the divided Korean peninsula.",
+      "zh-HK": "1950–53 年在分裂的朝鮮半島上的戰爭。",
+      "zh-CN": "1950–53 年在分裂的朝鲜半岛上的战争。"
+    },
+    "definition": {
+      "en": "North Korean forces crossed the 38th parallel in 1950. UN forces, led by the United States, and later Chinese forces joined the fighting. The war ended in an armistice, not a peace treaty.",
+      "zh-HK": "北韓軍隊在 1950 年越過三八線。以美國為首的聯合國軍，以及後來的中國軍隊加入戰事。戰爭以停戰而非和平條約結束。",
+      "zh-CN": "北韩军队在 1950 年越过三八线。以美国为首的联合国军，以及后来的中国军队加入战事。战争以停战而非和平条约结束。"
+    },
+    "example": {
+      "en": "Panmunjom became associated with the armistice talks.",
+      "zh-HK": "板門店與停戰談判連在一起。",
+      "zh-CN": "板门店与停战谈判连在一起。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "cuban-missile-crisis",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "cold-war-developments",
+    "term": {
+      "en": "Cuban Missile Crisis",
+      "zh-HK": "古巴導彈危機",
+      "zh-CN": "古巴导弹危机"
+    },
+    "short": {
+      "en": "The 1962 crisis when Soviet missiles in Cuba brought the superpowers close to nuclear war.",
+      "zh-HK": "1962 年蘇聯在古巴部署導彈、使超級大國瀕臨核戰的危機。",
+      "zh-CN": "1962 年苏联在古巴部署导弹、使超级大国濒临核战的危机。"
+    },
+    "definition": {
+      "en": "President Kennedy ordered a naval quarantine. After tense negotiations the missiles were withdrawn. The crisis is a classic example of nuclear brinkmanship.",
+      "zh-HK": "甘迺迪總統下令海上封鎖。經過緊張談判，導彈被撤走。這危機是核邊緣政策的經典例子。",
+      "zh-CN": "肯尼迪总统下令海上封锁。经过紧张谈判，导弹被撤走。这危机是核边缘政策的经典例子。"
+    },
+    "example": {
+      "en": "The Cuban Missile Crisis lasted thirteen days in October 1962.",
+      "zh-HK": "古巴導彈危機在 1962 年 10 月持續十三天。",
+      "zh-CN": "古巴导弹危机在 1962 年 10 月持续十三天。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "gorbachev-reform",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "end-and-post",
+    "term": {
+      "en": "Gorbachev’s reforms",
+      "zh-HK": "戈巴卓夫的改革",
+      "zh-CN": "戈尔巴乔夫的改革"
+    },
+    "short": {
+      "en": "Mikhail Gorbachev’s late-1980s policies of greater openness and restructuring in the USSR.",
+      "zh-HK": "戈巴卓夫在 1980 年代後期於蘇聯推行的較大開放與改革政策。",
+      "zh-CN": "戈尔巴乔夫在 1980 年代后期于苏联推行的较大开放与改革政策。"
+    },
+    "definition": {
+      "en": "The reforms weakened Soviet control and encouraged change in Eastern Europe. They helped end the Cold War but also loosened the system Gorbachev led.",
+      "zh-HK": "改革削弱蘇聯控制，並鼓勵東歐轉變。它們有助結束冷戰，但也鬆動了戈巴卓夫領導的體制。",
+      "zh-CN": "改革削弱苏联控制，并鼓励东欧转变。它们有助结束冷战，但也松动了戈尔巴乔夫领导的体制。"
+    },
+    "example": {
+      "en": "Glasnost and perestroika are the usual names for these reforms.",
+      "zh-HK": "這些改革通常稱為開放政策和改革政策。",
+      "zh-CN": "这些改革通常称为开放政策和改革政策。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "berlin-wall",
+    "topicIds": [
+      "cold-war"
+    ],
+    "noteAnchor": "end-and-post",
+    "term": {
+      "en": "Berlin Wall",
+      "zh-HK": "柏林圍牆",
+      "zh-CN": "柏林墙"
+    },
+    "short": {
+      "en": "The barrier built in 1961 that divided East and West Berlin.",
+      "zh-HK": "1961 年築起、分隔東柏林和西柏林的屏障。",
+      "zh-CN": "1961 年筑起、分隔东柏林和西柏林的屏障。"
+    },
+    "definition": {
+      "en": "The Wall stopped many East Germans from leaving. Its opening in November 1989 became a public symbol of the end of the Cold War in Europe.",
+      "zh-HK": "圍牆阻止許多東德人離開。1989 年 11 月開放成為歐洲冷戰結束的公共象徵。",
+      "zh-CN": "围墙阻止许多东德人离开。1989 年 11 月开放成为欧洲冷战结束的公共象征。"
+    },
+    "example": {
+      "en": "Crowds gathered at the Brandenburg Gate when the Wall was opened.",
+      "zh-HK": "圍牆開放時，人群聚集在勃蘭登堡門。",
+      "zh-CN": "围墙开放时，人群聚集在勃兰登堡门。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "international-cooperation",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "noteAnchor": "cooperation-background",
+    "term": {
+      "en": "International cooperation",
+      "zh-HK": "國際合作",
+      "zh-CN": "国际合作"
+    },
+    "short": {
+      "en": "Joint action by states and organisations to solve problems that cross borders.",
+      "zh-HK": "國家和組織共同行動，解決跨越邊界的問題。",
+      "zh-CN": "国家和组织共同行动，解决跨越边界的问题。"
+    },
+    "definition": {
+      "en": "International cooperation grew because war, poverty, environmental damage and disease cannot be solved by one country alone.",
+      "zh-HK": "國際合作之所以發展，是因為戰爭、貧窮、環境破壞和疾病不是一國可以獨自解決。",
+      "zh-CN": "国际合作之所以发展，是因为战争、贫穷、环境破坏和疾病不是一国可以独自解决。"
+    },
+    "example": {
+      "en": "The United Nations is the main global forum for international cooperation.",
+      "zh-HK": "聯合國是國際合作的主要全球平台。",
+      "zh-CN": "联合国是国际合作的主要全球平台。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "united-nations",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "noteAnchor": "united-nations",
+    "term": {
+      "en": "United Nations",
+      "zh-HK": "聯合國",
+      "zh-CN": "联合国"
+    },
+    "short": {
+      "en": "The world organisation founded in 1945 to keep peace and promote cooperation.",
+      "zh-HK": "1945 年成立、旨在維持和平並促進合作的世界組織。",
+      "zh-CN": "1945 年成立、旨在维持和平并促进合作的世界组织。"
+    },
+    "definition": {
+      "en": "The United Nations replaced the League of Nations with wider membership and stronger organs, but it still depends on the consent of states.",
+      "zh-HK": "聯合國以更廣的成員和更強的機關取代國際聯盟，但仍依靠各國同意。",
+      "zh-CN": "联合国以更广的成员和更强的机关取代国际联盟，但仍依靠各国同意。"
+    },
+    "example": {
+      "en": "The UN began work in October 1945.",
+      "zh-HK": "聯合國在 1945 年 10 月開始工作。",
+      "zh-CN": "联合国在 1945 年 10 月开始工作。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "un-charter",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "noteAnchor": "united-nations",
+    "term": {
+      "en": "United Nations Charter",
+      "zh-HK": "聯合國憲章",
+      "zh-CN": "联合国宪章"
+    },
+    "short": {
+      "en": "The 1945 founding treaty of the United Nations.",
+      "zh-HK": "1945 年聯合國的成立條約。",
+      "zh-CN": "1945 年联合国的成立条约。"
+    },
+    "definition": {
+      "en": "The United Nations Charter was signed at San Francisco. It set out the organisation’s aims, organs and rules.",
+      "zh-HK": "《聯合國憲章》在三藩市簽署。它訂明組織的宗旨、機關和規則。",
+      "zh-CN": "《联合国宪章》在旧金山签署。它订明组织的宗旨、机关和规则。"
+    },
+    "example": {
+      "en": "The Charter opens with the words “We the Peoples of the United Nations”.",
+      "zh-HK": "憲章以「我聯合國人民」開篇。",
+      "zh-CN": "宪章以「我联合国人民」开篇。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "security-council",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "noteAnchor": "united-nations",
+    "term": {
+      "en": "Security Council",
+      "zh-HK": "安全理事會",
+      "zh-CN": "安全理事会"
+    },
+    "short": {
+      "en": "The UN organ with primary responsibility for peace and security.",
+      "zh-HK": "聯合國負責和平與安全的主要機關。",
+      "zh-CN": "联合国负责和平与安全的主要机关。"
+    },
+    "definition": {
+      "en": "The Security Council has five permanent members with veto power. Great-power disagreement can therefore block action.",
+      "zh-HK": "安全理事會有五個常任理事國擁有否決權。因此大國分歧可以阻止行動。",
+      "zh-CN": "安全理事会有五个常任理事国拥有否决权。因此大国分歧可以阻止行动。"
+    },
+    "example": {
+      "en": "The Security Council can authorise peacekeeping or sanctions.",
+      "zh-HK": "安全理事會可以授權維和或制裁。",
+      "zh-CN": "安全理事会可以授权维和或制裁。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "european-union",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "noteAnchor": "regional-ngos",
+    "term": {
+      "en": "European Union",
+      "zh-HK": "歐洲聯盟",
+      "zh-CN": "欧洲联盟"
+    },
+    "short": {
+      "en": "A regional organisation of European governments that grew from post-war economic communities.",
+      "zh-HK": "由戰後經濟共同體發展而來的歐洲各國政府區域性組織。",
+      "zh-CN": "由战后经济共同体发展而来的欧洲各国政府区域性组织。"
+    },
+    "definition": {
+      "en": "The European Union coordinates trade, mobility and many common policies. It is an official body of states, not an NGO.",
+      "zh-HK": "歐洲聯盟協調貿易、人口流動和許多共同政策。它是國家組成的官方機構，不是非政府組織。",
+      "zh-CN": "欧洲联盟协调贸易、人口流动和许多共同政策。它是国家组成的官方机构，不是非政府组织。"
+    },
+    "example": {
+      "en": "The European Parliament in Strasbourg is one public face of the EU.",
+      "zh-HK": "斯特拉斯堡的歐洲議會是歐盟的一個公共形象。",
+      "zh-CN": "斯特拉斯堡的欧洲议会是欧盟的一个公共形象。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "asean",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "noteAnchor": "regional-ngos",
+    "term": {
+      "en": "ASEAN",
+      "zh-HK": "東南亞國家聯盟",
+      "zh-CN": "东南亚国家联盟"
+    },
+    "short": {
+      "en": "The Association of Southeast Asian Nations, founded in 1967.",
+      "zh-HK": "1967 年成立的東南亞國家聯盟。",
+      "zh-CN": "1967 年成立的东南亚国家联盟。"
+    },
+    "definition": {
+      "en": "ASEAN promotes cooperation among Southeast Asian states. Like the EU, it is a regional organisation of governments.",
+      "zh-HK": "東盟推動東南亞國家合作。與歐盟一樣，它是政府組成的區域性組織。",
+      "zh-CN": "东盟推动东南亚国家合作。与欧盟一样，它是政府组成的区域性组织。"
+    },
+    "example": {
+      "en": "ASEAN’s headquarters is in Jakarta.",
+      "zh-HK": "東盟總部設於雅加達。",
+      "zh-CN": "东盟总部设于雅加达。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "ngo",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "noteAnchor": "regional-ngos",
+    "term": {
+      "en": "non-governmental organisation",
+      "zh-HK": "非政府組織",
+      "zh-CN": "非政府组织"
+    },
+    "short": {
+      "en": "A non-profit group that is not part of a government.",
+      "zh-HK": "不屬於政府的非牟利團體。",
+      "zh-CN": "不属于政府的非牟利团体。"
+    },
+    "definition": {
+      "en": "International NGOs such as the ICRC, Oxfam, Greenpeace and Médecins Sans Frontières work on relief, development, the environment or medical aid.",
+      "zh-HK": "紅十字國際委員會、樂施會、綠色和平和無國界醫生等國際非政府組織從事救援、發展、環境或醫療援助。",
+      "zh-CN": "红十字国际委员会、乐施会、绿色和平和无国界医生等国际非政府组织从事救援、发展、环境或医疗援助。"
+    },
+    "example": {
+      "en": "NGOs can act across borders but do not replace states.",
+      "zh-HK": "非政府組織可以跨國行動，但不能取代國家。",
+      "zh-CN": "非政府组织可以跨国行动，但不能取代国家。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "hong-kong-entrepot",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "interwar-hk",
+    "term": {
+      "en": "entrepôt",
+      "zh-HK": "轉口港",
+      "zh-CN": "转口港"
+    },
+    "short": {
+      "en": "A port that earns its living mainly by re-exporting goods.",
+      "zh-HK": "主要以轉口貨物維生的港口。",
+      "zh-CN": "主要以转口货物维生的港口。"
+    },
+    "definition": {
+      "en": "Between the wars Hong Kong remained an entrepôt, while local industry also grew.",
+      "zh-HK": "兩次大戰之間，香港仍是轉口港，但本地工業也有發展。",
+      "zh-CN": "两次大战之间，香港仍是转口港，但本地工业也有发展。"
+    },
+    "example": {
+      "en": "Hong Kong’s harbour and free-port status supported entrepôt trade.",
+      "zh-HK": "香港的港口和自由港地位支持轉口貿易。",
+      "zh-CN": "香港的港口和自由港地位支持转口贸易。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "heung-yee-kuk",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "interwar-hk",
+    "term": {
+      "en": "Heung Yee Kuk",
+      "zh-HK": "鄉議局",
+      "zh-CN": "乡议局"
+    },
+    "short": {
+      "en": "A New Territories organisation that represented rural interests and took on social work.",
+      "zh-HK": "代表新界鄉郊利益並承擔社會工作的組織。",
+      "zh-CN": "代表新界乡郊利益并承担社会工作的组织。"
+    },
+    "definition": {
+      "en": "Besides charities such as Tung Wah, the Heung Yee Kuk, clansmen associations and kaifong associations became more active between the wars.",
+      "zh-HK": "除東華等慈善團體外，鄉議局、同鄉會和街坊會在兩次大戰之間更為活躍。",
+      "zh-CN": "除东华等慈善团体外，乡议局、同乡会和街坊会在两次大战之间更为活跃。"
+    },
+    "example": {
+      "en": "The Heung Yee Kuk is an example of local organisation outside the colonial government.",
+      "zh-HK": "鄉議局是殖民政府以外本地組織的例子。",
+      "zh-CN": "乡议局是殖民政府以外本地组织的例子。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "japanese-occupation",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "japanese-occupation",
+    "term": {
+      "en": "Japanese occupation",
+      "zh-HK": "日佔時期",
+      "zh-CN": "日占时期"
+    },
+    "short": {
+      "en": "The period from December 1941 to August 1945 when Hong Kong was under Japanese military rule.",
+      "zh-HK": "1941 年 12 月至 1945 年 8 月香港受日本軍事統治的時期。",
+      "zh-CN": "1941 年 12 月至 1945 年 8 月香港受日本军事统治的时期。"
+    },
+    "definition": {
+      "en": "The Japanese occupation is remembered as the ‘three years and eight months’. Food was scarce, many people were repatriated, and daily life was strictly controlled.",
+      "zh-HK": "日佔時期被稱為「三年零八個月」。糧食短缺，許多人被遣返，日常生活受到嚴厲管制。",
+      "zh-CN": "日占时期被称为「三年零八个月」。粮食短缺，许多人被遣返，日常生活受到严厉管制。"
+    },
+    "example": {
+      "en": "Hong Kong surrendered on 25 December 1941 and was liberated in August 1945.",
+      "zh-HK": "香港在 1941 年 12 月 25 日投降，並在 1945 年 8 月重光。",
+      "zh-CN": "香港在 1941 年 12 月 25 日投降，并在 1945 年 8 月重光。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "military-yen",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "japanese-occupation",
+    "term": {
+      "en": "military yen",
+      "zh-HK": "軍票",
+      "zh-CN": "军票"
+    },
+    "short": {
+      "en": "The Japanese military currency imposed in occupied Hong Kong.",
+      "zh-HK": "日佔香港強制使用的日本軍用貨幣。",
+      "zh-CN": "日占香港强制使用的日本军用货币。"
+    },
+    "definition": {
+      "en": "Military yen disrupted money and trade. After the war it became worthless, adding to people’s hardship.",
+      "zh-HK": "軍票擾亂貨幣和貿易。戰後軍票變成廢紙，加重民間困苦。",
+      "zh-CN": "军票扰乱货币和贸易。战后军票变成废纸，加重民间困苦。"
+    },
+    "example": {
+      "en": "Military yen is a key example of occupation economic control.",
+      "zh-HK": "軍票是佔領時期經濟管制的重要例子。",
+      "zh-CN": "军票是占领时期经济管制的重要例子。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "public-housing",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "postwar-return",
+    "term": {
+      "en": "public housing",
+      "zh-HK": "公營房屋",
+      "zh-CN": "公营房屋"
+    },
+    "short": {
+      "en": "Government housing built for people who could not afford private homes.",
+      "zh-HK": "政府為負擔不起私人住宅的人興建的房屋。",
+      "zh-CN": "政府为负担不起私人住宅的人兴建的房屋。"
+    },
+    "definition": {
+      "en": "The public housing programme began after the 1953 Shek Kip Mei fire and later expanded with resettlement estates and new towns.",
+      "zh-HK": "公營房屋計劃在 1953 年石硤尾大火後開始，其後隨徙置區和新市鎮擴展。",
+      "zh-CN": "公营房屋计划在 1953 年石硖尾大火后开始，其后随徙置区和新市镇扩展。"
+    },
+    "example": {
+      "en": "Mei Ho House in Shek Kip Mei is a surviving early resettlement block.",
+      "zh-HK": "石硤尾美荷樓是現存的早期徙置大廈。",
+      "zh-CN": "石硖尾美荷楼是现存的早期徙置大厦。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "new-town",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "postwar-return",
+    "term": {
+      "en": "new town",
+      "zh-HK": "新市鎮",
+      "zh-CN": "新市镇"
+    },
+    "short": {
+      "en": "A planned urban area built to house a growing population outside the old city core.",
+      "zh-HK": "為安置舊市區以外增長人口而規劃的新城市地區。",
+      "zh-CN": "为安置旧市区以外增长人口而规划的新城市地区。"
+    },
+    "definition": {
+      "en": "New towns such as Tsuen Wan, Sha Tin and Tuen Mun combined housing, industry and transport.",
+      "zh-HK": "荃灣、沙田、屯門等新市鎮結合房屋、工業和交通。",
+      "zh-CN": "荃湾、沙田、屯门等新市镇结合房屋、工业和交通。"
+    },
+    "example": {
+      "en": "Sha Tin is a major post-war new town in the New Territories.",
+      "zh-HK": "沙田是新界一個主要的戰後新市鎮。",
+      "zh-CN": "沙田是新界一个主要的战后新市镇。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "icac",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "postwar-return",
+    "term": {
+      "en": "ICAC",
+      "zh-HK": "廉政公署",
+      "zh-CN": "廉政公署"
+    },
+    "short": {
+      "en": "The Independent Commission Against Corruption, set up in Hong Kong in 1974.",
+      "zh-HK": "1974 年在香港成立的廉政公署。",
+      "zh-CN": "1974 年在香港成立的廉政公署。"
+    },
+    "definition": {
+      "en": "The ICAC marked a major change in governance by investigating corruption in the public and private sectors.",
+      "zh-HK": "廉政公署調查公私營機構的貪污，標誌管治上的重大轉變。",
+      "zh-CN": "廉政公署调查公私营机构的贪污，标志管治上的重大转变。"
+    },
+    "example": {
+      "en": "The ICAC was created in 1974.",
+      "zh-HK": "廉政公署在 1974 年成立。",
+      "zh-CN": "廉政公署在 1974 年成立。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "joint-declaration",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "postwar-return",
+    "term": {
+      "en": "Sino-British Joint Declaration",
+      "zh-HK": "中英聯合聲明",
+      "zh-CN": "中英联合声明"
+    },
+    "short": {
+      "en": "The 1984 agreement that Hong Kong would return to China on 1 July 1997.",
+      "zh-HK": "1984 年訂明香港將在 1997 年 7 月 1 日回歸中國的協議。",
+      "zh-CN": "1984 年订明香港将在 1997 年 7 月 1 日回归中国的协议。"
+    },
+    "definition": {
+      "en": "The Sino-British Joint Declaration set the timetable for the handover and the framework later written into the Basic Law.",
+      "zh-HK": "《中英聯合聲明》訂下交接時間表，以及後來寫入《基本法》的框架。",
+      "zh-CN": "《中英联合声明》订下交接时间表，以及后来写入《基本法》的框架。"
+    },
+    "example": {
+      "en": "The Joint Declaration was signed in 1984.",
+      "zh-HK": "《聯合聲明》在 1984 年簽署。",
+      "zh-CN": "《联合声明》在 1984 年签署。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "basic-law",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "postwar-return",
+    "term": {
+      "en": "Basic Law",
+      "zh-HK": "基本法",
+      "zh-CN": "基本法"
+    },
+    "short": {
+      "en": "The constitutional document of the Hong Kong Special Administrative Region, adopted in 1990.",
+      "zh-HK": "1990 年通過的香港特別行政區憲制性文件。",
+      "zh-CN": "1990 年通过的香港特别行政区宪制性文件。"
+    },
+    "definition": {
+      "en": "The Basic Law sets out the HKSAR’s high degree of autonomy, the previous capitalist system and the relationship with the Central Authorities.",
+      "zh-HK": "《基本法》訂明香港特區的高度自治、原有資本主義制度，以及與中央的關係。",
+      "zh-CN": "《基本法》订明香港特区的高度自治、原有资本主义制度，以及与中央的关系。"
+    },
+    "example": {
+      "en": "The Basic Law came into effect on 1 July 1997.",
+      "zh-HK": "《基本法》在 1997 年 7 月 1 日生效。",
+      "zh-CN": "《基本法》在 1997 年 7 月 1 日生效。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "one-country-two-systems",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "postwar-return",
+    "term": {
+      "en": "one country, two systems",
+      "zh-HK": "一國兩制",
+      "zh-CN": "一国两制"
+    },
+    "short": {
+      "en": "The principle that Hong Kong remains part of China while keeping its previous capitalist system and way of life.",
+      "zh-HK": "香港仍是中國一部分，同時保留原有資本主義制度和生活方式的原則。",
+      "zh-CN": "香港仍是中国一部分，同时保留原有资本主义制度和生活方式的原则。"
+    },
+    "definition": {
+      "en": "‘One country, two systems’ framed the 1997 return. The Basic Law states that the previous capitalist system shall remain unchanged for 50 years.",
+      "zh-HK": "「一國兩制」構成 1997 年回歸的框架。《基本法》訂明原有資本主義制度五十年不變。",
+      "zh-CN": "「一国两制」构成 1997 年回归的框架。《基本法》订明原有资本主义制度五十年不变。"
+    },
+    "example": {
+      "en": "The HKSAR was established on 1 July 1997 under this principle.",
+      "zh-HK": "香港特區在這原則下於 1997 年 7 月 1 日成立。",
+      "zh-CN": "香港特区在这原则下于 1997 年 7 月 1 日成立。"
+    },
+    "grade": "s3"
+  },
+  {
+    "id": "popular-culture",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "noteAnchor": "popular-culture",
+    "term": {
+      "en": "popular culture",
+      "zh-HK": "普及文化",
+      "zh-CN": "普及文化"
+    },
+    "short": {
+      "en": "Everyday culture such as film, television, popular songs and comics.",
+      "zh-HK": "電影、電視、流行曲和漫畫等日常文化。",
+      "zh-CN": "电影、电视、流行曲和漫画等日常文化。"
+    },
+    "definition": {
+      "en": "Post-war Hong Kong popular culture reached local and overseas Chinese audiences and reflected refugee experience, factory work and a growing local identity.",
+      "zh-HK": "戰後香港普及文化接觸本地和海外華人觀眾，並反映難民經驗、工廠工作和逐漸形成的本地身份。",
+      "zh-CN": "战后香港普及文化接触本地和海外华人观众，并反映难民经验、工厂工作和逐渐形成的本地身份。"
+    },
+    "example": {
+      "en": "Cantonese films and later kung-fu cinema are examples of Hong Kong popular culture.",
+      "zh-HK": "粵語電影和後來的功夫片是香港普及文化的例子。",
+      "zh-CN": "粤语电影和后来的功夫片是香港普及文化的例子。"
+    },
+    "grade": "s3"
+  }
+]

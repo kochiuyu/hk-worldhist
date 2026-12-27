@@ -11,8 +11,8 @@ Live site: [https://kochiuyu.github.io/hk-worldhist/](https://kochiuyu.github.io
 ## Scope of this version
 
 - Full site shell: home, S1–S3 guides, timeline, figures, glossary, revision hub
-- Complete S1 Topics 1–4 and S2 Topics 5–8 notes, Natural Earth study maps, picture studies, comparison tables, diagrams, glossary, figures and quizzes
-- S3 Topics 9–12 listed with official titles, periods and enquiry questions, marked **Coming soon**
+- Complete S1 Topics 1–4, S2 Topics 5–8 and S3 Topics 9–12 notes, Natural Earth study maps, picture studies, comparison tables, diagrams, glossary, figures and quizzes
+- All three junior secondary grades (S1–S3) are live and complete
 
 ## Official sources
 

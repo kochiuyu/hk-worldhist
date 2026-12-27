@@ -1,0 +1,690 @@
+[
+  {
+    "id": "franz-ferdinand",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Archduke Franz Ferdinand",
+      "zh-HK": "弗朗茨．斐迪南大公",
+      "zh-CN": "弗朗茨·斐迪南大公"
+    },
+    "dates": {
+      "en": "1863–1914",
+      "zh-HK": "1863–1914 年",
+      "zh-CN": "1863–1914 年"
+    },
+    "role": {
+      "en": "Heir to the Austro-Hungarian throne",
+      "zh-HK": "奧匈帝國皇儲",
+      "zh-CN": "奥匈帝国皇储"
+    },
+    "significance": {
+      "en": "His assassination in Sarajevo on 28 June 1914 opened the July Crisis that led to the First World War.",
+      "zh-HK": "他在 1914 年 6 月 28 日於薩拉熱窩遇刺，揭開導致第一次世界大戰的七月危機。",
+      "zh-CN": "他在 1914 年 6 月 28 日于萨拉热窝遇刺，揭开导致第一次世界大战的七月危机。"
+    },
+    "question": {
+      "en": "Why is the Sarajevo assassination treated as a spark rather than the only cause of war?",
+      "zh-HK": "為甚麼薩拉熱窩遇刺被視為導火線，而不是戰爭的唯一原因？",
+      "zh-CN": "为什么萨拉热窝遇刺被视为导火线，而不是战争的唯一原因？"
+    },
+    "answer": {
+      "en": "Long-term rivalries, alliances and militarism already existed; the murder triggered the July Crisis.",
+      "zh-HK": "長期對立、同盟和軍國主義早已存在；遇刺觸發七月危機。",
+      "zh-CN": "长期对立、同盟和军国主义早已存在；遇刺触发七月危机。"
+    },
+    "noteAnchor": "wwi-outbreak"
+  },
+  {
+    "id": "woodrow-wilson",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Woodrow Wilson",
+      "zh-HK": "伍德羅．威爾遜",
+      "zh-CN": "伍德罗·威尔逊"
+    },
+    "dates": {
+      "en": "1856–1924",
+      "zh-HK": "1856–1924 年",
+      "zh-CN": "1856–1924 年"
+    },
+    "role": {
+      "en": "President of the United States",
+      "zh-HK": "美國總統",
+      "zh-CN": "美国总统"
+    },
+    "significance": {
+      "en": "Wilson led the United States into the First World War in 1917 and proposed the Fourteen Points, including a League of Nations and national self-determination.",
+      "zh-HK": "威爾遜在 1917 年領導美國參加第一次世界大戰，並提出十四項建議，包括國際聯盟和民族自決。",
+      "zh-CN": "威尔逊在 1917 年领导美国参加第一次世界大战，并提出十四项建议，包括国际联盟和民族自决。"
+    },
+    "question": {
+      "en": "What two post-war ideas are closely linked with Wilson?",
+      "zh-HK": "哪兩項戰後構想與威爾遜密切相關？",
+      "zh-CN": "哪两项战后构想与威尔逊密切相关？"
+    },
+    "answer": {
+      "en": "The League of Nations and national self-determination.",
+      "zh-HK": "國際聯盟和民族自決。",
+      "zh-CN": "国际联盟和民族自决。"
+    },
+    "noteAnchor": "versailles-interwar"
+  },
+  {
+    "id": "benito-mussolini",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Benito Mussolini",
+      "zh-HK": "貝尼托．墨索里尼",
+      "zh-CN": "贝尼托·墨索里尼"
+    },
+    "dates": {
+      "en": "1883–1945",
+      "zh-HK": "1883–1945 年",
+      "zh-CN": "1883–1945 年"
+    },
+    "role": {
+      "en": "Fascist leader of Italy",
+      "zh-HK": "意大利法西斯領袖",
+      "zh-CN": "意大利法西斯领袖"
+    },
+    "significance": {
+      "en": "Mussolini’s Fascists took power in Italy and built a totalitarian dictatorship. Italy later joined Germany as an Axis partner.",
+      "zh-HK": "墨索里尼的法西斯黨在意大利掌權，建立極權獨裁。意大利後來成為德國的軸心國夥伴。",
+      "zh-CN": "墨索里尼的法西斯党在意大利掌权，建立极权独裁。意大利后来成为德国的轴心国伙伴。"
+    },
+    "question": {
+      "en": "How does Mussolini illustrate inter-war totalitarianism?",
+      "zh-HK": "墨索里尼如何說明兩次大戰之間的極權主義？",
+      "zh-CN": "墨索里尼如何说明两次大战之间的极权主义？"
+    },
+    "answer": {
+      "en": "He led a one-party dictatorship that used propaganda and force to control society.",
+      "zh-HK": "他領導一黨獨裁，以宣傳和武力控制社會。",
+      "zh-CN": "他领导一党独裁，以宣传和武力控制社会。"
+    },
+    "noteAnchor": "totalitarianism-wwii"
+  },
+  {
+    "id": "adolf-hitler",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Adolf Hitler",
+      "zh-HK": "阿道夫．希特拉",
+      "zh-CN": "阿道夫·希特勒"
+    },
+    "dates": {
+      "en": "1889–1945",
+      "zh-HK": "1889–1945 年",
+      "zh-CN": "1889–1945 年"
+    },
+    "role": {
+      "en": "Nazi leader of Germany",
+      "zh-HK": "德國納粹領袖",
+      "zh-CN": "德国纳粹领袖"
+    },
+    "significance": {
+      "en": "Hitler took power in 1933, destroyed democracy, pursued racial persecution and launched wars of expansion that led to the Second World War in Europe.",
+      "zh-HK": "希特拉在 1933 年掌權，摧毀民主，推行種族迫害，並發動擴張戰爭，導致第二次世界大戰在歐洲爆發。",
+      "zh-CN": "希特勒在 1933 年掌权，摧毁民主，推行种族迫害，并发动扩张战争，导致第二次世界大战在欧洲爆发。"
+    },
+    "question": {
+      "en": "Why is 1933 a turning point in German history?",
+      "zh-HK": "為甚麼 1933 年是德國歷史的轉捩點？",
+      "zh-CN": "为什么 1933 年是德国历史的转折点？"
+    },
+    "answer": {
+      "en": "The Nazi Party took power and began building a totalitarian state.",
+      "zh-HK": "納粹黨掌權，開始建立極權國家。",
+      "zh-CN": "纳粹党掌权，开始建立极权国家。"
+    },
+    "noteAnchor": "totalitarianism-wwii"
+  },
+  {
+    "id": "winston-churchill",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war",
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Winston Churchill",
+      "zh-HK": "溫斯頓．邱吉爾",
+      "zh-CN": "温斯顿·丘吉尔"
+    },
+    "dates": {
+      "en": "1874–1965",
+      "zh-HK": "1874–1965 年",
+      "zh-CN": "1874–1965 年"
+    },
+    "role": {
+      "en": "British wartime prime minister and Cold War statesman",
+      "zh-HK": "英國戰時首相與冷戰政治家",
+      "zh-CN": "英国战时首相与冷战政治家"
+    },
+    "significance": {
+      "en": "Churchill led Britain for most of the Second World War. In 1946 he warned that an Iron Curtain had descended across Europe.",
+      "zh-HK": "邱吉爾在第二次世界大戰大部分時間領導英國。1946 年他警告鐵幕已降臨歐洲。",
+      "zh-CN": "丘吉尔在第二次世界大战大部分时间领导英国。1946 年他警告铁幕已降临欧洲。"
+    },
+    "question": {
+      "en": "How did Churchill’s role change from the Second World War to the early Cold War?",
+      "zh-HK": "邱吉爾的角色如何由第二次世界大戰轉到冷戰初期？",
+      "zh-CN": "丘吉尔的角色如何由第二次世界大战转到冷战初期？"
+    },
+    "answer": {
+      "en": "He moved from wartime Allied leadership to warning of post-war division in Europe.",
+      "zh-HK": "他由戰時同盟國領導，轉為警告戰後歐洲分裂。",
+      "zh-CN": "他由战时同盟国领导，转为警告战后欧洲分裂。"
+    },
+    "noteAnchor": "cold-war-causes"
+  },
+  {
+    "id": "harry-truman",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Harry S. Truman",
+      "zh-HK": "哈里．杜魯門",
+      "zh-CN": "哈里·杜鲁门"
+    },
+    "dates": {
+      "en": "1884–1972",
+      "zh-HK": "1884–1972 年",
+      "zh-CN": "1884–1972 年"
+    },
+    "role": {
+      "en": "President of the United States",
+      "zh-HK": "美國總統",
+      "zh-CN": "美国总统"
+    },
+    "significance": {
+      "en": "Truman announced the Truman Doctrine in 1947 and authorised the atomic bombs used against Japan in 1945. His presidency opened the early Cold War.",
+      "zh-HK": "杜魯門在 1947 年宣布杜魯門主義，並在 1945 年授權對日本使用原子彈。他的任期揭開冷戰初期。",
+      "zh-CN": "杜鲁门在 1947 年宣布杜鲁门主义，并在 1945 年授权对日本使用原子弹。他的任期揭开冷战初期。"
+    },
+    "question": {
+      "en": "What 1947 policy is named after Truman?",
+      "zh-HK": "哪一項 1947 年政策以杜魯門命名？",
+      "zh-CN": "哪一项 1947 年政策以杜鲁门命名？"
+    },
+    "answer": {
+      "en": "The Truman Doctrine, promising support to countries resisting communism.",
+      "zh-HK": "杜魯門主義，承諾支援抵抗共產主義的國家。",
+      "zh-CN": "杜鲁门主义，承诺支援抵抗共产主义的国家。"
+    },
+    "noteAnchor": "cold-war-causes"
+  },
+  {
+    "id": "john-f-kennedy",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "John F. Kennedy",
+      "zh-HK": "約翰．甘迺迪",
+      "zh-CN": "约翰·肯尼迪"
+    },
+    "dates": {
+      "en": "1917–1963",
+      "zh-HK": "1917–1963 年",
+      "zh-CN": "1917–1963 年"
+    },
+    "role": {
+      "en": "President of the United States",
+      "zh-HK": "美國總統",
+      "zh-CN": "美国总统"
+    },
+    "significance": {
+      "en": "Kennedy faced the Cuban Missile Crisis in 1962. The crisis is a key case study of Cold War leadership and nuclear danger.",
+      "zh-HK": "甘迺迪在 1962 年面對古巴導彈危機。這危機是冷戰領袖素質和核危險的重要個案。",
+      "zh-CN": "肯尼迪在 1962 年面对古巴导弹危机。这危机是冷战领袖素质和核危险的重要个案。"
+    },
+    "question": {
+      "en": "Why is Kennedy linked with the Cuban Missile Crisis?",
+      "zh-HK": "為甚麼甘迺迪與古巴導彈危機連在一起？",
+      "zh-CN": "为什么肯尼迪与古巴导弹危机连在一起？"
+    },
+    "answer": {
+      "en": "He was US president when Soviet missiles in Cuba brought the superpowers close to nuclear war.",
+      "zh-HK": "蘇聯在古巴部署導彈、超級大國瀕臨核戰時，他是美國總統。",
+      "zh-CN": "苏联在古巴部署导弹、超级大国濒临核战时，他是美国总统。"
+    },
+    "noteAnchor": "cold-war-leaders",
+    "extended": true
+  },
+  {
+    "id": "nikita-khrushchev",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Nikita Khrushchev",
+      "zh-HK": "尼基塔．赫魯曉夫",
+      "zh-CN": "尼基塔·赫鲁晓夫"
+    },
+    "dates": {
+      "en": "1894–1971",
+      "zh-HK": "1894–1971 年",
+      "zh-CN": "1894–1971 年"
+    },
+    "role": {
+      "en": "Soviet leader",
+      "zh-HK": "蘇聯領袖",
+      "zh-CN": "苏联领袖"
+    },
+    "significance": {
+      "en": "Khrushchev led the Soviet Union during the Berlin crises and the Cuban Missile Crisis. His decisions showed both confrontation and the search for a way out of nuclear danger.",
+      "zh-HK": "赫魯曉夫在柏林危機和古巴導彈危機期間領導蘇聯。他的決定既顯示對峙，也顯示尋找出路以避開核危險。",
+      "zh-CN": "赫鲁晓夫在柏林危机和古巴导弹危机期间领导苏联。他的决定既显示对峙，也显示寻找出路以避开核危险。"
+    },
+    "question": {
+      "en": "Which two Cold War crises are closely linked with Khrushchev?",
+      "zh-HK": "哪兩場冷戰危機與赫魯曉夫密切相關？",
+      "zh-CN": "哪两场冷战危机与赫鲁晓夫密切相关？"
+    },
+    "answer": {
+      "en": "The Berlin crises and the Cuban Missile Crisis.",
+      "zh-HK": "柏林危機和古巴導彈危機。",
+      "zh-CN": "柏林危机和古巴导弹危机。"
+    },
+    "noteAnchor": "cold-war-developments"
+  },
+  {
+    "id": "mao-zedong",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Mao Zedong",
+      "zh-HK": "毛澤東",
+      "zh-CN": "毛泽东"
+    },
+    "dates": {
+      "en": "1893–1976",
+      "zh-HK": "1893–1976 年",
+      "zh-CN": "1893–1976 年"
+    },
+    "role": {
+      "en": "Founding leader of the People’s Republic of China",
+      "zh-HK": "中華人民共和國建國領袖",
+      "zh-CN": "中华人民共和国建国领袖"
+    },
+    "significance": {
+      "en": "Mao founded the People’s Republic of China in 1949 and shaped China’s Cold War position, including the Korean War and later Sino-Soviet split.",
+      "zh-HK": "毛澤東在 1949 年建立中華人民共和國，並塑造中國的冷戰位置，包括韓戰和後來的中蘇分裂。",
+      "zh-CN": "毛泽东在 1949 年建立中华人民共和国，并塑造中国的冷战位置，包括韩战和后来的中苏分裂。"
+    },
+    "question": {
+      "en": "Why is 1949 important for China’s Cold War role?",
+      "zh-HK": "為甚麼 1949 年對中國的冷戰角色重要？",
+      "zh-CN": "为什么 1949 年对中国的冷战角色重要？"
+    },
+    "answer": {
+      "en": "The People’s Republic of China was founded, changing the balance in East Asia.",
+      "zh-HK": "中華人民共和國成立，改變東亞的力量對比。",
+      "zh-CN": "中华人民共和国成立，改变东亚的力量对比。"
+    },
+    "noteAnchor": "cold-war-leaders",
+    "extended": true
+  },
+  {
+    "id": "ho-chi-minh",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Ho Chi Minh",
+      "zh-HK": "胡志明",
+      "zh-CN": "胡志明"
+    },
+    "dates": {
+      "en": "1890–1969",
+      "zh-HK": "1890–1969 年",
+      "zh-CN": "1890–1969 年"
+    },
+    "role": {
+      "en": "Vietnamese independence and communist leader",
+      "zh-HK": "越南獨立與共產領袖",
+      "zh-CN": "越南独立与共产领袖"
+    },
+    "significance": {
+      "en": "Ho Chi Minh led Vietnamese struggle against French colonial rule and later against US involvement. He is one of the Cold War leaders named in the curriculum.",
+      "zh-HK": "胡志明領導越南反抗法國殖民統治，其後又反抗美國介入。他是課程所列的冷戰領袖之一。",
+      "zh-CN": "胡志明领导越南反抗法国殖民统治，其后又反抗美国介入。他是课程所列的冷战领袖之一。"
+    },
+    "question": {
+      "en": "How does Ho Chi Minh link decolonisation with the Cold War?",
+      "zh-HK": "胡志明如何把非殖民地化與冷戰連起來？",
+      "zh-CN": "胡志明如何把非殖民地化与冷战连起来？"
+    },
+    "answer": {
+      "en": "Vietnamese independence became entangled with Cold War rivalry and the Vietnam War.",
+      "zh-HK": "越南獨立與冷戰對峙及越南戰爭糾纏在一起。",
+      "zh-CN": "越南独立与冷战对峙及越南战争纠缠在一起。"
+    },
+    "noteAnchor": "cold-war-leaders",
+    "extended": true
+  },
+  {
+    "id": "mikhail-gorbachev",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Mikhail Gorbachev",
+      "zh-HK": "米哈伊爾．戈巴卓夫",
+      "zh-CN": "米哈伊尔·戈尔巴乔夫"
+    },
+    "dates": {
+      "en": "1931–2022",
+      "zh-HK": "1931–2022 年",
+      "zh-CN": "1931–2022 年"
+    },
+    "role": {
+      "en": "Last leader of the Soviet Union",
+      "zh-HK": "蘇聯最後一任領袖",
+      "zh-CN": "苏联最后一任领袖"
+    },
+    "significance": {
+      "en": "Gorbachev’s reforms loosened Soviet control. Eastern European communist governments fell in 1989, and the USSR collapsed in 1991.",
+      "zh-HK": "戈巴卓夫的改革鬆動蘇聯控制。東歐共產黨政府在 1989 年倒台，蘇聯在 1991 年解體。",
+      "zh-CN": "戈尔巴乔夫的改革松动苏联控制。东欧共产党政府在 1989 年倒台，苏联在 1991 年解体。"
+    },
+    "question": {
+      "en": "How did Gorbachev’s reforms affect the Cold War?",
+      "zh-HK": "戈巴卓夫的改革如何影響冷戰？",
+      "zh-CN": "戈尔巴乔夫的改革如何影响冷战？"
+    },
+    "answer": {
+      "en": "They weakened Soviet control and helped end the Cold War, while also loosening the system he led.",
+      "zh-HK": "它們削弱蘇聯控制並有助結束冷戰，同時也鬆動了他領導的體制。",
+      "zh-CN": "它们削弱苏联控制并有助结束冷战，同时也松动了他领导的体制。"
+    },
+    "noteAnchor": "end-and-post"
+  },
+  {
+    "id": "franklin-roosevelt",
+    "grade": "s3",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "name": {
+      "en": "Franklin D. Roosevelt",
+      "zh-HK": "富蘭克林．羅斯福",
+      "zh-CN": "富兰克林·罗斯福"
+    },
+    "dates": {
+      "en": "1882–1945",
+      "zh-HK": "1882–1945 年",
+      "zh-CN": "1882–1945 年"
+    },
+    "role": {
+      "en": "President of the United States",
+      "zh-HK": "美國總統",
+      "zh-CN": "美国总统"
+    },
+    "significance": {
+      "en": "Roosevelt joined Churchill in the 1941 Atlantic Charter and used the name United Nations for the wartime Allies. He died before the San Francisco Conference ended.",
+      "zh-HK": "羅斯福在 1941 年與邱吉爾提出《大西洋憲章》，並以「聯合國」稱呼戰時同盟國。他在三藩市會議結束前逝世。",
+      "zh-CN": "罗斯福在 1941 年与丘吉尔提出《大西洋宪章》，并以「联合国」称呼战时同盟国。他在旧金山会议结束前逝世。"
+    },
+    "question": {
+      "en": "How is Roosevelt linked with the founding of the UN?",
+      "zh-HK": "羅斯福如何與聯合國成立連在一起？",
+      "zh-CN": "罗斯福如何与联合国成立连在一起？"
+    },
+    "answer": {
+      "en": "He helped wartime planning, including the Atlantic Charter and the United Nations name.",
+      "zh-HK": "他參與戰時籌劃，包括《大西洋憲章》和「聯合國」名稱。",
+      "zh-CN": "他参与战时筹划，包括《大西洋宪章》和「联合国」名称。"
+    },
+    "noteAnchor": "united-nations"
+  },
+  {
+    "id": "ho-kai",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Ho Kai",
+      "zh-HK": "何啟",
+      "zh-CN": "何启"
+    },
+    "dates": {
+      "en": "1859–1914",
+      "zh-HK": "1859–1914 年",
+      "zh-CN": "1859–1914 年"
+    },
+    "role": {
+      "en": "Hong Kong Chinese lawyer and unofficial legislator",
+      "zh-HK": "香港華人律師與非官守議員",
+      "zh-CN": "香港华人律师与非官守议员"
+    },
+    "significance": {
+      "en": "Ho Kai was a leading Chinese professional who served on the Legislative Council and supported education and reform ideas in colonial Hong Kong.",
+      "zh-HK": "何啟是傑出華人專業人士，曾任立法局議員，並在殖民香港支持教育和改革思想。",
+      "zh-CN": "何启是杰出华人专业人士，曾任立法局议员，并在殖民香港支持教育和改革思想。"
+    },
+    "question": {
+      "en": "What does Ho Kai show about Chinese leadership in Hong Kong?",
+      "zh-HK": "何啟顯示香港華人領袖的甚麼特點？",
+      "zh-CN": "何启显示香港华人领袖的什么特点？"
+    },
+    "answer": {
+      "en": "Some Chinese leaders worked inside colonial institutions while also promoting community projects.",
+      "zh-HK": "部分華人領袖在殖民體制內工作，同時推動社區計劃。",
+      "zh-CN": "部分华人领袖在殖民体制内工作，同时推动社区计划。"
+    },
+    "noteAnchor": "interwar-hk"
+  },
+  {
+    "id": "wei-yuk",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Wei Yuk",
+      "zh-HK": "韋玉",
+      "zh-CN": "韦玉"
+    },
+    "dates": {
+      "en": "1849–1921",
+      "zh-HK": "1849–1921 年",
+      "zh-CN": "1849–1921 年"
+    },
+    "role": {
+      "en": "Hong Kong Chinese merchant and unofficial legislator",
+      "zh-HK": "香港華人商人與非官守議員",
+      "zh-CN": "香港华人商人与非官守议员"
+    },
+    "significance": {
+      "en": "Wei Yuk represented Chinese merchant interests on the Legislative Council and is studied with other early 20th-century Chinese leaders.",
+      "zh-HK": "韋玉在立法局代表華商利益，並與其他 20 世紀初華人領袖一起研習。",
+      "zh-CN": "韦玉在立法局代表华商利益，并与其他 20 世纪初华人领袖一起研习。"
+    },
+    "question": {
+      "en": "Why include Wei Yuk in a study of inter-war Hong Kong leadership?",
+      "zh-HK": "為甚麼在研習兩次大戰之間的香港領袖時包括韋玉？",
+      "zh-CN": "为什么在研习两次大战之间的香港领袖时包括韦玉？"
+    },
+    "answer": {
+      "en": "He shows the growing public role of the Chinese elite in colonial institutions.",
+      "zh-HK": "他顯示華人精英在殖民體制中日益擴大的公共角色。",
+      "zh-CN": "他显示华人精英在殖民体制中日益扩大的公共角色。"
+    },
+    "noteAnchor": "interwar-hk"
+  },
+  {
+    "id": "chow-shou-son",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Chow Shou-son",
+      "zh-HK": "周壽臣",
+      "zh-CN": "周寿臣"
+    },
+    "dates": {
+      "en": "1861–1959",
+      "zh-HK": "1861–1959 年",
+      "zh-CN": "1861–1959 年"
+    },
+    "role": {
+      "en": "Hong Kong Chinese official and community leader",
+      "zh-HK": "香港華人官員與社會領袖",
+      "zh-CN": "香港华人官员与社会领袖"
+    },
+    "significance": {
+      "en": "Chow Shou-son served on the Executive and Legislative Councils and is an example of Chinese elite participation in colonial government.",
+      "zh-HK": "周壽臣曾任行政局和立法局議員，是華人精英參與殖民政府的例子。",
+      "zh-CN": "周寿臣曾任行政局和立法局议员，是华人精英参与殖民政府的例子。"
+    },
+    "question": {
+      "en": "What limit should students remember when studying leaders such as Chow Shou-son?",
+      "zh-HK": "研習周壽臣等領袖時，學生應記住甚麼限制？",
+      "zh-CN": "研习周寿臣等领袖时，学生应记住什么限制？"
+    },
+    "answer": {
+      "en": "Elite success did not mean ordinary workers had equal political power.",
+      "zh-HK": "精英的成就並不表示普通工人擁有同等政治權力。",
+      "zh-CN": "精英的成就并不表示普通工人拥有同等政治权力。"
+    },
+    "noteAnchor": "interwar-hk"
+  },
+  {
+    "id": "murray-maclehose",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Murray MacLehose",
+      "zh-HK": "麥理浩",
+      "zh-CN": "麦理浩"
+    },
+    "dates": {
+      "en": "1917–2000",
+      "zh-HK": "1917–2000 年",
+      "zh-CN": "1917–2000 年"
+    },
+    "role": {
+      "en": "Governor of Hong Kong, 1971–1982",
+      "zh-HK": "1971–1982 年香港總督",
+      "zh-CN": "1971–1982 年香港总督"
+    },
+    "significance": {
+      "en": "MacLehose’s governorship is linked with public housing expansion, new towns, the ICAC and social reforms that changed post-war governance.",
+      "zh-HK": "麥理浩任內與公營房屋擴展、新市鎮、廉政公署和改變戰後管治的社會改革有關。",
+      "zh-CN": "麦理浩任内与公营房屋扩展、新市镇、廉政公署和改变战后管治的社会改革有关。"
+    },
+    "question": {
+      "en": "Which 1970s reforms are often linked with MacLehose’s years?",
+      "zh-HK": "哪些 1970 年代改革常與麥理浩年代連在一起？",
+      "zh-CN": "哪些 1970 年代改革常与麦理浩年代连在一起？"
+    },
+    "answer": {
+      "en": "Housing, new towns, education expansion and the ICAC.",
+      "zh-HK": "房屋、新市鎮、教育擴展和廉政公署。",
+      "zh-CN": "房屋、新市镇、教育扩展和廉政公署。"
+    },
+    "noteAnchor": "postwar-return"
+  },
+  {
+    "id": "deng-xiaoping",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Deng Xiaoping",
+      "zh-HK": "鄧小平",
+      "zh-CN": "邓小平"
+    },
+    "dates": {
+      "en": "1904–1997",
+      "zh-HK": "1904–1997 年",
+      "zh-CN": "1904–1997 年"
+    },
+    "role": {
+      "en": "Chinese leader associated with reform and the Hong Kong settlement",
+      "zh-HK": "與改革及香港前途安排相關的中國領導人",
+      "zh-CN": "与改革及香港前途安排相关的中国领导人"
+    },
+    "significance": {
+      "en": "Deng’s reform and opening helped Hong Kong’s later economic links with the mainland. He also set out the ‘one country, two systems’ approach used for the 1997 return.",
+      "zh-HK": "鄧小平的改革開放有助香港後來與內地的經濟聯繫。他也提出用於 1997 年回歸的「一國兩制」方針。",
+      "zh-CN": "邓小平的改革开放有助香港后来与内地的经济联系。他也提出用于 1997 年回归的「一国两制」方针。"
+    },
+    "question": {
+      "en": "How did mainland reform affect Hong Kong after the 1970s?",
+      "zh-HK": "1970 年代後內地改革如何影響香港？",
+      "zh-CN": "1970 年代后内地改革如何影响香港？"
+    },
+    "answer": {
+      "en": "It opened new trade, investment and manufacturing links across the boundary.",
+      "zh-HK": "它打開跨境的新貿易、投資和製造業聯繫。",
+      "zh-CN": "它打开跨境的新贸易、投资和制造业联系。"
+    },
+    "noteAnchor": "postwar-return"
+  },
+  {
+    "id": "tung-chee-hwa",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Tung Chee-hwa",
+      "zh-HK": "董建華",
+      "zh-CN": "董建华"
+    },
+    "dates": {
+      "en": "1937–",
+      "zh-HK": "1937 年–",
+      "zh-CN": "1937 年–"
+    },
+    "role": {
+      "en": "First Chief Executive of the HKSAR",
+      "zh-HK": "香港特區首任行政長官",
+      "zh-CN": "香港特区首任行政长官"
+    },
+    "significance": {
+      "en": "Tung Chee-hwa became the first Chief Executive when the Hong Kong Special Administrative Region was established on 1 July 1997.",
+      "zh-HK": "董建華在 1997 年 7 月 1 日香港特別行政區成立時出任首任行政長官。",
+      "zh-CN": "董建华在 1997 年 7 月 1 日香港特别行政区成立时出任首任行政长官。"
+    },
+    "question": {
+      "en": "What political change does Tung’s appointment mark?",
+      "zh-HK": "董建華的任命標誌甚麼政治轉變？",
+      "zh-CN": "董建华的任命标志什么政治转变？"
+    },
+    "answer": {
+      "en": "The end of British colonial government and the start of HKSAR administration under the Basic Law.",
+      "zh-HK": "英國殖民政府結束，以及《基本法》下特區管治開始。",
+      "zh-CN": "英国殖民政府结束，以及《基本法》下特区管治开始。"
+    },
+    "noteAnchor": "postwar-return"
+  }
+]

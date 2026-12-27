@@ -1,0 +1,359 @@
+[
+  {
+    "id": "triple-alliance-entente",
+    "topicId": "two-world-wars",
+    "section": "pre-wwi-relations",
+    "title": { "en": "Triple Alliance and Triple Entente", "zh-HK": "三國同盟與三個協約", "zh-CN": "三国同盟与三个协约" },
+    "headers": [
+      { "en": "Feature", "zh-HK": "項目", "zh-CN": "项目" },
+      { "en": "Triple Alliance", "zh-HK": "三國同盟", "zh-CN": "三国同盟" },
+      { "en": "Triple Entente", "zh-HK": "三個協約", "zh-CN": "三个协约" }
+    ],
+    "rows": [
+      [
+        { "en": "Main members", "zh-HK": "主要成員", "zh-CN": "主要成员" },
+        { "en": "Germany, Austria-Hungary, Italy", "zh-HK": "德國、奧匈帝國、意大利", "zh-CN": "德国、奥匈帝国、意大利" },
+        { "en": "France, Russia, Britain", "zh-HK": "法國、俄國、英國", "zh-CN": "法国、俄国、英国" }
+      ],
+      [
+        { "en": "Nature", "zh-HK": "性質", "zh-CN": "性质" },
+        { "en": "A formal military alliance", "zh-HK": "正式軍事同盟", "zh-CN": "正式军事同盟" },
+        { "en": "Friendly understandings, not one single treaty", "zh-HK": "友好諒解，並非單一條約", "zh-CN": "友好谅解，并非单一条约" }
+      ],
+      [
+        { "en": "1914 outcome", "zh-HK": "1914 年結果", "zh-CN": "1914 年结果" },
+        { "en": "Italy later left; the Central Powers fought the Allies", "zh-HK": "意大利後來退出；同盟國與協約國作戰", "zh-CN": "意大利后来退出；同盟国与协约国作战" },
+        { "en": "Became the core of the Allied side", "zh-HK": "成為協約國一方的核心", "zh-CN": "成为协约国一方的核心" }
+      ]
+    ],
+    "detail": { "en": "Alliance systems made a Balkan crisis more likely to become a general European war.", "zh-HK": "同盟體系使巴爾幹危機更容易演變成全歐戰爭。", "zh-CN": "同盟体系使巴尔干危机更容易演变成全欧战争。" }
+  },
+  {
+    "id": "wwi-vs-wwii",
+    "topicId": "two-world-wars",
+    "section": "totalitarianism-wwii",
+    "title": { "en": "The two world wars compared", "zh-HK": "兩次世界大戰比較", "zh-CN": "两次世界大战比较" },
+    "headers": [
+      { "en": "Feature", "zh-HK": "項目", "zh-CN": "项目" },
+      { "en": "First World War", "zh-HK": "第一次世界大戰", "zh-CN": "第一次世界大战" },
+      { "en": "Second World War", "zh-HK": "第二次世界大戰", "zh-CN": "第二次世界大战" }
+    ],
+    "rows": [
+      [
+        { "en": "Years", "zh-HK": "年代", "zh-CN": "年代" },
+        { "en": "1914–1918", "zh-HK": "1914–1918 年", "zh-CN": "1914–1918 年" },
+        { "en": "1939–1945 in Europe; fighting in Asia began earlier", "zh-HK": "歐洲戰場 1939–1945 年；亞洲戰事更早開始", "zh-CN": "欧洲战场 1939–1945 年；亚洲战事更早开始" }
+      ],
+      [
+        { "en": "Main camps", "zh-HK": "主要陣營", "zh-CN": "主要阵营" },
+        { "en": "Allies against the Central Powers", "zh-HK": "協約國對抗同盟國", "zh-CN": "协约国对抗同盟国" },
+        { "en": "Allies against the Axis Powers", "zh-HK": "盟國對抗軸心國", "zh-CN": "盟国对抗轴心国" }
+      ],
+      [
+        { "en": "Peace settlement", "zh-HK": "和平安排", "zh-CN": "和平安排" },
+        { "en": "Treaty of Versailles and the League of Nations", "zh-HK": "《凡爾賽條約》與國際聯盟", "zh-CN": "《凡尔赛条约》与国际联盟" },
+        { "en": "United Nations; occupation of Germany and Japan", "zh-HK": "聯合國；佔領德國和日本", "zh-CN": "联合国；占领德国和日本" }
+      ]
+    ],
+    "detail": { "en": "The Second World War grew partly from unfinished problems of the first, including resentment, economic crisis and failed collective security.", "zh-HK": "第二次世界大戰部分源於第一次大戰未解決的問題，包括怨恨、經濟危機和集體安全失敗。", "zh-CN": "第二次世界大战部分源于第一次大战未解决的问题，包括怨恨、经济危机和集体安全失败。" }
+  },
+  {
+    "id": "fascism-nazism-militarism",
+    "topicId": "two-world-wars",
+    "section": "totalitarianism-wwii",
+    "title": { "en": "Fascism, Nazism and Japanese militarism", "zh-HK": "法西斯主義、納粹主義與日本軍國主義", "zh-CN": "法西斯主义、纳粹主义与日本军国主义" },
+    "headers": [
+      { "en": "Feature", "zh-HK": "項目", "zh-CN": "项目" },
+      { "en": "Italian Fascism", "zh-HK": "意大利法西斯主義", "zh-CN": "意大利法西斯主义" },
+      { "en": "German Nazism", "zh-HK": "德國納粹主義", "zh-CN": "德国纳粹主义" },
+      { "en": "Japanese militarism", "zh-HK": "日本軍國主義", "zh-CN": "日本军国主义" }
+    ],
+    "rows": [
+      [
+        { "en": "Leader or centre", "zh-HK": "領袖或中心", "zh-CN": "领袖或中心" },
+        { "en": "Mussolini and the Fascist Party", "zh-HK": "墨索里尼與法西斯黨", "zh-CN": "墨索里尼与法西斯党" },
+        { "en": "Hitler and the Nazi Party", "zh-HK": "希特拉與納粹黨", "zh-CN": "希特勒与纳粹党" },
+        { "en": "Military leaders and expansionists", "zh-HK": "軍人領袖與擴張派", "zh-CN": "军人领袖与扩张派" }
+      ],
+      [
+        { "en": "Key ideas", "zh-HK": "主要主張", "zh-CN": "主要主张" },
+        { "en": "One-party rule, nationalism, war as glory", "zh-HK": "一黨專政、民族主義、歌頌戰爭", "zh-CN": "一党专政、民族主义、歌颂战争" },
+        { "en": "Racial ideology, dictatorship, living space", "zh-HK": "種族意識形態、獨裁、生存空間", "zh-CN": "种族意识形态、独裁、生存空间" },
+        { "en": "Military control and empire in Asia", "zh-HK": "軍人干政與在亞洲建立帝國", "zh-CN": "军人干政与在亚洲建立帝国" }
+      ],
+      [
+        { "en": "Aggression", "zh-HK": "侵略", "zh-CN": "侵略" },
+        { "en": "Invasion of Ethiopia, 1935", "zh-HK": "1935 年入侵埃塞俄比亞", "zh-CN": "1935 年入侵埃塞俄比亚" },
+        { "en": "Rearmament, Austria, Czechoslovakia, Poland", "zh-HK": "重整軍備、奧地利、捷克斯洛伐克、波蘭", "zh-CN": "重整军备、奥地利、捷克斯洛伐克、波兰" },
+        { "en": "Manchuria 1931; full war in China 1937", "zh-HK": "1931 年侵佔東北；1937 年全面侵華", "zh-CN": "1931 年侵占东北；1937 年全面侵华" }
+      ]
+    ],
+    "detail": { "en": "These regimes rejected liberal democracy and used force. Their expansion helped cause the Second World War.", "zh-HK": "這些政權否定自由民主並使用武力。它們的擴張促成第二次世界大戰。", "zh-CN": "这些政权否定自由民主并使用武力。它们的扩张促成第二次世界大战。" }
+  },
+  {
+    "id": "western-eastern-bloc",
+    "topicId": "cold-war",
+    "section": "cold-war-causes",
+    "title": { "en": "US-led Western bloc and Soviet-led Eastern bloc", "zh-HK": "美國領導的西方陣營與蘇聯領導的東方陣營", "zh-CN": "美国领导的西方阵营与苏联领导的东方阵营" },
+    "headers": [
+      { "en": "Feature", "zh-HK": "項目", "zh-CN": "项目" },
+      { "en": "Western bloc", "zh-HK": "西方陣營", "zh-CN": "西方阵营" },
+      { "en": "Eastern bloc", "zh-HK": "東方陣營", "zh-CN": "东方阵营" }
+    ],
+    "rows": [
+      [
+        { "en": "Leading power", "zh-HK": "領導國家", "zh-CN": "领导国家" },
+        { "en": "United States", "zh-HK": "美國", "zh-CN": "美国" },
+        { "en": "Soviet Union", "zh-HK": "蘇聯", "zh-CN": "苏联" }
+      ],
+      [
+        { "en": "Ideology", "zh-HK": "意識形態", "zh-CN": "意识形态" },
+        { "en": "Liberal democracy and capitalism", "zh-HK": "自由民主與資本主義", "zh-CN": "自由民主与资本主义" },
+        { "en": "Communist one-party rule", "zh-HK": "共產黨一黨領導", "zh-CN": "共产党一党领导" }
+      ],
+      [
+        { "en": "Alliance", "zh-HK": "同盟", "zh-CN": "同盟" },
+        { "en": "NATO, 1949", "zh-HK": "北大西洋公約組織，1949 年", "zh-CN": "北大西洋公约组织，1949 年" },
+        { "en": "Warsaw Treaty Organisation, 1955", "zh-HK": "華沙條約組織，1955 年", "zh-CN": "华沙条约组织，1955 年" }
+      ],
+      [
+        { "en": "Economic plan", "zh-HK": "經濟計劃", "zh-CN": "经济计划" },
+        { "en": "Marshall Plan, 1947", "zh-HK": "馬歇爾計劃，1947 年", "zh-CN": "马歇尔计划，1947 年" },
+        { "en": "Molotov Plan, 1949", "zh-HK": "莫洛托夫計劃，1949 年", "zh-CN": "莫洛托夫计划，1949 年" }
+      ]
+    ],
+    "detail": { "en": "The Cold War was a long confrontation without direct full-scale war between the two superpowers.", "zh-HK": "冷戰是兩個超級大國之間長期對峙，但沒有直接全面開戰。", "zh-CN": "冷战是两个超级大国之间长期对峙，但没有直接全面开战。" }
+  },
+  {
+    "id": "cold-war-crises-table",
+    "topicId": "cold-war",
+    "section": "cold-war-developments",
+    "title": { "en": "Major Cold War crises", "zh-HK": "冷戰主要危機", "zh-CN": "冷战主要危机" },
+    "headers": [
+      { "en": "Crisis", "zh-HK": "危機", "zh-CN": "危机" },
+      { "en": "Years", "zh-HK": "年代", "zh-CN": "年代" },
+      { "en": "What students should remember", "zh-HK": "溫習重點", "zh-CN": "温习重点" }
+    ],
+    "rows": [
+      [
+        { "en": "Berlin Blockade", "zh-HK": "柏林封鎖", "zh-CN": "柏林封锁" },
+        { "en": "1948–49", "zh-HK": "1948–49 年", "zh-CN": "1948–49 年" },
+        { "en": "The USSR blocked West Berlin; the West supplied the city by air.", "zh-HK": "蘇聯封鎖西柏林；西方以空運供應城市。", "zh-CN": "苏联封锁西柏林；西方以空运供应城市。" }
+      ],
+      [
+        { "en": "Korean War", "zh-HK": "韓戰", "zh-CN": "韩战" },
+        { "en": "1950–53", "zh-HK": "1950–53 年", "zh-CN": "1950–53 年" },
+        { "en": "A hot war on a divided peninsula; it ended in an armistice.", "zh-HK": "分裂半島上的熱戰；以停戰結束。", "zh-CN": "分裂半岛上的热战；以停战结束。" }
+      ],
+      [
+        { "en": "Cuban Missile Crisis", "zh-HK": "古巴導彈危機", "zh-CN": "古巴导弹危机" },
+        { "en": "1962", "zh-HK": "1962 年", "zh-CN": "1962 年" },
+        { "en": "Soviet missiles in Cuba brought the world close to nuclear war.", "zh-HK": "蘇聯在古巴部署導彈，使世界瀕臨核戰。", "zh-CN": "苏联在古巴部署导弹，使世界濒临核战。" }
+      ],
+      [
+        { "en": "Vietnam War", "zh-HK": "越戰", "zh-CN": "越战" },
+        { "en": "1965–75", "zh-HK": "1965–75 年", "zh-CN": "1965–75 年" },
+        { "en": "US combat involvement ended without stopping communist victory in 1975.", "zh-HK": "美國參戰未能阻止 1975 年共產黨勝利。", "zh-CN": "美国参战未能阻止 1975 年共产党胜利。" }
+      ]
+    ],
+    "detail": { "en": "These crises show how Cold War rivalry became regional wars and nuclear danger.", "zh-HK": "這些危機顯示冷戰對峙如何變成地區戰爭和核戰危險。", "zh-CN": "这些危机显示冷战对峙如何变成地区战争和核战危险。" }
+  },
+  {
+    "id": "cold-war-vs-post",
+    "topicId": "cold-war",
+    "section": "end-and-post",
+    "title": { "en": "Cold War and post-Cold War international order", "zh-HK": "冷戰與後冷戰國際秩序", "zh-CN": "冷战与后冷战国际秩序" },
+    "headers": [
+      { "en": "Feature", "zh-HK": "項目", "zh-CN": "项目" },
+      { "en": "Cold War", "zh-HK": "冷戰", "zh-CN": "冷战" },
+      { "en": "Post-Cold War", "zh-HK": "後冷戰", "zh-CN": "后冷战" }
+    ],
+    "rows": [
+      [
+        { "en": "Structure", "zh-HK": "格局", "zh-CN": "格局" },
+        { "en": "Bipolar: US and USSR", "zh-HK": "兩極：美國與蘇聯", "zh-CN": "两极：美国与苏联" },
+        { "en": "More regional powers and emerging economies", "zh-HK": "更多區域力量與新興經濟體", "zh-CN": "更多区域力量与新兴经济体" }
+      ],
+      [
+        { "en": "Europe", "zh-HK": "歐洲", "zh-CN": "欧洲" },
+        { "en": "Divided Germany and the Iron Curtain", "zh-HK": "德國分裂與鐵幕", "zh-CN": "德国分裂与铁幕" },
+        { "en": "German reunification; EU growth", "zh-HK": "德國統一；歐盟發展", "zh-CN": "德国统一；欧盟发展" }
+      ],
+      [
+        { "en": "New dangers", "zh-HK": "新的危險", "zh-CN": "新的危险" },
+        { "en": "Nuclear rivalry and proxy wars", "zh-HK": "核武對峙與代理人戰爭", "zh-CN": "核武对峙与代理人战争" },
+        { "en": "Regional wars and terrorism, such as 11 September 2001", "zh-HK": "區域戰爭與恐怖主義，例如 2001 年 911 事件", "zh-CN": "区域战争与恐怖主义，例如 2001 年 911 事件" }
+      ]
+    ],
+    "detail": { "en": "The end of the Cold War did not end conflict. It changed the main sources of tension.", "zh-HK": "冷戰結束並沒有終結衝突，而是改變了緊張的主要來源。", "zh-CN": "冷战结束并没有终结冲突，而是改变了紧张的主要来源。" }
+  },
+  {
+    "id": "league-vs-un",
+    "topicId": "international-cooperation",
+    "section": "united-nations",
+    "title": { "en": "League of Nations and United Nations", "zh-HK": "國際聯盟與聯合國", "zh-CN": "国际联盟与联合国" },
+    "headers": [
+      { "en": "Feature", "zh-HK": "項目", "zh-CN": "项目" },
+      { "en": "League of Nations", "zh-HK": "國際聯盟", "zh-CN": "国际联盟" },
+      { "en": "United Nations", "zh-HK": "聯合國", "zh-CN": "联合国" }
+    ],
+    "rows": [
+      [
+        { "en": "Founded", "zh-HK": "成立", "zh-CN": "成立" },
+        { "en": "1920, after the First World War", "zh-HK": "1920 年，第一次世界大戰後", "zh-CN": "1920 年，第一次世界大战后" },
+        { "en": "1945, after the Second World War", "zh-HK": "1945 年，第二次世界大戰後", "zh-CN": "1945 年，第二次世界大战后" }
+      ],
+      [
+        { "en": "Great-power support", "zh-HK": "大國支持", "zh-CN": "大国支持" },
+        { "en": "The United States never joined", "zh-HK": "美國從未加入", "zh-CN": "美国从未加入" },
+        { "en": "The United States and other major powers were founding members", "zh-HK": "美國及其他大國是創始成員", "zh-CN": "美国及其他大国是创始成员" }
+      ],
+      [
+        { "en": "Record on aggression", "zh-HK": "對付侵略的紀錄", "zh-CN": "对付侵略的纪录" },
+        { "en": "Failed to stop Japan, Italy and Germany in the 1930s", "zh-HK": "未能阻止 1930 年代日本、意大利和德國的侵略", "zh-CN": "未能阻止 1930 年代日本、意大利和德国的侵略" },
+        { "en": "Has peacekeeping and a Security Council, but veto power can block action", "zh-HK": "有維持和平行動和安全理事會，但否決權可阻止行動", "zh-CN": "有维持和平行动和安全理事会，但否决权可阻止行动" }
+      ]
+    ],
+    "detail": { "en": "The UN learned from the League, but it still depends on member states, especially the permanent members of the Security Council.", "zh-HK": "聯合國吸取國際聯盟的教訓，但仍依靠成員國，尤其是安全理事會常任理事國。", "zh-CN": "联合国吸取国际联盟的教训，但仍依靠成员国，尤其是安全理事会常任理事国。" }
+  },
+  {
+    "id": "un-main-organs",
+    "topicId": "international-cooperation",
+    "section": "united-nations",
+    "title": { "en": "Main organs of the United Nations", "zh-HK": "聯合國主要機關", "zh-CN": "联合国主要机关" },
+    "headers": [
+      { "en": "Organ", "zh-HK": "機關", "zh-CN": "机关" },
+      { "en": "Main work", "zh-HK": "主要工作", "zh-CN": "主要工作" }
+    ],
+    "rows": [
+      [
+        { "en": "General Assembly", "zh-HK": "大會", "zh-CN": "大会" },
+        { "en": "All members debate and pass resolutions", "zh-HK": "全體會員辯論並通過決議", "zh-CN": "全体会员辩论并通过决议" }
+      ],
+      [
+        { "en": "Security Council", "zh-HK": "安全理事會", "zh-CN": "安全理事会" },
+        { "en": "Peace and security; five permanent members have a veto", "zh-HK": "和平與安全；五個常任理事國有否決權", "zh-CN": "和平与安全；五个常任理事国有否决权" }
+      ],
+      [
+        { "en": "Economic and Social Council", "zh-HK": "經濟及社會理事會", "zh-CN": "经济及社会理事会" },
+        { "en": "Coordinates economic, social and humanitarian work", "zh-HK": "協調經濟、社會和人道工作", "zh-CN": "协调经济、社会和人道工作" }
+      ],
+      [
+        { "en": "International Court of Justice", "zh-HK": "國際法院", "zh-CN": "国际法院" },
+        { "en": "Settles legal disputes between states", "zh-HK": "審理國家之間的法律爭端", "zh-CN": "审理国家之间的法律争端" }
+      ],
+      [
+        { "en": "Secretariat", "zh-HK": "秘書處", "zh-CN": "秘书处" },
+        { "en": "Daily administration under the Secretary-General", "zh-HK": "在秘書長領導下處理日常行政", "zh-CN": "在秘书长领导下处理日常行政" }
+      ]
+    ],
+    "detail": { "en": "The Trusteeship Council also existed to supervise trust territories. Students should know that UN work is wider than peacekeeping.", "zh-HK": "托管理事會曾負責監督託管領土。學生應知道聯合國工作不限於維持和平。", "zh-CN": "托管理事会曾负责监督托管领土。学生应知道联合国工作不限于维持和平。" }
+  },
+  {
+    "id": "regional-vs-ngo",
+    "topicId": "international-cooperation",
+    "section": "regional-ngos",
+    "title": { "en": "Regional organisations and international NGOs", "zh-HK": "區域性組織與國際非政府組織", "zh-CN": "区域性组织与国际非政府组织" },
+    "headers": [
+      { "en": "Feature", "zh-HK": "項目", "zh-CN": "项目" },
+      { "en": "Regional organisations", "zh-HK": "區域性組織", "zh-CN": "区域性组织" },
+      { "en": "International NGOs", "zh-HK": "國際非政府組織", "zh-CN": "国际非政府组织" }
+    ],
+    "rows": [
+      [
+        { "en": "Members", "zh-HK": "成員", "zh-CN": "成员" },
+        { "en": "Governments, such as the EU and ASEAN", "zh-HK": "政府，例如歐盟和東盟", "zh-CN": "政府，例如欧盟和东盟" },
+        { "en": "Non-profit groups, such as the ICRC, Oxfam and MSF", "zh-HK": "非牟利團體，例如紅十字國際委員會、樂施會和無國界醫生", "zh-CN": "非牟利团体，例如红十字国际委员会、乐施会和无国界医生" }
+      ],
+      [
+        { "en": "Typical work", "zh-HK": "典型工作", "zh-CN": "典型工作" },
+        { "en": "Trade, mobility, health, environment and education", "zh-HK": "貿易、人口流動、醫療、環境和教育", "zh-CN": "贸易、人口流动、医疗、环境和教育" },
+        { "en": "Disaster relief, medical aid, development and advocacy", "zh-HK": "賑災、醫療援助、發展與倡議", "zh-CN": "赈灾、医疗援助、发展与倡议" }
+      ]
+    ],
+    "detail": { "en": "Both kinds of organisation try to solve problems that one country cannot solve alone.", "zh-HK": "兩類組織都嘗試解決個別國家無法獨自處理的問題。", "zh-CN": "两类组织都尝试解决个别国家无法独自处理的问题。" }
+  },
+  {
+    "id": "hk-economy-stages",
+    "topicId": "hong-kong-20th-century",
+    "section": "postwar-return",
+    "title": { "en": "Hong Kong’s economic transformation", "zh-HK": "香港經濟轉型", "zh-CN": "香港经济转型" },
+    "headers": [
+      { "en": "Stage", "zh-HK": "階段", "zh-CN": "阶段" },
+      { "en": "Period", "zh-HK": "時期", "zh-CN": "时期" },
+      { "en": "Main feature", "zh-HK": "主要特徵", "zh-CN": "主要特征" }
+    ],
+    "rows": [
+      [
+        { "en": "Entrepôt", "zh-HK": "轉口港", "zh-CN": "转口港" },
+        { "en": "Before and just after the war", "zh-HK": "戰前及戰後初期", "zh-CN": "战前及战后初期" },
+        { "en": "Harbour trade linking China and world markets", "zh-HK": "港口貿易連接中國與世界市場", "zh-CN": "港口贸易连接中国与世界市场" }
+      ],
+      [
+        { "en": "Industrial centre", "zh-HK": "工業中心", "zh-CN": "工业中心" },
+        { "en": "1950s–1970s", "zh-HK": "1950 至 1970 年代", "zh-CN": "1950 至 1970 年代" },
+        { "en": "Textiles, garments, plastics and light industry", "zh-HK": "紡織、成衣、塑膠與輕工業", "zh-CN": "纺织、成衣、塑料与轻工业" }
+      ],
+      [
+        { "en": "Financial and service centre", "zh-HK": "金融與服務中心", "zh-CN": "金融与服务中心" },
+        { "en": "1970s to the present", "zh-HK": "1970 年代至今", "zh-CN": "1970 年代至今" },
+        { "en": "Banking, trade services and links with reform-era mainland China", "zh-HK": "銀行、貿易服務，以及與改革開放後內地的聯繫", "zh-CN": "银行、贸易服务，以及与改革开放后内地的联系" }
+      ]
+    ],
+    "detail": { "en": "The curriculum asks students to trace this shift from entrepôt to industry, then to an international financial centre.", "zh-HK": "課程要求學生追溯由轉口港到工業中心，再到國際金融中心的轉變。", "zh-CN": "课程要求学生追溯由转口港到工业中心，再到国际金融中心的转变。" }
+  },
+  {
+    "id": "hk-housing-education-gov",
+    "topicId": "hong-kong-20th-century",
+    "section": "postwar-return",
+    "title": { "en": "Post-war housing, education and governance", "zh-HK": "戰後房屋、教育與管治", "zh-CN": "战后房屋、教育与管治" },
+    "headers": [
+      { "en": "Area", "zh-HK": "範疇", "zh-CN": "范畴" },
+      { "en": "Milestone", "zh-HK": "里程碑", "zh-CN": "里程碑" }
+    ],
+    "rows": [
+      [
+        { "en": "Housing", "zh-HK": "房屋", "zh-CN": "房屋" },
+        { "en": "Public housing from the 1950s after the Shek Kip Mei fire; new towns later", "zh-HK": "1950 年代石硤尾大火後發展公營房屋；其後興建新市鎮", "zh-CN": "1950 年代石硖尾大火后发展公营房屋；其后兴建新市镇" }
+      ],
+      [
+        { "en": "Education", "zh-HK": "教育", "zh-CN": "教育" },
+        { "en": "Nine-year free education from 1978; post-secondary expansion in the 1980s–90s", "zh-HK": "1978 年起九年免費教育；1980 至 90 年代擴展專上教育", "zh-CN": "1978 年起九年免费教育；1980 至 90 年代扩展专上教育" }
+      ],
+      [
+        { "en": "Governance", "zh-HK": "管治", "zh-CN": "管治" },
+        { "en": "District administration in the 1960s; ICAC in 1974; representative government in the 1980s", "zh-HK": "1960 年代地方行政；1974 年成立廉政公署；1980 年代發展代議政制", "zh-CN": "1960 年代地方行政；1974 年成立廉政公署；1980 年代发展代议政制" }
+      ],
+      [
+        { "en": "Return", "zh-HK": "回歸", "zh-CN": "回归" },
+        { "en": "Sino-British Joint Declaration 1984; Basic Law 1990; HKSAR 1997", "zh-HK": "1984 年《中英聯合聲明》；1990 年《基本法》；1997 年香港特別行政區", "zh-CN": "1984 年《中英联合声明》；1990 年《基本法》；1997 年香港特别行政区" }
+      ]
+    ],
+    "detail": { "en": "Modernisation in Hong Kong was social and political as well as economic.", "zh-HK": "香港的現代化包括社會和政治，而不只是經濟。", "zh-CN": "香港的现代化包括社会和政治，而不只是经济。" }
+  },
+  {
+    "id": "hk-interwar-occupation-postwar",
+    "topicId": "hong-kong-20th-century",
+    "section": "japanese-occupation",
+    "title": { "en": "Hong Kong across three 20th-century periods", "zh-HK": "20 世紀香港三個時期", "zh-CN": "20 世纪香港三个时期" },
+    "headers": [
+      { "en": "Period", "zh-HK": "時期", "zh-CN": "时期" },
+      { "en": "Main developments", "zh-HK": "主要發展", "zh-CN": "主要发展" }
+    ],
+    "rows": [
+      [
+        { "en": "Inter-war years", "zh-HK": "兩次大戰之間", "zh-CN": "两次大战之间" },
+        { "en": "Local industry grew; Chinese elites entered councils, banks and social organisations.", "zh-HK": "本地工業發展；華人精英進入議會、銀行和社會組織。", "zh-CN": "本地工业发展；华人精英进入议会、银行和社会组织。" }
+      ],
+      [
+        { "en": "Japanese occupation", "zh-HK": "日佔時期", "zh-CN": "日占时期" },
+        { "en": "From December 1941 to August 1945 people faced shortages, military yen and harsh rule.", "zh-HK": "1941 年 12 月至 1945 年 8 月，市民面對物資短缺、軍票和嚴苛統治。", "zh-CN": "1941 年 12 月至 1945 年 8 月，市民面对物资短缺、军票和严苛统治。" }
+      ],
+      [
+        { "en": "Post-war decades", "zh-HK": "戰後數十年", "zh-CN": "战后数十年" },
+        { "en": "Industry, housing, education and later finance transformed daily life before the 1997 return.", "zh-HK": "工業、房屋、教育及後來的金融業改變日常生活，直至 1997 年回歸。", "zh-CN": "工业、房屋、教育及后来的金融业改变日常生活，直至 1997 年回归。" }
+      ]
+    ],
+    "detail": { "en": "The occupation was a sharp break, but post-war recovery used both local skills and a changing world economy.", "zh-HK": "日佔是明顯的斷裂，但戰後復原同時依靠本地技能和轉變中的世界經濟。", "zh-CN": "日占是明显的断裂，但战后复原同时依靠本地技能和转变中的世界经济。" }
+  }
+]
