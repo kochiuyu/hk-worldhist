@@ -62,7 +62,45 @@
             "zh-HK": "三個協約",
             "zh-CN": "三个协约"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "German unification changes the balance",
+              "zh-HK": "德意志統一改變均勢",
+              "zh-CN": "德意志统一改变均势"
+            },
+            "text": {
+              "en": "After defeating France, German princes proclaimed a new empire at Versailles. Germany acquired Alsace and part of Lorraine. A more populous industrial power now stood on France’s eastern frontier. French leaders sought partners abroad, while German leaders feared having to fight France and Russia at once. Notice the double effect of an alliance. It could make an attack on either partner less likely while persuading an outsider that it was being surrounded.",
+              "zh-HK": "德意志各邦在擊敗法國後於凡爾賽宣告成立帝國。德國取得阿爾薩斯及洛林部分地區，法國東面出現人口眾多的工業強國。法國領袖向外尋求伙伴，德國領袖則怕同時與法俄作戰。結盟有雙重作用，既可降低盟國遇襲的機會，也可使外國覺得受到包圍。",
+              "zh-CN": "德意志各邦在击败法国后于凡尔赛宣告成立帝国。德国取得阿尔萨斯及洛林部分地区，法国东面出现人口众多的工业强国。法国领袖向外寻求伙伴，德国领袖则怕同时与法俄作战。结盟有双重作用，既可降低盟国遇袭的机会，也可使外国觉得受到包围。"
+            }
+          },
+          {
+            "title": {
+              "en": "HMS Dreadnought enters service",
+              "zh-HK": "無畏號服役",
+              "zh-CN": "无畏号服役"
+            },
+            "text": {
+              "en": "Britain launched a battleship with a uniform battery of heavy guns and turbine engines. Its speed and firepower made older ships less valuable. Germany saw an opportunity to catch up by building the new type. Britain depended on imported food and sea routes across an empire, so a fleet based nearby in the North Sea seemed especially dangerous. Counting ships alone misses the importance of where they were stationed and what each government believed they could do.",
+              "zh-HK": "英國新戰艦配備統一口徑的重炮及渦輪引擎。其速度及火力令舊艦價值下降。德國視建造新式軍艦為趕上的機會。英國依賴進口糧食及帝國航線，故附近北海的艦隊尤其具威脅。只算數量會忽略部署位置及各國對軍艦作用的判斷。",
+              "zh-CN": "英国新战舰配备统一口径的重炮及涡轮引擎。其速度及火力令旧舰价值下降。德国视建造新式军舰为赶上的机会。英国依赖进口粮食及帝国航线，故附近北海的舰队尤其具威胁。只算数量会忽略部署位置及各国对军舰作用的判断。"
+            }
+          },
+          {
+            "title": {
+              "en": "Annexation of Bosnia and Herzegovina",
+              "zh-HK": "吞併波斯尼亞和黑塞哥維那",
+              "zh-CN": "吞并波斯尼亚和黑塞哥维那"
+            },
+            "text": {
+              "en": "Austria-Hungary formally annexed provinces it had administered since 1878. Many Serb nationalists hoped instead to unite South Slavs across existing frontiers. The same territory could be described as a security buffer by officials in Vienna and as land denied to a future national community by their opponents. Serbia’s gains in the Balkan Wars of 1912–13 sharpened that conflict. These differences help explain the response to the assassination but do not excuse attacks on civilians.",
+              "zh-HK": "奧匈帝國正式吞併自1878年管理的兩省。許多塞族民族主義者則希望跨越邊界統一南斯拉夫人。維也納官員視該地為安全緩衝，對手則視為未來民族國家應得的土地。1912至1913年巴爾幹戰爭後塞爾維亞擴張，令矛盾加深。這有助解釋刺殺後的反應，卻不能為襲擊平民辯護。",
+              "zh-CN": "奥匈帝国正式吞并自1878年管理的两省。许多塞族民族主义者则希望跨越边界统一南斯拉夫人。维也纳官员视该地为安全缓冲，对手则视为未来民族国家应得的土地。1912至1913年巴尔干战争后塞尔维亚扩张，令矛盾加深。这有助解释刺杀后的反应，却不能为袭击平民辩护。"
+            }
+          }
+        ]
       },
       {
         "id": "wwi-outbreak",
@@ -119,7 +157,57 @@
             "zh-HK": "總體戰",
             "zh-CN": "总体战"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "The ultimatum of 23 July",
+              "zh-HK": "七月二十三日最後通牒",
+              "zh-CN": "七月二十三日最后通牒"
+            },
+            "text": {
+              "en": "Austria-Hungary allowed Serbia 48 hours to answer a list of demands. Serbia accepted much of it but objected to participation by Austrian officials in judicial investigations on Serbian soil. Vienna declared war on 28 July. Russia mobilised and Germany declared war on Russia on 1 August and France on 3 August. Britain entered on 4 August after Germany invaded neutral Belgium. Italy stayed neutral in 1914 despite being in the Triple Alliance. It regarded the alliance as defensive. Its choice is evidence against the idea that every treaty automatically required war.",
+              "zh-HK": "奧匈帝國限塞爾維亞四十八小時內答覆多項要求。塞方接受大部分條件，卻反對奧方官員在塞國境內參與司法調查。奧匈於7月28日宣戰。俄國動員，德國於8月1日及3日先後向俄法宣戰。德國入侵中立的比利時後，英國於4日參戰。三國同盟成員意大利認為同盟屬防禦性質，1914年保持中立，說明條約不一定自動導致戰爭。",
+              "zh-CN": "奥匈帝国限塞尔维亚四十八小时内答复多项要求。塞方接受大部分条件，却反对奥方官员在塞国境内参与司法调查。奥匈于7月28日宣战。俄国动员，德国于8月1日及3日先后向俄法宣战。德国入侵中立的比利时后，英国于4日参战。三国同盟成员意大利认为同盟属防御性质，1914年保持中立，说明条约不一定自动导致战争。"
+            }
+          },
+          {
+            "title": {
+              "en": "The Marne and the end of a short-war plan",
+              "zh-HK": "馬恩河與速戰計劃受挫",
+              "zh-CN": "马恩河与速战计划受挫"
+            },
+            "text": {
+              "en": "German planners hoped to defeat France quickly before turning east. The advance through Belgium lengthened supply lines and exposed gaps between armies. French and British forces counterattacked on the Marne in September. Both sides then tried to outflank the other until continuous defences reached the Channel coast. Trenches protected soldiers from fragments, yet a man climbing out had to cross open ground under observation. On the eastern front greater distances and lower troop density left more room for movement.",
+              "zh-HK": "德軍希望迅速擊敗法國再轉向東方。經比利時推進拉長補給線，也暴露各軍之間的空隙。九月法英聯軍在馬恩河反擊。雙方嘗試包抄，直至連續防線伸延到海峽沿岸。戰壕可阻擋彈片，士兵爬出後卻須在敵人監視下穿越空地。東線距離較遠、兵力密度較低，機動空間較大。",
+              "zh-CN": "德军希望迅速击败法国再转向东方。经比利时推进拉长补给线，也暴露各军之间的空隙。九月法英联军在马恩河反击。双方尝试包抄，直至连续防线伸延到海峡沿岸。战壕可阻挡弹片，士兵爬出后却须在敌人监视下穿越空地。东线距离较远、兵力密度较低，机动空间较大。"
+            }
+          },
+          {
+            "title": {
+              "en": "US entry and Russian revolution",
+              "zh-HK": "美國參戰與俄國革命",
+              "zh-CN": "美国参战与俄国革命"
+            },
+            "text": {
+              "en": "Germany resumed unrestricted submarine attacks to cut Britain’s supplies. Sinking merchant ships also endangered neutral Americans. Publication of the Zimmermann telegram, proposing a German alliance with Mexico if the United States entered the war, added to the anger. Congress declared war in April. In Russia the Bolsheviks seized power later that year and promised peace. Germany could transfer soldiers west after Russia withdrew, but a growing number of Americans were crossing the Atlantic. The timing of reinforcements mattered as much as their final numbers.",
+              "zh-HK": "德國恢復無限制潛艇戰，企圖截斷英國補給。擊沉商船也危及中立的美國人。齊默爾曼電報曝光，揭示若美國參戰德國建議與墨西哥結盟，激起更大憤怒。美國國會四月宣戰。俄國布爾什維克同年稍後奪權，承諾和平。俄國退出後德軍可西調，但越過大西洋的美軍漸增，援軍抵達時間與總數同樣重要。",
+              "zh-CN": "德国恢复无限制潜艇战，企图截断英国补给。击沉商船也危及中立的美国人。齐默尔曼电报曝光，揭示若美国参战德国建议与墨西哥结盟，激起更大愤怒。美国国会四月宣战。俄国布尔什维克同年稍后夺权，承诺和平。俄国退出后德军可西调，但越过大西洋的美军渐增，援军抵达时间与总数同样重要。"
+            }
+          },
+          {
+            "title": {
+              "en": "Armistice on 11 November",
+              "zh-HK": "十一月十一日停戰",
+              "zh-CN": "十一月十一日停战"
+            },
+            "text": {
+              "en": "Germany’s spring offensives gained ground without breaking the Allied armies. Exhaustion, supply shortages, Allied counterattacks and unrest at home reduced the government’s ability to continue. An armistice stopped the fighting on the Western Front. It left questions about reparations, security and borders for negotiators. Keeping these two steps separate explains how soldiers could return home while diplomats were still debating what peace would mean.",
+              "zh-HK": "德軍春季攻勢取得土地，卻未擊潰協約國。疲勞、補給短缺、反攻及國內動盪削弱政府續戰能力。停戰協定令西線停火，賠償、安全和邊界則留待談判。分清兩個步驟，便明白士兵回家時外交官仍在商議和平條件。",
+              "zh-CN": "德军春季攻势取得土地，却未击溃协约国。疲劳、补给短缺、反攻及国内动荡削弱政府续战能力。停战协定令西线停火，赔偿、安全和边界则留待谈判。分清两个步骤，便明白士兵回家时外交官仍在商议和平条件。"
+            }
+          }
+        ]
       },
       {
         "id": "versailles-interwar",
@@ -181,7 +269,70 @@
             "zh-HK": "集體安全",
             "zh-CN": "集体安全"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "Covenant of the League of Nations, Articles 10 and 16",
+              "zh-HK": "《國際聯盟盟約》第十及十六條",
+              "zh-CN": "《国际联盟盟约》第十及十六条"
+            },
+            "url": "https://avalon.law.yale.edu/20th_century/leagcov.asp",
+            "reading": {
+              "en": "Members promised to preserve one another’s territory against external aggression. Members breaking the covenant by going to war could face a break in trade and financial relations. The Council would recommend military contributions. (Summary)",
+              "zh-HK": "會員承諾維護彼此領土免遭外來侵略。違約發動戰爭的會員可遭斷絕貿易和金融關係，行政院可建議各國提供軍力。（摘要）",
+              "zh-CN": "会员承诺维护彼此领土免遭外来侵略。违约发动战争的会员可遭断绝贸易和金融关系，行政院可建议各国提供军力。（摘要）"
+            },
+            "question": {
+              "en": "Using the wording and the case of Ethiopia, explain why a collective promise could fail.",
+              "zh-HK": "根據條文和埃塞俄比亞的事例，解釋集體承諾為何可能落空。",
+              "zh-CN": "根据条文和埃塞俄比亚的事例，解释集体承诺为何可能落空。"
+            },
+            "answer": {
+              "en": "Financial isolation depended on members acting together. Oil was excluded from the sanctions against Italy, leaving its forces a supply route. A recommendation did not put an army under League command. The covenant reveals intentions but enforcement must be tested against government decisions.",
+              "zh-HK": "金融孤立有賴各國合作。制裁意大利時石油被排除在外，軍隊仍有補給。建議出兵不等於國聯掌握軍隊。盟約反映意向，執行情況須參照各國決策。",
+              "zh-CN": "金融孤立有赖各国合作。制裁意大利时石油被排除在外，军队仍有补给。建议出兵不等于国联掌握军队。盟约反映意向，执行情况须参照各国决策。"
+            }
+          }
+        ],
+        "episodes": [
+          {
+            "title": {
+              "en": "Reparations bill fixed",
+              "zh-HK": "賠款總額確定",
+              "zh-CN": "赔款总额确定"
+            },
+            "text": {
+              "en": "The Versailles treaty set responsibility for loss and damage, but the headline figure of 132 billion gold marks came later. France needed money to rebuild ruined industrial areas. German critics resented both the financial burden and the implication of guilt. Article 231 established a legal basis for compensation. It cannot by itself settle the historian’s question of how responsibility for decisions in July 1914 should be shared. Different questions require different kinds of evidence.",
+              "zh-HK": "《凡爾賽條約》確立損失責任，1320億金馬克的總額則其後才定。法國需款重建受破壞的工業區。德國批評者既不滿財政負擔，也不滿罪責含意。第231條確立賠償的法律依據，卻不能單憑此條判斷各國應如何分擔1914年七月決策的歷史責任。",
+              "zh-CN": "《凡尔赛条约》确立损失责任，1320亿金马克的总额则其后才定。法国需款重建受破坏的工业区。德国批评者既不满财政负担，也不满罪责含意。第231条确立赔偿的法律依据，却不能单凭此条判断各国应如何分担1914年七月决策的历史责任。"
+            }
+          },
+          {
+            "title": {
+              "en": "Occupation of the Ruhr",
+              "zh-HK": "佔領魯爾區",
+              "zh-CN": "占领鲁尔区"
+            },
+            "text": {
+              "en": "France and Belgium sent troops into an industrial region when Germany fell behind on deliveries. Berlin backed passive resistance and paid workers who stopped production. Printing money to cover expenditure worsened inflation. A family living on savings lost purchasing power, while someone owing a fixed debt could repay it in money worth very little. These unequal effects show why a single national price index cannot describe everyone’s experience. Currency reform and a new payments plan later helped stabilise conditions.",
+              "zh-HK": "德國拖欠交付物資後，法比派兵進駐工業區。柏林支持消極抵抗，向停工工人支薪，印鈔應付開支使通脹加劇。靠積蓄生活的家庭購買力下降，欠下定額債務者卻可以貶值貨幣還款。全國物價指數無法反映不同群體的經驗。其後貨幣改革及新付款計劃有助穩定局勢。",
+              "zh-CN": "德国拖欠交付物资后，法比派兵进驻工业区。柏林支持消极抵抗，向停工工人支薪，印钞应付开支使通胀加剧。靠积蓄生活的家庭购买力下降，欠下定额债务者却可以贬值货币还款。全国物价指数无法反映不同群体的经验。其后货币改革及新付款计划有助稳定局势。"
+            }
+          },
+          {
+            "title": {
+              "en": "Locarno agreements",
+              "zh-HK": "羅加諾公約",
+              "zh-CN": "罗加诺公约"
+            },
+            "text": {
+              "en": "Germany recognised its western frontiers with France and Belgium, backed by guarantees from Britain and Italy. It joined the League the following year. This period of negotiation challenges a straight line from Versailles to Hitler. Eastern borders received weaker guarantees, and German recovery depended partly on American lending. When credit contracted after 1929, businesses failed and parties promising radical change gained support. The outcome still depended on voters, institutions and elite choices.",
+              "zh-HK": "德國承認與法國、比利時的西部邊界，由英意保證。翌年德國加入國聯。這段談判時期顯示凡爾賽和約並非必然導致希特拉上台。東部邊界保障較弱，德國復甦亦部分依靠美國貸款。1929年後信貸緊縮，企業倒閉，承諾激進變革的政黨支持增加，結果仍取決於選民、制度和權勢人物的選擇。",
+              "zh-CN": "德国承认与法国、比利时的西部边界，由英意保证。翌年德国加入国联。这段谈判时期显示凡尔赛和约并非必然导致希特拉上台。东部边界保障较弱，德国复苏亦部分依靠美国贷款。1929年后信贷紧缩，企业倒闭，承诺激进变革的政党支持增加，结果仍取决于选民、制度和权势人物的选择。"
+            }
+          }
+        ]
       },
       {
         "id": "totalitarianism-wwii",
@@ -243,7 +394,129 @@
             "zh-HK": "第二次世界大戰",
             "zh-CN": "第二次世界大战"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "March on Rome",
+              "zh-HK": "進軍羅馬",
+              "zh-CN": "进军罗马"
+            },
+            "text": {
+              "en": "Fascist squads had attacked trade unions and socialist organisations. As supporters gathered to march, Italy’s king invited Mussolini to form a government. Appointment through existing institutions gave him opportunities to weaken them from within. In Germany conservative politicians also thought they could control a radical leader by bringing him into government. Hitler used emergency powers, intimidation and the Enabling Act to remove checks. In both cases violence and decisions by established authorities worked together.",
+              "zh-HK": "法西斯武裝襲擊工會和社會主義組織。支持者集結進軍時，意大利國王邀請墨索里尼組閣。他藉現有制度獲委任，再從內部削弱制度。德國保守政客也以為可借組閣控制激進領袖。希特拉利用緊急權力、恐嚇和《授權法》消除制衡。兩例都涉及暴力及既有掌權者的決定。",
+              "zh-CN": "法西斯武装袭击工会和社会主义组织。支持者集结进军时，意大利国王邀请墨索里尼组阁。他藉现有制度获委任，再从内部削弱制度。德国保守政客也以为可借组阁控制激进领袖。希特拉利用紧急权力、恐吓和《授权法》消除制衡。两例都涉及暴力及既有掌权者的决定。"
+            }
+          },
+          {
+            "title": {
+              "en": "Italy invades Ethiopia",
+              "zh-HK": "意大利入侵埃塞俄比亞",
+              "zh-CN": "意大利入侵埃塞俄比亚"
+            },
+            "text": {
+              "en": "Ethiopia appealed to the League as a member entitled to protection. Sanctions restricted some trade but excluded oil. Britain and France feared losing Italy as a possible partner against Hitler. The Suez Canal remained open to Italian traffic and Addis Ababa fell in 1936. Compare Manchuria. In both cases the victim could obtain international condemnation without securing the practical means to reverse an occupation.",
+              "zh-HK": "埃塞俄比亞以會員身分向國聯求助。制裁限制部分貿易，卻不包括石油。英法擔心失去意大利這個對抗希特拉的潛在伙伴。蘇伊士運河仍容許意大利船隻通過，1936年亞的斯亞貝巴陷落。與滿洲事變相比，兩地受害者都能爭取國際譴責，卻難以實際扭轉佔領。",
+              "zh-CN": "埃塞俄比亚以会员身分向国联求助。制裁限制部分贸易，却不包括石油。英法担心失去意大利这个对抗希特拉的潜在伙伴。苏伊士运河仍容许意大利船只通过，1936年亚的斯亚贝巴陷落。与满洲事变相比，两地受害者都能争取国际谴责，却难以实际扭转占领。"
+            }
+          },
+          {
+            "title": {
+              "en": "War spreads from the Marco Polo Bridge",
+              "zh-HK": "盧溝橋事變後戰火擴大",
+              "zh-CN": "卢沟桥事变后战火扩大"
+            },
+            "text": {
+              "en": "A clash near Beijing developed into full-scale war between Japan and China. Fighting spread to Shanghai and Nanjing. After taking Nanjing, Japanese troops murdered civilians and disarmed soldiers and committed widespread sexual violence. The Chinese government continued resistance from inland bases. Moving factories and schools westward preserved some production and teaching but split families and increased transport costs. Beginning a world history of the war only in September 1939 obscures these years of conflict in Asia.",
+              "zh-HK": "北京附近的衝突演變為中日全面戰爭。戰火蔓延至上海、南京。日軍攻陷南京後殺害平民與已解除武裝的軍人，並犯下大規模性暴力罪行。中國政府轉往內地繼續抗戰。工廠及學校西遷保存部分生產及教學能力，卻令家庭分離，增加運輸成本。若只從1939年9月說起，便會忽略亞洲這幾年的戰事。",
+              "zh-CN": "北京附近的冲突演变为中日全面战争。战火蔓延至上海、南京。日军攻陷南京后杀害平民与已解除武装的军人，并犯下大规模性暴力罪行。中国政府转往内地继续抗战。工厂及学校西迁保存部分生产及教学能力，却令家庭分离，增加运输成本。若只从1939年9月说起，便会忽略亚洲这几年的战事。"
+            }
+          },
+          {
+            "title": {
+              "en": "German–Soviet non-aggression pact",
+              "zh-HK": "德蘇互不侵犯條約",
+              "zh-CN": "德苏互不侵犯条约"
+            },
+            "text": {
+              "en": "Hitler wanted to attack Poland without immediate war against the Soviet Union. Stalin sought time and territory. The public pact promised non-aggression while a secret protocol divided parts of eastern Europe into spheres of influence. Germany invaded Poland on 1 September and Britain and France declared war two days later. Soviet troops entered eastern Poland on 17 September. Two governments with hostile ideologies could cooperate when short-term interests coincided.",
+              "zh-HK": "希特拉想進攻波蘭而不立即與蘇聯開戰。史太林希望爭取時間和領土。公開條款承諾互不侵犯，秘密議定書卻把東歐部分地區劃為勢力範圍。德國9月1日入侵波蘭，英法兩日後宣戰。蘇軍17日進入波蘭東部。意識形態敵對的政府也可因短期利益一致而合作。",
+              "zh-CN": "希特拉想进攻波兰而不立即与苏联开战。史太林希望争取时间和领土。公开条款承诺互不侵犯，秘密议定书却把东欧部分地区划为势力范围。德国9月1日入侵波兰，英法两日后宣战。苏军17日进入波兰东部。意识形态敌对的政府也可因短期利益一致而合作。"
+            }
+          },
+          {
+            "title": {
+              "en": "Fall of France and Battle of Britain",
+              "zh-HK": "法國陷落及不列顛空戰",
+              "zh-CN": "法国陷落及不列颠空战"
+            },
+            "text": {
+              "en": "German armoured formations broke through the Ardennes and reached the Channel, cutting off Allied troops in the north. Evacuation from Dunkirk saved many soldiers but left much equipment behind. Britain then had to prevent Germany gaining control of the air. Radar, observers and control rooms helped direct limited fighter squadrons to incoming aircraft. A machine became strategically useful because people organised information and acted on it quickly.",
+              "zh-HK": "德國裝甲部隊突破阿登地區，直抵海峽，切斷北方盟軍。敦刻爾克撤退救出大批士兵，卻留下大量裝備。英國隨後須防止德國奪取制空權。雷達、觀察員及指揮室引導有限的戰鬥機攔截來襲飛機。人員組織情報並迅速行動，才讓機器發揮戰略作用。",
+              "zh-CN": "德国装甲部队突破阿登地区，直抵海峡，切断北方盟军。敦刻尔克撤退救出大批士兵，却留下大量装备。英国随后须防止德国夺取制空权。雷达、观察员及指挥室引导有限的战斗机拦截来袭飞机。人员组织情报并迅速行动，才让机器发挥战略作用。"
+            }
+          },
+          {
+            "title": {
+              "en": "Germany invades the Soviet Union",
+              "zh-HK": "德國入侵蘇聯",
+              "zh-CN": "德国入侵苏联"
+            },
+            "text": {
+              "en": "Operation Barbarossa opened an immense eastern front in June. German armies captured vast areas but their vehicles needed fuel, spare parts and roads across increasing distances. Soviet factories were moved east and fresh forces helped defend Moscow. Nazi policy treated the invasion as a racial war, bringing mass murder and starvation to occupied communities. Weather mattered, but winter alone cannot explain the failure to achieve a quick victory.",
+              "zh-HK": "六月的巴巴羅薩行動開闢廣大東線。德軍佔領大片土地，車輛卻須在日益漫長的路線上取得燃料、零件和道路。蘇聯工廠東遷，援軍保衞莫斯科。納粹把入侵視為種族戰爭，在佔領區造成屠殺和飢餓。天氣有影響，但不能單以冬季解釋速勝失敗。",
+              "zh-CN": "六月的巴巴罗萨行动开辟广大东线。德军占领大片土地，车辆却须在日益漫长的路线上取得燃料、零件和道路。苏联工厂东迁，援军保衞莫斯科。纳粹把入侵视为种族战争，在占领区造成屠杀和饥饿。天气有影响，但不能单以冬季解释速胜失败。"
+            }
+          },
+          {
+            "title": {
+              "en": "Hong Kong falls on Christmas Day",
+              "zh-HK": "香港在聖誕日淪陷",
+              "zh-CN": "香港在圣诞日沦陷"
+            },
+            "text": {
+              "en": "Japan sought access to resources in Southeast Asia as restrictions on oil threatened its war effort. The attacks on Pearl Harbor on 7 December and Hong Kong on 8 December occurred on opposite sides of the date line. In Hong Kong a breach of the Gin Drinkers Line forced a withdrawal to the island. After Japanese landings and fighting around Wong Nai Chung Gap, the defenders lost access to vital positions and water supplies. Surrender began three years and eight months of occupation.",
+              "zh-HK": "石油限制威脅日本作戰能力，日本企圖取得東南亞資源。12月7日珍珠港和8日香港遇襲，兩地位於國際日期變更線兩側。醉酒灣防線失守後守軍撤往港島。日軍登陸及黃泥涌峽激戰後，守軍失去要地和重要水源。投降後香港進入三年零八個月的日佔時期。",
+              "zh-CN": "石油限制威胁日本作战能力，日本企图取得东南亚资源。12月7日珍珠港和8日香港遇袭，两地位于国际日期变更线两侧。醉酒湾防线失守后守军撤往港岛。日军登陆及黄泥涌峡激战后，守军失去要地和重要水源。投降后香港进入三年零八个月的日占时期。"
+            }
+          },
+          {
+            "title": {
+              "en": "Midway and the balance at sea",
+              "zh-HK": "中途島與海上力量消長",
+              "zh-CN": "中途岛与海上力量消长"
+            },
+            "text": {
+              "en": "In June American carrier aircraft sank four Japanese fleet carriers. Trained aircrews and flight decks were difficult to replace together. On land the Axis suffered reverses at El Alamein in North Africa and at Stalingrad, where a German army surrendered in February 1943. These were turning points in different theatres. To defend the label “turning point”, identify which side could launch major offensives afterwards and where it obtained the resources.",
+              "zh-HK": "六月美軍艦載機擊沉四艘日本主力航空母艦。要同時補充熟練飛行人員及航母並不容易。陸上軸心國在北非阿拉曼及史太林格勒受挫，一支德軍於1943年2月在後者投降。這是不同戰區的轉捩點。論證時須指出其後哪一方能發動大型攻勢，資源從何而來。",
+              "zh-CN": "六月美军舰载机击沉四艘日本主力航空母舰。要同时补充熟练飞行人员及航母并不容易。陆上轴心国在北非阿拉曼及史太林格勒受挫，一支德军于1943年2月在后者投降。这是不同战区的转捩点。论证时须指出其后哪一方能发动大型攻势，资源从何而来。"
+            }
+          },
+          {
+            "title": {
+              "en": "Normandy landings",
+              "zh-HK": "諾曼第登陸",
+              "zh-CN": "诺曼第登陆"
+            },
+            "text": {
+              "en": "On 6 June the Western Allies landed in northern France. Aircraft, naval gunfire, deception and a steady flow of supplies supported troops on the beaches. At the same time the Soviet Union was preparing a major offensive in the east. Germany had to defend several fronts while bombing disrupted transport and production. Allied armies converged in Germany in 1945. Victory in Europe in May left the Pacific war unresolved.",
+              "zh-HK": "6月6日西方盟軍在法國北部登陸。空軍、艦炮、欺敵及持續補給支援灘頭部隊。同期蘇聯正準備在東線大舉進攻。德國須多線防守，轟炸又干擾運輸和生產。盟軍於1945年在德國會合。五月歐戰勝利時，太平洋戰爭尚未結束。",
+              "zh-CN": "6月6日西方盟军在法国北部登陆。空军、舰炮、欺敌及持续补给支援滩头部队。同期苏联正准备在东线大举进攻。德国须多线防守，轰炸又干扰运输和生产。盟军于1945年在德国会合。五月欧战胜利时，太平洋战争尚未结束。"
+            }
+          },
+          {
+            "title": {
+              "en": "The August crisis in Japan",
+              "zh-HK": "日本八月危機",
+              "zh-CN": "日本八月危机"
+            },
+            "text": {
+              "en": "The United States dropped atomic bombs on Hiroshima on 6 August and Nagasaki on 9 August. The Soviet Union declared war on Japan on 8 August and attacked Japanese forces in Manchuria. Japan’s leaders could no longer hope for Soviet mediation. Historians debate the relative weight of these shocks alongside blockade and conventional bombing. The surrender announcement on 15 August and formal signature on 2 September answer two different questions about when the war ended.",
+              "zh-HK": "美國8月6日及9日分別向廣島和長崎投下原子彈。蘇聯8日對日宣戰，出兵東北攻擊日軍。日本領袖無法再寄望蘇聯調停。歷史學家對這些衝擊、封鎖和常規轟炸各自的比重仍有爭論。8月15日宣布投降和9月2日正式簽署，回答戰爭何時結束的兩個不同問題。",
+              "zh-CN": "美国8月6日及9日分别向广岛和长崎投下原子弹。苏联8日对日宣战，出兵东北攻击日军。日本领袖无法再寄望苏联调停。历史学家对这些冲击、封锁和常规轰炸各自的比重仍有争论。8月15日宣布投降和9月2日正式签署，回答战争何时结束的两个不同问题。"
+            }
+          }
+        ]
       },
       {
         "id": "decolonisation",
@@ -305,7 +578,45 @@
             "zh-HK": "萬隆會議",
             "zh-CN": "万隆会议"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "Dutch recognition of Indonesian sovereignty",
+              "zh-HK": "荷蘭承認印尼主權",
+              "zh-CN": "荷兰承认印尼主权"
+            },
+            "text": {
+              "en": "Indonesian nationalists proclaimed independence in August 1945 after Japan’s surrender. The Netherlands attempted to restore colonial authority. Armed resistance, negotiations and international pressure led to a transfer of sovereignty in 1949, with western New Guinea unresolved. A Dutch official and an Indonesian veteran might therefore choose different founding dates. Compare India, where Britain transferred power in 1947 alongside partition, mass migration and communal violence.",
+              "zh-HK": "日本投降後印尼民族主義者於1945年8月宣布獨立。荷蘭企圖恢復殖民統治。武裝抵抗、談判及國際壓力促成1949年移交主權，西新畿內亞問題仍未解決。荷蘭官員和印尼老兵可能選取不同建國年份。相比之下英國於1947年在印度移交權力，同時出現分治、大遷徙及族群暴力。",
+              "zh-CN": "日本投降后印尼民族主义者于1945年8月宣布独立。荷兰企图恢复殖民统治。武装抵抗、谈判及国际压力促成1949年移交主权，西新畿内亚问题仍未解决。荷兰官员和印尼老兵可能选取不同建国年份。相比之下英国于1947年在印度移交权力，同时出现分治、大迁徙及族群暴力。"
+            }
+          },
+          {
+            "title": {
+              "en": "The Year of Africa",
+              "zh-HK": "非洲年",
+              "zh-CN": "非洲年"
+            },
+            "text": {
+              "en": "Seventeen African countries gained independence during the year. Many had experienced wartime mobilisation, growing cities and stronger trade unions and nationalist parties. European governments faced the cost of reconstruction at home and resistance abroad. New UN members could support petitions against colonial rule. Algeria’s war continued until 1962, reminding us that the pace of change depended on settler interests, military power and local organisation.",
+              "zh-HK": "年內十七個非洲國家獨立。多地經歷戰時動員、城市發展、工會及民族主義政黨壯大。歐洲政府面對國內重建開支和海外反抗。新加入聯合國的國家可支持反殖請願。阿爾及利亞戰爭持續至1962年，顯示轉變速度受殖民者利益、軍力和地方組織影響。",
+              "zh-CN": "年内十七个非洲国家独立。多地经历战时动员、城市发展、工会及民族主义政党壮大。欧洲政府面对国内重建开支和海外反抗。新加入联合国的国家可支持反殖请愿。阿尔及利亚战争持续至1962年，显示转变速度受殖民者利益、军力和地方组织影响。"
+            }
+          },
+          {
+            "title": {
+              "en": "Belgrade summit",
+              "zh-HK": "貝爾格萊德峰會",
+              "zh-CN": "贝尔格莱德峰会"
+            },
+            "text": {
+              "en": "Bandung brought Asian and African representatives together in 1955. The first summit of the Non-Aligned Movement later met in Yugoslavia. Participants sought freedom to decide issues such as disarmament and development aid without accepting permanent direction from either Cold War bloc. Non-alignment did not require silence or equal sympathy for every policy. The historical label “Third World” covered very different economies and political systems.",
+              "zh-HK": "1955年萬隆會議匯聚亞非代表。其後不結盟運動首次峰會在南斯拉夫舉行。與會國力求自主決定裁軍及發展援助等事務，免受冷戰兩大集團長期支配。不結盟不代表沉默或對所有政策同樣認同。「第三世界」這歷史稱呼涵蓋差異很大的經濟及政治制度。",
+              "zh-CN": "1955年万隆会议汇聚亚非代表。其后不结盟运动首次峰会在南斯拉夫举行。与会国力求自主决定裁军及发展援助等事务，免受冷战两大集团长期支配。不结盟不代表沉默或对所有政策同样认同。「第三世界」这历史称呼涵盖差异很大的经济及政治制度。"
+            }
+          }
+        ]
       },
       {
         "id": "wars-inventions",
@@ -352,7 +663,33 @@
             "zh-HK": "盤尼西林",
             "zh-CN": "盘尼西林"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "Poison gas at Ypres",
+              "zh-HK": "伊普爾毒氣戰",
+              "zh-CN": "伊普尔毒气战"
+            },
+            "text": {
+              "en": "German forces released chlorine on a large scale near Ypres. Wind carried the gas towards Allied positions, but a change in direction could endanger the attackers. Respirators and warning systems reduced some risks and complicated operations. Compare the introduction of tanks. Machines could cross wire and trenches but early models frequently broke down. Success increasingly depended on coordination among infantry, artillery, engineers and aircraft.",
+              "zh-HK": "德軍在伊普爾附近大規模施放氯氣。風把毒氣吹向協約國陣地，轉向卻可危及攻方。防毒面具及警報減低部分風險，也令作戰複雜化。比較坦克初次投入使用，它能跨越鐵絲網及壕溝，早期型號卻常故障。成功日益有賴步兵、炮兵、工兵與飛機協作。",
+              "zh-CN": "德军在伊普尔附近大规模施放氯气。风把毒气吹向协约国阵地，转向却可危及攻方。防毒面具及警报减低部分风险，也令作战复杂化。比较坦克初次投入使用，它能跨越铁丝网及壕沟，早期型号却常故障。成功日益有赖步兵、炮兵、工兵与飞机协作。"
+            }
+          },
+          {
+            "title": {
+              "en": "Clinical trials of penicillin",
+              "zh-HK": "青霉素臨床試驗",
+              "zh-CN": "青霉素临床试验"
+            },
+            "text": {
+              "en": "A team at Oxford tested purified penicillin on patients with bacterial infections. The available supply was so small that a patient could improve and then relapse when it ran out. British and American researchers and manufacturers developed techniques for growing mould and recovering the drug in bulk. War accelerated investment rather than creating the original observation. Apply the same test to a trench coat or a zip by separating invention, adoption by armed forces and widespread civilian use.",
+              "zh-HK": "牛津團隊用提純的青霉素治療細菌感染病人。初時供應極少，病人可能好轉後因藥盡復發。英美研究員和廠商發展大量培植霉菌及提取藥物的方法。戰爭加速投資，最初觀察早已出現。分析戰壕風衣或拉鏈時，也要區分發明、軍隊採用和民間普及。",
+              "zh-CN": "牛津团队用提纯的青霉素治疗细菌感染病人。初时供应极少，病人可能好转后因药尽复发。英美研究员和厂商发展大量培植霉菌及提取药物的方法。战争加速投资，最初观察早已出现。分析战壕风衣或拉链时，也要区分发明、军队采用和民间普及。"
+            }
+          }
+        ]
       },
       {
         "id": "holocaust",
@@ -409,7 +746,70 @@
             "zh-HK": "紐倫堡法案",
             "zh-CN": "纽伦堡法案"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "Genocide Convention, Article II (1948)",
+              "zh-HK": "《防止及懲治滅絕種族罪公約》第二條（1948）",
+              "zh-CN": "《防止及惩治灭绝种族罪公约》第二条（1948）"
+            },
+            "url": "https://www.un.org/en/genocide-prevention/1948-convention",
+            "reading": {
+              "en": "The convention requires intent to destroy a national, ethnical, racial or religious group, in whole or in part, through specified acts including killing and causing serious harm. (Summary)",
+              "zh-HK": "公約要求具有全部或局部消滅某一民族、人種、種族或宗教團體的意圖，並採取殺害、造成嚴重傷害等所列行為。（摘要）",
+              "zh-CN": "公约要求具有全部或局部消灭某一民族、人种、种族或宗教团体的意图，并采取杀害、造成严重伤害等所列行为。（摘要）"
+            },
+            "question": {
+              "en": "What would historians need alongside a deportation photograph to investigate intent?",
+              "zh-HK": "除遣送照片外，歷史學家還需要甚麼史料探究意圖？",
+              "zh-CN": "除遣送照片外，历史学家还需要甚么史料探究意图？"
+            },
+            "answer": {
+              "en": "The photograph records people being removed. Orders identifying victims by ancestry help show group targeting. Transport lists matched to killing-centre records and survivor testimony link removal to systematic murder. A photograph of one stage alone cannot establish the full purpose.",
+              "zh-HK": "照片記錄人群被帶走。按血統辨認受害人的命令顯示針對特定群體。運輸名冊與殺戮中心紀錄和倖存者證言互證，可把遣送與有系統的殺害聯繫。單一階段的照片不足以確定全部目的。",
+              "zh-CN": "照片记录人群被带走。按血统辨认受害人的命令显示针对特定群体。运输名册与杀戮中心纪录和幸存者证言互证，可把遣送与有系统的杀害联系。单一阶段的照片不足以确定全部目的。"
+            }
+          }
+        ],
+        "episodes": [
+          {
+            "title": {
+              "en": "November pogroms",
+              "zh-HK": "十一月反猶暴行",
+              "zh-CN": "十一月反犹暴行"
+            },
+            "text": {
+              "en": "Nazi leaders encouraged attacks on synagogues, shops and homes across Germany and annexed Austria. Police arrested thousands of Jewish men and sent them to concentration camps. Earlier laws had stripped Jews of citizenship rights and restricted marriage. The shift from discrimination to coordinated public violence depended on organisations carrying out orders and on how neighbours and authorities responded. Diaries, photographs of damaged property and police records reveal different aspects of the same events.",
+              "zh-HK": "納粹領袖煽動在德國及被吞併的奧地利襲擊猶太會堂、商店和住宅。警方拘捕數以千計的猶太男子送入集中營。較早的法例已剝奪猶太人公民權並限制婚姻。歧視升級為協調的公開暴力，涉及組織執行命令及鄰里與當局的反應。日記、受損財物照片及警察紀錄揭示事件不同面向。",
+              "zh-CN": "纳粹领袖煽动在德国及被吞并的奥地利袭击犹太会堂、商店和住宅。警方拘捕数以千计的犹太男子送入集中营。较早的法例已剥夺犹太人公民权并限制婚姻。歧视升级为协调的公开暴力，涉及组织执行命令及邻里与当局的反应。日记、受损财物照片及警察纪录揭示事件不同面向。"
+            }
+          },
+          {
+            "title": {
+              "en": "Wannsee Conference",
+              "zh-HK": "萬湖會議",
+              "zh-CN": "万湖会议"
+            },
+            "text": {
+              "en": "Mass shootings of Jewish communities were already taking place in occupied eastern Europe. At Wannsee senior officials discussed coordination of the so-called Final Solution across government agencies. Deportation trains took victims to killing centres including Treblinka. Auschwitz-Birkenau combined imprisonment, forced labour and mass killing. Nazi Germany and its allies and collaborators murdered approximately six million Jews. Roma, people with disabilities and other groups were also targeted under distinct policies of persecution and murder.",
+              "zh-HK": "被佔東歐已發生大規模槍殺猶太社群的暴行。萬湖會議上高級官員商討跨部門協調所謂「最終解決方案」。列車把受害者送往特雷布林卡等殺戮中心。奧斯威辛比克瑙兼有拘禁、強迫勞動與集體殺害功能。納粹德國及其盟友和合作者殺害約六百萬猶太人。羅姆人、殘疾人士等亦遭不同政策迫害和殺害。",
+              "zh-CN": "被占东欧已发生大规模枪杀犹太社群的暴行。万湖会议上高级官员商讨跨部门协调所谓「最终解决方案」。列车把受害者送往特雷布林卡等杀戮中心。奥斯威辛比克瑙兼有拘禁、强迫劳动与集体杀害功能。纳粹德国及其盟友和合作者杀害约六百万犹太人。罗姆人、残疾人士等亦遭不同政策迫害和杀害。"
+            }
+          },
+          {
+            "title": {
+              "en": "Nuremberg judgments",
+              "zh-HK": "紐倫堡判決",
+              "zh-CN": "纽伦堡判决"
+            },
+            "text": {
+              "en": "The International Military Tribunal tried leading defendants for crimes including crimes against humanity and war crimes. A court must link specific acts to individual defendants and apply legal rules. A museum can ask wider questions about neighbours, rescuers, victims’ lives and the survival of communities. Both use records but for different purposes. The 1948 Genocide Convention imposed duties to prevent and punish genocide. It entered into force in 1951.",
+              "zh-HK": "國際軍事法庭審理主要被告涉及的危害人類罪和戰爭罪等。法庭須把具體行為與個別被告聯繫並依法裁決。博物館可探討鄰里、救援者、受害者生活及社群延續等較廣問題。兩者使用紀錄的目的不同。1948年《防止及懲治滅絕種族罪公約》訂立防止和懲治義務，1951年生效。",
+              "zh-CN": "国际军事法庭审理主要被告涉及的危害人类罪和战争罪等。法庭须把具体行为与个别被告联系并依法裁决。博物馆可探讨邻里、救援者、受害者生活及社群延续等较广问题。两者使用纪录的目的不同。1948年《防止及惩治灭绝种族罪公约》订立防止和惩治义务，1951年生效。"
+            }
+          }
+        ]
       }
     ],
     "keyPoints": [

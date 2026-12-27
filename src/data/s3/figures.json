@@ -686,5 +686,433 @@
       "zh-CN": "英国殖民政府结束，以及《基本法》下特区管治开始。"
     },
     "noteAnchor": "postwar-return"
+  },
+  {
+    "id": "franz-joseph",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Franz Joseph",
+      "zh-HK": "法蘭茲約瑟夫",
+      "zh-CN": "法兰兹约瑟夫"
+    },
+    "dates": {
+      "en": "1830–1916",
+      "zh-HK": "1830–1916",
+      "zh-CN": "1830–1916"
+    },
+    "role": {
+      "en": "Habsburg emperor",
+      "zh-HK": "哈布斯堡皇帝",
+      "zh-CN": "哈布斯堡皇帝"
+    },
+    "significance": {
+      "en": "He ruled a multilingual empire from 1848. Fearing that separatism might dissolve it, he approved war against Serbia in July 1914. The ensuing war hastened the collapse his ministers hoped to prevent.",
+      "zh-HK": "他自1848年起統治多語帝國，恐怕分離主義瓦解帝國，於1914年7月批准對塞爾維亞開戰。戰爭反加快帝國解體。",
+      "zh-CN": "他自1848年起统治多语帝国，恐怕分离主义瓦解帝国，于1914年7月批准对塞尔维亚开战。战争反加快帝国解体。"
+    },
+    "noteAnchor": "pre-wwi-relations",
+    "portrait": "t9-source-140"
+  },
+  {
+    "id": "wilhelm-ii",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Wilhelm II",
+      "zh-HK": "威廉二世",
+      "zh-CN": "威廉二世"
+    },
+    "dates": {
+      "en": "1859–1941",
+      "zh-HK": "1859–1941",
+      "zh-CN": "1859–1941"
+    },
+    "role": {
+      "en": "German emperor",
+      "zh-HK": "德皇",
+      "zh-CN": "德皇"
+    },
+    "significance": {
+      "en": "He backed naval expansion and pledged support to Austria-Hungary in July 1914. This assurance reduced the risks as Vienna perceived them. He abdicated amid revolution in November 1918.",
+      "zh-HK": "他支持擴充海軍，1914年7月承諾支持奧匈，使維也納低估風險。1918年11月革命期間退位。",
+      "zh-CN": "他支持扩充海军，1914年7月承诺支持奥匈，使维也纳低估风险。1918年11月革命期间退位。"
+    },
+    "noteAnchor": "pre-wwi-relations",
+    "portrait": "t9-source-142"
+  },
+  {
+    "id": "nicholas-ii",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Nicholas II",
+      "zh-HK": "尼古拉二世",
+      "zh-CN": "尼古拉二世"
+    },
+    "dates": {
+      "en": "1868–1918",
+      "zh-HK": "1868–1918",
+      "zh-CN": "1868–1918"
+    },
+    "role": {
+      "en": "Russian tsar",
+      "zh-HK": "俄國沙皇",
+      "zh-CN": "俄国沙皇"
+    },
+    "significance": {
+      "en": "Nicholas authorised general mobilisation during the July Crisis. Military losses, food shortages and a collapse of support at home forced his abdication in 1917.",
+      "zh-HK": "七月危機中他批准總動員。戰敗、糧荒和國內支持崩潰迫使他在1917年退位。",
+      "zh-CN": "七月危机中他批准总动员。战败、粮荒和国内支持崩溃迫使他在1917年退位。"
+    },
+    "noteAnchor": "pre-wwi-relations",
+    "portrait": "t9-source-155"
+  },
+  {
+    "id": "princip",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Gavrilo Princip",
+      "zh-HK": "普林西普",
+      "zh-CN": "普林西普"
+    },
+    "dates": {
+      "en": "1894–1918",
+      "zh-HK": "1894–1918",
+      "zh-CN": "1894–1918"
+    },
+    "role": {
+      "en": "Bosnian Serb nationalist",
+      "zh-HK": "波斯尼亞塞族民族主義者",
+      "zh-CN": "波斯尼亚塞族民族主义者"
+    },
+    "significance": {
+      "en": "He sought South Slav unity outside Habsburg rule and assassinated Franz Ferdinand and Sophie. Decisions by governments over the following five weeks turned the killings into a European war.",
+      "zh-HK": "他追求南斯拉夫人擺脫哈布斯堡統治後統一，刺殺斐迪南大公夫婦。其後五星期各國政府的決策把刺殺演變為歐洲戰爭。",
+      "zh-CN": "他追求南斯拉夫人摆脱哈布斯堡统治后统一，刺杀斐迪南大公夫妇。其后五星期各国政府的决策把刺杀演变为欧洲战争。"
+    },
+    "noteAnchor": "wwi-outbreak"
+  },
+  {
+    "id": "lloyd-george",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "David Lloyd George",
+      "zh-HK": "勞合佐治",
+      "zh-CN": "劳合佐治"
+    },
+    "dates": {
+      "en": "1863–1945",
+      "zh-HK": "1863–1945",
+      "zh-CN": "1863–1945"
+    },
+    "role": {
+      "en": "British prime minister",
+      "zh-HK": "英國首相",
+      "zh-CN": "英国首相"
+    },
+    "significance": {
+      "en": "He led Britain through the final years of fighting and negotiated in Paris. He faced voters demanding compensation yet feared that a ruined German economy would delay European recovery.",
+      "zh-HK": "戰爭末期他領導英國並參與巴黎和會。選民要求賠償，他卻擔心德國經濟崩潰會拖慢歐洲復甦。",
+      "zh-CN": "战争末期他领导英国并参与巴黎和会。选民要求赔偿，他却担心德国经济崩溃会拖慢欧洲复苏。"
+    },
+    "noteAnchor": "versailles-interwar",
+    "portrait": "t9-source-128"
+  },
+  {
+    "id": "clemenceau",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Georges Clemenceau",
+      "zh-HK": "克里孟梭",
+      "zh-CN": "克里孟梭"
+    },
+    "dates": {
+      "en": "1841–1929",
+      "zh-HK": "1841–1929",
+      "zh-CN": "1841–1929"
+    },
+    "role": {
+      "en": "French premier",
+      "zh-HK": "法國總理",
+      "zh-CN": "法国总理"
+    },
+    "significance": {
+      "en": "Having seen two German invasions of France, he sought reparations and safeguards on the Rhine. His security demands sometimes conflicted with Wilson’s preferred international solutions.",
+      "zh-HK": "經歷德國兩次入侵法國後，他要求賠償及萊茵河安全保障，與威爾遜偏好的國際方案時有衝突。",
+      "zh-CN": "经历德国两次入侵法国后，他要求赔偿及莱茵河安全保障，与威尔逊偏好的国际方案时有冲突。"
+    },
+    "noteAnchor": "versailles-interwar"
+  },
+  {
+    "id": "chamberlain",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Neville Chamberlain",
+      "zh-HK": "張伯倫",
+      "zh-CN": "张伯伦"
+    },
+    "dates": {
+      "en": "1869–1940",
+      "zh-HK": "1869–1940",
+      "zh-CN": "1869–1940"
+    },
+    "role": {
+      "en": "British prime minister",
+      "zh-HK": "英國首相",
+      "zh-CN": "英国首相"
+    },
+    "significance": {
+      "en": "He negotiated at Munich in 1938 to avoid immediate war. After Germany occupied the Czech lands, he guaranteed Poland’s independence and led Britain into war in September 1939.",
+      "zh-HK": "他於1938年在慕尼黑談判，力圖避免即時開戰。德國佔領捷克地區後，他保證波蘭獨立，1939年9月領英參戰。",
+      "zh-CN": "他于1938年在慕尼黑谈判，力图避免即时开战。德国占领捷克地区后，他保证波兰独立，1939年9月领英参战。"
+    },
+    "noteAnchor": "totalitarianism-wwii",
+    "portrait": "t9-source-238"
+  },
+  {
+    "id": "benes",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Edvard Beneš",
+      "zh-HK": "貝奈斯",
+      "zh-CN": "贝奈斯"
+    },
+    "dates": {
+      "en": "1884–1948",
+      "zh-HK": "1884–1948",
+      "zh-CN": "1884–1948"
+    },
+    "role": {
+      "en": "Czechoslovak president",
+      "zh-HK": "捷克斯洛伐克總統",
+      "zh-CN": "捷克斯洛伐克总统"
+    },
+    "significance": {
+      "en": "Excluded from the Munich negotiations, he resigned after the settlement. During the war he led a government in exile and sought international backing for restoration of the state.",
+      "zh-HK": "他被排除於慕尼黑談判之外，協議後辭職。戰時領導流亡政府，爭取國際支持復國。",
+      "zh-CN": "他被排除于慕尼黑谈判之外，协议后辞职。战时领导流亡政府，争取国际支持复国。"
+    },
+    "noteAnchor": "totalitarianism-wwii",
+    "portrait": "t9-source-298"
+  },
+  {
+    "id": "chiang-kai-shek",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Chiang Kai-shek",
+      "zh-HK": "蔣介石",
+      "zh-CN": "蒋介石"
+    },
+    "dates": {
+      "en": "1887–1975",
+      "zh-HK": "1887–1975",
+      "zh-CN": "1887–1975"
+    },
+    "role": {
+      "en": "Chinese Nationalist leader",
+      "zh-HK": "中國國民政府領袖",
+      "zh-CN": "中国国民政府领袖"
+    },
+    "significance": {
+      "en": "Under Chiang the Nationalist government moved inland to Chongqing and continued resisting Japan after losing major coastal cities. Allied supplies reaching inland China became crucial.",
+      "zh-HK": "蔣介石領導國民政府內遷重慶，沿海主要城市失守後繼續抗日。盟軍物資運往內地至關重要。",
+      "zh-CN": "蒋介石领导国民政府内迁重庆，沿海主要城市失守后继续抗日。盟军物资运往内地至关重要。"
+    },
+    "noteAnchor": "totalitarianism-wwii"
+  },
+  {
+    "id": "tojo",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Tōjō Hideki",
+      "zh-HK": "東條英機",
+      "zh-CN": "东条英机"
+    },
+    "dates": {
+      "en": "1884–1948",
+      "zh-HK": "1884–1948",
+      "zh-CN": "1884–1948"
+    },
+    "role": {
+      "en": "Japanese prime minister",
+      "zh-HK": "日本首相",
+      "zh-CN": "日本首相"
+    },
+    "significance": {
+      "en": "As army minister and then prime minister he supported expansion in Asia. His cabinet took Japan into war against the United States and Britain in December 1941. He was convicted by the Tokyo tribunal.",
+      "zh-HK": "他出任陸相及首相時支持在亞洲擴張，其內閣於1941年12月向美英開戰。戰後東京法庭裁定他有罪。",
+      "zh-CN": "他出任陆相及首相时支持在亚洲扩张，其内阁于1941年12月向美英开战。战后东京法庭裁定他有罪。"
+    },
+    "noteAnchor": "totalitarianism-wwii"
+  },
+  {
+    "id": "nehru",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Jawaharlal Nehru",
+      "zh-HK": "尼赫魯",
+      "zh-CN": "尼赫鲁"
+    },
+    "dates": {
+      "en": "1889–1964",
+      "zh-HK": "1889–1964",
+      "zh-CN": "1889–1964"
+    },
+    "role": {
+      "en": "Indian prime minister",
+      "zh-HK": "印度總理",
+      "zh-CN": "印度总理"
+    },
+    "significance": {
+      "en": "Imprisoned during campaigns against British rule, he became independent India’s first prime minister. At Bandung he argued that new states should judge international disputes independently.",
+      "zh-HK": "他參與反英運動時曾被囚，成為印度獨立後首任總理，在萬隆倡議新興國家獨立判斷國際爭端。",
+      "zh-CN": "他参与反英运动时曾被囚，成为印度独立后首任总理，在万隆倡议新兴国家独立判断国际争端。"
+    },
+    "noteAnchor": "decolonisation"
+  },
+  {
+    "id": "nasser",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Gamal Abdel Nasser",
+      "zh-HK": "納賽爾",
+      "zh-CN": "纳赛尔"
+    },
+    "dates": {
+      "en": "1918–1970",
+      "zh-HK": "1918–1970",
+      "zh-CN": "1918–1970"
+    },
+    "role": {
+      "en": "Egyptian president",
+      "zh-HK": "埃及總統",
+      "zh-CN": "埃及总统"
+    },
+    "significance": {
+      "en": "Nasser helped overthrow the monarchy in 1952. Resistance to the invasion following canal nationalisation made him a symbol of Arab nationalism. He helped found the Non-Aligned Movement.",
+      "zh-HK": "他於1952年協助推翻王室，運河國有化後抵抗入侵，成為阿拉伯民族主義象徵，亦參與創立不結盟運動。",
+      "zh-CN": "他于1952年协助推翻王室，运河国有化后抵抗入侵，成为阿拉伯民族主义象征，亦参与创立不结盟运动。"
+    },
+    "noteAnchor": "decolonisation",
+    "portrait": "t9-source-272"
+  },
+  {
+    "id": "tito",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Josip Broz Tito",
+      "zh-HK": "鐵托",
+      "zh-CN": "铁托"
+    },
+    "dates": {
+      "en": "1892–1980",
+      "zh-HK": "1892–1980",
+      "zh-CN": "1892–1980"
+    },
+    "role": {
+      "en": "Yugoslav leader",
+      "zh-HK": "南斯拉夫領袖",
+      "zh-CN": "南斯拉夫领袖"
+    },
+    "significance": {
+      "en": "He led partisan resistance during the war. His split with Stalin in 1948 led him to build ties beyond the Soviet bloc, including with Egypt and India.",
+      "zh-HK": "他在戰時領導游擊抵抗，1948年與史太林決裂後，與蘇聯集團之外的埃及、印度等國建立關係。",
+      "zh-CN": "他在战时领导游击抵抗，1948年与史太林决裂后，与苏联集团之外的埃及、印度等国建立关系。"
+    },
+    "noteAnchor": "decolonisation",
+    "portrait": "t9-source-264"
+  },
+  {
+    "id": "fleming",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Alexander Fleming",
+      "zh-HK": "弗萊明",
+      "zh-CN": "弗莱明"
+    },
+    "dates": {
+      "en": "1881–1955",
+      "zh-HK": "1881–1955",
+      "zh-CN": "1881–1955"
+    },
+    "role": {
+      "en": "Bacteriologist",
+      "zh-HK": "細菌學家",
+      "zh-CN": "细菌学家"
+    },
+    "significance": {
+      "en": "In 1928 he noticed that bacteria failed to grow near a mould. Florey, Chain and colleagues later turned this observation into a treatment. Wartime factories made large-scale supply possible.",
+      "zh-HK": "他於1928年發現霉菌附近的細菌未能生長。弗洛里、錢恩等人其後把發現轉化為療法，戰時工廠使大量供應成為可能。",
+      "zh-CN": "他于1928年发现霉菌附近的细菌未能生长。弗洛里、钱恩等人其后把发现转化为疗法，战时工厂使大量供应成为可能。"
+    },
+    "noteAnchor": "wars-inventions"
+  },
+  {
+    "id": "lemkin",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "name": {
+      "en": "Raphael Lemkin",
+      "zh-HK": "萊姆金",
+      "zh-CN": "莱姆金"
+    },
+    "dates": {
+      "en": "1900–1959",
+      "zh-HK": "1900–1959",
+      "zh-CN": "1900–1959"
+    },
+    "role": {
+      "en": "Lawyer and campaigner",
+      "zh-HK": "法律學者及倡議者",
+      "zh-CN": "法律学者及倡议者"
+    },
+    "significance": {
+      "en": "A Jewish lawyer who fled occupied Poland, Lemkin coined the term genocide in 1944. He pressed governments to recognise it in international law and helped secure the 1948 convention.",
+      "zh-HK": "這位逃離被佔波蘭的猶太律師於1944年創造「種族滅絕」一詞，游說各國在國際法確認罪行，促成1948年公約。",
+      "zh-CN": "这位逃离被占波兰的犹太律师于1944年创造「种族灭绝」一词，游说各国在国际法确认罪行，促成1948年公约。"
+    },
+    "noteAnchor": "holocaust"
   }
 ]

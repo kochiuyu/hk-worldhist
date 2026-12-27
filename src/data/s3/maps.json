@@ -894,5 +894,716 @@
         }
       }
     ]
+  },
+  {
+    "id": "t9-locate-0",
+    "topicId": "two-world-wars",
+    "section": "pre-wwi-relations",
+    "base": "wwi-europe",
+    "era": {
+      "en": "1914",
+      "zh-HK": "1914",
+      "zh-CN": "1914"
+    },
+    "label": {
+      "en": "Imperial capitals",
+      "zh-HK": "帝國首都",
+      "zh-CN": "帝国首都"
+    },
+    "title": {
+      "en": "Imperial capitals",
+      "zh-HK": "帝國首都",
+      "zh-CN": "帝国首都"
+    },
+    "reading": {
+      "en": "Berlin and Vienna were allies. Russia bordered both empires.",
+      "zh-HK": "柏林與維也納結盟，俄國與兩個帝國接壤。",
+      "zh-CN": "柏林与维也纳结盟，俄国与两个帝国接壤。"
+    },
+    "question": {
+      "en": "Which capital faced potential enemies east and west?",
+      "zh-HK": "哪個首都東西兩面都有潛在敵人？",
+      "zh-CN": "哪个首都东西两面都有潜在敌人？"
+    },
+    "answer": {
+      "en": "Berlin lay between France and Russia.",
+      "zh-HK": "柏林位於法俄之間。",
+      "zh-CN": "柏林位于法俄之间。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 195.4,
+        "y": 93.0,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        }
+      },
+      {
+        "type": "site",
+        "x": 218.2,
+        "y": 146.3,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Vienna",
+          "zh-HK": "維也納",
+          "zh-CN": "维也纳"
+        }
+      },
+      {
+        "type": "site",
+        "x": 325.4,
+        "y": 0.9,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "St Petersburg",
+          "zh-HK": "聖彼得堡",
+          "zh-CN": "圣彼得堡"
+        }
+      },
+      {
+        "type": "site",
+        "x": 110.4,
+        "y": 138.1,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t9-locate-1",
+    "topicId": "two-world-wars",
+    "section": "versailles-interwar",
+    "base": "wwi-europe",
+    "era": {
+      "en": "1919",
+      "zh-HK": "1919",
+      "zh-CN": "1919"
+    },
+    "label": {
+      "en": "New capitals",
+      "zh-HK": "新國首都",
+      "zh-CN": "新国首都"
+    },
+    "title": {
+      "en": "New capitals",
+      "zh-HK": "新國首都",
+      "zh-CN": "新国首都"
+    },
+    "reading": {
+      "en": "Warsaw and Prague now governed independent states. Frontiers remained disputed.",
+      "zh-HK": "華沙和布拉格成為獨立國家首都，邊界仍有爭議。",
+      "zh-CN": "华沙和布拉格成为独立国家首都，边界仍有争议。"
+    },
+    "question": {
+      "en": "Which lay closer to Vienna?",
+      "zh-HK": "哪一個較近維也納？",
+      "zh-CN": "哪一个较近维也纳？"
+    },
+    "answer": {
+      "en": "Prague, formerly part of the Habsburg monarchy.",
+      "zh-HK": "布拉格，原屬哈布斯堡王朝。",
+      "zh-CN": "布拉格，原属哈布斯堡王朝。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 253.9,
+        "y": 96.3,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Warsaw",
+          "zh-HK": "華沙",
+          "zh-CN": "华沙"
+        }
+      },
+      {
+        "type": "site",
+        "x": 203.4,
+        "y": 123.0,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Prague",
+          "zh-HK": "布拉格",
+          "zh-CN": "布拉格"
+        }
+      },
+      {
+        "type": "site",
+        "x": 218.2,
+        "y": 146.2,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Vienna",
+          "zh-HK": "維也納",
+          "zh-CN": "维也纳"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t9-locate-2",
+    "topicId": "two-world-wars",
+    "section": "totalitarianism-wwii",
+    "base": "wwii-europe",
+    "era": {
+      "en": "1939",
+      "zh-HK": "1939",
+      "zh-CN": "1939"
+    },
+    "label": {
+      "en": "Poland invaded",
+      "zh-HK": "入侵波蘭",
+      "zh-CN": "入侵波兰"
+    },
+    "title": {
+      "en": "Poland invaded",
+      "zh-HK": "入侵波蘭",
+      "zh-CN": "入侵波兰"
+    },
+    "reading": {
+      "en": "German forces invaded from the west and other directions on 1 September. Soviet forces entered from the east on 17 September.",
+      "zh-HK": "9月1日德軍從西面等方向入侵。17日蘇軍從東面進入。",
+      "zh-CN": "9月1日德军从西面等方向入侵。17日苏军从东面进入。"
+    },
+    "question": {
+      "en": "Why was Warsaw vulnerable?",
+      "zh-HK": "華沙為何易受攻？",
+      "zh-CN": "华沙为何易受攻？"
+    },
+    "answer": {
+      "en": "Its defenders faced advances from opposing directions.",
+      "zh-HK": "守軍面對來自相反方向的進攻。",
+      "zh-CN": "守军面对来自相反方向的进攻。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 169.3,
+        "y": 105.0,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        }
+      },
+      {
+        "type": "site",
+        "x": 220.1,
+        "y": 108.2,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Warsaw",
+          "zh-HK": "華沙",
+          "zh-CN": "华沙"
+        }
+      },
+      {
+        "type": "site",
+        "x": 263.7,
+        "y": 89.7,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Minsk",
+          "zh-HK": "明斯克",
+          "zh-CN": "明斯克"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t9-locate-3",
+    "topicId": "two-world-wars",
+    "section": "totalitarianism-wwii",
+    "base": "wwii-europe",
+    "era": {
+      "en": "1945",
+      "zh-HK": "1945",
+      "zh-CN": "1945"
+    },
+    "label": {
+      "en": "Occupation and settlement",
+      "zh-HK": "佔領與安排",
+      "zh-CN": "占领与安排"
+    },
+    "title": {
+      "en": "Occupation and settlement",
+      "zh-HK": "佔領與安排",
+      "zh-CN": "占领与安排"
+    },
+    "reading": {
+      "en": "Berlin and Vienna were divided into Allied sectors. Germany and Austria were each divided into occupation zones.",
+      "zh-HK": "柏林和維也納劃分盟軍佔領區，德奧兩國亦分區佔領。",
+      "zh-CN": "柏林和维也纳划分盟军占领区，德奥两国亦分区占领。"
+    },
+    "question": {
+      "en": "Why distinguish Berlin from the surrounding zone?",
+      "zh-HK": "為何要把柏林與周圍的佔領區區分？",
+      "zh-CN": "为何要把柏林与周围的占领区区分？"
+    },
+    "answer": {
+      "en": "The city had four sectors despite lying within the Soviet zone.",
+      "zh-HK": "柏林雖在蘇佔區之內，市內卻分四區。",
+      "zh-CN": "柏林虽在苏占区之内，市内却分四区。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 169.3,
+        "y": 105.0,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        }
+      },
+      {
+        "type": "site",
+        "x": 189.1,
+        "y": 152.7,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Vienna",
+          "zh-HK": "維也納",
+          "zh-CN": "维也纳"
+        }
+      },
+      {
+        "type": "site",
+        "x": 167.1,
+        "y": 106.4,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Potsdam",
+          "zh-HK": "波茨坦",
+          "zh-CN": "波茨坦"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t9-locate-4",
+    "topicId": "two-world-wars",
+    "section": "wwi-outbreak",
+    "base": "wwi-europe",
+    "era": {
+      "en": "1914–18",
+      "zh-HK": "1914–18",
+      "zh-CN": "1914–18"
+    },
+    "label": {
+      "en": "The Belgian route",
+      "zh-HK": "比利時路線",
+      "zh-CN": "比利时路线"
+    },
+    "title": {
+      "en": "The Belgian route",
+      "zh-HK": "比利時路線",
+      "zh-CN": "比利时路线"
+    },
+    "reading": {
+      "en": "German forces crossed Belgium to approach northern France.",
+      "zh-HK": "德軍經比利時進入法國北部。",
+      "zh-CN": "德军经比利时进入法国北部。"
+    },
+    "question": {
+      "en": "Which neutral country was crossed?",
+      "zh-HK": "哪個中立國被穿越？",
+      "zh-CN": "哪个中立国被穿越？"
+    },
+    "answer": {
+      "en": "Belgium, whose neutrality Britain had guaranteed.",
+      "zh-HK": "比利時，英國曾保證其中立。",
+      "zh-CN": "比利时，英国曾保证其中立。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 125.8,
+        "y": 113.5,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Brussels",
+          "zh-HK": "布魯塞爾",
+          "zh-CN": "布鲁塞尔"
+        }
+      },
+      {
+        "type": "site",
+        "x": 110.4,
+        "y": 138.1,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        }
+      },
+      {
+        "type": "site",
+        "x": 145.8,
+        "y": 112.3,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Cologne",
+          "zh-HK": "科隆",
+          "zh-CN": "科隆"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t9-locate-5",
+    "topicId": "two-world-wars",
+    "section": "totalitarianism-wwii",
+    "base": "wwii-pacific",
+    "era": {
+      "en": "1931–38",
+      "zh-HK": "1931–38",
+      "zh-CN": "1931–38"
+    },
+    "label": {
+      "en": "War moves inland",
+      "zh-HK": "戰火深入內陸",
+      "zh-CN": "战火深入内陆"
+    },
+    "title": {
+      "en": "War moves inland",
+      "zh-HK": "戰火深入內陸",
+      "zh-CN": "战火深入内陆"
+    },
+    "reading": {
+      "en": "Compare the 1931 occupation in the northeast with the 1937–38 advance up the Yangtze.",
+      "zh-HK": "比較1931年東北淪陷與1937至1938年沿長江的進攻。",
+      "zh-CN": "比较1931年东北沦陷与1937至1938年沿长江的进攻。"
+    },
+    "question": {
+      "en": "Which city was a wartime seat of government far inland?",
+      "zh-HK": "哪個內陸城市是戰時政府所在地？",
+      "zh-CN": "哪个内陆城市是战时政府所在地？"
+    },
+    "answer": {
+      "en": "Chongqing lay upriver from Wuhan and Shanghai.",
+      "zh-HK": "重慶在武漢和上海上游。",
+      "zh-CN": "重庆在武汉和上海上游。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 206.8,
+        "y": 41.0,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Mukden",
+          "zh-HK": "瀋陽",
+          "zh-CN": "沈阳"
+        }
+      },
+      {
+        "type": "site",
+        "x": 192.5,
+        "y": 93.8,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Shanghai",
+          "zh-HK": "上海",
+          "zh-CN": "上海"
+        }
+      },
+      {
+        "type": "site",
+        "x": 140.4,
+        "y": 97.0,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Wuhan",
+          "zh-HK": "武漢",
+          "zh-CN": "武汉"
+        }
+      },
+      {
+        "type": "site",
+        "x": 84.0,
+        "y": 102.2,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Chongqing",
+          "zh-HK": "重慶",
+          "zh-CN": "重庆"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t9-locate-6",
+    "topicId": "two-world-wars",
+    "section": "totalitarianism-wwii",
+    "base": "hong-kong",
+    "era": {
+      "en": "1941",
+      "zh-HK": "1941",
+      "zh-CN": "1941"
+    },
+    "label": {
+      "en": "Crossing the harbour",
+      "zh-HK": "渡過海港",
+      "zh-CN": "渡过海港"
+    },
+    "title": {
+      "en": "Crossing the harbour",
+      "zh-HK": "渡過海港",
+      "zh-CN": "渡过海港"
+    },
+    "reading": {
+      "en": "The defenders withdrew from Kowloon. Japanese troops landed in the east of the island.",
+      "zh-HK": "守軍撤出九龍，日軍在港島東部登陸。",
+      "zh-CN": "守军撤出九龙，日军在港岛东部登陆。"
+    },
+    "question": {
+      "en": "Why could mainland artillery threaten the island?",
+      "zh-HK": "為何對岸炮火可威脅港島？",
+      "zh-CN": "为何对岸炮火可威胁港岛？"
+    },
+    "answer": {
+      "en": "Only a narrow channel separated the shores.",
+      "zh-HK": "兩岸只隔狹窄水道。",
+      "zh-CN": "两岸只隔狭窄水道。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 228.6,
+        "y": 187.4,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Kowloon",
+          "zh-HK": "九龍",
+          "zh-CN": "九龙"
+        }
+      },
+      {
+        "type": "site",
+        "x": 241.3,
+        "y": 209.1,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "North Point",
+          "zh-HK": "北角",
+          "zh-CN": "北角"
+        }
+      },
+      {
+        "type": "site",
+        "x": 247.6,
+        "y": 259.5,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Stanley",
+          "zh-HK": "赤柱",
+          "zh-CN": "赤柱"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t9-locate-7",
+    "topicId": "two-world-wars",
+    "section": "decolonisation",
+    "base": "international-orgs",
+    "era": {
+      "en": "1955–61",
+      "zh-HK": "1955–61",
+      "zh-CN": "1955–61"
+    },
+    "label": {
+      "en": "Bandung to Belgrade",
+      "zh-HK": "從萬隆到貝爾格萊德",
+      "zh-CN": "从万隆到贝尔格莱德"
+    },
+    "title": {
+      "en": "Bandung to Belgrade",
+      "zh-HK": "從萬隆到貝爾格萊德",
+      "zh-CN": "从万隆到贝尔格莱德"
+    },
+    "reading": {
+      "en": "Leaders linked newly independent Asian and African states with European Yugoslavia.",
+      "zh-HK": "領袖把亞非新興國家與歐洲南斯拉夫連繫起來。",
+      "zh-CN": "领袖把亚非新兴国家与欧洲南斯拉夫连系起来。"
+    },
+    "question": {
+      "en": "Which meeting took place in Europe?",
+      "zh-HK": "哪個會議在歐洲舉行？",
+      "zh-CN": "哪个会议在欧洲举行？"
+    },
+    "answer": {
+      "en": "The 1961 Non-Aligned summit at Belgrade.",
+      "zh-HK": "1961年貝爾格萊德不結盟峰會。",
+      "zh-CN": "1961年贝尔格莱德不结盟峰会。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 339.4,
+        "y": 209.4,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Bandung",
+          "zh-HK": "萬隆",
+          "zh-CN": "万隆"
+        }
+      },
+      {
+        "type": "site",
+        "x": 230.3,
+        "y": 97.1,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Cairo",
+          "zh-HK": "開羅",
+          "zh-CN": "开罗"
+        }
+      },
+      {
+        "type": "site",
+        "x": 214.9,
+        "y": 52.2,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Belgrade",
+          "zh-HK": "貝爾格萊德",
+          "zh-CN": "贝尔格莱德"
+        }
+      },
+      {
+        "type": "site",
+        "x": 296.0,
+        "y": 101.5,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Delhi",
+          "zh-HK": "德里",
+          "zh-CN": "德里"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t9-locate-8",
+    "topicId": "two-world-wars",
+    "section": "holocaust",
+    "base": "wwii-europe",
+    "era": {
+      "en": "1933–45",
+      "zh-HK": "1933–45",
+      "zh-CN": "1933–45"
+    },
+    "label": {
+      "en": "Persecution across borders",
+      "zh-HK": "跨境迫害",
+      "zh-CN": "跨境迫害"
+    },
+    "title": {
+      "en": "Persecution across borders",
+      "zh-HK": "跨境迫害",
+      "zh-CN": "跨境迫害"
+    },
+    "reading": {
+      "en": "Nuremberg gave its name to racial laws. Auschwitz was a German camp complex in occupied Poland.",
+      "zh-HK": "納粹種族法例以紐倫堡命名。奧斯威辛是德國在被佔波蘭設立的集中營及殺戮中心。",
+      "zh-CN": "纳粹种族法例以纽伦堡命名。奥斯威辛是德国在被占波兰设立的集中营及杀戮中心。"
+    },
+    "question": {
+      "en": "Why specify occupied Poland?",
+      "zh-HK": "為何須註明被佔波蘭？",
+      "zh-CN": "为何须注明被占波兰？"
+    },
+    "answer": {
+      "en": "Location and responsibility differ. Nazi Germany built and operated the camps.",
+      "zh-HK": "地點與責任有別，營地由納粹德國建造和管理。",
+      "zh-CN": "地点与责任有别，营地由纳粹德国建造和管理。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 153.9,
+        "y": 138.9,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Nuremberg",
+          "zh-HK": "紐倫堡",
+          "zh-CN": "纽伦堡"
+        }
+      },
+      {
+        "type": "site",
+        "x": 208.0,
+        "y": 132.5,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Auschwitz",
+          "zh-HK": "奧斯威辛",
+          "zh-CN": "奥斯威辛"
+        }
+      },
+      {
+        "type": "site",
+        "x": 169.3,
+        "y": 105.0,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        }
+      }
+    ],
+    "paths": []
   }
 ]

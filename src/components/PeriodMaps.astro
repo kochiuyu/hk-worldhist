@@ -1,0 +1,75 @@
+---
+import type { PictureStudy, Locale } from '../lib/types';
+import { uiText } from '../lib/data';
+interface Props { layers: PictureStudy[]; locale: Locale }
+const {layers, locale} = Astro.props;
+const t=(key:string)=>uiText(key, locale);
+---
+<section aria-labelledby="period-title" data-period>
+  <h2 id="period-title">{t('compareYears')}</h2>
+  <p>{t('layerGuide')}</p>
+  <div class="controls no-print" hidden>
+    <input type="range" min="0" max={layers.length-1} step="1" value="0" aria-label={t('compareYears')} />
+    <div class="years">
+      {layers.map(p=><button type="button" class="secondary">{p.layer}</button>)}
+    </div>
+  </div>
+  {layers.map(p=><figure id={'picture-'+p.id}>
+    <h3>{p.title[locale]}</h3>
+    <div tabindex="0" class="pan">
+      <img src={import.meta.env.BASE_URL+p.src} alt={p.alt[locale]} width={p.width} height={p.height} loading="lazy" />
+    </div>
+    <figcaption>
+      <label hidden class="no-print">{t('zoomMap')} <input type="range" min="100" max="450" value="100" step="25"/></label>
+      <p><a href={p.sourceUrl}>{p.credit}</a> · {p.licence}</p>
+      <details data-print-expand><summary>{p.studyQuestion[locale]}</summary><p>{p.studyAnswer[locale]}</p></details>
+    </figcaption>
+  </figure>)}
+</section>
+<script>
+  const root=document.querySelector<HTMLElement>('[data-period]');
+  if(root){
+    const controls=root.querySelector<HTMLElement>('.controls')!;
+    const range=controls.querySelector('input')!;
+    const years=Array.from(controls.querySelectorAll('button'));
+    const figures=Array.from(root.querySelectorAll('figure'));
+    function show(i:number){
+      range.value=String(i);
+      range.setAttribute('aria-valuetext',years[i].textContent!);
+      figures.forEach((f,j)=>{
+        f.classList.toggle('inactive',i!==j);
+        years[j].setAttribute('aria-pressed',String(i===j));
+      });
+    }
+    controls.hidden=false;
+    years.forEach((year,i)=>year.addEventListener('click',()=>show(i)));
+    range.addEventListener('input',()=>show(range.valueAsNumber));
+    for(const f of figures){
+      const zoom=f.querySelector('input')!;
+      f.querySelector('label')!.hidden=false;
+      zoom.addEventListener('input',()=>{f.querySelector('img')!.style.width=zoom.value+'%'});
+    }
+    function fromLink(){
+      const i=figures.findIndex(f=>'#'+f.id===location.hash);
+      if(i>=0){show(i);root!.scrollIntoView()}
+    }
+    show(0);
+    fromLink();
+    window.addEventListener('hashchange',fromLink);
+  }
+</script>
+<style>
+  section {padding:1rem; background:var(--sheet); border-top:3px solid var(--brick);margin-block:1rem}
+  h2 {margin-top:0}
+  .controls input {width:100%;accent-color:var(--teal)}
+  .years {display:flex;justify-content:space-between;flex-wrap:wrap}
+  button {padding:.4rem .55rem; min-height:44px}
+  button[aria-pressed=true] {background:var(--teal);color:white}
+  figure {margin:0}
+  .pan {overflow:auto;max-height:68vh}
+  img {display:block;max-width:none;width:100%;height:auto}
+  label {font-size:.9rem}
+  summary {font-weight:bold;cursor:pointer;color:var(--teal)}
+  @media screen {.inactive {display:none}}
+  @media print {.pan {max-height:none;overflow:visible} img {width:100%!important}}
+</style>

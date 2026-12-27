@@ -48,6 +48,7 @@ export interface Investigation {
 }
 
 export interface StudySection {
+  episodes?: { title: Localized; text: Localized }[];
   investigations?: Investigation[];
   id: string;
   heading: Localized;
@@ -152,6 +153,7 @@ export interface QuizSet {
 }
 
 export interface PictureStudy {
+  layer?: string;
   section?: string;
   id: string;
   topicId: string;

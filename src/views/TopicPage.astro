@@ -1,4 +1,5 @@
 ---
+import PeriodMaps from '../components/PeriodMaps.astro';
 import Investigation from '../components/Investigation.astro';
 import FigureCard from '../components/FigureCard.astro';
 import TermLookup from '../components/TermLookup.astro';
@@ -36,6 +37,7 @@ const terms = allGlossary.filter((term) => termIds.has(term.id));
 const tables = tablesByTopic.get(topicId) ?? [];
 const diagrams = diagramsByTopic.get(topicId) ?? [];
 const pictures = picturesByTopic.get(topicId) ?? [];
+const layers = pictures.filter(p=>p.layer).sort((a,b)=>Number(a.layer)-Number(b.layer));
 const quiz = getQuizSet(topicQuizId(topicId));
 const questions = questionsForSet(quiz);
 const lessons = topicsByGrade(topic.grade).filter((item) => item.status === 'available').map((item) => ({
@@ -76,6 +78,7 @@ const next = lessons[index + 1];
           {diagrams.map((diagram) => (
             <a href={`#diagram-${diagram.id}`}>{diagram.title[locale]}</a>
           ))}
+          {layers.length>0 && <a href="#period-title">{uiText('compareYears',locale)}</a>}
           <a href="#map">{uiText('lessonMap', locale)}</a>
           {pictures.length > 0 && <a href="#pictures">{uiText('pictureStudies', locale)}</a>}
           <a href="#key-points">{uiText('keyPoints', locale)}</a>
@@ -118,6 +121,11 @@ const next = lessons[index + 1];
                 ? <a id={`word-${section.id}-${id}`} data-term={id} href={`${glossaryHref}#term-${id}`}>{text}</a>
                 : text)}</p>
             ))}
+            {section.episodes?.map(episode=><div class="episode">
+              <h4>{episode.title[locale]}</h4>
+              <p>{episode.text[locale]}</p>
+            </div>)}
+            {i===0 && layers.length>0 && <PeriodMaps {layers} {locale} />}
             <div class="case-study">
               <h4 id={`case-${section.id}`}>{section.caseStudy.title[locale]}</h4>
               {section.caseStudy.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
@@ -269,7 +277,7 @@ const next = lessons[index + 1];
   section h3 { display: flex; gap: 0.65rem; align-items: baseline; font-size: clamp(1.28rem, 2.4vw, 1.55rem); color: var(--teal); }
   section h3 span { font: italic 1.16rem var(--serif); color: var(--brick); }
   section p { max-width: var(--measure); margin: 0.8rem 0; font-size: 1.125rem; line-height: 1.8; }
-  .case-study h4 {
+  .episode h4, .case-study h4 {
     margin: 1.45rem 0 0;
     padding-inline-start: 0.65rem;
     border-inline-start: 0.2rem solid var(--brick);

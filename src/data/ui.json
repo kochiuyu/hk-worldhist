@@ -200,5 +200,7 @@
   "anyTopic": {"en": "All topics", "zh-HK": "全部課題", "zh-CN": "全部课题"},
   "allItems": {"en": "All resources", "zh-HK": "全部資源", "zh-CN": "全部资源"},
   "closeImage": {"en": "Close image", "zh-HK": "關閉圖片", "zh-CN": "关闭图片"},
-  "evidenceLab": {"en": "Written practice", "zh-HK": "寫作練習", "zh-CN": "写作练习"}
+  "evidenceLab": {"en": "Written practice", "zh-HK": "寫作練習", "zh-CN": "写作练习"},
+  "compareYears": {"en": "Compare historical maps", "zh-HK": "比較歷史地圖", "zh-CN": "比较历史地图"},
+  "layerGuide": {"en": "Select a year, then zoom and scroll to inspect the original labels. The maps use different scales and projections. Compare places and boundaries rather than apparent size.", "zh-HK": "選擇年份後放大及捲動，查看原圖標記。各圖的比例尺及投影方法不同，宜比較地名與邊界，避免直接比較圖上面積。", "zh-CN": "选择年份后放大及卷动，查看原图标记。各图的比例尺及投影方法不同，宜比较地名与边界，避免直接比较图上面积。"}
 }

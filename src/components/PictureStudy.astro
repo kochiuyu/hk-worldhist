@@ -10,7 +10,7 @@ interface Props {
 
 const { locale, topicId, section } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const pictures = (picturesByTopic.get(topicId) ?? []).filter(p=>p.section === section);
+const pictures = (picturesByTopic.get(topicId) ?? []).filter(p=>!p.layer && p.section === section);
 const anchor = section ? 'sources-'+section : 'pictures';
 ---
 {pictures.length > 0 && (

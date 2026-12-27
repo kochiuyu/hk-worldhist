@@ -1093,7 +1093,8 @@
     },
     "credit": "Simeone Volonteri",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_San_On_in_Kwangtung_1866.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_San_On_in_Kwangtung_1866.jpg",
+    "layer": "1866"
   },
   {
     "id": "t8-source-31",
@@ -1136,8 +1137,8 @@
     "topicId": "hong-kong-late-19th",
     "section": "colonial-rule",
     "src": "history/t8-source-40.jpg",
-    "width": 960,
-    "height": 749,
+    "width": 1920,
+    "height": 1497,
     "alt": {
       "en": "Boundary map attached to the 1898 convention",
       "zh-HK": "1898年專條附圖",
@@ -1165,15 +1166,16 @@
     },
     "credit": "Unknown.",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_The_Convention_for_the_Extension_of_Hong_Kong_Territory_in_1898_-_1.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_The_Convention_for_the_Extension_of_Hong_Kong_Territory_in_1898_-_1.jpg",
+    "layer": "1898"
   },
   {
     "id": "t8-source-0",
     "topicId": "hong-kong-late-19th",
     "section": "colonial-rule",
     "src": "history/t8-source-0.jpg",
-    "width": 960,
-    "height": 781,
+    "width": 1920,
+    "height": 1561,
     "alt": {
       "en": "Map of the colony, 1900",
       "zh-HK": "1900年香港殖民地圖",
@@ -1201,7 +1203,8 @@
     },
     "credit": "Waterlow & Sons (printer)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1900_Map_of_the_Colony_of_Hong_Kong.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1900_Map_of_the_Colony_of_Hong_Kong.jpg",
+    "layer": "1900"
   },
   {
     "id": "t8-source-3",

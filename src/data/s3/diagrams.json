@@ -4,14 +4,42 @@
     "topicId": "two-world-wars",
     "section": "wwi-outbreak",
     "kind": "flow",
-    "title": { "en": "From MAIN causes to the July Crisis", "zh-HK": "由遠因到七月危機", "zh-CN": "由远因到七月危机" },
-    "caption": { "en": "Read left to right, or top to bottom on a narrow screen. The assassination was the spark, not the only cause.", "zh-HK": "由左至右閱讀；窄屏幕則由上而下。遇刺是導火線，但不是唯一原因。", "zh-CN": "由左至右阅读；窄屏幕则由上而下。遇刺是导火线，但不是唯一原因。" },
+    "title": {
+      "en": "From MAIN causes to the July Crisis",
+      "zh-HK": "由遠因到七月危機",
+      "zh-CN": "由远因到七月危机"
+    },
+    "caption": {
+      "en": "Read left to right, or top to bottom on a narrow screen. The assassination was the spark, not the only cause.",
+      "zh-HK": "由左至右閱讀；窄屏幕則由上而下。遇刺是導火線，但不是唯一原因。",
+      "zh-CN": "由左至右阅读；窄屏幕则由上而下。遇刺是导火线，但不是唯一原因。"
+    },
     "labels": {
-      "s1": { "en": "Militarism and arms races", "zh-HK": "軍國主義與軍備競賽", "zh-CN": "军国主义与军备竞赛" },
-      "s2": { "en": "Alliance systems", "zh-HK": "同盟體系", "zh-CN": "同盟体系" },
-      "s3": { "en": "Imperial rivalry", "zh-HK": "帝國爭奪", "zh-CN": "帝国争夺" },
-      "s4": { "en": "Nationalism in the Balkans", "zh-HK": "巴爾幹民族主義", "zh-CN": "巴尔干民族主义" },
-      "s5": { "en": "July Crisis and war, 1914", "zh-HK": "七月危機與 1914 年開戰", "zh-CN": "七月危机与 1914 年开战" }
+      "s1": {
+        "en": "Militarism and arms races",
+        "zh-HK": "軍國主義與軍備競賽",
+        "zh-CN": "军国主义与军备竞赛"
+      },
+      "s2": {
+        "en": "Alliance systems",
+        "zh-HK": "同盟體系",
+        "zh-CN": "同盟体系"
+      },
+      "s3": {
+        "en": "Imperial rivalry",
+        "zh-HK": "帝國爭奪",
+        "zh-CN": "帝国争夺"
+      },
+      "s4": {
+        "en": "Nationalism in the Balkans",
+        "zh-HK": "巴爾幹民族主義",
+        "zh-CN": "巴尔干民族主义"
+      },
+      "s5": {
+        "en": "July Crisis and war, 1914",
+        "zh-HK": "七月危機與 1914 年開戰",
+        "zh-CN": "七月危机与 1914 年开战"
+      }
     }
   },
   {
@@ -19,13 +47,37 @@
     "topicId": "two-world-wars",
     "section": "versailles-interwar",
     "kind": "causes",
-    "title": { "en": "From Versailles and depression to the Second World War", "zh-HK": "由凡爾賽條約與經濟衰退到第二次世界大戰", "zh-CN": "由凡尔赛条约与经济衰退到第二次世界大战" },
-    "caption": { "en": "Read the three pressures first, then the combined result below.", "zh-HK": "先讀三項壓力，再讀下方的綜合結果。", "zh-CN": "先读三项压力，再读下方的综合结果。" },
+    "title": {
+      "en": "From Versailles and depression to the Second World War",
+      "zh-HK": "由凡爾賽條約與經濟衰退到第二次世界大戰",
+      "zh-CN": "由凡尔赛条约与经济衰退到第二次世界大战"
+    },
+    "caption": {
+      "en": "Read the three pressures first, then the combined result below.",
+      "zh-HK": "先讀三項壓力，再讀下方的綜合結果。",
+      "zh-CN": "先读三项压力，再读下方的综合结果。"
+    },
     "labels": {
-      "c1": { "en": "Treaty of Versailles bitterness", "zh-HK": "《凡爾賽條約》引起的怨恨", "zh-CN": "《凡尔赛条约》引起的怨恨" },
-      "c2": { "en": "Great Depression after 1929", "zh-HK": "1929 年後的經濟大衰退", "zh-CN": "1929 年后的经济大衰退" },
-      "c3": { "en": "Totalitarianism and failed collective security", "zh-HK": "極權主義與集體安全失敗", "zh-CN": "极权主义与集体安全失败" },
-      "impact": { "en": "Axis aggression and the outbreak of the Second World War", "zh-HK": "軸心國侵略與第二次世界大戰爆發", "zh-CN": "轴心国侵略与第二次世界大战爆发" }
+      "c1": {
+        "en": "Treaty of Versailles bitterness",
+        "zh-HK": "《凡爾賽條約》引起的怨恨",
+        "zh-CN": "《凡尔赛条约》引起的怨恨"
+      },
+      "c2": {
+        "en": "Great Depression after 1929",
+        "zh-HK": "1929 年後的經濟大衰退",
+        "zh-CN": "1929 年后的经济大衰退"
+      },
+      "c3": {
+        "en": "Totalitarianism and failed collective security",
+        "zh-HK": "極權主義與集體安全失敗",
+        "zh-CN": "极权主义与集体安全失败"
+      },
+      "impact": {
+        "en": "Axis aggression and the outbreak of the Second World War",
+        "zh-HK": "軸心國侵略與第二次世界大戰爆發",
+        "zh-CN": "轴心国侵略与第二次世界大战爆发"
+      }
     }
   },
   {
@@ -33,12 +85,32 @@
     "topicId": "cold-war",
     "section": "cold-war-causes",
     "kind": "bipolar",
-    "title": { "en": "Bipolar Cold War structure", "zh-HK": "冷戰兩極格局", "zh-CN": "冷战两极格局" },
-    "caption": { "en": "The two blocs competed in ideology, alliances and regional crises without a direct full-scale war.", "zh-HK": "兩大陣營在意識形態、同盟和地區危機上競爭，但沒有直接全面開戰。", "zh-CN": "两大阵营在意识形态、同盟和地区危机上竞争，但没有直接全面开战。" },
+    "title": {
+      "en": "Bipolar Cold War structure",
+      "zh-HK": "冷戰兩極格局",
+      "zh-CN": "冷战两极格局"
+    },
+    "caption": {
+      "en": "The two blocs competed in ideology, alliances and regional crises without a direct full-scale war.",
+      "zh-HK": "兩大陣營在意識形態、同盟和地區危機上競爭，但沒有直接全面開戰。",
+      "zh-CN": "两大阵营在意识形态、同盟和地区危机上竞争，但没有直接全面开战。"
+    },
     "labels": {
-      "west": { "en": "US-led Western bloc: NATO, Marshall Plan, containment", "zh-HK": "美國領導的西方陣營：北約、馬歇爾計劃、圍堵", "zh-CN": "美国领导的西方阵营：北约、马歇尔计划、围堵" },
-      "east": { "en": "Soviet-led Eastern bloc: Warsaw Pact, Molotov Plan, one-party rule", "zh-HK": "蘇聯領導的東方陣營：華沙條約組織、莫洛托夫計劃、一黨領導", "zh-CN": "苏联领导的东方阵营：华沙条约组织、莫洛托夫计划、一党领导" },
-      "mid": { "en": "Iron Curtain, arms race and crises in Berlin, Korea, Cuba and Vietnam", "zh-HK": "鐵幕、軍備競賽，以及柏林、韓戰、古巴和越南危機", "zh-CN": "铁幕、军备竞赛，以及柏林、韩战、古巴和越南危机" }
+      "west": {
+        "en": "US-led Western bloc: NATO, Marshall Plan, containment",
+        "zh-HK": "美國領導的西方陣營：北約、馬歇爾計劃、圍堵",
+        "zh-CN": "美国领导的西方阵营：北约、马歇尔计划、围堵"
+      },
+      "east": {
+        "en": "Soviet-led Eastern bloc: Warsaw Pact, Molotov Plan, one-party rule",
+        "zh-HK": "蘇聯領導的東方陣營：華沙條約組織、莫洛托夫計劃、一黨領導",
+        "zh-CN": "苏联领导的东方阵营：华沙条约组织、莫洛托夫计划、一党领导"
+      },
+      "mid": {
+        "en": "Iron Curtain, arms race and crises in Berlin, Korea, Cuba and Vietnam",
+        "zh-HK": "鐵幕、軍備競賽，以及柏林、韓戰、古巴和越南危機",
+        "zh-CN": "铁幕、军备竞赛，以及柏林、韩战、古巴和越南危机"
+      }
     }
   },
   {
@@ -46,15 +118,47 @@
     "topicId": "international-cooperation",
     "section": "united-nations",
     "kind": "organs",
-    "title": { "en": "United Nations main organs", "zh-HK": "聯合國主要機關", "zh-CN": "联合国主要机关" },
-    "caption": { "en": "The Security Council has special power over peace and security. Other organs cover debate, law, social work and daily administration.", "zh-HK": "安全理事會在和平與安全上有特殊權力。其他機關負責辯論、法律、社會工作和日常行政。", "zh-CN": "安全理事会在和平与安全上有特殊权力。其他机关负责辩论、法律、社会工作和日常行政。" },
+    "title": {
+      "en": "United Nations main organs",
+      "zh-HK": "聯合國主要機關",
+      "zh-CN": "联合国主要机关"
+    },
+    "caption": {
+      "en": "The Security Council has special power over peace and security. Other organs cover debate, law, social work and daily administration.",
+      "zh-HK": "安全理事會在和平與安全上有特殊權力。其他機關負責辯論、法律、社會工作和日常行政。",
+      "zh-CN": "安全理事会在和平与安全上有特殊权力。其他机关负责辩论、法律、社会工作和日常行政。"
+    },
     "labels": {
-      "ga": { "en": "General Assembly", "zh-HK": "大會", "zh-CN": "大会" },
-      "sc": { "en": "Security Council", "zh-HK": "安全理事會", "zh-CN": "安全理事会" },
-      "esc": { "en": "Economic and Social Council", "zh-HK": "經濟及社會理事會", "zh-CN": "经济及社会理事会" },
-      "icj": { "en": "International Court of Justice", "zh-HK": "國際法院", "zh-CN": "国际法院" },
-      "sec": { "en": "Secretariat", "zh-HK": "秘書處", "zh-CN": "秘书处" },
-      "tc": { "en": "Trusteeship Council", "zh-HK": "托管理事會", "zh-CN": "托管理事会" }
+      "ga": {
+        "en": "General Assembly",
+        "zh-HK": "大會",
+        "zh-CN": "大会"
+      },
+      "sc": {
+        "en": "Security Council",
+        "zh-HK": "安全理事會",
+        "zh-CN": "安全理事会"
+      },
+      "esc": {
+        "en": "Economic and Social Council",
+        "zh-HK": "經濟及社會理事會",
+        "zh-CN": "经济及社会理事会"
+      },
+      "icj": {
+        "en": "International Court of Justice",
+        "zh-HK": "國際法院",
+        "zh-CN": "国际法院"
+      },
+      "sec": {
+        "en": "Secretariat",
+        "zh-HK": "秘書處",
+        "zh-CN": "秘书处"
+      },
+      "tc": {
+        "en": "Trusteeship Council",
+        "zh-HK": "托管理事會",
+        "zh-CN": "托管理事会"
+      }
     }
   },
   {
@@ -62,14 +166,42 @@
     "topicId": "international-cooperation",
     "section": "cooperation-background",
     "kind": "pillars",
-    "title": { "en": "Shared challenges behind international cooperation", "zh-HK": "國際合作背後的共同挑戰", "zh-CN": "国际合作背后的共同挑战" },
-    "caption": { "en": "No single country can solve these problems alone.", "zh-HK": "這些問題不是個別國家可以獨自解決的。", "zh-CN": "这些问题不是个别国家可以独自解决的。" },
+    "title": {
+      "en": "Shared challenges behind international cooperation",
+      "zh-HK": "國際合作背後的共同挑戰",
+      "zh-CN": "国际合作背后的共同挑战"
+    },
+    "caption": {
+      "en": "No single country can solve these problems alone.",
+      "zh-HK": "這些問題不是個別國家可以獨自解決的。",
+      "zh-CN": "这些问题不是个别国家可以独自解决的。"
+    },
     "labels": {
-      "p1": { "en": "War and peace", "zh-HK": "戰爭與和平", "zh-CN": "战争与和平" },
-      "p2": { "en": "Poverty and development", "zh-HK": "貧窮與發展", "zh-CN": "贫穷与发展" },
-      "p3": { "en": "Environment", "zh-HK": "環境", "zh-CN": "环境" },
-      "p4": { "en": "Disease and medicine", "zh-HK": "疾病與醫療", "zh-CN": "疾病与医疗" },
-      "p5": { "en": "Human rights", "zh-HK": "人權", "zh-CN": "人权" }
+      "p1": {
+        "en": "War and peace",
+        "zh-HK": "戰爭與和平",
+        "zh-CN": "战争与和平"
+      },
+      "p2": {
+        "en": "Poverty and development",
+        "zh-HK": "貧窮與發展",
+        "zh-CN": "贫穷与发展"
+      },
+      "p3": {
+        "en": "Environment",
+        "zh-HK": "環境",
+        "zh-CN": "环境"
+      },
+      "p4": {
+        "en": "Disease and medicine",
+        "zh-HK": "疾病與醫療",
+        "zh-CN": "疾病与医疗"
+      },
+      "p5": {
+        "en": "Human rights",
+        "zh-HK": "人權",
+        "zh-CN": "人权"
+      }
     }
   },
   {
@@ -77,14 +209,42 @@
     "topicId": "hong-kong-20th-century",
     "section": "postwar-return",
     "kind": "flow",
-    "title": { "en": "Stages of Hong Kong’s post-war economy", "zh-HK": "戰後香港經濟的階段", "zh-CN": "战后香港经济的阶段" },
-    "caption": { "en": "Hong Kong did not stay an entrepôt. Industry, then finance and services, changed work and the city.", "zh-HK": "香港沒有停留在轉口港。工業，其後是金融和服務業，改變了工作和城市。", "zh-CN": "香港没有停留在转口港。工业，其后是金融和服务业，改变了工作和城市。" },
+    "title": {
+      "en": "Stages of Hong Kong’s post-war economy",
+      "zh-HK": "戰後香港經濟的階段",
+      "zh-CN": "战后香港经济的阶段"
+    },
+    "caption": {
+      "en": "Hong Kong did not stay an entrepôt. Industry, then finance and services, changed work and the city.",
+      "zh-HK": "香港沒有停留在轉口港。工業，其後是金融和服務業，改變了工作和城市。",
+      "zh-CN": "香港没有停留在转口港。工业，其后是金融和服务业，改变了工作和城市。"
+    },
     "labels": {
-      "s1": { "en": "Entrepôt harbour", "zh-HK": "轉口港", "zh-CN": "转口港" },
-      "s2": { "en": "Post-war factories", "zh-HK": "戰後工廠", "zh-CN": "战后工厂" },
-      "s3": { "en": "Industrial centre", "zh-HK": "工業中心", "zh-CN": "工业中心" },
-      "s4": { "en": "Finance and services", "zh-HK": "金融與服務業", "zh-CN": "金融与服务业" },
-      "s5": { "en": "Links with the mainland", "zh-HK": "與內地的聯繫", "zh-CN": "与内地的联系" }
+      "s1": {
+        "en": "Entrepôt harbour",
+        "zh-HK": "轉口港",
+        "zh-CN": "转口港"
+      },
+      "s2": {
+        "en": "Post-war factories",
+        "zh-HK": "戰後工廠",
+        "zh-CN": "战后工厂"
+      },
+      "s3": {
+        "en": "Industrial centre",
+        "zh-HK": "工業中心",
+        "zh-CN": "工业中心"
+      },
+      "s4": {
+        "en": "Finance and services",
+        "zh-HK": "金融與服務業",
+        "zh-CN": "金融与服务业"
+      },
+      "s5": {
+        "en": "Links with the mainland",
+        "zh-HK": "與內地的聯繫",
+        "zh-CN": "与内地的联系"
+      }
     }
   },
   {
@@ -92,13 +252,424 @@
     "topicId": "hong-kong-20th-century",
     "section": "postwar-return",
     "kind": "causes",
-    "title": { "en": "Factors behind Hong Kong’s post-war modernisation", "zh-HK": "香港戰後現代化的因素", "zh-CN": "香港战后现代化的因素" },
-    "caption": { "en": "The curriculum asks students to link international conditions, mainland changes and Hong Kong’s own advantages.", "zh-HK": "課程要求學生把國際環境、內地變化和香港本身的條件連起來。", "zh-CN": "课程要求学生把国际环境、内地变化和香港本身的条件连起来。" },
+    "title": {
+      "en": "Factors behind Hong Kong’s post-war modernisation",
+      "zh-HK": "香港戰後現代化的因素",
+      "zh-CN": "香港战后现代化的因素"
+    },
+    "caption": {
+      "en": "The curriculum asks students to link international conditions, mainland changes and Hong Kong’s own advantages.",
+      "zh-HK": "課程要求學生把國際環境、內地變化和香港本身的條件連起來。",
+      "zh-CN": "课程要求学生把国际环境、内地变化和香港本身的条件连起来。"
+    },
     "labels": {
-      "c1": { "en": "Favourable world markets and industrial relocation", "zh-HK": "有利的世界市場與工業外移", "zh-CN": "有利的世界市场与工业外移" },
-      "c2": { "en": "Labour, capital and later reform links with the mainland", "zh-HK": "勞動力、資金，以及後來與內地改革的聯繫", "zh-CN": "劳动力、资金，以及后来与内地改革的联系" },
-      "c3": { "en": "Harbour, law, trade networks and infrastructure", "zh-HK": "港口、法制、貿易網絡與基建", "zh-CN": "港口、法制、贸易网络与基建" },
-      "impact": { "en": "A modern city: housing, education, governance and the 1997 return", "zh-HK": "現代城市：房屋、教育、管治與 1997 年回歸", "zh-CN": "现代城市：房屋、教育、管治与 1997 年回归" }
+      "c1": {
+        "en": "Favourable world markets and industrial relocation",
+        "zh-HK": "有利的世界市場與工業外移",
+        "zh-CN": "有利的世界市场与工业外移"
+      },
+      "c2": {
+        "en": "Labour, capital and later reform links with the mainland",
+        "zh-HK": "勞動力、資金，以及後來與內地改革的聯繫",
+        "zh-CN": "劳动力、资金，以及后来与内地改革的联系"
+      },
+      "c3": {
+        "en": "Harbour, law, trade networks and infrastructure",
+        "zh-HK": "港口、法制、貿易網絡與基建",
+        "zh-CN": "港口、法制、贸易网络与基建"
+      },
+      "impact": {
+        "en": "A modern city: housing, education, governance and the 1997 return",
+        "zh-HK": "現代城市：房屋、教育、管治與 1997 年回歸",
+        "zh-CN": "现代城市：房屋、教育、管治与 1997 年回归"
+      }
+    }
+  },
+  {
+    "id": "t9-chain-0",
+    "topicId": "two-world-wars",
+    "section": "pre-wwi-relations",
+    "kind": "flow",
+    "title": {
+      "en": "A security dilemma",
+      "zh-HK": "安全困境",
+      "zh-CN": "安全困境"
+    },
+    "caption": {
+      "en": "Each navy could describe its own expansion as defensive.",
+      "zh-HK": "兩國海軍都可以防衞解釋擴軍。",
+      "zh-CN": "两国海军都可以防衞解释扩军。"
+    },
+    "labels": {
+      "s1": {
+        "en": "New battleships",
+        "zh-HK": "新戰艦",
+        "zh-CN": "新战舰"
+      },
+      "s2": {
+        "en": "Rival feels exposed",
+        "zh-HK": "對手感受威脅",
+        "zh-CN": "对手感受威胁"
+      },
+      "s3": {
+        "en": "Counter-orders",
+        "zh-HK": "對手增訂軍艦",
+        "zh-CN": "对手增订军舰"
+      },
+      "s4": {
+        "en": "Higher budgets",
+        "zh-HK": "增加軍費",
+        "zh-CN": "增加军费"
+      },
+      "s5": {
+        "en": "Mutual fear",
+        "zh-HK": "互相猜疑",
+        "zh-CN": "互相猜疑"
+      }
+    }
+  },
+  {
+    "id": "t9-chain-1",
+    "topicId": "two-world-wars",
+    "section": "wwi-outbreak",
+    "kind": "flow",
+    "title": {
+      "en": "Escalation in 1914",
+      "zh-HK": "1914年局勢升級",
+      "zh-CN": "1914年局势升级"
+    },
+    "caption": {
+      "en": "At each stage political leaders still had choices.",
+      "zh-HK": "各階段領袖仍有選擇。",
+      "zh-CN": "各阶段领袖仍有选择。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Assassination",
+        "zh-HK": "刺殺",
+        "zh-CN": "刺杀"
+      },
+      "s2": {
+        "en": "German backing",
+        "zh-HK": "德國支持",
+        "zh-CN": "德国支持"
+      },
+      "s3": {
+        "en": "Ultimatum",
+        "zh-HK": "最後通牒",
+        "zh-CN": "最后通牒"
+      },
+      "s4": {
+        "en": "War on Serbia",
+        "zh-HK": "向塞爾維亞宣戰",
+        "zh-CN": "向塞尔维亚宣战"
+      },
+      "s5": {
+        "en": "Wider mobilisation",
+        "zh-HK": "擴大動員",
+        "zh-CN": "扩大动员"
+      }
+    }
+  },
+  {
+    "id": "t9-chain-2",
+    "topicId": "two-world-wars",
+    "section": "wwi-outbreak",
+    "kind": "flow",
+    "title": {
+      "en": "Trench stalemate",
+      "zh-HK": "戰壕僵局",
+      "zh-CN": "战壕僵局"
+    },
+    "caption": {
+      "en": "Defenders could often move reserves faster than attackers could move supplies.",
+      "zh-HK": "守方增援往往比攻方運送補給快。",
+      "zh-CN": "守方增援往往比攻方运送补给快。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Bombardment",
+        "zh-HK": "炮轟",
+        "zh-CN": "炮轰"
+      },
+      "s2": {
+        "en": "Advance",
+        "zh-HK": "推進",
+        "zh-CN": "推进"
+      },
+      "s3": {
+        "en": "Broken terrain",
+        "zh-HK": "地面破碎",
+        "zh-CN": "地面破碎"
+      },
+      "s4": {
+        "en": "Supply delays",
+        "zh-HK": "補給延誤",
+        "zh-CN": "补给延误"
+      },
+      "s5": {
+        "en": "Defenders regroup",
+        "zh-HK": "守方重整",
+        "zh-CN": "守方重整"
+      }
+    }
+  },
+  {
+    "id": "t9-chain-3",
+    "topicId": "two-world-wars",
+    "section": "versailles-interwar",
+    "kind": "flow",
+    "title": {
+      "en": "Banking crisis",
+      "zh-HK": "銀行危機",
+      "zh-CN": "银行危机"
+    },
+    "caption": {
+      "en": "The withdrawal of American loans transmitted the shock abroad.",
+      "zh-HK": "美資撤回貸款使危機外傳。",
+      "zh-CN": "美资撤回贷款使危机外传。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Credit shrinks",
+        "zh-HK": "信貸收縮",
+        "zh-CN": "信贷收缩"
+      },
+      "s2": {
+        "en": "Orders cancelled",
+        "zh-HK": "取消訂單",
+        "zh-CN": "取消订单"
+      },
+      "s3": {
+        "en": "Layoffs",
+        "zh-HK": "裁員",
+        "zh-CN": "裁员"
+      },
+      "s4": {
+        "en": "Less spending",
+        "zh-HK": "消費減少",
+        "zh-CN": "消费减少"
+      },
+      "s5": {
+        "en": "More closures",
+        "zh-HK": "更多倒閉",
+        "zh-CN": "更多倒闭"
+      }
+    }
+  },
+  {
+    "id": "t9-chain-4",
+    "topicId": "two-world-wars",
+    "section": "totalitarianism-wwii",
+    "kind": "flow",
+    "title": {
+      "en": "Manchuria",
+      "zh-HK": "滿洲事變",
+      "zh-CN": "满洲事变"
+    },
+    "caption": {
+      "en": "The speed of military action outpaced diplomacy.",
+      "zh-HK": "軍事行動快於外交反應。",
+      "zh-CN": "军事行动快于外交反应。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Railway explosion",
+        "zh-HK": "鐵路爆炸",
+        "zh-CN": "铁路爆炸"
+      },
+      "s2": {
+        "en": "Occupation",
+        "zh-HK": "佔領",
+        "zh-CN": "占领"
+      },
+      "s3": {
+        "en": "League inquiry",
+        "zh-HK": "國聯調查",
+        "zh-CN": "国联调查"
+      },
+      "s4": {
+        "en": "Report disputed",
+        "zh-HK": "報告受爭議",
+        "zh-CN": "报告受争议"
+      },
+      "s5": {
+        "en": "Japan gives notice",
+        "zh-HK": "日本宣布退出",
+        "zh-CN": "日本宣布退出"
+      }
+    }
+  },
+  {
+    "id": "t9-chain-5",
+    "topicId": "two-world-wars",
+    "section": "totalitarianism-wwii",
+    "kind": "flow",
+    "title": {
+      "en": "From Munich to war",
+      "zh-HK": "從慕尼黑到戰爭",
+      "zh-CN": "从慕尼黑到战争"
+    },
+    "caption": {
+      "en": "The occupation of Prague undermined assurances given at Munich.",
+      "zh-HK": "佔領布拉格破壞慕尼黑承諾。",
+      "zh-CN": "占领布拉格破坏慕尼黑承诺。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Sudetenland lost",
+        "zh-HK": "失去蘇台德區",
+        "zh-CN": "失去苏台德区"
+      },
+      "s2": {
+        "en": "Prague occupied",
+        "zh-HK": "布拉格被佔",
+        "zh-CN": "布拉格被占"
+      },
+      "s3": {
+        "en": "Polish guarantee",
+        "zh-HK": "保障波蘭",
+        "zh-CN": "保障波兰"
+      },
+      "s4": {
+        "en": "Poland invaded",
+        "zh-HK": "波蘭受侵",
+        "zh-CN": "波兰受侵"
+      },
+      "s5": {
+        "en": "Britain enters",
+        "zh-HK": "英國參戰",
+        "zh-CN": "英国参战"
+      }
+    }
+  },
+  {
+    "id": "t9-chain-6",
+    "topicId": "two-world-wars",
+    "section": "decolonisation",
+    "kind": "flow",
+    "title": {
+      "en": "A route out of empire",
+      "zh-HK": "脫離帝國的途徑",
+      "zh-CN": "脱离帝国的途径"
+    },
+    "caption": {
+      "en": "Negotiation was one route. Some movements also fought colonial armies.",
+      "zh-HK": "談判是途徑之一，部分運動亦與殖民軍作戰。",
+      "zh-CN": "谈判是途径之一，部分运动亦与殖民军作战。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Wartime service",
+        "zh-HK": "戰時服役",
+        "zh-CN": "战时服役"
+      },
+      "s2": {
+        "en": "New expectations",
+        "zh-HK": "新期望",
+        "zh-CN": "新期望"
+      },
+      "s3": {
+        "en": "Mass organisation",
+        "zh-HK": "群眾組織",
+        "zh-CN": "群众组织"
+      },
+      "s4": {
+        "en": "Negotiation",
+        "zh-HK": "談判",
+        "zh-CN": "谈判"
+      },
+      "s5": {
+        "en": "Transfer of power",
+        "zh-HK": "移交權力",
+        "zh-CN": "移交权力"
+      }
+    }
+  },
+  {
+    "id": "t9-chain-7",
+    "topicId": "two-world-wars",
+    "section": "wars-inventions",
+    "kind": "flow",
+    "title": {
+      "en": "Penicillin",
+      "zh-HK": "青霉素",
+      "zh-CN": "青霉素"
+    },
+    "caption": {
+      "en": "A discovery required further research before mass use.",
+      "zh-HK": "發現後仍須研究才可普及。",
+      "zh-CN": "发现后仍须研究才可普及。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Mould observed",
+        "zh-HK": "觀察霉菌",
+        "zh-CN": "观察霉菌"
+      },
+      "s2": {
+        "en": "Extract purified",
+        "zh-HK": "提純",
+        "zh-CN": "提纯"
+      },
+      "s3": {
+        "en": "Clinical trials",
+        "zh-HK": "臨床試驗",
+        "zh-CN": "临床试验"
+      },
+      "s4": {
+        "en": "Factory output",
+        "zh-HK": "工廠生產",
+        "zh-CN": "工厂生产"
+      },
+      "s5": {
+        "en": "Civilian use",
+        "zh-HK": "民間應用",
+        "zh-CN": "民间应用"
+      }
+    }
+  },
+  {
+    "id": "t9-chain-8",
+    "topicId": "two-world-wars",
+    "section": "holocaust",
+    "kind": "flow",
+    "title": {
+      "en": "From records to judgment",
+      "zh-HK": "從紀錄到判決",
+      "zh-CN": "从纪录到判决"
+    },
+    "caption": {
+      "en": "The defence could challenge the evidence.",
+      "zh-HK": "辯方可質疑證據。",
+      "zh-CN": "辩方可质疑证据。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Collect records",
+        "zh-HK": "收集紀錄",
+        "zh-CN": "收集纪录"
+      },
+      "s2": {
+        "en": "Check origins",
+        "zh-HK": "核實來源",
+        "zh-CN": "核实来源"
+      },
+      "s3": {
+        "en": "Hear witnesses",
+        "zh-HK": "聽取證言",
+        "zh-CN": "听取证言"
+      },
+      "s4": {
+        "en": "Test claims",
+        "zh-HK": "檢驗論據",
+        "zh-CN": "检验论据"
+      },
+      "s5": {
+        "en": "Verdict",
+        "zh-HK": "裁決",
+        "zh-CN": "裁决"
+      }
     }
   }
 ]
