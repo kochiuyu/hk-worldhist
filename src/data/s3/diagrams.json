@@ -671,5 +671,382 @@
         "zh-CN": "裁决"
       }
     }
+  },
+  {
+    "id": "t10-sequence-0",
+    "topicId": "cold-war",
+    "section": "cold-war-causes",
+    "kind": "sequence",
+    "title": {
+      "en": "The division of Germany",
+      "zh-HK": "德國分裂",
+      "zh-CN": "德国分裂"
+    },
+    "caption": {
+      "en": "How could a city inside the Soviet zone remain linked to the West?",
+      "zh-HK": "位處蘇佔區內的城市怎能維持與西方的聯繫？",
+      "zh-CN": "位处苏占区内的城市怎能维持与西方的联系？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Berlin had its own four-power arrangements. Air corridors supplied the western sectors while land routes were closed.",
+        "zh-HK": "柏林另有四國共管安排。陸路封閉時，空中走廊為西部各區提供補給。",
+        "zh-CN": "柏林另有四国共管安排。陆路封闭时，空中走廊为西部各区提供补给。"
+      }
+    },
+    "events": [
+      "t10-four-powers-occupy-germany",
+      "t10-bizonia-takes-shape",
+      "t10-currency-reform-in-western-zones",
+      "t10-two-german-states-emerge"
+    ]
+  },
+  {
+    "id": "t10-sequence-1",
+    "topicId": "cold-war",
+    "section": "cold-war-developments",
+    "kind": "sequence",
+    "title": {
+      "en": "Changing fronts in Korea",
+      "zh-HK": "朝鮮半島戰線的變化",
+      "zh-CN": "朝鲜半岛战线的变化"
+    },
+    "caption": {
+      "en": "Why did China enter the war after the Inchon landing?",
+      "zh-HK": "仁川登陸後中國為何參戰？",
+      "zh-CN": "仁川登陆后中国为何参战？"
+    },
+    "labels": {
+      "answer": {
+        "en": "The landing threatened northern supply lines. As UN forces advanced towards the Yalu, Beijing feared hostile troops on its frontier.",
+        "zh-HK": "登陸威脅北韓補給線。聯合國軍向鴨綠江推進，北京擔心敵軍迫近邊境。",
+        "zh-CN": "登陆威胁北韩补给线。联合国军向鸭绿江推进，北京担心敌军迫近边境。"
+      }
+    },
+    "events": [
+      "t10-korea-divided-for-surrender",
+      "t10-rival-korean-governments-form",
+      "t10-inchon-landing-reverses-the-advance",
+      "t10-armistice-at-panmunjom"
+    ]
+  },
+  {
+    "id": "t10-sequence-2",
+    "topicId": "cold-war",
+    "section": "cold-war-developments",
+    "kind": "sequence",
+    "title": {
+      "en": "Bargaining over Cuba",
+      "zh-HK": "古巴危機的談判",
+      "zh-CN": "古巴危机的谈判"
+    },
+    "caption": {
+      "en": "Why include Turkey in a study of the Caribbean?",
+      "zh-HK": "為何研究加勒比海危機要包括土耳其？",
+      "zh-CN": "为何研究加勒比海危机要包括土耳其？"
+    },
+    "labels": {
+      "answer": {
+        "en": "US missiles near the USSR affected Soviet calculations. Their secret removal helped make a public Soviet withdrawal acceptable.",
+        "zh-HK": "鄰近蘇聯的美國導彈影響蘇方考量。秘密撤走這些導彈有助蘇方接受公開撤彈。",
+        "zh-CN": "邻近苏联的美国导弹影响苏方考量。秘密撤走这些导弹有助苏方接受公开撤弹。"
+      }
+    },
+    "events": [
+      "t10-batista-flees-cuba",
+      "t10-bay-of-pigs-invasion-fails",
+      "t10-naval-quarantine-announced",
+      "t10-direct-communications-link-agreed"
+    ]
+  },
+  {
+    "id": "t10-sequence-3",
+    "topicId": "cold-war",
+    "section": "cold-war-developments",
+    "kind": "sequence",
+    "title": {
+      "en": "War and reunification in Vietnam",
+      "zh-HK": "越戰與統一",
+      "zh-CN": "越战与统一"
+    },
+    "caption": {
+      "en": "Why did bombing the North fail to isolate the South?",
+      "zh-HK": "轟炸北越為何未能截斷南北聯繫？",
+      "zh-CN": "轰炸北越为何未能截断南北联系？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Supplies moved along branching routes through Laos and Cambodia. Damaged sections could be repaired or bypassed.",
+        "zh-HK": "物資沿多條支線經老撾和柬埔寨運送。損毀路段可修復或繞過。",
+        "zh-CN": "物资沿多条支线经老挝和柬埔寨运送。损毁路段可修复或绕过。"
+      }
+    },
+    "events": [
+      "t10-french-defeat-at-i-n-bi-n-ph",
+      "t10-us-combat-troops-land-at-n-ng",
+      "t10-tet-offensive",
+      "t10-fall-of-saigon"
+    ]
+  },
+  {
+    "id": "t10-sequence-4",
+    "topicId": "cold-war",
+    "section": "end-and-post",
+    "kind": "sequence",
+    "title": {
+      "en": "Challenges to Soviet control",
+      "zh-HK": "蘇聯控制面對的挑戰",
+      "zh-CN": "苏联控制面对的挑战"
+    },
+    "caption": {
+      "en": "Why did protest bring different results in 1956 and 1989?",
+      "zh-HK": "為何1956年與1989年的抗爭結果不同？",
+      "zh-CN": "为何1956年与1989年的抗争结果不同？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Earlier Soviet leaders used troops to prevent political change. Under Gorbachev the Soviet Union allowed allies greater freedom to negotiate with opposition groups.",
+        "zh-HK": "早期蘇聯領袖出兵阻止政局改變。戈爾巴喬夫時期，蘇聯容許盟國有較大自由與反對派談判。",
+        "zh-CN": "早期苏联领袖出兵阻止政局改变。戈尔巴乔夫时期，苏联容许盟国有较大自由与反对派谈判。"
+      }
+    },
+    "events": [
+      "t10-soviet-forces-suppress-the-hungarian-revolt",
+      "t10-prague-spring-crushed",
+      "t10-gda-sk-agreements",
+      "t10-poland-holds-partly-free-elections"
+    ]
+  },
+  {
+    "id": "t11-sequence-0",
+    "topicId": "international-cooperation",
+    "section": "cooperation-background",
+    "kind": "sequence",
+    "title": {
+      "en": "From the League to the United Nations",
+      "zh-HK": "從國聯到聯合國",
+      "zh-CN": "从国联到联合国"
+    },
+    "caption": {
+      "en": "Why did the new organisation give special powers to great powers?",
+      "zh-HK": "新組織為何賦予大國特權？",
+      "zh-CN": "新组织为何赋予大国特权？"
+    },
+    "labels": {
+      "answer": {
+        "en": "The League had struggled when powerful states stayed outside or ignored its decisions. The veto kept key powers involved at the cost of possible deadlock.",
+        "zh-HK": "強國置身事外或漠視決議令國聯運作困難。否決權有助大國留在組織內，卻可能造成僵局。",
+        "zh-CN": "强国置身事外或漠视决议令国联运作困难。否决权有助大国留在组织内，却可能造成僵局。"
+      }
+    },
+    "events": [
+      "t11-league-of-nations-convenes",
+      "t11-league-imposes-sanctions-on-italy",
+      "t11-dumbarton-oaks-talks",
+      "t11-charter-signed-in-san-francisco"
+    ]
+  },
+  {
+    "id": "t11-sequence-1",
+    "topicId": "international-cooperation",
+    "section": "united-nations",
+    "kind": "sequence",
+    "title": {
+      "en": "Mandates and peacekeeping",
+      "zh-HK": "授權與維和",
+      "zh-CN": "授权与维和"
+    },
+    "caption": {
+      "en": "What explains the difference between observing a truce and enforcing peace?",
+      "zh-HK": "監察停戰與強制執行和平有何不同？",
+      "zh-CN": "监察停战与强制执行和平有何不同？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Observers report breaches and depend on access. A force authorised to protect civilians also needs equipment, personnel and clear rules for intervention.",
+        "zh-HK": "觀察員須獲准進入現場才能報告違規情況。獲授權保護平民的部隊還須有裝備、人手和清晰的干預規則。",
+        "zh-CN": "观察员须获准进入现场才能报告违规情况。获授权保护平民的部队还须有装备、人手和清晰的干预规则。"
+      }
+    },
+    "events": [
+      "t11-un-sends-truce-observers",
+      "t11-emergency-force-deployed-in-egypt",
+      "t11-cyprus-mission-begins",
+      "t11-genocide-in-rwanda"
+    ]
+  },
+  {
+    "id": "t11-sequence-2",
+    "topicId": "international-cooperation",
+    "section": "regional-ngos",
+    "kind": "sequence",
+    "title": {
+      "en": "Pooling European resources",
+      "zh-HK": "歐洲共享資源",
+      "zh-CN": "欧洲共享资源"
+    },
+    "caption": {
+      "en": "Why start integration with coal and steel?",
+      "zh-HK": "一體化為何從煤鋼開始？",
+      "zh-CN": "一体化为何从煤钢开始？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Factories and armaments depended on these materials. Shared oversight linked industrial recovery to checks on rearmament.",
+        "zh-HK": "工廠和軍備生產依賴這些原料。共同監管把工業復蘇與監察重整軍備連繫起來。",
+        "zh-CN": "工厂和军备生产依赖这些原料。共同监管把工业复苏与监察重整军备连系起来。"
+      }
+    },
+    "events": [
+      "t11-schuman-declaration",
+      "t11-treaty-of-paris-on-coal-and-steel",
+      "t11-treaties-of-rome",
+      "t11-maastricht-treaty-signed"
+    ]
+  },
+  {
+    "id": "t11-sequence-3",
+    "topicId": "international-cooperation",
+    "section": "regional-ngos",
+    "kind": "sequence",
+    "title": {
+      "en": "ASEAN widens its membership",
+      "zh-HK": "東盟擴大會籍",
+      "zh-CN": "东盟扩大会籍"
+    },
+    "caption": {
+      "en": "How did the end of the Cold War change regional cooperation?",
+      "zh-HK": "冷戰結束如何改變區域合作？",
+      "zh-CN": "冷战结束如何改变区域合作？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Former opponents could join the same forum. Membership created regular contact while consensus limited action on divisive issues.",
+        "zh-HK": "昔日對手能加入同一平台。會員國定期接觸，但共識原則限制了處理分歧的行動。",
+        "zh-CN": "昔日对手能加入同一平台。会员国定期接触，但共识原则限制了处理分歧的行动。"
+      }
+    },
+    "events": [
+      "t11-indonesia-and-malaysia-end-confrontation",
+      "t11-first-asean-summit",
+      "t11-vietnam-joins-asean",
+      "t11-cambodia-joins-asean"
+    ]
+  },
+  {
+    "id": "t12-sequence-0",
+    "topicId": "hong-kong-20th-century",
+    "section": "interwar-hk",
+    "kind": "sequence",
+    "title": {
+      "en": "Strikes across the Pearl River Delta",
+      "zh-HK": "跨越珠江三角洲的罷工",
+      "zh-CN": "跨越珠江三角洲的罢工"
+    },
+    "caption": {
+      "en": "Why could a strike affect ports on both sides of the border?",
+      "zh-HK": "罷工為何能影響邊界兩面的港口？",
+      "zh-CN": "罢工为何能影响边界两面的港口？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Labour and cargo moved regularly between Guangzhou and Hong Kong. Workers could draw on support in Guangzhou while pickets disrupted trade.",
+        "zh-HK": "工人與貨物經常來往穗港兩地。工人可在廣州尋求支援，糾察隊也能干擾貿易。",
+        "zh-CN": "工人与货物经常来往穗港两地。工人可在广州寻求支援，纠察队也能干扰贸易。"
+      }
+    },
+    "events": [
+      "t12-seamen-s-strike",
+      "t12-canton-hong-kong-strike-begins",
+      "t12-strike-and-boycott-end",
+      "t12-refugees-arrive-as-war-spreads"
+    ]
+  },
+  {
+    "id": "t12-sequence-1",
+    "topicId": "hong-kong-20th-century",
+    "section": "japanese-occupation",
+    "kind": "sequence",
+    "title": {
+      "en": "From invasion to surrender",
+      "zh-HK": "從入侵到投降",
+      "zh-CN": "从入侵到投降"
+    },
+    "caption": {
+      "en": "Why did control of the harbour matter in December 1941?",
+      "zh-HK": "為何控制海港在1941年12月如此重要？",
+      "zh-CN": "为何控制海港在1941年12月如此重要？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Once Kowloon fell, Japanese troops could approach the island by boat across a narrow channel. Capturing the island still required fighting over hills and roads.",
+        "zh-HK": "九龍失守後，日軍可乘船橫渡狹窄海峽迫近港島。攻佔港島仍須爭奪山嶺及道路。",
+        "zh-CN": "九龙失守后，日军可乘船横渡狭窄海峡迫近港岛。攻占港岛仍须争夺山岭及道路。"
+      }
+    },
+    "events": [
+      "t12-shing-mun-redoubt-breached",
+      "t12-landings-on-hong-kong-island",
+      "t12-christmas-day-surrender",
+      "t12-stanley-civilian-camp-opens"
+    ]
+  },
+  {
+    "id": "t12-sequence-2",
+    "topicId": "hong-kong-20th-century",
+    "section": "postwar-return",
+    "kind": "sequence",
+    "title": {
+      "en": "Housing, water and transport",
+      "zh-HK": "住屋、供水與交通",
+      "zh-CN": "住屋、供水与交通"
+    },
+    "caption": {
+      "en": "Why did moving families to new towns require investment beyond housing?",
+      "zh-HK": "為何遷往新市鎮需要住屋以外的投資？",
+      "zh-CN": "为何迁往新市镇需要住屋以外的投资？"
+    },
+    "labels": {
+      "answer": {
+        "en": "People needed water and access to work. Reservoirs and railway lines served households across district boundaries.",
+        "zh-HK": "居民需要食水，也要上班。水塘和鐵路跨區服務不同社區。",
+        "zh-CN": "居民需要食水，也要上班。水塘和铁路跨区服务不同社区。"
+      }
+    },
+    "events": [
+      "t12-early-multi-storey-resettlement-blocks",
+      "t12-severe-water-restrictions",
+      "t12-plover-cove-reservoir-completed",
+      "t12-tsuen-wan-line-opens"
+    ]
+  },
+  {
+    "id": "t12-sequence-3",
+    "topicId": "hong-kong-20th-century",
+    "section": "popular-culture",
+    "kind": "sequence",
+    "title": {
+      "en": "Entertainment reaches new audiences",
+      "zh-HK": "娛樂走進不同社區",
+      "zh-CN": "娱乐走进不同社区"
+    },
+    "caption": {
+      "en": "How did venues and broadcasting change who could see a performance?",
+      "zh-HK": "場地和廣播如何改變接觸表演的機會？",
+      "zh-CN": "场地和广播如何改变接触表演的机会？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Broadcasts brought stars into living rooms. Large arenas and district halls offered different scales of live performance and required travel and tickets.",
+        "zh-HK": "廣播把明星帶進客廳。大型場館和地區會堂提供不同規模的現場表演，觀眾須出行及購票。",
+        "zh-CN": "广播把明星带进客厅。大型场馆和地区会堂提供不同规模的现场表演，观众须出行及购票。"
+      }
+    },
+    "events": [
+      "t12-rediffusion-launches-television",
+      "t12-the-theme-song-of-the-fatal-irony-becomes-a-hit",
+      "t12-hong-kong-coliseum-opens",
+      "t12-tuen-mun-town-hall-opens"
+    ]
   }
 ]

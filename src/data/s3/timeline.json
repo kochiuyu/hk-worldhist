@@ -2248,5 +2248,1721 @@
       "zh-HK": "法庭須把具體行為與個別被告聯繫並依法裁決。博物館可探討鄰里、救援者、受害者生活及社群延續等較廣問題。兩者使用紀錄的目的不同。1948年《防止及懲治滅絕種族罪公約》訂立防止和懲治義務，1951年生效。",
       "zh-CN": "法庭须把具体行为与个别被告联系并依法裁决。博物馆可探讨邻里、救援者、受害者生活及社群延续等较广问题。两者使用纪录的目的不同。1948年《防止及惩治灭绝种族罪公约》订立防止和惩治义务，1951年生效。"
     }
+  },
+  {
+    "id": "t10-four-powers-occupy-germany",
+    "grade": "s3",
+    "year": 1945,
+    "yearLabel": {
+      "en": "1945",
+      "zh-HK": "1945年",
+      "zh-CN": "1945年"
+    },
+    "title": {
+      "en": "Four powers occupy Germany",
+      "zh-HK": "四國佔領德國",
+      "zh-CN": "四国占领德国"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-causes",
+    "background": {
+      "en": "The victors took responsibility for separate zones.",
+      "zh-HK": "戰勝國分區管治德國。",
+      "zh-CN": "战胜国分区管治德国。"
+    },
+    "detail": {
+      "en": "Berlin was also divided, deep inside the Soviet zone.",
+      "zh-HK": "深入蘇佔區的柏林也被分割。",
+      "zh-CN": "深入苏占区的柏林也被分割。"
+    }
+  },
+  {
+    "id": "t10-bizonia-takes-shape",
+    "grade": "s3",
+    "year": 1947,
+    "yearLabel": {
+      "en": "1947",
+      "zh-HK": "1947年",
+      "zh-CN": "1947年"
+    },
+    "title": {
+      "en": "Bizonia takes shape",
+      "zh-HK": "英美雙佔區成立",
+      "zh-CN": "英美双占区成立"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-causes",
+    "background": {
+      "en": "Britain and the US merged their zones economically.",
+      "zh-HK": "英美合併佔區的經濟管理。",
+      "zh-CN": "英美合并占区的经济管理。"
+    },
+    "detail": {
+      "en": "Joint administration aimed to restore production and reduce occupation costs.",
+      "zh-HK": "共同管治旨在恢復生產，減輕佔領開支。",
+      "zh-CN": "共同管治旨在恢复生产，减轻占领开支。"
+    }
+  },
+  {
+    "id": "t10-currency-reform-in-western-zones",
+    "grade": "s3",
+    "year": 1948,
+    "yearLabel": {
+      "en": "1948",
+      "zh-HK": "1948年",
+      "zh-CN": "1948年"
+    },
+    "title": {
+      "en": "Currency reform in western zones",
+      "zh-HK": "西部佔區幣制改革",
+      "zh-CN": "西部占区币制改革"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-causes",
+    "background": {
+      "en": "A new Deutsche Mark replaced depreciated currency.",
+      "zh-HK": "新德國馬克取代貶值貨幣。",
+      "zh-CN": "新德国马克取代贬值货币。"
+    },
+    "detail": {
+      "en": "Disagreement over its extension to Berlin sharpened the confrontation over access.",
+      "zh-HK": "是否在柏林推行新幣的爭議使通道問題更尖銳。",
+      "zh-CN": "是否在柏林推行新币的争议使通道问题更尖锐。"
+    }
+  },
+  {
+    "id": "t10-two-german-states-emerge",
+    "grade": "s3",
+    "year": 1949,
+    "yearLabel": {
+      "en": "1949",
+      "zh-HK": "1949年",
+      "zh-CN": "1949年"
+    },
+    "title": {
+      "en": "Two German states emerge",
+      "zh-HK": "兩個德國出現",
+      "zh-CN": "两个德国出现"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-causes",
+    "background": {
+      "en": "The Federal Republic formed in May with Bonn as its seat.",
+      "zh-HK": "德意志聯邦共和國五月成立，政府設於波恩。",
+      "zh-CN": "德意志联邦共和国五月成立，政府设于波恩。"
+    },
+    "detail": {
+      "en": "The German Democratic Republic followed in October with East Berlin as its capital.",
+      "zh-HK": "德意志民主共和國十月成立，以東柏林為首都。",
+      "zh-CN": "德意志民主共和国十月成立，以东柏林为首都。"
+    }
+  },
+  {
+    "id": "t10-korea-divided-for-surrender",
+    "grade": "s3",
+    "year": 1945,
+    "yearLabel": {
+      "en": "1945",
+      "zh-HK": "1945年",
+      "zh-CN": "1945年"
+    },
+    "title": {
+      "en": "Korea divided for surrender",
+      "zh-HK": "分區受降",
+      "zh-CN": "分区受降"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "Soviet and US forces accepted Japanese surrender on different sides of the 38th parallel.",
+      "zh-HK": "蘇美兩軍在三八線兩側接受日軍投降。",
+      "zh-CN": "苏美两军在三八线两侧接受日军投降。"
+    },
+    "detail": {
+      "en": "A temporary administrative arrangement hardened as the occupying powers disagreed.",
+      "zh-HK": "佔領國意見分歧，臨時行政安排逐漸固定。",
+      "zh-CN": "占领国意见分歧，临时行政安排逐渐固定。"
+    }
+  },
+  {
+    "id": "t10-rival-korean-governments-form",
+    "grade": "s3",
+    "year": 1948,
+    "yearLabel": {
+      "en": "1948",
+      "zh-HK": "1948年",
+      "zh-CN": "1948年"
+    },
+    "title": {
+      "en": "Rival Korean governments form",
+      "zh-HK": "南北政府成立",
+      "zh-CN": "南北政府成立"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "Separate governments claimed authority over the whole peninsula.",
+      "zh-HK": "兩個政府各自聲稱代表整個半島。",
+      "zh-CN": "两个政府各自声称代表整个半岛。"
+    },
+    "detail": {
+      "en": "Neither accepted the division as permanent.",
+      "zh-HK": "雙方均不接受永久分裂。",
+      "zh-CN": "双方均不接受永久分裂。"
+    }
+  },
+  {
+    "id": "t10-inchon-landing-reverses-the-advance",
+    "grade": "s3",
+    "year": 1950,
+    "yearLabel": {
+      "en": "1950",
+      "zh-HK": "1950年",
+      "zh-CN": "1950年"
+    },
+    "title": {
+      "en": "Inchon landing reverses the advance",
+      "zh-HK": "仁川登陸扭轉局勢",
+      "zh-CN": "仁川登陆扭转局势"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "In September UN forces landed behind northern lines after defending the Busan perimeter.",
+      "zh-HK": "聯合國軍守住釜山防線後，九月在北韓軍後方登陸。",
+      "zh-CN": "联合国军守住釜山防线后，九月在北韩军后方登陆。"
+    },
+    "detail": {
+      "en": "The subsequent drive north brought Chinese forces into the war in October.",
+      "zh-HK": "隨後的北進促使中國軍隊十月參戰。",
+      "zh-CN": "随后的北进促使中国军队十月参战。"
+    }
+  },
+  {
+    "id": "t10-armistice-at-panmunjom",
+    "grade": "s3",
+    "year": 1953,
+    "yearLabel": {
+      "en": "1953",
+      "zh-HK": "1953年",
+      "zh-CN": "1953年"
+    },
+    "title": {
+      "en": "Armistice at Panmunjom",
+      "zh-HK": "板門店停戰",
+      "zh-CN": "板门店停战"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "Negotiations stalled partly over prisoners who resisted repatriation.",
+      "zh-HK": "部分戰俘拒絕遣返令談判陷入僵局。",
+      "zh-CN": "部分战俘拒绝遣返令谈判陷入僵局。"
+    },
+    "detail": {
+      "en": "The agreement established a demilitarised zone and left a peace settlement unresolved.",
+      "zh-HK": "協定設立非軍事區，和平問題仍未解決。",
+      "zh-CN": "协定设立非军事区，和平问题仍未解决。"
+    }
+  },
+  {
+    "id": "t10-batista-flees-cuba",
+    "grade": "s3",
+    "year": 1959,
+    "yearLabel": {
+      "en": "1959",
+      "zh-HK": "1959年",
+      "zh-CN": "1959年"
+    },
+    "title": {
+      "en": "Batista flees Cuba",
+      "zh-HK": "巴蒂斯塔逃離古巴",
+      "zh-CN": "巴蒂斯塔逃离古巴"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "Castro’s revolution displaced a US-backed ruler.",
+      "zh-HK": "卡斯特羅領導的革命推翻美國支持的統治者。",
+      "zh-CN": "卡斯特罗领导的革命推翻美国支持的统治者。"
+    },
+    "detail": {
+      "en": "Disputes over nationalisation and sugar exports pushed Havana towards Moscow.",
+      "zh-HK": "國有化和食糖出口爭端使古巴靠攏蘇聯。",
+      "zh-CN": "国有化和食糖出口争端使古巴靠拢苏联。"
+    }
+  },
+  {
+    "id": "t10-bay-of-pigs-invasion-fails",
+    "grade": "s3",
+    "year": 1961,
+    "yearLabel": {
+      "en": "1961",
+      "zh-HK": "1961年",
+      "zh-CN": "1961年"
+    },
+    "title": {
+      "en": "Bay of Pigs invasion fails",
+      "zh-HK": "豬灣入侵失敗",
+      "zh-CN": "猪湾入侵失败"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "US-backed Cuban exiles landed to overthrow Castro.",
+      "zh-HK": "美國支持的古巴流亡者登陸圖推翻卡斯特羅。",
+      "zh-CN": "美国支持的古巴流亡者登陆图推翻卡斯特罗。"
+    },
+    "detail": {
+      "en": "Defeat strengthened his fear of another invasion and his case for Soviet protection.",
+      "zh-HK": "失敗加深他對再度入侵的憂慮，令蘇聯保護更重要。",
+      "zh-CN": "失败加深他对再度入侵的忧虑，令苏联保护更重要。"
+    }
+  },
+  {
+    "id": "t10-naval-quarantine-announced",
+    "grade": "s3",
+    "year": 1962,
+    "yearLabel": {
+      "en": "1962",
+      "zh-HK": "1962年",
+      "zh-CN": "1962年"
+    },
+    "title": {
+      "en": "Naval quarantine announced",
+      "zh-HK": "宣布海上隔離",
+      "zh-CN": "宣布海上隔离"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "Kennedy chose to intercept shipments of offensive weapons.",
+      "zh-HK": "甘迺迪決定攔截運送進攻武器的船隻。",
+      "zh-CN": "甘迺迪决定拦截运送进攻武器的船只。"
+    },
+    "detail": {
+      "en": "This allowed more time for negotiation than an immediate strike against the launch sites.",
+      "zh-HK": "相比立即轟炸發射場，此舉留下更多談判時間。",
+      "zh-CN": "相比立即轰炸发射场，此举留下更多谈判时间。"
+    }
+  },
+  {
+    "id": "t10-direct-communications-link-agreed",
+    "grade": "s3",
+    "year": 1963,
+    "yearLabel": {
+      "en": "1963",
+      "zh-HK": "1963年",
+      "zh-CN": "1963年"
+    },
+    "title": {
+      "en": "Direct communications link agreed",
+      "zh-HK": "同意設立直接通訊線",
+      "zh-CN": "同意设立直接通讯线"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "The crisis had exposed delays in diplomatic messages.",
+      "zh-HK": "危機暴露外交訊息傳遞緩慢。",
+      "zh-CN": "危机暴露外交讯息传递缓慢。"
+    },
+    "detail": {
+      "en": "Washington and Moscow arranged a direct written link for emergencies.",
+      "zh-HK": "華盛頓與莫斯科安排直接文字通訊以應付緊急情況。",
+      "zh-CN": "华盛顿与莫斯科安排直接文字通讯以应付紧急情况。"
+    }
+  },
+  {
+    "id": "t10-french-defeat-at-i-n-bi-n-ph",
+    "grade": "s3",
+    "year": 1954,
+    "yearLabel": {
+      "en": "1954",
+      "zh-HK": "1954年",
+      "zh-CN": "1954年"
+    },
+    "title": {
+      "en": "French defeat at Điện Biên Phủ",
+      "zh-HK": "法軍奠邊府戰敗",
+      "zh-CN": "法军奠边府战败"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "Vietnamese forces hauled artillery onto surrounding heights.",
+      "zh-HK": "越軍把大炮運到周邊高地。",
+      "zh-CN": "越军把大炮运到周边高地。"
+    },
+    "detail": {
+      "en": "The fall of the French base strengthened their hand in Geneva.",
+      "zh-HK": "法軍基地陷落加強了越方在日內瓦的談判地位。",
+      "zh-CN": "法军基地陷落加强了越方在日内瓦的谈判地位。"
+    }
+  },
+  {
+    "id": "t10-us-combat-troops-land-at-n-ng",
+    "grade": "s3",
+    "year": 1965,
+    "yearLabel": {
+      "en": "1965",
+      "zh-HK": "1965年",
+      "zh-CN": "1965年"
+    },
+    "title": {
+      "en": "US combat troops land at Đà Nẵng",
+      "zh-HK": "美軍作戰部隊登陸峴港",
+      "zh-CN": "美军作战部队登陆岘港"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "Marines arrived to defend the air base.",
+      "zh-HK": "海軍陸戰隊奉命保衛空軍基地。",
+      "zh-CN": "海军陆战队奉命保卫空军基地。"
+    },
+    "detail": {
+      "en": "Their expanding combat role made the US directly responsible for much of the ground war.",
+      "zh-HK": "作戰任務擴大使美國直接負責大量地面戰事。",
+      "zh-CN": "作战任务扩大使美国直接负责大量地面战事。"
+    }
+  },
+  {
+    "id": "t10-tet-offensive",
+    "grade": "s3",
+    "year": 1968,
+    "yearLabel": {
+      "en": "1968",
+      "zh-HK": "1968年",
+      "zh-CN": "1968年"
+    },
+    "title": {
+      "en": "Tet Offensive",
+      "zh-HK": "春節攻勢",
+      "zh-CN": "春节攻势"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "Communist forces attacked cities during the lunar new year.",
+      "zh-HK": "共產黨軍隊在農曆新年攻擊多座城市。",
+      "zh-CN": "共产党军队在农历新年攻击多座城市。"
+    },
+    "detail": {
+      "en": "Despite heavy losses they undermined US official claims that victory was near.",
+      "zh-HK": "雖然損失慘重，卻動搖美國官方勝利在望的說法。",
+      "zh-CN": "虽然损失惨重，却动摇美国官方胜利在望的说法。"
+    }
+  },
+  {
+    "id": "t10-fall-of-saigon",
+    "grade": "s3",
+    "year": 1975,
+    "yearLabel": {
+      "en": "1975",
+      "zh-HK": "1975年",
+      "zh-CN": "1975年"
+    },
+    "title": {
+      "en": "Fall of Saigon",
+      "zh-HK": "西貢陷落",
+      "zh-CN": "西贡陷落"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "cold-war-developments",
+    "background": {
+      "en": "The Paris accords had enabled US troop withdrawal in 1973.",
+      "zh-HK": "1973年巴黎協定讓美軍撤出。",
+      "zh-CN": "1973年巴黎协定让美军撤出。"
+    },
+    "detail": {
+      "en": "Northern forces took the southern capital two years later and formal reunification followed in 1976.",
+      "zh-HK": "兩年後北越軍隊攻佔南越首都，越南於1976年正式統一。",
+      "zh-CN": "两年后北越军队攻占南越首都，越南于1976年正式统一。"
+    }
+  },
+  {
+    "id": "t10-soviet-forces-suppress-the-hungarian-revolt",
+    "grade": "s3",
+    "year": 1956,
+    "yearLabel": {
+      "en": "1956",
+      "zh-HK": "1956年",
+      "zh-CN": "1956年"
+    },
+    "title": {
+      "en": "Soviet forces suppress the Hungarian revolt",
+      "zh-HK": "蘇軍鎮壓匈牙利起義",
+      "zh-CN": "苏军镇压匈牙利起义"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "end-and-post",
+    "background": {
+      "en": "Protesters demanded political freedom and Soviet withdrawal.",
+      "zh-HK": "示威者要求政治自由和蘇軍撤離。",
+      "zh-CN": "示威者要求政治自由和苏军撤离。"
+    },
+    "detail": {
+      "en": "Tanks entered Budapest in November and a new government replaced Nagy.",
+      "zh-HK": "十一月坦克進入布達佩斯，新政府取代納吉政府。",
+      "zh-CN": "十一月坦克进入布达佩斯，新政府取代纳吉政府。"
+    }
+  },
+  {
+    "id": "t10-prague-spring-crushed",
+    "grade": "s3",
+    "year": 1968,
+    "yearLabel": {
+      "en": "1968",
+      "zh-HK": "1968年",
+      "zh-CN": "1968年"
+    },
+    "title": {
+      "en": "Prague Spring crushed",
+      "zh-HK": "布拉格之春遭鎮壓",
+      "zh-CN": "布拉格之春遭镇压"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "end-and-post",
+    "background": {
+      "en": "Dubček’s reforms relaxed censorship in Czechoslovakia.",
+      "zh-HK": "杜布切克在捷克斯洛伐克放寬新聞審查。",
+      "zh-CN": "杜布切克在捷克斯洛伐克放宽新闻审查。"
+    },
+    "detail": {
+      "en": "Soviet-led forces intervened to prevent changes spreading within the bloc.",
+      "zh-HK": "蘇聯領軍干預以防改革在陣營內擴散。",
+      "zh-CN": "苏联领军干预以防改革在阵营内扩散。"
+    }
+  },
+  {
+    "id": "t10-gda-sk-agreements",
+    "grade": "s3",
+    "year": 1980,
+    "yearLabel": {
+      "en": "1980",
+      "zh-HK": "1980年",
+      "zh-CN": "1980年"
+    },
+    "title": {
+      "en": "Gdańsk agreements",
+      "zh-HK": "格但斯克協議",
+      "zh-CN": "格但斯克协议"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "end-and-post",
+    "background": {
+      "en": "Striking Polish workers secured the right to independent unions.",
+      "zh-HK": "波蘭罷工工人爭取到成立獨立工會的權利。",
+      "zh-CN": "波兰罢工工人争取到成立独立工会的权利。"
+    },
+    "detail": {
+      "en": "Solidarity built networks that survived the imposition of martial law in 1981.",
+      "zh-HK": "團結工會的網絡在1981年實施軍法管治後繼續存在。",
+      "zh-CN": "团结工会的网络在1981年实施军法管治后继续存在。"
+    }
+  },
+  {
+    "id": "t10-poland-holds-partly-free-elections",
+    "grade": "s3",
+    "year": 1989,
+    "yearLabel": {
+      "en": "1989",
+      "zh-HK": "1989年",
+      "zh-CN": "1989年"
+    },
+    "title": {
+      "en": "Poland holds partly free elections",
+      "zh-HK": "波蘭舉行部分自由選舉",
+      "zh-CN": "波兰举行部分自由选举"
+    },
+    "era": {
+      "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period",
+      "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代",
+      "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代"
+    },
+    "level": "supplement",
+    "topicId": "cold-war",
+    "noteAnchor": "end-and-post",
+    "background": {
+      "en": "Round Table talks opened all Senate and some lower-house contests to opposition candidates.",
+      "zh-HK": "圓桌會議開放上議院全部及下議院部分議席予反對派競逐。",
+      "zh-CN": "圆桌会议开放上议院全部及下议院部分议席予反对派竞逐。"
+    },
+    "detail": {
+      "en": "Solidarity’s success paved the way for a government led by a non-communist.",
+      "zh-HK": "團結工會的勝利為非共產黨人領導政府鋪路。",
+      "zh-CN": "团结工会的胜利为非共产党人领导政府铺路。"
+    }
+  },
+  {
+    "id": "t11-league-of-nations-convenes",
+    "grade": "s3",
+    "year": 1920,
+    "yearLabel": {
+      "en": "1920",
+      "zh-HK": "1920年",
+      "zh-CN": "1920年"
+    },
+    "title": {
+      "en": "League of Nations convenes",
+      "zh-HK": "國際聯盟召開會議",
+      "zh-CN": "国际联盟召开会议"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "cooperation-background",
+    "background": {
+      "en": "The First World War encouraged governments to seek a forum for disputes.",
+      "zh-HK": "第一次世界大戰促使各國政府尋找解決爭端的平台。",
+      "zh-CN": "第一次世界大战促使各国政府寻找解决争端的平台。"
+    },
+    "detail": {
+      "en": "The US Senate refused to ratify the peace treaty that included the League Covenant.",
+      "zh-HK": "美國參議院拒絕批准包含國聯盟約的和約。",
+      "zh-CN": "美国参议院拒绝批准包含国联盟约的和约。"
+    }
+  },
+  {
+    "id": "t11-league-imposes-sanctions-on-italy",
+    "grade": "s3",
+    "year": 1935,
+    "yearLabel": {
+      "en": "1935",
+      "zh-HK": "1935年",
+      "zh-CN": "1935年"
+    },
+    "title": {
+      "en": "League imposes sanctions on Italy",
+      "zh-HK": "國聯制裁意大利",
+      "zh-CN": "国联制裁意大利"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "cooperation-background",
+    "background": {
+      "en": "Italy invaded Ethiopia despite both countries belonging to the League.",
+      "zh-HK": "意大利入侵同屬國聯的埃塞俄比亞。",
+      "zh-CN": "意大利入侵同属国联的埃塞俄比亚。"
+    },
+    "detail": {
+      "en": "Failure to include oil weakened the pressure on Italy.",
+      "zh-HK": "石油未列入制裁範圍，削弱了對意大利的壓力。",
+      "zh-CN": "石油未列入制裁范围，削弱了对意大利的压力。"
+    }
+  },
+  {
+    "id": "t11-dumbarton-oaks-talks",
+    "grade": "s3",
+    "year": 1944,
+    "yearLabel": {
+      "en": "1944",
+      "zh-HK": "1944年",
+      "zh-CN": "1944年"
+    },
+    "title": {
+      "en": "Dumbarton Oaks talks",
+      "zh-HK": "敦巴頓橡樹園會議",
+      "zh-CN": "敦巴顿橡树园会议"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "cooperation-background",
+    "background": {
+      "en": "Representatives of major Allied powers discussed a new organisation in Washington.",
+      "zh-HK": "盟國大國代表在華盛頓商討新組織。",
+      "zh-CN": "盟国大国代表在华盛顿商讨新组织。"
+    },
+    "detail": {
+      "en": "A small council would have primary responsibility for security.",
+      "zh-HK": "規模較小的理事會將主要負責安全問題。",
+      "zh-CN": "规模较小的理事会将主要负责安全问题。"
+    }
+  },
+  {
+    "id": "t11-charter-signed-in-san-francisco",
+    "grade": "s3",
+    "year": 1945,
+    "yearLabel": {
+      "en": "1945",
+      "zh-HK": "1945年",
+      "zh-CN": "1945年"
+    },
+    "title": {
+      "en": "Charter signed in San Francisco",
+      "zh-HK": "三藩市簽署憲章",
+      "zh-CN": "三藩市签署宪章"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "cooperation-background",
+    "background": {
+      "en": "Representatives of fifty countries signed in June.",
+      "zh-HK": "五十國代表於六月簽署。",
+      "zh-CN": "五十国代表于六月签署。"
+    },
+    "detail": {
+      "en": "Poland signed later and joined the group of 51 original members.",
+      "zh-HK": "波蘭其後簽署，成為五十一個創始會員國之一。",
+      "zh-CN": "波兰其后签署，成为五十一个创始会员国之一。"
+    }
+  },
+  {
+    "id": "t11-un-sends-truce-observers",
+    "grade": "s3",
+    "year": 1948,
+    "yearLabel": {
+      "en": "1948",
+      "zh-HK": "1948年",
+      "zh-CN": "1948年"
+    },
+    "title": {
+      "en": "UN sends truce observers",
+      "zh-HK": "聯合國派出停戰觀察員",
+      "zh-CN": "联合国派出停战观察员"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "united-nations",
+    "background": {
+      "en": "Fighting in Palestine led the Security Council to arrange military observation.",
+      "zh-HK": "巴勒斯坦戰事促使安理會安排軍事觀察。",
+      "zh-CN": "巴勒斯坦战事促使安理会安排军事观察。"
+    },
+    "detail": {
+      "en": "Unarmed observers monitored compliance and reported breaches.",
+      "zh-HK": "非武裝觀察員監察停戰及報告違規情況。",
+      "zh-CN": "非武装观察员监察停战及报告违规情况。"
+    }
+  },
+  {
+    "id": "t11-emergency-force-deployed-in-egypt",
+    "grade": "s3",
+    "year": 1956,
+    "yearLabel": {
+      "en": "1956",
+      "zh-HK": "1956年",
+      "zh-CN": "1956年"
+    },
+    "title": {
+      "en": "Emergency Force deployed in Egypt",
+      "zh-HK": "緊急部隊部署埃及",
+      "zh-CN": "紧急部队部署埃及"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "united-nations",
+    "background": {
+      "en": "The Suez Crisis divided permanent Council members.",
+      "zh-HK": "蘇彝士危機令安理會常任理事國分裂。",
+      "zh-CN": "苏彝士危机令安理会常任理事国分裂。"
+    },
+    "detail": {
+      "en": "The General Assembly helped establish a force to supervise withdrawal with Egyptian consent.",
+      "zh-HK": "大會協助成立部隊，經埃及同意監督撤軍。",
+      "zh-CN": "大会协助成立部队，经埃及同意监督撤军。"
+    }
+  },
+  {
+    "id": "t11-cyprus-mission-begins",
+    "grade": "s3",
+    "year": 1964,
+    "yearLabel": {
+      "en": "1964",
+      "zh-HK": "1964年",
+      "zh-CN": "1964年"
+    },
+    "title": {
+      "en": "Cyprus mission begins",
+      "zh-HK": "塞浦路斯維和任務開始",
+      "zh-CN": "塞浦路斯维和任务开始"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "united-nations",
+    "background": {
+      "en": "Violence between Greek and Turkish Cypriots prompted UN deployment.",
+      "zh-HK": "希臘裔和土耳其裔居民爆發衝突，促使聯合國派員。",
+      "zh-CN": "希腊裔和土耳其裔居民爆发冲突，促使联合国派员。"
+    },
+    "detail": {
+      "en": "After 1974 peacekeepers supervised the ceasefire lines and maintained a buffer zone.",
+      "zh-HK": "1974年後維和人員監察停火線及維持緩衝區。",
+      "zh-CN": "1974年后维和人员监察停火线及维持缓冲区。"
+    }
+  },
+  {
+    "id": "t11-genocide-in-rwanda",
+    "grade": "s3",
+    "year": 1994,
+    "yearLabel": {
+      "en": "1994",
+      "zh-HK": "1994年",
+      "zh-CN": "1994年"
+    },
+    "title": {
+      "en": "Genocide in Rwanda",
+      "zh-HK": "盧旺達種族滅絕",
+      "zh-CN": "卢旺达种族灭绝"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "united-nations",
+    "background": {
+      "en": "Extremists targeted Tutsi and also killed moderate Hutu.",
+      "zh-HK": "極端分子針對圖西族，也殺害溫和派胡圖族人。",
+      "zh-CN": "极端分子针对图西族，也杀害温和派胡图族人。"
+    },
+    "detail": {
+      "en": "The Security Council reduced UN troop strength during the killings and reinforcements arrived too late for many victims.",
+      "zh-HK": "安理會在屠殺期間削減維和兵力，援軍抵達時許多受害者已遇害。",
+      "zh-CN": "安理会在屠杀期间削减维和兵力，援军抵达时许多受害者已遇害。"
+    }
+  },
+  {
+    "id": "t11-schuman-declaration",
+    "grade": "s3",
+    "year": 1950,
+    "yearLabel": {
+      "en": "1950",
+      "zh-HK": "1950年",
+      "zh-CN": "1950年"
+    },
+    "title": {
+      "en": "Schuman Declaration",
+      "zh-HK": "舒曼宣言",
+      "zh-CN": "舒曼宣言"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "regional-ngos",
+    "background": {
+      "en": "France proposed a joint authority for coal and steel.",
+      "zh-HK": "法國倡議共同管理煤鋼。",
+      "zh-CN": "法国倡议共同管理煤钢。"
+    },
+    "detail": {
+      "en": "West Germany could rebuild its industry while reassuring its neighbours.",
+      "zh-HK": "西德重建工業時也能減低鄰國疑慮。",
+      "zh-CN": "西德重建工业时也能减低邻国疑虑。"
+    }
+  },
+  {
+    "id": "t11-treaty-of-paris-on-coal-and-steel",
+    "grade": "s3",
+    "year": 1951,
+    "yearLabel": {
+      "en": "1951",
+      "zh-HK": "1951年",
+      "zh-CN": "1951年"
+    },
+    "title": {
+      "en": "Treaty of Paris on coal and steel",
+      "zh-HK": "煤鋼巴黎條約",
+      "zh-CN": "煤钢巴黎条约"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "regional-ngos",
+    "background": {
+      "en": "Six countries signed the agreement creating the European Coal and Steel Community.",
+      "zh-HK": "六國簽約成立歐洲煤鋼共同體。",
+      "zh-CN": "六国签约成立欧洲煤钢共同体。"
+    },
+    "detail": {
+      "en": "A High Authority gained powers in a specific sector.",
+      "zh-HK": "高級機構獲授權管理特定產業。",
+      "zh-CN": "高级机构获授权管理特定产业。"
+    }
+  },
+  {
+    "id": "t11-treaties-of-rome",
+    "grade": "s3",
+    "year": 1957,
+    "yearLabel": {
+      "en": "1957",
+      "zh-HK": "1957年",
+      "zh-CN": "1957年"
+    },
+    "title": {
+      "en": "Treaties of Rome",
+      "zh-HK": "羅馬條約",
+      "zh-CN": "罗马条约"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "regional-ngos",
+    "background": {
+      "en": "The six governments agreed to build a wider common market.",
+      "zh-HK": "六國政府同意建立範圍更廣的共同市場。",
+      "zh-CN": "六国政府同意建立范围更广的共同市场。"
+    },
+    "detail": {
+      "en": "Gradual tariff removal would increase competition between producers.",
+      "zh-HK": "逐步撤銷關稅會加強生產者之間的競爭。",
+      "zh-CN": "逐步撤销关税会加强生产者之间的竞争。"
+    }
+  },
+  {
+    "id": "t11-maastricht-treaty-signed",
+    "grade": "s3",
+    "year": 1992,
+    "yearLabel": {
+      "en": "1992",
+      "zh-HK": "1992年",
+      "zh-CN": "1992年"
+    },
+    "title": {
+      "en": "Maastricht Treaty signed",
+      "zh-HK": "簽署馬斯特里赫特條約",
+      "zh-CN": "签署马斯特里赫特条约"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "regional-ngos",
+    "background": {
+      "en": "Members agreed on closer political and monetary cooperation.",
+      "zh-HK": "成員同意加強政治和貨幣合作。",
+      "zh-CN": "成员同意加强政治和货币合作。"
+    },
+    "detail": {
+      "en": "The treaty entered into force in 1993 and established the European Union.",
+      "zh-HK": "條約於1993年生效，歐洲聯盟成立。",
+      "zh-CN": "条约于1993年生效，欧洲联盟成立。"
+    }
+  },
+  {
+    "id": "t11-indonesia-and-malaysia-end-confrontation",
+    "grade": "s3",
+    "year": 1966,
+    "yearLabel": {
+      "en": "1966",
+      "zh-HK": "1966年",
+      "zh-CN": "1966年"
+    },
+    "title": {
+      "en": "Indonesia and Malaysia end confrontation",
+      "zh-HK": "印馬結束對抗",
+      "zh-CN": "印马结束对抗"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "regional-ngos",
+    "background": {
+      "en": "Indonesia had opposed the formation of Malaysia.",
+      "zh-HK": "印尼曾反對馬來西亞成立。",
+      "zh-CN": "印尼曾反对马来西亚成立。"
+    },
+    "detail": {
+      "en": "A settlement removed an obstacle to founding ASEAN the following year.",
+      "zh-HK": "雙方和解為翌年成立東盟掃除障礙。",
+      "zh-CN": "双方和解为翌年成立东盟扫除障碍。"
+    }
+  },
+  {
+    "id": "t11-first-asean-summit",
+    "grade": "s3",
+    "year": 1976,
+    "yearLabel": {
+      "en": "1976",
+      "zh-HK": "1976年",
+      "zh-CN": "1976年"
+    },
+    "title": {
+      "en": "First ASEAN summit",
+      "zh-HK": "東盟首次首腦會議",
+      "zh-CN": "东盟首次首脑会议"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "regional-ngos",
+    "background": {
+      "en": "Leaders met in Bali as conflict in Indochina reshaped the region.",
+      "zh-HK": "印度支那戰事改變區內形勢，各國領袖在峇里會面。",
+      "zh-CN": "印度支那战事改变区内形势，各国领袖在峇里会面。"
+    },
+    "detail": {
+      "en": "The Treaty of Amity and Cooperation affirmed peaceful settlement and non-interference.",
+      "zh-HK": "友好合作條約確認和平解決爭端與互不干涉原則。",
+      "zh-CN": "友好合作条约确认和平解决争端与互不干涉原则。"
+    }
+  },
+  {
+    "id": "t11-vietnam-joins-asean",
+    "grade": "s3",
+    "year": 1995,
+    "yearLabel": {
+      "en": "1995",
+      "zh-HK": "1995年",
+      "zh-CN": "1995年"
+    },
+    "title": {
+      "en": "Vietnam joins ASEAN",
+      "zh-HK": "越南加入東盟",
+      "zh-CN": "越南加入东盟"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "regional-ngos",
+    "background": {
+      "en": "Vietnam became the seventh member.",
+      "zh-HK": "越南成為第七個會員國。",
+      "zh-CN": "越南成为第七个会员国。"
+    },
+    "detail": {
+      "en": "Admission brought a former regional rival into regular consultations.",
+      "zh-HK": "昔日區內對手從此參與定期磋商。",
+      "zh-CN": "昔日区内对手从此参与定期磋商。"
+    }
+  },
+  {
+    "id": "t11-cambodia-joins-asean",
+    "grade": "s3",
+    "year": 1999,
+    "yearLabel": {
+      "en": "1999",
+      "zh-HK": "1999年",
+      "zh-CN": "1999年"
+    },
+    "title": {
+      "en": "Cambodia joins ASEAN",
+      "zh-HK": "柬埔寨加入東盟",
+      "zh-CN": "柬埔寨加入东盟"
+    },
+    "era": {
+      "en": "International cooperation since the 20th century",
+      "zh-HK": "20 世紀以來的國際合作",
+      "zh-CN": "20 世纪以来的国际合作"
+    },
+    "level": "supplement",
+    "topicId": "international-cooperation",
+    "noteAnchor": "regional-ngos",
+    "background": {
+      "en": "Laos and Myanmar had entered in 1997.",
+      "zh-HK": "老撾及緬甸於1997年加入。",
+      "zh-CN": "老挝及缅甸于1997年加入。"
+    },
+    "detail": {
+      "en": "Cambodia’s admission brought membership to ten by the end of the century.",
+      "zh-HK": "柬埔寨入會令世紀末的會員國數目增至十個。",
+      "zh-CN": "柬埔寨入会令世纪末的会员国数目增至十个。"
+    }
+  },
+  {
+    "id": "t12-seamen-s-strike",
+    "grade": "s3",
+    "year": 1922,
+    "yearLabel": {
+      "en": "1922",
+      "zh-HK": "1922年",
+      "zh-CN": "1922年"
+    },
+    "title": {
+      "en": "Seamen’s strike",
+      "zh-HK": "海員大罷工",
+      "zh-CN": "海员大罢工"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "interwar-hk",
+    "background": {
+      "en": "Chinese seamen demanded higher pay as living costs rose.",
+      "zh-HK": "物價上升，華籍海員要求加薪。",
+      "zh-CN": "物价上升，华籍海员要求加薪。"
+    },
+    "detail": {
+      "en": "Support from other trades widened the stoppage and helped secure wage increases.",
+      "zh-HK": "各行業響應擴大停工規模，有助爭取加薪。",
+      "zh-CN": "各行业响应扩大停工规模，有助争取加薪。"
+    }
+  },
+  {
+    "id": "t12-canton-hong-kong-strike-begins",
+    "grade": "s3",
+    "year": 1925,
+    "yearLabel": {
+      "en": "1925",
+      "zh-HK": "1925年",
+      "zh-CN": "1925年"
+    },
+    "title": {
+      "en": "Canton–Hong Kong strike begins",
+      "zh-HK": "省港大罷工開始",
+      "zh-CN": "省港大罢工开始"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "interwar-hk",
+    "background": {
+      "en": "Anger over shootings in Shanghai and Guangzhou fuelled protest.",
+      "zh-HK": "上海和廣州的槍擊事件引起公憤。",
+      "zh-CN": "上海和广州的枪击事件引起公愤。"
+    },
+    "detail": {
+      "en": "Many Hong Kong workers left for Guangzhou and a boycott hit shipping and retail sales.",
+      "zh-HK": "大批香港工人前往廣州，抵制行動打擊航運和零售。",
+      "zh-CN": "大批香港工人前往广州，抵制行动打击航运和零售。"
+    }
+  },
+  {
+    "id": "t12-strike-and-boycott-end",
+    "grade": "s3",
+    "year": 1926,
+    "yearLabel": {
+      "en": "1926",
+      "zh-HK": "1926年",
+      "zh-CN": "1926年"
+    },
+    "title": {
+      "en": "Strike and boycott end",
+      "zh-HK": "罷工與抵制結束",
+      "zh-CN": "罢工与抵制结束"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "interwar-hk",
+    "background": {
+      "en": "The Guangzhou government shifted resources towards the Northern Expedition.",
+      "zh-HK": "廣州政府把資源轉向北伐。",
+      "zh-CN": "广州政府把资源转向北伐。"
+    },
+    "detail": {
+      "en": "Trade resumed gradually after the organised boycott ended.",
+      "zh-HK": "大規模抵制結束後貿易逐步恢復。",
+      "zh-CN": "大规模抵制结束后贸易逐步恢复。"
+    }
+  },
+  {
+    "id": "t12-refugees-arrive-as-war-spreads",
+    "grade": "s3",
+    "year": 1937,
+    "yearLabel": {
+      "en": "1937",
+      "zh-HK": "1937年",
+      "zh-CN": "1937年"
+    },
+    "title": {
+      "en": "Refugees arrive as war spreads",
+      "zh-HK": "戰事擴大難民抵港",
+      "zh-CN": "战事扩大难民抵港"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "interwar-hk",
+    "background": {
+      "en": "Full-scale war broke out between China and Japan.",
+      "zh-HK": "中日全面戰爭爆發。",
+      "zh-CN": "中日全面战争爆发。"
+    },
+    "detail": {
+      "en": "Arrivals increased pressure on rents and relief services as Hong Kong again became a refuge.",
+      "zh-HK": "香港再次成為避難地，大批難民抵達加重租金及救濟服務的壓力。",
+      "zh-CN": "香港再次成为避难地，大批难民抵达加重租金及救济服务的压力。"
+    }
+  },
+  {
+    "id": "t12-shing-mun-redoubt-breached",
+    "grade": "s3",
+    "year": 1941,
+    "yearLabel": {
+      "en": "1941",
+      "zh-HK": "1941年",
+      "zh-CN": "1941年"
+    },
+    "title": {
+      "en": "Shing Mun Redoubt breached",
+      "zh-HK": "城門碉堡失守",
+      "zh-CN": "城门碉堡失守"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "japanese-occupation",
+    "background": {
+      "en": "Japanese troops broke through a key position of the Gin Drinkers Line in December.",
+      "zh-HK": "日軍十二月突破醉酒灣防線的重要據點。",
+      "zh-CN": "日军十二月突破醉酒湾防线的重要据点。"
+    },
+    "detail": {
+      "en": "Defenders withdrew from the mainland to concentrate on Hong Kong Island.",
+      "zh-HK": "守軍撤離九龍及新界，集中防守港島。",
+      "zh-CN": "守军撤离九龙及新界，集中防守港岛。"
+    }
+  },
+  {
+    "id": "t12-landings-on-hong-kong-island",
+    "grade": "s3",
+    "year": 1941,
+    "yearLabel": {
+      "en": "1941",
+      "zh-HK": "1941年",
+      "zh-CN": "1941年"
+    },
+    "title": {
+      "en": "Landings on Hong Kong Island",
+      "zh-HK": "日軍登陸港島",
+      "zh-CN": "日军登陆港岛"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "japanese-occupation",
+    "background": {
+      "en": "On 18 December Japanese troops crossed the harbour after dark.",
+      "zh-HK": "十二月十八日日軍入夜後渡海。",
+      "zh-CN": "十二月十八日日军入夜后渡海。"
+    },
+    "detail": {
+      "en": "Advances towards Wong Nai Chung Gap split the defenders and threatened water supplies.",
+      "zh-HK": "向黃泥涌峽推進使守軍被分割，供水也受威脅。",
+      "zh-CN": "向黄泥涌峡推进使守军被分割，供水也受威胁。"
+    }
+  },
+  {
+    "id": "t12-christmas-day-surrender",
+    "grade": "s3",
+    "year": 1941,
+    "yearLabel": {
+      "en": "1941",
+      "zh-HK": "1941年",
+      "zh-CN": "1941年"
+    },
+    "title": {
+      "en": "Christmas Day surrender",
+      "zh-HK": "黑色聖誕",
+      "zh-CN": "黑色圣诞"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "japanese-occupation",
+    "background": {
+      "en": "Governor Young accepted defeat on 25 December after eighteen days of fighting.",
+      "zh-HK": "經十八天戰鬥，港督楊慕琦十二月二十五日投降。",
+      "zh-CN": "经十八天战斗，港督杨慕琦十二月二十五日投降。"
+    },
+    "detail": {
+      "en": "Military prisoners and many Allied civilians faced separate forms of internment.",
+      "zh-HK": "戰俘與許多盟國平民分別被拘禁。",
+      "zh-CN": "战俘与许多盟国平民分别被拘禁。"
+    }
+  },
+  {
+    "id": "t12-stanley-civilian-camp-opens",
+    "grade": "s3",
+    "year": 1942,
+    "yearLabel": {
+      "en": "1942",
+      "zh-HK": "1942年",
+      "zh-CN": "1942年"
+    },
+    "title": {
+      "en": "Stanley civilian camp opens",
+      "zh-HK": "赤柱平民拘留營啟用",
+      "zh-CN": "赤柱平民拘留营启用"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "japanese-occupation",
+    "background": {
+      "en": "Allied civilians were moved to buildings near Stanley Prison.",
+      "zh-HK": "盟國平民被遷至赤柱監獄附近建築。",
+      "zh-CN": "盟国平民被迁至赤柱监狱附近建筑。"
+    },
+    "detail": {
+      "en": "Letters and diaries describe overcrowding and shortages from the particular viewpoint of internees.",
+      "zh-HK": "書信與日記從被拘留者的角度描述擠迫和物資短缺。",
+      "zh-CN": "书信与日记从被拘留者的角度描述挤迫和物资短缺。"
+    }
+  },
+  {
+    "id": "t12-early-multi-storey-resettlement-blocks",
+    "grade": "s3",
+    "year": 1954,
+    "yearLabel": {
+      "en": "1954",
+      "zh-HK": "1954年",
+      "zh-CN": "1954年"
+    },
+    "title": {
+      "en": "Early multi-storey resettlement blocks",
+      "zh-HK": "早期多層徙置大廈",
+      "zh-CN": "早期多层徙置大厦"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "postwar-return",
+    "background": {
+      "en": "The government built blocks at Shek Kip Mei after the fire.",
+      "zh-HK": "火災後政府在石硤尾建造大廈。",
+      "zh-CN": "火灾后政府在石硖尾建造大厦。"
+    },
+    "detail": {
+      "en": "Standardised rooms and communal facilities allowed many families to move in quickly.",
+      "zh-HK": "劃一房間和共用設施讓大量家庭迅速入住。",
+      "zh-CN": "划一房间和共用设施让大量家庭迅速入住。"
+    }
+  },
+  {
+    "id": "t12-severe-water-restrictions",
+    "grade": "s3",
+    "year": 1963,
+    "yearLabel": {
+      "en": "1963",
+      "zh-HK": "1963年",
+      "zh-CN": "1963年"
+    },
+    "title": {
+      "en": "Severe water restrictions",
+      "zh-HK": "嚴厲制水",
+      "zh-CN": "严厉制水"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "postwar-return",
+    "background": {
+      "en": "Drought exposed the limits of storage capacity as population grew.",
+      "zh-HK": "人口增長之際，旱災暴露儲水能力不足。",
+      "zh-CN": "人口增长之际，旱灾暴露储水能力不足。"
+    },
+    "detail": {
+      "en": "At the worst point residents received water for only four hours every four days.",
+      "zh-HK": "最嚴重時每四天只供水四小時。",
+      "zh-CN": "最严重时每四天只供水四小时。"
+    }
+  },
+  {
+    "id": "t12-plover-cove-reservoir-completed",
+    "grade": "s3",
+    "year": 1968,
+    "yearLabel": {
+      "en": "1968",
+      "zh-HK": "1968年",
+      "zh-CN": "1968年"
+    },
+    "title": {
+      "en": "Plover Cove Reservoir completed",
+      "zh-HK": "船灣淡水湖建成",
+      "zh-CN": "船湾淡水湖建成"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "postwar-return",
+    "background": {
+      "en": "Engineers enclosed a sea inlet with dams and replaced seawater with fresh water.",
+      "zh-HK": "工程人員築壩圍海，以淡水取代海水。",
+      "zh-CN": "工程人员筑坝围海，以淡水取代海水。"
+    },
+    "detail": {
+      "en": "The scheme increased storage alongside growing supplies from Guangdong.",
+      "zh-HK": "工程增加儲水量，廣東輸港食水也逐漸增加。",
+      "zh-CN": "工程增加储水量，广东输港食水也逐渐增加。"
+    }
+  },
+  {
+    "id": "t12-tsuen-wan-line-opens",
+    "grade": "s3",
+    "year": 1982,
+    "yearLabel": {
+      "en": "1982",
+      "zh-HK": "1982年",
+      "zh-CN": "1982年"
+    },
+    "title": {
+      "en": "Tsuen Wan line opens",
+      "zh-HK": "荃灣綫通車",
+      "zh-CN": "荃湾线通车"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "postwar-return",
+    "background": {
+      "en": "Railway services reached Kwai Chung and Tsuen Wan.",
+      "zh-HK": "鐵路延伸至葵涌和荃灣。",
+      "zh-CN": "铁路延伸至葵涌和荃湾。"
+    },
+    "detail": {
+      "en": "Faster travel widened employment choices for people living outside the urban core.",
+      "zh-HK": "交通加快讓市區以外居民有更多就業選擇。",
+      "zh-CN": "交通加快让市区以外居民有更多就业选择。"
+    }
+  },
+  {
+    "id": "t12-rediffusion-launches-television",
+    "grade": "s3",
+    "year": 1957,
+    "yearLabel": {
+      "en": "1957",
+      "zh-HK": "1957年",
+      "zh-CN": "1957年"
+    },
+    "title": {
+      "en": "Rediffusion launches television",
+      "zh-HK": "麗的映聲開播",
+      "zh-CN": "丽的映声开播"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "popular-culture",
+    "background": {
+      "en": "Subscriptions paid for a wired service.",
+      "zh-HK": "有線電視服務靠收費營運。",
+      "zh-CN": "有线电视服务靠收费营运。"
+    },
+    "detail": {
+      "en": "The connection fee and need for a set limited access for many families.",
+      "zh-HK": "接駁費和購置電視機的開支限制不少家庭收看。",
+      "zh-CN": "接驳费和购置电视机的开支限制不少家庭收看。"
+    }
+  },
+  {
+    "id": "t12-the-theme-song-of-the-fatal-irony-becomes-a-hit",
+    "grade": "s3",
+    "year": 1974,
+    "yearLabel": {
+      "en": "1974",
+      "zh-HK": "1974年",
+      "zh-CN": "1974年"
+    },
+    "title": {
+      "en": "The theme song of The Fatal Irony becomes a hit",
+      "zh-HK": "《啼笑因緣》主題曲流行",
+      "zh-CN": "《啼笑因缘》主题曲流行"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "popular-culture",
+    "background": {
+      "en": "A Cantonese television drama linked a local-language song to a popular story.",
+      "zh-HK": "粵語電視劇把本地方言歌曲與流行故事結合。",
+      "zh-CN": "粤语电视剧把本地方言歌曲与流行故事结合。"
+    },
+    "detail": {
+      "en": "Repeated broadcasts helped develop a mass audience for Cantopop.",
+      "zh-HK": "反覆播放有助粵語流行曲吸引廣大聽眾。",
+      "zh-CN": "反复播放有助粤语流行曲吸引广大听众。"
+    }
+  },
+  {
+    "id": "t12-hong-kong-coliseum-opens",
+    "grade": "s3",
+    "year": 1983,
+    "yearLabel": {
+      "en": "1983",
+      "zh-HK": "1983年",
+      "zh-CN": "1983年"
+    },
+    "title": {
+      "en": "Hong Kong Coliseum opens",
+      "zh-HK": "香港體育館啟用",
+      "zh-CN": "香港体育馆启用"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "popular-culture",
+    "background": {
+      "en": "The indoor arena at Hung Hom accommodated large audiences.",
+      "zh-HK": "紅磡室內場館能容納大量觀眾。",
+      "zh-CN": "红磡室内场馆能容纳大量观众。"
+    },
+    "detail": {
+      "en": "Multi-night concerts became important showcases for singers, dancers and stage designers.",
+      "zh-HK": "連場演唱會成為歌手、舞蹈員和舞台設計師展示才華的重要場合。",
+      "zh-CN": "连场演唱会成为歌手、舞蹈员和舞台设计师展示才华的重要场合。"
+    }
+  },
+  {
+    "id": "t12-tuen-mun-town-hall-opens",
+    "grade": "s3",
+    "year": 1987,
+    "yearLabel": {
+      "en": "1987",
+      "zh-HK": "1987年",
+      "zh-CN": "1987年"
+    },
+    "title": {
+      "en": "Tuen Mun Town Hall opens",
+      "zh-HK": "屯門大會堂啟用",
+      "zh-CN": "屯门大会堂启用"
+    },
+    "era": {
+      "en": "The growth and transformation of Hong Kong in the 20th century",
+      "zh-HK": "20 世紀香港的成長與蛻變",
+      "zh-CN": "20 世纪香港的成长与蜕变"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-20th-century",
+    "noteAnchor": "popular-culture",
+    "background": {
+      "en": "A new performance venue served the western New Territories.",
+      "zh-HK": "新表演場地服務新界西部。",
+      "zh-CN": "新表演场地服务新界西部。"
+    },
+    "detail": {
+      "en": "Local audiences could attend programmes without travelling to Kowloon or Hong Kong Island.",
+      "zh-HK": "居民欣賞節目毋須遠赴九龍或港島。",
+      "zh-CN": "居民欣赏节目毋须远赴九龙或港岛。"
+    }
   }
 ]

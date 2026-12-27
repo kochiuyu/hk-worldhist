@@ -31,3 +31,9 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Verified the S1 release 2052a72 on all three public sites.
 - Expanded Topics 5–7 with source studies, people, maps, explanatory sequences and written investigations. Coverage includes printing, industrial labour, colonial commerce, slavery and independence.
 - Checks passed for 652 pages and 29,578 fragment links. Chromium checks passed at all three test widths.
+
+## S3 Cold War, cooperation and twentieth-century Hong Kong
+
+- Verified S2 release 5e6923a on all three public Topic 5 pages.
+- Added 57 picture studies, 24 profiles, 13 map and timeline pairs and three investigations to Topics 10–12. These include occupation-era newspapers, the UN Charter and photographic evidence presented to the Security Council.
+- The build produced 736 pages with 34,186 fragment links. Chromium checks now cover all 12 chapters in three languages.

@@ -1605,5 +1605,968 @@
       }
     ],
     "paths": []
+  },
+  {
+    "id": "t10-study-0",
+    "topicId": "cold-war",
+    "section": "cold-war-causes",
+    "base": "cold-war-europe",
+    "era": {
+      "en": "1945–1949",
+      "zh-HK": "1945–1949",
+      "zh-CN": "1945–1949"
+    },
+    "label": {
+      "en": "The division of Germany",
+      "zh-HK": "德國分裂",
+      "zh-CN": "德国分裂"
+    },
+    "title": {
+      "en": "The division of Germany",
+      "zh-HK": "德國分裂",
+      "zh-CN": "德国分裂"
+    },
+    "reading": {
+      "en": "The victors took responsibility for separate zones.",
+      "zh-HK": "戰勝國分區管治德國。",
+      "zh-CN": "战胜国分区管治德国。"
+    },
+    "question": {
+      "en": "How could a city inside the Soviet zone remain linked to the West?",
+      "zh-HK": "位處蘇佔區內的城市怎能維持與西方的聯繫？",
+      "zh-CN": "位处苏占区内的城市怎能维持与西方的联系？"
+    },
+    "answer": {
+      "en": "Berlin had its own four-power arrangements. Air corridors supplied the western sectors while land routes were closed.",
+      "zh-HK": "柏林另有四國共管安排。陸路封閉時，空中走廊為西部各區提供補給。",
+      "zh-CN": "柏林另有四国共管安排。陆路封闭时，空中走廊为西部各区提供补给。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 188.1,
+        "y": 109.1,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        }
+      },
+      {
+        "type": "site",
+        "x": 141.5,
+        "y": 129.7,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Bonn",
+          "zh-HK": "波恩",
+          "zh-CN": "波恩"
+        }
+      },
+      {
+        "type": "site",
+        "x": 153.2,
+        "y": 136.6,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Frankfurt",
+          "zh-HK": "法蘭克福",
+          "zh-CN": "法兰克福"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t10-study-1",
+    "topicId": "cold-war",
+    "section": "cold-war-developments",
+    "base": "wwii-pacific",
+    "era": {
+      "en": "1945–1953",
+      "zh-HK": "1945–1953",
+      "zh-CN": "1945–1953"
+    },
+    "label": {
+      "en": "Changing fronts in Korea",
+      "zh-HK": "朝鮮半島戰線的變化",
+      "zh-CN": "朝鲜半岛战线的变化"
+    },
+    "title": {
+      "en": "Changing fronts in Korea",
+      "zh-HK": "朝鮮半島戰線的變化",
+      "zh-CN": "朝鲜半岛战线的变化"
+    },
+    "reading": {
+      "en": "Soviet and US forces accepted Japanese surrender on different sides of the 38th parallel.",
+      "zh-HK": "蘇美兩軍在三八線兩側接受日軍投降。",
+      "zh-CN": "苏美两军在三八线两侧接受日军投降。"
+    },
+    "question": {
+      "en": "Why did China enter the war after the Inchon landing?",
+      "zh-HK": "仁川登陸後中國為何參戰？",
+      "zh-CN": "仁川登陆后中国为何参战？"
+    },
+    "answer": {
+      "en": "The landing threatened northern supply lines. As UN forces advanced towards the Yalu, Beijing feared hostile troops on its frontier.",
+      "zh-HK": "登陸威脅北韓補給線。聯合國軍向鴨綠江推進，北京擔心敵軍迫近邊境。",
+      "zh-CN": "登陆威胁北韩补给线。联合国军向鸭绿江推进，北京担心敌军迫近边境。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 230.0,
+        "y": 62.7,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Inchon",
+          "zh-HK": "仁川",
+          "zh-CN": "仁川"
+        }
+      },
+      {
+        "type": "site",
+        "x": 213.8,
+        "y": 49.5,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Sinuiju",
+          "zh-HK": "新義州",
+          "zh-CN": "新义州"
+        }
+      },
+      {
+        "type": "site",
+        "x": 247.8,
+        "y": 74.1,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Busan",
+          "zh-HK": "釜山",
+          "zh-CN": "釜山"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t10-study-2",
+    "topicId": "cold-war",
+    "section": "cold-war-developments",
+    "base": "cold-war-world",
+    "era": {
+      "en": "1959–1963",
+      "zh-HK": "1959–1963",
+      "zh-CN": "1959–1963"
+    },
+    "label": {
+      "en": "Bargaining over Cuba",
+      "zh-HK": "古巴危機的談判",
+      "zh-CN": "古巴危机的谈判"
+    },
+    "title": {
+      "en": "Bargaining over Cuba",
+      "zh-HK": "古巴危機的談判",
+      "zh-CN": "古巴危机的谈判"
+    },
+    "reading": {
+      "en": "Castro’s revolution displaced a US-backed ruler.",
+      "zh-HK": "卡斯特羅領導的革命推翻美國支持的統治者。",
+      "zh-CN": "卡斯特罗领导的革命推翻美国支持的统治者。"
+    },
+    "question": {
+      "en": "Why include Turkey in a study of the Caribbean?",
+      "zh-HK": "為何研究加勒比海危機要包括土耳其？",
+      "zh-CN": "为何研究加勒比海危机要包括土耳其？"
+    },
+    "answer": {
+      "en": "US missiles near the USSR affected Soviet calculations. Their secret removal helped make a public Soviet withdrawal acceptable.",
+      "zh-HK": "鄰近蘇聯的美國導彈影響蘇方考量。秘密撤走這些導彈有助蘇方接受公開撤彈。",
+      "zh-CN": "邻近苏联的美国导弹影响苏方考量。秘密撤走这些导弹有助苏方接受公开撤弹。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 100.1,
+        "y": 135.3,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Havana",
+          "zh-HK": "夏灣拿",
+          "zh-CN": "夏湾拿"
+        }
+      },
+      {
+        "type": "site",
+        "x": 106.2,
+        "y": 91.6,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Washington",
+          "zh-HK": "華盛頓",
+          "zh-CN": "华盛顿"
+        }
+      },
+      {
+        "type": "site",
+        "x": 231.8,
+        "y": 88.8,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Ankara",
+          "zh-HK": "安卡拉",
+          "zh-CN": "安卡拉"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t10-study-3",
+    "topicId": "cold-war",
+    "section": "cold-war-developments",
+    "base": "wwii-pacific",
+    "era": {
+      "en": "1954–1975",
+      "zh-HK": "1954–1975",
+      "zh-CN": "1954–1975"
+    },
+    "label": {
+      "en": "War and reunification in Vietnam",
+      "zh-HK": "越戰與統一",
+      "zh-CN": "越战与统一"
+    },
+    "title": {
+      "en": "War and reunification in Vietnam",
+      "zh-HK": "越戰與統一",
+      "zh-CN": "越战与统一"
+    },
+    "reading": {
+      "en": "Vietnamese forces hauled artillery onto surrounding heights.",
+      "zh-HK": "越軍把大炮運到周邊高地。",
+      "zh-CN": "越军把大炮运到周边高地。"
+    },
+    "question": {
+      "en": "Why did bombing the North fail to isolate the South?",
+      "zh-HK": "轟炸北越為何未能截斷南北聯繫？",
+      "zh-CN": "轰炸北越为何未能截断南北联系？"
+    },
+    "answer": {
+      "en": "Supplies moved along branching routes through Laos and Cambodia. Damaged sections could be repaired or bypassed.",
+      "zh-HK": "物資沿多條支線經老撾和柬埔寨運送。損毀路段可修復或繞過。",
+      "zh-CN": "物资沿多条支线经老挝和柬埔寨运送。损毁路段可修复或绕过。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 78.9,
+        "y": 144.8,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Hanoi",
+          "zh-HK": "河內",
+          "zh-CN": "河内"
+        }
+      },
+      {
+        "type": "site",
+        "x": 55.3,
+        "y": 160.2,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Vientiane",
+          "zh-HK": "萬象",
+          "zh-CN": "万象"
+        }
+      },
+      {
+        "type": "site",
+        "x": 85.1,
+        "y": 196.1,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Saigon",
+          "zh-HK": "西貢",
+          "zh-CN": "西贡"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t10-study-4",
+    "topicId": "cold-war",
+    "section": "end-and-post",
+    "base": "cold-war-europe",
+    "era": {
+      "en": "1956–1989",
+      "zh-HK": "1956–1989",
+      "zh-CN": "1956–1989"
+    },
+    "label": {
+      "en": "Challenges to Soviet control",
+      "zh-HK": "蘇聯控制面對的挑戰",
+      "zh-CN": "苏联控制面对的挑战"
+    },
+    "title": {
+      "en": "Challenges to Soviet control",
+      "zh-HK": "蘇聯控制面對的挑戰",
+      "zh-CN": "苏联控制面对的挑战"
+    },
+    "reading": {
+      "en": "Protesters demanded political freedom and Soviet withdrawal.",
+      "zh-HK": "示威者要求政治自由和蘇軍撤離。",
+      "zh-CN": "示威者要求政治自由和苏军撤离。"
+    },
+    "question": {
+      "en": "Why did protest bring different results in 1956 and 1989?",
+      "zh-HK": "為何1956年與1989年的抗爭結果不同？",
+      "zh-CN": "为何1956年与1989年的抗争结果不同？"
+    },
+    "answer": {
+      "en": "Earlier Soviet leaders used troops to prevent political change. Under Gorbachev the Soviet Union allowed allies greater freedom to negotiate with opposition groups.",
+      "zh-HK": "早期蘇聯領袖出兵阻止政局改變。戈爾巴喬夫時期，蘇聯容許盟國有較大自由與反對派談判。",
+      "zh-CN": "早期苏联领袖出兵阻止政局改变。戈尔巴乔夫时期，苏联容许盟国有较大自由与反对派谈判。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 229.9,
+        "y": 166.5,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Budapest",
+          "zh-HK": "布達佩斯",
+          "zh-CN": "布达佩斯"
+        }
+      },
+      {
+        "type": "site",
+        "x": 195.7,
+        "y": 136.9,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Prague",
+          "zh-HK": "布拉格",
+          "zh-CN": "布拉格"
+        }
+      },
+      {
+        "type": "site",
+        "x": 227.0,
+        "y": 87.8,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Gdańsk",
+          "zh-HK": "格但斯克",
+          "zh-CN": "格但斯克"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t11-study-0",
+    "topicId": "international-cooperation",
+    "section": "cooperation-background",
+    "base": "international-orgs",
+    "era": {
+      "en": "1920–1945",
+      "zh-HK": "1920–1945",
+      "zh-CN": "1920–1945"
+    },
+    "label": {
+      "en": "From the League to the United Nations",
+      "zh-HK": "從國聯到聯合國",
+      "zh-CN": "从国联到联合国"
+    },
+    "title": {
+      "en": "From the League to the United Nations",
+      "zh-HK": "從國聯到聯合國",
+      "zh-CN": "从国联到联合国"
+    },
+    "reading": {
+      "en": "The First World War encouraged governments to seek a forum for disputes.",
+      "zh-HK": "第一次世界大戰促使各國政府尋找解決爭端的平台。",
+      "zh-CN": "第一次世界大战促使各国政府寻找解决争端的平台。"
+    },
+    "question": {
+      "en": "Why did the new organisation give special powers to great powers?",
+      "zh-HK": "新組織為何賦予大國特權？",
+      "zh-CN": "新组织为何赋予大国特权？"
+    },
+    "answer": {
+      "en": "The League had struggled when powerful states stayed outside or ignored its decisions. The veto kept key powers involved at the cost of possible deadlock.",
+      "zh-HK": "強國置身事外或漠視決議令國聯運作困難。否決權有助大國留在組織內，卻可能造成僵局。",
+      "zh-CN": "强国置身事外或漠视决议令国联运作困难。否决权有助大国留在组织内，却可能造成僵局。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 194.5,
+        "y": 48.0,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Geneva",
+          "zh-HK": "日內瓦",
+          "zh-CN": "日内瓦"
+        }
+      },
+      {
+        "type": "site",
+        "x": 10.8,
+        "y": 73.6,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "San Francisco",
+          "zh-HK": "三藩市",
+          "zh-CN": "三藩市"
+        }
+      },
+      {
+        "type": "site",
+        "x": 80.0,
+        "y": 64.7,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "New York",
+          "zh-HK": "紐約",
+          "zh-CN": "纽约"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t11-study-1",
+    "topicId": "international-cooperation",
+    "section": "united-nations",
+    "base": "international-orgs",
+    "era": {
+      "en": "1948–1994",
+      "zh-HK": "1948–1994",
+      "zh-CN": "1948–1994"
+    },
+    "label": {
+      "en": "Mandates and peacekeeping",
+      "zh-HK": "授權與維和",
+      "zh-CN": "授权与维和"
+    },
+    "title": {
+      "en": "Mandates and peacekeeping",
+      "zh-HK": "授權與維和",
+      "zh-CN": "授权与维和"
+    },
+    "reading": {
+      "en": "Fighting in Palestine led the Security Council to arrange military observation.",
+      "zh-HK": "巴勒斯坦戰事促使安理會安排軍事觀察。",
+      "zh-CN": "巴勒斯坦战事促使安理会安排军事观察。"
+    },
+    "question": {
+      "en": "What explains the difference between observing a truce and enforcing peace?",
+      "zh-HK": "監察停戰與強制執行和平有何不同？",
+      "zh-CN": "监察停战与强制执行和平有何不同？"
+    },
+    "answer": {
+      "en": "Observers report breaches and depend on access. A force authorised to protect civilians also needs equipment, personnel and clear rules for intervention.",
+      "zh-HK": "觀察員須獲准進入現場才能報告違規情況。獲授權保護平民的部隊還須有裝備、人手和清晰的干預規則。",
+      "zh-CN": "观察员须获准进入现场才能报告违规情况。获授权保护平民的部队还须有装备、人手和清晰的干预规则。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 233.4,
+        "y": 81.5,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Nicosia",
+          "zh-HK": "尼科西亞",
+          "zh-CN": "尼科西亚"
+        }
+      },
+      {
+        "type": "site",
+        "x": 232.2,
+        "y": 97.3,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Suez",
+          "zh-HK": "蘇彝士",
+          "zh-CN": "苏彝士"
+        }
+      },
+      {
+        "type": "site",
+        "x": 228.7,
+        "y": 194.3,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Kigali",
+          "zh-HK": "基加利",
+          "zh-CN": "基加利"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t11-study-2",
+    "topicId": "international-cooperation",
+    "section": "regional-ngos",
+    "base": "cold-war-europe",
+    "era": {
+      "en": "1950–1992",
+      "zh-HK": "1950–1992",
+      "zh-CN": "1950–1992"
+    },
+    "label": {
+      "en": "Pooling European resources",
+      "zh-HK": "歐洲共享資源",
+      "zh-CN": "欧洲共享资源"
+    },
+    "title": {
+      "en": "Pooling European resources",
+      "zh-HK": "歐洲共享資源",
+      "zh-CN": "欧洲共享资源"
+    },
+    "reading": {
+      "en": "France proposed a joint authority for coal and steel.",
+      "zh-HK": "法國倡議共同管理煤鋼。",
+      "zh-CN": "法国倡议共同管理煤钢。"
+    },
+    "question": {
+      "en": "Why start integration with coal and steel?",
+      "zh-HK": "一體化為何從煤鋼開始？",
+      "zh-CN": "一体化为何从煤钢开始？"
+    },
+    "answer": {
+      "en": "Factories and armaments depended on these materials. Shared oversight linked industrial recovery to checks on rearmament.",
+      "zh-HK": "工廠和軍備生產依賴這些原料。共同監管把工業復蘇與監察重整軍備連繫起來。",
+      "zh-CN": "工厂和军备生产依赖这些原料。共同监管把工业复苏与监察重整军备连系起来。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 106.3,
+        "y": 150.9,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        }
+      },
+      {
+        "type": "site",
+        "x": 131.0,
+        "y": 128.0,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Maastricht",
+          "zh-HK": "馬斯特里赫特",
+          "zh-CN": "马斯特里赫特"
+        }
+      },
+      {
+        "type": "site",
+        "x": 181.4,
+        "y": 230.8,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t11-study-3",
+    "topicId": "international-cooperation",
+    "section": "regional-ngos",
+    "base": "wwii-pacific",
+    "era": {
+      "en": "1966–1999",
+      "zh-HK": "1966–1999",
+      "zh-CN": "1966–1999"
+    },
+    "label": {
+      "en": "ASEAN widens its membership",
+      "zh-HK": "東盟擴大會籍",
+      "zh-CN": "东盟扩大会籍"
+    },
+    "title": {
+      "en": "ASEAN widens its membership",
+      "zh-HK": "東盟擴大會籍",
+      "zh-CN": "东盟扩大会籍"
+    },
+    "reading": {
+      "en": "Indonesia had opposed the formation of Malaysia.",
+      "zh-HK": "印尼曾反對馬來西亞成立。",
+      "zh-CN": "印尼曾反对马来西亚成立。"
+    },
+    "question": {
+      "en": "How did the end of the Cold War change regional cooperation?",
+      "zh-HK": "冷戰結束如何改變區域合作？",
+      "zh-CN": "冷战结束如何改变区域合作？"
+    },
+    "answer": {
+      "en": "Former opponents could join the same forum. Membership created regular contact while consensus limited action on divisive issues.",
+      "zh-HK": "昔日對手能加入同一平台。會員國定期接觸，但共識原則限制了處理分歧的行動。",
+      "zh-CN": "昔日对手能加入同一平台。会员国定期接触，但共识原则限制了处理分歧的行动。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 40.0,
+        "y": 181.2,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Bangkok",
+          "zh-HK": "曼谷",
+          "zh-CN": "曼谷"
+        }
+      },
+      {
+        "type": "site",
+        "x": 78.9,
+        "y": 144.8,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Hanoi",
+          "zh-HK": "河內",
+          "zh-CN": "河内"
+        }
+      },
+      {
+        "type": "site",
+        "x": 86.2,
+        "y": 281.1,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Jakarta",
+          "zh-HK": "雅加達",
+          "zh-CN": "雅加达"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t12-study-0",
+    "topicId": "hong-kong-20th-century",
+    "section": "interwar-hk",
+    "base": "pearl-river-delta",
+    "era": {
+      "en": "1922–1937",
+      "zh-HK": "1922–1937",
+      "zh-CN": "1922–1937"
+    },
+    "label": {
+      "en": "Strikes across the Pearl River Delta",
+      "zh-HK": "跨越珠江三角洲的罷工",
+      "zh-CN": "跨越珠江三角洲的罢工"
+    },
+    "title": {
+      "en": "Strikes across the Pearl River Delta",
+      "zh-HK": "跨越珠江三角洲的罷工",
+      "zh-CN": "跨越珠江三角洲的罢工"
+    },
+    "reading": {
+      "en": "Chinese seamen demanded higher pay as living costs rose.",
+      "zh-HK": "物價上升，華籍海員要求加薪。",
+      "zh-CN": "物价上升，华籍海员要求加薪。"
+    },
+    "question": {
+      "en": "Why could a strike affect ports on both sides of the border?",
+      "zh-HK": "罷工為何能影響邊界兩面的港口？",
+      "zh-CN": "罢工为何能影响边界两面的港口？"
+    },
+    "answer": {
+      "en": "Labour and cargo moved regularly between Guangzhou and Hong Kong. Workers could draw on support in Guangzhou while pickets disrupted trade.",
+      "zh-HK": "工人與貨物經常來往穗港兩地。工人可在廣州尋求支援，糾察隊也能干擾貿易。",
+      "zh-CN": "工人与货物经常来往穗港两地。工人可在广州寻求支援，纠察队也能干扰贸易。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 102.2,
+        "y": 55.8,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Guangzhou",
+          "zh-HK": "廣州",
+          "zh-CN": "广州"
+        }
+      },
+      {
+        "type": "site",
+        "x": 302.2,
+        "y": 231.5,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t12-study-1",
+    "topicId": "hong-kong-20th-century",
+    "section": "japanese-occupation",
+    "base": "hong-kong-20c",
+    "era": {
+      "en": "1941–1942",
+      "zh-HK": "1941–1942",
+      "zh-CN": "1941–1942"
+    },
+    "label": {
+      "en": "From invasion to surrender",
+      "zh-HK": "從入侵到投降",
+      "zh-CN": "从入侵到投降"
+    },
+    "title": {
+      "en": "From invasion to surrender",
+      "zh-HK": "從入侵到投降",
+      "zh-CN": "从入侵到投降"
+    },
+    "reading": {
+      "en": "Japanese troops broke through a key position of the Gin Drinkers Line in December.",
+      "zh-HK": "日軍十二月突破醉酒灣防線的重要據點。",
+      "zh-CN": "日军十二月突破醉酒湾防线的重要据点。"
+    },
+    "question": {
+      "en": "Why did control of the harbour matter in December 1941?",
+      "zh-HK": "為何控制海港在1941年12月如此重要？",
+      "zh-CN": "为何控制海港在1941年12月如此重要？"
+    },
+    "answer": {
+      "en": "Once Kowloon fell, Japanese troops could approach the island by boat across a narrow channel. Capturing the island still required fighting over hills and roads.",
+      "zh-HK": "九龍失守後，日軍可乘船橫渡狹窄海峽迫近港島。攻佔港島仍須爭奪山嶺及道路。",
+      "zh-CN": "九龙失守后，日军可乘船横渡狭窄海峡迫近港岛。攻占港岛仍须争夺山岭及道路。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 209.5,
+        "y": 144.2,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Shing Mun",
+          "zh-HK": "城門",
+          "zh-CN": "城门"
+        }
+      },
+      {
+        "type": "site",
+        "x": 241.3,
+        "y": 209.1,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "North Point",
+          "zh-HK": "北角",
+          "zh-CN": "北角"
+        }
+      },
+      {
+        "type": "site",
+        "x": 247.6,
+        "y": 259.5,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Stanley",
+          "zh-HK": "赤柱",
+          "zh-CN": "赤柱"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t12-study-2",
+    "topicId": "hong-kong-20th-century",
+    "section": "postwar-return",
+    "base": "hong-kong-20c",
+    "era": {
+      "en": "1954–1982",
+      "zh-HK": "1954–1982",
+      "zh-CN": "1954–1982"
+    },
+    "label": {
+      "en": "Housing, water and transport",
+      "zh-HK": "住屋、供水與交通",
+      "zh-CN": "住屋、供水与交通"
+    },
+    "title": {
+      "en": "Housing, water and transport",
+      "zh-HK": "住屋、供水與交通",
+      "zh-CN": "住屋、供水与交通"
+    },
+    "reading": {
+      "en": "The government built blocks at Shek Kip Mei after the fire.",
+      "zh-HK": "火災後政府在石硤尾建造大廈。",
+      "zh-CN": "火灾后政府在石硖尾建造大厦。"
+    },
+    "question": {
+      "en": "Why did moving families to new towns require investment beyond housing?",
+      "zh-HK": "為何遷往新市鎮需要住屋以外的投資？",
+      "zh-CN": "为何迁往新市镇需要住屋以外的投资？"
+    },
+    "answer": {
+      "en": "People needed water and access to work. Reservoirs and railway lines served households across district boundaries.",
+      "zh-HK": "居民需要食水，也要上班。水塘和鐵路跨區服務不同社區。",
+      "zh-CN": "居民需要食水，也要上班。水塘和铁路跨区服务不同社区。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 279.4,
+        "y": 79.3,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Plover Cove",
+          "zh-HK": "船灣",
+          "zh-CN": "船湾"
+        }
+      },
+      {
+        "type": "site",
+        "x": 184.1,
+        "y": 151.4,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Tsuen Wan",
+          "zh-HK": "荃灣",
+          "zh-CN": "荃湾"
+        }
+      },
+      {
+        "type": "site",
+        "x": 222.2,
+        "y": 180.2,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Shek Kip Mei",
+          "zh-HK": "石硤尾",
+          "zh-CN": "石硖尾"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t12-study-3",
+    "topicId": "hong-kong-20th-century",
+    "section": "popular-culture",
+    "base": "hong-kong-20c",
+    "era": {
+      "en": "1957–1987",
+      "zh-HK": "1957–1987",
+      "zh-CN": "1957–1987"
+    },
+    "label": {
+      "en": "Entertainment reaches new audiences",
+      "zh-HK": "娛樂走進不同社區",
+      "zh-CN": "娱乐走进不同社区"
+    },
+    "title": {
+      "en": "Entertainment reaches new audiences",
+      "zh-HK": "娛樂走進不同社區",
+      "zh-CN": "娱乐走进不同社区"
+    },
+    "reading": {
+      "en": "Subscriptions paid for a wired service.",
+      "zh-HK": "有線電視服務靠收費營運。",
+      "zh-CN": "有线电视服务靠收费营运。"
+    },
+    "question": {
+      "en": "How did venues and broadcasting change who could see a performance?",
+      "zh-HK": "場地和廣播如何改變接觸表演的機會？",
+      "zh-CN": "场地和广播如何改变接触表演的机会？"
+    },
+    "answer": {
+      "en": "Broadcasts brought stars into living rooms. Large arenas and district halls offered different scales of live performance and required travel and tickets.",
+      "zh-HK": "廣播把明星帶進客廳。大型場館和地區會堂提供不同規模的現場表演，觀眾須出行及購票。",
+      "zh-CN": "广播把明星带进客厅。大型场馆和地区会堂提供不同规模的现场表演，观众须出行及购票。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 228.6,
+        "y": 201.9,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Hung Hom",
+          "zh-HK": "紅磡",
+          "zh-CN": "红磡"
+        }
+      },
+      {
+        "type": "site",
+        "x": 101.6,
+        "y": 137.0,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Tuen Mun",
+          "zh-HK": "屯門",
+          "zh-CN": "屯门"
+        }
+      },
+      {
+        "type": "site",
+        "x": 222.2,
+        "y": 209.1,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Tsim Sha Tsui",
+          "zh-HK": "尖沙咀",
+          "zh-CN": "尖沙咀"
+        }
+      }
+    ],
+    "paths": []
   }
 ]

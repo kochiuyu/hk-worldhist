@@ -1114,5 +1114,685 @@
       "zh-CN": "这位逃离被占波兰的犹太律师于1944年创造「种族灭绝」一词，游说各国在国际法确认罪行，促成1948年公约。"
     },
     "noteAnchor": "holocaust"
+  },
+  {
+    "id": "joseph-stalin",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Joseph Stalin",
+      "zh-HK": "斯大林",
+      "zh-CN": "斯大林"
+    },
+    "dates": {
+      "en": "1878–1953",
+      "zh-HK": "1878–1953",
+      "zh-CN": "1878–1953"
+    },
+    "role": {
+      "en": "Soviet leader",
+      "zh-HK": "蘇聯領袖",
+      "zh-CN": "苏联领袖"
+    },
+    "significance": {
+      "en": "Sought security through friendly governments to the west of the USSR. Soviet pressure in Eastern Europe deepened Western fears of expansion.",
+      "zh-HK": "力求在蘇聯西面建立友好政權以保障安全。蘇聯向東歐施壓，加深西方對其擴張的憂慮。",
+      "zh-CN": "力求在苏联西面建立友好政权以保障安全。苏联向东欧施压，加深西方对其扩张的忧虑。"
+    },
+    "noteAnchor": "cold-war-causes",
+    "portrait": "t10-source-739"
+  },
+  {
+    "id": "imre-nagy",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Imre Nagy",
+      "zh-HK": "納吉",
+      "zh-CN": "纳吉"
+    },
+    "dates": {
+      "en": "1896–1958",
+      "zh-HK": "1896–1958",
+      "zh-CN": "1896–1958"
+    },
+    "role": {
+      "en": "Hungarian prime minister",
+      "zh-HK": "匈牙利總理",
+      "zh-CN": "匈牙利总理"
+    },
+    "significance": {
+      "en": "Announced neutrality and withdrawal from the Warsaw Pact in 1956. Soviet intervention ended his government and he was executed in 1958.",
+      "zh-HK": "1956年宣布中立並退出華沙公約組織。蘇軍干預推翻其政府，他於1958年被處決。",
+      "zh-CN": "1956年宣布中立并退出华沙公约组织。苏军干预推翻其政府，他于1958年被处决。"
+    },
+    "noteAnchor": "cold-war-developments"
+  },
+  {
+    "id": "kim-il-sung",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Kim Il Sung",
+      "zh-HK": "金日成",
+      "zh-CN": "金日成"
+    },
+    "dates": {
+      "en": "1912–1994",
+      "zh-HK": "1912–1994",
+      "zh-CN": "1912–1994"
+    },
+    "role": {
+      "en": "North Korean leader",
+      "zh-HK": "北韓領袖",
+      "zh-CN": "北韩领袖"
+    },
+    "significance": {
+      "en": "Sought Stalin’s backing for an invasion of the South. His initiative shows how Korean ambitions shaped superpower involvement.",
+      "zh-HK": "爭取斯大林支持南侵。他的主動行動顯示朝鮮半島本地的政治目標如何牽動超級大國。",
+      "zh-CN": "争取斯大林支持南侵。他的主动行动显示朝鲜半岛本地的政治目标如何牵动超级大国。"
+    },
+    "noteAnchor": "cold-war-developments"
+  },
+  {
+    "id": "syngman-rhee",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Syngman Rhee",
+      "zh-HK": "李承晚",
+      "zh-CN": "李承晚"
+    },
+    "dates": {
+      "en": "1875–1965",
+      "zh-HK": "1875–1965",
+      "zh-CN": "1875–1965"
+    },
+    "role": {
+      "en": "South Korean president",
+      "zh-HK": "南韓總統",
+      "zh-CN": "南韩总统"
+    },
+    "significance": {
+      "en": "Wanted reunification under his government. He opposed the 1953 armistice because it left Korea divided.",
+      "zh-HK": "主張由其政府統一半島。1953年停戰協定保留分裂局面，因而受到他反對。",
+      "zh-CN": "主张由其政府统一半岛。1953年停战协定保留分裂局面，因而受到他反对。"
+    },
+    "noteAnchor": "cold-war-developments"
+  },
+  {
+    "id": "fidel-castro",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Fidel Castro",
+      "zh-HK": "卡斯特羅",
+      "zh-CN": "卡斯特罗"
+    },
+    "dates": {
+      "en": "1926–2016",
+      "zh-HK": "1926–2016",
+      "zh-CN": "1926–2016"
+    },
+    "role": {
+      "en": "Cuban revolutionary leader",
+      "zh-HK": "古巴革命領袖",
+      "zh-CN": "古巴革命领袖"
+    },
+    "significance": {
+      "en": "After the Bay of Pigs invasion he feared a new US attack. He accepted Soviet missiles but had little say in the final superpower bargain.",
+      "zh-HK": "豬灣入侵後擔心美國再度進攻。他同意部署蘇聯導彈，卻難以左右兩大國最後的交易。",
+      "zh-CN": "猪湾入侵后担心美国再度进攻。他同意部署苏联导弹，却难以左右两大国最后的交易。"
+    },
+    "noteAnchor": "cold-war-developments"
+  },
+  {
+    "id": "ngo-dinh-diem",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Ngô Đình Diệm",
+      "zh-HK": "吳廷琰",
+      "zh-CN": "吴廷琰"
+    },
+    "dates": {
+      "en": "1901–1963",
+      "zh-HK": "1901–1963",
+      "zh-CN": "1901–1963"
+    },
+    "role": {
+      "en": "South Vietnamese president",
+      "zh-HK": "南越總統",
+      "zh-CN": "南越总统"
+    },
+    "significance": {
+      "en": "Built an anti-communist state with US aid. Repression and disputes with Buddhists eroded support before a military coup in 1963.",
+      "zh-HK": "藉美援建立反共政權。鎮壓和佛教徒抗議削弱支持，1963年軍事政變推翻其政府。",
+      "zh-CN": "藉美援建立反共政权。镇压和佛教徒抗议削弱支持，1963年军事政变推翻其政府。"
+    },
+    "noteAnchor": "cold-war-leaders",
+    "portrait": "t10-source-789"
+  },
+  {
+    "id": "richard-nixon",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Richard Nixon",
+      "zh-HK": "尼克遜",
+      "zh-CN": "尼克逊"
+    },
+    "dates": {
+      "en": "1913–1994",
+      "zh-HK": "1913–1994",
+      "zh-CN": "1913–1994"
+    },
+    "role": {
+      "en": "US president",
+      "zh-HK": "美國總統",
+      "zh-CN": "美国总统"
+    },
+    "significance": {
+      "en": "Visited Beijing and Moscow in 1972. Rivalry between China and the USSR gave Washington opportunities to negotiate with both.",
+      "zh-HK": "1972年到訪北京和莫斯科。中蘇競爭給予華府機會分別與雙方談判。",
+      "zh-CN": "1972年到访北京和莫斯科。中苏竞争给予华府机会分别与双方谈判。"
+    },
+    "noteAnchor": "end-and-post"
+  },
+  {
+    "id": "lech-walesa",
+    "grade": "s3",
+    "topicIds": [
+      "cold-war"
+    ],
+    "name": {
+      "en": "Lech Wałęsa",
+      "zh-HK": "華里沙",
+      "zh-CN": "华里沙"
+    },
+    "dates": {
+      "en": "1943–",
+      "zh-HK": "1943–",
+      "zh-CN": "1943–"
+    },
+    "role": {
+      "en": "Polish trade union leader",
+      "zh-HK": "波蘭工會領袖",
+      "zh-CN": "波兰工会领袖"
+    },
+    "significance": {
+      "en": "Helped organise the Gdańsk strike in 1980. Solidarity turned workplace grievances into a national movement that negotiated political change in 1989.",
+      "zh-HK": "1980年協助組織格但斯克罷工。團結工會把工作場所的不滿轉化為全國運動，1989年透過談判推動政局轉變。",
+      "zh-CN": "1980年协助组织格但斯克罢工。团结工会把工作场所的不满转化为全国运动，1989年透过谈判推动政局转变。"
+    },
+    "noteAnchor": "end-and-post"
+  },
+  {
+    "id": "haile-selassie",
+    "grade": "s3",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "name": {
+      "en": "Haile Selassie",
+      "zh-HK": "海爾塞拉西",
+      "zh-CN": "海尔塞拉西"
+    },
+    "dates": {
+      "en": "1892–1975",
+      "zh-HK": "1892–1975",
+      "zh-CN": "1892–1975"
+    },
+    "role": {
+      "en": "Emperor of Ethiopia",
+      "zh-HK": "埃塞俄比亞皇帝",
+      "zh-CN": "埃塞俄比亚皇帝"
+    },
+    "significance": {
+      "en": "Appealed to the League in 1936 against Italian invasion. The failure to protect a member exposed weaknesses in collective security.",
+      "zh-HK": "1936年向國聯申訴意大利入侵。國聯未能保護會員國，暴露集體安全的弱點。",
+      "zh-CN": "1936年向国联申诉意大利入侵。国联未能保护会员国，暴露集体安全的弱点。"
+    },
+    "noteAnchor": "cooperation-background",
+    "portrait": "t11-source-808"
+  },
+  {
+    "id": "dag-hammarskjold",
+    "grade": "s3",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "name": {
+      "en": "Dag Hammarskjöld",
+      "zh-HK": "哈馬舍爾德",
+      "zh-CN": "哈马舍尔德"
+    },
+    "dates": {
+      "en": "1905–1961",
+      "zh-HK": "1905–1961",
+      "zh-CN": "1905–1961"
+    },
+    "role": {
+      "en": "UN Secretary-General",
+      "zh-HK": "聯合國秘書長",
+      "zh-CN": "联合国秘书长"
+    },
+    "significance": {
+      "en": "Helped organise the first UN Emergency Force in 1956. Its deployment depended on agreement over a mandate and Egyptian consent.",
+      "zh-HK": "1956年協助組建首支聯合國緊急部隊。部署須獲授權及埃及同意。",
+      "zh-CN": "1956年协助组建首支联合国紧急部队。部署须获授权及埃及同意。"
+    },
+    "noteAnchor": "united-nations",
+    "portrait": "t11-source-805"
+  },
+  {
+    "id": "kofi-annan",
+    "grade": "s3",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "name": {
+      "en": "Kofi Annan",
+      "zh-HK": "安南",
+      "zh-CN": "安南"
+    },
+    "dates": {
+      "en": "1938–2018",
+      "zh-HK": "1938–2018",
+      "zh-CN": "1938–2018"
+    },
+    "role": {
+      "en": "UN Secretary-General",
+      "zh-HK": "聯合國秘書長",
+      "zh-CN": "联合国秘书长"
+    },
+    "significance": {
+      "en": "Promoted the Millennium Development Goals. Shared targets enabled comparisons between countries while exposing gaps in resources.",
+      "zh-HK": "推動千年發展目標。共同指標方便各國比較，亦揭示資源差距。",
+      "zh-CN": "推动千年发展目标。共同指标方便各国比较，亦揭示资源差距。"
+    },
+    "noteAnchor": "united-nations",
+    "portrait": "t11-source-810"
+  },
+  {
+    "id": "eleanor-roosevelt",
+    "grade": "s3",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "name": {
+      "en": "Eleanor Roosevelt",
+      "zh-HK": "埃莉諾・羅斯福",
+      "zh-CN": "埃莉诺・罗斯福"
+    },
+    "dates": {
+      "en": "1884–1962",
+      "zh-HK": "1884–1962",
+      "zh-CN": "1884–1962"
+    },
+    "role": {
+      "en": "Chair of the UN Commission on Human Rights",
+      "zh-HK": "聯合國人權委員會主席",
+      "zh-CN": "联合国人权委员会主席"
+    },
+    "significance": {
+      "en": "Guided negotiations on the Universal Declaration of Human Rights across political and cultural divisions. The General Assembly adopted it in 1948.",
+      "zh-HK": "領導各方跨越政治文化分歧，商議世界人權宣言。聯合國大會於1948年通過宣言。",
+      "zh-CN": "领导各方跨越政治文化分歧，商议世界人权宣言。联合国大会于1948年通过宣言。"
+    },
+    "noteAnchor": "united-nations"
+  },
+  {
+    "id": "peng-chun-chang",
+    "grade": "s3",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "name": {
+      "en": "P. C. Chang",
+      "zh-HK": "張彭春",
+      "zh-CN": "张彭春"
+    },
+    "dates": {
+      "en": "1892–1957",
+      "zh-HK": "1892–1957",
+      "zh-CN": "1892–1957"
+    },
+    "role": {
+      "en": "Chinese diplomat and educator",
+      "zh-HK": "中國外交官及教育家",
+      "zh-CN": "中国外交官及教育家"
+    },
+    "significance": {
+      "en": "As vice-chair of the Human Rights Commission he brought Confucian ideas to debates on the declaration and sought common language across traditions.",
+      "zh-HK": "任人權委員會副主席時，把儒家思想帶入宣言討論，力求在不同傳統之間尋找共通表述。",
+      "zh-CN": "任人权委员会副主席时，把儒家思想带入宣言讨论，力求在不同传统之间寻找共通表述。"
+    },
+    "noteAnchor": "united-nations"
+  },
+  {
+    "id": "robert-schuman",
+    "grade": "s3",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "name": {
+      "en": "Robert Schuman",
+      "zh-HK": "舒曼",
+      "zh-CN": "舒曼"
+    },
+    "dates": {
+      "en": "1886–1963",
+      "zh-HK": "1886–1963",
+      "zh-CN": "1886–1963"
+    },
+    "role": {
+      "en": "French foreign minister",
+      "zh-HK": "法國外長",
+      "zh-CN": "法国外长"
+    },
+    "significance": {
+      "en": "Proposed pooling French and West German coal and steel in 1950. Other states could join a shared authority over these strategic industries.",
+      "zh-HK": "1950年建議合併管理法國和西德的煤鋼生產。其他國家也可加入，共同監管這些戰略工業。",
+      "zh-CN": "1950年建议合并管理法国和西德的煤钢生产。其他国家也可加入，共同监管这些战略工业。"
+    },
+    "noteAnchor": "regional-ngos"
+  },
+  {
+    "id": "henry-dunant",
+    "grade": "s3",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "name": {
+      "en": "Henry Dunant",
+      "zh-HK": "杜南",
+      "zh-CN": "杜南"
+    },
+    "dates": {
+      "en": "1828–1910",
+      "zh-HK": "1828–1910",
+      "zh-CN": "1828–1910"
+    },
+    "role": {
+      "en": "Swiss humanitarian",
+      "zh-HK": "瑞士人道工作者",
+      "zh-CN": "瑞士人道工作者"
+    },
+    "significance": {
+      "en": "After seeing wounded soldiers at Solferino he proposed volunteer relief societies and an international agreement to protect the wounded.",
+      "zh-HK": "目睹索爾費里諾戰役傷兵的困況後，倡議成立志願救護組織，並訂立保護傷兵的國際協議。",
+      "zh-CN": "目睹索尔费里诺战役伤兵的困况后，倡议成立志愿救护组织，并订立保护伤兵的国际协议。"
+    },
+    "noteAnchor": "regional-ngos"
+  },
+  {
+    "id": "adam-malik",
+    "grade": "s3",
+    "topicIds": [
+      "international-cooperation"
+    ],
+    "name": {
+      "en": "Adam Malik",
+      "zh-HK": "馬利克",
+      "zh-CN": "马利克"
+    },
+    "dates": {
+      "en": "1917–1984",
+      "zh-HK": "1917–1984",
+      "zh-CN": "1917–1984"
+    },
+    "role": {
+      "en": "Indonesian foreign minister",
+      "zh-HK": "印尼外長",
+      "zh-CN": "印尼外长"
+    },
+    "significance": {
+      "en": "Signed the Bangkok Declaration for Indonesia in 1967. Cooperation with Malaysia marked a shift after years of confrontation.",
+      "zh-HK": "1967年代表印尼簽署曼谷宣言。與馬來西亞合作標誌多年對抗後的轉向。",
+      "zh-CN": "1967年代表印尼签署曼谷宣言。与马来西亚合作标志多年对抗后的转向。"
+    },
+    "noteAnchor": "regional-ngos"
+  },
+  {
+    "id": "tang-shiu-kin",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Tang Shiu Kin",
+      "zh-HK": "鄧肇堅",
+      "zh-CN": "邓肇坚"
+    },
+    "dates": {
+      "en": "1901–1986",
+      "zh-HK": "1901–1986",
+      "zh-CN": "1901–1986"
+    },
+    "role": {
+      "en": "Transport entrepreneur and philanthropist",
+      "zh-HK": "交通業商人及慈善家",
+      "zh-CN": "交通业商人及慈善家"
+    },
+    "significance": {
+      "en": "Co-founded Kowloon Motor Bus in 1933. Its franchise linked an expanding urban area to a privately operated network under government regulation.",
+      "zh-HK": "1933年參與創辦九龍巴士。專營權把擴展中的市區連接到受政府規管的私營交通網絡。",
+      "zh-CN": "1933年参与创办九龙巴士。专营权把扩展中的市区连接到受政府规管的私营交通网络。"
+    },
+    "noteAnchor": "interwar-hk"
+  },
+  {
+    "id": "isogai-rensuke",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Isogai Rensuke",
+      "zh-HK": "磯谷廉介",
+      "zh-CN": "矶谷廉介"
+    },
+    "dates": {
+      "en": "1886–1967",
+      "zh-HK": "1886–1967",
+      "zh-CN": "1886–1967"
+    },
+    "role": {
+      "en": "Japanese governor of occupied Hong Kong",
+      "zh-HK": "日佔香港總督",
+      "zh-CN": "日占香港总督"
+    },
+    "significance": {
+      "en": "Governed from 1942 to 1944. His administration promoted Japanese language and sought to reduce the population as food became scarce.",
+      "zh-HK": "1942至1944年間管治香港。他的政府推廣日語，糧食短缺時推行減少人口的政策。",
+      "zh-CN": "1942至1944年间管治香港。他的政府推广日语，粮食短缺时推行减少人口的政策。"
+    },
+    "noteAnchor": "japanese-occupation",
+    "portrait": "t12-source-931"
+  },
+  {
+    "id": "cai-guoliang",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Cai Guoliang",
+      "zh-HK": "蔡國梁",
+      "zh-CN": "蔡国梁"
+    },
+    "dates": {
+      "en": "Active in wartime Hong Kong, 1942–45",
+      "zh-HK": "1942至1945年活躍於戰時香港",
+      "zh-CN": "1942至1945年活跃于战时香港"
+    },
+    "role": {
+      "en": "Guerrilla commander",
+      "zh-HK": "游擊隊指揮員",
+      "zh-CN": "游击队指挥员"
+    },
+    "significance": {
+      "en": "Commanded the Hong Kong and Kowloon Independent Brigade of the East River Column. Its members used local knowledge to assist escapes and gather intelligence.",
+      "zh-HK": "曾任東江縱隊港九獨立大隊大隊長。隊員利用本地知識協助營救及蒐集情報。",
+      "zh-CN": "曾任东江纵队港九独立大队大队长。队员利用本地知识协助营救及搜集情报。"
+    },
+    "noteAnchor": "japanese-occupation"
+  },
+  {
+    "id": "mark-young",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Mark Young",
+      "zh-HK": "楊慕琦",
+      "zh-CN": "杨慕琦"
+    },
+    "dates": {
+      "en": "1886–1974",
+      "zh-HK": "1886–1974",
+      "zh-CN": "1886–1974"
+    },
+    "role": {
+      "en": "Governor of Hong Kong",
+      "zh-HK": "香港總督",
+      "zh-CN": "香港总督"
+    },
+    "significance": {
+      "en": "Surrendered Hong Kong in December 1941. After returning in 1946 he proposed a municipal council with elected representation, a scheme that was eventually shelved.",
+      "zh-HK": "1941年12月代表香港投降。1946年復任後倡議成立有民選代表的市議會，計劃最終擱置。",
+      "zh-CN": "1941年12月代表香港投降。1946年复任后倡议成立有民选代表的市议会，计划最终搁置。"
+    },
+    "noteAnchor": "postwar-return"
+  },
+  {
+    "id": "jack-cater",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Jack Cater",
+      "zh-HK": "姬達",
+      "zh-CN": "姬达"
+    },
+    "dates": {
+      "en": "1922–2006",
+      "zh-HK": "1922–2006",
+      "zh-CN": "1922–2006"
+    },
+    "role": {
+      "en": "First Commissioner of the ICAC",
+      "zh-HK": "首任廉政專員",
+      "zh-CN": "首任廉政专员"
+    },
+    "significance": {
+      "en": "Led the new commission from 1974. Investigation, prevention and community education gave it a wider role than prosecuting individual offenders.",
+      "zh-HK": "1974年起領導廉署。調查、防貪和社區教育使其工作範圍超越個別案件的檢控。",
+      "zh-CN": "1974年起领导廉署。调查、防贪和社区教育使其工作范围超越个别案件的检控。"
+    },
+    "noteAnchor": "postwar-return"
+  },
+  {
+    "id": "tsui-hark",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Tsui Hark",
+      "zh-HK": "徐克",
+      "zh-CN": "徐克"
+    },
+    "dates": {
+      "en": "1950–",
+      "zh-HK": "1950–",
+      "zh-CN": "1950–"
+    },
+    "role": {
+      "en": "Director and producer",
+      "zh-HK": "導演及監製",
+      "zh-CN": "导演及监制"
+    },
+    "significance": {
+      "en": "Helped shape the Hong Kong New Wave. His later martial arts films combined familiar stories with new editing rhythms and effects for audiences across Asia.",
+      "zh-HK": "參與塑造香港電影新浪潮。其後的武俠片以新剪接節奏與特技重述熟悉故事，吸引亞洲各地觀眾。",
+      "zh-CN": "参与塑造香港电影新浪潮。其后的武侠片以新剪接节奏与特技重述熟悉故事，吸引亚洲各地观众。"
+    },
+    "noteAnchor": "popular-culture",
+    "portrait": "t12-source-997"
+  },
+  {
+    "id": "andy-lau",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Andy Lau",
+      "zh-HK": "劉德華",
+      "zh-CN": "刘德华"
+    },
+    "dates": {
+      "en": "1961–",
+      "zh-HK": "1961–",
+      "zh-CN": "1961–"
+    },
+    "role": {
+      "en": "Actor and singer",
+      "zh-HK": "演員及歌手",
+      "zh-CN": "演员及歌手"
+    },
+    "significance": {
+      "en": "Moved from television drama into film and recorded music in the 1980s. His career shows how broadcasters, record companies and film producers shared audiences.",
+      "zh-HK": "1980年代由電視劇走進影壇和樂壇。他的經歷說明電視台、唱片公司與電影製作人如何共享觀眾群。",
+      "zh-CN": "1980年代由电视剧走进影坛和乐坛。他的经历说明电视台、唱片公司与电影制作人如何共享观众群。"
+    },
+    "noteAnchor": "popular-culture",
+    "portrait": "t12-source-998"
+  },
+  {
+    "id": "anita-mui",
+    "grade": "s3",
+    "topicIds": [
+      "hong-kong-20th-century"
+    ],
+    "name": {
+      "en": "Anita Mui",
+      "zh-HK": "梅艷芳",
+      "zh-CN": "梅艳芳"
+    },
+    "dates": {
+      "en": "1963–2003",
+      "zh-HK": "1963–2003",
+      "zh-CN": "1963–2003"
+    },
+    "role": {
+      "en": "Singer and actor",
+      "zh-HK": "歌手及演員",
+      "zh-CN": "歌手及演员"
+    },
+    "significance": {
+      "en": "Won a televised singing competition in 1982. Reinventing her stage image through dress, choreography and voice became central to her appeal in Cantopop and cinema.",
+      "zh-HK": "1982年贏得電視歌唱比賽。透過服裝、舞蹈與歌聲不斷塑造新形象，成為她在粵語流行曲和影壇的特色。",
+      "zh-CN": "1982年赢得电视歌唱比赛。透过服装、舞蹈与歌声不断塑造新形象，成为她在粤语流行曲和影坛的特色。"
+    },
+    "noteAnchor": "popular-culture"
   }
 ]

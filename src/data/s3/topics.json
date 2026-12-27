@@ -980,7 +980,32 @@
             "zh-HK": "古巴導彈危機",
             "zh-CN": "古巴导弹危机"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "Stevenson at the Security Council, October 1962",
+              "zh-HK": "1962年10月史蒂文森在安理會",
+              "zh-CN": "1962年10月史蒂文森在安理会"
+            },
+            "url": "https://commons.wikimedia.org/wiki/File:Adlai_Stevenson_shows_missiles_to_UN_Security_Council_with_David_Parker_standing.jpg",
+            "reading": {
+              "en": "Look at the size and positioning of the exhibits. Compare them with the aerial view of the missile site.",
+              "zh-HK": "觀察展板的大小和位置，並與導彈基地的空照圖比較。",
+              "zh-CN": "观察展板的大小和位置，并与导弹基地的空照图比较。"
+            },
+            "question": {
+              "en": "How did the US turn intelligence into a diplomatic argument? What remained uncertain?",
+              "zh-HK": "美國如何把情報轉化為外交論據？仍有甚麼疑點？",
+              "zh-CN": "美国如何把情报转化为外交论据？仍有甚么疑点？"
+            },
+            "answer": {
+              "en": "Enlargements let delegates inspect features identified as launch sites. The public setting put pressure on the Soviet representative to respond. The photographs could show construction but could not establish whether Moscow intended to fire first.",
+              "zh-HK": "放大圖片讓代表查看被指為發射場的設施。公開場合迫使蘇聯代表回應。相片能顯示建設工程，卻無法證明莫斯科是否打算先發制人。",
+              "zh-CN": "放大图片让代表查看被指为发射场的设施。公开场合迫使苏联代表回应。相片能显示建设工程，却无法证明莫斯科是否打算先发制人。"
+            }
+          }
+        ]
       },
       {
         "id": "end-and-post",
@@ -1214,7 +1239,32 @@
             "zh-HK": "安全理事會",
             "zh-CN": "安全理事会"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "UN Charter, Articles 18 and 27",
+              "zh-HK": "聯合國憲章第十八及二十七條",
+              "zh-CN": "联合国宪章第十八及二十七条"
+            },
+            "url": "https://www.un.org/en/about-us/un-charter/full-text",
+            "reading": {
+              "en": "Compare the voting rules for the General Assembly and the Security Council. Pay attention to the difference between procedural and other decisions.",
+              "zh-HK": "比較大會與安理會的表決規則，留意程序事項與其他決定的分別。",
+              "zh-CN": "比较大会与安理会的表决规则，留意程序事项与其他决定的分别。"
+            },
+            "question": {
+              "en": "How far does the Charter give small states equal influence?",
+              "zh-HK": "憲章在多大程度上讓小國享有同等影響力？",
+              "zh-CN": "宪章在多大程度上让小国享有同等影响力？"
+            },
+            "answer": {
+              "en": "Each member has one General Assembly vote. In the Security Council, a permanent member can block a substantive resolution even when nine members support it. The rules show formal power, while influence in informal bargaining requires other evidence.",
+              "zh-HK": "大會每個會員國有一票。在安理會，即使九國贊成，常任理事國仍可否決實質議案。規則顯示正式權力，非正式談判的影響力則須另找證據。",
+              "zh-CN": "大会每个会员国有一票。在安理会，即使九国赞成，常任理事国仍可否决实质议案。规则显示正式权力，非正式谈判的影响力则须另找证据。"
+            }
+          }
+        ]
       },
       {
         "id": "regional-ngos",
@@ -1412,7 +1462,32 @@
             "zh-HK": "軍票",
             "zh-CN": "军票"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "Wartime population report",
+              "zh-HK": "戰時人口報道",
+              "zh-CN": "战时人口报道"
+            },
+            "url": "https://commons.wikimedia.org/wiki/File:Hk_population_in_jpo.jpg",
+            "reading": {
+              "en": "Enlarge the newspaper. Compare the total in the headline with the breakdown by district. Consider why people moved during food shortages.",
+              "zh-HK": "放大報章，比較標題的總數與分區統計。想想為何糧食短缺時人口會遷移。",
+              "zh-CN": "放大报章，比较标题的总数与分区统计。想想为何粮食短缺时人口会迁移。"
+            },
+            "question": {
+              "en": "Can this report establish how many Hong Kong residents died during the occupation?",
+              "zh-HK": "這篇報道能確定日佔時期香港居民的死亡人數嗎？",
+              "zh-CN": "这篇报道能确定日占时期香港居民的死亡人数吗？"
+            },
+            "answer": {
+              "en": "The headline gives a population above 600,000 and district figures show an attempt to count residents. Forced departures and flight also reduced the number present. Compare death registers and movement records with a dated pre-war count before estimating mortality.",
+              "zh-HK": "標題指人口有六十多萬，分區數字顯示曾嘗試點算居民。強迫離境和逃難也使在港人數減少。估算死亡人數前，須把死亡登記、出入境紀錄與有日期的戰前統計比較。",
+              "zh-CN": "标题指人口有六十多万，分区数字显示曾尝试点算居民。强迫离境和逃难也使在港人数减少。估算死亡人数前，须把死亡登记、出入境纪录与有日期的战前统计比较。"
+            }
+          }
+        ]
       },
       {
         "id": "postwar-return",
