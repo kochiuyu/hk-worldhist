@@ -1,0 +1,690 @@
+[
+  {
+    "id": "leonardo-da-vinci",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Leonardo da Vinci",
+      "zh-HK": "李奧納多．達文西",
+      "zh-CN": "列奥纳多·达·芬奇"
+    },
+    "dates": {
+      "en": "1452–1519",
+      "zh-HK": "1452–1519 年",
+      "zh-CN": "1452–1519 年"
+    },
+    "role": {
+      "en": "Renaissance artist and investigator",
+      "zh-HK": "文藝復興藝術家與探究者",
+      "zh-CN": "文艺复兴艺术家与探究者"
+    },
+    "significance": {
+      "en": "Leonardo combined painting with study of anatomy, machines and nature. He is a famous example of the Renaissance ideal of wide human talent.",
+      "zh-HK": "達文西把繪畫與人體、機械和自然研究結合。他是文藝復興廣博人才理想的著名例子。",
+      "zh-CN": "达·芬奇把绘画与人体、机械和自然研究结合。他是文艺复兴广博人才理想的著名例子。"
+    },
+    "question": {
+      "en": "Why is Leonardo called a Renaissance figure?",
+      "zh-HK": "為甚麼稱達文西為文藝復興人物？",
+      "zh-CN": "为什么称达·芬奇为文艺复兴人物？"
+    },
+    "answer": {
+      "en": "He joined art with observation and invention, not only religious craft.",
+      "zh-HK": "他把藝術與觀察和發明結合，而不只是宗教工藝。",
+      "zh-CN": "他把艺术与观察和发明结合，而不只是宗教工艺。"
+    },
+    "noteAnchor": "renaissance"
+  },
+  {
+    "id": "martin-luther",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Martin Luther",
+      "zh-HK": "馬丁路德",
+      "zh-CN": "马丁路德"
+    },
+    "dates": {
+      "en": "1483–1546",
+      "zh-HK": "1483–1546 年",
+      "zh-CN": "1483–1546 年"
+    },
+    "role": {
+      "en": "German reformer",
+      "zh-HK": "德意志改革者",
+      "zh-CN": "德意志改革者"
+    },
+    "significance": {
+      "en": "Luther’s 1517 protest against indulgences began the Reformation. He stressed faith and Scripture and translated the Bible into German.",
+      "zh-HK": "路德在 1517 年抗議贖罪券，揭開宗教改革。他強調信心和聖經，並把聖經譯成德文。",
+      "zh-CN": "路德在 1517 年抗议赎罪券，揭开宗教改革。他强调信心和圣经，并把圣经译成德文。"
+    },
+    "question": {
+      "en": "What church practice did Luther attack?",
+      "zh-HK": "路德抨擊哪一種教會做法？",
+      "zh-CN": "路德抨击哪一种教会做法？"
+    },
+    "answer": {
+      "en": "The sale of indulgences.",
+      "zh-HK": "出售贖罪券。",
+      "zh-CN": "出售赎罪券。"
+    },
+    "noteAnchor": "reformation"
+  },
+  {
+    "id": "galileo",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Galileo Galilei",
+      "zh-HK": "伽利略",
+      "zh-CN": "伽利略"
+    },
+    "dates": {
+      "en": "1564–1642",
+      "zh-HK": "1564–1642 年",
+      "zh-CN": "1564–1642 年"
+    },
+    "role": {
+      "en": "Italian astronomer",
+      "zh-HK": "意大利天文學家",
+      "zh-CN": "意大利天文学家"
+    },
+    "significance": {
+      "en": "Galileo used a telescope and observation to support a sun-centred system. His conflict with church authority shows the tension of the Scientific Revolution.",
+      "zh-HK": "伽利略用望遠鏡和觀察支持日心體系。他與教會權威的衝突，顯示科學革命的張力。",
+      "zh-CN": "伽利略用望远镜和观察支持日心体系。他与教会权威的冲突，显示科学革命的张力。"
+    },
+    "question": {
+      "en": "What tool helped Galileo challenge older astronomy?",
+      "zh-HK": "甚麼工具幫助伽利略挑戰舊天文學？",
+      "zh-CN": "什么工具帮助伽利略挑战旧天文学？"
+    },
+    "answer": {
+      "en": "The telescope.",
+      "zh-HK": "望遠鏡。",
+      "zh-CN": "望远镜。"
+    },
+    "noteAnchor": "science-enlightenment"
+  },
+  {
+    "id": "isaac-newton",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Isaac Newton",
+      "zh-HK": "牛頓",
+      "zh-CN": "牛顿"
+    },
+    "dates": {
+      "en": "1643–1727",
+      "zh-HK": "1643–1727 年",
+      "zh-CN": "1643–1727 年"
+    },
+    "role": {
+      "en": "English natural philosopher",
+      "zh-HK": "英國自然哲學家",
+      "zh-CN": "英国自然哲学家"
+    },
+    "significance": {
+      "en": "Newton described motion and gravity in mathematical laws. His work became a model of Scientific Revolution certainty.",
+      "zh-HK": "牛頓以數學定律描述運動和引力。他的成果成為科學革命確定性的典範。",
+      "zh-CN": "牛顿以数学定律描述运动和引力。他的成果成为科学革命确定性的典范。"
+    },
+    "question": {
+      "en": "What natural force did Newton’s laws explain?",
+      "zh-HK": "牛頓定律解釋哪一種自然力量？",
+      "zh-CN": "牛顿定律解释哪一种自然力量？"
+    },
+    "answer": {
+      "en": "Gravity.",
+      "zh-HK": "引力。",
+      "zh-CN": "引力。"
+    },
+    "noteAnchor": "science-enlightenment"
+  },
+  {
+    "id": "james-watt",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "James Watt",
+      "zh-HK": "詹姆斯．瓦特",
+      "zh-CN": "詹姆斯·瓦特"
+    },
+    "dates": {
+      "en": "1736–1819",
+      "zh-HK": "1736–1819 年",
+      "zh-CN": "1736–1819 年"
+    },
+    "role": {
+      "en": "Scottish engineer",
+      "zh-HK": "蘇格蘭工程師",
+      "zh-CN": "苏格兰工程师"
+    },
+    "significance": {
+      "en": "Watt improved the steam engine, making it more efficient for factories and later transport. Steam power was central to the Industrial Revolution.",
+      "zh-HK": "瓦特改良蒸汽機，使它更有效用於工廠和後來的運輸。蒸汽動力是工業革命的核心。",
+      "zh-CN": "瓦特改良蒸汽机，使它更有效用于工厂和后来的运输。蒸汽动力是工业革命的核心。"
+    },
+    "question": {
+      "en": "Why did a better steam engine matter?",
+      "zh-HK": "更好的蒸汽機為甚麼重要？",
+      "zh-CN": "更好的蒸汽机为什么重要？"
+    },
+    "answer": {
+      "en": "It provided reliable power beyond wind and water sites.",
+      "zh-HK": "它提供可靠動力，不再只依賴風力和水力地點。",
+      "zh-CN": "它提供可靠动力，不再只依赖风力和水力地点。"
+    },
+    "noteAnchor": "industrial"
+  },
+  {
+    "id": "napoleon-bonaparte",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Napoleon Bonaparte",
+      "zh-HK": "拿破崙．波拿帕特",
+      "zh-CN": "拿破仑·波拿巴"
+    },
+    "dates": {
+      "en": "1769–1821",
+      "zh-HK": "1769–1821 年",
+      "zh-CN": "1769–1821 年"
+    },
+    "role": {
+      "en": "French general and emperor",
+      "zh-HK": "法國將領與皇帝",
+      "zh-CN": "法国将领与皇帝"
+    },
+    "significance": {
+      "en": "Napoleon rose after the Revolution, became emperor in 1804, spread some revolutionary laws, and was defeated at Waterloo in 1815.",
+      "zh-HK": "拿破崙在大革命後崛起，1804 年稱帝，傳播部分革命法制，1815 年敗於滑鐵盧。",
+      "zh-CN": "拿破仑在大革命后崛起，1804 年称帝，传播部分革命法制，1815 年败于滑铁卢。"
+    },
+    "question": {
+      "en": "Which battle ended Napoleon’s rule?",
+      "zh-HK": "哪一場戰役結束拿破崙的統治？",
+      "zh-CN": "哪一场战役结束拿破仑的统治？"
+    },
+    "answer": {
+      "en": "Waterloo in 1815.",
+      "zh-HK": "1815 年滑鐵盧。",
+      "zh-CN": "1815 年滑铁卢。"
+    },
+    "noteAnchor": "french-revolution"
+  },
+  {
+    "id": "akbar",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Akbar",
+      "zh-HK": "阿克巴",
+      "zh-CN": "阿克巴"
+    },
+    "dates": {
+      "en": "Mughal emperor, 1556–1605",
+      "zh-HK": "蒙兀兒皇帝，1556–1605 年",
+      "zh-CN": "莫卧儿皇帝，1556–1605 年"
+    },
+    "role": {
+      "en": "Mughal ruler",
+      "zh-HK": "蒙兀兒統治者",
+      "zh-CN": "莫卧儿统治者"
+    },
+    "significance": {
+      "en": "Akbar expanded the Mughal Empire and used religious accommodation. His reign shows a powerful Asian state in the age of European Renaissance and Reformation.",
+      "zh-HK": "阿克巴擴張蒙兀兒帝國，並採取宗教包容。他的統治顯示歐洲文藝復興和宗教改革時代仍有強大亞洲國家。",
+      "zh-CN": "阿克巴扩张莫卧儿帝国，并采取宗教包容。他的统治显示欧洲文艺复兴和宗教改革时代仍有强大亚洲国家。"
+    },
+    "question": {
+      "en": "What policy is Akbar known for?",
+      "zh-HK": "阿克巴以哪一項政策著名？",
+      "zh-CN": "阿克巴以哪一项政策著名？"
+    },
+    "answer": {
+      "en": "Religious accommodation in a diverse empire.",
+      "zh-HK": "在多元帝國中採取宗教包容。",
+      "zh-CN": "在多元帝国中采取宗教包容。"
+    },
+    "noteAnchor": "asian-empires",
+    "extended": true
+  },
+  {
+    "id": "suleiman",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Suleiman I",
+      "zh-HK": "蘇萊曼一世",
+      "zh-CN": "苏莱曼一世"
+    },
+    "dates": {
+      "en": "Ottoman sultan, 1520–1566",
+      "zh-HK": "鄂圖曼蘇丹，1520–1566 年",
+      "zh-CN": "奥斯曼苏丹，1520–1566 年"
+    },
+    "role": {
+      "en": "Ottoman ruler",
+      "zh-HK": "鄂圖曼統治者",
+      "zh-CN": "奥斯曼统治者"
+    },
+    "significance": {
+      "en": "Suleiman ruled the Ottoman Empire at its 16th-century height, when it was a major power between Europe and Asia.",
+      "zh-HK": "蘇萊曼在 16 世紀鄂圖曼鼎盛時期統治帝國，當時它是歐亞之間的大國。",
+      "zh-CN": "苏莱曼在 16 世纪奥斯曼鼎盛时期统治帝国，当时它是欧亚之间的大国。"
+    },
+    "question": {
+      "en": "Why study Suleiman in Topic 5?",
+      "zh-HK": "課題 5 為甚麼要研習蘇萊曼？",
+      "zh-CN": "课题 5 为什么要研习苏莱曼？"
+    },
+    "answer": {
+      "en": "His empire shows Asian strength while modern Europe was rising.",
+      "zh-HK": "他的帝國顯示近代歐洲興起時亞洲的力量。",
+      "zh-CN": "他的帝国显示近代欧洲兴起时亚洲的力量。"
+    },
+    "noteAnchor": "asian-empires",
+    "extended": true
+  },
+  {
+    "id": "columbus",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "name": {
+      "en": "Christopher Columbus",
+      "zh-HK": "哥倫布",
+      "zh-CN": "哥伦布"
+    },
+    "dates": {
+      "en": "1451–1506",
+      "zh-HK": "1451–1506 年",
+      "zh-CN": "1451–1506 年"
+    },
+    "role": {
+      "en": "Genoese navigator in Spanish service",
+      "zh-HK": "為西班牙服務的熱那亞航海家",
+      "zh-CN": "为西班牙服务的热那亚航海家"
+    },
+    "significance": {
+      "en": "In 1492 Columbus reached the Caribbean while seeking a western route to Asia. His voyages opened lasting European colonisation of the Americas.",
+      "zh-HK": "1492 年哥倫布尋找通往亞洲的西航路線時到達加勒比海。他的航程開啟歐洲對美洲的持久殖民。",
+      "zh-CN": "1492 年哥伦布寻找通往亚洲的西航路线时到达加勒比海。他的航程开启欧洲对美洲的持久殖民。"
+    },
+    "question": {
+      "en": "Where did Columbus land in 1492?",
+      "zh-HK": "哥倫布在 1492 年在何處登陸？",
+      "zh-CN": "哥伦布在 1492 年在何处登陆？"
+    },
+    "answer": {
+      "en": "The Caribbean, not Asia.",
+      "zh-HK": "加勒比海，而不是亞洲。",
+      "zh-CN": "加勒比海，而不是亚洲。"
+    },
+    "noteAnchor": "reasons"
+  },
+  {
+    "id": "vasco-da-gama",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "name": {
+      "en": "Vasco da Gama",
+      "zh-HK": "達伽馬",
+      "zh-CN": "达伽马"
+    },
+    "dates": {
+      "en": "c. 1460s–1524",
+      "zh-HK": "約 1460 年代–1524 年",
+      "zh-CN": "约 1460 年代–1524 年"
+    },
+    "role": {
+      "en": "Portuguese navigator",
+      "zh-HK": "葡萄牙航海家",
+      "zh-CN": "葡萄牙航海家"
+    },
+    "significance": {
+      "en": "In 1498 da Gama reached India by sea around Africa. The voyage opened a Portuguese route to Asian spices.",
+      "zh-HK": "1498 年達伽馬繞過非洲由海路到達印度。這次航程打開葡萄牙通往亞洲香料的路線。",
+      "zh-CN": "1498 年达伽马绕过非洲由海路到达印度。这次航程打开葡萄牙通往亚洲香料的路线。"
+    },
+    "question": {
+      "en": "Which cape did Portuguese ships pass to reach India?",
+      "zh-HK": "葡萄牙船隻前往印度時經過哪一個海角？",
+      "zh-CN": "葡萄牙船只前往印度时经过哪一个海角？"
+    },
+    "answer": {
+      "en": "The Cape of Good Hope.",
+      "zh-HK": "好望角。",
+      "zh-CN": "好望角。"
+    },
+    "noteAnchor": "reasons"
+  },
+  {
+    "id": "george-washington",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "George Washington",
+      "zh-HK": "喬治．華盛頓",
+      "zh-CN": "乔治·华盛顿"
+    },
+    "dates": {
+      "en": "1732–1799",
+      "zh-HK": "1732–1799 年",
+      "zh-CN": "1732–1799 年"
+    },
+    "role": {
+      "en": "Commander and first US president",
+      "zh-HK": "統帥與美國首任總統",
+      "zh-CN": "统帅与美国首任总统"
+    },
+    "significance": {
+      "en": "Washington commanded the Continental Army and later became the first president under the Constitution.",
+      "zh-HK": "華盛頓指揮大陸軍，後來成為憲法下的首任總統。",
+      "zh-CN": "华盛顿指挥大陆军，后来成为宪法下的首任总统。"
+    },
+    "question": {
+      "en": "What two roles did Washington hold?",
+      "zh-HK": "華盛頓擔任過哪兩個角色？",
+      "zh-CN": "华盛顿担任过哪两个角色？"
+    },
+    "answer": {
+      "en": "Wartime commander and first president.",
+      "zh-HK": "戰時統帥和首任總統。",
+      "zh-CN": "战时统帅和首任总统。"
+    },
+    "noteAnchor": "american-revolution"
+  },
+  {
+    "id": "thomas-jefferson",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "Thomas Jefferson",
+      "zh-HK": "托馬斯．傑佛遜",
+      "zh-CN": "托马斯·杰斐逊"
+    },
+    "dates": {
+      "en": "1743–1826",
+      "zh-HK": "1743–1826 年",
+      "zh-CN": "1743–1826 年"
+    },
+    "role": {
+      "en": "Principal author of the Declaration of Independence",
+      "zh-HK": "《獨立宣言》主要起草人",
+      "zh-CN": "《独立宣言》主要起草人"
+    },
+    "significance": {
+      "en": "Jefferson drafted the Declaration of Independence and later served as president. He also arranged the Louisiana Purchase in 1803.",
+      "zh-HK": "傑佛遜起草《獨立宣言》，後來擔任總統。他也在 1803 年安排路易斯安那購地。",
+      "zh-CN": "杰斐逊起草《独立宣言》，后来担任总统。他也在 1803 年安排路易斯安那购地。"
+    },
+    "question": {
+      "en": "Which founding text is Jefferson most closely linked with?",
+      "zh-HK": "傑佛遜與哪一份建國文獻最密切相關？",
+      "zh-CN": "杰斐逊与哪一份建国文献最密切相关？"
+    },
+    "answer": {
+      "en": "The Declaration of Independence.",
+      "zh-HK": "《獨立宣言》。",
+      "zh-CN": "《独立宣言》。"
+    },
+    "noteAnchor": "american-revolution"
+  },
+  {
+    "id": "james-monroe",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "James Monroe",
+      "zh-HK": "詹姆斯．門羅",
+      "zh-CN": "詹姆斯·门罗"
+    },
+    "dates": {
+      "en": "1758–1831",
+      "zh-HK": "1758–1831 年",
+      "zh-CN": "1758–1831 年"
+    },
+    "role": {
+      "en": "US president",
+      "zh-HK": "美國總統",
+      "zh-CN": "美国总统"
+    },
+    "significance": {
+      "en": "In 1823 Monroe warned European powers against new colonisation in the Americas. The Monroe Doctrine became a lasting US foreign-policy claim.",
+      "zh-HK": "1823 年門羅警告歐洲國家不要再在美洲殖民。門羅主義成為美國外交的持久主張。",
+      "zh-CN": "1823 年门罗警告欧洲国家不要再在美洲殖民。门罗主义成为美国外交的持久主张。"
+    },
+    "question": {
+      "en": "What did the Monroe Doctrine warn against?",
+      "zh-HK": "門羅主義警告甚麼？",
+      "zh-CN": "门罗主义警告什么？"
+    },
+    "answer": {
+      "en": "New European colonisation in the Americas.",
+      "zh-HK": "歐洲再在美洲殖民。",
+      "zh-CN": "欧洲再在美洲殖民。"
+    },
+    "noteAnchor": "expansion-monroe"
+  },
+  {
+    "id": "abraham-lincoln",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "Abraham Lincoln",
+      "zh-HK": "亞伯拉罕．林肯",
+      "zh-CN": "亚伯拉罕·林肯"
+    },
+    "dates": {
+      "en": "1809–1865",
+      "zh-HK": "1809–1865 年",
+      "zh-CN": "1809–1865 年"
+    },
+    "role": {
+      "en": "US president during the Civil War",
+      "zh-HK": "南北戰爭期間的美國總統",
+      "zh-CN": "南北战争期间的美国总统"
+    },
+    "significance": {
+      "en": "Lincoln led the Union, issued the Emancipation Proclamation in 1863, and was assassinated in 1865 after victory.",
+      "zh-HK": "林肯領導聯邦，1863 年頒布《解放宣言》，並在勝利後於 1865 年遇刺。",
+      "zh-CN": "林肯领导联邦，1863 年颁布《解放宣言》，并在胜利后于 1865 年遇刺。"
+    },
+    "question": {
+      "en": "What did the Emancipation Proclamation declare?",
+      "zh-HK": "《解放宣言》宣布甚麼？",
+      "zh-CN": "《解放宣言》宣布什么？"
+    },
+    "answer": {
+      "en": "That enslaved people in rebel states were free.",
+      "zh-HK": "叛亂州的奴隸獲得自由。",
+      "zh-CN": "叛乱州的奴隶获得自由。"
+    },
+    "noteAnchor": "civil-war"
+  },
+  {
+    "id": "henry-pottinger",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "Sir Henry Pottinger",
+      "zh-HK": "砵甸乍爵士",
+      "zh-CN": "砵甸乍爵士"
+    },
+    "dates": {
+      "en": "1789–1856",
+      "zh-HK": "1789–1856 年",
+      "zh-CN": "1789–1856 年"
+    },
+    "role": {
+      "en": "British plenipotentiary and first governor of Hong Kong",
+      "zh-HK": "英國全權代表與香港首任總督",
+      "zh-CN": "英国全权代表与香港首任总督"
+    },
+    "significance": {
+      "en": "Pottinger signed the Treaty of Nanking in 1842 and became the first governor of Hong Kong.",
+      "zh-HK": "砵甸乍在 1842 年簽署《南京條約》，並成為香港首任總督。",
+      "zh-CN": "砵甸乍在 1842 年签署《南京条约》，并成为香港首任总督。"
+    },
+    "question": {
+      "en": "Which treaty did Pottinger sign for Britain?",
+      "zh-HK": "砵甸乍代表英國簽署哪一條條約？",
+      "zh-CN": "砵甸乍代表英国签署哪一条条约？"
+    },
+    "answer": {
+      "en": "The Treaty of Nanking.",
+      "zh-HK": "《南京條約》。",
+      "zh-CN": "《南京条约》。"
+    },
+    "noteAnchor": "colonial-rule"
+  },
+  {
+    "id": "james-legge",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "James Legge",
+      "zh-HK": "理雅各",
+      "zh-CN": "理雅各"
+    },
+    "dates": {
+      "en": "1815–1897",
+      "zh-HK": "1815–1897 年",
+      "zh-CN": "1815–1897 年"
+    },
+    "role": {
+      "en": "Scottish missionary and translator",
+      "zh-HK": "蘇格蘭傳教士與翻譯家",
+      "zh-CN": "苏格兰传教士与翻译家"
+    },
+    "significance": {
+      "en": "Legge worked in Hong Kong as a missionary and educator, founded schools, and translated Chinese classics into English.",
+      "zh-HK": "理雅各在香港擔任傳教士和教育工作者，開辦學校，並把中國經典譯成英文。",
+      "zh-CN": "理雅各在香港担任传教士和教育工作者，开办学校，并把中国经典译成英文。"
+    },
+    "question": {
+      "en": "Besides preaching, what work is Legge known for?",
+      "zh-HK": "除傳教外，理雅各以甚麼工作著名？",
+      "zh-CN": "除传教外，理雅各以什么工作著名？"
+    },
+    "answer": {
+      "en": "Education and translation of Chinese classics.",
+      "zh-HK": "教育和翻譯中國經典。",
+      "zh-CN": "教育和翻译中国经典。"
+    },
+    "noteAnchor": "local-organisations"
+  },
+  {
+    "id": "ho-tung",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "Sir Robert Ho Tung",
+      "zh-HK": "何東爵士",
+      "zh-CN": "何东爵士"
+    },
+    "dates": {
+      "en": "1862–1956",
+      "zh-HK": "1862–1956 年",
+      "zh-CN": "1862–1956 年"
+    },
+    "role": {
+      "en": "Hong Kong businessman and community leader",
+      "zh-HK": "香港商人與社區領袖",
+      "zh-CN": "香港商人与社区领袖"
+    },
+    "significance": {
+      "en": "Ho Tung, of mixed Chinese and European parentage, became a leading businessman and philanthropist in late-19th and early-20th-century Hong Kong.",
+      "zh-HK": "何東有中歐混血背景，在 19 世紀末至 20 世紀初成為香港重要商人和慈善家。",
+      "zh-CN": "何东有中欧混血背景，在 19 世纪末至 20 世纪初成为香港重要商人和慈善家。"
+    },
+    "question": {
+      "en": "What does Ho Tung’s career show about colonial Hong Kong?",
+      "zh-HK": "何東的經歷顯示殖民地香港的甚麼？",
+      "zh-CN": "何东的经历显示殖民地香港的什么？"
+    },
+    "answer": {
+      "en": "Some Chinese and Eurasian elites could gain wealth, while formal political power stayed limited.",
+      "zh-HK": "部分華人和歐亞精英可以致富，但正式政治權力仍然有限。",
+      "zh-CN": "部分华人和欧亚精英可以致富，但正式政治权力仍然有限。"
+    },
+    "noteAnchor": "minorities",
+    "extended": true
+  },
+  {
+    "id": "paul-chater",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "Sir Catchick Paul Chater",
+      "zh-HK": "遮打爵士",
+      "zh-CN": "遮打爵士"
+    },
+    "dates": {
+      "en": "1846–1926",
+      "zh-HK": "1846–1926 年",
+      "zh-CN": "1846–1926 年"
+    },
+    "role": {
+      "en": "Armenian businessman in Hong Kong",
+      "zh-HK": "在香港的亞美尼亞商人",
+      "zh-CN": "在香港的亚美尼亚商人"
+    },
+    "significance": {
+      "en": "Chater helped develop land, banking and public works. He is an example of a non-British minority figure who shaped colonial Hong Kong’s economy.",
+      "zh-HK": "遮打協助發展土地、銀行和公共工程。他是塑造殖民地香港經濟的非英國少數族裔人物例子。",
+      "zh-CN": "遮打协助发展土地、银行和公共工程。他是塑造殖民地香港经济的非英国少数族裔人物例子。"
+    },
+    "question": {
+      "en": "Why include Chater in Topic 8?",
+      "zh-HK": "課題 8 為甚麼包括遮打？",
+      "zh-CN": "课题 8 为什么包括遮打？"
+    },
+    "answer": {
+      "en": "He shows the contribution of a minority businessman to the port city.",
+      "zh-HK": "他顯示少數族裔商人對港口城市的貢獻。",
+      "zh-CN": "他显示少数族裔商人对港口城市的贡献。"
+    },
+    "noteAnchor": "minorities",
+    "extended": true
+  }
+]

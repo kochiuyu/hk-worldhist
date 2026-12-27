@@ -1,0 +1,836 @@
+[
+  {
+    "id": "florence-dome",
+    "grade": "s2",
+    "year": 1436,
+    "yearLabel": {
+      "en": "1436",
+      "zh-HK": "1436 年",
+      "zh-CN": "1436 年"
+    },
+    "era": {
+      "en": "Rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "core",
+    "background": {
+      "en": "Florence was a leading Renaissance city.",
+      "zh-HK": "佛羅倫斯是領先的文藝復興城市。",
+      "zh-CN": "佛罗伦萨是领先的文艺复兴城市。"
+    },
+    "title": {
+      "en": "Brunelleschi’s dome completed",
+      "zh-HK": "布魯內萊斯基圓頂完成",
+      "zh-CN": "布鲁内莱斯基圆顶完成"
+    },
+    "detail": {
+      "en": "The cathedral dome showed new engineering skill in Renaissance Florence.",
+      "zh-HK": "主教座堂圓頂顯示文藝復興佛羅倫斯的新工程技術。",
+      "zh-CN": "主教座堂圆顶显示文艺复兴佛罗伦萨的新工程技术。"
+    },
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "renaissance"
+  },
+  {
+    "id": "constantinople-1453",
+    "grade": "s2",
+    "year": 1453,
+    "yearLabel": {
+      "en": "1453",
+      "zh-HK": "1453 年",
+      "zh-CN": "1453 年"
+    },
+    "era": {
+      "en": "Rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "extension",
+    "background": {
+      "en": "The Byzantine capital had long stood between Europe and Asia.",
+      "zh-HK": "拜占庭首都長期位於歐亞之間。",
+      "zh-CN": "拜占庭首都长期位于欧亚之间。"
+    },
+    "title": {
+      "en": "Ottomans take Constantinople",
+      "zh-HK": "鄂圖曼攻取君士坦丁堡",
+      "zh-CN": "奥斯曼攻取君士坦丁堡"
+    },
+    "detail": {
+      "en": "The Ottoman Empire made the city its capital, later called Istanbul.",
+      "zh-HK": "鄂圖曼帝國以該城為首都，後來稱為伊斯坦堡。",
+      "zh-CN": "奥斯曼帝国以该城为首都，后来称为伊斯坦布尔。"
+    },
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "asian-empires"
+  },
+  {
+    "id": "columbus-1492",
+    "grade": "s2",
+    "year": 1492,
+    "yearLabel": {
+      "en": "1492",
+      "zh-HK": "1492 年",
+      "zh-CN": "1492 年"
+    },
+    "era": {
+      "en": "Colonial expansion",
+      "zh-HK": "殖民擴張",
+      "zh-CN": "殖民扩张"
+    },
+    "level": "core",
+    "background": {
+      "en": "Spain sought a western route to Asian trade.",
+      "zh-HK": "西班牙尋找通往亞洲貿易的西航路線。",
+      "zh-CN": "西班牙寻找通往亚洲贸易的西航路线。"
+    },
+    "title": {
+      "en": "Columbus reaches the Caribbean",
+      "zh-HK": "哥倫布到達加勒比海",
+      "zh-CN": "哥伦布到达加勒比海"
+    },
+    "detail": {
+      "en": "The voyage opened European colonisation of the Americas.",
+      "zh-HK": "這次航程開啟歐洲對美洲的殖民。",
+      "zh-CN": "这次航程开启欧洲对美洲的殖民。"
+    },
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "reasons",
+    "month": 10
+  },
+  {
+    "id": "da-gama-1498",
+    "grade": "s2",
+    "year": 1498,
+    "yearLabel": {
+      "en": "1498",
+      "zh-HK": "1498 年",
+      "zh-CN": "1498 年"
+    },
+    "era": {
+      "en": "Colonial expansion",
+      "zh-HK": "殖民擴張",
+      "zh-CN": "殖民扩张"
+    },
+    "level": "core",
+    "background": {
+      "en": "Portugal had been sailing down the African coast.",
+      "zh-HK": "葡萄牙一直沿非洲海岸航行。",
+      "zh-CN": "葡萄牙一直沿非洲海岸航行。"
+    },
+    "title": {
+      "en": "Vasco da Gama reaches India",
+      "zh-HK": "達伽馬到達印度",
+      "zh-CN": "达伽马到达印度"
+    },
+    "detail": {
+      "en": "The sea route around Africa linked Europe directly with Indian Ocean trade.",
+      "zh-HK": "繞過非洲的海路把歐洲與印度洋貿易直接連起來。",
+      "zh-CN": "绕过非洲的海路把欧洲与印度洋贸易直接连起来。"
+    },
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "reasons"
+  },
+  {
+    "id": "luther-1517",
+    "grade": "s2",
+    "year": 1517,
+    "yearLabel": {
+      "en": "1517",
+      "zh-HK": "1517 年",
+      "zh-CN": "1517 年"
+    },
+    "era": {
+      "en": "Rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "core",
+    "background": {
+      "en": "Critics attacked church abuses, including indulgences.",
+      "zh-HK": "批評者抨擊包括贖罪券在內的教會弊端。",
+      "zh-CN": "批评者抨击包括赎罪券在内的教会弊端。"
+    },
+    "title": {
+      "en": "Luther’s protest in Wittenberg",
+      "zh-HK": "路德在威登堡的抗議",
+      "zh-CN": "路德在维滕贝格的抗议"
+    },
+    "detail": {
+      "en": "The protest became a starting point of the Reformation.",
+      "zh-HK": "這次抗議成為宗教改革的起點。",
+      "zh-CN": "这次抗议成为宗教改革的起点。"
+    },
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "reformation",
+    "month": 10
+  },
+  {
+    "id": "iron-bridge-1781",
+    "grade": "s2",
+    "year": 1781,
+    "yearLabel": {
+      "en": "1781",
+      "zh-HK": "1781 年",
+      "zh-CN": "1781 年"
+    },
+    "era": {
+      "en": "Rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "British industry was turning to coal, iron and new engineering.",
+      "zh-HK": "英國工業轉向煤、鐵和新工程。",
+      "zh-CN": "英国工业转向煤、铁和新工程。"
+    },
+    "title": {
+      "en": "Iron Bridge opens",
+      "zh-HK": "鐵橋啟用",
+      "zh-CN": "铁桥启用"
+    },
+    "detail": {
+      "en": "The bridge showed iron used as a large structure.",
+      "zh-HK": "這座橋顯示鐵被用作大型結構。",
+      "zh-CN": "这座桥显示铁被用作大型结构。"
+    },
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "industrial"
+  },
+  {
+    "id": "us-independence-1776",
+    "grade": "s2",
+    "year": 1776,
+    "yearLabel": {
+      "en": "4 July 1776",
+      "zh-HK": "1776 年 7 月 4 日",
+      "zh-CN": "1776 年 7 月 4 日"
+    },
+    "era": {
+      "en": "United States",
+      "zh-HK": "美國",
+      "zh-CN": "美国"
+    },
+    "level": "core",
+    "background": {
+      "en": "Thirteen colonies were at war with Britain.",
+      "zh-HK": "十三個殖民地正與英國作戰。",
+      "zh-CN": "十三个殖民地正与英国作战。"
+    },
+    "title": {
+      "en": "Declaration of Independence",
+      "zh-HK": "《獨立宣言》",
+      "zh-CN": "《独立宣言》"
+    },
+    "detail": {
+      "en": "Congress declared the colonies free and independent states.",
+      "zh-HK": "大陸會議宣布殖民地為自由獨立的國家。",
+      "zh-CN": "大陆会议宣布殖民地为自由独立的国家。"
+    },
+    "topicId": "united-states",
+    "noteAnchor": "american-revolution",
+    "month": 7
+  },
+  {
+    "id": "us-constitution-1787",
+    "grade": "s2",
+    "year": 1787,
+    "yearLabel": {
+      "en": "1787",
+      "zh-HK": "1787 年",
+      "zh-CN": "1787 年"
+    },
+    "era": {
+      "en": "United States",
+      "zh-HK": "美國",
+      "zh-CN": "美国"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Articles of Confederation had left the new nation weak.",
+      "zh-HK": "《邦聯條例》使新國家軟弱。",
+      "zh-CN": "《邦联条例》使新国家软弱。"
+    },
+    "title": {
+      "en": "United States Constitution",
+      "zh-HK": "美國憲法",
+      "zh-CN": "美国宪法"
+    },
+    "detail": {
+      "en": "The Constitution created a federal republic with separation of powers.",
+      "zh-HK": "憲法建立實行權力分立的聯邦共和。",
+      "zh-CN": "宪法建立实行权力分立的联邦共和。"
+    },
+    "topicId": "united-states",
+    "noteAnchor": "american-revolution"
+  },
+  {
+    "id": "bastille-1789",
+    "grade": "s2",
+    "year": 1789,
+    "yearLabel": {
+      "en": "14 July 1789",
+      "zh-HK": "1789 年 7 月 14 日",
+      "zh-CN": "1789 年 7 月 14 日"
+    },
+    "era": {
+      "en": "Rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "core",
+    "background": {
+      "en": "France faced debt, food shortage and estate privilege.",
+      "zh-HK": "法國面對債務、糧食短缺和等級特權。",
+      "zh-CN": "法国面对债务、粮食短缺和等级特权。"
+    },
+    "title": {
+      "en": "Storming of the Bastille",
+      "zh-HK": "攻佔巴士底監獄",
+      "zh-CN": "攻占巴士底狱"
+    },
+    "detail": {
+      "en": "The attack became a symbol of the French Revolution.",
+      "zh-HK": "這次進攻成為法國大革命的象徵。",
+      "zh-CN": "这次进攻成为法国大革命的象征。"
+    },
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "french-revolution",
+    "month": 7
+  },
+  {
+    "id": "rights-of-man-1789",
+    "grade": "s2",
+    "year": 1789,
+    "yearLabel": {
+      "en": "26 August 1789",
+      "zh-HK": "1789 年 8 月 26 日",
+      "zh-CN": "1789 年 8 月 26 日"
+    },
+    "era": {
+      "en": "Rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "core",
+    "background": {
+      "en": "The National Assembly was remaking French government.",
+      "zh-HK": "國民議會正在改造法國政府。",
+      "zh-CN": "国民议会正在改造法国政府。"
+    },
+    "title": {
+      "en": "Declaration of the Rights of Man",
+      "zh-HK": "《人權及公民權利宣言》",
+      "zh-CN": "《人权及公民权利宣言》"
+    },
+    "detail": {
+      "en": "The Assembly proclaimed liberty and equality in rights.",
+      "zh-HK": "議會宣布自由和權利平等。",
+      "zh-CN": "议会宣布自由和权利平等。"
+    },
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "french-revolution",
+    "month": 8
+  },
+  {
+    "id": "louis-xvi-1793",
+    "grade": "s2",
+    "year": 1793,
+    "yearLabel": {
+      "en": "1793",
+      "zh-HK": "1793 年",
+      "zh-CN": "1793 年"
+    },
+    "era": {
+      "en": "Rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "The monarchy had fallen and France was at war.",
+      "zh-HK": "君主制已經倒台，法國正在作戰。",
+      "zh-CN": "君主制已经倒台，法国正在作战。"
+    },
+    "title": {
+      "en": "Execution of Louis XVI",
+      "zh-HK": "路易十六被處死",
+      "zh-CN": "路易十六被处死"
+    },
+    "detail": {
+      "en": "The execution marked the end of the old monarchy.",
+      "zh-HK": "這次處決標誌舊君主制終結。",
+      "zh-CN": "这次处决标志旧君主制终结。"
+    },
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "french-revolution"
+  },
+  {
+    "id": "napoleon-emperor-1804",
+    "grade": "s2",
+    "year": 1804,
+    "yearLabel": {
+      "en": "1804",
+      "zh-HK": "1804 年",
+      "zh-CN": "1804 年"
+    },
+    "era": {
+      "en": "Rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "core",
+    "background": {
+      "en": "Napoleon had already seized power in 1799.",
+      "zh-HK": "拿破崙已在 1799 年奪權。",
+      "zh-CN": "拿破仑已在 1799 年夺权。"
+    },
+    "title": {
+      "en": "Napoleon becomes emperor",
+      "zh-HK": "拿破崙稱帝",
+      "zh-CN": "拿破仑称帝"
+    },
+    "detail": {
+      "en": "The empire spread war and some revolutionary laws across Europe.",
+      "zh-HK": "帝國把戰爭和部分革命法制擴及歐洲。",
+      "zh-CN": "帝国把战争和部分革命法制扩及欧洲。"
+    },
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "french-revolution"
+  },
+  {
+    "id": "louisiana-1803",
+    "grade": "s2",
+    "year": 1803,
+    "yearLabel": {
+      "en": "1803",
+      "zh-HK": "1803 年",
+      "zh-CN": "1803 年"
+    },
+    "era": {
+      "en": "United States",
+      "zh-HK": "美國",
+      "zh-CN": "美国"
+    },
+    "level": "core",
+    "background": {
+      "en": "France held a vast territory west of the Mississippi.",
+      "zh-HK": "法國擁有密西西比河以西的廣大土地。",
+      "zh-CN": "法国拥有密西西比河以西的广大土地。"
+    },
+    "title": {
+      "en": "Louisiana Purchase",
+      "zh-HK": "路易斯安那購地",
+      "zh-CN": "路易斯安那购地"
+    },
+    "detail": {
+      "en": "The purchase doubled US territory and opened the West.",
+      "zh-HK": "這次購地使美國領土增加一倍，並打開西部。",
+      "zh-CN": "这次购地使美国领土增加一倍，并打开西部。"
+    },
+    "topicId": "united-states",
+    "noteAnchor": "expansion-monroe"
+  },
+  {
+    "id": "waterloo-1815",
+    "grade": "s2",
+    "year": 1815,
+    "yearLabel": {
+      "en": "1815",
+      "zh-HK": "1815 年",
+      "zh-CN": "1815 年"
+    },
+    "era": {
+      "en": "Rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "core",
+    "background": {
+      "en": "Allied powers had formed coalitions against Napoleon.",
+      "zh-HK": "同盟國組成聯盟對抗拿破崙。",
+      "zh-CN": "同盟国组成联盟对抗拿破仑。"
+    },
+    "title": {
+      "en": "Battle of Waterloo",
+      "zh-HK": "滑鐵盧戰役",
+      "zh-CN": "滑铁卢战役"
+    },
+    "detail": {
+      "en": "Napoleon’s defeat ended his rule and led to exile.",
+      "zh-HK": "拿破崙戰敗，結束其統治並被放逐。",
+      "zh-CN": "拿破仑战败，结束其统治并被放逐。"
+    },
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "french-revolution"
+  },
+  {
+    "id": "monroe-1823",
+    "grade": "s2",
+    "year": 1823,
+    "yearLabel": {
+      "en": "1823",
+      "zh-HK": "1823 年",
+      "zh-CN": "1823 年"
+    },
+    "era": {
+      "en": "United States",
+      "zh-HK": "美國",
+      "zh-CN": "美国"
+    },
+    "level": "core",
+    "background": {
+      "en": "Latin American states were winning independence from Spain.",
+      "zh-HK": "拉丁美洲國家正從西班牙爭取獨立。",
+      "zh-CN": "拉丁美洲国家正从西班牙争取独立。"
+    },
+    "title": {
+      "en": "Monroe Doctrine",
+      "zh-HK": "門羅主義",
+      "zh-CN": "门罗主义"
+    },
+    "detail": {
+      "en": "The United States warned against new European colonisation in the Americas.",
+      "zh-HK": "美國警告歐洲不要再在美洲殖民。",
+      "zh-CN": "美国警告欧洲不要再在美洲殖民。"
+    },
+    "topicId": "united-states",
+    "noteAnchor": "expansion-monroe"
+  },
+  {
+    "id": "treaty-nanking-1842",
+    "grade": "s2",
+    "year": 1842,
+    "yearLabel": {
+      "en": "29 August 1842",
+      "zh-HK": "1842 年 8 月 29 日",
+      "zh-CN": "1842 年 8 月 29 日"
+    },
+    "era": {
+      "en": "Hong Kong",
+      "zh-HK": "香港",
+      "zh-CN": "香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "The First Opium War had ended in Qing defeat.",
+      "zh-HK": "第一次鴉片戰爭以清朝戰敗告終。",
+      "zh-CN": "第一次鸦片战争以清朝战败告终。"
+    },
+    "title": {
+      "en": "Treaty of Nanking",
+      "zh-HK": "《南京條約》",
+      "zh-CN": "《南京条约》"
+    },
+    "detail": {
+      "en": "Hong Kong Island was ceded to Britain.",
+      "zh-HK": "香港島割讓給英國。",
+      "zh-CN": "香港岛割让给英国。"
+    },
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "colonial-rule",
+    "month": 8
+  },
+  {
+    "id": "convention-peking-1860",
+    "grade": "s2",
+    "year": 1860,
+    "yearLabel": {
+      "en": "1860",
+      "zh-HK": "1860 年",
+      "zh-CN": "1860 年"
+    },
+    "era": {
+      "en": "Hong Kong",
+      "zh-HK": "香港",
+      "zh-CN": "香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Second Opium War ended in another Qing defeat.",
+      "zh-HK": "第二次鴉片戰爭以清朝再次戰敗告終。",
+      "zh-CN": "第二次鸦片战争以清朝再次战败告终。"
+    },
+    "title": {
+      "en": "Convention of Peking",
+      "zh-HK": "《北京條約》",
+      "zh-CN": "《北京条约》"
+    },
+    "detail": {
+      "en": "The Kowloon Peninsula was ceded to Britain.",
+      "zh-HK": "九龍半島割讓給英國。",
+      "zh-CN": "九龙半岛割让给英国。"
+    },
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "colonial-rule"
+  },
+  {
+    "id": "civil-war-1861",
+    "grade": "s2",
+    "year": 1861,
+    "yearLabel": {
+      "en": "1861",
+      "zh-HK": "1861 年",
+      "zh-CN": "1861 年"
+    },
+    "era": {
+      "en": "United States",
+      "zh-HK": "美國",
+      "zh-CN": "美国"
+    },
+    "level": "core",
+    "background": {
+      "en": "Southern states seceded after Lincoln’s election.",
+      "zh-HK": "林肯當選後南方各州脫離聯邦。",
+      "zh-CN": "林肯当选后南方各州脱离联邦。"
+    },
+    "title": {
+      "en": "American Civil War begins",
+      "zh-HK": "南北戰爭開始",
+      "zh-CN": "南北战争开始"
+    },
+    "detail": {
+      "en": "The war lasted until 1865 and decided the future of the Union and slavery.",
+      "zh-HK": "戰爭持續到 1865 年，決定聯邦和奴隸制度的前途。",
+      "zh-CN": "战争持续到 1865 年，决定联邦和奴隶制度的前途。"
+    },
+    "topicId": "united-states",
+    "noteAnchor": "civil-war"
+  },
+  {
+    "id": "emancipation-1863",
+    "grade": "s2",
+    "year": 1863,
+    "yearLabel": {
+      "en": "1 January 1863",
+      "zh-HK": "1863 年 1 月 1 日",
+      "zh-CN": "1863 年 1 月 1 日"
+    },
+    "era": {
+      "en": "United States",
+      "zh-HK": "美國",
+      "zh-CN": "美国"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Civil War was still undecided.",
+      "zh-HK": "南北戰爭勝負未分。",
+      "zh-CN": "南北战争胜负未分。"
+    },
+    "title": {
+      "en": "Emancipation Proclamation",
+      "zh-HK": "《解放宣言》",
+      "zh-CN": "《解放宣言》"
+    },
+    "detail": {
+      "en": "Lincoln declared enslaved people in rebel states free.",
+      "zh-HK": "林肯宣布叛亂州的奴隸自由。",
+      "zh-CN": "林肯宣布叛乱州的奴隶自由。"
+    },
+    "topicId": "united-states",
+    "noteAnchor": "civil-war",
+    "month": 1
+  },
+  {
+    "id": "gettysburg-1863",
+    "grade": "s2",
+    "year": 1863,
+    "yearLabel": {
+      "en": "July 1863",
+      "zh-HK": "1863 年 7 月",
+      "zh-CN": "1863 年 7 月"
+    },
+    "era": {
+      "en": "United States",
+      "zh-HK": "美國",
+      "zh-CN": "美国"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Confederate forces had invaded the North.",
+      "zh-HK": "邦聯軍隊侵入北方。",
+      "zh-CN": "邦联军队侵入北方。"
+    },
+    "title": {
+      "en": "Battle of Gettysburg",
+      "zh-HK": "吉提斯堡戰役",
+      "zh-CN": "葛底斯堡战役"
+    },
+    "detail": {
+      "en": "The Union victory became a turning point of the war.",
+      "zh-HK": "聯邦勝利成為戰爭轉折。",
+      "zh-CN": "联邦胜利成为战争转折。"
+    },
+    "topicId": "united-states",
+    "noteAnchor": "civil-war",
+    "month": 7
+  },
+  {
+    "id": "railroad-1869",
+    "grade": "s2",
+    "year": 1869,
+    "yearLabel": {
+      "en": "1869",
+      "zh-HK": "1869 年",
+      "zh-CN": "1869 年"
+    },
+    "era": {
+      "en": "United States",
+      "zh-HK": "美國",
+      "zh-CN": "美国"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Westward Movement needed faster continental transport.",
+      "zh-HK": "西進運動需要更快的大陸運輸。",
+      "zh-CN": "西进运动需要更快的大陆运输。"
+    },
+    "title": {
+      "en": "Transcontinental railroad completed",
+      "zh-HK": "橫貫大陸鐵路完成",
+      "zh-CN": "横贯大陆铁路完成"
+    },
+    "detail": {
+      "en": "The Union Pacific and Central Pacific lines met in Utah.",
+      "zh-HK": "聯合太平洋鐵路和中央太平洋鐵路在猶他州接軌。",
+      "zh-CN": "联合太平洋铁路和中央太平洋铁路在犹他州接轨。"
+    },
+    "topicId": "united-states",
+    "noteAnchor": "expansion-monroe"
+  },
+  {
+    "id": "tung-wah-1872",
+    "grade": "s2",
+    "year": 1872,
+    "yearLabel": {
+      "en": "1872",
+      "zh-HK": "1872 年",
+      "zh-CN": "1872 年"
+    },
+    "era": {
+      "en": "Hong Kong",
+      "zh-HK": "香港",
+      "zh-CN": "香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "Chinese residents needed medical care and community leadership.",
+      "zh-HK": "華人居民需要醫療和社區領導。",
+      "zh-CN": "华人居民需要医疗和社区领导。"
+    },
+    "title": {
+      "en": "Tung Wah Hospital opens",
+      "zh-HK": "東華醫院開辦",
+      "zh-CN": "东华医院开办"
+    },
+    "detail": {
+      "en": "The hospital became a leading Chinese charitable institution.",
+      "zh-HK": "醫院成為重要華人慈善機構。",
+      "zh-CN": "医院成为重要华人慈善机构。"
+    },
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "local-organisations"
+  },
+  {
+    "id": "po-leung-kuk-1878",
+    "grade": "s2",
+    "year": 1878,
+    "yearLabel": {
+      "en": "1878",
+      "zh-HK": "1878 年",
+      "zh-CN": "1878 年"
+    },
+    "era": {
+      "en": "Hong Kong",
+      "zh-HK": "香港",
+      "zh-CN": "香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "Kidnapping of women and children was a serious social problem.",
+      "zh-HK": "拐帶婦孺是嚴重社會問題。",
+      "zh-CN": "拐带妇孺是严重社会问题。"
+    },
+    "title": {
+      "en": "Po Leung Kuk founded",
+      "zh-HK": "保良局成立",
+      "zh-CN": "保良局成立"
+    },
+    "detail": {
+      "en": "The organisation was set up to protect women and children.",
+      "zh-HK": "該局為保護婦孺而設。",
+      "zh-CN": "该局为保护妇孺而设。"
+    },
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "local-organisations"
+  },
+  {
+    "id": "chinese-exclusion-1882",
+    "grade": "s2",
+    "year": 1882,
+    "yearLabel": {
+      "en": "1882",
+      "zh-HK": "1882 年",
+      "zh-CN": "1882 年"
+    },
+    "era": {
+      "en": "United States",
+      "zh-HK": "美國",
+      "zh-CN": "美国"
+    },
+    "level": "extension",
+    "background": {
+      "en": "Chinese labourers had built communities and railroads.",
+      "zh-HK": "華工已建立社群和鐵路。",
+      "zh-CN": "华工已建立社群和铁路。"
+    },
+    "title": {
+      "en": "Chinese Exclusion Act",
+      "zh-HK": "《排華法案》",
+      "zh-CN": "《排华法案》"
+    },
+    "detail": {
+      "en": "The United States banned most Chinese labour immigration.",
+      "zh-HK": "美國禁止大部分華工入境。",
+      "zh-CN": "美国禁止大部分华工入境。"
+    },
+    "topicId": "united-states",
+    "noteAnchor": "chinese-labourers"
+  },
+  {
+    "id": "new-territories-1898",
+    "grade": "s2",
+    "year": 1898,
+    "yearLabel": {
+      "en": "1 July 1898",
+      "zh-HK": "1898 年 7 月 1 日",
+      "zh-CN": "1898 年 7 月 1 日"
+    },
+    "era": {
+      "en": "Hong Kong",
+      "zh-HK": "香港",
+      "zh-CN": "香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "Britain wanted more land and harbour defence around Hong Kong.",
+      "zh-HK": "英國希望在香港周圍取得更多土地和港口防衛。",
+      "zh-CN": "英国希望在香港周围取得更多土地和港口防卫。"
+    },
+    "title": {
+      "en": "New Territories lease begins",
+      "zh-HK": "新界租借開始",
+      "zh-CN": "新界租借开始"
+    },
+    "detail": {
+      "en": "The New Territories were leased to Britain for 99 years.",
+      "zh-HK": "新界租借給英國 99 年。",
+      "zh-CN": "新界租借给英国 99 年。"
+    },
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "colonial-rule",
+    "month": 7
+  }
+]

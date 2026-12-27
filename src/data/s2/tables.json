@@ -1,0 +1,1124 @@
+[
+  {
+    "id": "medieval-vs-renaissance",
+    "topicId": "rise-of-modern-europe",
+    "section": "renaissance",
+    "title": {
+      "en": "Medieval and Renaissance outlooks",
+      "zh-HK": "中古與文藝復興世界觀",
+      "zh-CN": "中古与文艺复兴世界观"
+    },
+    "headers": [
+      {
+        "en": "Feature",
+        "zh-HK": "項目",
+        "zh-CN": "项目"
+      },
+      {
+        "en": "Medieval emphasis",
+        "zh-HK": "中古側重",
+        "zh-CN": "中古侧重"
+      },
+      {
+        "en": "Renaissance emphasis",
+        "zh-HK": "文藝復興側重",
+        "zh-CN": "文艺复兴侧重"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Authority",
+          "zh-HK": "權威",
+          "zh-CN": "权威"
+        },
+        {
+          "en": "Church teaching and tradition",
+          "zh-HK": "教會教導與傳統",
+          "zh-CN": "教会教导与传统"
+        },
+        {
+          "en": "Classical texts plus observation",
+          "zh-HK": "古典文獻加上觀察",
+          "zh-CN": "古典文献加上观察"
+        }
+      ],
+      [
+        {
+          "en": "Human life",
+          "zh-HK": "人生",
+          "zh-CN": "人生"
+        },
+        {
+          "en": "Preparation for salvation",
+          "zh-HK": "為得救作準備",
+          "zh-CN": "为得救作准备"
+        },
+        {
+          "en": "Human talent and earthly achievement",
+          "zh-HK": "人的才能與現世成就",
+          "zh-CN": "人的才能与现世成就"
+        }
+      ],
+      [
+        {
+          "en": "Learning",
+          "zh-HK": "學問",
+          "zh-CN": "学问"
+        },
+        {
+          "en": "Monasteries and theology",
+          "zh-HK": "修道院與神學",
+          "zh-CN": "修道院与神学"
+        },
+        {
+          "en": "Humanist schools and civic education",
+          "zh-HK": "人文主義學校與公民教育",
+          "zh-CN": "人文主义学校与公民教育"
+        }
+      ],
+      [
+        {
+          "en": "Art",
+          "zh-HK": "藝術",
+          "zh-CN": "艺术"
+        },
+        {
+          "en": "Religious symbolism",
+          "zh-HK": "宗教象徵",
+          "zh-CN": "宗教象征"
+        },
+        {
+          "en": "Perspective, anatomy and portraiture",
+          "zh-HK": "透視、人體與肖像",
+          "zh-CN": "透视、人体与肖像"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "The contrast is a study aid. Many Renaissance people remained devout Christians.",
+      "zh-HK": "這項對比是溫習輔助。許多文藝復興時代的人仍然虔誠信仰基督宗教。",
+      "zh-CN": "这项对比是温习辅助。许多文艺复兴时代的人仍然虔诚信仰基督宗教。"
+    }
+  },
+  {
+    "id": "catholic-vs-reformation",
+    "topicId": "rise-of-modern-europe",
+    "section": "reformation",
+    "title": {
+      "en": "Catholic Church and Reformation ideas",
+      "zh-HK": "天主教會與宗教改革思想",
+      "zh-CN": "天主教会与宗教改革思想"
+    },
+    "headers": [
+      {
+        "en": "Issue",
+        "zh-HK": "議題",
+        "zh-CN": "议题"
+      },
+      {
+        "en": "Roman Catholic position",
+        "zh-HK": "羅馬天主教立場",
+        "zh-CN": "罗马天主教立场"
+      },
+      {
+        "en": "Reformation challenge",
+        "zh-HK": "宗教改革挑戰",
+        "zh-CN": "宗教改革挑战"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Salvation",
+          "zh-HK": "得救",
+          "zh-CN": "得救"
+        },
+        {
+          "en": "Faith, sacraments and church authority",
+          "zh-HK": "信心、聖事與教會權威",
+          "zh-CN": "信心、圣事与教会权威"
+        },
+        {
+          "en": "Faith and Scripture as the main guides",
+          "zh-HK": "以信心和聖經為主要指引",
+          "zh-CN": "以信心和圣经为主要指引"
+        }
+      ],
+      [
+        {
+          "en": "Indulgences",
+          "zh-HK": "贖罪券",
+          "zh-CN": "赎罪券"
+        },
+        {
+          "en": "Church grants linked with penance",
+          "zh-HK": "與補贖相關的教會恩賜",
+          "zh-CN": "与补赎相关的教会恩赐"
+        },
+        {
+          "en": "Sale of indulgences condemned as abuse",
+          "zh-HK": "譴責出售贖罪券為弊端",
+          "zh-CN": "谴责出售赎罪券为弊端"
+        }
+      ],
+      [
+        {
+          "en": "Bible",
+          "zh-HK": "聖經",
+          "zh-CN": "圣经"
+        },
+        {
+          "en": "Latin Vulgate and church interpretation",
+          "zh-HK": "拉丁文武加大譯本與教會解釋",
+          "zh-CN": "拉丁文武加大译本与教会解释"
+        },
+        {
+          "en": "Vernacular Bibles for lay readers",
+          "zh-HK": "供平信徒閱讀的方言聖經",
+          "zh-CN": "供平信徒阅读的方言圣经"
+        }
+      ],
+      [
+        {
+          "en": "Church leadership",
+          "zh-HK": "教會領導",
+          "zh-CN": "教会领导"
+        },
+        {
+          "en": "Pope and bishops",
+          "zh-HK": "教宗與主教",
+          "zh-CN": "教宗与主教"
+        },
+        {
+          "en": "New Protestant churches and local rulers",
+          "zh-HK": "新的基督新教教會與地方統治者",
+          "zh-CN": "新的基督新教教会与地方统治者"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "The Catholic Church also reformed itself, notably at the Council of Trent.",
+      "zh-HK": "天主教會也進行自身改革，特倫托會議尤其重要。",
+      "zh-CN": "天主教会也进行自身改革，特伦托会议尤其重要。"
+    }
+  },
+  {
+    "id": "before-after-industrial",
+    "topicId": "rise-of-modern-europe",
+    "section": "industrial",
+    "title": {
+      "en": "Before and after the Industrial Revolution",
+      "zh-HK": "工業革命前後",
+      "zh-CN": "工业革命前后"
+    },
+    "headers": [
+      {
+        "en": "Area",
+        "zh-HK": "範疇",
+        "zh-CN": "范畴"
+      },
+      {
+        "en": "Before",
+        "zh-HK": "之前",
+        "zh-CN": "之前"
+      },
+      {
+        "en": "After",
+        "zh-HK": "之後",
+        "zh-CN": "之后"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Production",
+          "zh-HK": "生產",
+          "zh-CN": "生产"
+        },
+        {
+          "en": "Hand tools and cottage workshops",
+          "zh-HK": "手工工具與家庭作坊",
+          "zh-CN": "手工工具与家庭作坊"
+        },
+        {
+          "en": "Machines and factories",
+          "zh-HK": "機器與工廠",
+          "zh-CN": "机器与工厂"
+        }
+      ],
+      [
+        {
+          "en": "Power",
+          "zh-HK": "動力",
+          "zh-CN": "动力"
+        },
+        {
+          "en": "Muscle, wind and water",
+          "zh-HK": "人力、風力和水力",
+          "zh-CN": "人力、风力和水力"
+        },
+        {
+          "en": "Coal and steam engines",
+          "zh-HK": "煤與蒸汽機",
+          "zh-CN": "煤与蒸汽机"
+        }
+      ],
+      [
+        {
+          "en": "Transport",
+          "zh-HK": "運輸",
+          "zh-CN": "运输"
+        },
+        {
+          "en": "Roads, rivers and sailing ships",
+          "zh-HK": "道路、河流與帆船",
+          "zh-CN": "道路、河流与帆船"
+        },
+        {
+          "en": "Canals, railways and steamships",
+          "zh-HK": "運河、鐵路與輪船",
+          "zh-CN": "运河、铁路与轮船"
+        }
+      ],
+      [
+        {
+          "en": "Society",
+          "zh-HK": "社會",
+          "zh-CN": "社会"
+        },
+        {
+          "en": "Rural majority",
+          "zh-HK": "農村人口佔多數",
+          "zh-CN": "农村人口占多数"
+        },
+        {
+          "en": "Growing industrial towns",
+          "zh-HK": "工業城鎮擴張",
+          "zh-CN": "工业城镇扩张"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "Industrial change raised output and also created new forms of poverty and protest.",
+      "zh-HK": "工業轉變提高產量，也造成新的貧窮和抗議形式。",
+      "zh-CN": "工业转变提高产量，也造成新的贫穷和抗议形式。"
+    }
+  },
+  {
+    "id": "three-estates",
+    "topicId": "rise-of-modern-europe",
+    "section": "french-revolution",
+    "title": {
+      "en": "The Three Estates of pre-revolutionary France",
+      "zh-HK": "大革命前法國的三個等級",
+      "zh-CN": "大革命前法国的三个等级"
+    },
+    "headers": [
+      {
+        "en": "Estate",
+        "zh-HK": "等級",
+        "zh-CN": "等级"
+      },
+      {
+        "en": "Who belonged",
+        "zh-HK": "成員",
+        "zh-CN": "成员"
+      },
+      {
+        "en": "Position in 1789",
+        "zh-HK": "1789 年地位",
+        "zh-CN": "1789 年地位"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "First Estate",
+          "zh-HK": "第一等級",
+          "zh-CN": "第一等级"
+        },
+        {
+          "en": "Clergy",
+          "zh-HK": "教士",
+          "zh-CN": "教士"
+        },
+        {
+          "en": "Privileges and church lands",
+          "zh-HK": "特權與教會土地",
+          "zh-CN": "特权与教会土地"
+        }
+      ],
+      [
+        {
+          "en": "Second Estate",
+          "zh-HK": "第二等級",
+          "zh-CN": "第二等级"
+        },
+        {
+          "en": "Nobility",
+          "zh-HK": "貴族",
+          "zh-CN": "贵族"
+        },
+        {
+          "en": "Titles, offices and tax exemptions",
+          "zh-HK": "頭銜、官職與免稅",
+          "zh-CN": "头衔、官职与免税"
+        }
+      ],
+      [
+        {
+          "en": "Third Estate",
+          "zh-HK": "第三等級",
+          "zh-CN": "第三等级"
+        },
+        {
+          "en": "Peasants, workers and bourgeoisie",
+          "zh-HK": "農民、工人與資產階級",
+          "zh-CN": "农民、工人与资产阶级"
+        },
+        {
+          "en": "Most of the population and most taxes",
+          "zh-HK": "人口大多數與大部分稅項",
+          "zh-CN": "人口大多数与大部分税项"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "The Third Estate declared itself the National Assembly in 1789.",
+      "zh-HK": "第三等級在 1789 年宣布自己為國民議會。",
+      "zh-CN": "第三等级在 1789 年宣布自己为国民议会。"
+    }
+  },
+  {
+    "id": "colonial-regions",
+    "topicId": "european-colonial-expansion",
+    "section": "policy-impact",
+    "title": {
+      "en": "European colonialism in three regions",
+      "zh-HK": "歐洲殖民主義在三個地區",
+      "zh-CN": "欧洲殖民主义在三个地区"
+    },
+    "headers": [
+      {
+        "en": "Region",
+        "zh-HK": "地區",
+        "zh-CN": "地区"
+      },
+      {
+        "en": "Main colonial pattern",
+        "zh-HK": "主要殖民模式",
+        "zh-CN": "主要殖民模式"
+      },
+      {
+        "en": "Impact on local peoples",
+        "zh-HK": "對當地人民的影響",
+        "zh-CN": "对当地人民的影响"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Americas",
+          "zh-HK": "美洲",
+          "zh-CN": "美洲"
+        },
+        {
+          "en": "Conquest, settlement and plantations",
+          "zh-HK": "征服、移民與種植園",
+          "zh-CN": "征服、移民与种植园"
+        },
+        {
+          "en": "Population collapse, forced labour and slavery",
+          "zh-HK": "人口崩潰、強迫勞動與奴隸制度",
+          "zh-CN": "人口崩溃、强迫劳动与奴隶制度"
+        }
+      ],
+      [
+        {
+          "en": "Africa",
+          "zh-HK": "非洲",
+          "zh-CN": "非洲"
+        },
+        {
+          "en": "Coastal forts, then late-19th-century partition",
+          "zh-HK": "海岸堡壘，其後 19 世紀末瓜分",
+          "zh-CN": "海岸堡垒，其后 19 世纪末瓜分"
+        },
+        {
+          "en": "Slave trade, lost sovereignty and redrawn borders",
+          "zh-HK": "奴隸貿易、喪失主權與重劃邊界",
+          "zh-CN": "奴隶贸易、丧失主权与重划边界"
+        }
+      ],
+      [
+        {
+          "en": "Asia",
+          "zh-HK": "亞洲",
+          "zh-CN": "亚洲"
+        },
+        {
+          "en": "Trading posts growing into territorial empires",
+          "zh-HK": "貿易站發展成領土帝國",
+          "zh-CN": "贸易站发展成领土帝国"
+        },
+        {
+          "en": "Unequal treaties, resource extraction and cultural pressure",
+          "zh-HK": "不平等條約、資源抽取與文化壓力",
+          "zh-CN": "不平等条约、资源抽取与文化压力"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "Colonial rule also built ports and railways, usually to serve imperial trade.",
+      "zh-HK": "殖民統治也興建港口和鐵路，通常是為了服務帝國貿易。",
+      "zh-CN": "殖民统治也兴建港口和铁路，通常是为了服务帝国贸易。"
+    }
+  },
+  {
+    "id": "china-vs-japan",
+    "topicId": "european-colonial-expansion",
+    "section": "east-asia",
+    "title": {
+      "en": "China and Japan during European expansion",
+      "zh-HK": "歐洲擴張時期的中國與日本",
+      "zh-CN": "欧洲扩张时期的中国与日本"
+    },
+    "headers": [
+      {
+        "en": "Question",
+        "zh-HK": "問題",
+        "zh-CN": "问题"
+      },
+      {
+        "en": "China",
+        "zh-HK": "中國",
+        "zh-CN": "中国"
+      },
+      {
+        "en": "Japan",
+        "zh-HK": "日本",
+        "zh-CN": "日本"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Early response",
+          "zh-HK": "早期回應",
+          "zh-CN": "早期回应"
+        },
+        {
+          "en": "Restricted trade, Macau as a special base",
+          "zh-HK": "限制貿易，澳門作為特殊基地",
+          "zh-CN": "限制贸易，澳门作为特殊基地"
+        },
+        {
+          "en": "Sakoku and Dejima trade",
+          "zh-HK": "鎖國與出島貿易",
+          "zh-CN": "锁国与出岛贸易"
+        }
+      ],
+      [
+        {
+          "en": "19th-century pressure",
+          "zh-HK": "19 世紀壓力",
+          "zh-CN": "19 世纪压力"
+        },
+        {
+          "en": "Opium Wars and treaty ports",
+          "zh-HK": "鴉片戰爭與通商口岸",
+          "zh-CN": "鸦片战争与通商口岸"
+        },
+        {
+          "en": "Forced treaties in the 1850s",
+          "zh-HK": "19 世紀 50 年代被迫簽約",
+          "zh-CN": "19 世纪 50 年代被迫签约"
+        }
+      ],
+      [
+        {
+          "en": "Later path",
+          "zh-HK": "後來路向",
+          "zh-CN": "后来路向"
+        },
+        {
+          "en": "Spheres of influence and reform attempts",
+          "zh-HK": "勢力範圍與改革嘗試",
+          "zh-CN": "势力范围与改革尝试"
+        },
+        {
+          "en": "Meiji modernisation and later imperialism",
+          "zh-HK": "明治維新與後來的帝國主義",
+          "zh-CN": "明治维新与后来的帝国主义"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "Neither country was fully colonised, but both lost freedom of action.",
+      "zh-HK": "兩國都沒有被全面殖民，但都失去行動自由。",
+      "zh-CN": "两国都没有被全面殖民，但都失去行动自由。"
+    }
+  },
+  {
+    "id": "revolution-factors",
+    "topicId": "united-states",
+    "section": "american-revolution",
+    "title": {
+      "en": "Internal and external factors in the American Revolution",
+      "zh-HK": "美國革命的內外因素",
+      "zh-CN": "美国革命的内外因素"
+    },
+    "headers": [
+      {
+        "en": "Type",
+        "zh-HK": "類別",
+        "zh-CN": "类别"
+      },
+      {
+        "en": "Factor",
+        "zh-HK": "因素",
+        "zh-CN": "因素"
+      },
+      {
+        "en": "Why it mattered",
+        "zh-HK": "為何重要",
+        "zh-CN": "为何重要"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Internal",
+          "zh-HK": "內部",
+          "zh-CN": "内部"
+        },
+        {
+          "en": "Colonial assemblies and local identity",
+          "zh-HK": "殖民地議會與本地認同",
+          "zh-CN": "殖民地议会与本地认同"
+        },
+        {
+          "en": "Colonists already practised self-government",
+          "zh-HK": "殖民者已實行自治",
+          "zh-CN": "殖民者已实行自治"
+        }
+      ],
+      [
+        {
+          "en": "Internal",
+          "zh-HK": "內部",
+          "zh-CN": "内部"
+        },
+        {
+          "en": "Protest against taxation without representation",
+          "zh-HK": "抗議無代表的徵稅",
+          "zh-CN": "抗议无代表的征税"
+        },
+        {
+          "en": "British taxes seemed to ignore colonial rights",
+          "zh-HK": "英國稅項看來忽視殖民地權利",
+          "zh-CN": "英国税项看来忽视殖民地权利"
+        }
+      ],
+      [
+        {
+          "en": "External",
+          "zh-HK": "外部",
+          "zh-CN": "外部"
+        },
+        {
+          "en": "French military and financial help",
+          "zh-HK": "法國的軍事與財政援助",
+          "zh-CN": "法国的军事与财政援助"
+        },
+        {
+          "en": "Help made victory over Britain more likely",
+          "zh-HK": "援助使戰勝英國更有可能",
+          "zh-CN": "援助使战胜英国更有可能"
+        }
+      ],
+      [
+        {
+          "en": "External",
+          "zh-HK": "外部",
+          "zh-CN": "外部"
+        },
+        {
+          "en": "Enlightenment ideas of rights",
+          "zh-HK": "啟蒙權利思想",
+          "zh-CN": "启蒙权利思想"
+        },
+        {
+          "en": "Gave a language for independence",
+          "zh-HK": "為獨立提供語言",
+          "zh-CN": "为独立提供语言"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "Independence created a republic, but slavery and exclusion remained.",
+      "zh-HK": "獨立建立共和國，但奴隸制度和排斥仍然存在。",
+      "zh-CN": "独立建立共和国，但奴隶制度和排斥仍然存在。"
+    }
+  },
+  {
+    "id": "north-vs-south",
+    "topicId": "united-states",
+    "section": "civil-war",
+    "title": {
+      "en": "North and South before the Civil War",
+      "zh-HK": "南北戰爭前的北方與南方",
+      "zh-CN": "南北战争前的北方与南方"
+    },
+    "headers": [
+      {
+        "en": "Feature",
+        "zh-HK": "項目",
+        "zh-CN": "项目"
+      },
+      {
+        "en": "North",
+        "zh-HK": "北方",
+        "zh-CN": "北方"
+      },
+      {
+        "en": "South",
+        "zh-HK": "南方",
+        "zh-CN": "南方"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Economy",
+          "zh-HK": "經濟",
+          "zh-CN": "经济"
+        },
+        {
+          "en": "Industry, commerce and family farms",
+          "zh-HK": "工業、商業與家庭農場",
+          "zh-CN": "工业、商业与家庭农场"
+        },
+        {
+          "en": "Plantations and cash crops",
+          "zh-HK": "種植園與經濟作物",
+          "zh-CN": "种植园与经济作物"
+        }
+      ],
+      [
+        {
+          "en": "Labour",
+          "zh-HK": "勞動",
+          "zh-CN": "劳动"
+        },
+        {
+          "en": "Wage workers and free farmers",
+          "zh-HK": "工資工人與自由農民",
+          "zh-CN": "工资工人与自由农民"
+        },
+        {
+          "en": "Enslaved African American labour",
+          "zh-HK": "被奴役的非裔美國人勞動",
+          "zh-CN": "被奴役的非裔美国人劳动"
+        }
+      ],
+      [
+        {
+          "en": "Politics",
+          "zh-HK": "政治",
+          "zh-CN": "政治"
+        },
+        {
+          "en": "Stronger federal government",
+          "zh-HK": "較強的聯邦政府",
+          "zh-CN": "较强的联邦政府"
+        },
+        {
+          "en": "States’ rights to protect slavery",
+          "zh-HK": "以州權保護奴隸制度",
+          "zh-CN": "以州权保护奴隶制度"
+        }
+      ],
+      [
+        {
+          "en": "Westward lands",
+          "zh-HK": "西部土地",
+          "zh-CN": "西部土地"
+        },
+        {
+          "en": "Free-soil settlement",
+          "zh-HK": "自由土地墾殖",
+          "zh-CN": "自由土地垦殖"
+        },
+        {
+          "en": "Extension of slavery",
+          "zh-HK": "擴展奴隸制度",
+          "zh-CN": "扩展奴隶制度"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "The table simplifies a divided country; not every Northerner opposed slavery, and not every Southerner owned slaves.",
+      "zh-HK": "此表簡化一個分裂的國家；並非每個北方人都反對奴隸制度，也並非每個南方人都擁有奴隸。",
+      "zh-CN": "此表简化一个分裂的国家；并非每个北方人都反对奴隶制度，也并非每个南方人都拥有奴隶。"
+    }
+  },
+  {
+    "id": "before-after-civil-war",
+    "topicId": "united-states",
+    "section": "civil-war",
+    "title": {
+      "en": "The United States before and after the Civil War",
+      "zh-HK": "南北戰爭前後的美國",
+      "zh-CN": "南北战争前后的美国"
+    },
+    "headers": [
+      {
+        "en": "Issue",
+        "zh-HK": "議題",
+        "zh-CN": "议题"
+      },
+      {
+        "en": "Before 1861",
+        "zh-HK": "1861 年前",
+        "zh-CN": "1861 年前"
+      },
+      {
+        "en": "After 1865",
+        "zh-HK": "1865 年後",
+        "zh-CN": "1865 年后"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Union",
+          "zh-HK": "聯邦",
+          "zh-CN": "联邦"
+        },
+        {
+          "en": "States threatened to secede",
+          "zh-HK": "各州威脅脫離",
+          "zh-CN": "各州威胁脱离"
+        },
+        {
+          "en": "Union preserved",
+          "zh-HK": "聯邦得以保全",
+          "zh-CN": "联邦得以保全"
+        }
+      ],
+      [
+        {
+          "en": "Slavery",
+          "zh-HK": "奴隸制度",
+          "zh-CN": "奴隶制度"
+        },
+        {
+          "en": "Legal in Southern states",
+          "zh-HK": "南方各州合法",
+          "zh-CN": "南方各州合法"
+        },
+        {
+          "en": "Abolished by the Thirteenth Amendment",
+          "zh-HK": "第十三條修正案予以廢除",
+          "zh-CN": "第十三修正案予以废除"
+        }
+      ],
+      [
+        {
+          "en": "Citizenship",
+          "zh-HK": "公民身分",
+          "zh-CN": "公民身份"
+        },
+        {
+          "en": "African Americans widely denied rights",
+          "zh-HK": "非裔美國人普遍被剝奪權利",
+          "zh-CN": "非裔美国人普遍被剥夺权利"
+        },
+        {
+          "en": "Legal freedom, but segregation followed",
+          "zh-HK": "法律上自由，但其後出現種族隔離",
+          "zh-CN": "法律上自由，但其后出现种族隔离"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "Emancipation changed the war’s purpose; equal rights remained unfinished.",
+      "zh-HK": "解放改變戰爭目的；平等權利仍未完成。",
+      "zh-CN": "解放改变战争目的；平等权利仍未完成。"
+    }
+  },
+  {
+    "id": "hk-governance",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "title": {
+      "en": "19th-century Hong Kong colonial government",
+      "zh-HK": "19 世紀香港殖民地政府",
+      "zh-CN": "19 世纪香港殖民地政府"
+    },
+    "headers": [
+      {
+        "en": "Institution",
+        "zh-HK": "機構",
+        "zh-CN": "机构"
+      },
+      {
+        "en": "Role",
+        "zh-HK": "職能",
+        "zh-CN": "职能"
+      },
+      {
+        "en": "Who held power",
+        "zh-HK": "誰掌握權力",
+        "zh-CN": "谁掌握权力"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Governor",
+          "zh-HK": "總督",
+          "zh-CN": "总督"
+        },
+        {
+          "en": "Head of the colonial government",
+          "zh-HK": "殖民地政府首長",
+          "zh-CN": "殖民地政府首长"
+        },
+        {
+          "en": "Appointed by Britain",
+          "zh-HK": "由英國委任",
+          "zh-CN": "由英国委任"
+        }
+      ],
+      [
+        {
+          "en": "Executive Council",
+          "zh-HK": "議政局",
+          "zh-CN": "议政局"
+        },
+        {
+          "en": "Advised the governor",
+          "zh-HK": "向總督提供意見",
+          "zh-CN": "向总督提供意见"
+        },
+        {
+          "en": "Officials and appointed unofficials",
+          "zh-HK": "官員與委任非官守議員",
+          "zh-CN": "官员与委任非官守议员"
+        }
+      ],
+      [
+        {
+          "en": "Legislative Council",
+          "zh-HK": "定例局",
+          "zh-CN": "定例局"
+        },
+        {
+          "en": "Passed local ordinances",
+          "zh-HK": "通過本地法例",
+          "zh-CN": "通过本地法例"
+        },
+        {
+          "en": "Mostly officials and appointed members",
+          "zh-HK": "大多為官員與委任議員",
+          "zh-CN": "大多为官员与委任议员"
+        }
+      ],
+      [
+        {
+          "en": "Courts",
+          "zh-HK": "法院",
+          "zh-CN": "法院"
+        },
+        {
+          "en": "Applied colonial law",
+          "zh-HK": "施行殖民地法律",
+          "zh-CN": "施行殖民地法律"
+        },
+        {
+          "en": "British judicial officers",
+          "zh-HK": "英國司法官員",
+          "zh-CN": "英国司法官员"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "The Chinese majority had little formal voice in these councils during the 19th century.",
+      "zh-HK": "19 世紀華人佔大多數，但在這些議會中缺少正式發言權。",
+      "zh-CN": "19 世纪华人占大多数，但在这些议会中缺少正式发言权。"
+    }
+  },
+  {
+    "id": "hk-communities",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "title": {
+      "en": "Chinese and European communities",
+      "zh-HK": "華人與歐洲人社群",
+      "zh-CN": "华人与欧洲人社群"
+    },
+    "headers": [
+      {
+        "en": "Aspect",
+        "zh-HK": "方面",
+        "zh-CN": "方面"
+      },
+      {
+        "en": "Chinese majority",
+        "zh-HK": "華人大多數",
+        "zh-CN": "华人大多数"
+      },
+      {
+        "en": "European community",
+        "zh-HK": "歐洲人社群",
+        "zh-CN": "欧洲人社群"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Work",
+          "zh-HK": "工作",
+          "zh-CN": "工作"
+        },
+        {
+          "en": "Labour, shops, boats and later commerce",
+          "zh-HK": "勞動、店舖、艇戶與後來的商業",
+          "zh-CN": "劳动、店铺、艇户与后来的商业"
+        },
+        {
+          "en": "Government, trading firms and banks",
+          "zh-HK": "政府、洋行與銀行",
+          "zh-CN": "政府、洋行与银行"
+        }
+      ],
+      [
+        {
+          "en": "Housing",
+          "zh-HK": "居住",
+          "zh-CN": "居住"
+        },
+        {
+          "en": "Crowded Chinese districts",
+          "zh-HK": "擠迫的華人地區",
+          "zh-CN": "挤迫的华人地区"
+        },
+        {
+          "en": "Hillside and reserved European areas",
+          "zh-HK": "山邊與歐洲人保留區",
+          "zh-CN": "山边与欧洲人保留区"
+        }
+      ],
+      [
+        {
+          "en": "Voice",
+          "zh-HK": "發言權",
+          "zh-CN": "发言权"
+        },
+        {
+          "en": "Guilds, hospitals and later unofficial members",
+          "zh-HK": "行會、醫院與後來的非官守議員",
+          "zh-CN": "行会、医院与后来的非官守议员"
+        },
+        {
+          "en": "Closer access to colonial councils",
+          "zh-HK": "較易進入殖民地議會",
+          "zh-CN": "较易进入殖民地议会"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "The two communities met in the harbour economy, but colonial law ranked them unequally.",
+      "zh-HK": "兩個社群在港口經濟中往來，但殖民地法律把他們分成不平等地位。",
+      "zh-CN": "两个社群在港口经济中往来，但殖民地法律把他们分成不平等地位。"
+    }
+  },
+  {
+    "id": "tung-wah-po-leung",
+    "topicId": "hong-kong-late-19th",
+    "section": "local-organisations",
+    "title": {
+      "en": "Tung Wah Hospital and Po Leung Kuk",
+      "zh-HK": "東華醫院與保良局",
+      "zh-CN": "东华医院与保良局"
+    },
+    "headers": [
+      {
+        "en": "Organisation",
+        "zh-HK": "組織",
+        "zh-CN": "组织"
+      },
+      {
+        "en": "Founded",
+        "zh-HK": "成立",
+        "zh-CN": "成立"
+      },
+      {
+        "en": "Main contribution",
+        "zh-HK": "主要貢獻",
+        "zh-CN": "主要贡献"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Tung Wah Hospital",
+          "zh-HK": "東華醫院",
+          "zh-CN": "东华医院"
+        },
+        {
+          "en": "1872",
+          "zh-HK": "1872 年",
+          "zh-CN": "1872 年"
+        },
+        {
+          "en": "Chinese medical care, relief and community leadership",
+          "zh-HK": "中醫醫療、救濟與社區領導",
+          "zh-CN": "中医医疗、救济与社区领导"
+        }
+      ],
+      [
+        {
+          "en": "Po Leung Kuk",
+          "zh-HK": "保良局",
+          "zh-CN": "保良局"
+        },
+        {
+          "en": "1878",
+          "zh-HK": "1878 年",
+          "zh-CN": "1878 年"
+        },
+        {
+          "en": "Protection of women and children from kidnapping",
+          "zh-HK": "保護婦孺免受拐帶",
+          "zh-CN": "保护妇孺免受拐带"
+        }
+      ],
+      [
+        {
+          "en": "Mission churches and schools",
+          "zh-HK": "教會與學校",
+          "zh-CN": "教会与学校"
+        },
+        {
+          "en": "From the 1840s",
+          "zh-HK": "1840 年代起",
+          "zh-CN": "1840 年代起"
+        },
+        {
+          "en": "Worship, education and some medical work",
+          "zh-HK": "崇拜、教育與部分醫療工作",
+          "zh-CN": "崇拜、教育与部分医疗工作"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "These bodies filled gaps left by limited colonial welfare.",
+      "zh-HK": "這些團體填補殖民地福利有限所留下的空缺。",
+      "zh-CN": "这些团体填补殖民地福利有限所留下的空缺。"
+    }
+  }
+]

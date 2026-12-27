@@ -1,6 +1,6 @@
 ---
 import MapDrawing from './MapDrawing.astro';
-import { mapsByTopic, uiText } from '../lib/data';
+import { mapsByTopic, topicPath, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import type { Locale } from '../lib/types';
 
@@ -23,7 +23,7 @@ const maps = mapsByTopic.get(topicId) ?? [];
   </nav>
   {maps.map((map) => {
     const id = `map-${map.id}`;
-    const topicHref = localeHref(locale, `s1/${map.topicId}`, base);
+    const topicHref = localeHref(locale, topicPath(map.topicId), base);
     const places = map.points.filter((point) => ['site', 'capital', 'battle'].includes(point.type));
     return (
       <figure id={id} class="map-view" data-map-view aria-labelledby={`${id}-title`}>

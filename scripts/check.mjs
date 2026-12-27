@@ -51,6 +51,15 @@ const maps = readJson('src/data/s1/maps.json');
 const quizzes = readJson('src/data/s1/quizzes.json');
 const pictures = readJson('src/data/s1/pictures.json');
 const diagrams = readJson('src/data/s1/diagrams.json');
+const s2Topics = readJson('src/data/s2/topics.json');
+const s2Figures = readJson('src/data/s2/figures.json');
+const s2Glossary = readJson('src/data/s2/glossary.json');
+const s2Timeline = readJson('src/data/s2/timeline.json');
+const s2Tables = readJson('src/data/s2/tables.json');
+const s2Maps = readJson('src/data/s2/maps.json');
+const s2Quizzes = readJson('src/data/s2/quizzes.json');
+const s2Pictures = readJson('src/data/s2/pictures.json');
+const s2Diagrams = readJson('src/data/s2/diagrams.json');
 
 walkLocalized(curriculum, 'curriculum');
 walkLocalized(ui, 'ui');
@@ -63,6 +72,15 @@ walkLocalized(maps, 's1.maps');
 walkLocalized(quizzes, 's1.quizzes');
 walkLocalized(pictures, 's1.pictures');
 walkLocalized(diagrams, 's1.diagrams');
+walkLocalized(s2Topics, 's2.topics');
+walkLocalized(s2Figures, 's2.figures');
+walkLocalized(s2Glossary, 's2.glossary');
+walkLocalized(s2Timeline, 's2.timeline');
+walkLocalized(s2Tables, 's2.tables');
+walkLocalized(s2Maps, 's2.maps');
+walkLocalized(s2Quizzes, 's2.quizzes');
+walkLocalized(s2Pictures, 's2.pictures');
+walkLocalized(s2Diagrams, 's2.diagrams');
 
 if (curriculum.sources.curriculumGuideEn !== 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/Hist_Curr_Guide_S1-3_Eng_final_10072019.pdf') {
   fail('English curriculum guide URL mismatch');
@@ -82,10 +100,10 @@ const expectedTopics = {
   'european-civilisation': { number: 2, grade: 's1', periods: 18, status: 'available', en: 'The development of European civilisation', zh: '歐洲文明的發展' },
   'islamic-civilisation-eurasia': { number: 3, grade: 's1', periods: 10, status: 'available', en: 'The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times', zh: '伊斯蘭文明的興起與中古時代歐亞的文化交流' },
   'early-hong-kong': { number: 4, grade: 's1', periods: 8, status: 'available', en: 'History, culture and heritage of early Hong Kong region', zh: '早期香港地區的歷史、文化與傳承' },
-  'rise-of-modern-europe': { number: 5, grade: 's2', periods: 22, status: 'upcoming', en: 'The rise of modern Europe', zh: '近代歐洲的興起' },
-  'european-colonial-expansion': { number: 6, grade: 's2', periods: 10, status: 'upcoming', en: 'European colonial expansion', zh: '歐洲國家的殖民擴張' },
-  'united-states': { number: 7, grade: 's2', periods: 10, status: 'upcoming', en: 'The founding and development of the United States', zh: '美國的成立及發展' },
-  'hong-kong-late-19th': { number: 8, grade: 's2', periods: 8, status: 'upcoming', en: 'Growth and development of Hong Kong up to the late 19th century', zh: '香港直至 19 世紀末的成長與發展' },
+  'rise-of-modern-europe': { number: 5, grade: 's2', periods: 22, status: 'available', en: 'The rise of modern Europe', zh: '近代歐洲的興起' },
+  'european-colonial-expansion': { number: 6, grade: 's2', periods: 10, status: 'available', en: 'European colonial expansion', zh: '歐洲國家的殖民擴張' },
+  'united-states': { number: 7, grade: 's2', periods: 10, status: 'available', en: 'The founding and development of the United States', zh: '美國的成立及發展' },
+  'hong-kong-late-19th': { number: 8, grade: 's2', periods: 8, status: 'available', en: 'Growth and development of Hong Kong up to the late 19th century', zh: '香港直至 19 世紀末的成長與發展' },
   'two-world-wars': { number: 9, grade: 's3', periods: 18, status: 'upcoming', en: 'International conflicts and crises in the 20th century (I) – the two World Wars', zh: '20 世紀的國際紛爭及危機 (I) — 兩次世界大戰' },
   'cold-war': { number: 10, grade: 's3', periods: 16, status: 'upcoming', en: 'International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period', zh: '20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代' },
   'international-cooperation': { number: 11, grade: 's3', periods: 6, status: 'upcoming', en: 'International cooperation since the 20th century', zh: '20 世紀以來的國際合作' },
@@ -112,7 +130,7 @@ for (const grade of curriculum.grades) {
   if (grade.lessons !== 50 || periods !== 50) fail(`${grade.id} must total 50 lessons`);
 }
 if (curriculum.grades.find((grade) => grade.id === 's1')?.status !== 'available') fail('S1 should be available');
-if (curriculum.grades.find((grade) => grade.id === 's2')?.status !== 'upcoming') fail('S2 should be upcoming');
+if (curriculum.grades.find((grade) => grade.id === 's2')?.status !== 'available') fail('S2 should be available');
 if (curriculum.grades.find((grade) => grade.id === 's3')?.status !== 'upcoming') fail('S3 should be upcoming');
 
 const s1Ids = curriculum.topics.filter((topic) => topic.grade === 's1').map((topic) => topic.id);
@@ -270,6 +288,9 @@ for (const asset of [
   'public/maps/rivers.svg', 'public/maps/greece.svg', 'public/maps/greece-rome.svg',
   'public/maps/roman-empire.svg', 'public/maps/medieval-europe.svg', 'public/maps/islamic-spread.svg',
   'public/maps/islamic-eurasia.svg', 'public/maps/hong-kong.svg', 'public/maps/hk-stone-age.svg',
+  'public/maps/renaissance-europe.svg', 'public/maps/industrial-europe.svg', 'public/maps/voyages-discovery.svg',
+  'public/maps/colonial-world.svg', 'public/maps/thirteen-colonies.svg', 'public/maps/united-states.svg',
+  'public/maps/mughal-ottoman.svg',
 ]) {
   if (!existsSync(asset)) fail(`missing asset ${asset}`);
 }
@@ -294,4 +315,162 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`check: ${curriculum.topics.length} topics; ${topics.length} S1 lessons; ${glossary.length} glossary terms; ${timeline.length} timeline events; ${figures.length} figures; ${maps.length} maps; ${pictures.length} pictures; ${diagrams.length} diagrams; ${questions.length} questions.`);
+const s2Ids = curriculum.topics.filter((topic) => topic.grade === 's2').map((topic) => topic.id);
+if (s2Topics.length !== 4) fail(`expected 4 S2 topic notes, got ${s2Topics.length}`);
+for (const id of s2Ids) {
+  const content = s2Topics.find((topic) => topic.id === id);
+  if (!content) fail(`missing topic notes for ${id}`);
+  else {
+    if (!content.sections.some((section) => section.part === 'foundation')) fail(`${id} needs Foundation sections`);
+    if (!content.sections.some((section) => section.part === 'extended')) fail(`${id} needs an Extended section`);
+    const anchors = new Set(content.sections.map((section) => section.id));
+    for (const section of content.sections) {
+      for (const locale of LOCALES) {
+        try {
+          linkTerms(section, locale);
+        } catch (error) {
+          fail(String(error.message || error));
+        }
+      }
+    }
+    for (const term of s2Glossary.filter((item) => item.topicIds.includes(id))) {
+      if (!anchors.has(term.noteAnchor)) fail(`glossary ${term.id} noteAnchor ${term.noteAnchor} missing in ${id}`);
+    }
+  }
+}
+
+if (s2Glossary.length < 30) fail(`S2 glossary needs 30+ terms, got ${s2Glossary.length}`);
+if (s2Timeline.length < 20) fail(`S2 timeline needs 20+ events, got ${s2Timeline.length}`);
+if (s2Figures.length < 16 || s2Figures.length > 20) fail(`S2 figures must be 16–20, got ${s2Figures.length}`);
+if (s2Maps.length < 6 || s2Maps.length > 9) fail(`need 6–9 S2 maps, got ${s2Maps.length}`);
+if (s2Tables.length < 10) fail(`need at least 10 S2 comparison tables, got ${s2Tables.length}`);
+if (s2Pictures.length !== 20) fail(`need 20 S2 picture studies, got ${s2Pictures.length}`);
+if (s2Diagrams.length < 6) fail(`need at least 6 S2 study diagrams, got ${s2Diagrams.length}`);
+
+const allGlossaryIds = [...glossary, ...s2Glossary].map((term) => term.id);
+if (new Set(allGlossaryIds).size !== allGlossaryIds.length) fail('duplicate glossary ID across S1 and S2');
+const allTimelineIds = [...timeline, ...s2Timeline].map((event) => event.id);
+if (new Set(allTimelineIds).size !== allTimelineIds.length) fail('duplicate timeline ID across S1 and S2');
+const allFigureIds = [...figures, ...s2Figures].map((figure) => figure.id);
+if (new Set(allFigureIds).size !== allFigureIds.length) fail('duplicate figure ID across S1 and S2');
+
+const s2Anchors = Object.fromEntries(s2Topics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
+for (const event of s2Timeline) {
+  if (!s2Ids.includes(event.topicId)) fail(`S2 timeline ${event.id} unknown topic`);
+  if (!s2Anchors[event.topicId]?.has(event.noteAnchor)) fail(`S2 timeline ${event.id} missing anchor ${event.noteAnchor}`);
+}
+for (const figure of s2Figures) {
+  if (figure.grade !== 's2') fail(`figure ${figure.id} should be grade s2`);
+  for (const topicId of figure.topicIds) {
+    if (!s2Ids.includes(topicId)) fail(`figure ${figure.id} unknown topic ${topicId}`);
+  }
+  if (figure.noteAnchor && !s2Anchors[figure.topicIds[0]]?.has(figure.noteAnchor)) {
+    fail(`figure ${figure.id} missing anchor ${figure.noteAnchor}`);
+  }
+}
+for (const table of s2Tables) {
+  if (!s2Anchors[table.topicId]?.has(table.section)) fail(`S2 table ${table.id} missing section ${table.section}`);
+}
+const s2MapIds = new Set();
+for (const map of s2Maps) {
+  if (s2MapIds.has(map.id) || mapIds.has(map.id)) fail(`duplicate map ${map.id}`);
+  s2MapIds.add(map.id);
+  if (!s2Ids.includes(map.topicId)) fail(`S2 map ${map.id} unknown topic`);
+  if (!s2Anchors[map.topicId]?.has(map.section)) fail(`S2 map ${map.id} missing section ${map.section}`);
+  const svg = join('public/maps', `${map.base}.svg`);
+  if (!existsSync(svg)) fail(`missing map asset ${svg}`);
+  else {
+    const markup = readFileSync(svg, 'utf8');
+    if (!markup.includes('<svg') || !markup.includes('viewBox="0 0 400 310"')) fail(`map asset ${svg} is not a valid 400×310 SVG`);
+    if (!markup.includes('Natural Earth')) fail(`map asset ${svg} should credit Natural Earth`);
+  }
+  for (const point of map.points) {
+    if (point.x < 0 || point.x > 400 || point.y < 0 || point.y > 310) fail(`S2 map ${map.id} point out of bounds`);
+  }
+}
+for (const topicId of s2Ids) {
+  if (!s2Maps.some((map) => map.topicId === topicId)) fail(`no S2 map for ${topicId}`);
+  const topicTables = s2Tables.filter((table) => table.topicId === topicId);
+  if (topicTables.length < 2) fail(`${topicId} needs at least 2 tables, got ${topicTables.length}`);
+  const topicPictures = s2Pictures.filter((picture) => picture.topicId === topicId);
+  if (topicPictures.length !== 5) fail(`${topicId} needs 5 pictures, got ${topicPictures.length}`);
+}
+const s2PictureIds = new Set();
+for (const picture of s2Pictures) {
+  if (s2PictureIds.has(picture.id) || pictureIds.has(picture.id)) fail(`duplicate picture ${picture.id}`);
+  s2PictureIds.add(picture.id);
+  if (!s2Ids.includes(picture.topicId)) fail(`S2 picture ${picture.id} unknown topic`);
+  if (!picture.credit?.trim() || !picture.licence?.trim() || !picture.sourceUrl?.trim()) {
+    fail(`S2 picture ${picture.id} missing credit, licence or sourceUrl`);
+  }
+  if (!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(picture.sourceUrl)) {
+    fail(`S2 picture ${picture.id} sourceUrl must be a Wikimedia Commons file page`);
+  }
+  const image = join('public', picture.src);
+  if (!existsSync(image)) fail(`missing picture asset ${image}`);
+  else if (statSync(image).size < 1000) fail(`picture asset ${image} is empty or too small`);
+}
+const s2DiagramIds = new Set();
+const s2DiagramKinds = new Set(['flow', 'pyramid', 'manor', 'pillars', 'exchange', 'heritage', 'causes', 'estates', 'triangle', 'powers', 'colony']);
+for (const diagram of s2Diagrams) {
+  if (s2DiagramIds.has(diagram.id) || diagramIds.has(diagram.id)) fail(`duplicate diagram ${diagram.id}`);
+  s2DiagramIds.add(diagram.id);
+  if (!s2Ids.includes(diagram.topicId)) fail(`S2 diagram ${diagram.id} unknown topic`);
+  if (!s2Anchors[diagram.topicId]?.has(diagram.section)) fail(`S2 diagram ${diagram.id} missing section ${diagram.section}`);
+  if (!s2DiagramKinds.has(diagram.kind)) fail(`S2 diagram ${diagram.id} unknown kind ${diagram.kind}`);
+  if (!diagram.labels || typeof diagram.labels !== 'object') fail(`S2 diagram ${diagram.id} missing labels`);
+}
+for (const topicId of s2Ids) {
+  if (!s2Diagrams.some((diagram) => diagram.topicId === topicId)) fail(`no S2 diagram for ${topicId}`);
+}
+
+const s2Questions = s2Quizzes.questions;
+if (s2Questions.length < 60 || s2Questions.length > 100) fail(`need 60–100 S2 questions, got ${s2Questions.length}`);
+if (new Set(s2Questions.map((question) => question.id)).size !== s2Questions.length) fail('duplicate S2 quiz question ids');
+const s1QuestionIds = new Set(questions.map((question) => question.id));
+const s2QuestionIds = new Set(s2Questions.map((question) => question.id));
+for (const id of s2QuestionIds) {
+  if (s1QuestionIds.has(id)) fail(`quiz question id ${id} reused across S1 and S2`);
+}
+const s2TimelineIds = new Set(s2Timeline.map((event) => event.id));
+for (const question of s2Questions) {
+  if (question.grade !== 's2') fail(`${question.id} should be grade s2`);
+  if (!s2Ids.includes(question.topicId)) fail(`${question.id} unknown topic`);
+  if (!s2Anchors[question.topicId]?.has(question.noteAnchor)) fail(`${question.id} missing anchor ${question.noteAnchor}`);
+  if (!Array.isArray(question.options) || question.options.length !== 4) fail(`${question.id} must have 4 options`);
+  if (question.answer < 0 || question.answer > 3) fail(`${question.id} invalid answer index`);
+  for (const locale of LOCALES) {
+    const labels = question.options.map((option) => option[locale]);
+    if (new Set(labels).size !== 4) fail(`${question.id} options not unique in ${locale}`);
+    if (!question.explanation[locale]?.trim()) fail(`${question.id} empty explanation in ${locale}`);
+  }
+  if (question.map && question.map !== true && !s2MapIds.has(question.map)) fail(`${question.id} unknown map ${question.map}`);
+  if (question.pictureId && !s2PictureIds.has(question.pictureId)) fail(`${question.id} unknown picture ${question.pictureId}`);
+  if (question.timeline) {
+    for (const eventId of question.timeline.eventIds) {
+      if (!s2TimelineIds.has(eventId)) fail(`${question.id} unknown timeline event ${eventId}`);
+    }
+  }
+}
+
+const requiredS2Sets = [
+  'topic-rise-of-modern-europe', 'topic-european-colonial-expansion', 'topic-united-states', 'topic-hong-kong-late-19th',
+  's2-mixed', 's2-timeline', 's2-maps', 's2-sources', 's2-causes', 's2-picture-study',
+];
+for (const id of requiredS2Sets) {
+  if (!s2Quizzes.sets.some((set) => set.id === id)) fail(`missing quiz set ${id}`);
+}
+for (const set of s2Quizzes.sets) {
+  if (!set.questionIds.length) fail(`quiz set ${set.id} is empty`);
+  for (const id of set.questionIds) {
+    if (!s2QuestionIds.has(id)) fail(`quiz set ${set.id} unknown question ${id}`);
+  }
+}
+
+if (errors.length) {
+  console.error(`check failed with ${errors.length} error(s):`);
+  for (const error of errors) console.error(`- ${error}`);
+  process.exit(1);
+}
+
+console.log(`check: ${curriculum.topics.length} topics; ${topics.length} S1 lessons; ${s2Topics.length} S2 lessons; ${glossary.length + s2Glossary.length} glossary terms; ${timeline.length + s2Timeline.length} timeline events; ${figures.length + s2Figures.length} figures; ${maps.length + s2Maps.length} maps; ${pictures.length + s2Pictures.length} pictures; ${diagrams.length + s2Diagrams.length} diagrams; ${questions.length + s2Questions.length} questions.`);

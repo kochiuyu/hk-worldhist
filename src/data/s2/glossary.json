@@ -1,0 +1,1150 @@
+[
+  {
+    "id": "renaissance",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "renaissance",
+    "term": {
+      "en": "Renaissance",
+      "zh-HK": "文藝復興",
+      "zh-CN": "文艺复兴"
+    },
+    "short": {
+      "en": "A revival of classical learning and human-centred culture in Europe.",
+      "zh-HK": "歐洲古典學問和人本文化的復興。",
+      "zh-CN": "欧洲古典学问和人本文化的复兴。"
+    },
+    "definition": {
+      "en": "From the 14th to the 16th centuries, Italian cities such as Florence led a revival of Greek and Roman learning, art and civic life. The movement later spread north of the Alps.",
+      "zh-HK": "14 至 16 世紀，佛羅倫斯等意大利城市帶動希臘羅馬學問、藝術和城市生活的復興，其後傳到阿爾卑斯山以北。",
+      "zh-CN": "14 至 16 世纪，佛罗伦萨等意大利城市带动希腊罗马学问、艺术和城市生活的复兴，其后传到阿尔卑斯山以北。"
+    },
+    "example": {
+      "en": "Brunelleschi’s dome on Florence Cathedral is a famous Renaissance building.",
+      "zh-HK": "佛羅倫斯主教座堂的布魯內萊斯基圓頂是著名的文藝復興建築。",
+      "zh-CN": "佛罗伦萨主教座堂的布鲁内莱斯基圆顶是著名的文艺复兴建筑。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "humanism",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "renaissance",
+    "term": {
+      "en": "Humanism",
+      "zh-HK": "人文主義",
+      "zh-CN": "人文主义"
+    },
+    "short": {
+      "en": "A Renaissance outlook that valued human reason, education and earthly life.",
+      "zh-HK": "重視人的理性、教育和現世生活的文藝復興思想。",
+      "zh-CN": "重视人的理性、教育和现世生活的文艺复兴思想。"
+    },
+    "definition": {
+      "en": "Humanists studied classical texts and argued that people could shape society through learning, art and civic duty, without rejecting Christian faith.",
+      "zh-HK": "人文主義者研讀古典文獻，主張人可以透過學問、藝術和公民責任塑造社會，同時並不否定基督信仰。",
+      "zh-CN": "人文主义者研读古典文献，主张人可以通过学问、艺术和公民责任塑造社会，同时并不否定基督信仰。"
+    },
+    "example": {
+      "en": "A humanist school taught Latin, history and moral philosophy alongside religion.",
+      "zh-HK": "人文主義學校在宗教以外，也教授拉丁文、歷史和道德哲學。",
+      "zh-CN": "人文主义学校在宗教以外，也教授拉丁文、历史和道德哲学。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "reformation",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "reformation",
+    "term": {
+      "en": "Reformation",
+      "zh-HK": "宗教改革",
+      "zh-CN": "宗教改革"
+    },
+    "short": {
+      "en": "The 16th-century challenge to the Roman Catholic Church that created Protestant churches.",
+      "zh-HK": "16 世紀挑戰羅馬天主教會並形成基督新教教會的運動。",
+      "zh-CN": "16 世纪挑战罗马天主教会并形成基督新教教会的运动。"
+    },
+    "definition": {
+      "en": "Reformers criticised abuses such as the sale of indulgences and stressed Scripture and faith. The Reformation split Western Christianity and changed politics in many German and northern European states.",
+      "zh-HK": "改革者批評出售贖罪券等弊端，並強調聖經和信心。宗教改革使西方基督教分裂，也改變許多德意志和北歐邦國的政治。",
+      "zh-CN": "改革者批评出售赎罪券等弊端，并强调圣经和信心。宗教改革使西方基督教分裂，也改变许多德意志和北欧邦国的政治。"
+    },
+    "example": {
+      "en": "In 1517 Martin Luther’s protest in Wittenberg became a starting point of the Reformation.",
+      "zh-HK": "1517 年馬丁路德在威登堡的抗議，成為宗教改革的起點。",
+      "zh-CN": "1517 年马丁路德在维滕贝格的抗议，成为宗教改革的起点。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "indulgence",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "reformation",
+    "term": {
+      "en": "indulgence",
+      "zh-HK": "贖罪券",
+      "zh-CN": "赎罪券"
+    },
+    "short": {
+      "en": "A church grant that claimed to reduce punishment for sin.",
+      "zh-HK": "教會發出、聲稱可減輕罪罰的證明。",
+      "zh-CN": "教会发出、声称可减轻罪罚的证明。"
+    },
+    "definition": {
+      "en": "In the early 16th century the sale of indulgences helped fund church projects. Critics said forgiveness could not be bought.",
+      "zh-HK": "16 世紀初，出售贖罪券用來資助教會工程。批評者認為寬恕不能用金錢購買。",
+      "zh-CN": "16 世纪初，出售赎罪券用来资助教会工程。批评者认为宽恕不能用金钱购买。"
+    },
+    "example": {
+      "en": "Luther attacked the preaching that linked money gifts with indulgences.",
+      "zh-HK": "路德抨擊把金錢奉獻與贖罪券連在一起的講道。",
+      "zh-CN": "路德抨击把金钱奉献与赎罪券连在一起的讲道。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "scientific-revolution",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "science-enlightenment",
+    "term": {
+      "en": "Scientific Revolution",
+      "zh-HK": "科學革命",
+      "zh-CN": "科学革命"
+    },
+    "short": {
+      "en": "The 16th- and 17th-century change in how Europeans studied nature.",
+      "zh-HK": "16、17 世紀歐洲研究自然的方法轉變。",
+      "zh-CN": "16、17 世纪欧洲研究自然的方法转变。"
+    },
+    "definition": {
+      "en": "Astronomers and natural philosophers used observation, mathematics and experiment. Heliocentric astronomy and Newton’s laws challenged older authorities.",
+      "zh-HK": "天文學家和自然哲學家運用觀察、數學和實驗。日心說和牛頓定律挑戰舊有權威。",
+      "zh-CN": "天文学家和自然哲学家运用观察、数学和实验。日心说和牛顿定律挑战旧有权威。"
+    },
+    "example": {
+      "en": "Galileo used a telescope to observe moons of Jupiter.",
+      "zh-HK": "伽利略用望遠鏡觀察木星的衛星。",
+      "zh-CN": "伽利略用望远镜观察木星的卫星。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "enlightenment",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "science-enlightenment",
+    "term": {
+      "en": "Enlightenment",
+      "zh-HK": "啟蒙運動",
+      "zh-CN": "启蒙运动"
+    },
+    "short": {
+      "en": "An 18th-century movement that trusted reason, rights and reform.",
+      "zh-HK": "18 世紀相信理性、權利和改革的思想運動。",
+      "zh-CN": "18 世纪相信理性、权利和改革的思想运动。"
+    },
+    "definition": {
+      "en": "Enlightenment writers criticised absolute monarchy, religious intolerance and unequal privilege. Their ideas influenced the American and French Revolutions.",
+      "zh-HK": "啟蒙思想家批評君主專制、宗教不寬容和不平等特權。他們的思想影響美國革命和法國大革命。",
+      "zh-CN": "启蒙思想家批评君主专制、宗教不宽容和不平等特权。他们的思想影响美国革命和法国大革命。"
+    },
+    "example": {
+      "en": "Montesquieu argued for separation of powers.",
+      "zh-HK": "孟德斯鳩主張權力分立。",
+      "zh-CN": "孟德斯鸠主张权力分立。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "industrial-revolution",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "industrial",
+    "term": {
+      "en": "Industrial Revolution",
+      "zh-HK": "工業革命",
+      "zh-CN": "工业革命"
+    },
+    "short": {
+      "en": "The shift from hand production to machine industry, beginning in Britain.",
+      "zh-HK": "由手工生產轉為機器工業的轉變，始於英國。",
+      "zh-CN": "由手工生产转为机器工业的转变，始于英国。"
+    },
+    "definition": {
+      "en": "From the later 18th century, coal, steam power, factories and railways transformed work, cities and trade. Britain was first; other European states and the United States followed.",
+      "zh-HK": "18 世紀後期起，煤、蒸汽動力、工廠和鐵路改變工作、城市和貿易。英國最先展開，其他歐洲國家和美國其後跟上。",
+      "zh-CN": "18 世纪后期起，煤、蒸汽动力、工厂和铁路改变工作、城市和贸易。英国最先展开，其他欧洲国家和美国其后跟上。"
+    },
+    "example": {
+      "en": "The Iron Bridge in Shropshire showed that iron could carry a road across a river.",
+      "zh-HK": "什羅普郡的鐵橋顯示鐵可以承托跨越河流的道路。",
+      "zh-CN": "什罗普郡的铁桥显示铁可以承托跨越河流的道路。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "french-revolution",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "french-revolution",
+    "term": {
+      "en": "French Revolution",
+      "zh-HK": "法國大革命",
+      "zh-CN": "法国大革命"
+    },
+    "short": {
+      "en": "The 1789 uprising that ended the old order in France.",
+      "zh-HK": "1789 年結束法國舊制度的革命。",
+      "zh-CN": "1789 年结束法国旧制度的革命。"
+    },
+    "definition": {
+      "en": "Financial crisis, unequal estates and Enlightenment ideas led to the fall of absolute monarchy. The Revolution proclaimed rights, executed Louis XVI, and later opened the way for Napoleon.",
+      "zh-HK": "財政危機、不平等的等級和啟蒙思想導致君主專制倒台。大革命宣揚權利，處死路易十六，後來並為拿破崙上台開路。",
+      "zh-CN": "财政危机、不平等的等级和启蒙思想导致君主专制倒台。大革命宣扬权利，处死路易十六，后来并为拿破仑上台开路。"
+    },
+    "example": {
+      "en": "The storming of the Bastille on 14 July 1789 became a symbol of the Revolution.",
+      "zh-HK": "1789 年 7 月 14 日攻佔巴士底監獄成為大革命的象徵。",
+      "zh-CN": "1789 年 7 月 14 日攻占巴士底狱成为大革命的象征。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "bastille",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "french-revolution",
+    "term": {
+      "en": "Bastille",
+      "zh-HK": "巴士底監獄",
+      "zh-CN": "巴士底狱"
+    },
+    "short": {
+      "en": "A Paris fortress-prison attacked at the start of the French Revolution.",
+      "zh-HK": "法國大革命開始時被攻佔的巴黎堡壘監獄。",
+      "zh-CN": "法国大革命开始时被攻占的巴黎堡垒监狱。"
+    },
+    "definition": {
+      "en": "On 14 July 1789 crowds in Paris seized the Bastille, a royal fortress that stood for arbitrary imprisonment.",
+      "zh-HK": "1789 年 7 月 14 日，巴黎群眾攻佔象徵任意監禁的王室堡壘巴士底監獄。",
+      "zh-CN": "1789 年 7 月 14 日，巴黎群众攻占象征任意监禁的王室堡垒巴士底狱。"
+    },
+    "example": {
+      "en": "The fall of the Bastille showed that royal power in Paris could be challenged.",
+      "zh-HK": "巴士底監獄陷落，顯示巴黎的王權可以被挑戰。",
+      "zh-CN": "巴士底狱陷落，显示巴黎的王权可以被挑战。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "declaration-rights-man",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "french-revolution",
+    "term": {
+      "en": "Declaration of the Rights of Man",
+      "zh-HK": "人權及公民權利宣言",
+      "zh-CN": "人权及公民权利宣言"
+    },
+    "short": {
+      "en": "The 1789 French statement of liberty, equality and popular sovereignty.",
+      "zh-HK": "1789 年法國關於自由、平等和人民主權的宣言。",
+      "zh-CN": "1789 年法国关于自由、平等和人民主权的宣言。"
+    },
+    "definition": {
+      "en": "The National Assembly declared that men are born free and equal in rights, and that sovereignty rests in the nation.",
+      "zh-HK": "國民議會宣布人生而自由、權利平等，主權在於國民。",
+      "zh-CN": "国民议会宣布人生而自由、权利平等，主权在于国民。"
+    },
+    "example": {
+      "en": "Article 1 states that social distinctions may be founded only upon the general good.",
+      "zh-HK": "第一條指出，社會差別只能建立在公益之上。",
+      "zh-CN": "第一条指出，社会差别只能建立在公益之上。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "napoleon",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "french-revolution",
+    "term": {
+      "en": "Napoleon",
+      "zh-HK": "拿破崙",
+      "zh-CN": "拿破仑"
+    },
+    "short": {
+      "en": "French general who became emperor and redrew much of Europe.",
+      "zh-HK": "後來稱帝並重劃歐洲版圖的法國將領。",
+      "zh-CN": "后来称帝并重划欧洲版图的法国将领。"
+    },
+    "definition": {
+      "en": "Napoleon Bonaparte seized power in 1799, became emperor in 1804, spread some revolutionary laws, and was finally defeated at Waterloo in 1815.",
+      "zh-HK": "拿破崙．波拿帕特在 1799 年掌權，1804 年稱帝，傳播部分革命法制，最終在 1815 年敗於滑鐵盧。",
+      "zh-CN": "拿破仑·波拿巴在 1799 年掌权，1804 年称帝，传播部分革命法制，最终在 1815 年败于滑铁卢。"
+    },
+    "example": {
+      "en": "The Napoleonic Code kept equality before the law while limiting some revolutionary freedoms.",
+      "zh-HK": "《拿破崙法典》保留法律面前人人平等，同時限制部分革命自由。",
+      "zh-CN": "《拿破仑法典》保留法律面前人人平等，同时限制部分革命自由。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "waterloo",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "french-revolution",
+    "term": {
+      "en": "Waterloo",
+      "zh-HK": "滑鐵盧",
+      "zh-CN": "滑铁卢"
+    },
+    "short": {
+      "en": "The 1815 battle that ended Napoleon’s rule.",
+      "zh-HK": "1815 年結束拿破崙統治的戰役。",
+      "zh-CN": "1815 年结束拿破仑统治的战役。"
+    },
+    "definition": {
+      "en": "Allied armies defeated Napoleon at Waterloo in present-day Belgium. The Congress of Vienna had already begun to restore a balance of power.",
+      "zh-HK": "聯軍在今比利時的滑鐵盧擊敗拿破崙。維也納會議此前已開始恢復勢力均衡。",
+      "zh-CN": "联军在今比利时的滑铁卢击败拿破仑。维也纳会议此前已开始恢复势力均衡。"
+    },
+    "example": {
+      "en": "After Waterloo, Napoleon was exiled and the Bourbon monarchy returned to France.",
+      "zh-HK": "滑鐵盧之後，拿破崙被放逐，波旁王朝重返法國。",
+      "zh-CN": "滑铁卢之后，拿破仑被放逐，波旁王朝重返法国。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "mughal-empire",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "asian-empires",
+    "term": {
+      "en": "Mughal Empire",
+      "zh-HK": "蒙兀兒帝國",
+      "zh-CN": "莫卧儿帝国"
+    },
+    "short": {
+      "en": "A major Muslim empire in India from the 16th to the 18th centuries.",
+      "zh-HK": "16 至 18 世紀印度的主要穆斯林帝國。",
+      "zh-CN": "16 至 18 世纪印度的主要穆斯林帝国。"
+    },
+    "definition": {
+      "en": "The Mughals ruled much of northern India. Akbar expanded the empire and used religious accommodation; later emperors faced rising European trading power.",
+      "zh-HK": "蒙兀兒人統治印度北部大部分地區。阿克巴擴張帝國並採取宗教包容；後來的皇帝面對歐洲貿易勢力上升。",
+      "zh-CN": "莫卧儿人统治印度北部大部分地区。阿克巴扩张帝国并采取宗教包容；后来的皇帝面对欧洲贸易势力上升。"
+    },
+    "example": {
+      "en": "The Taj Mahal at Agra was built under Shah Jahan.",
+      "zh-HK": "阿格拉的泰姬陵建於沙賈汗時期。",
+      "zh-CN": "阿格拉的泰姬陵建于沙贾汗时期。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "ottoman-empire",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "asian-empires",
+    "term": {
+      "en": "Ottoman Empire",
+      "zh-HK": "鄂圖曼帝國",
+      "zh-CN": "奥斯曼帝国"
+    },
+    "short": {
+      "en": "A Turkish empire spanning Anatolia, the Balkans, the Middle East and North Africa.",
+      "zh-HK": "橫跨安納托利亞、巴爾幹、中東和北非的土耳其帝國。",
+      "zh-CN": "横跨安纳托利亚、巴尔干、中东和北非的土耳其帝国。"
+    },
+    "definition": {
+      "en": "After taking Constantinople in 1453, the Ottomans became a major power between Europe and Asia. In the 16th century Suleiman I ruled a vast, multi-religious empire.",
+      "zh-HK": "1453 年攻取君士坦丁堡後，鄂圖曼成為歐亞之間的大國。16 世紀蘇萊曼一世統治幅員廣闊、宗教多元的帝國。",
+      "zh-CN": "1453 年攻取君士坦丁堡后，奥斯曼成为欧亚之间的大国。16 世纪苏莱曼一世统治幅员广阔、宗教多元的帝国。"
+    },
+    "example": {
+      "en": "Istanbul, the former Constantinople, was the Ottoman capital.",
+      "zh-HK": "舊稱君士坦丁堡的伊斯坦堡是鄂圖曼首都。",
+      "zh-CN": "旧称君士坦丁堡的伊斯坦布尔是奥斯曼首都。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "age-of-exploration",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "reasons",
+    "term": {
+      "en": "Age of Exploration",
+      "zh-HK": "地理大發現",
+      "zh-CN": "地理大发现"
+    },
+    "short": {
+      "en": "The 15th- and 16th-century European ocean voyages to Africa, Asia and the Americas.",
+      "zh-HK": "15、16 世紀歐洲人航向非洲、亞洲和美洲的遠洋航行。",
+      "zh-CN": "15、16 世纪欧洲人航向非洲、亚洲和美洲的远洋航行。"
+    },
+    "definition": {
+      "en": "Portugal and Spain sought sea routes, gold, spices and Christian allies. New maps and colonies followed, with lasting effects on Indigenous peoples.",
+      "zh-HK": "葡萄牙和西班牙尋找海路、黃金、香料和基督徒盟友。新地圖和殖民地隨之出現，對原住民造成長遠影響。",
+      "zh-CN": "葡萄牙和西班牙寻找海路、黄金、香料和基督徒盟友。新地图和殖民地随之出现，对原住民造成长远影响。"
+    },
+    "example": {
+      "en": "In 1492 Columbus reached the Caribbean while seeking a western route to Asia.",
+      "zh-HK": "1492 年哥倫布尋找通往亞洲的西航路線時到達加勒比海。",
+      "zh-CN": "1492 年哥伦布寻找通往亚洲的西航路线时到达加勒比海。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "mercantilism",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "reasons",
+    "term": {
+      "en": "mercantilism",
+      "zh-HK": "重商主義",
+      "zh-CN": "重商主义"
+    },
+    "short": {
+      "en": "The idea that a state should gather bullion and control colonial trade.",
+      "zh-HK": "主張國家積聚金銀並控制殖民地貿易的思想。",
+      "zh-CN": "主张国家积聚金银并控制殖民地贸易的思想。"
+    },
+    "definition": {
+      "en": "Mercantilist governments treated colonies as sources of raw materials and as markets for the mother country’s goods.",
+      "zh-HK": "重商主義政府把殖民地視為原料來源，以及宗主國商品的市場。",
+      "zh-CN": "重商主义政府把殖民地视为原料来源，以及宗主国商品的市场。"
+    },
+    "example": {
+      "en": "Navigation laws tried to keep colonial trade inside the empire.",
+      "zh-HK": "航海法令試圖把殖民地貿易留在帝國之內。",
+      "zh-CN": "航海法令试图把殖民地贸易留在帝国之内。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "nationalism",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "reasons",
+    "term": {
+      "en": "nationalism",
+      "zh-HK": "民族主義",
+      "zh-CN": "民族主义"
+    },
+    "short": {
+      "en": "A feeling of loyalty to a nation and a wish for its power or independence.",
+      "zh-HK": "對民族的忠誠，以及希望民族強大或獨立的意識。",
+      "zh-CN": "对民族的忠诚，以及希望民族强大或独立的意识。"
+    },
+    "definition": {
+      "en": "In the 19th century, nationalism encouraged European states to compete for colonies as proof of national strength. It also later inspired anti-colonial movements.",
+      "zh-HK": "19 世紀，民族主義促使歐洲國家爭奪殖民地，以證明國力。後來它也鼓舞反殖民運動。",
+      "zh-CN": "19 世纪，民族主义促使欧洲国家争夺殖民地，以证明国力。后来它也鼓舞反殖民运动。"
+    },
+    "example": {
+      "en": "Rivalry among Britain, France and Germany formed part of the scramble for colonies.",
+      "zh-HK": "英國、法國和德國的競爭構成瓜分殖民地浪潮的一部分。",
+      "zh-CN": "英国、法国和德国的竞争构成瓜分殖民地浪潮的一部分。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "slave-trade",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "slave trade",
+      "zh-HK": "奴隸貿易",
+      "zh-CN": "奴隶贸易"
+    },
+    "short": {
+      "en": "The forced transport and sale of enslaved Africans, especially across the Atlantic.",
+      "zh-HK": "強迫運送和販賣被奴役非洲人的貿易，尤其是跨大西洋貿易。",
+      "zh-CN": "强迫运送和贩卖被奴役非洲人的贸易，尤其是跨大西洋贸易。"
+    },
+    "definition": {
+      "en": "From the 16th to the 19th centuries, European traders carried millions of Africans to the Americas. Coastal forts such as Cape Coast Castle held captives before the Middle Passage.",
+      "zh-HK": "16 至 19 世紀，歐洲商人把數以百萬計的非洲人運往美洲。海岸堡壘如海岸角城堡在中央航路前關押俘虜。",
+      "zh-CN": "16 至 19 世纪，欧洲商人把数以百万计的非洲人运往美洲。海岸堡垒如海岸角城堡在中央航路前关押俘虏。"
+    },
+    "example": {
+      "en": "Plantation colonies in the Caribbean depended on enslaved labour.",
+      "zh-HK": "加勒比海的種植園殖民地依賴奴隸勞動。",
+      "zh-CN": "加勒比海的种植园殖民地依赖奴隶劳动。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "triangular-trade",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "triangular trade",
+      "zh-HK": "三角貿易",
+      "zh-CN": "三角贸易"
+    },
+    "short": {
+      "en": "Atlantic trade linking Europe, Africa and the Americas.",
+      "zh-HK": "連結歐洲、非洲和美洲的大西洋貿易。",
+      "zh-CN": "连结欧洲、非洲和美洲的大西洋贸易。"
+    },
+    "definition": {
+      "en": "Ships carried manufactured goods from Europe to Africa, enslaved people from Africa to the Americas, and plantation produce back to Europe.",
+      "zh-HK": "船隻把歐洲製成品運到非洲，把被奴役的人從非洲運到美洲，再把種植園產品運回歐洲。",
+      "zh-CN": "船只把欧洲制成品运到非洲，把被奴役的人从非洲运到美洲，再把种植园产品运回欧洲。"
+    },
+    "example": {
+      "en": "Sugar from Caribbean plantations was sold in European markets.",
+      "zh-HK": "加勒比海種植園的蔗糖在歐洲市場出售。",
+      "zh-CN": "加勒比海种植园的蔗糖在欧洲市场出售。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "sphere-of-influence",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "east-asia",
+    "term": {
+      "en": "sphere of influence",
+      "zh-HK": "勢力範圍",
+      "zh-CN": "势力范围"
+    },
+    "short": {
+      "en": "An area where a foreign power claimed special economic or political rights.",
+      "zh-HK": "外國勢力聲稱擁有特殊經濟或政治權利的地區。",
+      "zh-CN": "外国势力声称拥有特殊经济或政治权利的地区。"
+    },
+    "definition": {
+      "en": "In late-19th-century China, several powers marked spheres of influence after military defeat and unequal treaties, without always taking full colonial rule.",
+      "zh-HK": "19 世紀末，中國在戰敗和不平等條約之後，列強劃定勢力範圍，但不一定全面殖民統治。",
+      "zh-CN": "19 世纪末，中国在战败和不平等条约之后，列强划定势力范围，但不一定全面殖民统治。"
+    },
+    "example": {
+      "en": "Treaty ports and leased territories limited Qing control of trade and coasts.",
+      "zh-HK": "通商口岸和租借地限制清朝對貿易和海岸的控制。",
+      "zh-CN": "通商口岸和租借地限制清朝对贸易和海岸的控制。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "sakoku",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "east-asia",
+    "term": {
+      "en": "sakoku",
+      "zh-HK": "鎖國",
+      "zh-CN": "锁国"
+    },
+    "short": {
+      "en": "Tokugawa Japan’s policy of tightly restricting foreign contact.",
+      "zh-HK": "德川日本嚴格限制對外接觸的政策。",
+      "zh-CN": "德川日本严格限制对外接触的政策。"
+    },
+    "definition": {
+      "en": "From the 1630s Japan limited foreign trade mainly to Dutch and Chinese merchants at Dejima in Nagasaki, while banning most Christian missionary activity.",
+      "zh-HK": "17 世紀 30 年代起，日本把對外貿易主要限於長崎出島的荷蘭和中國商人，並禁止大部分基督宗教傳教活動。",
+      "zh-CN": "17 世纪 30 年代起，日本把对外贸易主要限于长崎出岛的荷兰和中国商人，并禁止大部分基督宗教传教活动。"
+    },
+    "example": {
+      "en": "Dejima was a small artificial island used as a Dutch trading post.",
+      "zh-HK": "出島是用作荷蘭商館的小型人工島。",
+      "zh-CN": "出岛是用作荷兰商馆的小型人工岛。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "american-revolution",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "American Revolution",
+      "zh-HK": "美國革命",
+      "zh-CN": "美国革命"
+    },
+    "short": {
+      "en": "The war and political break through which thirteen British colonies became the United States.",
+      "zh-HK": "十三個英國殖民地脫離英國並成立美國的戰爭與政治決裂。",
+      "zh-CN": "十三个英国殖民地脱离英国并成立美国的战争与政治决裂。"
+    },
+    "definition": {
+      "en": "After disputes over taxation and representation, the colonies declared independence in 1776. Victory and the 1783 peace created a new republic.",
+      "zh-HK": "在稅收和代表權爭議之後，殖民地於 1776 年宣布獨立。戰爭勝利和 1783 年和約建立新的共和國。",
+      "zh-CN": "在税收和代表权争议之后，殖民地于 1776 年宣布独立。战争胜利和 1783 年和约建立新的共和国。"
+    },
+    "example": {
+      "en": "The Declaration of Independence stated that governments derive their just powers from the consent of the governed.",
+      "zh-HK": "《獨立宣言》指出，政府的正當權力來自被治者的同意。",
+      "zh-CN": "《独立宣言》指出，政府的正当权力来自被治者的同意。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "declaration-independence",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "Declaration of Independence",
+      "zh-HK": "獨立宣言",
+      "zh-CN": "独立宣言"
+    },
+    "short": {
+      "en": "The 1776 statement that the thirteen colonies were free and independent states.",
+      "zh-HK": "1776 年宣布十三個殖民地為自由獨立國家的文件。",
+      "zh-CN": "1776 年宣布十三个殖民地为自由独立国家的文件。"
+    },
+    "definition": {
+      "en": "Adopted on 4 July 1776, the Declaration listed grievances against George III and claimed natural rights to life, liberty and the pursuit of happiness.",
+      "zh-HK": "《獨立宣言》於 1776 年 7 月 4 日通過，列出對喬治三世的不滿，並申明生命、自由和追求幸福的天賦權利。",
+      "zh-CN": "《独立宣言》于 1776 年 7 月 4 日通过，列出对乔治三世的不满，并申明生命、自由和追求幸福的天赋权利。"
+    },
+    "example": {
+      "en": "Independence Hall in Philadelphia is linked with the Continental Congress.",
+      "zh-HK": "費城的獨立廳與大陸會議相關。",
+      "zh-CN": "费城的独立厅与大陆会议相关。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "separation-of-powers",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "separation of powers",
+      "zh-HK": "權力分立",
+      "zh-CN": "权力分立"
+    },
+    "short": {
+      "en": "Division of government into legislative, executive and judicial branches.",
+      "zh-HK": "把政府分為立法、行政和司法部門。",
+      "zh-CN": "把政府分为立法、行政和司法部门。"
+    },
+    "definition": {
+      "en": "The United States Constitution of 1787 separated Congress, the presidency and the courts so that no one branch held all power.",
+      "zh-HK": "1787 年美國憲法把國會、總統和法院分開，使任何一部門都不能獨攬全部權力。",
+      "zh-CN": "1787 年美国宪法把国会、总统和法院分开，使任何一部门都不能独揽全部权力。"
+    },
+    "example": {
+      "en": "Congress makes laws, the president carries them out, and courts interpret them.",
+      "zh-HK": "國會制定法律，總統執行法律，法院解釋法律。",
+      "zh-CN": "国会制定法律，总统执行法律，法院解释法律。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "checks-and-balances",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "checks and balances",
+      "zh-HK": "制衡",
+      "zh-CN": "制衡"
+    },
+    "short": {
+      "en": "Powers that let each branch limit the others.",
+      "zh-HK": "讓各部門互相限制的權力。",
+      "zh-CN": "让各部门互相限制的权力。"
+    },
+    "definition": {
+      "en": "Checks and balances include the presidential veto, Senate confirmation of appointments, and judicial review of laws.",
+      "zh-HK": "制衡包括總統否決權、參議院確認任命，以及法院審查法律。",
+      "zh-CN": "制衡包括总统否决权、参议院确认任命，以及法院审查法律。"
+    },
+    "example": {
+      "en": "A veto can stop a bill unless Congress overrides it.",
+      "zh-HK": "否決權可以阻止法案，除非國會推翻否決。",
+      "zh-CN": "否决权可以阻止法案，除非国会推翻否决。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "westward-movement",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "expansion-monroe",
+    "term": {
+      "en": "Westward Movement",
+      "zh-HK": "西進運動",
+      "zh-CN": "西进运动"
+    },
+    "short": {
+      "en": "The 19th-century spread of US settlement across the continent.",
+      "zh-HK": "19 世紀美國人向大陸西部擴展定居的運動。",
+      "zh-CN": "19 世纪美国人向大陆西部扩展定居的运动。"
+    },
+    "definition": {
+      "en": "Settlers, railways and government policy pushed the frontier west. Native American nations lost land, and Chinese labourers later helped build the transcontinental railroad.",
+      "zh-HK": "移民、鐵路和政府政策把邊疆推向西部。美洲原住民族失去土地，華工後來協助修建橫貫大陸鐵路。",
+      "zh-CN": "移民、铁路和政府政策把边疆推向西部。美洲原住民族失去土地，华工后来协助修建横贯大陆铁路。"
+    },
+    "example": {
+      "en": "The 1869 golden spike joined the Union Pacific and Central Pacific lines.",
+      "zh-HK": "1869 年的金道釘把聯合太平洋鐵路和中央太平洋鐵路連接起來。",
+      "zh-CN": "1869 年的金道钉把联合太平洋铁路和中央太平洋铁路连接起来。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "monroe-doctrine",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "expansion-monroe",
+    "term": {
+      "en": "Monroe Doctrine",
+      "zh-HK": "門羅主義",
+      "zh-CN": "门罗主义"
+    },
+    "short": {
+      "en": "The 1823 US warning against further European colonisation in the Americas.",
+      "zh-HK": "1823 年美國警告歐洲國家不要再在美洲殖民的主張。",
+      "zh-CN": "1823 年美国警告欧洲国家不要再在美洲殖民的主张。"
+    },
+    "definition": {
+      "en": "President James Monroe declared that the Americas were closed to new European colonisation and that the United States would stay out of European wars.",
+      "zh-HK": "門羅總統宣布美洲不再開放給歐洲新的殖民，美國也不介入歐洲戰爭。",
+      "zh-CN": "门罗总统宣布美洲不再开放给欧洲新的殖民，美国也不介入欧洲战争。"
+    },
+    "example": {
+      "en": "The Doctrine later supported a US claim to leadership in the Western Hemisphere.",
+      "zh-HK": "門羅主義後來支持美國在西半球的領導地位主張。",
+      "zh-CN": "门罗主义后来支持美国在西半球的领导地位主张。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "american-civil-war",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "American Civil War",
+      "zh-HK": "南北戰爭",
+      "zh-CN": "南北战争"
+    },
+    "short": {
+      "en": "The 1861–1865 war between the Union and the seceding Southern states.",
+      "zh-HK": "1861 至 1865 年聯邦與脫離聯邦的南方各州之間的戰爭。",
+      "zh-CN": "1861 至 1865 年联邦与脱离联邦的南方各州之间的战争。"
+    },
+    "definition": {
+      "en": "Disputes over slavery, states’ rights and the future of the western territories led eleven Southern states to secede. The Union victory preserved the United States and ended slavery.",
+      "zh-HK": "奴隸制度、州權和西部領地前途的爭議，使十一個南方州脫離聯邦。聯邦勝利保住美國，並結束奴隸制度。",
+      "zh-CN": "奴隶制度、州权和西部领地前途的争议，使十一个南方州脱离联邦。联邦胜利保住美国，并结束奴隶制度。"
+    },
+    "example": {
+      "en": "Gettysburg in 1863 was a major Union victory.",
+      "zh-HK": "1863 年吉提斯堡是聯邦的重大勝利。",
+      "zh-CN": "1863 年葛底斯堡是联邦的重大胜利。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "emancipation",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "Emancipation Proclamation",
+      "zh-HK": "解放宣言",
+      "zh-CN": "解放宣言"
+    },
+    "short": {
+      "en": "Lincoln’s 1863 wartime order declaring enslaved people in rebel states free.",
+      "zh-HK": "林肯在 1863 年戰時頒布、宣布叛亂州奴隸自由的命令。",
+      "zh-CN": "林肯在 1863 年战时颁布、宣布叛乱州奴隶自由的命令。"
+    },
+    "definition": {
+      "en": "The Proclamation changed the war’s aims and allowed Black soldiers to serve in larger numbers. The Thirteenth Amendment in 1865 abolished slavery throughout the United States.",
+      "zh-HK": "宣言改變戰爭目標，並讓更多黑人士兵參戰。1865 年第十三條修正案在全美國廢除奴隸制度。",
+      "zh-CN": "宣言改变战争目标，并让更多黑人士兵参战。1865 年第十三修正案在全美国废除奴隶制度。"
+    },
+    "example": {
+      "en": "After 1863 the Union army recruited African American regiments.",
+      "zh-HK": "1863 年後，聯邦軍招募非裔美國人組成的部隊。",
+      "zh-CN": "1863 年后，联邦军招募非裔美国人组成的部队。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "chinese-labourers",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "chinese-labourers",
+    "term": {
+      "en": "Chinese labourers",
+      "zh-HK": "華工",
+      "zh-CN": "华工"
+    },
+    "short": {
+      "en": "Chinese migrant workers who laboured in 19th-century America.",
+      "zh-HK": "19 世紀在美洲勞動的華人移民工人。",
+      "zh-CN": "19 世纪在美洲劳动的华人移民工人。"
+    },
+    "definition": {
+      "en": "Many Chinese labourers came during the gold rush and later built western railroads. They formed communities, faced discrimination, and were later restricted by exclusion laws.",
+      "zh-HK": "許多華工在淘金熱時期到來，後來修建西部鐵路。他們形成社群，遭受歧視，後來更受排華法例限制。",
+      "zh-CN": "许多华工在淘金热时期到来，后来修建西部铁路。他们形成社群，遭受歧视，后来更受排华法例限制。"
+    },
+    "example": {
+      "en": "Photographs from the 1860s show Chinese workers near Sierra Nevada tunnels.",
+      "zh-HK": "1860 年代的照片顯示華工在內華達山脈隧道附近工作。",
+      "zh-CN": "1860 年代的照片显示华工在内华达山脉隧道附近工作。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "treaty-of-nanking",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Treaty of Nanking",
+      "zh-HK": "南京條約",
+      "zh-CN": "南京条约"
+    },
+    "short": {
+      "en": "The 1842 treaty that ceded Hong Kong Island to Britain.",
+      "zh-HK": "1842 年把香港島割讓給英國的條約。",
+      "zh-CN": "1842 年把香港岛割让给英国的条约。"
+    },
+    "definition": {
+      "en": "After the First Opium War, Article 3 of the Treaty of Nanking ceded Hong Kong Island to Britain in perpetuity.",
+      "zh-HK": "第一次鴉片戰爭後，《南京條約》第三條把香港島永久割讓給英國。",
+      "zh-CN": "第一次鸦片战争后，《南京条约》第三条把香港岛永久割让给英国。"
+    },
+    "example": {
+      "en": "The treaty was signed on 29 August 1842.",
+      "zh-HK": "條約於 1842 年 8 月 29 日簽訂。",
+      "zh-CN": "条约于 1842 年 8 月 29 日签订。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "free-port",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "economy-livelihood",
+    "term": {
+      "en": "free port",
+      "zh-HK": "自由港",
+      "zh-CN": "自由港"
+    },
+    "short": {
+      "en": "A port where goods can enter and leave with few or no customs duties.",
+      "zh-HK": "貨物進出只需繳付很少或無需關稅的港口。",
+      "zh-CN": "货物进出只需缴付很少或无需关税的港口。"
+    },
+    "definition": {
+      "en": "Early British Hong Kong was developed as a free port. Merchants could tranship goods without the heavy duties of many other harbours.",
+      "zh-HK": "早期英治香港發展為自由港。商人可以轉運貨物，無需繳付許多其他港口的重稅。",
+      "zh-CN": "早期英治香港发展为自由港。商人可以转运货物，无需缴付许多其他港口的重税。"
+    },
+    "example": {
+      "en": "Free-port status helped Hong Kong become an entrepôt.",
+      "zh-HK": "自由港地位有助香港成為轉口港。",
+      "zh-CN": "自由港地位有助香港成为转口港。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "entrepot",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "economy-livelihood",
+    "term": {
+      "en": "entrepôt",
+      "zh-HK": "轉口港",
+      "zh-CN": "转口港"
+    },
+    "short": {
+      "en": "A trading port that stores and re-exports goods.",
+      "zh-HK": "儲存並轉口貨物的貿易港口。",
+      "zh-CN": "储存并转口货物的贸易港口。"
+    },
+    "definition": {
+      "en": "Hong Kong’s deep harbour and free-port policy made it an entrepôt between China and world markets in the later 19th century.",
+      "zh-HK": "香港水深港闊，加上自由港政策，使它在 19 世紀後期成為中國與世界市場之間的轉口港。",
+      "zh-CN": "香港水深港阔，加上自由港政策，使它在 19 世纪后期成为中国与世界市场之间的转口港。"
+    },
+    "example": {
+      "en": "Goods from South China were stored in Hong Kong before shipment overseas.",
+      "zh-HK": "華南貨物先存放在香港，再運往海外。",
+      "zh-CN": "华南货物先存放在香港，再运往海外。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "victoria-city",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "economy-livelihood",
+    "term": {
+      "en": "Victoria City",
+      "zh-HK": "維多利亞城",
+      "zh-CN": "维多利亚城"
+    },
+    "short": {
+      "en": "The colonial city on the north shore of Hong Kong Island.",
+      "zh-HK": "香港島北岸的殖民地城市。",
+      "zh-CN": "香港岛北岸的殖民地城市。"
+    },
+    "definition": {
+      "en": "Victoria City grew along the harbour with government offices, markets, Chinese districts and European commercial buildings.",
+      "zh-HK": "維多利亞城沿維港發展，有政府機關、市場、華人社區和歐式商業建築。",
+      "zh-CN": "维多利亚城沿维港发展，有政府机关、市场、华人社区和欧式商业建筑。"
+    },
+    "example": {
+      "en": "The city faced Kowloon across Victoria Harbour.",
+      "zh-HK": "這座城市隔維多利亞港與九龍相望。",
+      "zh-CN": "这座城市隔维多利亚港与九龙相望。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "executive-council",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Executive Council",
+      "zh-HK": "議政局",
+      "zh-CN": "议政局"
+    },
+    "short": {
+      "en": "The governor’s advisory council in early colonial Hong Kong.",
+      "zh-HK": "早期殖民地香港總督的諮詢議會。",
+      "zh-CN": "早期殖民地香港总督的咨询议会。"
+    },
+    "definition": {
+      "en": "The Executive Council, later also called 行政局, advised the governor. Unofficial members were appointed, and the Chinese community long had little formal voice.",
+      "zh-HK": "議政局後來也稱行政局，負責向總督提供意見。非官守議員由委任產生，華人社群長期缺少正式發言權。",
+      "zh-CN": "议政局后来也称行政局，负责向总督提供意见。非官守议员由委任产生，华人社群长期缺少正式发言权。"
+    },
+    "example": {
+      "en": "The governor presided over the Executive Council.",
+      "zh-HK": "總督主持議政局。",
+      "zh-CN": "总督主持议政局。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "legislative-council",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Legislative Council",
+      "zh-HK": "定例局",
+      "zh-CN": "定例局"
+    },
+    "short": {
+      "en": "The early colonial council that made local laws.",
+      "zh-HK": "早期殖民地制定本地法律的議會。",
+      "zh-CN": "早期殖民地制定本地法律的议会。"
+    },
+    "definition": {
+      "en": "The Legislative Council, later called 立法局, passed ordinances. In the 19th century most members were officials or appointed unofficials.",
+      "zh-HK": "定例局後來稱立法局，負責通過法例。19 世紀大部分議員是官員或委任的非官守議員。",
+      "zh-CN": "定例局后来称立法局，负责通过法例。19 世纪大部分议员是官员或委任的非官守议员。"
+    },
+    "example": {
+      "en": "Ng Choy became the first Chinese member of the Legislative Council in 1880.",
+      "zh-HK": "伍廷芳在 1880 年成為定例局首位華人議員。",
+      "zh-CN": "伍廷芳在 1880 年成为定例局首位华人议员。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "tung-wah-hospital",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "local-organisations",
+    "term": {
+      "en": "Tung Wah Hospital",
+      "zh-HK": "東華醫院",
+      "zh-CN": "东华医院"
+    },
+    "short": {
+      "en": "A Chinese hospital opened in 1872 that also organised community relief.",
+      "zh-HK": "1872 年開辦、兼辦社區救濟的華人醫院。",
+      "zh-CN": "1872 年开办、兼办社区救济的华人医院。"
+    },
+    "definition": {
+      "en": "Tung Wah Hospital provided Chinese medicine and later western treatment, helped the sick and poor, and became a leading Chinese organisation. It later formed part of the Tung Wah Group of Hospitals.",
+      "zh-HK": "東華醫院提供中醫、後來也有西醫服務，救助貧病，並成為重要華人團體。後來成為東華三院的一部分。",
+      "zh-CN": "东华医院提供中医、后来也有西医服务，救助贫病，并成为重要华人团体。后来成为东华三院的一部分。"
+    },
+    "example": {
+      "en": "The hospital also arranged repatriation of remains to China.",
+      "zh-HK": "醫院也安排把先友遺骸運返中國。",
+      "zh-CN": "医院也安排把先友遗骸运返中国。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "po-leung-kuk",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "local-organisations",
+    "term": {
+      "en": "Po Leung Kuk",
+      "zh-HK": "保良局",
+      "zh-CN": "保良局"
+    },
+    "short": {
+      "en": "A Hong Kong organisation founded in 1878 to protect women and children.",
+      "zh-HK": "1878 年成立、保護婦孺的香港團體。",
+      "zh-CN": "1878 年成立、保护妇孺的香港团体。"
+    },
+    "definition": {
+      "en": "Po Leung Kuk was set up to suppress kidnapping and to shelter women and children. It later expanded into education and social services.",
+      "zh-HK": "保良局為遏止拐帶和收容婦孺而設，後來擴展至教育和社會服務。",
+      "zh-CN": "保良局为遏止拐带和收容妇孺而设，后来扩展至教育和社会服务。"
+    },
+    "example": {
+      "en": "The present headquarters still carries the name Po Leung Kuk.",
+      "zh-HK": "現今總部仍以保良局為名。",
+      "zh-CN": "现今总部仍以保良局为名。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "missionary",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "local-organisations",
+    "term": {
+      "en": "missionary",
+      "zh-HK": "傳教士",
+      "zh-CN": "传教士"
+    },
+    "short": {
+      "en": "A religious worker who preached and often founded schools or clinics.",
+      "zh-HK": "傳教並往往開辦學校或診所的宗教工作者。",
+      "zh-CN": "传教并往往开办学校或诊所的宗教工作者。"
+    },
+    "definition": {
+      "en": "Christian missionaries in 19th-century Hong Kong founded churches, schools and medical work. Their institutions served both Chinese and European communities.",
+      "zh-HK": "19 世紀香港的基督宗教傳教士開辦教堂、學校和醫療工作。這些機構服務華人和歐洲人社群。",
+      "zh-CN": "19 世纪香港的基督宗教传教士开办教堂、学校和医疗工作。这些机构服务华人和欧洲人社群。"
+    },
+    "example": {
+      "en": "St John’s Cathedral became a lasting Anglican landmark in Central.",
+      "zh-HK": "聖約翰座堂成為中環持久的聖公會地標。",
+      "zh-CN": "圣约翰座堂成为中环持久的圣公会地标。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "convention-of-peking",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Convention of Peking",
+      "zh-HK": "北京條約",
+      "zh-CN": "北京条约"
+    },
+    "short": {
+      "en": "The 1860 treaty that ceded Kowloon Peninsula to Britain.",
+      "zh-HK": "1860 年把九龍半島割讓給英國的條約。",
+      "zh-CN": "1860 年把九龙半岛割让给英国的条约。"
+    },
+    "definition": {
+      "en": "After the Second Opium War, the Convention of Peking ceded the Kowloon Peninsula south of Boundary Street, including Stonecutters Island.",
+      "zh-HK": "第二次鴉片戰爭後，《北京條約》把界限街以南的九龍半島，包括昂船洲，割讓給英國。",
+      "zh-CN": "第二次鸦片战争后，《北京条约》把界限街以南的九龙半岛，包括昂船洲，割让给英国。"
+    },
+    "example": {
+      "en": "The cession gave Britain more harbour shoreline opposite Victoria City.",
+      "zh-HK": "這次割讓使英國取得維多利亞城對岸更多海岸線。",
+      "zh-CN": "这次割让使英国取得维多利亚城对岸更多海岸线。"
+    },
+    "grade": "s2"
+  },
+  {
+    "id": "new-territories-lease",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "New Territories",
+      "zh-HK": "新界",
+      "zh-CN": "新界"
+    },
+    "short": {
+      "en": "The area north of Kowloon leased to Britain in 1898 for 99 years.",
+      "zh-HK": "1898 年租借給英國 99 年、位於九龍以北的地區。",
+      "zh-CN": "1898 年租借给英国 99 年、位于九龙以北的地区。"
+    },
+    "definition": {
+      "en": "The Convention for the Extension of Hong Kong Territory leased the New Territories, including Lantau and nearby islands, from 1 July 1898.",
+      "zh-HK": "《展拓香港界址專條》由 1898 年 7 月 1 日起租借新界，包括大嶼山及附近島嶼。",
+      "zh-CN": "《展拓香港界址专条》由 1898 年 7 月 1 日起租借新界，包括大屿山及附近岛屿。"
+    },
+    "example": {
+      "en": "Clan villages such as those in the New Territories kept local customs under the lease.",
+      "zh-HK": "新界氏族村落在租借期間仍保留地方習俗。",
+      "zh-CN": "新界氏族村落在租借期间仍保留地方习俗。"
+    },
+    "grade": "s2"
+  }
+]

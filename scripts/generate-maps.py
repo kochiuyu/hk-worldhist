@@ -43,6 +43,34 @@ MAPS = {
         "west": -8, "east": 124, "north": 52, "south": 12, "land": "50m-land",
         "rivers": ["Nile", "Tigris", "Euphrates", "Amu  Darya", "Huang", "Indus"],
     },
+    "renaissance-europe": {
+        "west": -12, "east": 32, "north": 60, "south": 35, "land": "50m-land",
+        "rivers": ["Danube", "Rhine", "Po"],
+    },
+    "industrial-europe": {
+        "west": -12, "east": 20, "north": 59, "south": 36, "land": "50m-land",
+        "rivers": ["Thames", "Seine", "Rhine"],
+    },
+    "voyages-discovery": {
+        "west": -90, "east": 150, "north": 62, "south": -40, "land": "50m-land",
+        "rivers": [],
+    },
+    "colonial-world": {
+        "west": -130, "east": 150, "north": 62, "south": -40, "land": "50m-land",
+        "rivers": [],
+    },
+    "thirteen-colonies": {
+        "west": -84, "east": -66, "north": 48, "south": 30, "land": "50m-land",
+        "rivers": ["Mississippi", "Hudson"],
+    },
+    "united-states": {
+        "west": -126, "east": -66, "north": 50, "south": 24, "land": "50m-land",
+        "rivers": ["Mississippi", "Missouri", "Ohio"],
+    },
+    "mughal-ottoman": {
+        "west": 18, "east": 92, "north": 46, "south": 6, "land": "50m-land",
+        "rivers": ["Nile", "Tigris", "Euphrates", "Indus", "Ganges"],
+    },
 }
 
 

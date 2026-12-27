@@ -9,13 +9,32 @@ interface Props {
 const { diagram, locale } = Astro.props;
 const t = (key: string) => diagram.labels[key][locale];
 const titleId = `diagram-${diagram.id}-title`;
+const stacked = ['rise-of-modern-europe', 'european-colonial-expansion', 'united-states', 'hong-kong-late-19th'].includes(diagram.topicId);
 ---
 <figure class="study-diagram" id={`diagram-${diagram.id}`}>
   <figcaption>
     <h3 id={titleId}>{diagram.title[locale]}</h3>
     <p>{diagram.caption[locale]}</p>
   </figcaption>
-  {diagram.kind === 'flow' && (
+  {diagram.kind === 'flow' && stacked && (
+    <svg viewBox="0 0 440 520" role="img" aria-labelledby={titleId}>
+      {['s1', 's2', 's3', 's4', 's5'].map((key, i) => (
+        <g>
+          <rect x="36" y={16 + i * 100} width="368" height="72" rx="8" fill={i % 2 ? '#e3ebe7' : '#f3e2b8'} stroke="#0e3d4a" />
+          <foreignObject x="48" y={28 + i * 100} width="344" height="48">
+            <div class="box-label">{t(key)}</div>
+          </foreignObject>
+          {i < 4 && <path d={`M220 ${88 + i * 100}v16`} stroke="#7a2e24" stroke-width="3" marker-end={`url(#arrow-stack-${diagram.id})`} />}
+        </g>
+      ))}
+      <defs>
+        <marker id={`arrow-stack-${diagram.id}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0 0L10 5L0 10Z" fill="#7a2e24" />
+        </marker>
+      </defs>
+    </svg>
+  )}
+  {diagram.kind === 'flow' && !stacked && (
     <svg viewBox="0 0 760 168" role="img" aria-labelledby={titleId}>
       {['s1', 's2', 's3', 's4', 's5'].map((key, i) => (
         <g>
@@ -167,6 +186,139 @@ const titleId = `diagram-${diagram.id}-title`;
       ))}
     </svg>
   )}
+  {diagram.kind === 'causes' && (
+    <svg viewBox="0 0 440 430" role="img" aria-labelledby={titleId}>
+      {[['c1', 16], ['c2', 108], ['c3', 200]].map(([key, y]) => (
+        <g>
+          <rect x="28" y={Number(y)} width="384" height="76" rx="8" fill="#f3e2b8" stroke="#0e3d4a" />
+          <foreignObject x="40" y={Number(y) + 12} width="360" height="52">
+            <div class="box-label">{t(String(key))}</div>
+          </foreignObject>
+        </g>
+      ))}
+      <path d="M220 284v24" stroke="#7a2e24" stroke-width="3" marker-end={`url(#arrow-causes-${diagram.id})`} />
+      <rect x="28" y="320" width="384" height="90" rx="8" fill="#e3ebe7" stroke="#0e3d4a" />
+      <foreignObject x="40" y="336" width="360" height="58">
+        <div class="box-label">{t('impact')}</div>
+      </foreignObject>
+      <defs>
+        <marker id={`arrow-causes-${diagram.id}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0 0L10 5L0 10Z" fill="#7a2e24" />
+        </marker>
+      </defs>
+    </svg>
+  )}
+  {diagram.kind === 'estates' && (
+    <svg viewBox="0 0 440 320" role="img" aria-labelledby={titleId}>
+      <rect x="130" y="16" width="180" height="58" rx="6" fill="#7a2e24" />
+      <foreignObject x="138" y="24" width="164" height="42">
+        <div class="box-label light">{t('first')}</div>
+      </foreignObject>
+      <rect x="80" y="90" width="280" height="58" rx="6" fill="#0e3d4a" />
+      <foreignObject x="92" y="98" width="256" height="42">
+        <div class="box-label light">{t('second')}</div>
+      </foreignObject>
+      <rect x="28" y="164" width="384" height="58" rx="6" fill="#c4a46a" />
+      <foreignObject x="40" y="172" width="360" height="42">
+        <div class="box-label">{t('third')}</div>
+      </foreignObject>
+      <foreignObject x="28" y="240" width="384" height="60">
+        <div class="side-label">{t('note')}</div>
+      </foreignObject>
+    </svg>
+  )}
+  {diagram.kind === 'triangle' && (
+    <svg viewBox="0 0 460 450" role="img" aria-labelledby={titleId}>
+      <rect x="130" y="16" width="200" height="68" rx="8" fill="#0e3d4a" />
+      <foreignObject x="140" y="28" width="180" height="44">
+        <div class="box-label light">{t('europe')}</div>
+      </foreignObject>
+      <rect x="16" y="278" width="176" height="68" rx="8" fill="#7a2e24" />
+      <foreignObject x="24" y="290" width="160" height="44">
+        <div class="box-label light">{t('africa')}</div>
+      </foreignObject>
+      <rect x="268" y="278" width="176" height="68" rx="8" fill="#3f6d62" />
+      <foreignObject x="276" y="290" width="160" height="44">
+        <div class="box-label light">{t('americas')}</div>
+      </foreignObject>
+      <path d="M188 84L118 278" stroke="#7a2e24" stroke-width="3" marker-end={`url(#arrow-tri-a-${diagram.id})`} />
+      <path d="M192 312h76" stroke="#0e3d4a" stroke-width="3" marker-end={`url(#arrow-tri-b-${diagram.id})`} />
+      <path d="M272 84L342 278" stroke="#7a2e24" stroke-width="3" marker-end={`url(#arrow-tri-c-${diagram.id})`} />
+      <foreignObject x="6" y="112" width="112" height="84">
+        <div class="box-label">{t('goods')}</div>
+      </foreignObject>
+      <foreignObject x="110" y="364" width="240" height="64">
+        <div class="box-label">{t('people')}</div>
+      </foreignObject>
+      <foreignObject x="342" y="112" width="112" height="84">
+        <div class="box-label">{t('produce')}</div>
+      </foreignObject>
+      <defs>
+        <marker id={`arrow-tri-a-${diagram.id}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0 0L10 5L0 10Z" fill="#7a2e24" />
+        </marker>
+        <marker id={`arrow-tri-b-${diagram.id}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0 0L10 5L0 10Z" fill="#0e3d4a" />
+        </marker>
+        <marker id={`arrow-tri-c-${diagram.id}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0 0L10 5L0 10Z" fill="#7a2e24" />
+        </marker>
+      </defs>
+    </svg>
+  )}
+  {diagram.kind === 'powers' && (
+    <svg viewBox="0 0 440 450" role="img" aria-labelledby={titleId}>
+      {[['leg', 16], ['exe', 132], ['jud', 248]].map(([key, y], i) => (
+        <g>
+          <rect x="48" y={Number(y)} width="344" height="76" rx="8" fill={i === 1 ? '#0e3d4a' : '#f3e2b8'} stroke="#0e3d4a" />
+          <foreignObject x="60" y={Number(y) + 12} width="320" height="52">
+            <div class={i === 1 ? 'box-label light' : 'box-label'}>{t(String(key))}</div>
+          </foreignObject>
+        </g>
+      ))}
+      <path d="M196 92v28" stroke="#7a2e24" stroke-width="3" marker-end={`url(#arrow-pow-d-${diagram.id})`} />
+      <path d="M244 120v-28" stroke="#0e3d4a" stroke-width="3" marker-end={`url(#arrow-pow-u-${diagram.id})`} />
+      <path d="M196 208v28" stroke="#7a2e24" stroke-width="3" marker-end={`url(#arrow-pow-d-${diagram.id})`} />
+      <path d="M244 236v-28" stroke="#0e3d4a" stroke-width="3" marker-end={`url(#arrow-pow-u-${diagram.id})`} />
+      <foreignObject x="28" y="348" width="384" height="80">
+        <div class="box-label">{t('balance')}</div>
+      </foreignObject>
+      <defs>
+        <marker id={`arrow-pow-d-${diagram.id}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0 0L10 5L0 10Z" fill="#7a2e24" />
+        </marker>
+        <marker id={`arrow-pow-u-${diagram.id}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0 0L10 5L0 10Z" fill="#0e3d4a" />
+        </marker>
+      </defs>
+    </svg>
+  )}
+  {diagram.kind === 'colony' && (
+    <svg viewBox="0 0 440 430" role="img" aria-labelledby={titleId}>
+      <rect x="36" y="16" width="368" height="68" rx="8" fill="#0e3d4a" />
+      <foreignObject x="48" y="28" width="344" height="44">
+        <div class="box-label light">{t('governor')}</div>
+      </foreignObject>
+      <path d="M220 84v20" stroke="#7a2e24" stroke-width="3" marker-end={`url(#arrow-col-${diagram.id})`} />
+      {[['exco', 116], ['legco', 196], ['courts', 276]].map(([key, y]) => (
+        <g>
+          <rect x="36" y={Number(y)} width="368" height="64" rx="8" fill="#f3e2b8" stroke="#0e3d4a" />
+          <foreignObject x="48" y={Number(y) + 10} width="344" height="44">
+            <div class="box-label">{t(String(key))}</div>
+          </foreignObject>
+        </g>
+      ))}
+      <rect x="36" y="356" width="368" height="58" rx="8" fill="#e3ebe7" stroke="#0e3d4a" />
+      <foreignObject x="48" y="366" width="344" height="38">
+        <div class="box-label">{t('trade')}</div>
+      </foreignObject>
+      <defs>
+        <marker id={`arrow-col-${diagram.id}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0 0L10 5L0 10Z" fill="#7a2e24" />
+        </marker>
+      </defs>
+    </svg>
+  )}
 </figure>
 
 <style>
@@ -180,9 +332,9 @@ const titleId = `diagram-${diagram.id}-title`;
     justify-content: center;
     height: 100%;
     text-align: center;
-    font: 650 13px/1.25 var(--sans);
+    font: 650 16px/1.25 var(--sans);
     color: #1a1814;
   }
   .box-label.light { color: #fffdf8; }
-  .side-label { font-size: 12px; line-height: 1.3; padding: 0 0.35rem; }
+  .side-label { font-size: 15px; line-height: 1.3; padding: 0 0.35rem; }
 </style>

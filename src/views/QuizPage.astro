@@ -18,10 +18,15 @@ const title = set ? set.title[locale] : uiText('allMissed', locale);
 const introductions: Record<string, string> = {
   's1-causes': 'causesLead',
   's1-timeline': 'timelineQuizLead',
+  's2-causes': 'causesLead',
+  's2-timeline': 'timelineQuizLead',
   missed: 'missedIntro',
   's1-sources': 'sourceIntro',
+  's2-sources': 'sourceIntro',
   's1-maps': 'mapQuizIntro',
+  's2-maps': 'mapQuizIntro',
   'picture-study': 'pictureQuizLead',
+  's2-picture-study': 'pictureQuizLead',
 };
 const intro = uiText(introductions[setId] ?? 'checkedHint', locale);
 const revision = localeHref(locale, 'revision', base);

@@ -24,11 +24,26 @@ if (!existsSync(DIST)) {
 }
 
 const curriculum = JSON.parse(readFileSync('src/data/curriculum.json', 'utf8'));
-const figures = JSON.parse(readFileSync('src/data/s1/figures.json', 'utf8'));
-const quizzes = JSON.parse(readFileSync('src/data/s1/quizzes.json', 'utf8'));
-const pictures = JSON.parse(readFileSync('src/data/s1/pictures.json', 'utf8'));
-const maps = JSON.parse(readFileSync('src/data/s1/maps.json', 'utf8'));
+const figures = [
+  ...JSON.parse(readFileSync('src/data/s1/figures.json', 'utf8')),
+  ...JSON.parse(readFileSync('src/data/s2/figures.json', 'utf8')),
+];
+const quizzes = {
+  sets: [
+    ...JSON.parse(readFileSync('src/data/s1/quizzes.json', 'utf8')).sets,
+    ...JSON.parse(readFileSync('src/data/s2/quizzes.json', 'utf8')).sets,
+  ],
+};
+const pictures = [
+  ...JSON.parse(readFileSync('src/data/s1/pictures.json', 'utf8')),
+  ...JSON.parse(readFileSync('src/data/s2/pictures.json', 'utf8')),
+];
+const maps = [
+  ...JSON.parse(readFileSync('src/data/s1/maps.json', 'utf8')),
+  ...JSON.parse(readFileSync('src/data/s2/maps.json', 'utf8')),
+];
 const s1Topics = curriculum.topics.filter((topic) => topic.grade === 's1' && topic.status === 'available');
+const s2Topics = curriculum.topics.filter((topic) => topic.grade === 's2' && topic.status === 'available');
 
 const localePrefixes = ['', 'zh-hk/', 'zh-cn/'];
 const expected = [];
@@ -43,6 +58,7 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}revision/`);
   expected.push(`${prefix}revision/missed/`);
   for (const topic of s1Topics) expected.push(`${prefix}s1/${topic.id}/`);
+  for (const topic of s2Topics) expected.push(`${prefix}s2/${topic.id}/`);
   for (const figure of figures) expected.push(`${prefix}figures/${figure.id}/`);
   for (const set of quizzes.sets) expected.push(`${prefix}revision/${set.id}/`);
 }
