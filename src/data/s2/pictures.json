@@ -698,5 +698,1013 @@
     "credit": "Yolopertz",
     "licence": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_John's_Cathedral_Hong_Kong.jpg"
+  },
+  {
+    "id": "t8-source-22",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-22.jpg",
+    "width": 960,
+    "height": 495,
+    "alt": {
+      "en": "Canton factories, 1805–10",
+      "zh-HK": "1805至1810年的廣州商館",
+      "zh-CN": "1805至1810年的广州商馆"
+    },
+    "title": {
+      "en": "Canton factories, 1805–10",
+      "zh-HK": "1805至1810年的廣州商館",
+      "zh-CN": "1805至1810年的广州商馆"
+    },
+    "caption": {
+      "en": "Small craft linked the waterfront warehouses to ships. The factories were trading offices, not manufacturing plants.",
+      "zh-HK": "小艇接駁岸邊貨倉與大船。這些商館是貿易辦事處，並非生產貨品的工廠。",
+      "zh-CN": "小艇接驳岸边货仓与大船。这些商馆是贸易办事处，并非生产货品的工厂。"
+    },
+    "studyQuestion": {
+      "en": "Why build trading houses by the river?",
+      "zh-HK": "商館為何建在河畔？",
+      "zh-CN": "商馆为何建在河畔？"
+    },
+    "studyAnswer": {
+      "en": "Small craft linked the waterfront warehouses to ships. The factories were trading offices, not manufacturing plants.",
+      "zh-HK": "小艇接駁岸邊貨倉與大船。這些商館是貿易辦事處，並非生產貨品的工廠。",
+      "zh-CN": "小艇接驳岸边货仓与大船。这些商馆是贸易办事处，并非生产货品的工厂。"
+    },
+    "credit": "William Daniell",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Canton_factories_2.jpg"
+  },
+  {
+    "id": "t8-source-15",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-15.jpg",
+    "width": 727,
+    "height": 1050,
+    "alt": {
+      "en": "Lin Zexu in official dress, published 1843",
+      "zh-HK": "身穿官服的林則徐，1843年刊行",
+      "zh-CN": "身穿官服的林则徐，1843年刊行"
+    },
+    "title": {
+      "en": "Lin Zexu in official dress, published 1843",
+      "zh-HK": "身穿官服的林則徐，1843年刊行",
+      "zh-CN": "身穿官服的林则徐，1843年刊行"
+    },
+    "caption": {
+      "en": "The robes and formal pose emphasise rank. His commission from the emperor empowered him to enforce the opium ban in Canton.",
+      "zh-HK": "官服和端坐的姿態突出官階。他受皇帝委派，在廣州執行禁煙政策。",
+      "zh-CN": "官服和端坐的姿态突出官阶。他受皇帝委派，在广州执行禁烟政策。"
+    },
+    "studyQuestion": {
+      "en": "What gives Lin authority in this portrait?",
+      "zh-HK": "肖像如何表現林則徐的權威？",
+      "zh-CN": "肖像如何表现林则徐的权威？"
+    },
+    "studyAnswer": {
+      "en": "The robes and formal pose emphasise rank. His commission from the emperor empowered him to enforce the opium ban in Canton.",
+      "zh-HK": "官服和端坐的姿態突出官階。他受皇帝委派，在廣州執行禁煙政策。",
+      "zh-CN": "官服和端坐的姿态突出官阶。他受皇帝委派，在广州执行禁烟政策。"
+    },
+    "credit": "From a drawing by a native artist in the possession of Lady Strange",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commissioner_Lin_Zexu.jpg"
+  },
+  {
+    "id": "t8-source-17",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-17.jpg",
+    "width": 960,
+    "height": 588,
+    "alt": {
+      "en": "Destruction of opium, Humen, 1839",
+      "zh-HK": "1839年虎門銷煙圖",
+      "zh-CN": "1839年虎门销烟图"
+    },
+    "title": {
+      "en": "Destruction of opium, Humen, 1839",
+      "zh-HK": "1839年虎門銷煙圖",
+      "zh-CN": "1839年虎门销烟图"
+    },
+    "caption": {
+      "en": "The organised labour suggests a state operation. Destruction prevented immediate resale and demonstrated Qing resolve to foreign merchants.",
+      "zh-HK": "有組織的勞動顯示這是官方行動。銷毀可防止鴉片即時轉售，也向外商表達清廷禁煙的決心。",
+      "zh-CN": "有组织的劳动显示这是官方行动。销毁可防止鸦片即时转售，也向外商表达清廷禁烟的决心。"
+    },
+    "studyQuestion": {
+      "en": "Why destroy the stock in public?",
+      "zh-HK": "為何公開銷毀鴉片？",
+      "zh-CN": "为何公开销毁鸦片？"
+    },
+    "studyAnswer": {
+      "en": "The organised labour suggests a state operation. Destruction prevented immediate resale and demonstrated Qing resolve to foreign merchants.",
+      "zh-HK": "有組織的勞動顯示這是官方行動。銷毀可防止鴉片即時轉售，也向外商表達清廷禁煙的決心。",
+      "zh-CN": "有组织的劳动显示这是官方行动。销毁可防止鸦片即时转售，也向外商表达清廷禁烟的决心。"
+    },
+    "credit": "Chinese artist",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Destruction_of_opium_in_1839.jpg"
+  },
+  {
+    "id": "t8-source-14",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-14.jpg",
+    "width": 527,
+    "height": 361,
+    "alt": {
+      "en": "Fort on the Kowloon coast, 1841",
+      "zh-HK": "1841年九龍沿岸炮台",
+      "zh-CN": "1841年九龙沿岸炮台"
+    },
+    "title": {
+      "en": "Fort on the Kowloon coast, 1841",
+      "zh-HK": "1841年九龍沿岸炮台",
+      "zh-CN": "1841年九龙沿岸炮台"
+    },
+    "caption": {
+      "en": "The fort itself required builders and supplies. The artist selected a coastal view which leaves inland settlements outside the frame.",
+      "zh-HK": "炮台本身需要工人興建和物資補給。畫家選取沿海景色，內陸聚落可能在畫面以外。",
+      "zh-CN": "炮台本身需要工人兴建和物资补给。画家选取沿海景色，内陆聚落可能在画面以外。"
+    },
+    "studyQuestion": {
+      "en": "Does an empty foreground prove Kowloon was uninhabited?",
+      "zh-HK": "前景空曠足以證明九龍無人居住嗎？",
+      "zh-CN": "前景空旷足以证明九龙无人居住吗？"
+    },
+    "studyAnswer": {
+      "en": "The fort itself required builders and supplies. The artist selected a coastal view which leaves inland settlements outside the frame.",
+      "zh-HK": "炮台本身需要工人興建和物資補給。畫家選取沿海景色，內陸聚落可能在畫面以外。",
+      "zh-CN": "炮台本身需要工人兴建和物资补给。画家选取沿海景色，内陆聚落可能在画面以外。"
+    },
+    "credit": "John H. Collins",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barren_Kowloon.jpg"
+  },
+  {
+    "id": "t8-source-8",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-8.jpg",
+    "width": 697,
+    "height": 1050,
+    "alt": {
+      "en": "Henry Pottinger at a desk, 1845",
+      "zh-HK": "1845年坐在書桌旁的砵甸乍",
+      "zh-CN": "1845年坐在书桌旁的砵甸乍"
+    },
+    "title": {
+      "en": "Henry Pottinger at a desk, 1845",
+      "zh-HK": "1845年坐在書桌旁的砵甸乍",
+      "zh-CN": "1845年坐在书桌旁的砵甸乍"
+    },
+    "caption": {
+      "en": "The papers suggest administration. Pottinger negotiated the treaty in 1842 and became the colony’s first governor in 1843.",
+      "zh-HK": "文件讓人聯想到行政工作。砵甸乍於1842年參與議約，1843年出任首任港督。",
+      "zh-CN": "文件让人联想到行政工作。砵甸乍于1842年参与议约，1843年出任首任港督。"
+    },
+    "studyQuestion": {
+      "en": "Which of his roles does the desk suggest?",
+      "zh-HK": "書桌暗示他哪一項職務？",
+      "zh-CN": "书桌暗示他哪一项职务？"
+    },
+    "studyAnswer": {
+      "en": "The papers suggest administration. Pottinger negotiated the treaty in 1842 and became the colony’s first governor in 1843.",
+      "zh-HK": "文件讓人聯想到行政工作。砵甸乍於1842年參與議約，1843年出任首任港督。",
+      "zh-CN": "文件让人联想到行政工作。砵甸乍于1842年参与议约，1843年出任首任港督。"
+    },
+    "credit": "Francis Grant",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_Pottinger.jpg"
+  },
+  {
+    "id": "t8-source-28",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-28.jpg",
+    "width": 960,
+    "height": 647,
+    "alt": {
+      "en": "British squadron at Nanking, 1842",
+      "zh-HK": "1842年南京城外的英國艦隊",
+      "zh-CN": "1842年南京城外的英国舰队"
+    },
+    "title": {
+      "en": "British squadron at Nanking, 1842",
+      "zh-HK": "1842年南京城外的英國艦隊",
+      "zh-CN": "1842年南京城外的英国舰队"
+    },
+    "caption": {
+      "en": "British warships had reached the Yangtze near Nanking. Their presence threatened an important transport artery during negotiations.",
+      "zh-HK": "英艦沿長江抵達南京附近，在談判期間威脅重要運輸命脈。",
+      "zh-CN": "英舰沿长江抵达南京附近，在谈判期间威胁重要运输命脉。"
+    },
+    "studyQuestion": {
+      "en": "Why does the location of the ships matter?",
+      "zh-HK": "艦隊的位置有何意義？",
+      "zh-CN": "舰队的位置有何意义？"
+    },
+    "studyAnswer": {
+      "en": "British warships had reached the Yangtze near Nanking. Their presence threatened an important transport artery during negotiations.",
+      "zh-HK": "英艦沿長江抵達南京附近，在談判期間威脅重要運輸命脈。",
+      "zh-CN": "英舰沿长江抵达南京附近，在谈判期间威胁重要运输命脉。"
+    },
+    "credit": "Rundle Burges Watson",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Cornwallis_and_Squadron_in_Nanking.jpg"
+  },
+  {
+    "id": "t8-source-32",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-32.jpg",
+    "width": 960,
+    "height": 360,
+    "alt": {
+      "en": "Signing aboard HMS Cornwallis, 1842",
+      "zh-HK": "1842年在皋華麗號上簽約",
+      "zh-CN": "1842年在皋华丽号上签约"
+    },
+    "title": {
+      "en": "Signing aboard HMS Cornwallis, 1842",
+      "zh-HK": "1842年在皋華麗號上簽約",
+      "zh-CN": "1842年在皋华丽号上签约"
+    },
+    "caption": {
+      "en": "The orderly lines of officials give little indication of the preceding military defeats that constrained Qing choices.",
+      "zh-HK": "官員排列整齊，看不出清軍此前的戰敗如何限制清廷的選擇。",
+      "zh-CN": "官员排列整齐，看不出清军此前的战败如何限制清廷的选择。"
+    },
+    "studyQuestion": {
+      "en": "What might a formal ceremony conceal?",
+      "zh-HK": "正式儀式可能掩蓋甚麼？",
+      "zh-CN": "正式仪式可能掩盖甚么？"
+    },
+    "studyAnswer": {
+      "en": "The orderly lines of officials give little indication of the preceding military defeats that constrained Qing choices.",
+      "zh-HK": "官員排列整齊，看不出清軍此前的戰敗如何限制清廷的選擇。",
+      "zh-CN": "官员排列整齐，看不出清军此前的战败如何限制清廷的选择。"
+    },
+    "credit": "Painted by Captain John Platt, Bengal Volunteers. Engraved by John Burnet.",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Signing_of_the_Treaty_of_Nanking.jpg"
+  },
+  {
+    "id": "t8-source-33",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-33.jpg",
+    "width": 960,
+    "height": 563,
+    "alt": {
+      "en": "Seals and text of the Treaty of Nanking, 1842",
+      "zh-HK": "1842年《南京條約》的印章與文字",
+      "zh-CN": "1842年《南京条约》的印章与文字"
+    },
+    "title": {
+      "en": "Seals and text of the Treaty of Nanking, 1842",
+      "zh-HK": "1842年《南京條約》的印章與文字",
+      "zh-CN": "1842年《南京条约》的印章与文字"
+    },
+    "caption": {
+      "en": "Seals help identify an official document. Read Article III for the specific mention of Hong Kong Island and compare it with the later treaties.",
+      "zh-HK": "印章有助辨認官方文件。第三條明列香港島，可與其後條約互相比較。",
+      "zh-CN": "印章有助辨认官方文件。第三条明列香港岛，可与其后条约互相比较。"
+    },
+    "studyQuestion": {
+      "en": "What could establish the exact territory ceded?",
+      "zh-HK": "怎樣確定割讓的地域？",
+      "zh-CN": "怎样确定割让的地域？"
+    },
+    "studyAnswer": {
+      "en": "Seals help identify an official document. Read Article III for the specific mention of Hong Kong Island and compare it with the later treaties.",
+      "zh-HK": "印章有助辨認官方文件。第三條明列香港島，可與其後條約互相比較。",
+      "zh-CN": "印章有助辨认官方文件。第三条明列香港岛，可与其后条约互相比较。"
+    },
+    "credit": "Qing and British governments",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treaty_of_Nanking_(part_of).png"
+  },
+  {
+    "id": "t8-source-26",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-26.jpg",
+    "width": 804,
+    "height": 1050,
+    "alt": {
+      "en": "Prince Gong, photographed in 1860",
+      "zh-HK": "1860年恭親王照片",
+      "zh-CN": "1860年恭亲王照片"
+    },
+    "title": {
+      "en": "Prince Gong, photographed in 1860",
+      "zh-HK": "1860年恭親王照片",
+      "zh-CN": "1860年恭亲王照片"
+    },
+    "caption": {
+      "en": "Prince Gong represented the Qing court in Beijing. A posed portrait cannot tell us what concessions he accepted on its behalf.",
+      "zh-HK": "恭親王代表清廷在北京議約。擺拍的肖像無法說明他代表清廷接受了哪些讓步。",
+      "zh-CN": "恭亲王代表清廷在北京议约。摆拍的肖像无法说明他代表清廷接受了哪些让步。"
+    },
+    "studyQuestion": {
+      "en": "Why consult a treaty alongside this portrait?",
+      "zh-HK": "為何要配合條約閱讀這張肖像？",
+      "zh-CN": "为何要配合条约阅读这张肖像？"
+    },
+    "studyAnswer": {
+      "en": "Prince Gong represented the Qing court in Beijing. A posed portrait cannot tell us what concessions he accepted on its behalf.",
+      "zh-HK": "恭親王代表清廷在北京議約。擺拍的肖像無法說明他代表清廷接受了哪些讓步。",
+      "zh-CN": "恭亲王代表清廷在北京议约。摆拍的肖像无法说明他代表清廷接受了哪些让步。"
+    },
+    "credit": "Felice Beato",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felice_Beato_(British,_born_Italy_-_Portrait_of_Prince_Kung,_Brother_of_the_Emperor_of_China,_Who_Signed_the_Treaty_-_Google_Art_Project.jpg"
+  },
+  {
+    "id": "t8-source-30",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-30.jpg",
+    "width": 960,
+    "height": 612,
+    "alt": {
+      "en": "Peking convention of 1860, print published 1883",
+      "zh-HK": "1860年北京議約，1883年刊行",
+      "zh-CN": "1860年北京议约，1883年刊行"
+    },
+    "title": {
+      "en": "Peking convention of 1860, print published 1883",
+      "zh-HK": "1860年北京議約，1883年刊行",
+      "zh-CN": "1860年北京议约，1883年刊行"
+    },
+    "caption": {
+      "en": "The later reproduction of a painting depicts Elgin and Prince Gong. Check the original agreement for the clause on southern Kowloon.",
+      "zh-HK": "這幅後來刊行的畫作描繪額爾金與恭親王。應查閱協議原文核對九龍南部條款。",
+      "zh-CN": "这幅后来刊行的画作描绘额尔金与恭亲王。应查阅协议原文核对九龙南部条款。"
+    },
+    "studyQuestion": {
+      "en": "Is this an eyewitness photograph?",
+      "zh-HK": "這是現場照片嗎？",
+      "zh-CN": "这是现场照片吗？"
+    },
+    "studyAnswer": {
+      "en": "The later reproduction of a painting depicts Elgin and Prince Gong. Check the original agreement for the clause on southern Kowloon.",
+      "zh-HK": "這幅後來刊行的畫作描繪額爾金與恭親王。應查閱協議原文核對九龍南部條款。",
+      "zh-CN": "这幅后来刊行的画作描绘额尔金与恭亲王。应查阅协议原文核对九龙南部条款。"
+    },
+    "credit": "From a Chinese painting",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Signing_of_the_Treaty_of_Peking.jpg"
+  },
+  {
+    "id": "t8-source-10",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-10.jpg",
+    "width": 960,
+    "height": 781,
+    "alt": {
+      "en": "San On district map, 1866",
+      "zh-HK": "1866年新安縣地圖",
+      "zh-CN": "1866年新安县地图"
+    },
+    "title": {
+      "en": "San On district map, 1866",
+      "zh-HK": "1866年新安縣地圖",
+      "zh-CN": "1866年新安县地图"
+    },
+    "caption": {
+      "en": "The survey predates the lease. Villages north of the ceded strip still belonged to a county extending into present-day Shenzhen.",
+      "zh-HK": "測繪早於租借。割讓地帶以北的村落當時仍屬新安縣，範圍延伸至今日深圳。",
+      "zh-CN": "测绘早于租借。割让地带以北的村落当时仍属新安县，范围延伸至今日深圳。"
+    },
+    "studyQuestion": {
+      "en": "Why is the later New Territories boundary missing?",
+      "zh-HK": "為何沒有後來的新界界線？",
+      "zh-CN": "为何没有后来的新界界线？"
+    },
+    "studyAnswer": {
+      "en": "The survey predates the lease. Villages north of the ceded strip still belonged to a county extending into present-day Shenzhen.",
+      "zh-HK": "測繪早於租借。割讓地帶以北的村落當時仍屬新安縣，範圍延伸至今日深圳。",
+      "zh-CN": "测绘早于租借。割让地带以北的村落当时仍属新安县，范围延伸至今日深圳。"
+    },
+    "credit": "Simeone Volonteri",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_San_On_in_Kwangtung_1866.jpg"
+  },
+  {
+    "id": "t8-source-31",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-31.jpg",
+    "width": 960,
+    "height": 437,
+    "alt": {
+      "en": "Chinese text of the extension convention, 1898",
+      "zh-HK": "1898年《展拓香港界址專條》中文本",
+      "zh-CN": "1898年《展拓香港界址专条》中文本"
+    },
+    "title": {
+      "en": "Chinese text of the extension convention, 1898",
+      "zh-HK": "1898年《展拓香港界址專條》中文本",
+      "zh-CN": "1898年《展拓香港界址专条》中文本"
+    },
+    "caption": {
+      "en": "Look for a fixed term. The 99 years ran from 1 July 1898, giving the agreement an expiry date.",
+      "zh-HK": "留意固定年期。租期由1898年7月1日起計九十九年，協議有屆滿日期。",
+      "zh-CN": "留意固定年期。租期由1898年7月1日起计九十九年，协议有届满日期。"
+    },
+    "studyQuestion": {
+      "en": "Which detail distinguishes a lease from a cession?",
+      "zh-HK": "哪項細節可區分租借與割讓？",
+      "zh-CN": "哪项细节可区分租借与割让？"
+    },
+    "studyAnswer": {
+      "en": "Look for a fixed term. The 99 years ran from 1 July 1898, giving the agreement an expiry date.",
+      "zh-HK": "留意固定年期。租期由1898年7月1日起計九十九年，協議有屆滿日期。",
+      "zh-CN": "留意固定年期。租期由1898年7月1日起计九十九年，协议有届满日期。"
+    },
+    "credit": "The Government of Ch'ing (China)",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Convention_for_the_Extension_of_Hong_Kong_Territory_(Ch%27ing_version).png"
+  },
+  {
+    "id": "t8-source-40",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-40.jpg",
+    "width": 960,
+    "height": 749,
+    "alt": {
+      "en": "Boundary map attached to the 1898 convention",
+      "zh-HK": "1898年專條附圖",
+      "zh-CN": "1898年专条附图"
+    },
+    "title": {
+      "en": "Boundary map attached to the 1898 convention",
+      "zh-HK": "1898年專條附圖",
+      "zh-CN": "1898年专条附图"
+    },
+    "caption": {
+      "en": "A line helps readers relate the words to rivers, islands and coastline. Officials still had to survey the boundary on the ground.",
+      "zh-HK": "界線讓讀者把文字連繫到河流、島嶼和海岸，官員仍須實地勘界。",
+      "zh-CN": "界线让读者把文字连系到河流、岛屿和海岸，官员仍须实地勘界。"
+    },
+    "studyQuestion": {
+      "en": "Why include a map in a treaty?",
+      "zh-HK": "條約為何附有地圖？",
+      "zh-CN": "条约为何附有地图？"
+    },
+    "studyAnswer": {
+      "en": "A line helps readers relate the words to rivers, islands and coastline. Officials still had to survey the boundary on the ground.",
+      "zh-HK": "界線讓讀者把文字連繫到河流、島嶼和海岸，官員仍須實地勘界。",
+      "zh-CN": "界线让读者把文字连系到河流、岛屿和海岸，官员仍须实地勘界。"
+    },
+    "credit": "Unknown.",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_The_Convention_for_the_Extension_of_Hong_Kong_Territory_in_1898_-_1.jpg"
+  },
+  {
+    "id": "t8-source-0",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-0.jpg",
+    "width": 960,
+    "height": 781,
+    "alt": {
+      "en": "Map of the colony, 1900",
+      "zh-HK": "1900年香港殖民地圖",
+      "zh-CN": "1900年香港殖民地图"
+    },
+    "title": {
+      "en": "Map of the colony, 1900",
+      "zh-HK": "1900年香港殖民地圖",
+      "zh-CN": "1900年香港殖民地图"
+    },
+    "caption": {
+      "en": "The map postdates all three agreements. Using its extent for 1842 would add southern Kowloon and the leased lands decades too early.",
+      "zh-HK": "此圖繪於三份協議之後。用它代表1842年的範圍，會把九龍南部和租借地提早數十年算入。",
+      "zh-CN": "此图绘于三份协议之后。用它代表1842年的范围，会把九龙南部和租借地提早数十年算入。"
+    },
+    "studyQuestion": {
+      "en": "Could the whole area be called British territory in 1842?",
+      "zh-HK": "1842年整個圖示範圍都屬英國管治嗎？",
+      "zh-CN": "1842年整个图示范围都属英国管治吗？"
+    },
+    "studyAnswer": {
+      "en": "The map postdates all three agreements. Using its extent for 1842 would add southern Kowloon and the leased lands decades too early.",
+      "zh-HK": "此圖繪於三份協議之後。用它代表1842年的範圍，會把九龍南部和租借地提早數十年算入。",
+      "zh-CN": "此图绘于三份协议之后。用它代表1842年的范围，会把九龙南部和租借地提早数十年算入。"
+    },
+    "credit": "Waterlow & Sons (printer)",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1900_Map_of_the_Colony_of_Hong_Kong.jpg"
+  },
+  {
+    "id": "t8-source-3",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "src": "history/t8-source-3.jpg",
+    "width": 960,
+    "height": 752,
+    "alt": {
+      "en": "Banks and shops on Queen’s Road, 1890",
+      "zh-HK": "1890年皇后大道的銀行與商店",
+      "zh-CN": "1890年皇后大道的银行与商店"
+    },
+    "title": {
+      "en": "Banks and shops on Queen’s Road, 1890",
+      "zh-HK": "1890年皇后大道的銀行與商店",
+      "zh-CN": "1890年皇后大道的银行与商店"
+    },
+    "caption": {
+      "en": "Importers needed credit before selling cargo and a way to pay overseas suppliers. Proximity shortened trips between firms and banks.",
+      "zh-HK": "進口商在售貨前需要信貸，也要向海外供應商付款。鄰近銀行可節省往來商行的時間。",
+      "zh-CN": "进口商在售货前需要信贷，也要向海外供应商付款。邻近银行可节省往来商行的时间。"
+    },
+    "studyQuestion": {
+      "en": "Who might benefit from banking nearby?",
+      "zh-HK": "哪些人受惠於附近的銀行？",
+      "zh-CN": "哪些人受惠于附近的银行？"
+    },
+    "studyAnswer": {
+      "en": "Importers needed credit before selling cargo and a way to pay overseas suppliers. Proximity shortened trips between firms and banks.",
+      "zh-HK": "進口商在售貨前需要信貸，也要向海外供應商付款。鄰近銀行可節省往來商行的時間。",
+      "zh-CN": "进口商在售货前需要信贷，也要向海外供应商付款。邻近银行可节省往来商行的时间。"
+    },
+    "credit": "Lai Afong",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beaconsfield_House_1890.jpg"
+  },
+  {
+    "id": "t8-source-6",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "src": "history/t8-source-6.jpg",
+    "width": 511,
+    "height": 320,
+    "alt": {
+      "en": "Street traffic in nineteenth-century Hong Kong",
+      "zh-HK": "十九世紀香港街道上的交通",
+      "zh-CN": "十九世纪香港街道上的交通"
+    },
+    "title": {
+      "en": "Street traffic in nineteenth-century Hong Kong",
+      "zh-HK": "十九世紀香港街道上的交通",
+      "zh-CN": "十九世纪香港街道上的交通"
+    },
+    "caption": {
+      "en": "People, vehicles and goods shared limited space. A delay between wharf and warehouse could increase labour and storage costs.",
+      "zh-HK": "行人、車輛及貨物共用有限空間。碼頭與貨倉之間的延誤會增加人工和倉存成本。",
+      "zh-CN": "行人、车辆及货物共用有限空间。码头与货仓之间的延误会增加人工和仓存成本。"
+    },
+    "studyQuestion": {
+      "en": "How could street width affect port trade?",
+      "zh-HK": "街道寬度怎樣影響港口貿易？",
+      "zh-CN": "街道宽度怎样影响港口贸易？"
+    },
+    "studyAnswer": {
+      "en": "People, vehicles and goods shared limited space. A delay between wharf and warehouse could increase labour and storage costs.",
+      "zh-HK": "行人、車輛及貨物共用有限空間。碼頭與貨倉之間的延誤會增加人工和倉存成本。",
+      "zh-CN": "行人、车辆及货物共用有限空间。码头与货仓之间的延误会增加人工和仓存成本。"
+    },
+    "credit": "Unknown / Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HKStreets1865.jpg"
+  },
+  {
+    "id": "t8-source-96",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "src": "history/t8-source-96.jpg",
+    "width": 804,
+    "height": 1050,
+    "alt": {
+      "en": "Cantonese boat girl, photographed in 1869",
+      "zh-HK": "1869年廣東水上少女照片",
+      "zh-CN": "1869年广东水上少女照片"
+    },
+    "title": {
+      "en": "Cantonese boat girl, photographed in 1869",
+      "zh-HK": "1869年廣東水上少女照片",
+      "zh-CN": "1869年广东水上少女照片"
+    },
+    "caption": {
+      "en": "The photographer singled out one person in southern China. Employment records and family accounts would reveal differences in work, pay and age.",
+      "zh-HK": "攝影師選取了華南的一名人物。僱傭紀錄和家庭口述才有助了解工種、工資和年齡差異。",
+      "zh-CN": "摄影师选取了华南的一名人物。雇佣纪录和家庭口述才有助了解工种、工资和年龄差异。"
+    },
+    "studyQuestion": {
+      "en": "Could one portrait represent all harbour families?",
+      "zh-HK": "一張肖像能代表所有港口家庭嗎？",
+      "zh-CN": "一张肖像能代表所有港口家庭吗？"
+    },
+    "studyAnswer": {
+      "en": "The photographer singled out one person in southern China. Employment records and family accounts would reveal differences in work, pay and age.",
+      "zh-HK": "攝影師選取了華南的一名人物。僱傭紀錄和家庭口述才有助了解工種、工資和年齡差異。",
+      "zh-CN": "摄影师选取了华南的一名人物。雇佣纪录和家庭口述才有助了解工种、工资和年龄差异。"
+    },
+    "credit": "John Thomson",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Cantonese_boat_girl._John_Thomson._China,_1869._The_Wellcome_Collection,_London.jpg"
+  },
+  {
+    "id": "t8-source-46",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "src": "history/t8-source-46.jpg",
+    "width": 828,
+    "height": 1050,
+    "alt": {
+      "en": "Kowloon docks and shipbuilding, published 1908",
+      "zh-HK": "1908年刊行的九龍船塢與造船圖",
+      "zh-CN": "1908年刊行的九龙船坞与造船图"
+    },
+    "title": {
+      "en": "Kowloon docks and shipbuilding, published 1908",
+      "zh-HK": "1908年刊行的九龍船塢與造船圖",
+      "zh-CN": "1908年刊行的九龙船坞与造船图"
+    },
+    "caption": {
+      "en": "Hull repairs required dry working space and skilled workers. This later publication illustrates infrastructure that grew around shipping.",
+      "zh-HK": "修理船身需要乾燥的工作空間及技工。這份較後期刊物展示航運帶動的基建。",
+      "zh-CN": "修理船身需要干燥的工作空间及技工。这份较后期刊物展示航运带动的基建。"
+    },
+    "studyQuestion": {
+      "en": "Why did steamships need shore facilities?",
+      "zh-HK": "輪船為何需要岸上設施？",
+      "zh-CN": "轮船为何需要岸上设施？"
+    },
+    "studyAnswer": {
+      "en": "Hull repairs required dry working space and skilled workers. This later publication illustrates infrastructure that grew around shipping.",
+      "zh-HK": "修理船身需要乾燥的工作空間及技工。這份較後期刊物展示航運帶動的基建。",
+      "zh-CN": "修理船身需要干燥的工作空间及技工。这份较后期刊物展示航运带动的基建。"
+    },
+    "credit": "Arnold Wright",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tcitp_d201_hong_kong_and_whampoa_dock_co.jpg"
+  },
+  {
+    "id": "t8-source-43",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "src": "history/t8-source-43.jpg",
+    "width": 960,
+    "height": 731,
+    "alt": {
+      "en": "Men clearing a street during the 1894 plague",
+      "zh-HK": "1894年鼠疫期間人員清理街道",
+      "zh-CN": "1894年鼠疫期间人员清理街道"
+    },
+    "title": {
+      "en": "Men clearing a street during the 1894 plague",
+      "zh-HK": "1894年鼠疫期間人員清理街道",
+      "zh-CN": "1894年鼠疫期间人员清理街道"
+    },
+    "caption": {
+      "en": "The camera records the clean-up team at work. Residents whose belongings were removed might have described losses and fear quite differently.",
+      "zh-HK": "鏡頭記錄清潔隊工作，被搬走財物的居民可能會從損失和恐懼的角度另作描述。",
+      "zh-CN": "镜头记录清洁队工作，被搬走财物的居民可能会从损失和恐惧的角度另作描述。"
+    },
+    "studyQuestion": {
+      "en": "Whose experience is difficult to recover here?",
+      "zh-HK": "照片難以反映誰的經歷？",
+      "zh-CN": "照片难以反映谁的经历？"
+    },
+    "studyAnswer": {
+      "en": "The camera records the clean-up team at work. Residents whose belongings were removed might have described losses and fear quite differently.",
+      "zh-HK": "鏡頭記錄清潔隊工作，被搬走財物的居民可能會從損失和恐懼的角度另作描述。",
+      "zh-CN": "镜头记录清洁队工作，被搬走财物的居民可能会从损失和恐惧的角度另作描述。"
+    },
+    "credit": "David Knox Griffith / Wellcome Collection",
+    "licence": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Staffordshire_Regiment_cleaning_plague_houses,_Hong_Kong._Wellcome_L0022366.jpg"
+  },
+  {
+    "id": "t8-source-39",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "src": "history/t8-source-39.jpg",
+    "width": 960,
+    "height": 639,
+    "alt": {
+      "en": "Ribbon and medal for plague service, 1894",
+      "zh-HK": "1894年抗疫服務獎章與緞帶",
+      "zh-CN": "1894年抗疫服务奖章与缎带"
+    },
+    "title": {
+      "en": "Ribbon and medal for plague service, 1894",
+      "zh-HK": "1894年抗疫服務獎章與緞帶",
+      "zh-CN": "1894年抗疫服务奖章与缎带"
+    },
+    "caption": {
+      "en": "The medal honoured service in the emergency. It tells us about official recognition but gives no measure of the treatment’s effectiveness.",
+      "zh-HK": "獎章表揚危機中的服務，反映官方嘉許，卻不能量度治療成效。",
+      "zh-CN": "奖章表扬危机中的服务，反映官方嘉许，却不能量度治疗成效。"
+    },
+    "studyQuestion": {
+      "en": "What did the authorities choose to commemorate?",
+      "zh-HK": "當局選擇紀念甚麼？",
+      "zh-CN": "当局选择纪念甚么？"
+    },
+    "studyAnswer": {
+      "en": "The medal honoured service in the emergency. It tells us about official recognition but gives no measure of the treatment’s effectiveness.",
+      "zh-HK": "獎章表揚危機中的服務，反映官方嘉許，卻不能量度治療成效。",
+      "zh-CN": "奖章表扬危机中的服务，反映官方嘉许，却不能量度治疗成效。"
+    },
+    "credit": "Wellcome Collection",
+    "licence": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_plague_medal,_England,_1894_Wellcome_L0057476.jpg"
+  },
+  {
+    "id": "t8-source-42",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "src": "history/t8-source-42.jpg",
+    "width": 304,
+    "height": 428,
+    "alt": {
+      "en": "Alexandre Yersin, later portrait",
+      "zh-HK": "耶爾森後期肖像",
+      "zh-CN": "耶尔森后期肖像"
+    },
+    "title": {
+      "en": "Alexandre Yersin, later portrait",
+      "zh-HK": "耶爾森後期肖像",
+      "zh-CN": "耶尔森后期肖像"
+    },
+    "caption": {
+      "en": "Yersin examined tissue from plague victims in Hong Kong in 1894 and identified the bacillus. Finding a cause and proving its route of transmission were distinct steps.",
+      "zh-HK": "耶爾森於1894年在香港檢驗死者組織，辨認出鼠疫桿菌。找出病原和證明傳播途徑是兩個步驟。",
+      "zh-CN": "耶尔森于1894年在香港检验死者组织，辨认出鼠疫杆菌。找出病原和证明传播途径是两个步骤。"
+    },
+    "studyQuestion": {
+      "en": "How could a laboratory change an investigation?",
+      "zh-HK": "化驗室如何改變調查？",
+      "zh-CN": "化验室如何改变调查？"
+    },
+    "studyAnswer": {
+      "en": "Yersin examined tissue from plague victims in Hong Kong in 1894 and identified the bacillus. Finding a cause and proving its route of transmission were distinct steps.",
+      "zh-HK": "耶爾森於1894年在香港檢驗死者組織，辨認出鼠疫桿菌。找出病原和證明傳播途徑是兩個步驟。",
+      "zh-CN": "耶尔森于1894年在香港检验死者组织，辨认出鼠疫杆菌。找出病原和证明传播途径是两个步骤。"
+    },
+    "credit": "Rvalette ; edited by Jaybear",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petit-Yersin.jpg"
+  },
+  {
+    "id": "t8-source-75",
+    "topicId": "hong-kong-late-19th",
+    "section": "local-organisations",
+    "src": "history/t8-source-75.jpg",
+    "width": 740,
+    "height": 1050,
+    "alt": {
+      "en": "Ho Kai in barrister’s robes, 1898",
+      "zh-HK": "1898年穿大律師袍的何啟",
+      "zh-CN": "1898年穿大律师袍的何启"
+    },
+    "title": {
+      "en": "Ho Kai in barrister’s robes, 1898",
+      "zh-HK": "1898年穿大律師袍的何啟",
+      "zh-CN": "1898年穿大律师袍的何启"
+    },
+    "caption": {
+      "en": "Ho Kai also trained in medicine. His support for the Alice Memorial Hospital connected philanthropy, treatment and medical education.",
+      "zh-HK": "何啟也曾習醫。他支持雅麗氏利濟醫院，把慈善、診療和醫學教育連繫起來。",
+      "zh-CN": "何启也曾习医。他支持雅丽氏利济医院，把慈善、诊疗和医学教育连系起来。"
+    },
+    "studyQuestion": {
+      "en": "Which other career is invisible here?",
+      "zh-HK": "這裏看不到他的哪一項專業？",
+      "zh-CN": "这里看不到他的哪一项专业？"
+    },
+    "studyAnswer": {
+      "en": "Ho Kai also trained in medicine. His support for the Alice Memorial Hospital connected philanthropy, treatment and medical education.",
+      "zh-HK": "何啟也曾習醫。他支持雅麗氏利濟醫院，把慈善、診療和醫學教育連繫起來。",
+      "zh-CN": "何启也曾习医。他支持雅丽氏利济医院，把慈善、诊疗和医学教育连系起来。"
+    },
+    "credit": "James Norton-Kyshe",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ho_Kai,_Hong_Kong_Barrister.jpg"
+  },
+  {
+    "id": "t8-source-78",
+    "topicId": "hong-kong-late-19th",
+    "section": "local-organisations",
+    "src": "history/t8-source-78.jpg",
+    "width": 800,
+    "height": 560,
+    "alt": {
+      "en": "James Legge with three Chinese pupils",
+      "zh-HK": "理雅各與三名華人學生",
+      "zh-CN": "理雅各与三名华人学生"
+    },
+    "title": {
+      "en": "James Legge with three Chinese pupils",
+      "zh-HK": "理雅各與三名華人學生",
+      "zh-CN": "理雅各与三名华人学生"
+    },
+    "caption": {
+      "en": "The group portrait links a missionary and Chinese students. Compare the printed translation to see the kinds of texts used in cultural exchange.",
+      "zh-HK": "合像把傳教士與華人學生聯繫起來。對照譯本可了解文化交流所用的文本。",
+      "zh-CN": "合像把传教士与华人学生联系起来。对照译本可了解文化交流所用的文本。"
+    },
+    "studyQuestion": {
+      "en": "What suggests learning across languages?",
+      "zh-HK": "甚麼線索顯示跨語言學習？",
+      "zh-CN": "甚么线索显示跨语言学习？"
+    },
+    "studyAnswer": {
+      "en": "The group portrait links a missionary and Chinese students. Compare the printed translation to see the kinds of texts used in cultural exchange.",
+      "zh-HK": "合像把傳教士與華人學生聯繫起來。對照譯本可了解文化交流所用的文本。",
+      "zh-CN": "合像把传教士与华人学生联系起来。对照译本可了解文化交流所用的文本。"
+    },
+    "credit": "John Cochran / After Henry Room",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Legge_missionary.jpg"
+  },
+  {
+    "id": "t8-source-79",
+    "topicId": "hong-kong-late-19th",
+    "section": "local-organisations",
+    "src": "history/t8-source-79.jpg",
+    "width": 605,
+    "height": 1050,
+    "alt": {
+      "en": "Chinese text and Legge’s translation, 1861",
+      "zh-HK": "1861年《論語》原文及理雅各譯文",
+      "zh-CN": "1861年《论语》原文及理雅各译文"
+    },
+    "title": {
+      "en": "Chinese text and Legge’s translation, 1861",
+      "zh-HK": "1861年《論語》原文及理雅各譯文",
+      "zh-CN": "1861年《论语》原文及理雅各译文"
+    },
+    "caption": {
+      "en": "An English translation made Chinese classics accessible to readers abroad. Missionary contact could also carry ideas out of China.",
+      "zh-HK": "英譯本讓海外讀者接觸中國經典，傳教士的交流也把中國思想帶到海外。",
+      "zh-CN": "英译本让海外读者接触中国经典，传教士的交流也把中国思想带到海外。"
+    },
+    "studyQuestion": {
+      "en": "In which direction did knowledge travel?",
+      "zh-HK": "知識向哪一方傳播？",
+      "zh-CN": "知识向哪一方传播？"
+    },
+    "studyAnswer": {
+      "en": "An English translation made Chinese classics accessible to readers abroad. Missionary contact could also carry ideas out of China.",
+      "zh-HK": "英譯本讓海外讀者接觸中國經典，傳教士的交流也把中國思想帶到海外。",
+      "zh-CN": "英译本让海外读者接触中国经典，传教士的交流也把中国思想带到海外。"
+    },
+    "credit": "James Legge",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lun_Yu_James_Legge_page121.jpg"
+  },
+  {
+    "id": "t8-source-59",
+    "topicId": "hong-kong-late-19th",
+    "section": "minorities",
+    "src": "history/t8-source-59.jpg",
+    "width": 356,
+    "height": 204,
+    "alt": {
+      "en": "Star Ferry in the early twentieth century",
+      "zh-HK": "二十世紀初的天星小輪",
+      "zh-CN": "二十世纪初的天星小轮"
+    },
+    "title": {
+      "en": "Star Ferry in the early twentieth century",
+      "zh-HK": "二十世紀初的天星小輪",
+      "zh-CN": "二十世纪初的天星小轮"
+    },
+    "caption": {
+      "en": "The later vessel shows a means of crossing the harbour. Earlier advertisements or timetables would be stronger evidence for starting dates and fares.",
+      "zh-HK": "這艘後期船隻展示渡海方法。要確定首航日期和票價，早期廣告或時間表是較有力的證據。",
+      "zh-CN": "这艘后期船只展示渡海方法。要确定首航日期和票价，早期广告或时间表是较有力的证据。"
+    },
+    "studyQuestion": {
+      "en": "Can this date the first ferry service?",
+      "zh-HK": "此圖能確定渡輪首航年份嗎？",
+      "zh-CN": "此图能确定渡轮首航年份吗？"
+    },
+    "studyAnswer": {
+      "en": "The later vessel shows a means of crossing the harbour. Earlier advertisements or timetables would be stronger evidence for starting dates and fares.",
+      "zh-HK": "這艘後期船隻展示渡海方法。要確定首航日期和票價，早期廣告或時間表是較有力的證據。",
+      "zh-CN": "这艘后期船只展示渡海方法。要确定首航日期和票价，早期广告或时间表是较有力的证据。"
+    },
+    "credit": "原攝影者不明。",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%97%A9%E6%9C%9F%E7%9A%84%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA.PNG"
+  },
+  {
+    "id": "t8-source-70",
+    "topicId": "hong-kong-late-19th",
+    "section": "minorities",
+    "src": "history/t8-source-70.jpg",
+    "width": 675,
+    "height": 1000,
+    "alt": {
+      "en": "Robert Ho Tung, early twentieth century",
+      "zh-HK": "二十世紀初的何東",
+      "zh-CN": "二十世纪初的何东"
+    },
+    "title": {
+      "en": "Robert Ho Tung, early twentieth century",
+      "zh-HK": "二十世紀初的何東",
+      "zh-CN": "二十世纪初的何东"
+    },
+    "caption": {
+      "en": "A comprador such as Ho Tung assessed local credit and introduced trading partners. A portrait alone cannot reveal those relationships.",
+      "zh-HK": "何東等買辦評估本地信用，介紹交易伙伴。單憑肖像看不見這些關係。",
+      "zh-CN": "何东等买办评估本地信用，介绍交易伙伴。单凭肖像看不见这些关系。"
+    },
+    "studyQuestion": {
+      "en": "Why might a firm hire a bilingual intermediary?",
+      "zh-HK": "商行為何聘用通曉雙語的中介人？",
+      "zh-CN": "商行为何聘用通晓双语的中介人？"
+    },
+    "studyAnswer": {
+      "en": "A comprador such as Ho Tung assessed local credit and introduced trading partners. A portrait alone cannot reveal those relationships.",
+      "zh-HK": "何東等買辦評估本地信用，介紹交易伙伴。單憑肖像看不見這些關係。",
+      "zh-CN": "何东等买办评估本地信用，介绍交易伙伴。单凭肖像看不见这些关系。"
+    },
+    "credit": "Unknown photographer",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_Robert_Ho_Tung_Bosman.jpg"
+  },
+  {
+    "id": "t8-source-73",
+    "topicId": "hong-kong-late-19th",
+    "section": "minorities",
+    "src": "history/t8-source-73.jpg",
+    "width": 629,
+    "height": 903,
+    "alt": {
+      "en": "Paul Chater, around 1903",
+      "zh-HK": "約1903年的遮打",
+      "zh-CN": "约1903年的遮打"
+    },
+    "title": {
+      "en": "Paul Chater, around 1903",
+      "zh-HK": "約1903年的遮打",
+      "zh-CN": "约1903年的遮打"
+    },
+    "caption": {
+      "en": "Compare company records with council proceedings. His roles in reclamation and public life overlapped, raising questions about who benefited from development.",
+      "zh-HK": "比較公司紀錄和議會會議錄。他兼涉填海及公共事務，值得追問發展令誰受惠。",
+      "zh-CN": "比较公司纪录和议会会议录。他兼涉填海及公共事务，值得追问发展令谁受惠。"
+    },
+    "studyQuestion": {
+      "en": "Which records might explain his influence?",
+      "zh-HK": "哪些紀錄有助解釋他的影響力？",
+      "zh-CN": "哪些纪录有助解释他的影响力？"
+    },
+    "studyAnswer": {
+      "en": "Compare company records with council proceedings. His roles in reclamation and public life overlapped, raising questions about who benefited from development.",
+      "zh-HK": "比較公司紀錄和議會會議錄。他兼涉填海及公共事務，值得追問發展令誰受惠。",
+      "zh-CN": "比较公司纪录和议会会议录。他兼涉填海及公共事务，值得追问发展令谁受惠。"
+    },
+    "credit": "James Jordon",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chatchick_Paul_Chater.png"
+  },
+  {
+    "id": "t8-source-81",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "src": "history/t8-source-81.jpg",
+    "width": 699,
+    "height": 1050,
+    "alt": {
+      "en": "John Bowring, lithograph of 1857",
+      "zh-HK": "1857年寶寧石印像",
+      "zh-CN": "1857年宝宁石印像"
+    },
+    "title": {
+      "en": "John Bowring, lithograph of 1857",
+      "zh-HK": "1857年寶寧石印像",
+      "zh-CN": "1857年宝宁石印像"
+    },
+    "caption": {
+      "en": "The print identifies the governor. Compare his dispatches with Qing accounts of the Arrow incident to test his claim of an insult to Britain.",
+      "zh-HK": "版畫辨認港督身分。應把他的公函與清方對亞羅號事件的記述比較，檢驗他聲稱英國受辱的說法。",
+      "zh-CN": "版画辨认港督身分。应把他的公函与清方对亚罗号事件的记述比较，检验他声称英国受辱的说法。"
+    },
+    "studyQuestion": {
+      "en": "Can a likeness tell us why Bowring favoured military action?",
+      "zh-HK": "肖像可說明寶寧支持動武的原因嗎？",
+      "zh-CN": "肖像可说明宝宁支持动武的原因吗？"
+    },
+    "studyAnswer": {
+      "en": "The print identifies the governor. Compare his dispatches with Qing accounts of the Arrow incident to test his claim of an insult to Britain.",
+      "zh-HK": "版畫辨認港督身分。應把他的公函與清方對亞羅號事件的記述比較，檢驗他聲稱英國受辱的說法。",
+      "zh-CN": "版画辨认港督身分。应把他的公函与清方对亚罗号事件的记述比较，检验他声称英国受辱的说法。"
+    },
+    "credit": "Lithographer H. Maguire; M. & N. Hanhart Printer; Publisher John W. Parker and Son, London",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_John_Bowring.jpg"
   }
 ]

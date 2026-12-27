@@ -1,0 +1,80 @@
+---
+import Base from '../layouts/Base.astro';
+import {curriculum, picturesById, studyMaps, getCurriculumTopic, topicPath, uiText, allTopics} from '../lib/data';
+import {localeHref} from '../lib/i18n';
+import type {Locale} from '../lib/types';
+interface Props {locale:Locale}
+const {locale} = Astro.props;
+const t = (key:string)=>uiText(key,locale);
+const resources = [
+  ...allTopics.flatMap(t=>t.sections.flatMap(s=> (s.investigations??[]).map((task,i)=>({
+    type:'inquiry',topicId:t.id,title:task.source[locale],search:task.question[locale],image:'',anchor:'task-'+s.id+'-'+i
+  })))),
+  ...studyMaps.map(m=>({type:'atlasTitle',topicId:m.topicId,title:m.title[locale],search:m.points.map(p=>p.label[locale]).join(' '),image:'maps/'+m.base+'.svg',anchor:'map-'+m.id})),
+  ...Array.from(picturesById.values(),p=>({type:'pictureStudies',topicId:p.topicId,title:p.title[locale],search:p.caption[locale],image:p.src,anchor:'picture-'+p.id})),
+];
+---
+<Base locale={locale} title={t('collection')+' · '+t('siteTitle')} current="library" description={t('filterLibrary')}>
+  <h1>{t('collection')}</h1>
+  <form id="library-filter" hidden>
+    <label>{t('filterLibrary')}<input type="search" name="query" /></label>
+    <label>{t('filterTopic')}
+      <select name="topic">
+        <option value="">{t('anyTopic')}</option>
+        {curriculum.topics.map(topic=><option value={topic.id}>{topic.number}. {topic.name[locale]}</option>)}
+      </select>
+    </label>
+    <label>{t('collection')}
+      <select name="kind">
+        <option value="">{t('allItems')}</option>
+        {['pictureStudies','atlasTitle','inquiry'].map(k=><option value={k}>{t(k)}</option>)}
+      </select>
+    </label>
+    <button type="reset" class="secondary">{t('filterClear')}</button>
+  </form>
+  <p role="status">{t('resultCount')} <b id="hits">{resources.length}</b></p>
+  <ul class="library">
+    {resources.map(r=>{
+      const topic=getCurriculumTopic(r.topicId);
+      return <li data-kind={r.type} data-topic={topic.id} data-search={r.search}>
+        <a href={localeHref(locale,topicPath(topic),import.meta.env.BASE_URL)+'#'+r.anchor}>
+          {r.image && <img loading="lazy" alt="" src={import.meta.env.BASE_URL+r.image} />}
+          <span class="kicker">{t(r.type)} · {topic.grade.toUpperCase()}</span>
+          <strong>{r.title}</strong>
+          <small>{topic.name[locale]}</small>
+        </a>
+      </li>
+    })}
+  </ul>
+</Base>
+<script>
+  const form=document.querySelector<HTMLFormElement>('#library-filter')!;
+  form.hidden=false;
+  const cards=Array.from(document.querySelectorAll<HTMLElement>('.library li'));
+  function filter(){
+    const data=new FormData(form);
+    const term=String(data.get('query')).trim().toLowerCase();
+    let count=0;
+    for(const el of cards){
+      el.hidden=['kind','topic'].some(k=>data.get(k) && data.get(k)!==el.dataset[k])
+        || !(el.textContent+' '+el.dataset.search).toLowerCase().includes(term);
+      if(!el.hidden)count++;
+    }
+    document.querySelector('#hits')!.textContent=String(count);
+  }
+  form.addEventListener('input',filter);
+  form.addEventListener('reset',()=>requestAnimationFrame(filter));
+  form.addEventListener('submit',e=>e.preventDefault());
+  filter();
+</script>
+<style>
+  form:not([hidden]) {display:flex;flex-wrap:wrap;gap:1rem;align-items:end}
+  label {flex:1 1 13rem;min-width:0}
+  input,select {display:block;width:100%;min-height:44px;padding:.45rem;font:inherit}
+  .library {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(15rem,100%),1fr));gap:1.2rem;padding:0;list-style:none}
+  .library a {display:flex;flex-direction:column;gap:.5rem;background:var(--sheet);border:1px solid var(--line);padding:1rem;text-decoration:none;height:100%}
+  .library a:hover {border-color:var(--teal)}
+  img {width:100%;height:11rem;object-fit:contain;background:var(--paper)}
+  strong {font: bold 1.2rem var(--serif)}
+  small {color:var(--muted)}
+</style>

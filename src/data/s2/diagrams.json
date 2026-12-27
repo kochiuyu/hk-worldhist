@@ -289,5 +289,220 @@
         "zh-CN": "联邦胜利"
       }
     }
+  },
+  {
+    "id": "harbour-control",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "kind": "flow",
+    "title": {
+      "en": "Who controlled the harbour?",
+      "zh-HK": "誰控制海港？",
+      "zh-CN": "谁控制海港？"
+    },
+    "caption": {
+      "en": "An island base left the opposite shore outside British control.",
+      "zh-HK": "英國取得島嶼據點後，對岸仍未受其管治。",
+      "zh-CN": "英国取得岛屿据点后，对岸仍未受其管治。"
+    },
+    "labels": {
+      "s1": {
+        "en": "1842 • Island",
+        "zh-HK": "1842 港島",
+        "zh-CN": "1842 港岛"
+      },
+      "s2": {
+        "en": "1860 • Southern Kowloon",
+        "zh-HK": "1860 九龍南部",
+        "zh-CN": "1860 九龙南部"
+      },
+      "s3": {
+        "en": "Two shores",
+        "zh-HK": "兩岸",
+        "zh-CN": "两岸"
+      },
+      "s4": {
+        "en": "Defence concerns",
+        "zh-HK": "防務考慮",
+        "zh-CN": "防务考虑"
+      },
+      "s5": {
+        "en": "1898 • Lease",
+        "zh-HK": "1898 租借",
+        "zh-CN": "1898 租借"
+      }
+    }
+  },
+  {
+    "id": "trade-credit",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "kind": "flow",
+    "title": {
+      "en": "A cargo on credit",
+      "zh-HK": "信貸與貨運",
+      "zh-CN": "信贷与货运"
+    },
+    "caption": {
+      "en": "A bank bridged the interval between purchase and final payment.",
+      "zh-HK": "銀行填補購貨至收到貨款的資金缺口。",
+      "zh-CN": "银行填补购货至收到货款的资金缺口。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Order tea",
+        "zh-HK": "訂茶",
+        "zh-CN": "订茶"
+      },
+      "s2": {
+        "en": "Borrow funds",
+        "zh-HK": "借款",
+        "zh-CN": "借款"
+      },
+      "s3": {
+        "en": "Pay growers",
+        "zh-HK": "付款予茶農",
+        "zh-CN": "付款予茶农"
+      },
+      "s4": {
+        "en": "Ship and sell",
+        "zh-HK": "運銷",
+        "zh-CN": "运销"
+      },
+      "s5": {
+        "en": "Repay loan",
+        "zh-HK": "還款",
+        "zh-CN": "还款"
+      }
+    }
+  },
+  {
+    "id": "port-work",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "kind": "flow",
+    "title": {
+      "en": "Beyond the wharf",
+      "zh-HK": "碼頭以外",
+      "zh-CN": "码头以外"
+    },
+    "caption": {
+      "en": "A ship’s visit generated work on land even when its cargo was going elsewhere.",
+      "zh-HK": "即使貨物只經轉運，船舶停靠也會帶來岸上工作。",
+      "zh-CN": "即使货物只经转运，船舶停靠也会带来岸上工作。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Arrival",
+        "zh-HK": "抵港",
+        "zh-CN": "抵港"
+      },
+      "s2": {
+        "en": "Lighter boats",
+        "zh-HK": "駁船",
+        "zh-CN": "驳船"
+      },
+      "s3": {
+        "en": "Warehouse",
+        "zh-HK": "貨倉",
+        "zh-CN": "货仓"
+      },
+      "s4": {
+        "en": "Sorting",
+        "zh-HK": "分類",
+        "zh-CN": "分类"
+      },
+      "s5": {
+        "en": "Re-export",
+        "zh-HK": "轉口",
+        "zh-CN": "转口"
+      }
+    }
+  },
+  {
+    "id": "plague-chain",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "kind": "flow",
+    "title": {
+      "en": "One route of plague transmission",
+      "zh-HK": "鼠疫的一條傳播途徑",
+      "zh-CN": "鼠疫的一条传播途径"
+    },
+    "caption": {
+      "en": "Removing rodent food and controlling fleas can interrupt this sequence.",
+      "zh-HK": "清除鼠糧及控制跳蚤有助中斷此傳播鏈。",
+      "zh-CN": "清除鼠粮及控制跳蚤有助中断此传播链。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Infected rat",
+        "zh-HK": "帶菌老鼠",
+        "zh-CN": "带菌老鼠"
+      },
+      "s2": {
+        "en": "Flea feeds",
+        "zh-HK": "跳蚤吸血",
+        "zh-CN": "跳蚤吸血"
+      },
+      "s3": {
+        "en": "Rat dies",
+        "zh-HK": "老鼠死亡",
+        "zh-CN": "老鼠死亡"
+      },
+      "s4": {
+        "en": "Flea bites person",
+        "zh-HK": "跳蚤叮人",
+        "zh-CN": "跳蚤叮人"
+      },
+      "s5": {
+        "en": "Human infection",
+        "zh-HK": "人受感染",
+        "zh-CN": "人受感染"
+      }
+    }
+  },
+  {
+    "id": "relief",
+    "topicId": "hong-kong-late-19th",
+    "section": "local-organisations",
+    "kind": "flow",
+    "title": {
+      "en": "Organising relief",
+      "zh-HK": "組織賑濟",
+      "zh-CN": "组织赈济"
+    },
+    "caption": {
+      "en": "Merchant networks could pool resources in emergencies.",
+      "zh-HK": "商人網絡可在危急時集合資源。",
+      "zh-CN": "商人网络可在危急时集合资源。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Appeal",
+        "zh-HK": "呼籲",
+        "zh-CN": "呼吁"
+      },
+      "s2": {
+        "en": "Donations",
+        "zh-HK": "捐款",
+        "zh-CN": "捐款"
+      },
+      "s3": {
+        "en": "Buy supplies",
+        "zh-HK": "採購物資",
+        "zh-CN": "采购物资"
+      },
+      "s4": {
+        "en": "Distribution",
+        "zh-HK": "派發",
+        "zh-CN": "派发"
+      },
+      "s5": {
+        "en": "Report accounts",
+        "zh-HK": "交代帳目",
+        "zh-CN": "交代帐目"
+      }
+    }
   }
 ]

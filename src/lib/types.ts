@@ -39,7 +39,16 @@ export interface CurriculumFile {
   topics: CurriculumTopic[];
 }
 
+export interface Investigation {
+  source: Localized;
+  url: string;
+  reading: Localized;
+  question: Localized;
+  answer: Localized;
+}
+
 export interface StudySection {
+  investigations?: Investigation[];
   id: string;
   heading: Localized;
   part: 'foundation' | 'extended';
@@ -63,6 +72,7 @@ export interface TopicContent {
 }
 
 export interface FigureRecord {
+  portrait?: string;
   id: string;
   grade: GradeId;
   topicIds: string[];
@@ -142,6 +152,7 @@ export interface QuizSet {
 }
 
 export interface PictureStudy {
+  section?: string;
   id: string;
   topicId: string;
   src: string;

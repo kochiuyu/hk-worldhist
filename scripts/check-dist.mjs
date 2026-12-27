@@ -54,6 +54,7 @@ const localePrefixes = ['', 'zh-hk/', 'zh-cn/'];
 const expected = [];
 for (const prefix of localePrefixes) {
   expected.push(`${prefix}`);
+  expected.push(prefix+'library/');
   expected.push(`${prefix}s1/`);
   expected.push(`${prefix}s2/`);
   expected.push(`${prefix}s3/`);

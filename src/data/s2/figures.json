@@ -569,7 +569,8 @@
       "zh-HK": "《南京條約》。",
       "zh-CN": "《南京条约》。"
     },
-    "noteAnchor": "colonial-rule"
+    "noteAnchor": "colonial-rule",
+    "portrait": "t8-source-8"
   },
   {
     "id": "james-legge",
@@ -607,7 +608,8 @@
       "zh-HK": "教育和翻譯中國經典。",
       "zh-CN": "教育和翻译中国经典。"
     },
-    "noteAnchor": "local-organisations"
+    "noteAnchor": "local-organisations",
+    "portrait": "t8-source-78"
   },
   {
     "id": "ho-tung",
@@ -646,7 +648,8 @@
       "zh-CN": "部分华人和欧亚精英可以致富，但正式政治权力仍然有限。"
     },
     "noteAnchor": "minorities",
-    "extended": true
+    "extended": true,
+    "portrait": "t8-source-70"
   },
   {
     "id": "paul-chater",
@@ -685,6 +688,235 @@
       "zh-CN": "他显示少数族裔商人对港口城市的贡献。"
     },
     "noteAnchor": "minorities",
-    "extended": true
+    "extended": true,
+    "portrait": "t8-source-73"
+  },
+  {
+    "id": "lin-zexu",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "Lin Zexu",
+      "zh-HK": "林則徐",
+      "zh-CN": "林则徐"
+    },
+    "dates": {
+      "en": "1785–1850",
+      "zh-HK": "1785–1850",
+      "zh-CN": "1785–1850"
+    },
+    "role": {
+      "en": "Qing imperial commissioner",
+      "zh-HK": "清朝欽差大臣",
+      "zh-CN": "清朝钦差大臣"
+    },
+    "significance": {
+      "en": "Lin ordered merchants to surrender opium in Canton in 1839. Its destruction at Humen challenged a profitable illegal trade. Britain chose military force to defend commercial and diplomatic interests.",
+      "zh-HK": "林則徐於1839年在廣州命商人交出鴉片，虎門銷煙打擊利潤豐厚的非法貿易。英國選擇動武維護商業及外交利益。",
+      "zh-CN": "林则徐于1839年在广州命商人交出鸦片，虎门销烟打击利润丰厚的非法贸易。英国选择动武维护商业及外交利益。"
+    },
+    "noteAnchor": "colonial-rule",
+    "portrait": "t8-source-15"
+  },
+  {
+    "id": "prince-gong",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "Prince Gong (Yixin)",
+      "zh-HK": "恭親王奕訢",
+      "zh-CN": "恭亲王奕䜣"
+    },
+    "dates": {
+      "en": "1833–1898",
+      "zh-HK": "1833–1898",
+      "zh-CN": "1833–1898"
+    },
+    "role": {
+      "en": "Qing negotiator",
+      "zh-HK": "清朝議約代表",
+      "zh-CN": "清朝议约代表"
+    },
+    "significance": {
+      "en": "When the emperor fled Beijing, Yixin negotiated with the invading powers. The British convention he signed in 1860 extended colonial control across the harbour. He later headed a new office for foreign affairs.",
+      "zh-HK": "皇帝離京後，奕訢與入侵列強談判。他在1860年簽署的中英條約使殖民管治伸延至對岸。其後他主持總理衙門，處理外交事務。",
+      "zh-CN": "皇帝离京后，奕䜣与入侵列强谈判。他在1860年签署的中英条约使殖民管治伸延至对岸。其后他主持总理衙门，处理外交事务。"
+    },
+    "noteAnchor": "colonial-rule",
+    "portrait": "t8-source-26"
+  },
+  {
+    "id": "thomas-sutherland",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "Thomas Sutherland",
+      "zh-HK": "蘇石蘭",
+      "zh-CN": "苏石兰"
+    },
+    "dates": {
+      "en": "1834–1922",
+      "zh-HK": "1834–1922",
+      "zh-CN": "1834–1922"
+    },
+    "role": {
+      "en": "Shipping executive",
+      "zh-HK": "航運業經理",
+      "zh-CN": "航运业经理"
+    },
+    "significance": {
+      "en": "While working for P&O, Sutherland saw how merchants relied on banks based overseas. He helped organise the Hongkong and Shanghai Banking Corporation, which opened in Hong Kong in 1865 to finance regional trade.",
+      "zh-HK": "蘇石蘭任職鐵行輪船公司時，發現商人依賴海外銀行。他協助籌辦香港上海滙豐銀行，該行於1865年在香港開業，為區內貿易融資。",
+      "zh-CN": "苏石兰任职铁行轮船公司时，发现商人依赖海外银行。他协助筹办香港上海汇丰银行，该行于1865年在香港开业，为区内贸易融资。"
+    },
+    "noteAnchor": "economy-livelihood"
+  },
+  {
+    "id": "yersin",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "Alexandre Yersin",
+      "zh-HK": "耶爾森",
+      "zh-CN": "耶尔森"
+    },
+    "dates": {
+      "en": "1863–1943",
+      "zh-HK": "1863–1943",
+      "zh-CN": "1863–1943"
+    },
+    "role": {
+      "en": "Bacteriologist",
+      "zh-HK": "細菌學家",
+      "zh-CN": "细菌学家"
+    },
+    "significance": {
+      "en": "Working in a makeshift laboratory during the 1894 epidemic, Yersin examined swollen lymph nodes. He found a similar organism in rats, a clue connecting animal deaths with human disease.",
+      "zh-HK": "1894年疫症期間，耶爾森在臨時化驗室檢查腫大的淋巴結。他在老鼠身上發現相似的微生物，為老鼠死亡和人類患病的關係提供線索。",
+      "zh-CN": "1894年疫症期间，耶尔森在临时化验室检查肿大的淋巴结。他在老鼠身上发现相似的微生物，为老鼠死亡和人类患病的关系提供线索。"
+    },
+    "noteAnchor": "economy-livelihood",
+    "portrait": "t8-source-42"
+  },
+  {
+    "id": "wu-tingfang",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "Ng Choy (Wu Tingfang)",
+      "zh-HK": "伍廷芳（伍才）",
+      "zh-CN": "伍廷芳（伍才）"
+    },
+    "dates": {
+      "en": "1842–1922",
+      "zh-HK": "1842–1922",
+      "zh-CN": "1842–1922"
+    },
+    "role": {
+      "en": "Barrister and legislator",
+      "zh-HK": "大律師兼議員",
+      "zh-CN": "大律师兼议员"
+    },
+    "significance": {
+      "en": "Trained in English law, Ng Choy served as the first Chinese unofficial member of the Legislative Council in 1880. His appointment opened a channel to the government for some Chinese interests while leaving the franchise unchanged.",
+      "zh-HK": "伍廷芳研習英國法律，1880年成為定例局首位華人非官守議員。他獲委任，為部分華人利益提供溝通渠道，並沒有改變選舉權。",
+      "zh-CN": "伍廷芳研习英国法律，1880年成为定例局首位华人非官守议员。他获委任，为部分华人利益提供沟通渠道，并没有改变选举权。"
+    },
+    "noteAnchor": "local-organisations"
+  },
+  {
+    "id": "dorabjee",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "Dorabjee Naorojee Mithaiwala",
+      "zh-HK": "米泰華拉",
+      "zh-CN": "米泰华拉"
+    },
+    "dates": {
+      "en": "In Hong Kong from 1852, ferry business sold in 1898",
+      "zh-HK": "1852年抵港，1898年出售渡輪業務",
+      "zh-CN": "1852年抵港，1898年出售渡轮业务"
+    },
+    "role": {
+      "en": "Parsi entrepreneur",
+      "zh-HK": "巴斯商人",
+      "zh-CN": "巴斯商人"
+    },
+    "significance": {
+      "en": "Dorabjee developed a steam ferry business linking Kowloon with the island. His company passed into new hands in 1898. The Star Ferry grew from that business as more people crossed for work.",
+      "zh-HK": "米泰華拉經營接駁九龍與港島的蒸汽渡輪業務，1898年公司易手。隨着渡海上班的人增加，業務發展成天星小輪。",
+      "zh-CN": "米泰华拉经营接驳九龙与港岛的蒸汽渡轮业务，1898年公司易手。随着渡海上班的人增加，业务发展成天星小轮。"
+    },
+    "noteAnchor": "minorities"
+  },
+  {
+    "id": "belilios",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "Emanuel Belilios",
+      "zh-HK": "庇理羅士",
+      "zh-CN": "庇理罗士"
+    },
+    "dates": {
+      "en": "1837–1905",
+      "zh-HK": "1837–1905",
+      "zh-CN": "1837–1905"
+    },
+    "role": {
+      "en": "Merchant and education benefactor",
+      "zh-HK": "商人及教育捐助者",
+      "zh-CN": "商人及教育捐助者"
+    },
+    "significance": {
+      "en": "A Jewish merchant born in Calcutta, Belilios made money in the opium trade and donated funds for girls’ education in Hong Kong. His career raises questions about the sources and uses of commercial wealth.",
+      "zh-HK": "庇理羅士是生於加爾各答的猶太商人，靠鴉片貿易致富，捐款支持香港女子教育。他的經歷讓人反思商業財富的來源和用途。",
+      "zh-CN": "庇理罗士是生于加尔各答的犹太商人，靠鸦片贸易致富，捐款支持香港女子教育。他的经历让人反思商业财富的来源和用途。"
+    },
+    "noteAnchor": "minorities"
+  },
+  {
+    "id": "john-bowring",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "name": {
+      "en": "John Bowring",
+      "zh-HK": "寶寧",
+      "zh-CN": "宝宁"
+    },
+    "dates": {
+      "en": "1792–1872",
+      "zh-HK": "1792–1872",
+      "zh-CN": "1792–1872"
+    },
+    "role": {
+      "en": "Fourth governor",
+      "zh-HK": "第四任港督",
+      "zh-CN": "第四任港督"
+    },
+    "significance": {
+      "en": "Bowring pressed for wider British access to China. During the Arrow incident of 1856 he demanded redress from the authorities in Canton and supported the use of military force. The dispute helped trigger the Second Opium War.",
+      "zh-HK": "寶寧要求擴大英國在華通商權。1856年亞羅號事件中，他要求廣州當局作出補償並支持動武，糾紛引發第二次鴉片戰爭。",
+      "zh-CN": "宝宁要求扩大英国在华通商权。1856年亚罗号事件中，他要求广州当局作出补偿并支持动武，纠纷引发第二次鸦片战争。"
+    },
+    "noteAnchor": "colonial-rule",
+    "portrait": "t8-source-81"
   }
 ]

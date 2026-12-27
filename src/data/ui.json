@@ -185,5 +185,20 @@
   "showDefinitions": { "en": "Show all definitions", "zh-HK": "顯示所有解釋", "zh-CN": "显示所有解释" },
   "showDefinition": { "en": "Reveal definition", "zh-HK": "查看解釋", "zh-CN": "查看解释" },
   "profile": { "en": "View profile", "zh-HK": "人物詳情", "zh-CN": "人物详情" },
-  "evidenceHint": { "en": "Consider the evidence", "zh-HK": "試想一想", "zh-CN": "试想一想" }
+  "evidenceHint": { "en": "Consider the evidence", "zh-HK": "試想一想", "zh-CN": "试想一想" },
+  "inquiry": {"en": "Source investigation", "zh-HK": "史料探究", "zh-CN": "史料探究"},
+  "draftHint": {"en": "Draft your response here. It disappears when you leave.", "zh-HK": "在此草擬答案，離開網頁後不會保留。", "zh-CN": "在此草拟答案，离开网页后不会保留。"},
+  "model": {"en": "Model response and marking guide", "zh-HK": "參考答案及評分指引", "zh-CN": "参考答案及评分指引"},
+  "rubric": {"en": "Self-assessment · 4 marks", "zh-HK": "自評・共4分", "zh-CN": "自评・共4分"},
+  "claim": {"en": "1 · State a conclusion that answers the question.", "zh-HK": "1分・提出回應題目的結論。", "zh-CN": "1分・提出回应题目的结论。"},
+  "evidence": {"en": "2 · Explain how two specific details support your reasoning (1 each).", "zh-HK": "2分・解釋兩項具體細節如何支持論點（各1分）。", "zh-CN": "2分・解释两项具体细节如何支持论点（各1分）。"},
+  "limits": {"en": "1 · Explain a limitation or an alternative interpretation.", "zh-HK": "1分・解釋一項局限或另一種詮釋。", "zh-CN": "1分・解释一项局限或另一种诠释。"},
+  "collection": {"en": "Study library", "zh-HK": "學習資源庫", "zh-CN": "学习资源库"},
+  "filterLibrary": {"en": "Search by title, place or topic", "zh-HK": "搜尋標題、地點或課題", "zh-CN": "搜寻标题、地点或课题"},
+  "zoomMap": {"en": "Enlarge map", "zh-HK": "放大地圖", "zh-CN": "放大地图"},
+  "progressText": {"en": "Reading progress", "zh-HK": "閱讀進度", "zh-CN": "阅读进度"},
+  "anyTopic": {"en": "All topics", "zh-HK": "全部課題", "zh-CN": "全部课题"},
+  "allItems": {"en": "All resources", "zh-HK": "全部資源", "zh-CN": "全部资源"},
+  "closeImage": {"en": "Close image", "zh-HK": "關閉圖片", "zh-CN": "关闭图片"},
+  "evidenceLab": {"en": "Written practice", "zh-HK": "寫作練習", "zh-CN": "写作练习"}
 }

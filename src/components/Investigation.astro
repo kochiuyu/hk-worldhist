@@ -1,0 +1,27 @@
+---
+import {uiText} from '../lib/data';
+import type {Locale, Investigation} from '../lib/types';
+interface Props { task: Investigation; locale: Locale }
+const { task, locale } = Astro.props;
+---
+<article class="enquiry">
+  <p class="kicker">{uiText('inquiry',locale)}</p>
+  <h4><a href={task.url}>{task.source[locale]} ↗</a></h4>
+  <p>{task.reading[locale]}</p>
+  <label>{task.question[locale]}
+    <textarea rows="5" autocomplete="off" placeholder={uiText('draftHint',locale)}></textarea>
+  </label>
+  <details data-print-expand>
+    <summary>{uiText('model',locale)}</summary>
+    <p>{task.answer[locale]}</p>
+    <strong>{uiText('rubric',locale)}</strong>
+    <ul>{['claim','evidence','limits'].map(k=><li>{uiText(k,locale)}</li>)}</ul>
+  </details>
+</article>
+<style>
+  article { padding:clamp(1rem,3vw,2rem); margin:1rem 0; background:var(--sheet); border-left:4px solid var(--teal); }
+  h4 {font: bold 1.3rem var(--serif); margin:.3rem 0}
+  label,summary {font-weight:600}
+  textarea {display:block; width:100%; margin:.7rem 0; padding:.7rem; font:inherit; font-weight:400; border:1px solid var(--line); resize:vertical}
+  summary {cursor:pointer;color:var(--teal);padding:.7rem 0}
+</style>

@@ -852,5 +852,298 @@
         }
       }
     ]
+  },
+  {
+    "id": "hk-1842",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "base": "hong-kong",
+    "era": {
+      "en": "1842",
+      "zh-HK": "1842",
+      "zh-CN": "1842"
+    },
+    "label": {
+      "en": "1842 Island base",
+      "zh-HK": "1842 港島據點",
+      "zh-CN": "1842 港岛据点"
+    },
+    "title": {
+      "en": "1842 Island base",
+      "zh-HK": "1842 港島據點",
+      "zh-CN": "1842 港岛据点"
+    },
+    "reading": {
+      "en": "The island port faced Qing territory across the water.",
+      "zh-HK": "島上港口與清朝管治的地方隔海相望。",
+      "zh-CN": "岛上港口与清朝管治的地方隔海相望。"
+    },
+    "question": {
+      "en": "Was the opposite bank ceded too?",
+      "zh-HK": "對岸也一併割讓嗎？",
+      "zh-CN": "对岸也一并割让吗？"
+    },
+    "answer": {
+      "en": "No. Article III names Hong Kong Island.",
+      "zh-HK": "沒有。第三條只列香港島。",
+      "zh-CN": "没有。第三条只列香港岛。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 212.7,
+        "y": 214.8,
+        "dx": -8,
+        "dy": 17,
+        "label": {
+          "en": "Victoria",
+          "zh-HK": "維多利亞城",
+          "zh-CN": "维多利亚城"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "hk-1860",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "base": "hong-kong",
+    "era": {
+      "en": "1860",
+      "zh-HK": "1860",
+      "zh-CN": "1860"
+    },
+    "label": {
+      "en": "1860 Two shores",
+      "zh-HK": "1860 海港兩岸",
+      "zh-CN": "1860 海港两岸"
+    },
+    "title": {
+      "en": "1860 Two shores",
+      "zh-HK": "1860 海港兩岸",
+      "zh-CN": "1860 海港两岸"
+    },
+    "reading": {
+      "en": "The additional land included Kowloon south of today’s Boundary Street and Stonecutters Island.",
+      "zh-HK": "新增土地包括今日界限街以南的九龍和昂船洲。",
+      "zh-CN": "新增土地包括今日界限街以南的九龙和昂船洲。"
+    },
+    "question": {
+      "en": "Why did Tsim Sha Tsui matter?",
+      "zh-HK": "尖沙咀為何重要？",
+      "zh-CN": "尖沙咀为何重要？"
+    },
+    "answer": {
+      "en": "It overlooked shipping facing Victoria City.",
+      "zh-HK": "從該處可監察維多利亞城對開的航運。",
+      "zh-CN": "从该处可监察维多利亚城对开的航运。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 212.7,
+        "y": 214.8,
+        "dx": -8,
+        "dy": 17,
+        "label": {
+          "en": "Victoria",
+          "zh-HK": "維多利亞城",
+          "zh-CN": "维多利亚城"
+        }
+      },
+      {
+        "type": "site",
+        "x": 222.9,
+        "y": 205.5,
+        "dx": 9,
+        "dy": -6,
+        "label": {
+          "en": "Tsim Sha Tsui",
+          "zh-HK": "尖沙咀",
+          "zh-CN": "尖沙咀"
+        }
+      },
+      {
+        "type": "site",
+        "x": 201.3,
+        "y": 186.0,
+        "dx": -9,
+        "dy": -13,
+        "label": {
+          "en": "Stonecutters I.",
+          "zh-HK": "昂船洲",
+          "zh-CN": "昂船洲"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "hk-1898",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "base": "hong-kong",
+    "era": {
+      "en": "1898",
+      "zh-HK": "1898",
+      "zh-CN": "1898"
+    },
+    "label": {
+      "en": "1898 A leased hinterland",
+      "zh-HK": "1898 租借腹地",
+      "zh-CN": "1898 租借腹地"
+    },
+    "title": {
+      "en": "1898 A leased hinterland",
+      "zh-HK": "1898 租借腹地",
+      "zh-CN": "1898 租借腹地"
+    },
+    "reading": {
+      "en": "The lease included inland market towns and outlying islands. British administration began in 1899.",
+      "zh-HK": "租地包括內陸墟市和離島。英國於1899年開始接管。",
+      "zh-CN": "租地包括内陆墟市和离岛。英国于1899年开始接管。"
+    },
+    "question": {
+      "en": "Which new places were far from the commercial centre?",
+      "zh-HK": "哪些新增地點遠離商業中心？",
+      "zh-CN": "哪些新增地点远离商业中心？"
+    },
+    "answer": {
+      "en": "Tai Po to the north and Tai O in the west.",
+      "zh-HK": "北面的太埔和西面的 大澳。",
+      "zh-CN": "北面的太埔和西面的 大澳。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 212.7,
+        "y": 214.8,
+        "dx": -8,
+        "dy": 17,
+        "label": {
+          "en": "Victoria",
+          "zh-HK": "維多利亞城",
+          "zh-CN": "维多利亚城"
+        }
+      },
+      {
+        "type": "site",
+        "x": 222.9,
+        "y": 205.5,
+        "dx": 9,
+        "dy": -6,
+        "label": {
+          "en": "Tsim Sha Tsui",
+          "zh-HK": "尖沙咀",
+          "zh-CN": "尖沙咀"
+        }
+      },
+      {
+        "type": "site",
+        "x": 218.4,
+        "y": 93.7,
+        "dx": 9,
+        "dy": -6,
+        "label": {
+          "en": "Tai Po",
+          "zh-HK": "太埔",
+          "zh-CN": "太埔"
+        }
+      },
+      {
+        "type": "site",
+        "x": 25.4,
+        "y": 234.3,
+        "dx": 8,
+        "dy": 4,
+        "label": {
+          "en": "Tai O",
+          "zh-HK": "大澳",
+          "zh-CN": "大澳"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "delta-trade",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "base": "pearl-river-delta",
+    "era": {
+      "en": "1842–1898",
+      "zh-HK": "1842–1898",
+      "zh-CN": "1842–1898"
+    },
+    "label": {
+      "en": "Pearl River trade",
+      "zh-HK": "珠江貿易",
+      "zh-CN": "珠江贸易"
+    },
+    "title": {
+      "en": "Pearl River trade",
+      "zh-HK": "珠江貿易",
+      "zh-CN": "珠江贸易"
+    },
+    "reading": {
+      "en": "Ocean cargo could change to shallow-draught boats for upriver delivery.",
+      "zh-HK": "遠洋貨物可轉由吃水較淺的小船運到上游。",
+      "zh-CN": "远洋货物可转由吃水较浅的小船运到上游。"
+    },
+    "question": {
+      "en": "Why transfer cargo in Hong Kong?",
+      "zh-HK": "為何在香港轉運？",
+      "zh-CN": "为何在香港转运？"
+    },
+    "answer": {
+      "en": "A deep harbour served ocean vessels while smaller craft could navigate delta channels.",
+      "zh-HK": "深水港可供遠洋船停泊，小船則能駛入三角洲水道。",
+      "zh-CN": "深水港可供远洋船停泊，小船则能驶入三角洲水道。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 102.2,
+        "y": 57.9,
+        "dx": 10,
+        "dy": -5,
+        "label": {
+          "en": "Guangzhou",
+          "zh-HK": "廣州",
+          "zh-CN": "广州"
+        }
+      },
+      {
+        "type": "site",
+        "x": 164.4,
+        "y": 248.0,
+        "dx": -10,
+        "dy": 10,
+        "label": {
+          "en": "Macao",
+          "zh-HK": "澳門",
+          "zh-CN": "澳门"
+        }
+      },
+      {
+        "type": "site",
+        "x": 302.2,
+        "y": 230.4,
+        "dx": -10,
+        "dy": 18,
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        }
+      }
+    ],
+    "paths": [
+      {
+        "type": "trade",
+        "d": "M302 230 Q220 216 182 154 L150 91 102 58"
+      }
+    ]
   }
 ]

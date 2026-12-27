@@ -2,13 +2,14 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { getFigure, getCurriculumTopic, allFigures, uiText, topicPath } from '../lib/data';
+import { picturesById, getFigure, getCurriculumTopic, allFigures, uiText, topicPath } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale; figureId: string }
 const { locale, figureId } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const figure = getFigure(figureId);
+const portrait = figure.portrait && picturesById.get(figure.portrait);
 const related = allFigures.filter((person) => person.id !== figureId && person.topicIds.some((id) => figure.topicIds.includes(id)));
 const alt = locale === 'en' ? 'zh-HK' : 'en';
 ---
@@ -22,6 +23,10 @@ const alt = locale === 'en' ? 'zh-HK' : 'en';
     <p class="kicker">{getCurriculumTopic(figure.topicIds[0]).name[locale]}</p>
     <h1>{figure.name[locale]} <small lang={alt}>{figure.name[alt]}</small></h1>
     {figure.extended && <p><span class="badge ext">{uiText('extended', locale)}</span></p>}
+    {portrait && <figure>
+      <a href={base+portrait.src}><img src={base+portrait.src} alt={portrait.alt[locale]} width={portrait.width} height={portrait.height} /></a>
+      <figcaption><a href={portrait.sourceUrl}>{portrait.credit}</a> · {portrait.licence}</figcaption>
+    </figure>}
     <dl>
       <dt>{uiText('dates', locale)}</dt>
       <dd>{figure.dates[locale]}</dd>
@@ -58,6 +63,7 @@ const alt = locale === 'en' ? 'zh-HK' : 'en';
 </Base>
 
 <style>
+  figure {max-width:20rem;margin:1rem auto;font-size:.9rem} img {width:100%;height:auto}
   article { max-width: 48rem; }
   h1 small { display: inline-block; font-size: 0.6em; color: var(--teal); }
   dl { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem 1.5rem; padding: 1rem 0; border-block: 1px solid var(--line); }

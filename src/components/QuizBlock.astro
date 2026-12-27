@@ -62,7 +62,7 @@ const base = import.meta.env.BASE_URL;
           )}
           {picture && (
             <figure class="quiz-picture">
-              <img src={`${base}${picture.src}`} width={picture.width} height={picture.height}
+              <img loading="lazy" src={`${base}${picture.src}`} width={picture.width} height={picture.height}
                 alt={picture.alt[locale]} />
               <figcaption>
                 <a href={picture.sourceUrl}>{picture.credit}</a> · {picture.licence}

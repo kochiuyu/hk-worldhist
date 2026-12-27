@@ -28,7 +28,10 @@ const maps = mapsByTopic.get(topicId) ?? [];
     return (
       <figure id={id} class="map-view" data-map-view aria-labelledby={`${id}-title`}>
         <div class="drawing">
+          <label class="zoom no-print">{uiText('zoomMap',locale)} <input type="range" min="100" max="250" step="25" value="100" /></label>
+          <div class="viewport" tabindex="0">
           <MapDrawing locale={locale} map={map} id={id} recall />
+          </div>
           <div class="recall no-print" hidden>
             <button type="button" class="secondary" data-toggle-labels
               data-restore={uiText('mapRestore', locale)}>{uiText('mapConceal', locale)}</button>
@@ -93,6 +96,10 @@ const maps = mapsByTopic.get(topicId) ?? [];
       selectMap(a.hash);
     }));
     maps.forEach((map) => {
+      const zoom = map.querySelector<HTMLInputElement>('.zoom input')!;
+      zoom.addEventListener('input', () => {
+        map.querySelector<SVGElement>('.viewport svg')!.style.width = zoom.value + '%';
+      });
       const controls = map.querySelector<HTMLElement>('.recall')!;
       const toggle = controls.querySelector<HTMLButtonElement>('[data-toggle-labels]')!;
       const hideText = toggle.textContent;
@@ -129,6 +136,10 @@ const maps = mapsByTopic.get(topicId) ?? [];
 </script>
 
 <style>
+  .zoom { display:flex; align-items:center; gap:1rem; padding:.5rem; font-size:.92rem }
+  .viewport {overflow:auto}
+  .viewport :global(svg) {max-width:none}
+  @media print { .viewport :global(svg) {width:100%!important} }
   .atlas { scroll-margin-top: 1rem; margin: 2rem 0; }
   .switches { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 0.85rem; }
   .switches a {

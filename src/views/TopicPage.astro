@@ -1,4 +1,5 @@
 ---
+import Investigation from '../components/Investigation.astro';
 import FigureCard from '../components/FigureCard.astro';
 import TermLookup from '../components/TermLookup.astro';
 import { linkTerms } from '../lib/term-links.mjs';
@@ -13,7 +14,7 @@ import StudyDiagram from '../components/StudyDiagram.astro';
 import { localeHref } from '../lib/i18n';
 import {
   getCurriculumTopic, getQuizSet, getTopicContent, lessonLabel, topicsByGrade,
-  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic,
+  questionsForSet, allQuizSets, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic,
   diagramsByTopic, picturesByTopic, uiText, topicPath,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
@@ -51,6 +52,10 @@ const next = lessons[index + 1];
     { label: `${uiText('currentTopic', locale)} ${topic.number}` },
   ]} />
 
+  <dialog id="viewer">
+    <form method="dialog"><button>{uiText('closeImage',locale)} ×</button></form>
+    <img alt="" />
+  </dialog>
   <div class="lesson" data-lesson={topicId}>
     <header>
       <h1>{topic.name[locale]}</h1>
@@ -59,6 +64,7 @@ const next = lessons[index + 1];
     </header>
 
     <nav class="lesson-guide no-print" aria-label={uiText('contents', locale)}>
+      <progress class="reader-progress" max="100" value="0" aria-label={uiText('progressText',locale)}></progress>
       <details open>
         <summary>{uiText('contents', locale)}</summary>
         <ol>
@@ -116,6 +122,8 @@ const next = lessons[index + 1];
               <h4 id={`case-${section.id}`}>{section.caseStudy.title[locale]}</h4>
               {section.caseStudy.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
             </div>
+            {section.investigations?.map((task,j) => <div id={`task-${section.id}-${j}`}><Investigation {task} {locale} /></div>)}
+            <PictureStudy {locale} {topicId} section={section.id} />
             <SectionDates locale={locale} events={events.filter((event) => event.noteAnchor === section.id)} />
             {tables.filter((table) => table.section === section.id).map((table) => (
               <StudyTable table={table} locale={locale} />
@@ -178,6 +186,10 @@ const next = lessons[index + 1];
         <a href="#content">{uiText('toTop', locale)} ↑</a>
       </div>
       <div class="check-header">
+        <div class="links">
+          {allQuizSets.filter(set=>set.topicId===topicId && set.kind==='skill').map(set=>
+            <a href={localeHref(locale,'revision/'+set.id,base)}>{set.title[locale]} ({set.questionIds.length}) →</a>)}
+        </div>
         <h2 id="self-check">{uiText('topicQuiz', locale)}</h2>
         <a class="no-print" href={localeHref(locale, `revision/${quiz.id}`, base)}>{uiText('quizOnly', locale)} ↗</a>
       </div>
@@ -203,7 +215,34 @@ const next = lessons[index + 1];
   </nav>
 </Base>
 
+<script>
+  const viewer = document.querySelector<HTMLDialogElement>('#viewer')!;
+  if (viewer.showModal) document.querySelectorAll<HTMLAnchorElement>('[data-enlarge]').forEach(link=>{
+    link.addEventListener('click',event=>{
+      if(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const img=viewer.querySelector('img')!;
+      img.src=link.href;
+      img.alt=link.querySelector('img')!.alt;
+      viewer.showModal();
+    });
+  });
+  const reading = document.querySelector<HTMLElement>('.reading')!;
+  const bar = document.querySelector<HTMLProgressElement>('.reader-progress')!;
+  function updateReading() {
+    const bounds = reading.getBoundingClientRect();
+    bar.value = 100 * (innerHeight - bounds.top) / bounds.height;
+  }
+  updateReading();
+  window.addEventListener('scroll', updateReading, { passive: true });
+  window.addEventListener('resize', updateReading);
+</script>
 <style>
+  #viewer {border:none;background:var(--paper);padding:.75rem}
+  #viewer::backdrop {background:rgb(0 0 0 / .75)}
+  #viewer form {text-align:right}
+  #viewer img {display:block;max-height:77vh;max-width:85vw;object-fit:contain;margin:.5rem auto}
+  .reader-progress { display:block; width:100%;height:.4rem;accent-color:var(--teal) }
   .lesson { display: grid; grid-template-columns: minmax(0, 1fr) minmax(17rem, 29%); column-gap: clamp(2rem, 5vw, 5rem); }
   .lesson header, .reading { grid-column: 1; }
   .lesson-guide {
