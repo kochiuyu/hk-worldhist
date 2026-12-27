@@ -698,5 +698,2777 @@
     "credit": "chensiyuan",
     "licence": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_tai_o_hong_kong_2013.jpg"
+  },
+  {
+    "id": "t1-source-367",
+    "topicId": "human-needs",
+    "section": "stone-age",
+    "src": "history/t1-source-367.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "Stone spades and axes from Henan",
+      "zh-HK": "河南石鏟和石斧",
+      "zh-CN": "河南石铲和石斧"
+    },
+    "title": {
+      "en": "Stone spades and axes from Henan",
+      "zh-HK": "河南石鏟和石斧",
+      "zh-CN": "河南石铲和石斧"
+    },
+    "caption": {
+      "en": "Ground stone · Stone shaped by grinding and polishing.",
+      "zh-HK": "磨製石器・以研磨及拋光加工的石器。",
+      "zh-CN": "磨制石器・以研磨及抛光加工的石器。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate ground stone?",
+      "zh-HK": "這項史料如何幫助我們研究「磨製石器」？",
+      "zh-CN": "这项史料如何帮助我们研究「磨制石器」？"
+    },
+    "studyAnswer": {
+      "en": "A smooth cutting edge can be resharpened. Wear on that edge helps distinguish digging from woodcutting.",
+      "zh-HK": "平滑刃口可以重磨，磨損痕跡有助區分挖土和砍木用途。",
+      "zh-CN": "平滑刃口可以重磨，磨损痕迹有助区分挖土和砍木用途。"
+    },
+    "credit": "Gary Todd",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neolithic_Stone_Spades_%26_Axes.jpg"
+  },
+  {
+    "id": "t1-source-371",
+    "topicId": "human-needs",
+    "section": "stone-age",
+    "src": "history/t1-source-371.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Stone house at Skara Brae",
+      "zh-HK": "斯卡拉布雷石屋",
+      "zh-CN": "斯卡拉布雷石屋"
+    },
+    "title": {
+      "en": "Stone house at Skara Brae",
+      "zh-HK": "斯卡拉布雷石屋",
+      "zh-CN": "斯卡拉布雷石屋"
+    },
+    "caption": {
+      "en": "Sedentism · Living in one place for long periods.",
+      "zh-HK": "定居生活・長期居住於同一地點的生活方式。",
+      "zh-CN": "定居生活・长期居住于同一地点的生活方式。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate sedentism?",
+      "zh-HK": "這項史料如何幫助我們研究「定居生活」？",
+      "zh-CN": "这项史料如何帮助我们研究「定居生活」？"
+    },
+    "studyAnswer": {
+      "en": "Built-in beds and storage required labour that made sense if families expected to return repeatedly or remain.",
+      "zh-HK": "固定床位和儲物設施費工建造，反映住戶預期長住或經常回來。",
+      "zh-CN": "固定床位和储物设施费工建造，反映住户预期长住或经常回来。"
+    },
+    "credit": "Wknight94",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skara_Brae_house_1_5.jpg"
+  },
+  {
+    "id": "t1-source-343",
+    "topicId": "human-needs",
+    "section": "sources",
+    "src": "history/t1-source-343.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "Model of Jiangzhai village",
+      "zh-HK": "姜寨村落模型",
+      "zh-CN": "姜寨村落模型"
+    },
+    "title": {
+      "en": "Model of Jiangzhai village",
+      "zh-HK": "姜寨村落模型",
+      "zh-CN": "姜寨村落模型"
+    },
+    "caption": {
+      "en": "Reconstruction · A proposed form of something known only in part.",
+      "zh-HK": "復原模型・按殘存證據推想原貌的模型。",
+      "zh-CN": "复原模型・按残存证据推想原貌的模型。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate reconstruction?",
+      "zh-HK": "這項史料如何幫助我們研究「復原模型」？",
+      "zh-CN": "这项史料如何帮助我们研究「复原模型」？"
+    },
+    "studyAnswer": {
+      "en": "House foundations can establish a circular layout. Roof shapes require additional assumptions about materials and slope.",
+      "zh-HK": "屋基可證明環形布局，屋頂形狀則須推測材料和斜度。",
+      "zh-CN": "屋基可证明环形布局，屋顶形状则须推测材料和斜度。"
+    },
+    "credit": "Prof. Gary Lee Todd",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jiangzhai_settlement_model,_Yangshao_culture,_Lintong,_Shaanxi.jpg"
+  },
+  {
+    "id": "t1-source-305",
+    "topicId": "human-needs",
+    "section": "sources",
+    "src": "history/t1-source-305.jpg",
+    "width": 507,
+    "height": 1050,
+    "alt": {
+      "en": "Fayum mummy portrait",
+      "zh-HK": "法尤姆木乃伊肖像",
+      "zh-CN": "法尤姆木乃伊肖像"
+    },
+    "title": {
+      "en": "Fayum mummy portrait",
+      "zh-HK": "法尤姆木乃伊肖像",
+      "zh-CN": "法尤姆木乃伊肖像"
+    },
+    "caption": {
+      "en": "Anachronism · Placing evidence in the wrong historical period.",
+      "zh-HK": "時代錯置・把證據置於不相符的年代。",
+      "zh-CN": "时代错置・把证据置于不相符的年代。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate anachronism?",
+      "zh-HK": "這項史料如何幫助我們研究「時代錯置」？",
+      "zh-CN": "这项史料如何帮助我们研究「时代错置」？"
+    },
+    "studyAnswer": {
+      "en": "This painted face comes from Roman Egypt. Using its hairstyle for pyramid builders would move a custom back thousands of years.",
+      "zh-HK": "此畫像屬羅馬統治下的埃及。用其髮式描繪金字塔工人，會把習俗推前數千年。",
+      "zh-CN": "此画像属罗马统治下的埃及。用其发式描绘金字塔工人，会把习俗推前数千年。"
+    },
+    "credit": "anonymous",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fayum-22.jpg"
+  },
+  {
+    "id": "t1-source-329",
+    "topicId": "human-needs",
+    "section": "civilisations",
+    "src": "history/t1-source-329.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Indus balance and weights",
+      "zh-HK": "印度河流域的天平與砝碼",
+      "zh-CN": "印度河流域的天平与砝码"
+    },
+    "title": {
+      "en": "Indus balance and weights",
+      "zh-HK": "印度河流域的天平與砝碼",
+      "zh-CN": "印度河流域的天平与砝码"
+    },
+    "caption": {
+      "en": "Standardisation · Use of common units or specifications.",
+      "zh-HK": "標準化・採用共同單位或規格。",
+      "zh-CN": "标准化・采用共同单位或规格。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate standardisation?",
+      "zh-HK": "這項史料如何幫助我們研究「標準化」？",
+      "zh-CN": "这项史料如何帮助我们研究「标准化」？"
+    },
+    "studyAnswer": {
+      "en": "Weights in predictable ratios let a seller and buyer compare quantities. Finding matching sets elsewhere strengthens the case for intercity trade.",
+      "zh-HK": "比例固定的砝碼讓買賣雙方核對數量。若他城也出土相配的砝碼，便更能支持城際貿易的推論。",
+      "zh-CN": "比例固定的砝码让买卖双方核对数量。若他城也出土相配的砝码，便更能支持城际贸易的推论。"
+    },
+    "credit": "Gary Todd",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harappan_(Indus_Valley)_Balance_%26_Weights.jpg"
+  },
+  {
+    "id": "t1-source-335",
+    "topicId": "human-needs",
+    "section": "fertile-crescent",
+    "src": "history/t1-source-335.jpg",
+    "width": 960,
+    "height": 641,
+    "alt": {
+      "en": "Flood tablet of the Epic of Gilgamesh",
+      "zh-HK": "《吉爾伽美什史詩》洪水泥板",
+      "zh-CN": "《吉尔伽美什史诗》洪水泥板"
+    },
+    "title": {
+      "en": "Flood tablet of the Epic of Gilgamesh",
+      "zh-HK": "《吉爾伽美什史詩》洪水泥板",
+      "zh-CN": "《吉尔伽美什史诗》洪水泥板"
+    },
+    "caption": {
+      "en": "Epic · A long narrative about extraordinary deeds.",
+      "zh-HK": "史詩・講述非凡事跡的長篇敘事作品。",
+      "zh-CN": "史诗・讲述非凡事迹的长篇叙事作品。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate epic?",
+      "zh-HK": "這項史料如何幫助我們研究「史詩」？",
+      "zh-CN": "这项史料如何帮助我们研究「史诗」？"
+    },
+    "studyAnswer": {
+      "en": "The flood account preserves ideas about survival and divine power. A regional flood would need independent evidence from sediment layers.",
+      "zh-HK": "洪水故事保存求生及神力觀念。要證明區域洪災仍需沉積層等獨立證據。",
+      "zh-CN": "洪水故事保存求生及神力观念。要证明区域洪灾仍需沉积层等独立证据。"
+    },
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tablet_XI_or_the_Flood_Tablet_of_the_Epic_of_Gilgamesh,_currently_housed_in_the_British_Museum_in_London.jpg"
+  },
+  {
+    "id": "t1-source-341",
+    "topicId": "human-needs",
+    "section": "fertile-crescent",
+    "src": "history/t1-source-341.jpg",
+    "width": 755,
+    "height": 1050,
+    "alt": {
+      "en": "Babylonian mathematical tablet",
+      "zh-HK": "巴比倫數學泥板",
+      "zh-CN": "巴比伦数学泥板"
+    },
+    "title": {
+      "en": "Babylonian mathematical tablet",
+      "zh-HK": "巴比倫數學泥板",
+      "zh-CN": "巴比伦数学泥板"
+    },
+    "caption": {
+      "en": "Scribe · A trained writer who copied texts or kept records.",
+      "zh-HK": "書吏・受訓抄寫文獻或管理紀錄的人。",
+      "zh-CN": "书吏・受训抄写文献或管理纪录的人。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate scribe?",
+      "zh-HK": "這項史料如何幫助我們研究「書吏」？",
+      "zh-CN": "这项史料如何帮助我们研究「书吏」？"
+    },
+    "studyAnswer": {
+      "en": "An exercise set out on clay shows training in calculation as well as writing, useful for measuring fields and accounting.",
+      "zh-HK": "泥板習題顯示除書寫外也有計算訓練，適用於量田及記帳。",
+      "zh-CN": "泥板习题显示除书写外也有计算训练，适用于量田及记帐。"
+    },
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clay_tablet,_mathematical,_geometric-algebraic,_similar_to_the_Euclidean_geometry._From_Tell_Harmal,_Iraq._2003-1595_BCE._Iraq_Museum.jpg"
+  },
+  {
+    "id": "t1-source-345",
+    "topicId": "human-needs",
+    "section": "fertile-crescent",
+    "src": "history/t1-source-345.jpg",
+    "width": 960,
+    "height": 864,
+    "alt": {
+      "en": "Babylonian grant stone",
+      "zh-HK": "巴比倫授地石碑",
+      "zh-CN": "巴比伦授地石碑"
+    },
+    "title": {
+      "en": "Babylonian grant stone",
+      "zh-HK": "巴比倫授地石碑",
+      "zh-CN": "巴比伦授地石碑"
+    },
+    "caption": {
+      "en": "Land grant · An authority’s allocation of rights over land.",
+      "zh-HK": "授地・統治者分配土地權利的行為。",
+      "zh-CN": "授地・统治者分配土地权利的行为。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate land grant?",
+      "zh-HK": "這項史料如何幫助我們研究「授地」？",
+      "zh-CN": "这项史料如何帮助我们研究「授地」？"
+    },
+    "studyAnswer": {
+      "en": "Placing royal and divine figures above a record associated property rights with sacred authority and warned later challengers.",
+      "zh-HK": "把王室及神明形象刻於紀錄上方，將土地權利與神聖權威連繫，警告後來的挑戰者。",
+      "zh-CN": "把王室及神明形象刻于纪录上方，将土地权利与神圣权威连系，警告后来的挑战者。"
+    },
+    "credit": "Unknown artist Unknown artist",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudurru_Melishipak_Louvre_Sb23_n02.jpg"
+  },
+  {
+    "id": "t1-source-347",
+    "topicId": "human-needs",
+    "section": "fertile-crescent",
+    "src": "history/t1-source-347.jpg",
+    "width": 710,
+    "height": 1050,
+    "alt": {
+      "en": "Clay tablet with a medical recipe",
+      "zh-HK": "記錄藥方的泥板",
+      "zh-CN": "记录药方的泥板"
+    },
+    "title": {
+      "en": "Clay tablet with a medical recipe",
+      "zh-HK": "記錄藥方的泥板",
+      "zh-CN": "记录药方的泥板"
+    },
+    "caption": {
+      "en": "Prescription · Written instructions for preparing or administering a remedy.",
+      "zh-HK": "藥方・記錄配藥或用藥方法的文字。",
+      "zh-CN": "药方・记录配药或用药方法的文字。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate prescription?",
+      "zh-HK": "這項史料如何幫助我們研究「藥方」？",
+      "zh-CN": "这项史料如何帮助我们研究「药方」？"
+    },
+    "studyAnswer": {
+      "en": "A durable recipe could pass between healers. Its survival proves knowledge was recorded, without proving that the treatment worked.",
+      "zh-HK": "耐久的藥方可在醫者間傳遞。它證明有人記錄知識，卻不能證明療效。",
+      "zh-CN": "耐久的药方可在医者间传递。它证明有人记录知识，却不能证明疗效。"
+    },
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medical_recipe_concerning_poisoning._Terracotta_tablet,_from_Nippur,_Iraq,_18th_century_BCE._Ancient_Orient_Museum,_Istanbul.jpg"
+  },
+  {
+    "id": "t1-source-327",
+    "topicId": "human-needs",
+    "section": "fertile-crescent",
+    "src": "history/t1-source-327.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "Reconstruction of the Ishtar Gate",
+      "zh-HK": "伊什塔爾城門復原",
+      "zh-CN": "伊什塔尔城门复原"
+    },
+    "title": {
+      "en": "Reconstruction of the Ishtar Gate",
+      "zh-HK": "伊什塔爾城門復原",
+      "zh-CN": "伊什塔尔城门复原"
+    },
+    "caption": {
+      "en": "Glazed brick · Fired clay block with a glassy surface.",
+      "zh-HK": "釉磚・表面有玻璃狀釉層的燒製磚塊。",
+      "zh-CN": "釉砖・表面有玻璃状釉层的烧制砖块。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate glazed brick?",
+      "zh-HK": "這項史料如何幫助我們研究「釉磚」？",
+      "zh-CN": "这项史料如何帮助我们研究「釉砖」？"
+    },
+    "studyAnswer": {
+      "en": "The repeating animals cross brick joints. Workers had to plan colours and relief across many separate pieces before assembly.",
+      "zh-HK": "重複的動物圖案跨越磚縫，工匠須事先規劃多塊磚上的顏色及浮雕。",
+      "zh-CN": "重复的动物图案跨越砖缝，工匠须事先规划多块砖上的颜色及浮雕。"
+    },
+    "credit": "Miguel Hermoso Cuesta",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn_Ishtar_05.JPG"
+  },
+  {
+    "id": "t1-source-307",
+    "topicId": "human-needs",
+    "section": "nile",
+    "src": "history/t1-source-307.jpg",
+    "width": 783,
+    "height": 1050,
+    "alt": {
+      "en": "Egyptian guardian figure",
+      "zh-HK": "埃及守護像",
+      "zh-CN": "埃及守护像"
+    },
+    "title": {
+      "en": "Egyptian guardian figure",
+      "zh-HK": "埃及守護像",
+      "zh-CN": "埃及守护像"
+    },
+    "caption": {
+      "en": "Funerary object · An object placed with the dead in a burial.",
+      "zh-HK": "陪葬品・安放於墓中伴隨死者的物品。",
+      "zh-CN": "陪葬品・安放于墓中伴随死者的物品。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate funerary object?",
+      "zh-HK": "這項史料如何幫助我們研究「陪葬品」？",
+      "zh-CN": "这项史料如何帮助我们研究「陪葬品」？"
+    },
+    "studyAnswer": {
+      "en": "A guardian made for a tomb implies a perceived need for protection after death. Its cost may reflect elite beliefs especially well.",
+      "zh-HK": "墓中守護像反映死後仍需保護的觀念。製作成本意味它或更能反映上層信仰。",
+      "zh-CN": "墓中守护像反映死后仍需保护的观念。制作成本意味它或更能反映上层信仰。"
+    },
+    "credit": "The Metropolitan Museum.",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GuardianStatueofAmenemhmatII.jpg"
+  },
+  {
+    "id": "t1-source-309",
+    "topicId": "human-needs",
+    "section": "nile",
+    "src": "history/t1-source-309.jpg",
+    "width": 960,
+    "height": 676,
+    "alt": {
+      "en": "Two faces of the Narmer Palette",
+      "zh-HK": "納爾邁調色板兩面",
+      "zh-CN": "纳尔迈调色板两面"
+    },
+    "title": {
+      "en": "Two faces of the Narmer Palette",
+      "zh-HK": "納爾邁調色板兩面",
+      "zh-CN": "纳尔迈调色板两面"
+    },
+    "caption": {
+      "en": "Royal regalia · Special items worn or carried to signal sovereignty.",
+      "zh-HK": "王權標誌・象徵統治權的服飾及器物。",
+      "zh-CN": "王权标志・象征统治权的服饰及器物。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate royal regalia?",
+      "zh-HK": "這項史料如何幫助我們研究「王權標誌」？",
+      "zh-CN": "这项史料如何帮助我们研究「王权标志」？"
+    },
+    "studyAnswer": {
+      "en": "Different crowns on the two sides associate one ruler with Upper and Lower Egypt. The object makes a political claim rather than giving a battle chronology.",
+      "zh-HK": "兩面不同王冠把同一統治者與上下埃及聯繫起來，表達政治主張，未交代戰事次序。",
+      "zh-CN": "两面不同王冠把同一统治者与上下埃及联系起来，表达政治主张，未交代战事次序。"
+    },
+    "credit": "anonymous",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narmer_Palette.jpg"
+  },
+  {
+    "id": "t1-source-310",
+    "topicId": "human-needs",
+    "section": "nile",
+    "src": "history/t1-source-310.jpg",
+    "width": 614,
+    "height": 690,
+    "alt": {
+      "en": "Detail from Ahmose’s ceremonial axe",
+      "zh-HK": "雅赫摩斯禮儀斧局部",
+      "zh-CN": "雅赫摩斯礼仪斧局部"
+    },
+    "title": {
+      "en": "Detail from Ahmose’s ceremonial axe",
+      "zh-HK": "雅赫摩斯禮儀斧局部",
+      "zh-CN": "雅赫摩斯礼仪斧局部"
+    },
+    "caption": {
+      "en": "Hierarchical scale · Using size to communicate social importance in art.",
+      "zh-HK": "尊卑比例・藝術中以大小表示身分高低。",
+      "zh-CN": "尊卑比例・艺术中以大小表示身分高低。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate hierarchical scale?",
+      "zh-HK": "這項史料如何幫助我們研究「尊卑比例」？",
+      "zh-CN": "这项史料如何帮助我们研究「尊卑比例」？"
+    },
+    "studyAnswer": {
+      "en": "The victor towers over a kneeling enemy. Their relative size communicates power and should not be read as a measurement of height.",
+      "zh-HK": "勝者比跪下的敵人高大，比例傳達權力，不能當作身高紀錄。",
+      "zh-CN": "胜者比跪下的敌人高大，比例传达权力，不能当作身高纪录。"
+    },
+    "credit": "Georges Émile Jules Daressy (19 March 1864 – 28 February 1938)",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pharaoh_Ahmose_I_slaying_a_Hyksos_(axe_of_Ahmose_I,_from_the_Treasure_of_Queen_Aahhotep_II)_Colorized_per_source.jpg"
+  },
+  {
+    "id": "t1-source-318",
+    "topicId": "human-needs",
+    "section": "indus",
+    "src": "history/t1-source-318.jpg",
+    "width": 900,
+    "height": 733,
+    "alt": {
+      "en": "Early Harappan sites",
+      "zh-HK": "早期哈拉帕遺址",
+      "zh-CN": "早期哈拉帕遗址"
+    },
+    "title": {
+      "en": "Early Harappan sites",
+      "zh-HK": "早期哈拉帕遺址",
+      "zh-CN": "早期哈拉帕遗址"
+    },
+    "caption": {
+      "en": "Settlement pattern · The spatial arrangement of inhabited places.",
+      "zh-HK": "聚落分布・居民點在空間上的分布方式。",
+      "zh-CN": "聚落分布・居民点在空间上的分布方式。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate settlement pattern?",
+      "zh-HK": "這項史料如何幫助我們研究「聚落分布」？",
+      "zh-CN": "这项史料如何帮助我们研究「聚落分布」？"
+    },
+    "studyAnswer": {
+      "en": "Compare clusters near water with empty areas. Sparse dots could reflect limited excavation as well as limited settlement.",
+      "zh-HK": "比較水源附近的群落和空白地區。點少可能因發掘不足，也可能因聚落稀少。",
+      "zh-CN": "比较水源附近的群落和空白地区。点少可能因发掘不足，也可能因聚落稀少。"
+    },
+    "credit": "Avantiputra7",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indus_Valley_Civilization,_Early_Phase_(3300-2600_BCE).png"
+  },
+  {
+    "id": "t1-source-319",
+    "topicId": "human-needs",
+    "section": "indus",
+    "src": "history/t1-source-319.jpg",
+    "width": 900,
+    "height": 733,
+    "alt": {
+      "en": "Mature Harappan sites",
+      "zh-HK": "成熟期哈拉帕遺址",
+      "zh-CN": "成熟期哈拉帕遗址"
+    },
+    "title": {
+      "en": "Mature Harappan sites",
+      "zh-HK": "成熟期哈拉帕遺址",
+      "zh-CN": "成熟期哈拉帕遗址"
+    },
+    "caption": {
+      "en": "Urbanisation · Growth in the share of people and activities concentrated in towns.",
+      "zh-HK": "城市化・人口及活動逐漸集中到城鎮的過程。",
+      "zh-CN": "城市化・人口及活动逐渐集中到城镇的过程。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate urbanisation?",
+      "zh-HK": "這項史料如何幫助我們研究「城市化」？",
+      "zh-CN": "这项史料如何帮助我们研究「城市化」？"
+    },
+    "studyAnswer": {
+      "en": "Comparing the two phases reveals changes in the spread of large centres. Site area and housing density help estimate population.",
+      "zh-HK": "比較兩期可見大型中心分布的變化。遺址面積和住宅密度有助估計人口。",
+      "zh-CN": "比较两期可见大型中心分布的变化。遗址面积和住宅密度有助估计人口。"
+    },
+    "credit": "Avantiputra7",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indus_Valley_Civilization,_Mature_Phase_(2600-1900_BCE).png"
+  },
+  {
+    "id": "t1-source-328",
+    "topicId": "human-needs",
+    "section": "indus",
+    "src": "history/t1-source-328.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "Dholavira in Gujarat",
+      "zh-HK": "古吉拉特的多拉維拉",
+      "zh-CN": "古吉拉特的多拉维拉"
+    },
+    "title": {
+      "en": "Dholavira in Gujarat",
+      "zh-HK": "古吉拉特的多拉維拉",
+      "zh-CN": "古吉拉特的多拉维拉"
+    },
+    "caption": {
+      "en": "Reservoir · A structure that stores water for later use.",
+      "zh-HK": "蓄水池・收集用水以備後用的設施。",
+      "zh-CN": "蓄水池・收集用水以备后用的设施。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate reservoir?",
+      "zh-HK": "這項史料如何幫助我們研究「蓄水池」？",
+      "zh-CN": "这项史料如何帮助我们研究「蓄水池」？"
+    },
+    "studyAnswer": {
+      "en": "Large stone-lined basins required communal construction and stored seasonal runoff for dry months.",
+      "zh-HK": "大型砌石水池需要集體施工，收集季節性雨水供旱季使用。",
+      "zh-CN": "大型砌石水池需要集体施工，收集季节性雨水供旱季使用。"
+    },
+    "credit": "Lalit Gajjer",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DHOLAVIRA_SITE_(24).jpg"
+  },
+  {
+    "id": "t1-source-336",
+    "topicId": "human-needs",
+    "section": "indus",
+    "src": "history/t1-source-336.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Brick channels at Lothal",
+      "zh-HK": "洛塔爾磚砌水道",
+      "zh-CN": "洛塔尔砖砌水道"
+    },
+    "title": {
+      "en": "Brick channels at Lothal",
+      "zh-HK": "洛塔爾磚砌水道",
+      "zh-CN": "洛塔尔砖砌水道"
+    },
+    "caption": {
+      "en": "Drainage · Channels that carry unwanted water away.",
+      "zh-HK": "排水系統・把積水或廢水引走的渠道。",
+      "zh-CN": "排水系统・把积水或废水引走的渠道。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate drainage?",
+      "zh-HK": "這項史料如何幫助我們研究「排水系統」？",
+      "zh-CN": "这项史料如何帮助我们研究「排水系统」？"
+    },
+    "studyAnswer": {
+      "en": "A connected channel requires a continuous downward slope across buildings. Individual households had to coordinate with neighbours.",
+      "zh-HK": "連通渠道須跨越多幢建築保持斜度，住戶需要與鄰里協調。",
+      "zh-CN": "连通渠道须跨越多幢建筑保持斜度，住户需要与邻里协调。"
+    },
+    "credit": "Abhilashdvbk",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_drainage_system_at_Lothal_2.JPG"
+  },
+  {
+    "id": "t1-source-340",
+    "topicId": "human-needs",
+    "section": "huanghe",
+    "src": "history/t1-source-340.jpg",
+    "width": 960,
+    "height": 980,
+    "alt": {
+      "en": "Clay face from Beishouling",
+      "zh-HK": "北首嶺陶人面像",
+      "zh-CN": "北首岭陶人面像"
+    },
+    "title": {
+      "en": "Clay face from Beishouling",
+      "zh-HK": "北首嶺陶人面像",
+      "zh-CN": "北首岭陶人面像"
+    },
+    "caption": {
+      "en": "Modelling · Giving soft material a three-dimensional form.",
+      "zh-HK": "塑形・把柔軟材料塑成立體形狀。",
+      "zh-CN": "塑形・把柔软材料塑成立体形状。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate modelling?",
+      "zh-HK": "這項史料如何幫助我們研究「塑形」？",
+      "zh-CN": "这项史料如何帮助我们研究「塑形」？"
+    },
+    "studyAnswer": {
+      "en": "Raised facial features show control of wet clay. Without an inscription we cannot identify the sitter or a particular deity.",
+      "zh-HK": "突出的五官顯示處理濕泥的技術。沒有銘文便難辨人物身分或神祇。",
+      "zh-CN": "突出的五官显示处理湿泥的技术。没有铭文便难辨人物身分或神祇。"
+    },
+    "credit": "Siyuwj",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beishouling_head_%E5%8C%97%E9%A6%96%E5%B2%AD%E9%81%97%E5%9D%80%E9%99%B6%E4%BA%BA%E9%9D%A2%E5%83%8F.jpg"
+  },
+  {
+    "id": "t1-source-361",
+    "topicId": "human-needs",
+    "section": "huanghe",
+    "src": "history/t1-source-361.jpg",
+    "width": 678,
+    "height": 1050,
+    "alt": {
+      "en": "Pointed vessel of the Banpo phase",
+      "zh-HK": "半坡類型尖底瓶",
+      "zh-CN": "半坡类型尖底瓶"
+    },
+    "title": {
+      "en": "Pointed vessel of the Banpo phase",
+      "zh-HK": "半坡類型尖底瓶",
+      "zh-CN": "半坡类型尖底瓶"
+    },
+    "caption": {
+      "en": "Cord marking · A pattern impressed on soft clay with twisted fibre.",
+      "zh-HK": "繩紋・以扭繩在軟泥上壓成的花紋。",
+      "zh-CN": "绳纹・以扭绳在软泥上压成的花纹。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate cord marking?",
+      "zh-HK": "這項史料如何幫助我們研究「繩紋」？",
+      "zh-CN": "这项史料如何帮助我们研究「绳纹」？"
+    },
+    "studyAnswer": {
+      "en": "Repeating impressions preserve traces of fibre work even where the original cord has decayed.",
+      "zh-HK": "即使原繩腐爛，重複壓痕仍保存纖維工藝的證據。",
+      "zh-CN": "即使原绳腐烂，重复压痕仍保存纤维工艺的证据。"
+    },
+    "credit": "PHGCOM",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:YangshaoCordmarkedAmphoraBanpoPhase4800BCEShaanxi.jpg"
+  },
+  {
+    "id": "t2-source-370",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "src": "history/t2-source-370.jpg",
+    "width": 960,
+    "height": 638,
+    "alt": {
+      "en": "Painted mourning scene on a Greek vessel",
+      "zh-HK": "希臘陶器上的哀悼場景",
+      "zh-CN": "希腊陶器上的哀悼场景"
+    },
+    "title": {
+      "en": "Painted mourning scene on a Greek vessel",
+      "zh-HK": "希臘陶器上的哀悼場景",
+      "zh-CN": "希腊陶器上的哀悼场景"
+    },
+    "caption": {
+      "en": "Funeral rite · Customary action marking a death.",
+      "zh-HK": "喪禮儀式・悼念死者的習俗。",
+      "zh-CN": "丧礼仪式・悼念死者的习俗。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate funeral rite?",
+      "zh-HK": "這項史料如何幫助我們研究「喪禮儀式」？",
+      "zh-CN": "这项史料如何帮助我们研究「丧礼仪式」？"
+    },
+    "studyAnswer": {
+      "en": "Figures lifting both arms around a laid-out body suggest a shared gesture of mourning. A painter may have arranged them for symmetry.",
+      "zh-HK": "人物圍繞遺體舉起雙臂，反映共同哀悼動作。畫家也可能為求對稱而排列人物。",
+      "zh-CN": "人物围绕遗体举起双臂，反映共同哀悼动作。画家也可能为求对称而排列人物。"
+    },
+    "credit": "Dipylon Master",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prothesis_Dipylon_Painter_Louvre_A517.jpg"
+  },
+  {
+    "id": "t2-source-374",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "src": "history/t2-source-374.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Temple at Agrigento in Sicily",
+      "zh-HK": "西西里阿格里真托神廟",
+      "zh-CN": "西西里阿格里真托神庙"
+    },
+    "title": {
+      "en": "Temple at Agrigento in Sicily",
+      "zh-HK": "西西里阿格里真托神廟",
+      "zh-CN": "西西里阿格里真托神庙"
+    },
+    "caption": {
+      "en": "Greek colony · A community founded overseas by settlers from a Greek city.",
+      "zh-HK": "希臘殖民城邦・希臘城邦移民在海外建立的社群。",
+      "zh-CN": "希腊殖民城邦・希腊城邦移民在海外建立的社群。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate greek colony?",
+      "zh-HK": "這項史料如何幫助我們研究「希臘殖民城邦」？",
+      "zh-CN": "这项史料如何帮助我们研究「希腊殖民城邦」？"
+    },
+    "studyAnswer": {
+      "en": "Greek-style columns in Sicily show cultural connections across the sea. Most overseas settlements conducted their own politics.",
+      "zh-HK": "西西里的希臘式石柱展示跨海文化聯繫。多數海外城邦自行處理政務。",
+      "zh-CN": "西西里的希腊式石柱展示跨海文化联系。多数海外城邦自行处理政务。"
+    },
+    "credit": "Evan Erickson",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrigento-Tempio_della_Concordia01.JPG"
+  },
+  {
+    "id": "t2-source-375",
+    "topicId": "european-civilisation",
+    "section": "classical-overview",
+    "src": "history/t2-source-375.jpg",
+    "width": 960,
+    "height": 576,
+    "alt": {
+      "en": "Alexander mosaic from Pompeii",
+      "zh-HK": "龐貝城亞歷山大鑲嵌畫",
+      "zh-CN": "庞贝城亚历山大镶嵌画"
+    },
+    "title": {
+      "en": "Alexander mosaic from Pompeii",
+      "zh-HK": "龐貝城亞歷山大鑲嵌畫",
+      "zh-CN": "庞贝城亚历山大镶嵌画"
+    },
+    "caption": {
+      "en": "Mosaic · A picture assembled from many small pieces.",
+      "zh-HK": "鑲嵌畫・由小塊材料拼成的圖畫。",
+      "zh-CN": "镶嵌画・由小块材料拼成的图画。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate mosaic?",
+      "zh-HK": "這項史料如何幫助我們研究「鑲嵌畫」？",
+      "zh-CN": "这项史料如何帮助我们研究「镶嵌画」？"
+    },
+    "studyAnswer": {
+      "en": "Tiny coloured pieces model a face and a horse. The discovery of a Greek victory scene in an Italian home shows how stories travelled.",
+      "zh-HK": "細小彩塊拼成人面及馬匹。意大利住宅發現希臘勝戰場面，反映故事的傳播。",
+      "zh-CN": "细小彩块拼成人面及马匹。意大利住宅发现希腊胜战场面，反映故事的传播。"
+    },
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_the_Great_mosaic.jpg"
+  },
+  {
+    "id": "t2-source-377",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "src": "history/t2-source-377.jpg",
+    "width": 695,
+    "height": 1050,
+    "alt": {
+      "en": "Helmeted bust of Pericles",
+      "zh-HK": "佩里克利斯戴盔胸像",
+      "zh-CN": "佩里克利斯戴盔胸像"
+    },
+    "title": {
+      "en": "Helmeted bust of Pericles",
+      "zh-HK": "佩里克利斯戴盔胸像",
+      "zh-CN": "佩里克利斯戴盔胸像"
+    },
+    "caption": {
+      "en": "Strategos · An elected military commander in Athens.",
+      "zh-HK": "雅典將軍・雅典民選的軍事指揮官。",
+      "zh-CN": "雅典将军・雅典民选的军事指挥官。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate strategos?",
+      "zh-HK": "這項史料如何幫助我們研究「雅典將軍」？",
+      "zh-CN": "这项史料如何帮助我们研究「雅典将军」？"
+    },
+    "studyAnswer": {
+      "en": "The helmet recalls an elected office. Citizens repeatedly chose Pericles as general even though many other posts were assigned by lot.",
+      "zh-HK": "頭盔提示選舉產生的職位。雅典不少公職抽籤分配，公民卻多次選出佩里克利斯任將軍。",
+      "zh-CN": "头盔提示选举产生的职位。雅典不少公职抽签分配，公民却多次选出佩里克利斯任将军。"
+    },
+    "credit": "Unknown artist Unknown artist",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_Pericles_Chiaramonti.jpg"
+  },
+  {
+    "id": "t2-source-379",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "src": "history/t2-source-379.jpg",
+    "width": 960,
+    "height": 482,
+    "alt": {
+      "en": "Athenian owl coin",
+      "zh-HK": "雅典貓頭鷹錢幣",
+      "zh-CN": "雅典猫头鹰钱币"
+    },
+    "title": {
+      "en": "Athenian owl coin",
+      "zh-HK": "雅典貓頭鷹錢幣",
+      "zh-CN": "雅典猫头鹰钱币"
+    },
+    "caption": {
+      "en": "Minting · Making coins bearing an authority’s marks.",
+      "zh-HK": "鑄幣・製造帶當局印記的錢幣。",
+      "zh-CN": "铸币・制造带当局印记的钱币。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate minting?",
+      "zh-HK": "這項史料如何幫助我們研究「鑄幣」？",
+      "zh-CN": "这项史料如何帮助我们研究「铸币」？"
+    },
+    "studyAnswer": {
+      "en": "Recognisable images of Athena and the owl helped traders identify Athenian silver away from home.",
+      "zh-HK": "雅典娜和貓頭鷹圖案讓異地商人辨認雅典銀幣。",
+      "zh-CN": "雅典娜和猫头鹰图案让异地商人辨认雅典银币。"
+    },
+    "credit": "PHGCOM",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EarlyAthenianCoin.jpg"
+  },
+  {
+    "id": "t2-source-382",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "src": "history/t2-source-382.jpg",
+    "width": 960,
+    "height": 791,
+    "alt": {
+      "en": "Gortyn law fragment from Crete",
+      "zh-HK": "克里特戈爾廷法律殘片",
+      "zh-CN": "克里特戈尔廷法律残片"
+    },
+    "title": {
+      "en": "Gortyn law fragment from Crete",
+      "zh-HK": "克里特戈爾廷法律殘片",
+      "zh-CN": "克里特戈尔廷法律残片"
+    },
+    "caption": {
+      "en": "Inscription · Writing cut into a durable surface.",
+      "zh-HK": "銘文・刻在耐久材料上的文字。",
+      "zh-CN": "铭文・刻在耐久材料上的文字。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate inscription?",
+      "zh-HK": "這項史料如何幫助我們研究「銘文」？",
+      "zh-CN": "这项史料如何帮助我们研究「铭文」？"
+    },
+    "studyAnswer": {
+      "en": "Publicly carved laws gave readers a text to consult. A law from Crete cannot automatically establish the practice in Athens.",
+      "zh-HK": "公開刻寫的法律可供查閱。克里特法例卻未必反映雅典做法。",
+      "zh-CN": "公开刻写的法律可供查阅。克里特法例却未必反映雅典做法。"
+    },
+    "credit": "Unknown / Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Law_Code_Gortyn_Louvre_Ma703.jpg"
+  },
+  {
+    "id": "t2-source-384",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "src": "history/t2-source-384.jpg",
+    "width": 960,
+    "height": 983,
+    "alt": {
+      "en": "Philosophers in a Pompeian mosaic",
+      "zh-HK": "龐貝城鑲嵌畫中的哲學家",
+      "zh-CN": "庞贝城镶嵌画中的哲学家"
+    },
+    "title": {
+      "en": "Philosophers in a Pompeian mosaic",
+      "zh-HK": "龐貝城鑲嵌畫中的哲學家",
+      "zh-CN": "庞贝城镶嵌画中的哲学家"
+    },
+    "caption": {
+      "en": "Academy · The school associated with Plato outside Athens.",
+      "zh-HK": "柏拉圖學園・柏拉圖在雅典城外設立的學校。",
+      "zh-CN": "柏拉图学园・柏拉图在雅典城外设立的学校。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate academy?",
+      "zh-HK": "這項史料如何幫助我們研究「柏拉圖學園」？",
+      "zh-CN": "这项史料如何帮助我们研究「柏拉图学园」？"
+    },
+    "studyAnswer": {
+      "en": "Seated learners face each other. The Roman image evokes group discussion but cannot reproduce Plato’s actual lessons.",
+      "zh-HK": "坐着的學者互相面對。羅馬時代圖像令人聯想到討論，卻不能重現柏拉圖的實際課堂。",
+      "zh-CN": "坐着的学者互相面对。罗马时代图像令人联想到讨论，却不能重现柏拉图的实际课堂。"
+    },
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plato%27s_Academy_mosaic_from_Pompeii.jpg"
+  },
+  {
+    "id": "t2-source-389",
+    "topicId": "european-civilisation",
+    "section": "rome",
+    "src": "history/t2-source-389.jpg",
+    "width": 656,
+    "height": 1050,
+    "alt": {
+      "en": "Augustus of Prima Porta",
+      "zh-HK": "普里馬波爾塔的奧古斯都像",
+      "zh-CN": "普里马波尔塔的奥古斯都像"
+    },
+    "title": {
+      "en": "Augustus of Prima Porta",
+      "zh-HK": "普里馬波爾塔的奧古斯都像",
+      "zh-CN": "普里马波尔塔的奥古斯都像"
+    },
+    "caption": {
+      "en": "Imperial propaganda · Messages designed to secure support for imperial rule.",
+      "zh-HK": "帝國宣傳・爭取人們支持帝國統治的信息。",
+      "zh-CN": "帝国宣传・争取人们支持帝国统治的信息。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate imperial propaganda?",
+      "zh-HK": "這項史料如何幫助我們研究「帝國宣傳」？",
+      "zh-CN": "这项史料如何帮助我们研究「帝国宣传」？"
+    },
+    "studyAnswer": {
+      "en": "Armour, an outstretched arm and youthful features present the emperor as a vigorous commander even in a period celebrated for peace.",
+      "zh-HK": "鎧甲、伸臂和年輕容貌塑造英勇統帥，即使當時以和平著稱。",
+      "zh-CN": "铠甲、伸臂和年轻容貌塑造英勇统帅，即使当时以和平著称。"
+    },
+    "credit": "Joel Bellviure",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta_(inv._2290).jpg"
+  },
+  {
+    "id": "t2-source-394",
+    "topicId": "european-civilisation",
+    "section": "rome",
+    "src": "history/t2-source-394.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "Milecastle on Hadrian’s Wall",
+      "zh-HK": "哈德良長城的里堡",
+      "zh-CN": "哈德良长城的里堡"
+    },
+    "title": {
+      "en": "Milecastle on Hadrian’s Wall",
+      "zh-HK": "哈德良長城的里堡",
+      "zh-CN": "哈德良长城的里堡"
+    },
+    "caption": {
+      "en": "Frontier · A zone where neighbouring powers and communities meet.",
+      "zh-HK": "邊疆・不同勢力和社群交接的地帶。",
+      "zh-CN": "边疆・不同势力和社群交接的地带。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate frontier?",
+      "zh-HK": "這項史料如何幫助我們研究「邊疆」？",
+      "zh-CN": "这项史料如何帮助我们研究「边疆」？"
+    },
+    "studyAnswer": {
+      "en": "Remains of gates and forts suggest controlled passage. Monitoring traffic required people stationed along the wall.",
+      "zh-HK": "城門及堡壘遺跡反映通行受管制。監察往來需沿牆駐軍。",
+      "zh-CN": "城门及堡垒遗迹反映通行受管制。监察往来需沿墙驻军。"
+    },
+    "credit": "Adam Cuerden",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milecastle_39_on_Hadrian%27s_Wall.jpg"
+  },
+  {
+    "id": "t2-source-397",
+    "topicId": "european-civilisation",
+    "section": "rome",
+    "src": "history/t2-source-397.jpg",
+    "width": 806,
+    "height": 1050,
+    "alt": {
+      "en": "Portrait of Trajan",
+      "zh-HK": "圖拉真胸像",
+      "zh-CN": "图拉真胸像"
+    },
+    "title": {
+      "en": "Portrait of Trajan",
+      "zh-HK": "圖拉真胸像",
+      "zh-CN": "图拉真胸像"
+    },
+    "caption": {
+      "en": "Roman emperor · The supreme military and political ruler under the empire.",
+      "zh-HK": "羅馬皇帝・帝國時期最高軍政統治者。",
+      "zh-CN": "罗马皇帝・帝国时期最高军政统治者。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate roman emperor?",
+      "zh-HK": "這項史料如何幫助我們研究「羅馬皇帝」？",
+      "zh-CN": "这项史料如何帮助我们研究「罗马皇帝」？"
+    },
+    "studyAnswer": {
+      "en": "Copies of an official likeness made a distant ruler familiar across provinces whose inhabitants might never see him.",
+      "zh-HK": "官方肖像的複製品讓未見過統治者的外省居民認識其容貌。",
+      "zh-CN": "官方肖像的复制品让未见过统治者的外省居民认识其容貌。"
+    },
+    "credit": "Unknown artist Unknown artist",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traianus_Glyptothek_Munich_72.jpg"
+  },
+  {
+    "id": "t2-source-398",
+    "topicId": "european-civilisation",
+    "section": "church",
+    "src": "history/t2-source-398.jpg",
+    "width": 652,
+    "height": 1050,
+    "alt": {
+      "en": "Palace chapel at Aachen",
+      "zh-HK": "亞琛宮廷禮拜堂",
+      "zh-CN": "亚琛宫廷礼拜堂"
+    },
+    "title": {
+      "en": "Palace chapel at Aachen",
+      "zh-HK": "亞琛宮廷禮拜堂",
+      "zh-CN": "亚琛宫廷礼拜堂"
+    },
+    "caption": {
+      "en": "Coronation · A ceremony investing a ruler with a crown.",
+      "zh-HK": "加冕禮・為君主戴上王冠的典禮。",
+      "zh-CN": "加冕礼・为君主戴上王冠的典礼。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate coronation?",
+      "zh-HK": "這項史料如何幫助我們研究「加冕禮」？",
+      "zh-CN": "这项史料如何帮助我们研究「加冕礼」？"
+    },
+    "studyAnswer": {
+      "en": "Later rulers chose Charlemagne’s palace church for coronations, associating new reigns with an admired past.",
+      "zh-HK": "後世君主選擇查理曼的宮廷教堂加冕，把新統治與受景仰的往昔連繫起來。",
+      "zh-CN": "后世君主选择查理曼的宫廷教堂加冕，把新统治与受景仰的往昔连系起来。"
+    },
+    "credit": "CaS2000",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_Pfalzkapelle_vom_M%C3%BCnsterplatz_2014.jpg"
+  },
+  {
+    "id": "t2-source-400",
+    "topicId": "european-civilisation",
+    "section": "feudal",
+    "src": "history/t2-source-400.jpg",
+    "width": 497,
+    "height": 594,
+    "alt": {
+      "en": "Frankish lands divided in 843",
+      "zh-HK": "843年法蘭克領土分割圖",
+      "zh-CN": "843年法兰克领土分割图"
+    },
+    "title": {
+      "en": "Frankish lands divided in 843",
+      "zh-HK": "843年法蘭克領土分割圖",
+      "zh-CN": "843年法兰克领土分割图"
+    },
+    "caption": {
+      "en": "Treaty of Verdun · An agreement dividing the Carolingian empire among three brothers.",
+      "zh-HK": "《凡爾登條約》・三兄弟瓜分加洛林帝國的協議。",
+      "zh-CN": "《凡尔登条约》・三兄弟瓜分加洛林帝国的协议。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate treaty of verdun?",
+      "zh-HK": "這項史料如何幫助我們研究「《凡爾登條約》」？",
+      "zh-CN": "这项史料如何帮助我们研究「《凡尔登条约》」？"
+    },
+    "studyAnswer": {
+      "en": "The long middle kingdom connected the North Sea and Italy. Its shape complicated defence against neighbours on either side.",
+      "zh-HK": "狹長的中部王國連結北海和意大利，難以防禦兩側鄰國。",
+      "zh-CN": "狭长的中部王国连结北海和意大利，难以防御两侧邻国。"
+    },
+    "credit": "Brianann MacAmhlaidh",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carolingian_territorial_divisions,_843.png"
+  },
+  {
+    "id": "t2-source-405",
+    "topicId": "european-civilisation",
+    "section": "church",
+    "src": "history/t2-source-405.jpg",
+    "width": 960,
+    "height": 744,
+    "alt": {
+      "en": "Gateway at Lorsch Abbey",
+      "zh-HK": "洛爾施修道院門樓",
+      "zh-CN": "洛尔施修道院门楼"
+    },
+    "title": {
+      "en": "Gateway at Lorsch Abbey",
+      "zh-HK": "洛爾施修道院門樓",
+      "zh-CN": "洛尔施修道院门楼"
+    },
+    "caption": {
+      "en": "Abbey · A religious community headed by an abbot or abbess.",
+      "zh-HK": "大修道院・由院長領導的修道團體。",
+      "zh-CN": "大修道院・由院长领导的修道团体。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate abbey?",
+      "zh-HK": "這項史料如何幫助我們研究「大修道院」？",
+      "zh-CN": "这项史料如何帮助我们研究「大修道院」？"
+    },
+    "studyAnswer": {
+      "en": "An elaborate gateway required patrons and skilled builders. A religious house could command considerable economic resources.",
+      "zh-HK": "精巧門樓需要贊助者及工匠，反映宗教機構可調動大量經濟資源。",
+      "zh-CN": "精巧门楼需要赞助者及工匠，反映宗教机构可调动大量经济资源。"
+    },
+    "credit": "Kuebi - Armin Kübelbeck",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloster_Lorsch_07.jpg"
+  },
+  {
+    "id": "t2-source-407",
+    "topicId": "european-civilisation",
+    "section": "church",
+    "src": "history/t2-source-407.jpg",
+    "width": 960,
+    "height": 598,
+    "alt": {
+      "en": "Justinian and his court at Ravenna",
+      "zh-HK": "拉文納的查士丁尼與宮廷鑲嵌畫",
+      "zh-CN": "拉文纳的查士丁尼与宫廷镶嵌画"
+    },
+    "title": {
+      "en": "Justinian and his court at Ravenna",
+      "zh-HK": "拉文納的查士丁尼與宮廷鑲嵌畫",
+      "zh-CN": "拉文纳的查士丁尼与宫廷镶嵌画"
+    },
+    "caption": {
+      "en": "Byzantine Empire · The eastern Roman state centred on Constantinople.",
+      "zh-HK": "拜占庭帝國・以君士坦丁堡為中心的東羅馬國家。",
+      "zh-CN": "拜占庭帝国・以君士坦丁堡为中心的东罗马国家。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate byzantine empire?",
+      "zh-HK": "這項史料如何幫助我們研究「拜占庭帝國」？",
+      "zh-CN": "这项史料如何帮助我们研究「拜占庭帝国」？"
+    },
+    "studyAnswer": {
+      "en": "An emperor flanked by clergy and soldiers inside an Italian church asserts religious and political authority far from the capital.",
+      "zh-HK": "意大利教堂內皇帝左右有教士和軍人，在遠離首都之地宣示宗教及政治權威。",
+      "zh-CN": "意大利教堂内皇帝左右有教士和军人，在远离首都之地宣示宗教及政治权威。"
+    },
+    "credit": "Roger Culos",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanvitale03.jpg"
+  },
+  {
+    "id": "t2-source-408",
+    "topicId": "european-civilisation",
+    "section": "feudal",
+    "src": "history/t2-source-408.jpg",
+    "width": 404,
+    "height": 202,
+    "alt": {
+      "en": "Coin of Theodoric minted at Milan",
+      "zh-HK": "狄奧多里克在米蘭鑄造的錢幣",
+      "zh-CN": "狄奥多里克在米兰铸造的钱币"
+    },
+    "title": {
+      "en": "Coin of Theodoric minted at Milan",
+      "zh-HK": "狄奧多里克在米蘭鑄造的錢幣",
+      "zh-CN": "狄奥多里克在米兰铸造的钱币"
+    },
+    "caption": {
+      "en": "Ostrogoths · A Gothic people who established a kingdom in Italy.",
+      "zh-HK": "東哥特人・在意大利建立王國的哥特族群。",
+      "zh-CN": "东哥特人・在意大利建立王国的哥特族群。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate ostrogoths?",
+      "zh-HK": "這項史料如何幫助我們研究「東哥特人」？",
+      "zh-CN": "这项史料如何帮助我们研究「东哥特人」？"
+    },
+    "studyAnswer": {
+      "en": "The new kingdom retained Roman forms of coinage. Political change in the West did not end every Roman practice.",
+      "zh-HK": "新王國沿用羅馬式貨幣，西方政權更替沒有令所有羅馬習俗消失。",
+      "zh-CN": "新王国沿用罗马式货币，西方政权更替没有令所有罗马习俗消失。"
+    },
+    "credit": "CNG",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theoderic_Quarter_Siliqua_80000847.jpg"
+  },
+  {
+    "id": "t2-source-414",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "src": "history/t2-source-414.jpg",
+    "width": 960,
+    "height": 639,
+    "alt": {
+      "en": "Erechtheion on the Acropolis",
+      "zh-HK": "衞城伊瑞克提翁神廟",
+      "zh-CN": "衞城伊瑞克提翁神庙"
+    },
+    "title": {
+      "en": "Erechtheion on the Acropolis",
+      "zh-HK": "衞城伊瑞克提翁神廟",
+      "zh-CN": "衞城伊瑞克提翁神庙"
+    },
+    "caption": {
+      "en": "Caryatid · A sculpted female figure serving as an architectural support.",
+      "zh-HK": "女像柱・作為建築支柱的女性雕像。",
+      "zh-CN": "女像柱・作为建筑支柱的女性雕像。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate caryatid?",
+      "zh-HK": "這項史料如何幫助我們研究「女像柱」？",
+      "zh-CN": "这项史料如何帮助我们研究「女像柱」？"
+    },
+    "studyAnswer": {
+      "en": "The figures carry the porch roof. Sculpture and structural engineering worked together in one building.",
+      "zh-HK": "人像承托門廊屋頂，雕刻與結構工程結合於同一建築。",
+      "zh-CN": "人像承托门廊屋顶，雕刻与结构工程结合于同一建筑。"
+    },
+    "credit": "Jebulon",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg"
+  },
+  {
+    "id": "t2-source-417",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "src": "history/t2-source-417.jpg",
+    "width": 960,
+    "height": 427,
+    "alt": {
+      "en": "Entrance to the Athenian Acropolis",
+      "zh-HK": "雅典衞城入口",
+      "zh-CN": "雅典衞城入口"
+    },
+    "title": {
+      "en": "Entrance to the Athenian Acropolis",
+      "zh-HK": "雅典衞城入口",
+      "zh-CN": "雅典衞城入口"
+    },
+    "caption": {
+      "en": "Propylaea · A monumental entrance to a sacred enclosure.",
+      "zh-HK": "山門・通往聖域的宏偉入口。",
+      "zh-CN": "山门・通往圣域的宏伟入口。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate propylaea?",
+      "zh-HK": "這項史料如何幫助我們研究「山門」？",
+      "zh-CN": "这项史料如何帮助我们研究「山门」？"
+    },
+    "studyAnswer": {
+      "en": "Steps and columns direct groups along a particular route, helping organise religious processions.",
+      "zh-HK": "階梯及石柱把人群引向特定路線，有助組織宗教巡遊。",
+      "zh-CN": "阶梯及石柱把人群引向特定路线，有助组织宗教巡游。"
+    },
+    "credit": "Ricardo André Frantz ( User:Tetraktys )",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Propylaea-athens.jpg"
+  },
+  {
+    "id": "t2-source-420",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "src": "history/t2-source-420.jpg",
+    "width": 960,
+    "height": 660,
+    "alt": {
+      "en": "Venetian siege of Athens in 1687",
+      "zh-HK": "1687年威尼斯軍圍攻雅典圖",
+      "zh-CN": "1687年威尼斯军围攻雅典图"
+    },
+    "title": {
+      "en": "Venetian siege of Athens in 1687",
+      "zh-HK": "1687年威尼斯軍圍攻雅典圖",
+      "zh-CN": "1687年威尼斯军围攻雅典图"
+    },
+    "caption": {
+      "en": "Siege · Surrounding a defended place to force surrender.",
+      "zh-HK": "圍城・包圍設防地點迫使投降。",
+      "zh-CN": "围城・包围设防地点迫使投降。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate siege?",
+      "zh-HK": "這項史料如何幫助我們研究「圍城」？",
+      "zh-CN": "这项史料如何帮助我们研究「围城」？"
+    },
+    "studyAnswer": {
+      "en": "A later military use turned ancient buildings into targets. Explosions during this siege help explain the Parthenon’s ruined state.",
+      "zh-HK": "後世軍事用途令古建築成為目標。圍城時的爆炸有助解釋巴特農神殿的殘貌。",
+      "zh-CN": "后世军事用途令古建筑成为目标。围城时的爆炸有助解释巴特农神殿的残貌。"
+    },
+    "credit": "Tenᵗᵉ Colᵒ Lazara",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venetian_siege_of_Acropolis.jpg"
+  },
+  {
+    "id": "t2-source-421",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "src": "history/t2-source-421.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "View towards the Acropolis",
+      "zh-HK": "遠眺雅典衞城",
+      "zh-CN": "远眺雅典衞城"
+    },
+    "title": {
+      "en": "View towards the Acropolis",
+      "zh-HK": "遠眺雅典衞城",
+      "zh-CN": "远眺雅典衞城"
+    },
+    "caption": {
+      "en": "Acropolis · A fortified high place in a Greek city.",
+      "zh-HK": "衞城・希臘城市中設防的高地。",
+      "zh-CN": "衞城・希腊城市中设防的高地。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate acropolis?",
+      "zh-HK": "這項史料如何幫助我們研究「衞城」？",
+      "zh-CN": "这项史料如何帮助我们研究「衞城」？"
+    },
+    "studyAnswer": {
+      "en": "The rocky summit gave buildings visibility and made approaches easier to watch. Modern streets below do not reproduce ancient Athens.",
+      "zh-HK": "岩頂令建築顯眼，也方便監察來路。山下現代街道並非古城原貌。",
+      "zh-CN": "岩顶令建筑显眼，也方便监察来路。山下现代街道并非古城原貌。"
+    },
+    "credit": "George E. Koronaios",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Acropolis_of_Athens_from_Mt_Lycabettus_on_April_22,_2022.jpg"
+  },
+  {
+    "id": "t2-source-390",
+    "topicId": "european-civilisation",
+    "section": "rome",
+    "src": "history/t2-source-390.jpg",
+    "width": 840,
+    "height": 1050,
+    "alt": {
+      "en": "Marble bust of Hadrian",
+      "zh-HK": "哈德良大理石胸像",
+      "zh-CN": "哈德良大理石胸像"
+    },
+    "title": {
+      "en": "Marble bust of Hadrian",
+      "zh-HK": "哈德良大理石胸像",
+      "zh-CN": "哈德良大理石胸像"
+    },
+    "caption": {
+      "en": "Compare the hair and beard with named imperial coins and check the context of excavation.",
+      "zh-HK": "把髮式和鬍鬚與有名號的皇帝錢幣比較，並核對出土環境。",
+      "zh-CN": "把发式和胡须与有名号的皇帝钱币比较，并核对出土环境。"
+    },
+    "studyQuestion": {
+      "en": "How could we date an anonymous bust?",
+      "zh-HK": "怎樣推斷無名胸像的年代？",
+      "zh-CN": "怎样推断无名胸像的年代？"
+    },
+    "studyAnswer": {
+      "en": "Compare the hair and beard with named imperial coins and check the context of excavation.",
+      "zh-HK": "把髮式和鬍鬚與有名號的皇帝錢幣比較，並核對出土環境。",
+      "zh-CN": "把发式和胡须与有名号的皇帝钱币比较，并核对出土环境。"
+    },
+    "credit": "Marie-Lan Nguyen",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_Hadrian_Musei_Capitolini_MC817.jpg"
+  },
+  {
+    "id": "t3-source-426",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "pre-medieval",
+    "src": "history/t3-source-426.jpg",
+    "width": 960,
+    "height": 935,
+    "alt": {
+      "en": "Carved Chinese jade plaques",
+      "zh-HK": "中國雕花玉牌",
+      "zh-CN": "中国雕花玉牌"
+    },
+    "title": {
+      "en": "Carved Chinese jade plaques",
+      "zh-HK": "中國雕花玉牌",
+      "zh-CN": "中国雕花玉牌"
+    },
+    "caption": {
+      "en": "Jade trade · Exchange of valued hard stone over regional networks.",
+      "zh-HK": "玉石貿易・區域網絡中珍貴硬石的交換。",
+      "zh-CN": "玉石贸易・区域网络中珍贵硬石的交换。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate jade trade?",
+      "zh-HK": "這項史料如何幫助我們研究「玉石貿易」？",
+      "zh-CN": "这项史料如何帮助我们研究「玉石贸易」？"
+    },
+    "studyAnswer": {
+      "en": "A geological match with a distant quarry could reveal movement of raw material even when carving took place locally.",
+      "zh-HK": "即使在本地雕琢，比對遠方礦場的地質特徵仍能追溯原料流動。",
+      "zh-CN": "即使在本地雕琢，比对远方矿场的地质特征仍能追溯原料流动。"
+    },
+    "credit": "No machine-readable author provided. World Imaging assumed (based on copyright claims).",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChineseJadePlaques.JPG"
+  },
+  {
+    "id": "t3-source-429",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "pre-medieval",
+    "src": "history/t3-source-429.jpg",
+    "width": 960,
+    "height": 729,
+    "alt": {
+      "en": "Patterned silk from Mawangdui",
+      "zh-HK": "馬王堆出土花紋絲織品",
+      "zh-CN": "马王堆出土花纹丝织品"
+    },
+    "title": {
+      "en": "Patterned silk from Mawangdui",
+      "zh-HK": "馬王堆出土花紋絲織品",
+      "zh-CN": "马王堆出土花纹丝织品"
+    },
+    "caption": {
+      "en": "Sericulture · Raising silkworms to produce silk fibre.",
+      "zh-HK": "蠶桑業・飼養蠶隻以生產絲纖維。",
+      "zh-CN": "蚕桑业・饲养蚕只以生产丝纤维。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate sericulture?",
+      "zh-HK": "這項史料如何幫助我們研究「蠶桑業」？",
+      "zh-CN": "这项史料如何帮助我们研究「蚕桑业」？"
+    },
+    "studyAnswer": {
+      "en": "Fine decorated cloth required feeding silkworms, reeling thread and skilled weaving. High value for little weight rewarded long-distance traders.",
+      "zh-HK": "精細花紋布料需要養蠶、繅絲及熟練織造。價高而輕，適合遠途販運。",
+      "zh-CN": "精细花纹布料需要养蚕、缫丝及熟练织造。价高而轻，适合远途贩运。"
+    },
+    "credit": "drs2biz",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silk_from_Mawangdui.jpg"
+  },
+  {
+    "id": "t3-source-432",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "pre-medieval",
+    "src": "history/t3-source-432.jpg",
+    "width": 445,
+    "height": 1000,
+    "alt": {
+      "en": "Warrior on a textile from Xinjiang",
+      "zh-HK": "新疆織物上的武士",
+      "zh-CN": "新疆织物上的武士"
+    },
+    "title": {
+      "en": "Warrior on a textile from Xinjiang",
+      "zh-HK": "新疆織物上的武士",
+      "zh-CN": "新疆织物上的武士"
+    },
+    "caption": {
+      "en": "Iconography · Study of the subjects and symbols in images.",
+      "zh-HK": "圖像研究・研究圖像題材和符號。",
+      "zh-CN": "图像研究・研究图像题材和符号。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate iconography?",
+      "zh-HK": "這項史料如何幫助我們研究「圖像研究」？",
+      "zh-CN": "这项史料如何帮助我们研究「图像研究」？"
+    },
+    "studyAnswer": {
+      "en": "The clothing invites comparison with western armour. Similarity alone cannot prove the identity or birthplace of the weaver.",
+      "zh-HK": "服飾可與西方盔甲比較。外形相似不足以證明織工身分或出生地。",
+      "zh-CN": "服饰可与西方盔甲比较。外形相似不足以证明织工身分或出生地。"
+    },
+    "credit": "Ismoon ( talk ) 23:05, 20 December 2012 (UTC)",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UrumqiWarrior.jpg"
+  },
+  {
+    "id": "t3-source-433",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "pre-medieval",
+    "src": "history/t3-source-433.jpg",
+    "width": 960,
+    "height": 487,
+    "alt": {
+      "en": "Western Han woven silk",
+      "zh-HK": "西漢絲織品",
+      "zh-CN": "西汉丝织品"
+    },
+    "title": {
+      "en": "Western Han woven silk",
+      "zh-HK": "西漢絲織品",
+      "zh-CN": "西汉丝织品"
+    },
+    "caption": {
+      "en": "Luxury good · A costly item valued beyond everyday necessity.",
+      "zh-HK": "奢侈品・超出日常需要的昂貴物品。",
+      "zh-CN": "奢侈品・超出日常需要的昂贵物品。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate luxury good?",
+      "zh-HK": "這項史料如何幫助我們研究「奢侈品」？",
+      "zh-CN": "这项史料如何帮助我们研究「奢侈品」？"
+    },
+    "studyAnswer": {
+      "en": "Intricate repeated patterns added skilled labour to the cost of raw silk. Elite demand could sustain expensive transport.",
+      "zh-HK": "複雜重複圖案增加技術成本。上層需求足以支持昂貴運輸。",
+      "zh-CN": "复杂重复图案增加技术成本。上层需求足以支持昂贵运输。"
+    },
+    "credit": "Chinese artist",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woven_silk,_Western_Han_Dynasty.jpg"
+  },
+  {
+    "id": "t3-source-436",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "src": "history/t3-source-436.jpg",
+    "width": 960,
+    "height": 769,
+    "alt": {
+      "en": "Plan of early Baghdad",
+      "zh-HK": "早期巴格達平面圖",
+      "zh-CN": "早期巴格达平面图"
+    },
+    "title": {
+      "en": "Plan of early Baghdad",
+      "zh-HK": "早期巴格達平面圖",
+      "zh-CN": "早期巴格达平面图"
+    },
+    "caption": {
+      "en": "Round City · The circular administrative centre of Abbasid Baghdad.",
+      "zh-HK": "圓城・阿拔斯王朝巴格達的環形行政中心。",
+      "zh-CN": "圆城・阿拔斯王朝巴格达的环形行政中心。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate round city?",
+      "zh-HK": "這項史料如何幫助我們研究「圓城」？",
+      "zh-CN": "这项史料如何帮助我们研究「圆城」？"
+    },
+    "studyAnswer": {
+      "en": "Roads converge on a centre associated with the palace and mosque. Markets and homes later spread well beyond the original plan.",
+      "zh-HK": "道路通往宮殿和清真寺所在的中心，市集和民居後來拓展至原圖以外。",
+      "zh-CN": "道路通往宫殿和清真寺所在的中心，市集和民居后来拓展至原图以外。"
+    },
+    "credit": "William Muir",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baghdad_150_to_300_AH.png"
+  },
+  {
+    "id": "t3-source-438",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "pre-medieval",
+    "src": "history/t3-source-438.jpg",
+    "width": 960,
+    "height": 961,
+    "alt": {
+      "en": "Roman bronze coin found in Xinjiang",
+      "zh-HK": "新疆發現的羅馬銅幣",
+      "zh-CN": "新疆发现的罗马铜币"
+    },
+    "title": {
+      "en": "Roman bronze coin found in Xinjiang",
+      "zh-HK": "新疆發現的羅馬銅幣",
+      "zh-CN": "新疆发现的罗马铜币"
+    },
+    "caption": {
+      "en": "Findspot · The recorded location where an object was discovered.",
+      "zh-HK": "出土地點・發現器物時記錄的位置。",
+      "zh-CN": "出土地点・发现器物时记录的位置。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate findspot?",
+      "zh-HK": "這項史料如何幫助我們研究「出土地點」？",
+      "zh-CN": "这项史料如何帮助我们研究「出土地点」？"
+    },
+    "studyAnswer": {
+      "en": "The distance from the imperial mint establishes movement. Many short exchanges could carry a coin as far as one long journey.",
+      "zh-HK": "出土地遠離帝國鑄幣廠，證明物件曾流動。多次短程交換也能達到一次長途行程的距離。",
+      "zh-CN": "出土地远离帝国铸币厂，证明物件曾流动。多次短程交换也能达到一次长途行程的距离。"
+    },
+    "credit": "Uploadalt",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Contantius_II_337_361_found_in_Karghalik.jpg"
+  },
+  {
+    "id": "t3-source-439",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "pre-medieval",
+    "src": "history/t3-source-439.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "Northern Wei camel rider figurine",
+      "zh-HK": "北魏騎駝陶俑",
+      "zh-CN": "北魏骑驼陶俑"
+    },
+    "title": {
+      "en": "Northern Wei camel rider figurine",
+      "zh-HK": "北魏騎駝陶俑",
+      "zh-CN": "北魏骑驼陶俑"
+    },
+    "caption": {
+      "en": "Caravan · A group travelling together with goods and pack animals.",
+      "zh-HK": "商隊・帶同貨物及馱獸結伴往來的群體。",
+      "zh-CN": "商队・带同货物及驮兽结伴往来的群体。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate caravan?",
+      "zh-HK": "這項史料如何幫助我們研究「商隊」？",
+      "zh-CN": "这项史料如何帮助我们研究「商队」？"
+    },
+    "studyAnswer": {
+      "en": "The rider and animal illustrate how artists imagined travellers. The figurine gives no precise measure of traffic.",
+      "zh-HK": "人與駱駝顯示工匠對旅人的想像，陶俑無法準確量度商旅數量。",
+      "zh-CN": "人与骆驼显示工匠对旅人的想像，陶俑无法准确量度商旅数量。"
+    },
+    "credit": "Guillaume Jacquet",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cernuschi_Museum_20060812_150.jpg"
+  },
+  {
+    "id": "t3-source-441",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "pre-medieval",
+    "src": "history/t3-source-441.jpg",
+    "width": 453,
+    "height": 420,
+    "alt": {
+      "en": "Model of a Han horse",
+      "zh-HK": "漢代馬匹模型",
+      "zh-CN": "汉代马匹模型"
+    },
+    "title": {
+      "en": "Model of a Han horse",
+      "zh-HK": "漢代馬匹模型",
+      "zh-CN": "汉代马匹模型"
+    },
+    "caption": {
+      "en": "Tribute · A gift presented to a ruler within a diplomatic relationship.",
+      "zh-HK": "貢品・外交關係中進獻予統治者的禮物。",
+      "zh-CN": "贡品・外交关系中进献予统治者的礼物。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate tribute?",
+      "zh-HK": "這項史料如何幫助我們研究「貢品」？",
+      "zh-CN": "这项史料如何帮助我们研究「贡品」？"
+    },
+    "studyAnswer": {
+      "en": "Central Asian horses were valued by Han armies. Court records help distinguish animals obtained as tribute from purchases.",
+      "zh-HK": "漢軍重視中亞馬匹。朝廷紀錄有助區分進貢與購買的馬。",
+      "zh-CN": "汉军重视中亚马匹。朝廷纪录有助区分进贡与购买的马。"
+    },
+    "credit": "Unknown / Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HanHorse.jpg"
+  },
+  {
+    "id": "t3-source-448",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "achievements",
+    "src": "history/t3-source-448.jpg",
+    "width": 800,
+    "height": 600,
+    "alt": {
+      "en": "Engraved disk of an astrolabe",
+      "zh-HK": "星盤刻度盤",
+      "zh-CN": "星盘刻度盘"
+    },
+    "title": {
+      "en": "Engraved disk of an astrolabe",
+      "zh-HK": "星盤刻度盤",
+      "zh-CN": "星盘刻度盘"
+    },
+    "caption": {
+      "en": "Astronomical observation · Measuring the positions or movements of celestial bodies.",
+      "zh-HK": "天文觀測・量度天體位置或運行。",
+      "zh-CN": "天文观测・量度天体位置或运行。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate astronomical observation?",
+      "zh-HK": "這項史料如何幫助我們研究「天文觀測」？",
+      "zh-CN": "这项史料如何帮助我们研究「天文观测」？"
+    },
+    "studyAnswer": {
+      "en": "Engraved scales converted an observed angle into information about time or latitude. Users needed mathematical training.",
+      "zh-HK": "刻度把觀測角度轉化為時間或緯度資料，使用者須具數學訓練。",
+      "zh-CN": "刻度把观测角度转化为时间或纬度资料，使用者须具数学训练。"
+    },
+    "credit": "Pom² - https://commons.wikimedia.org/wiki/User:Pom%C2%B2",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astrolabe_planisf%C3%A9rique_closeup800x600x300.jpg"
+  },
+  {
+    "id": "t3-source-450",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "src": "history/t3-source-450.jpg",
+    "width": 822,
+    "height": 1050,
+    "alt": {
+      "en": "Illustration of the fall of Baghdad",
+      "zh-HK": "巴格達陷落插圖",
+      "zh-CN": "巴格达陷落插图"
+    },
+    "title": {
+      "en": "Illustration of the fall of Baghdad",
+      "zh-HK": "巴格達陷落插圖",
+      "zh-CN": "巴格达陷落插图"
+    },
+    "caption": {
+      "en": "Mongol conquest · Expansion of armies led by Mongol rulers across Eurasia.",
+      "zh-HK": "蒙古征服・蒙古統治者率軍橫跨歐亞的擴張。",
+      "zh-CN": "蒙古征服・蒙古统治者率军横跨欧亚的扩张。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate mongol conquest?",
+      "zh-HK": "這項史料如何幫助我們研究「蒙古征服」？",
+      "zh-CN": "这项史料如何帮助我们研究「蒙古征服」？"
+    },
+    "studyAnswer": {
+      "en": "A siege scene records a memory of the Abbasid capital’s fall in 1258. Check the manuscript date before treating details as eyewitness evidence.",
+      "zh-HK": "圍城圖保存1258年阿拔斯首都陷落的記憶，視細節為目擊證據前須查抄本年代。",
+      "zh-CN": "围城图保存1258年阿拔斯首都陷落的记忆，视细节为目击证据前须查抄本年代。"
+    },
+    "credit": "unknown / (of the reproduction) Staatsbibliothek Berlin/Schacht",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DiezAlbumsFallOfBaghdad_a.jpg"
+  },
+  {
+    "id": "t3-source-451",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "src": "history/t3-source-451.jpg",
+    "width": 960,
+    "height": 528,
+    "alt": {
+      "en": "Later painting of envoys at Harun’s court",
+      "zh-HK": "後世繪畫中的哈倫宮廷與使者",
+      "zh-CN": "后世绘画中的哈伦宫廷与使者"
+    },
+    "title": {
+      "en": "Later painting of envoys at Harun’s court",
+      "zh-HK": "後世繪畫中的哈倫宮廷與使者",
+      "zh-CN": "后世绘画中的哈伦宫廷与使者"
+    },
+    "caption": {
+      "en": "Embassy · An official delegation sent to another ruler.",
+      "zh-HK": "使團・出訪另一統治者的官方代表團。",
+      "zh-CN": "使团・出访另一统治者的官方代表团。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate embassy?",
+      "zh-HK": "這項史料如何幫助我們研究「使團」？",
+      "zh-CN": "这项史料如何帮助我们研究「使团」？"
+    },
+    "studyAnswer": {
+      "en": "A European painter staged an encounter between rulers’ representatives. Diplomatic records can test which gifts actually travelled.",
+      "zh-HK": "歐洲畫家想像兩方代表會面，外交紀錄可核實實際運送的禮物。",
+      "zh-CN": "欧洲画家想像两方代表会面，外交纪录可核实实际运送的礼物。"
+    },
+    "credit": "Julius Köckert",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harun_al-Rashid_receives_envoys_from_Charlemagne.jpg"
+  },
+  {
+    "id": "t3-source-452",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "achievements",
+    "src": "history/t3-source-452.jpg",
+    "width": 400,
+    "height": 354,
+    "alt": {
+      "en": "Manuscript associated with Hunayn’s medical work",
+      "zh-HK": "侯奈因醫學著作抄本",
+      "zh-CN": "侯奈因医学著作抄本"
+    },
+    "title": {
+      "en": "Manuscript associated with Hunayn’s medical work",
+      "zh-HK": "侯奈因醫學著作抄本",
+      "zh-CN": "侯奈因医学著作抄本"
+    },
+    "caption": {
+      "en": "Translation movement · Organised transfer of scholarly works across languages.",
+      "zh-HK": "翻譯運動・有組織地把學術著作譯成不同語言。",
+      "zh-CN": "翻译运动・有组织地把学术著作译成不同语言。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate translation movement?",
+      "zh-HK": "這項史料如何幫助我們研究「翻譯運動」？",
+      "zh-CN": "这项史料如何帮助我们研究「翻译运动」？"
+    },
+    "studyAnswer": {
+      "en": "Greek medicine passed through Syriac and Arabic into Latin. Comparing terminology across copies reveals choices by translators.",
+      "zh-HK": "希臘醫學經敘利亞文及阿拉伯文傳至拉丁文世界。比較各抄本術語可見譯者取捨。",
+      "zh-CN": "希腊医学经叙利亚文及阿拉伯文传至拉丁文世界。比较各抄本术语可见译者取舍。"
+    },
+    "credit": "Joannitius",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hunayn_ibn-Ishaq_al-%27Ibadi_Isagoge.jpg"
+  },
+  {
+    "id": "t3-source-455",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "src": "history/t3-source-455.jpg",
+    "width": 960,
+    "height": 657,
+    "alt": {
+      "en": "Carving at Baghdad’s Talisman Gate",
+      "zh-HK": "巴格達護符門雕刻",
+      "zh-CN": "巴格达护符门雕刻"
+    },
+    "title": {
+      "en": "Carving at Baghdad’s Talisman Gate",
+      "zh-HK": "巴格達護符門雕刻",
+      "zh-CN": "巴格达护符门雕刻"
+    },
+    "caption": {
+      "en": "City gate · A controlled entrance through urban defences.",
+      "zh-HK": "城門・穿越城市防禦設施的受控入口。",
+      "zh-CN": "城门・穿越城市防御设施的受控入口。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate city gate?",
+      "zh-HK": "這項史料如何幫助我們研究「城門」？",
+      "zh-CN": "这项史料如何帮助我们研究「城门」？"
+    },
+    "studyAnswer": {
+      "en": "Decoration around an entrance addressed travellers at the same point where guards could inspect goods.",
+      "zh-HK": "入口裝飾讓旅人看見，守衞也可在同一地點檢查貨物。",
+      "zh-CN": "入口装饰让旅人看见，守衞也可在同一地点检查货物。"
+    },
+    "credit": "Friedrich Paul Theodor Sarre (22 June 1865, in Berlin – 31 May 1945, in Neubabelsberg)",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talisman_Gate_in_Baghdad.jpg"
+  },
+  {
+    "id": "t3-source-458",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "islam-founding",
+    "src": "history/t3-source-458.jpg",
+    "width": 787,
+    "height": 1050,
+    "alt": {
+      "en": "Courtyard of al-Azhar in Cairo",
+      "zh-HK": "開羅愛資哈爾庭院",
+      "zh-CN": "开罗爱资哈尔庭院"
+    },
+    "title": {
+      "en": "Courtyard of al-Azhar in Cairo",
+      "zh-HK": "開羅愛資哈爾庭院",
+      "zh-CN": "开罗爱资哈尔庭院"
+    },
+    "caption": {
+      "en": "Mosque · A Muslim place of prayer and gathering.",
+      "zh-HK": "清真寺・穆斯林禮拜及聚會場所。",
+      "zh-CN": "清真寺・穆斯林礼拜及聚会场所。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate mosque?",
+      "zh-HK": "這項史料如何幫助我們研究「清真寺」？",
+      "zh-CN": "这项史料如何帮助我们研究「清真寺」？"
+    },
+    "studyAnswer": {
+      "en": "Open space and sheltered arcades could accommodate worship and groups studying texts. Al-Azhar became an important centre of learning.",
+      "zh-HK": "空地和有蓋拱廊可容納禮拜及研讀經典的小組，愛資哈爾成為重要學術中心。",
+      "zh-CN": "空地和有盖拱廊可容纳礼拜及研读经典的小组，爱资哈尔成为重要学术中心。"
+    },
+    "credit": "Tentoila",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Azhar_(inside)_2006.jpg"
+  },
+  {
+    "id": "t3-source-459",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "achievements",
+    "src": "history/t3-source-459.jpg",
+    "width": 960,
+    "height": 1046,
+    "alt": {
+      "en": "World map associated with al-Idrisi",
+      "zh-HK": "伊德里西世界地圖",
+      "zh-CN": "伊德里西世界地图"
+    },
+    "title": {
+      "en": "World map associated with al-Idrisi",
+      "zh-HK": "伊德里西世界地圖",
+      "zh-CN": "伊德里西世界地图"
+    },
+    "caption": {
+      "en": "Cartography · The practice of representing geographical information on maps.",
+      "zh-HK": "製圖學・以地圖表達地理資料的技術。",
+      "zh-CN": "制图学・以地图表达地理资料的技术。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate cartography?",
+      "zh-HK": "這項史料如何幫助我們研究「製圖學」？",
+      "zh-CN": "这项史料如何帮助我们研究「制图学」？"
+    },
+    "studyAnswer": {
+      "en": "The map places south at the top. Locate the Mediterranean before comparing it with a modern north-up atlas.",
+      "zh-HK": "此圖以南為上。與現代北向地圖比較前，先找出地中海。",
+      "zh-CN": "此图以南为上。与现代北向地图比较前，先找出地中海。"
+    },
+    "credit": "Unknown / Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Idrisi%27s_world_map.JPG"
+  },
+  {
+    "id": "t3-source-460",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "achievements",
+    "src": "history/t3-source-460.jpg",
+    "width": 450,
+    "height": 600,
+    "alt": {
+      "en": "Manuscript diagram of an eye",
+      "zh-HK": "抄本中的眼球圖",
+      "zh-CN": "抄本中的眼球图"
+    },
+    "title": {
+      "en": "Manuscript diagram of an eye",
+      "zh-HK": "抄本中的眼球圖",
+      "zh-CN": "抄本中的眼球图"
+    },
+    "caption": {
+      "en": "Ophthalmology · Study and treatment of the eye.",
+      "zh-HK": "眼科學・研究眼睛及治療眼疾的學科。",
+      "zh-CN": "眼科学・研究眼睛及治疗眼疾的学科。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate ophthalmology?",
+      "zh-HK": "這項史料如何幫助我們研究「眼科學」？",
+      "zh-CN": "这项史料如何帮助我们研究「眼科学」？"
+    },
+    "studyAnswer": {
+      "en": "A labelled cross-section lets teachers describe hidden structures. Compare its proportions with a modern anatomy diagram.",
+      "zh-HK": "有標記的剖面讓教師說明內部構造，可與現代解剖圖比較比例。",
+      "zh-CN": "有标记的剖面让教师说明内部构造，可与现代解剖图比较比例。"
+    },
+    "credit": "Unknown / Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheshm_manuscript.jpg"
+  },
+  {
+    "id": "t3-source-470",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "src": "history/t3-source-470.jpg",
+    "width": 804,
+    "height": 1050,
+    "alt": {
+      "en": "Two-humped camel in Kazakhstan",
+      "zh-HK": "哈薩克的雙峰駱駝",
+      "zh-CN": "哈萨克的双峰骆驼"
+    },
+    "title": {
+      "en": "Two-humped camel in Kazakhstan",
+      "zh-HK": "哈薩克的雙峰駱駝",
+      "zh-CN": "哈萨克的双峰骆驼"
+    },
+    "caption": {
+      "en": "Bactrian camel · A pack animal suited to cold, dry continental regions.",
+      "zh-HK": "雙峰駝・適應寒冷乾燥內陸地區的馱獸。",
+      "zh-CN": "双峰驼・适应寒冷干燥内陆地区的驮兽。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate bactrian camel?",
+      "zh-HK": "這項史料如何幫助我們研究「雙峰駝」？",
+      "zh-CN": "这项史料如何帮助我们研究「双峰驼」？"
+    },
+    "studyAnswer": {
+      "en": "A thick coat and broad feet help explain its value on difficult routes. Traders still needed watering places and fodder.",
+      "zh-HK": "厚毛及寬腳適合艱難路線，但商人仍須尋找水源和飼料。",
+      "zh-CN": "厚毛及宽脚适合艰难路线，但商人仍须寻找水源和饲料。"
+    },
+    "credit": "Petar Milošević",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bactrian_camel_in_Kazakhstan.jpg"
+  },
+  {
+    "id": "t3-source-475",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "src": "history/t3-source-475.jpg",
+    "width": 453,
+    "height": 604,
+    "alt": {
+      "en": "Great Mosque at Kilwa",
+      "zh-HK": "基爾瓦大清真寺",
+      "zh-CN": "基尔瓦大清真寺"
+    },
+    "title": {
+      "en": "Great Mosque at Kilwa",
+      "zh-HK": "基爾瓦大清真寺",
+      "zh-CN": "基尔瓦大清真寺"
+    },
+    "caption": {
+      "en": "Swahili coast · East African coastal towns linked by language and Indian Ocean commerce.",
+      "zh-HK": "斯瓦希里海岸・由語言及印度洋商貿聯繫的東非沿海城鎮。",
+      "zh-CN": "斯瓦希里海岸・由语言及印度洋商贸联系的东非沿海城镇。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate swahili coast?",
+      "zh-HK": "這項史料如何幫助我們研究「斯瓦希里海岸」？",
+      "zh-CN": "这项史料如何帮助我们研究「斯瓦希里海岸」？"
+    },
+    "studyAnswer": {
+      "en": "The surviving arches connect local building traditions with Islamic worship far south of Arabia. Sea routes carried beliefs as well as goods.",
+      "zh-HK": "拱門遺跡把當地建築傳統與遠離阿拉伯的伊斯蘭信仰連繫。海路兼傳貨品及信仰。",
+      "zh-CN": "拱门遗迹把当地建筑传统与远离阿拉伯的伊斯兰信仰连系。海路兼传货品及信仰。"
+    },
+    "credit": "en:user:Claude McNab",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GreatMosque.jpg"
+  },
+  {
+    "id": "t3-source-480",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "src": "history/t3-source-480.jpg",
+    "width": 467,
+    "height": 291,
+    "alt": {
+      "en": "Nineteenth-century engraving of Zeila",
+      "zh-HK": "十九世紀澤拉港版畫",
+      "zh-CN": "十九世纪泽拉港版画"
+    },
+    "title": {
+      "en": "Nineteenth-century engraving of Zeila",
+      "zh-HK": "十九世紀澤拉港版畫",
+      "zh-CN": "十九世纪泽拉港版画"
+    },
+    "caption": {
+      "en": "Port of call · A harbour visited during a longer voyage.",
+      "zh-HK": "中途停靠港・長途航行期間停泊的港口。",
+      "zh-CN": "中途停靠港・长途航行期间停泊的港口。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate port of call?",
+      "zh-HK": "這項史料如何幫助我們研究「中途停靠港」？",
+      "zh-CN": "这项史料如何帮助我们研究「中途停靠港」？"
+    },
+    "studyAnswer": {
+      "en": "Boats offshore suggest transfer between vessel and shore. A later print cannot establish medieval cargo volumes.",
+      "zh-HK": "岸外船隻提示船岸轉運。後期版畫無法確定中世紀貨量。",
+      "zh-CN": "岸外船只提示船岸转运。后期版画无法确定中世纪货量。"
+    },
+    "credit": "G. Massaia",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zeila,_Somalia.jpg"
+  },
+  {
+    "id": "t4-source-483",
+    "topicId": "early-hong-kong",
+    "section": "early-groups",
+    "src": "history/t4-source-483.jpg",
+    "width": 818,
+    "height": 1050,
+    "alt": {
+      "en": "Delta map published in 1890",
+      "zh-HK": "1890年珠江口地圖",
+      "zh-CN": "1890年珠江口地图"
+    },
+    "title": {
+      "en": "Delta map published in 1890",
+      "zh-HK": "1890年珠江口地圖",
+      "zh-CN": "1890年珠江口地图"
+    },
+    "caption": {
+      "en": "Estuary · A coastal inlet where river water mixes with seawater.",
+      "zh-HK": "河口灣・河水與海水混合的海灣。",
+      "zh-CN": "河口湾・河水与海水混合的海湾。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate estuary?",
+      "zh-HK": "這項史料如何幫助我們研究「河口灣」？",
+      "zh-CN": "这项史料如何帮助我们研究「河口湾」？"
+    },
+    "studyAnswer": {
+      "en": "Water linked villages around the delta well before modern roads. A later chart can locate channels but reclamation has altered the shoreline.",
+      "zh-HK": "現代道路出現前水道已連繫各村。後期地圖可定位河道，但填海已改變岸線。",
+      "zh-CN": "现代道路出现前水道已连系各村。后期地图可定位河道，但填海已改变岸线。"
+    },
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canton_Macau_and_Hong_Kong_MKL_Bd._9_1890_(130810410).jpg"
+  },
+  {
+    "id": "t4-source-494",
+    "topicId": "early-hong-kong",
+    "section": "early-groups",
+    "src": "history/t4-source-494.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Model granary from Lei Cheng Uk",
+      "zh-HK": "李鄭屋陶穀倉",
+      "zh-CN": "李郑屋陶谷仓"
+    },
+    "title": {
+      "en": "Model granary from Lei Cheng Uk",
+      "zh-HK": "李鄭屋陶穀倉",
+      "zh-CN": "李郑屋陶谷仓"
+    },
+    "caption": {
+      "en": "Granary · A structure for storing grain.",
+      "zh-HK": "穀倉・儲藏穀物的建築。",
+      "zh-CN": "谷仓・储藏谷物的建筑。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate granary?",
+      "zh-HK": "這項史料如何幫助我們研究「穀倉」？",
+      "zh-CN": "这项史料如何帮助我们研究「谷仓」？"
+    },
+    "studyAnswer": {
+      "en": "A model placed in a tomb suggests the importance of food supplies after death. Its size cannot measure the harvest.",
+      "zh-HK": "墓中模型反映人們重視死後糧食供應，模型大小不能量度收成。",
+      "zh-CN": "墓中模型反映人们重视死后粮食供应，模型大小不能量度收成。"
+    },
+    "credit": "Chong Fat",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_LeiChengUkHanTombMuseum_GranaryPotteryModel.jpg"
+  },
+  {
+    "id": "t4-source-495",
+    "topicId": "early-hong-kong",
+    "section": "early-groups",
+    "src": "history/t4-source-495.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Tripod vessel from Lei Cheng Uk",
+      "zh-HK": "李鄭屋陶鼎",
+      "zh-CN": "李郑屋陶鼎"
+    },
+    "title": {
+      "en": "Tripod vessel from Lei Cheng Uk",
+      "zh-HK": "李鄭屋陶鼎",
+      "zh-CN": "李郑屋陶鼎"
+    },
+    "caption": {
+      "en": "Ding · A vessel supported on legs for cooking or ritual use.",
+      "zh-HK": "鼎・以足支撐、用於烹煮或禮儀的容器。",
+      "zh-CN": "鼎・以足支撑、用于烹煮或礼仪的容器。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate ding?",
+      "zh-HK": "這項史料如何幫助我們研究「鼎」？",
+      "zh-CN": "这项史料如何帮助我们研究「鼎」？"
+    },
+    "studyAnswer": {
+      "en": "The legs leave space beneath the bowl. Check for soot before assuming this burial object was used over a fire.",
+      "zh-HK": "器足在底部留下空間。要判斷陪葬品是否曾用於生火煮食，應先查煙炱。",
+      "zh-CN": "器足在底部留下空间。要判断陪葬品是否曾用于生火煮食，应先查烟炱。"
+    },
+    "credit": "Chong Fat",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_LeiChengUkHanTombMuseum_PotteryDingTripod.jpg"
+  },
+  {
+    "id": "t4-source-497",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-497.jpg",
+    "width": 960,
+    "height": 707,
+    "alt": {
+      "en": "Museum above the tomb",
+      "zh-HK": "漢墓上的博物館",
+      "zh-CN": "汉墓上的博物馆"
+    },
+    "title": {
+      "en": "Museum above the tomb",
+      "zh-HK": "漢墓上的博物館",
+      "zh-CN": "汉墓上的博物馆"
+    },
+    "caption": {
+      "en": "In situ conservation · Protecting remains where they were discovered.",
+      "zh-HK": "原址保存・在發現地保護遺跡。",
+      "zh-CN": "原址保存・在发现地保护遗迹。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate in situ conservation?",
+      "zh-HK": "這項史料如何幫助我們研究「原址保存」？",
+      "zh-CN": "这项史料如何帮助我们研究「原址保存」？"
+    },
+    "studyAnswer": {
+      "en": "Protective structures beside housing show how a building project can be adapted to preserve an archaeological site.",
+      "zh-HK": "住宅旁的保護設施反映建屋工程可作調整以保存遺址。",
+      "zh-CN": "住宅旁的保护设施反映建屋工程可作调整以保存遗址。"
+    },
+    "credit": "Chong Fat",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Image-HK_LeiChengUkHanTombMuseum_Outside.jpg"
+  },
+  {
+    "id": "t4-source-500",
+    "topicId": "early-hong-kong",
+    "section": "early-groups",
+    "src": "history/t4-source-500.jpg",
+    "width": 400,
+    "height": 258,
+    "alt": {
+      "en": "Discovery at Lei Cheng Uk, 1955",
+      "zh-HK": "1955年李鄭屋發現漢墓",
+      "zh-CN": "1955年李郑屋发现汉墓"
+    },
+    "title": {
+      "en": "Discovery at Lei Cheng Uk, 1955",
+      "zh-HK": "1955年李鄭屋發現漢墓",
+      "zh-CN": "1955年李郑屋发现汉墓"
+    },
+    "caption": {
+      "en": "Rescue archaeology · Recording remains threatened by imminent development.",
+      "zh-HK": "搶救考古・在發展威脅下緊急記錄遺跡。",
+      "zh-CN": "抢救考古・在发展威胁下紧急记录遗迹。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate rescue archaeology?",
+      "zh-HK": "這項史料如何幫助我們研究「搶救考古」？",
+      "zh-CN": "这项史料如何帮助我们研究「抢救考古」？"
+    },
+    "studyAnswer": {
+      "en": "Levelling land for housing exposed the tomb. Recording each find before work resumed preserved information about its position.",
+      "zh-HK": "建屋平整地面時發現古墓，復工前記錄出土物可保存位置資料。",
+      "zh-CN": "建屋平整地面时发现古墓，复工前记录出土物可保存位置资料。"
+    },
+    "credit": "Sing Pao",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lcutomb_1955.jpg"
+  },
+  {
+    "id": "t4-source-504",
+    "topicId": "early-hong-kong",
+    "section": "early-groups",
+    "src": "history/t4-source-504.jpg",
+    "width": 960,
+    "height": 639,
+    "alt": {
+      "en": "Cutaway tomb model",
+      "zh-HK": "漢墓剖面模型",
+      "zh-CN": "汉墓剖面模型"
+    },
+    "title": {
+      "en": "Cutaway tomb model",
+      "zh-HK": "漢墓剖面模型",
+      "zh-CN": "汉墓剖面模型"
+    },
+    "caption": {
+      "en": "Burial chamber · An enclosed space for the dead and burial goods.",
+      "zh-HK": "墓室・安放死者和隨葬品的密閉空間。",
+      "zh-CN": "墓室・安放死者和随葬品的密闭空间。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate burial chamber?",
+      "zh-HK": "這項史料如何幫助我們研究「墓室」？",
+      "zh-CN": "这项史料如何帮助我们研究「墓室」？"
+    },
+    "studyAnswer": {
+      "en": "A model reveals how side chambers join the central space. Original bricks and inscriptions supply evidence the model leaves out.",
+      "zh-HK": "模型顯示側室如何連接中央空間，原磚及銘文補充模型略去的證據。",
+      "zh-CN": "模型显示侧室如何连接中央空间，原砖及铭文补充模型略去的证据。"
+    },
+    "credit": "Mk2010",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_the_Lei_Cheng_Uk_Han_Tomb.jpg"
+  },
+  {
+    "id": "t4-source-513",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-513.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Kowloon Walled City Park, 2018",
+      "zh-HK": "2018年九龍寨城公園",
+      "zh-CN": "2018年九龙寨城公园"
+    },
+    "title": {
+      "en": "Kowloon Walled City Park, 2018",
+      "zh-HK": "2018年九龍寨城公園",
+      "zh-CN": "2018年九龙寨城公园"
+    },
+    "caption": {
+      "en": "Adaptive reuse · Giving an existing site or structure a new function.",
+      "zh-HK": "活化再用・賦予舊址或建築新功能。",
+      "zh-CN": "活化再用・赋予旧址或建筑新功能。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate adaptive reuse?",
+      "zh-HK": "這項史料如何幫助我們研究「活化再用」？",
+      "zh-CN": "这项史料如何帮助我们研究「活化再用」？"
+    },
+    "studyAnswer": {
+      "en": "A park now occupies land once enclosed by a garrison. The preserved yamen links visitors with an earlier administrative role.",
+      "zh-HK": "昔日駐軍之地已成公園，保留的衙門讓訪客了解舊時行政功能。",
+      "zh-CN": "昔日驻军之地已成公园，保留的衙门让访客了解旧时行政功能。"
+    },
+    "credit": "Wpcpey",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_Park_Overview_201807.jpg"
+  },
+  {
+    "id": "t4-source-516",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-516.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Ping Shan Tang Clan Gallery",
+      "zh-HK": "屏山鄧族文物館",
+      "zh-CN": "屏山邓族文物馆"
+    },
+    "title": {
+      "en": "Ping Shan Tang Clan Gallery",
+      "zh-HK": "屏山鄧族文物館",
+      "zh-CN": "屏山邓族文物馆"
+    },
+    "caption": {
+      "en": "Heritage trail · A walking route connecting sites with related histories.",
+      "zh-HK": "文物徑・串連相關歷史地點的步行路線。",
+      "zh-CN": "文物径・串连相关历史地点的步行路线。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate heritage trail?",
+      "zh-HK": "這項史料如何幫助我們研究「文物徑」？",
+      "zh-CN": "这项史料如何帮助我们研究「文物径」？"
+    },
+    "studyAnswer": {
+      "en": "The gallery occupies the former police station. Walking to clan buildings lets visitors compare government and lineage authority.",
+      "zh-HK": "文物館設於舊警署，步行往宗族建築可比較政府與宗族權力。",
+      "zh-CN": "文物馆设于旧警署，步行往宗族建筑可比较政府与宗族权力。"
+    },
+    "credit": "Quality of life HK",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping_Shan_Tang_Clan_Gallery_12.JPG"
+  },
+  {
+    "id": "t4-source-518",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-518.jpg",
+    "width": 960,
+    "height": 639,
+    "alt": {
+      "en": "Ching Shu Hin at Ping Shan",
+      "zh-HK": "屏山清暑軒",
+      "zh-CN": "屏山清暑轩"
+    },
+    "title": {
+      "en": "Ching Shu Hin at Ping Shan",
+      "zh-HK": "屏山清暑軒",
+      "zh-CN": "屏山清暑轩"
+    },
+    "caption": {
+      "en": "Guest house · Accommodation for visitors from another locality.",
+      "zh-HK": "客舍・接待外地訪客的住宿地方。",
+      "zh-CN": "客舍・接待外地访客的住宿地方。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate guest house?",
+      "zh-HK": "這項史料如何幫助我們研究「客舍」？",
+      "zh-CN": "这项史料如何帮助我们研究「客舍」？"
+    },
+    "studyAnswer": {
+      "en": "The decorated rooms next to a study hall show the resources a lineage could devote to visiting scholars.",
+      "zh-HK": "書室旁裝飾講究的房間反映宗族能撥出資源接待學者。",
+      "zh-CN": "书室旁装饰讲究的房间反映宗族能拨出资源接待学者。"
+    },
+    "credit": "Mk2010",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ching_Shu_Hin_(Hong_Kong).jpg"
+  },
+  {
+    "id": "t4-source-519",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-519.jpg",
+    "width": 960,
+    "height": 705,
+    "alt": {
+      "en": "Yeung Hau Temple",
+      "zh-HK": "楊侯古廟",
+      "zh-CN": "杨侯古庙"
+    },
+    "title": {
+      "en": "Yeung Hau Temple",
+      "zh-HK": "楊侯古廟",
+      "zh-CN": "杨侯古庙"
+    },
+    "caption": {
+      "en": "Local cult · Shared worship centred on a particular deity or hero.",
+      "zh-HK": "地方信仰・以特定神祇或英雄為中心的共同崇拜。",
+      "zh-CN": "地方信仰・以特定神祇或英雄为中心的共同崇拜。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate local cult?",
+      "zh-HK": "這項史料如何幫助我們研究「地方信仰」？",
+      "zh-CN": "这项史料如何帮助我们研究「地方信仰」？"
+    },
+    "studyAnswer": {
+      "en": "Worship of Hau Wong connects villages through stories of loyalty. Different traditions identify the deity differently.",
+      "zh-HK": "侯王崇拜以忠義傳說連繫村落，各傳統對神祇身分有不同說法。",
+      "zh-CN": "侯王崇拜以忠义传说连系村落，各传统对神祇身分有不同说法。"
+    },
+    "credit": "Chong Fat",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_PingShanYeungHauTemple_Front.JPG"
+  },
+  {
+    "id": "t4-source-521",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-521.jpg",
+    "width": 960,
+    "height": 639,
+    "alt": {
+      "en": "Ping Shan old well",
+      "zh-HK": "屏山古井",
+      "zh-CN": "屏山古井"
+    },
+    "title": {
+      "en": "Ping Shan old well",
+      "zh-HK": "屏山古井",
+      "zh-CN": "屏山古井"
+    },
+    "caption": {
+      "en": "Communal resource · A facility shared and maintained by a group.",
+      "zh-HK": "公共資源・群體共用及維護的設施。",
+      "zh-CN": "公共资源・群体共用及维护的设施。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate communal resource?",
+      "zh-HK": "這項史料如何幫助我們研究「公共資源」？",
+      "zh-CN": "这项史料如何帮助我们研究「公共资源」？"
+    },
+    "studyAnswer": {
+      "en": "Neighbours drawing water at one well depended on each other to keep it clean. Its location helps reconstruct daily journeys.",
+      "zh-HK": "共用一井的鄰里須合力保持清潔，井的位置有助重構日常路線。",
+      "zh-CN": "共用一井的邻里须合力保持清洁，井的位置有助重构日常路线。"
+    },
+    "credit": "Mk2010",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping_Shan_Old_Well_(Hong_Kong).jpg"
+  },
+  {
+    "id": "t4-source-522",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-522.jpg",
+    "width": 640,
+    "height": 466,
+    "alt": {
+      "en": "Earlier photograph of Sung Wong Toi",
+      "zh-HK": "宋王臺舊照",
+      "zh-CN": "宋王台旧照"
+    },
+    "title": {
+      "en": "Earlier photograph of Sung Wong Toi",
+      "zh-HK": "宋王臺舊照",
+      "zh-CN": "宋王台旧照"
+    },
+    "caption": {
+      "en": "Commemoration · A public act of preserving a memory.",
+      "zh-HK": "紀念活動・公開保存集體記憶的行動。",
+      "zh-CN": "纪念活动・公开保存集体记忆的行动。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate commemoration?",
+      "zh-HK": "這項史料如何幫助我們研究「紀念活動」？",
+      "zh-CN": "这项史料如何帮助我们研究「纪念活动」？"
+    },
+    "studyAnswer": {
+      "en": "People visiting the inscribed boulder document a continuing tradition. Their presence cannot prove the exact movements of the Song court.",
+      "zh-HK": "人們到題字巨石參觀顯示傳統延續，不能證明宋室確實行程。",
+      "zh-CN": "人们到题字巨石参观显示传统延续，不能证明宋室确实行程。"
+    },
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SWT1950.jpg"
+  },
+  {
+    "id": "t4-source-523",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-523.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Earth God shrine",
+      "zh-HK": "土地神壇",
+      "zh-CN": "土地神坛"
+    },
+    "title": {
+      "en": "Earth God shrine",
+      "zh-HK": "土地神壇",
+      "zh-CN": "土地神坛"
+    },
+    "caption": {
+      "en": "Territorial deity · A god associated with protection of a locality.",
+      "zh-HK": "地域守護神・被視為保護一方土地的神明。",
+      "zh-CN": "地域守护神・被视为保护一方土地的神明。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate territorial deity?",
+      "zh-HK": "這項史料如何幫助我們研究「地域守護神」？",
+      "zh-CN": "这项史料如何帮助我们研究「地域守护神」？"
+    },
+    "studyAnswer": {
+      "en": "A small open shrine may serve neighbours across surnames, unlike an ancestral hall devoted to one descent group.",
+      "zh-HK": "小型露天神壇可服務不同姓氏的鄰居，與供奉同宗祖先的祠堂有別。",
+      "zh-CN": "小型露天神坛可服务不同姓氏的邻居，与供奉同宗祖先的祠堂有别。"
+    },
+    "credit": "bjornman",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shrine_of_the_Earth_God_-_panoramio.jpg"
+  },
+  {
+    "id": "t4-source-524",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-524.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Inscribed stone at Sung Wong Toi",
+      "zh-HK": "宋王臺刻石",
+      "zh-CN": "宋王台刻石"
+    },
+    "title": {
+      "en": "Inscribed stone at Sung Wong Toi",
+      "zh-HK": "宋王臺刻石",
+      "zh-CN": "宋王台刻石"
+    },
+    "caption": {
+      "en": "Relocation · Moving a monument to a different setting.",
+      "zh-HK": "遷置・把文物移至另一環境。",
+      "zh-CN": "迁置・把文物移至另一环境。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate relocation?",
+      "zh-HK": "這項史料如何幫助我們研究「遷置」？",
+      "zh-CN": "这项史料如何帮助我们研究「迁置」？"
+    },
+    "studyAnswer": {
+      "en": "Compare the lettering with the old photograph. Surviving stone preserves an inscription even though the original hill has been transformed.",
+      "zh-HK": "把文字與舊照比較。原來山丘雖已改變，殘石仍保存題字。",
+      "zh-CN": "把文字与旧照比较。原来山丘虽已改变，残石仍保存题字。"
+    },
+    "credit": "K.C. Tang",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sung_Wong_Toi.jpg"
+  },
+  {
+    "id": "t4-source-528",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-528.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Yan Tun Kong Study Hall",
+      "zh-HK": "仁敦岡書室",
+      "zh-CN": "仁敦冈书室"
+    },
+    "title": {
+      "en": "Yan Tun Kong Study Hall",
+      "zh-HK": "仁敦岡書室",
+      "zh-CN": "仁敦冈书室"
+    },
+    "caption": {
+      "en": "Lineage school · A school supported by a descent group.",
+      "zh-HK": "族學・由宗族資助的學校。",
+      "zh-CN": "族学・由宗族资助的学校。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate lineage school?",
+      "zh-HK": "這項史料如何幫助我們研究「族學」？",
+      "zh-CN": "这项史料如何帮助我们研究「族学」？"
+    },
+    "studyAnswer": {
+      "en": "Education prepared sons for examinations. Success could bring office and prestige to the wider lineage that financed study.",
+      "zh-HK": "教育讓子弟備考。考取功名可為資助學習的宗族帶來官職及聲望。",
+      "zh-CN": "教育让子弟备考。考取功名可为资助学习的宗族带来官职及声望。"
+    },
+    "credit": "Underwaterbuffalo",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yan_Tun_Kong_Study_Hall_01.jpg"
+  },
+  {
+    "id": "t4-source-529",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "src": "history/t4-source-529.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "Entrance to the Tang hall",
+      "zh-HK": "鄧氏宗祠入口",
+      "zh-CN": "邓氏宗祠入口"
+    },
+    "title": {
+      "en": "Entrance to the Tang hall",
+      "zh-HK": "鄧氏宗祠入口",
+      "zh-CN": "邓氏宗祠入口"
+    },
+    "caption": {
+      "en": "Ancestral hall · A building for honouring shared ancestors and conducting clan affairs.",
+      "zh-HK": "宗祠・祭祀共同祖先及處理族務的建築。",
+      "zh-CN": "宗祠・祭祀共同祖先及处理族务的建筑。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate ancestral hall?",
+      "zh-HK": "這項史料如何幫助我們研究「宗祠」？",
+      "zh-CN": "这项史料如何帮助我们研究「宗祠」？"
+    },
+    "studyAnswer": {
+      "en": "A formal approach and courtyard provided space for collective rites. Genealogies help establish who could participate.",
+      "zh-HK": "正式入口及庭院提供集體儀式空間，族譜有助查證參與資格。",
+      "zh-CN": "正式入口及庭院提供集体仪式空间，族谱有助查证参与资格。"
+    },
+    "credit": "Alan law",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B1%8F%E5%B1%B1%E9%84%A7%E6%B0%8F%E5%AE%97%E7%A5%A0.JPG"
+  },
+  {
+    "id": "t4-source-530",
+    "topicId": "early-hong-kong",
+    "section": "heritage-compare",
+    "src": "history/t4-source-530.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Cheung Chau harbour",
+      "zh-HK": "長洲避風塘",
+      "zh-CN": "长洲避风塘"
+    },
+    "title": {
+      "en": "Cheung Chau harbour",
+      "zh-HK": "長洲避風塘",
+      "zh-CN": "长洲避风塘"
+    },
+    "caption": {
+      "en": "Fishing settlement · A settlement whose livelihood depends heavily on fishing.",
+      "zh-HK": "漁村・主要依靠捕魚維生的聚落。",
+      "zh-CN": "渔村・主要依靠捕鱼维生的聚落。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate fishing settlement?",
+      "zh-HK": "這項史料如何幫助我們研究「漁村」？",
+      "zh-CN": "这项史料如何帮助我们研究「渔村」？"
+    },
+    "studyAnswer": {
+      "en": "Sheltered water allows boats to anchor near homes and markets. The view cannot tell which families lived aboard.",
+      "zh-HK": "受遮蔽水域讓船隻近民居及市場停泊，照片無法辨明哪些家庭住在船上。",
+      "zh-CN": "受遮蔽水域让船只近民居及市场停泊，照片无法辨明哪些家庭住在船上。"
+    },
+    "credit": "Man77",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Cheung_Chau.JPG"
+  },
+  {
+    "id": "t4-source-531",
+    "topicId": "early-hong-kong",
+    "section": "heritage-compare",
+    "src": "history/t4-source-531.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Bun scrambling in 2010",
+      "zh-HK": "2010年搶包山比賽",
+      "zh-CN": "2010年抢包山比赛"
+    },
+    "title": {
+      "en": "Bun scrambling in 2010",
+      "zh-HK": "2010年搶包山比賽",
+      "zh-CN": "2010年抢包山比赛"
+    },
+    "caption": {
+      "en": "Living tradition · A practice transmitted and adapted by participants.",
+      "zh-HK": "活態傳統・由參與者傳承和調整的習俗。",
+      "zh-CN": "活态传统・由参与者传承和调整的习俗。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate living tradition?",
+      "zh-HK": "這項史料如何幫助我們研究「活態傳統」？",
+      "zh-CN": "这项史料如何帮助我们研究「活态传统」？"
+    },
+    "studyAnswer": {
+      "en": "Climbers use safety equipment in a regulated competition. Changed rules can keep an activity going after an accident.",
+      "zh-HK": "參賽者使用安全裝備，遵守比賽規則。改例可讓活動在意外後延續。",
+      "zh-CN": "参赛者使用安全装备，遵守比赛规则。改例可让活动在意外后延续。"
+    },
+    "credit": "Tksteven",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_Scrambling_Competition_2010.JPG"
+  },
+  {
+    "id": "t4-source-537",
+    "topicId": "early-hong-kong",
+    "section": "heritage-compare",
+    "src": "history/t4-source-537.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Cheung Chau Pak Tai Temple",
+      "zh-HK": "長洲北帝廟",
+      "zh-CN": "长洲北帝庙"
+    },
+    "title": {
+      "en": "Cheung Chau Pak Tai Temple",
+      "zh-HK": "長洲北帝廟",
+      "zh-CN": "长洲北帝庙"
+    },
+    "caption": {
+      "en": "Jiao ritual · A communal ritual of renewal and thanksgiving.",
+      "zh-HK": "醮儀・社群祈安及酬神的儀式。",
+      "zh-CN": "醮仪・社群祈安及酬神的仪式。"
+    },
+    "studyQuestion": {
+      "en": "How does this source help us investigate jiao ritual?",
+      "zh-HK": "這項史料如何幫助我們研究「醮儀」？",
+      "zh-CN": "这项史料如何帮助我们研究「醮仪」？"
+    },
+    "studyAnswer": {
+      "en": "The temple forecourt concentrates worship and festival activity. A building supports practices that must be taught anew each generation.",
+      "zh-HK": "廟前空地集中祭祀及節慶活動，建築支援每代都要重新傳授的習俗。",
+      "zh-CN": "庙前空地集中祭祀及节庆活动，建筑支援每代都要重新传授的习俗。"
+    },
+    "credit": "Hauwah",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Cheung_Chau_Pak_Tei_Temple_n_Stairs_1.JPG"
   }
 ]

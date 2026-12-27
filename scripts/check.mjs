@@ -179,7 +179,7 @@ if (glossary.length < 60) fail(`glossary needs 60+ terms, got ${glossary.length}
 if (new Set(glossary.map((term) => term.id)).size !== glossary.length) fail('duplicate glossary ID');
 if (timeline.length < 40) fail(`timeline needs 40+ events, got ${timeline.length}`);
 if (new Set(timeline.map((event) => event.id)).size !== timeline.length) fail('duplicate timeline ID');
-if (figures.length < 16) fail(`figures must be 16–20, got ${figures.length}`);
+if (figures.length < 16) fail(`figures must be 16+, got ${figures.length}`);
 if (new Set(figures.map((figure) => figure.id)).size !== figures.length) fail('duplicate figure ID');
 if (maps.length < 8) fail(`need 8+ S1 maps, got ${maps.length}`);
 if (tables.length < 8) fail(`need 2+ comparison tables per S1 topic, got ${tables.length}`);
@@ -239,7 +239,7 @@ for (const picture of pictures) {
   else if (statSync(image).size < 1000) fail(`picture asset ${image} is empty or too small`);
 }
 const diagramIds = new Set();
-const diagramKinds = new Set(['flow', 'pyramid', 'manor', 'pillars', 'exchange', 'heritage']);
+const diagramKinds = new Set(['sequence', 'flow', 'pyramid', 'manor', 'pillars', 'exchange', 'heritage']);
 for (const diagram of diagrams) {
   if (diagramIds.has(diagram.id)) fail(`duplicate diagram ${diagram.id}`);
   diagramIds.add(diagram.id);
@@ -362,7 +362,7 @@ for (const id of s2Ids) {
 
 if (s2Glossary.length < 30) fail(`S2 glossary needs 30+ terms, got ${s2Glossary.length}`);
 if (s2Timeline.length < 20) fail(`S2 timeline needs 20+ events, got ${s2Timeline.length}`);
-if (s2Figures.length < 16) fail(`S2 figures must be 16–20, got ${s2Figures.length}`);
+if (s2Figures.length < 16) fail(`S2 figures must be 16+, got ${s2Figures.length}`);
 if (s2Maps.length < 6) fail(`need 6+ S2 maps, got ${s2Maps.length}`);
 if (s2Tables.length < 10) fail(`need at least 10 S2 comparison tables, got ${s2Tables.length}`);
 if (s2Pictures.length < 20) fail(`need 20 S2 picture studies, got ${s2Pictures.length}`);
@@ -432,7 +432,7 @@ for (const picture of s2Pictures) {
   else if (statSync(image).size < 1000) fail(`picture asset ${image} is empty or too small`);
 }
 const s2DiagramIds = new Set();
-const s2DiagramKinds = new Set(['flow', 'pyramid', 'manor', 'pillars', 'exchange', 'heritage', 'causes', 'estates', 'triangle', 'powers', 'colony']);
+const s2DiagramKinds = new Set(['sequence', 'flow', 'pyramid', 'manor', 'pillars', 'exchange', 'heritage', 'causes', 'estates', 'triangle', 'powers', 'colony']);
 for (const diagram of s2Diagrams) {
   if (s2DiagramIds.has(diagram.id) || diagramIds.has(diagram.id)) fail(`duplicate diagram ${diagram.id}`);
   s2DiagramIds.add(diagram.id);
@@ -520,7 +520,7 @@ for (const id of s3Ids) {
 
 if (s3Glossary.length < 30) fail(`S3 glossary needs 30+ terms, got ${s3Glossary.length}`);
 if (s3Timeline.length < 20) fail(`S3 timeline needs 20+ events, got ${s3Timeline.length}`);
-if (s3Figures.length < 16) fail(`S3 figures must be 16–20, got ${s3Figures.length}`);
+if (s3Figures.length < 16) fail(`S3 figures must be 16+, got ${s3Figures.length}`);
 if (s3Maps.length < 7) fail(`need 7+ S3 maps, got ${s3Maps.length}`);
 if (s3Tables.length < 10) fail(`need at least 10 S3 comparison tables, got ${s3Tables.length}`);
 if (s3Pictures.length < 20) fail(`need 20 S3 picture studies, got ${s3Pictures.length}`);
@@ -590,7 +590,7 @@ for (const picture of s3Pictures) {
   else if (statSync(image).size < 1000) fail(`picture asset ${image} is empty or too small`);
 }
 const s3DiagramIds = new Set();
-const s3DiagramKinds = new Set(['flow', 'pyramid', 'manor', 'pillars', 'exchange', 'heritage', 'causes', 'estates', 'triangle', 'powers', 'colony', 'bipolar', 'organs']);
+const s3DiagramKinds = new Set(['sequence', 'flow', 'pyramid', 'manor', 'pillars', 'exchange', 'heritage', 'causes', 'estates', 'triangle', 'powers', 'colony', 'bipolar', 'organs']);
 for (const diagram of s3Diagrams) {
   if (s3DiagramIds.has(diagram.id) || diagramIds.has(diagram.id) || s2DiagramIds.has(diagram.id)) fail(`duplicate diagram ${diagram.id}`);
   s3DiagramIds.add(diagram.id);
@@ -650,6 +650,15 @@ import {practice} from '../src/lib/practice.mjs';
 const chapters = [...topics, ...s2Topics, ...s3Topics];
 const photos = [...pictures, ...s2Pictures, ...s3Pictures];
 const bank = practice(curriculum.topics, [...glossary,...s2Glossary,...s3Glossary], [...timeline,...s2Timeline,...s3Timeline], photos);
+const allDates = [...timeline,...s2Timeline,...s3Timeline];
+for (const diagram of [...diagrams,...s2Diagrams,...s3Diagrams].filter(d=>d.kind==='sequence')) {
+  const dates = diagram.events?.map(id=>allDates.find(e=>e.topicId===diagram.topicId && e.id===id));
+  if (dates?.length !== 4 || !isLocalized(diagram.labels.answer) ||
+      dates.some((e,i)=>!e || (i && dates[i-1].year>e.year))) fail('Broken sequence '+diagram.id);
+}
+for (const term of [...glossary,...s2Glossary,...s3Glossary]) {
+  if (term.pictureId && !photos.some(p=>p.id===term.pictureId && p.topicId===term.topicIds[0])) fail('Missing glossary image '+term.id);
+}
 const items = [...questions,...s2Questions,...s3Questions,...bank.questions];
 if(new Set(items.map(q=>q.id)).size !== items.length) fail('Duplicate assessment id');
 for (const q of bank.questions) {

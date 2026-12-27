@@ -35,32 +35,32 @@
   {
     "id": "hk-palaeolithic",
     "grade": "s1",
-    "year": -10001,
+    "year": 2007,
     "yearLabel": {
-      "en": "Old Stone Age",
-      "zh-HK": "舊石器時代",
-      "zh-CN": "旧石器时代"
+      "en": "2007",
+      "zh-HK": "2007年",
+      "zh-CN": "2007年"
     },
     "era": {
       "en": "Early civilisations",
       "zh-HK": "早期文明",
       "zh-CN": "早期文明"
     },
-    "level": "core",
+    "level": "supplement",
     "background": {
-      "en": "Hong Kong archaeology includes both Old Stone Age and New Stone Age sites.",
-      "zh-HK": "香港考古包括舊石器時代和新石器時代遺址。",
-      "zh-CN": "香港考古包括旧石器时代和新石器时代遗址。"
+      "en": "Early interpretations proposed a Palaeolithic date on the basis of stone technology.",
+      "zh-HK": "早期有人按石器技術提出舊石器時代的說法。",
+      "zh-CN": "早期有人按石器技术提出旧石器时代的说法。"
     },
     "title": {
-      "en": "Old Stone Age remains at Wong Tei Tung",
-      "zh-HK": "黃地峒的舊石器時代遺物",
-      "zh-CN": "黄地峒的旧石器时代遗物"
+      "en": "Debating the date of Wong Tei Tung",
+      "zh-HK": "黃地峒年代之爭",
+      "zh-CN": "黄地峒年代之争"
     },
     "detail": {
-      "en": "Wong Tei Tung on Tung Lung Chau is a Hong Kong Old Stone Age (Palaeolithic) site. It is distinct from New Stone Age sites such as Sham Wan, Tai Wan and Ma Wan.",
-      "zh-HK": "東龍洲黃地峒是香港舊石器時代遺址，與深灣、大灣和馬灣等新石器時代遺址不同。",
-      "zh-CN": "东龙洲黄地峒是香港旧石器时代遗址，与深湾、大湾和马湾等新石器时代遗址不同。"
+      "en": "Tracey Lu’s 2007 report questioned the early date. Chipped tools remained in use long after the Palaeolithic.",
+      "zh-HK": "呂烈丹2007年的報告質疑早期斷代。舊石器時代結束後，人們仍繼續使用打製工具。",
+      "zh-CN": "吕烈丹2007年的报告质疑早期断代。旧石器时代结束后，人们仍继续使用打制工具。"
     },
     "topicId": "human-needs",
     "noteAnchor": "stone-age"
@@ -1450,5 +1450,2117 @@
     },
     "topicId": "early-hong-kong",
     "noteAnchor": "early-groups"
+  },
+  {
+    "id": "t1-jericho-s-stone-wall",
+    "grade": "s1",
+    "year": -8000,
+    "yearLabel": {
+      "en": "c. 8000 BCE",
+      "zh-HK": "約公元前8000年",
+      "zh-CN": "约公元前8000年"
+    },
+    "title": {
+      "en": "Jericho’s stone wall",
+      "zh-HK": "耶利哥石牆",
+      "zh-CN": "耶利哥石墙"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "stone-age",
+    "background": {
+      "en": "People settled near a spring.",
+      "zh-HK": "居民在泉水附近定居。",
+      "zh-CN": "居民在泉水附近定居。"
+    },
+    "detail": {
+      "en": "Moving stone required organised labour. The wall could have served flood protection as well as defence.",
+      "zh-HK": "搬石須組織人力。石牆除防禦外也可能防洪。",
+      "zh-CN": "搬石须组织人力。石墙除防御外也可能防洪。"
+    }
+  },
+  {
+    "id": "t1-houses-at-atalh-y-k",
+    "grade": "s1",
+    "year": -7100,
+    "yearLabel": {
+      "en": "c. 7100 BCE",
+      "zh-HK": "約公元前7100年",
+      "zh-CN": "约公元前7100年"
+    },
+    "title": {
+      "en": "Houses at Çatalhöyük",
+      "zh-HK": "加泰土丘的房屋",
+      "zh-CN": "加泰土丘的房屋"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "stone-age",
+    "background": {
+      "en": "Builders placed mud-brick houses close together.",
+      "zh-HK": "居民以泥磚密集建屋。",
+      "zh-CN": "居民以泥砖密集建屋。"
+    },
+    "detail": {
+      "en": "Roof entrances made many streets unnecessary. Rebuilding on earlier floors gradually raised the mound.",
+      "zh-HK": "從屋頂出入減少街道需要。在舊地面上重建令土丘逐漸升高。",
+      "zh-CN": "从屋顶出入减少街道需要。在旧地面上重建令土丘逐渐升高。"
+    }
+  },
+  {
+    "id": "t1-rice-at-jiahu",
+    "grade": "s1",
+    "year": -7000,
+    "yearLabel": {
+      "en": "c. 7000 BCE",
+      "zh-HK": "約公元前7000年",
+      "zh-CN": "约公元前7000年"
+    },
+    "title": {
+      "en": "Rice at Jiahu",
+      "zh-HK": "賈湖稻作",
+      "zh-CN": "贾湖稻作"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "stone-age",
+    "background": {
+      "en": "People in the Huai basin used early rice.",
+      "zh-HK": "淮河流域居民利用早期稻米。",
+      "zh-CN": "淮河流域居民利用早期稻米。"
+    },
+    "detail": {
+      "en": "Fish bones and wild plants show that food gathering continued alongside cultivation.",
+      "zh-HK": "魚骨和野生植物顯示栽種之餘仍有採集活動。",
+      "zh-CN": "鱼骨和野生植物显示栽种之余仍有采集活动。"
+    }
+  },
+  {
+    "id": "t1-banpo-village-flourishes",
+    "grade": "s1",
+    "year": -4800,
+    "yearLabel": {
+      "en": "c. 4800 BCE",
+      "zh-HK": "約公元前4800年",
+      "zh-CN": "约公元前4800年"
+    },
+    "title": {
+      "en": "Banpo village flourishes",
+      "zh-HK": "半坡村落發展",
+      "zh-CN": "半坡村落发展"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "stone-age",
+    "background": {
+      "en": "Millet grew on northern China’s dry soils.",
+      "zh-HK": "華北乾地適合小米生長。",
+      "zh-CN": "华北干地适合小米生长。"
+    },
+    "detail": {
+      "en": "Storage pits kept grain for later use. Clay vessels could hold food or water inside settled homes.",
+      "zh-HK": "窖穴保存糧食，定居房屋內可用陶器存放食水。",
+      "zh-CN": "窖穴保存粮食，定居房屋内可用陶器存放食水。"
+    }
+  },
+  {
+    "id": "t1-early-accounts-at-uruk",
+    "grade": "s1",
+    "year": -3300,
+    "yearLabel": {
+      "en": "c. 3300 BCE",
+      "zh-HK": "約公元前3300年",
+      "zh-CN": "约公元前3300年"
+    },
+    "title": {
+      "en": "Early accounts at Uruk",
+      "zh-HK": "烏魯克早期帳目",
+      "zh-CN": "乌鲁克早期帐目"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "fertile-crescent",
+    "background": {
+      "en": "Clay tokens and tablets helped track goods.",
+      "zh-HK": "泥籌和泥板方便追蹤貨物。",
+      "zh-CN": "泥筹和泥板方便追踪货物。"
+    },
+    "detail": {
+      "en": "Marks for quantities let administrators check deliveries without relying on the memory of one storekeeper.",
+      "zh-HK": "數量記號讓管理者核對交貨，無須依靠某個倉管的記憶。",
+      "zh-CN": "数量记号让管理者核对交货，无须依靠某个仓管的记忆。"
+    }
+  },
+  {
+    "id": "t1-sargon-builds-an-empire",
+    "grade": "s1",
+    "year": -2334,
+    "yearLabel": {
+      "en": "c. 2334 BCE",
+      "zh-HK": "約公元前2334年",
+      "zh-CN": "约公元前2334年"
+    },
+    "title": {
+      "en": "Sargon builds an empire",
+      "zh-HK": "薩爾貢建立帝國",
+      "zh-CN": "萨尔贡建立帝国"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "fertile-crescent",
+    "background": {
+      "en": "Akkad defeated rival city rulers.",
+      "zh-HK": "阿卡德擊敗對手城邦。",
+      "zh-CN": "阿卡德击败对手城邦。"
+    },
+    "detail": {
+      "en": "An administration linking cities required messages, taxes and soldiers. The surviving records favour the rulers’ point of view.",
+      "zh-HK": "城際行政需要傳訊、徵稅和軍隊。留存紀錄偏向統治者觀點。",
+      "zh-CN": "城际行政需要传讯、征税和军队。留存纪录偏向统治者观点。"
+    }
+  },
+  {
+    "id": "t1-laws-of-ur-nammu",
+    "grade": "s1",
+    "year": -2100,
+    "yearLabel": {
+      "en": "c. 2100 BCE",
+      "zh-HK": "約公元前2100年",
+      "zh-CN": "约公元前2100年"
+    },
+    "title": {
+      "en": "Laws of Ur-Nammu",
+      "zh-HK": "《烏爾納姆法典》",
+      "zh-CN": "《乌尔纳姆法典》"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "fertile-crescent",
+    "background": {
+      "en": "A king of Ur claimed to restore justice.",
+      "zh-HK": "烏爾君王宣稱恢復公義。",
+      "zh-CN": "乌尔君王宣称恢复公义。"
+    },
+    "detail": {
+      "en": "Some offences brought payments in silver. The provisions predate Hammurabi and show that law codes changed over time.",
+      "zh-HK": "部分罪行須賠付白銀。這些條文早於漢謨拉比，顯示法典隨時代改變。",
+      "zh-CN": "部分罪行须赔付白银。这些条文早于汉谟拉比，显示法典随时代改变。"
+    }
+  },
+  {
+    "id": "t1-nineveh-s-royal-library",
+    "grade": "s1",
+    "year": -650,
+    "yearLabel": {
+      "en": "c. 650 BCE",
+      "zh-HK": "約公元前650年",
+      "zh-CN": "约公元前650年"
+    },
+    "title": {
+      "en": "Nineveh’s royal library",
+      "zh-HK": "尼尼微王室圖書館",
+      "zh-CN": "尼尼微王室图书馆"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "fertile-crescent",
+    "background": {
+      "en": "Ashurbanipal collected texts from many centres.",
+      "zh-HK": "亞述巴尼拔從各地搜集文本。",
+      "zh-CN": "亚述巴尼拔从各地搜集文本。"
+    },
+    "detail": {
+      "en": "Copyists preserved stories and scientific observations. Modern discoveries reflect what royal collectors chose to keep.",
+      "zh-HK": "抄寫員保存故事和科學觀測。今日發現受到王室收藏選擇影響。",
+      "zh-CN": "抄写员保存故事和科学观测。今日发现受到王室收藏选择影响。"
+    }
+  },
+  {
+    "id": "t1-djoser-s-step-pyramid",
+    "grade": "s1",
+    "year": -2650,
+    "yearLabel": {
+      "en": "c. 2650 BCE",
+      "zh-HK": "約公元前2650年",
+      "zh-CN": "约公元前2650年"
+    },
+    "title": {
+      "en": "Djoser’s step pyramid",
+      "zh-HK": "左塞爾階梯金字塔",
+      "zh-CN": "左塞尔阶梯金字塔"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "nile",
+    "background": {
+      "en": "Builders at Saqqara stacked diminishing stone stages.",
+      "zh-HK": "薩卡拉工匠把石層逐級收小。",
+      "zh-CN": "萨卡拉工匠把石层逐级收小。"
+    },
+    "detail": {
+      "en": "Quarrying and transport converted the labour of many workers into a permanent royal monument.",
+      "zh-HK": "採石與運輸把眾人勞動化為長存的王室紀念物。",
+      "zh-CN": "采石与运输把众人劳动化为长存的王室纪念物。"
+    }
+  },
+  {
+    "id": "t1-reunification-from-thebes",
+    "grade": "s1",
+    "year": -2050,
+    "yearLabel": {
+      "en": "c. 2050 BCE",
+      "zh-HK": "約公元前2050年",
+      "zh-CN": "约公元前2050年"
+    },
+    "title": {
+      "en": "Reunification from Thebes",
+      "zh-HK": "底比斯重新統一埃及",
+      "zh-CN": "底比斯重新统一埃及"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "nile",
+    "background": {
+      "en": "Regional rulers had competed after the Old Kingdom.",
+      "zh-HK": "古王國結束後地方統治者爭雄。",
+      "zh-CN": "古王国结束后地方统治者争雄。"
+    },
+    "detail": {
+      "en": "Mentuhotep II restored unity. The shift south challenges the idea that a single capital always controlled Egypt.",
+      "zh-HK": "孟圖霍特普二世恢復統一，權力南移，顯示埃及並非一直由同一首都管治。",
+      "zh-CN": "孟图霍特普二世恢复统一，权力南移，显示埃及并非一直由同一首都管治。"
+    }
+  },
+  {
+    "id": "t1-expedition-to-punt",
+    "grade": "s1",
+    "year": -1470,
+    "yearLabel": {
+      "en": "c. 1470 BCE",
+      "zh-HK": "約公元前1470年",
+      "zh-CN": "约公元前1470年"
+    },
+    "title": {
+      "en": "Expedition to Punt",
+      "zh-HK": "遠航龐特",
+      "zh-CN": "远航庞特"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "nile",
+    "background": {
+      "en": "Hatshepsut sought incense and precious materials.",
+      "zh-HK": "哈特謝普蘇特尋求香料和珍貴物資。",
+      "zh-CN": "哈特谢普苏特寻求香料和珍贵物资。"
+    },
+    "detail": {
+      "en": "Reliefs at her temple show ships and cargo, presenting foreign exchange as a royal achievement.",
+      "zh-HK": "其神廟浮雕展示船貨，把對外交流描繪為王室功績。",
+      "zh-CN": "其神庙浮雕展示船货，把对外交流描绘为王室功绩。"
+    }
+  },
+  {
+    "id": "t1-battle-of-kadesh",
+    "grade": "s1",
+    "year": -1274,
+    "yearLabel": {
+      "en": "c. 1274 BCE",
+      "zh-HK": "約公元前1274年",
+      "zh-CN": "约公元前1274年"
+    },
+    "title": {
+      "en": "Battle of Kadesh",
+      "zh-HK": "卡迭石戰役",
+      "zh-CN": "卡迭石战役"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "nile",
+    "background": {
+      "en": "Egypt and the Hittites competed over routes in Syria.",
+      "zh-HK": "埃及和赫梯爭奪敘利亞通道。",
+      "zh-CN": "埃及和赫梯争夺叙利亚通道。"
+    },
+    "detail": {
+      "en": "Royal monuments claimed triumph. Later diplomacy secured a lasting peace where battle had failed to decide control.",
+      "zh-HK": "王室紀念物宣稱大勝，戰事卻未能定局，後來外交才締結持久和平。",
+      "zh-CN": "王室纪念物宣称大胜，战事却未能定局，后来外交才缔结持久和平。"
+    }
+  },
+  {
+    "id": "t1-farming-at-mehrgarh",
+    "grade": "s1",
+    "year": -7000,
+    "yearLabel": {
+      "en": "c. 7000 BCE",
+      "zh-HK": "約公元前7000年",
+      "zh-CN": "约公元前7000年"
+    },
+    "title": {
+      "en": "Farming at Mehrgarh",
+      "zh-HK": "梅赫爾格爾農業",
+      "zh-CN": "梅赫尔格尔农业"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "indus",
+    "background": {
+      "en": "Farmers kept animals near a mountain pass.",
+      "zh-HK": "農民在山口附近畜養動物。",
+      "zh-CN": "农民在山口附近畜养动物。"
+    },
+    "detail": {
+      "en": "Wheat and barley remains provide evidence of farming long before large cities emerged farther east.",
+      "zh-HK": "小麥和大麥遺存顯示東方大城市出現前已有農業。",
+      "zh-CN": "小麦和大麦遗存显示东方大城市出现前已有农业。"
+    }
+  },
+  {
+    "id": "t1-early-harappan-towns",
+    "grade": "s1",
+    "year": -3300,
+    "yearLabel": {
+      "en": "c. 3300 BCE",
+      "zh-HK": "約公元前3300年",
+      "zh-CN": "约公元前3300年"
+    },
+    "title": {
+      "en": "Early Harappan towns",
+      "zh-HK": "早期哈拉帕城鎮",
+      "zh-CN": "早期哈拉帕城镇"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "indus",
+    "background": {
+      "en": "Several settlements expanded and developed crafts.",
+      "zh-HK": "多個聚落擴大並發展手工業。",
+      "zh-CN": "多个聚落扩大并发展手工业。"
+    },
+    "detail": {
+      "en": "Distinct pottery styles still varied locally. Similar items at distant sites suggest exchange.",
+      "zh-HK": "各地陶器風格仍有差異，遠方遺址出現相似物品則提示交換。",
+      "zh-CN": "各地陶器风格仍有差异，远方遗址出现相似物品则提示交换。"
+    }
+  },
+  {
+    "id": "t1-indus-seals-reach-mesopotamia",
+    "grade": "s1",
+    "year": -2500,
+    "yearLabel": {
+      "en": "c. 2500 BCE",
+      "zh-HK": "約公元前2500年",
+      "zh-CN": "约公元前2500年"
+    },
+    "title": {
+      "en": "Indus seals reach Mesopotamia",
+      "zh-HK": "印度河印章傳至兩河流域",
+      "zh-CN": "印度河印章传至两河流域"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "indus",
+    "background": {
+      "en": "Traders moved goods by land and sea.",
+      "zh-HK": "商人從水陸兩路運貨。",
+      "zh-CN": "商人从水陆两路运货。"
+    },
+    "detail": {
+      "en": "Seals and beads allow comparison of distant sites even though the Indus script remains undeciphered.",
+      "zh-HK": "即使印度河文字尚未破解，印章和珠飾仍有助比較遙遠遺址。",
+      "zh-CN": "即使印度河文字尚未破解，印章和珠饰仍有助比较遥远遗址。"
+    }
+  },
+  {
+    "id": "t1-indus-urban-decline",
+    "grade": "s1",
+    "year": -1900,
+    "yearLabel": {
+      "en": "c. 1900 BCE",
+      "zh-HK": "約公元前1900年",
+      "zh-CN": "约公元前1900年"
+    },
+    "title": {
+      "en": "Indus urban decline",
+      "zh-HK": "印度河城市衰落",
+      "zh-CN": "印度河城市衰落"
+    },
+    "era": {
+      "en": "Human needs: past and present",
+      "zh-HK": "人類的需要：古與今",
+      "zh-CN": "人类的需要：古与今"
+    },
+    "level": "supplement",
+    "topicId": "human-needs",
+    "noteAnchor": "indus",
+    "background": {
+      "en": "Many large settlements lost population.",
+      "zh-HK": "多個大型聚落人口下降。",
+      "zh-CN": "多个大型聚落人口下降。"
+    },
+    "detail": {
+      "en": "Changing rivers, rainfall and trade affected places differently. Smaller settlements continued, so decline did not mean everyone vanished.",
+      "zh-HK": "河道、降雨和貿易改變對各地影響不同。小聚落延續，城市衰落不代表居民消失。",
+      "zh-CN": "河道、降雨和贸易改变对各地影响不同。小聚落延续，城市衰落不代表居民消失。"
+    }
+  },
+  {
+    "id": "t2-marathon",
+    "grade": "s1",
+    "year": -490,
+    "yearLabel": {
+      "en": "490 BCE",
+      "zh-HK": "公元前490年",
+      "zh-CN": "公元前490年"
+    },
+    "title": {
+      "en": "Marathon",
+      "zh-HK": "馬拉松",
+      "zh-CN": "马拉松"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "greece",
+    "background": {
+      "en": "An invading Persian force landed near Athens.",
+      "zh-HK": "波斯軍在雅典附近登陸。",
+      "zh-CN": "波斯军在雅典附近登陆。"
+    },
+    "detail": {
+      "en": "Citizen soldiers fought on foot and prevented a Persian advance towards the city.",
+      "zh-HK": "公民步兵作戰，阻止波斯軍進逼城市。",
+      "zh-CN": "公民步兵作战，阻止波斯军进逼城市。"
+    }
+  },
+  {
+    "id": "t2-salamis",
+    "grade": "s1",
+    "year": -480,
+    "yearLabel": {
+      "en": "480 BCE",
+      "zh-HK": "公元前480年",
+      "zh-CN": "公元前480年"
+    },
+    "title": {
+      "en": "Salamis",
+      "zh-HK": "薩拉米斯",
+      "zh-CN": "萨拉米斯"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "greece",
+    "background": {
+      "en": "Greek ships fought in a narrow strait.",
+      "zh-HK": "希臘船隻在狹窄海峽作戰。",
+      "zh-CN": "希腊船只在狭窄海峡作战。"
+    },
+    "detail": {
+      "en": "Restricted space reduced the advantage of a larger fleet and trained rowers became vital.",
+      "zh-HK": "空間限制削弱大艦隊優勢，熟練槳手非常重要。",
+      "zh-CN": "空间限制削弱大舰队优势，熟练桨手非常重要。"
+    }
+  },
+  {
+    "id": "t2-delian-league",
+    "grade": "s1",
+    "year": -478,
+    "yearLabel": {
+      "en": "478 BCE",
+      "zh-HK": "公元前478年",
+      "zh-CN": "公元前478年"
+    },
+    "title": {
+      "en": "Delian League",
+      "zh-HK": "提洛同盟",
+      "zh-CN": "提洛同盟"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "greece",
+    "background": {
+      "en": "Greek cities contributed ships or money for defence.",
+      "zh-HK": "希臘城邦出船或出資防禦。",
+      "zh-CN": "希腊城邦出船或出资防御。"
+    },
+    "detail": {
+      "en": "Athens controlled much of the fleet and gradually restricted allies’ freedom to withdraw.",
+      "zh-HK": "雅典控制大部分艦隊，逐漸限制盟友退出的自由。",
+      "zh-CN": "雅典控制大部分舰队，逐渐限制盟友退出的自由。"
+    }
+  },
+  {
+    "id": "t2-athens-surrenders",
+    "grade": "s1",
+    "year": -404,
+    "yearLabel": {
+      "en": "404 BCE",
+      "zh-HK": "公元前404年",
+      "zh-CN": "公元前404年"
+    },
+    "title": {
+      "en": "Athens surrenders",
+      "zh-HK": "雅典投降",
+      "zh-CN": "雅典投降"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "greece",
+    "background": {
+      "en": "Sparta cut Athenian supply lines with naval support financed partly by Persia.",
+      "zh-HK": "斯巴達以波斯部分資助的海軍切斷雅典補給。",
+      "zh-CN": "斯巴达以波斯部分资助的海军切断雅典补给。"
+    },
+    "detail": {
+      "en": "Defeat ended the empire and briefly displaced democracy.",
+      "zh-HK": "戰敗令帝國終結，民主制度亦短暫中斷。",
+      "zh-CN": "战败令帝国终结，民主制度亦短暂中断。"
+    }
+  },
+  {
+    "id": "t2-first-punic-war",
+    "grade": "s1",
+    "year": -264,
+    "yearLabel": {
+      "en": "264 BCE",
+      "zh-HK": "公元前264年",
+      "zh-CN": "公元前264年"
+    },
+    "title": {
+      "en": "First Punic War",
+      "zh-HK": "第一次布匿戰爭",
+      "zh-CN": "第一次布匿战争"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome",
+    "background": {
+      "en": "Rome intervened in a Sicilian dispute.",
+      "zh-HK": "羅馬介入西西里爭端。",
+      "zh-CN": "罗马介入西西里争端。"
+    },
+    "detail": {
+      "en": "Facing Carthage forced a land power to build fleets and train sailors.",
+      "zh-HK": "為對付迦太基，這個陸權國家須造艦練兵。",
+      "zh-CN": "为对付迦太基，这个陆权国家须造舰练兵。"
+    }
+  },
+  {
+    "id": "t2-hannibal-crosses-the-alps",
+    "grade": "s1",
+    "year": -218,
+    "yearLabel": {
+      "en": "218 BCE",
+      "zh-HK": "公元前218年",
+      "zh-CN": "公元前218年"
+    },
+    "title": {
+      "en": "Hannibal crosses the Alps",
+      "zh-HK": "漢尼拔越過阿爾卑斯山",
+      "zh-CN": "汉尼拔越过阿尔卑斯山"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome",
+    "background": {
+      "en": "Carthaginian troops invaded Italy overland.",
+      "zh-HK": "迦太基軍從陸路入侵意大利。",
+      "zh-CN": "迦太基军从陆路入侵意大利。"
+    },
+    "detail": {
+      "en": "A route chosen to surprise Rome also exposed men and animals to extreme hardship.",
+      "zh-HK": "為突襲羅馬而選的路線亦令士兵和牲畜吃盡苦頭。",
+      "zh-CN": "为突袭罗马而选的路线亦令士兵和牲畜吃尽苦头。"
+    }
+  },
+  {
+    "id": "t2-zama",
+    "grade": "s1",
+    "year": -202,
+    "yearLabel": {
+      "en": "202 BCE",
+      "zh-HK": "公元前202年",
+      "zh-CN": "公元前202年"
+    },
+    "title": {
+      "en": "Zama",
+      "zh-HK": "扎馬戰役",
+      "zh-CN": "扎马战役"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome",
+    "background": {
+      "en": "Scipio carried the war to North Africa.",
+      "zh-HK": "西庇阿把戰火帶到北非。",
+      "zh-CN": "西庇阿把战火带到北非。"
+    },
+    "detail": {
+      "en": "Victory forced Carthage to surrender most of its fleet and pay a large indemnity.",
+      "zh-HK": "勝利迫使迦太基交出大部分艦隊並支付巨額賠款。",
+      "zh-CN": "胜利迫使迦太基交出大部分舰队并支付巨额赔款。"
+    }
+  },
+  {
+    "id": "t2-destruction-of-carthage",
+    "grade": "s1",
+    "year": -146,
+    "yearLabel": {
+      "en": "146 BCE",
+      "zh-HK": "公元前146年",
+      "zh-CN": "公元前146年"
+    },
+    "title": {
+      "en": "Destruction of Carthage",
+      "zh-HK": "迦太基被毀",
+      "zh-CN": "迦太基被毁"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome",
+    "background": {
+      "en": "Roman forces captured the city after a siege.",
+      "zh-HK": "羅馬軍圍城後攻陷城市。",
+      "zh-CN": "罗马军围城后攻陷城市。"
+    },
+    "detail": {
+      "en": "Provincial rule gave Rome new farmland and revenue while survivors faced enslavement.",
+      "zh-HK": "行省統治給羅馬帶來農地和收入，倖存者卻面臨奴役。",
+      "zh-CN": "行省统治给罗马带来农地和收入，幸存者却面临奴役。"
+    }
+  },
+  {
+    "id": "t2-hadrian-visits-britain",
+    "grade": "s1",
+    "year": 122,
+    "yearLabel": {
+      "en": "122",
+      "zh-HK": "122年",
+      "zh-CN": "122年"
+    },
+    "title": {
+      "en": "Hadrian visits Britain",
+      "zh-HK": "哈德良巡視不列顛",
+      "zh-CN": "哈德良巡视不列颠"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome",
+    "background": {
+      "en": "Work began on a frontier wall.",
+      "zh-HK": "邊牆開始興建。",
+      "zh-CN": "边墙开始兴建。"
+    },
+    "detail": {
+      "en": "Forts and gates enabled small groups of soldiers to monitor routes into the province.",
+      "zh-HK": "堡壘和關口讓少數士兵監察進入行省的路線。",
+      "zh-CN": "堡垒和关口让少数士兵监察进入行省的路线。"
+    }
+  },
+  {
+    "id": "t2-citizenship-extended",
+    "grade": "s1",
+    "year": 212,
+    "yearLabel": {
+      "en": "212",
+      "zh-HK": "212年",
+      "zh-CN": "212年"
+    },
+    "title": {
+      "en": "Citizenship extended",
+      "zh-HK": "公民權擴大",
+      "zh-CN": "公民权扩大"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome",
+    "background": {
+      "en": "Caracalla granted citizenship to nearly all free inhabitants of the empire.",
+      "zh-HK": "卡拉卡拉給帝國幾乎所有自由民公民權。",
+      "zh-CN": "卡拉卡拉给帝国几乎所有自由民公民权。"
+    },
+    "detail": {
+      "en": "This widened access to Roman civil law but excluded enslaved people.",
+      "zh-HK": "更多人能使用羅馬公民法，但奴隸仍被排除。",
+      "zh-CN": "更多人能使用罗马公民法，但奴隶仍被排除。"
+    }
+  },
+  {
+    "id": "t2-four-rulers",
+    "grade": "s1",
+    "year": 293,
+    "yearLabel": {
+      "en": "293",
+      "zh-HK": "293年",
+      "zh-CN": "293年"
+    },
+    "title": {
+      "en": "Four rulers",
+      "zh-HK": "四帝共治",
+      "zh-CN": "四帝共治"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome",
+    "background": {
+      "en": "Diocletian divided responsibilities among two senior and two junior emperors.",
+      "zh-HK": "戴克里先把責任分予兩位正帝和兩位副帝。",
+      "zh-CN": "戴克里先把责任分予两位正帝和两位副帝。"
+    },
+    "detail": {
+      "en": "Shorter journeys to frontiers improved military response but rivalry remained.",
+      "zh-HK": "前往邊境的路程縮短，有助應變，但競爭依然存在。",
+      "zh-CN": "前往边境的路程缩短，有助应变，但竞争依然存在。"
+    }
+  },
+  {
+    "id": "t2-constantinople-dedicated",
+    "grade": "s1",
+    "year": 330,
+    "yearLabel": {
+      "en": "330",
+      "zh-HK": "330年",
+      "zh-CN": "330年"
+    },
+    "title": {
+      "en": "Constantinople dedicated",
+      "zh-HK": "君士坦丁堡建都",
+      "zh-CN": "君士坦丁堡建都"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome",
+    "background": {
+      "en": "Constantine enlarged Byzantium on the Bosporus.",
+      "zh-HK": "君士坦丁擴建博斯普魯斯海峽的拜占庭城。",
+      "zh-CN": "君士坦丁扩建博斯普鲁斯海峡的拜占庭城。"
+    },
+    "detail": {
+      "en": "Its harbour and position between continents sustained an eastern capital for centuries.",
+      "zh-HK": "港灣和橫跨兩洲的位置令東方首都延續多個世紀。",
+      "zh-CN": "港湾和横跨两洲的位置令东方首都延续多个世纪。"
+    }
+  },
+  {
+    "id": "t2-monte-cassino",
+    "grade": "s1",
+    "year": 529,
+    "yearLabel": {
+      "en": "c. 529",
+      "zh-HK": "約529年",
+      "zh-CN": "约529年"
+    },
+    "title": {
+      "en": "Monte Cassino",
+      "zh-HK": "卡西諾山",
+      "zh-CN": "卡西诺山"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "church",
+    "background": {
+      "en": "Benedict established a religious community in Italy.",
+      "zh-HK": "本篤在意大利建立修道團體。",
+      "zh-CN": "本笃在意大利建立修道团体。"
+    },
+    "detail": {
+      "en": "Its rule divided the day among worship, study and labour.",
+      "zh-HK": "會規把每日時間分配給禮拜、學習及勞動。",
+      "zh-CN": "会规把每日时间分配给礼拜、学习及劳动。"
+    }
+  },
+  {
+    "id": "t2-division-at-verdun",
+    "grade": "s1",
+    "year": 843,
+    "yearLabel": {
+      "en": "843",
+      "zh-HK": "843年",
+      "zh-CN": "843年"
+    },
+    "title": {
+      "en": "Division at Verdun",
+      "zh-HK": "凡爾登分家",
+      "zh-CN": "凡尔登分家"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "church",
+    "background": {
+      "en": "Charlemagne’s grandsons agreed to divide their inheritance.",
+      "zh-HK": "查理曼的孫兒同意分割遺產。",
+      "zh-CN": "查理曼的孙儿同意分割遗产。"
+    },
+    "detail": {
+      "en": "Local landholders could bargain with rival kings for protection and privileges.",
+      "zh-HK": "地方領主可與競爭的國王商討保護及特權。",
+      "zh-CN": "地方领主可与竞争的国王商讨保护及特权。"
+    }
+  },
+  {
+    "id": "t2-canossa",
+    "grade": "s1",
+    "year": 1077,
+    "yearLabel": {
+      "en": "1077",
+      "zh-HK": "1077年",
+      "zh-CN": "1077年"
+    },
+    "title": {
+      "en": "Canossa",
+      "zh-HK": "卡諾莎事件",
+      "zh-CN": "卡诺莎事件"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "church",
+    "background": {
+      "en": "Henry IV sought absolution from Gregory VII after excommunication.",
+      "zh-HK": "亨利四世被逐出教會後請求教宗額我略七世寬免。",
+      "zh-CN": "亨利四世被逐出教会后请求教宗额我略七世宽免。"
+    },
+    "detail": {
+      "en": "The dispute over appointing bishops also involved control of lands and political alliances.",
+      "zh-HK": "主教任命爭議也涉及土地控制和政治結盟。",
+      "zh-CN": "主教任命争议也涉及土地控制和政治结盟。"
+    }
+  },
+  {
+    "id": "t2-concordat-of-worms",
+    "grade": "s1",
+    "year": 1122,
+    "yearLabel": {
+      "en": "1122",
+      "zh-HK": "1122年",
+      "zh-CN": "1122年"
+    },
+    "title": {
+      "en": "Concordat of Worms",
+      "zh-HK": "沃爾姆斯宗教協定",
+      "zh-CN": "沃尔姆斯宗教协定"
+    },
+    "era": {
+      "en": "The development of European civilisation",
+      "zh-HK": "歐洲文明的發展",
+      "zh-CN": "欧洲文明的发展"
+    },
+    "level": "supplement",
+    "topicId": "european-civilisation",
+    "noteAnchor": "church",
+    "background": {
+      "en": "Pope and emperor negotiated a compromise.",
+      "zh-HK": "教宗和皇帝談判妥協。",
+      "zh-CN": "教宗和皇帝谈判妥协。"
+    },
+    "detail": {
+      "en": "Distinguishing spiritual office from worldly rights allowed both sides to retain influence.",
+      "zh-HK": "把宗教職位與世俗權利分開，讓雙方保留影響力。",
+      "zh-CN": "把宗教职位与世俗权利分开，让双方保留影响力。"
+    }
+  },
+  {
+    "id": "t3-first-revelations",
+    "grade": "s1",
+    "year": 610,
+    "yearLabel": {
+      "en": "c. 610",
+      "zh-HK": "約610年",
+      "zh-CN": "约610年"
+    },
+    "title": {
+      "en": "First revelations",
+      "zh-HK": "首次啟示",
+      "zh-CN": "首次启示"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "islam-founding",
+    "background": {
+      "en": "Islamic tradition places Muhammad’s first revelations near Mecca.",
+      "zh-HK": "伊斯蘭傳統指穆罕默德在麥加附近首次獲啟示。",
+      "zh-CN": "伊斯兰传统指穆罕默德在麦加附近首次获启示。"
+    },
+    "detail": {
+      "en": "The message of one God challenged established patterns of worship.",
+      "zh-HK": "獨一真主的教導挑戰既有崇拜方式。",
+      "zh-CN": "独一真主的教导挑战既有崇拜方式。"
+    }
+  },
+  {
+    "id": "t3-badr",
+    "grade": "s1",
+    "year": 624,
+    "yearLabel": {
+      "en": "624",
+      "zh-HK": "624年",
+      "zh-CN": "624年"
+    },
+    "title": {
+      "en": "Badr",
+      "zh-HK": "白德爾戰役",
+      "zh-CN": "白德尔战役"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "islam-founding",
+    "background": {
+      "en": "A force from Medina defeated a larger Meccan force.",
+      "zh-HK": "麥地那軍擊敗較多人的麥加軍。",
+      "zh-CN": "麦地那军击败较多人的麦加军。"
+    },
+    "detail": {
+      "en": "Victory strengthened Muhammad’s position among neighbouring communities.",
+      "zh-HK": "勝利提高穆罕默德在鄰近社群的地位。",
+      "zh-CN": "胜利提高穆罕默德在邻近社群的地位。"
+    }
+  },
+  {
+    "id": "t3-hudaybiyyah",
+    "grade": "s1",
+    "year": 628,
+    "yearLabel": {
+      "en": "628",
+      "zh-HK": "628年",
+      "zh-CN": "628年"
+    },
+    "title": {
+      "en": "Hudaybiyyah",
+      "zh-HK": "侯代比亞和約",
+      "zh-CN": "侯代比亚和约"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "islam-founding",
+    "background": {
+      "en": "A truce temporarily postponed pilgrimage to Mecca.",
+      "zh-HK": "休戰暫時推遲麥加朝聖。",
+      "zh-CN": "休战暂时推迟麦加朝圣。"
+    },
+    "detail": {
+      "en": "Negotiating with Muhammad recognised his community as a political force.",
+      "zh-HK": "與穆罕默德談判等於承認其社群的政治力量。",
+      "zh-CN": "与穆罕默德谈判等于承认其社群的政治力量。"
+    }
+  },
+  {
+    "id": "t3-entry-into-mecca",
+    "grade": "s1",
+    "year": 630,
+    "yearLabel": {
+      "en": "630",
+      "zh-HK": "630年",
+      "zh-CN": "630年"
+    },
+    "title": {
+      "en": "Entry into Mecca",
+      "zh-HK": "進入麥加",
+      "zh-CN": "进入麦加"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "islam-founding",
+    "background": {
+      "en": "Muhammad returned with a large following.",
+      "zh-HK": "穆罕默德率大批追隨者回城。",
+      "zh-CN": "穆罕默德率大批追随者回城。"
+    },
+    "detail": {
+      "en": "The sanctuary became a centre of worship for a community extending far beyond the town.",
+      "zh-HK": "聖所成為遠超城市範圍的社群禮拜中心。",
+      "zh-CN": "圣所成为远超城市范围的社群礼拜中心。"
+    }
+  },
+  {
+    "id": "t3-yarmouk",
+    "grade": "s1",
+    "year": 636,
+    "yearLabel": {
+      "en": "636",
+      "zh-HK": "636年",
+      "zh-CN": "636年"
+    },
+    "title": {
+      "en": "Yarmouk",
+      "zh-HK": "耶爾穆克戰役",
+      "zh-CN": "耶尔穆克战役"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact",
+    "background": {
+      "en": "Byzantine forces suffered a major defeat.",
+      "zh-HK": "拜占庭軍大敗。",
+      "zh-CN": "拜占庭军大败。"
+    },
+    "detail": {
+      "en": "Muslim rulers gained a stronger hold over Syria while Christian communities remained.",
+      "zh-HK": "穆斯林統治者加強控制敘利亞，基督徒社群仍留居。",
+      "zh-CN": "穆斯林统治者加强控制叙利亚，基督徒社群仍留居。"
+    }
+  },
+  {
+    "id": "t3-fustat-founded",
+    "grade": "s1",
+    "year": 641,
+    "yearLabel": {
+      "en": "641",
+      "zh-HK": "641年",
+      "zh-CN": "641年"
+    },
+    "title": {
+      "en": "Fustat founded",
+      "zh-HK": "福斯塔特建城",
+      "zh-CN": "福斯塔特建城"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact",
+    "background": {
+      "en": "A garrison settlement grew near the Nile.",
+      "zh-HK": "尼羅河旁形成駐軍城鎮。",
+      "zh-CN": "尼罗河旁形成驻军城镇。"
+    },
+    "detail": {
+      "en": "River transport supported taxation and grain supply.",
+      "zh-HK": "水運支持徵稅及糧食供應。",
+      "zh-CN": "水运支持征税及粮食供应。"
+    }
+  },
+  {
+    "id": "t3-crossing-gibraltar",
+    "grade": "s1",
+    "year": 711,
+    "yearLabel": {
+      "en": "711",
+      "zh-HK": "711年",
+      "zh-CN": "711年"
+    },
+    "title": {
+      "en": "Crossing Gibraltar",
+      "zh-HK": "渡過直布羅陀",
+      "zh-CN": "渡过直布罗陀"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact",
+    "background": {
+      "en": "Tariq’s army crossed from North Africa.",
+      "zh-HK": "塔里克軍從北非渡海。",
+      "zh-CN": "塔里克军从北非渡海。"
+    },
+    "detail": {
+      "en": "Conflict within the Visigothic kingdom helped a relatively small invading force advance.",
+      "zh-HK": "西哥特王國內爭有利規模較小的入侵軍推進。",
+      "zh-CN": "西哥特王国内争有利规模较小的入侵军推进。"
+    }
+  },
+  {
+    "id": "t3-c-rdoba-emirate",
+    "grade": "s1",
+    "year": 756,
+    "yearLabel": {
+      "en": "756",
+      "zh-HK": "756年",
+      "zh-CN": "756年"
+    },
+    "title": {
+      "en": "Córdoba emirate",
+      "zh-HK": "科爾多瓦酋長國",
+      "zh-CN": "科尔多瓦酋长国"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact",
+    "background": {
+      "en": "An Umayyad survivor established independent rule in Iberia.",
+      "zh-HK": "倭馬亞王朝後人於伊比利亞獨立管治。",
+      "zh-CN": "倭马亚王朝后人于伊比利亚独立管治。"
+    },
+    "detail": {
+      "en": "Shared religion did not require allegiance to one government.",
+      "zh-HK": "共同宗教不等於效忠同一政府。",
+      "zh-CN": "共同宗教不等于效忠同一政府。"
+    }
+  },
+  {
+    "id": "t3-medical-translation",
+    "grade": "s1",
+    "year": 850,
+    "yearLabel": {
+      "en": "c. 850",
+      "zh-HK": "約850年",
+      "zh-CN": "约850年"
+    },
+    "title": {
+      "en": "Medical translation",
+      "zh-HK": "醫學翻譯",
+      "zh-CN": "医学翻译"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "achievements",
+    "background": {
+      "en": "Hunayn’s circle compared Greek texts in Baghdad.",
+      "zh-HK": "侯奈因的團隊在巴格達比較希臘文本。",
+      "zh-CN": "侯奈因的团队在巴格达比较希腊文本。"
+    },
+    "detail": {
+      "en": "Checking different copies reduced mistakes that copying one manuscript might perpetuate.",
+      "zh-HK": "對讀抄本可減少單一版本流傳的錯誤。",
+      "zh-CN": "对读抄本可减少单一版本流传的错误。"
+    }
+  },
+  {
+    "id": "t3-al-azhar-founded",
+    "grade": "s1",
+    "year": 970,
+    "yearLabel": {
+      "en": "c. 970",
+      "zh-HK": "約970年",
+      "zh-CN": "约970年"
+    },
+    "title": {
+      "en": "Al-Azhar founded",
+      "zh-HK": "愛資哈爾創建",
+      "zh-CN": "爱资哈尔创建"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "achievements",
+    "background": {
+      "en": "The Fatimids built a mosque in their new capital.",
+      "zh-HK": "法蒂瑪王朝在新首都建清真寺。",
+      "zh-CN": "法蒂玛王朝在新首都建清真寺。"
+    },
+    "detail": {
+      "en": "Teaching developed alongside worship and attracted students from distant lands.",
+      "zh-HK": "教學與禮拜並行，吸引遠方學生。",
+      "zh-CN": "教学与礼拜并行，吸引远方学生。"
+    }
+  },
+  {
+    "id": "t3-book-of-optics",
+    "grade": "s1",
+    "year": 1020,
+    "yearLabel": {
+      "en": "c. 1020",
+      "zh-HK": "約1020年",
+      "zh-CN": "约1020年"
+    },
+    "title": {
+      "en": "Book of Optics",
+      "zh-HK": "《光學之書》",
+      "zh-CN": "《光学之书》"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "achievements",
+    "background": {
+      "en": "Ibn al-Haytham investigated vision and light.",
+      "zh-HK": "伊本海賽姆研究視覺與光。",
+      "zh-CN": "伊本海赛姆研究视觉与光。"
+    },
+    "detail": {
+      "en": "Experiments with dark rooms helped explain why images form through small openings.",
+      "zh-HK": "暗室實驗有助解釋小孔成像。",
+      "zh-CN": "暗室实验有助解释小孔成像。"
+    }
+  },
+  {
+    "id": "t3-geography-for-roger-ii",
+    "grade": "s1",
+    "year": 1154,
+    "yearLabel": {
+      "en": "1154",
+      "zh-HK": "1154年",
+      "zh-CN": "1154年"
+    },
+    "title": {
+      "en": "Geography for Roger II",
+      "zh-HK": "為羅傑二世編寫地理書",
+      "zh-CN": "为罗杰二世编写地理书"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "achievements",
+    "background": {
+      "en": "Al-Idrisi completed a geographical survey in Sicily.",
+      "zh-HK": "伊德里西在西西里完成地理研究。",
+      "zh-CN": "伊德里西在西西里完成地理研究。"
+    },
+    "detail": {
+      "en": "He organised descriptions and maps so readers could compare regions.",
+      "zh-HK": "他整理描述和地圖，方便讀者比較地區。",
+      "zh-CN": "他整理描述和地图，方便读者比较地区。"
+    }
+  },
+  {
+    "id": "t3-ibn-battuta-sets-out",
+    "grade": "s1",
+    "year": 1325,
+    "yearLabel": {
+      "en": "1325",
+      "zh-HK": "1325年",
+      "zh-CN": "1325年"
+    },
+    "title": {
+      "en": "Ibn Battuta sets out",
+      "zh-HK": "伊本白圖泰出發",
+      "zh-CN": "伊本白图泰出发"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact",
+    "background": {
+      "en": "A young scholar left Tangier for pilgrimage.",
+      "zh-HK": "年輕學者離開丹吉爾朝聖。",
+      "zh-CN": "年轻学者离开丹吉尔朝圣。"
+    },
+    "detail": {
+      "en": "Hostels, guides and fellow pilgrims formed a network he used beyond Arabia.",
+      "zh-HK": "旅舍、嚮導和朝聖者形成跨越阿拉伯的網絡。",
+      "zh-CN": "旅舍、向导和朝圣者形成跨越阿拉伯的网络。"
+    }
+  },
+  {
+    "id": "t3-appointment-in-delhi",
+    "grade": "s1",
+    "year": 1334,
+    "yearLabel": {
+      "en": "c. 1334",
+      "zh-HK": "約1334年",
+      "zh-CN": "约1334年"
+    },
+    "title": {
+      "en": "Appointment in Delhi",
+      "zh-HK": "德里任職",
+      "zh-CN": "德里任职"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact",
+    "background": {
+      "en": "Training in Islamic law helped him find court employment.",
+      "zh-HK": "伊斯蘭法律訓練讓他獲宮廷聘用。",
+      "zh-CN": "伊斯兰法律训练让他获宫廷聘用。"
+    },
+    "detail": {
+      "en": "Familiar legal traditions could create opportunities far from home.",
+      "zh-HK": "熟悉的法律傳統帶來異鄉機會。",
+      "zh-CN": "熟悉的法律传统带来异乡机会。"
+    }
+  },
+  {
+    "id": "t3-journey-to-india-s-coast",
+    "grade": "s1",
+    "year": 1342,
+    "yearLabel": {
+      "en": "c. 1342",
+      "zh-HK": "約1342年",
+      "zh-CN": "约1342年"
+    },
+    "title": {
+      "en": "Journey to India’s coast",
+      "zh-HK": "前往印度海岸",
+      "zh-CN": "前往印度海岸"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact",
+    "background": {
+      "en": "He joined an embassy bound for China.",
+      "zh-HK": "他加入前赴中國的使團。",
+      "zh-CN": "他加入前赴中国的使团。"
+    },
+    "detail": {
+      "en": "Shipwreck and lost gifts exposed the risks of diplomatic travel by sea.",
+      "zh-HK": "船難及禮物損失反映海上外交旅程的風險。",
+      "zh-CN": "船难及礼物损失反映海上外交旅程的风险。"
+    }
+  },
+  {
+    "id": "t3-travel-account-compiled",
+    "grade": "s1",
+    "year": 1355,
+    "yearLabel": {
+      "en": "c. 1355",
+      "zh-HK": "約1355年",
+      "zh-CN": "约1355年"
+    },
+    "title": {
+      "en": "Travel account compiled",
+      "zh-HK": "遊記編纂",
+      "zh-CN": "游记编纂"
+    },
+    "era": {
+      "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+      "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+      "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+    },
+    "level": "supplement",
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact",
+    "background": {
+      "en": "Ibn Juzayy recorded the traveller’s recollections.",
+      "zh-HK": "伊本朱扎伊記錄旅人回憶。",
+      "zh-CN": "伊本朱扎伊记录旅人回忆。"
+    },
+    "detail": {
+      "en": "Historians compare his version with inscriptions and other reports to test uncertain passages.",
+      "zh-HK": "史家以碑銘和其他記載互證有疑問的段落。",
+      "zh-CN": "史家以碑铭和其他记载互证有疑问的段落。"
+    }
+  },
+  {
+    "id": "t4-qin-expansion-south",
+    "grade": "s1",
+    "year": -214,
+    "yearLabel": {
+      "en": "214 BCE",
+      "zh-HK": "公元前214年",
+      "zh-CN": "公元前214年"
+    },
+    "title": {
+      "en": "Qin expansion south",
+      "zh-HK": "秦朝南拓",
+      "zh-CN": "秦朝南拓"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups",
+    "background": {
+      "en": "The Qin established commanderies in Lingnan.",
+      "zh-HK": "秦在嶺南設郡。",
+      "zh-CN": "秦在岭南设郡。"
+    },
+    "detail": {
+      "en": "Imperial officials had to work across mountains and rivers with established local communities.",
+      "zh-HK": "官員須跨越山河，與既有地方社群打交道。",
+      "zh-CN": "官员须跨越山河，与既有地方社群打交道。"
+    }
+  },
+  {
+    "id": "t4-nanyue-established",
+    "grade": "s1",
+    "year": -204,
+    "yearLabel": {
+      "en": "c. 204 BCE",
+      "zh-HK": "約公元前204年",
+      "zh-CN": "约公元前204年"
+    },
+    "title": {
+      "en": "Nanyue established",
+      "zh-HK": "南越建國",
+      "zh-CN": "南越建国"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups",
+    "background": {
+      "en": "Zhao Tuo based his kingdom at Panyu.",
+      "zh-HK": "趙佗在番禺建都。",
+      "zh-CN": "赵佗在番禺建都。"
+    },
+    "detail": {
+      "en": "The centre of political power lay beside routes to inland markets and the sea.",
+      "zh-HK": "政治中心位於通往內陸市場及海洋的路線旁。",
+      "zh-CN": "政治中心位于通往内陆市场及海洋的路线旁。"
+    }
+  },
+  {
+    "id": "t4-han-annexation",
+    "grade": "s1",
+    "year": -111,
+    "yearLabel": {
+      "en": "111 BCE",
+      "zh-HK": "公元前111年",
+      "zh-CN": "公元前111年"
+    },
+    "title": {
+      "en": "Han annexation",
+      "zh-HK": "漢滅南越",
+      "zh-CN": "汉灭南越"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups",
+    "background": {
+      "en": "Han armies ended Nanyue rule.",
+      "zh-HK": "漢軍結束南越統治。",
+      "zh-CN": "汉军结束南越统治。"
+    },
+    "detail": {
+      "en": "County administration connected the region to a wider system of registers and taxation.",
+      "zh-HK": "縣級行政把地區納入較大的戶籍和稅收制度。",
+      "zh-CN": "县级行政把地区纳入较大的户籍和税收制度。"
+    }
+  },
+  {
+    "id": "t4-dongguan-commandery",
+    "grade": "s1",
+    "year": 331,
+    "yearLabel": {
+      "en": "331",
+      "zh-HK": "331年",
+      "zh-CN": "331年"
+    },
+    "title": {
+      "en": "Dongguan commandery",
+      "zh-HK": "設東官郡",
+      "zh-CN": "设东官郡"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups",
+    "background": {
+      "en": "The Eastern Jin reorganised administration in eastern Lingnan.",
+      "zh-HK": "東晉重整嶺南東部行政。",
+      "zh-CN": "东晋重整岭南东部行政。"
+    },
+    "detail": {
+      "en": "Bao’an County included much of the area now known as Hong Kong.",
+      "zh-HK": "寶安縣包括今日香港大部分地方。",
+      "zh-CN": "宝安县包括今日香港大部分地方。"
+    }
+  },
+  {
+    "id": "t4-lin-an-falls",
+    "grade": "s1",
+    "year": 1276,
+    "yearLabel": {
+      "en": "1276",
+      "zh-HK": "1276年",
+      "zh-CN": "1276年"
+    },
+    "title": {
+      "en": "Lin’an falls",
+      "zh-HK": "臨安陷落",
+      "zh-CN": "临安陷落"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "heritage",
+    "background": {
+      "en": "The Yuan captured the Southern Song capital.",
+      "zh-HK": "元軍攻陷南宋都城。",
+      "zh-CN": "元军攻陷南宋都城。"
+    },
+    "detail": {
+      "en": "Loyalists escorted young princes towards the coast and formed a travelling court.",
+      "zh-HK": "忠臣護送幼主往沿海，建立流動朝廷。",
+      "zh-CN": "忠臣护送幼主往沿海，建立流动朝廷。"
+    }
+  },
+  {
+    "id": "t4-flight-along-the-coast",
+    "grade": "s1",
+    "year": 1277,
+    "yearLabel": {
+      "en": "c. 1277",
+      "zh-HK": "約1277年",
+      "zh-CN": "约1277年"
+    },
+    "title": {
+      "en": "Flight along the coast",
+      "zh-HK": "沿海南逃",
+      "zh-CN": "沿海南逃"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "heritage",
+    "background": {
+      "en": "Local traditions place the court near Kowloon and Lantau.",
+      "zh-HK": "地方傳說指朝廷曾到九龍及大嶼山附近。",
+      "zh-CN": "地方传说指朝廷曾到九龙及大屿山附近。"
+    },
+    "detail": {
+      "en": "Names and shrines record community memory even where precise itineraries are uncertain.",
+      "zh-HK": "即使行程難以確定，地名和廟宇仍保存集體記憶。",
+      "zh-CN": "即使行程难以确定，地名和庙宇仍保存集体记忆。"
+    }
+  },
+  {
+    "id": "t4-change-of-emperor",
+    "grade": "s1",
+    "year": 1278,
+    "yearLabel": {
+      "en": "1278",
+      "zh-HK": "1278年",
+      "zh-CN": "1278年"
+    },
+    "title": {
+      "en": "Change of emperor",
+      "zh-HK": "幼帝更替",
+      "zh-CN": "幼帝更替"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "heritage",
+    "background": {
+      "en": "Duanzong died during the flight.",
+      "zh-HK": "端宗南逃途中去世。",
+      "zh-CN": "端宗南逃途中去世。"
+    },
+    "detail": {
+      "en": "His younger brother Zhao Bing inherited an imperial title with very little territory.",
+      "zh-HK": "弟弟趙昺繼承帝位，實際控制的土地卻很少。",
+      "zh-CN": "弟弟赵昺继承帝位，实际控制的土地却很少。"
+    }
+  },
+  {
+    "id": "t4-battle-of-yamen",
+    "grade": "s1",
+    "year": 1279,
+    "yearLabel": {
+      "en": "1279",
+      "zh-HK": "1279年",
+      "zh-CN": "1279年"
+    },
+    "title": {
+      "en": "Battle of Yamen",
+      "zh-HK": "崖山海戰",
+      "zh-CN": "崖山海战"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "heritage",
+    "background": {
+      "en": "A Yuan fleet defeated the remaining Song forces.",
+      "zh-HK": "元軍艦隊擊敗宋朝餘部。",
+      "zh-CN": "元军舰队击败宋朝余部。"
+    },
+    "detail": {
+      "en": "Commemoration of the last court continued long after the dynasty disappeared.",
+      "zh-HK": "朝代消亡後，後人仍長久紀念末代朝廷。",
+      "zh-CN": "朝代消亡后，后人仍长久纪念末代朝廷。"
+    }
+  },
+  {
+    "id": "t4-xin-an-county-established",
+    "grade": "s1",
+    "year": 1573,
+    "yearLabel": {
+      "en": "1573",
+      "zh-HK": "1573年",
+      "zh-CN": "1573年"
+    },
+    "title": {
+      "en": "Xin’an County established",
+      "zh-HK": "新安設縣",
+      "zh-CN": "新安设县"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups",
+    "background": {
+      "en": "The Ming separated coastal territory from Dongguan.",
+      "zh-HK": "明朝從東莞劃出沿海土地。",
+      "zh-CN": "明朝从东莞划出沿海土地。"
+    },
+    "detail": {
+      "en": "County boundaries provide a starting point for tracing village tax records.",
+      "zh-HK": "縣界可作追尋村落稅務紀錄的起點。",
+      "zh-CN": "县界可作追寻村落税务纪录的起点。"
+    }
+  },
+  {
+    "id": "t4-coastal-evacuation-ordered",
+    "grade": "s1",
+    "year": 1661,
+    "yearLabel": {
+      "en": "1661",
+      "zh-HK": "1661年",
+      "zh-CN": "1661年"
+    },
+    "title": {
+      "en": "Coastal evacuation ordered",
+      "zh-HK": "頒遷界令",
+      "zh-CN": "颁迁界令"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups",
+    "background": {
+      "en": "The Qing sought to cut supplies to maritime opponents.",
+      "zh-HK": "清廷試圖切斷海上敵對勢力的補給。",
+      "zh-CN": "清廷试图切断海上敌对势力的补给。"
+    },
+    "detail": {
+      "en": "Forced removal interrupted farming, fishing and local markets.",
+      "zh-HK": "強迫遷徙令耕作、漁業及墟市中斷。",
+      "zh-CN": "强迫迁徙令耕作、渔业及墟市中断。"
+    }
+  },
+  {
+    "id": "t4-return-permitted",
+    "grade": "s1",
+    "year": 1669,
+    "yearLabel": {
+      "en": "1669",
+      "zh-HK": "1669年",
+      "zh-CN": "1669年"
+    },
+    "title": {
+      "en": "Return permitted",
+      "zh-HK": "批准復界",
+      "zh-CN": "批准复界"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups",
+    "background": {
+      "en": "Officials secured permission for residents to return to parts of the Guangdong coast.",
+      "zh-HK": "官員爭取准許廣東部分沿海居民返回。",
+      "zh-CN": "官员争取准许广东部分沿海居民返回。"
+    },
+    "detail": {
+      "en": "Rebuilding fields and houses took longer than announcing the policy.",
+      "zh-HK": "重建農田房屋比宣布政策需時更久。",
+      "zh-CN": "重建农田房屋比宣布政策需时更久。"
+    }
+  },
+  {
+    "id": "t4-maritime-restrictions-eased",
+    "grade": "s1",
+    "year": 1684,
+    "yearLabel": {
+      "en": "1684",
+      "zh-HK": "1684年",
+      "zh-CN": "1684年"
+    },
+    "title": {
+      "en": "Maritime restrictions eased",
+      "zh-HK": "放寬海禁",
+      "zh-CN": "放宽海禁"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups",
+    "background": {
+      "en": "The Qing reopened overseas trade under regulation.",
+      "zh-HK": "清廷在規管下重開海外貿易。",
+      "zh-CN": "清廷在规管下重开海外贸易。"
+    },
+    "detail": {
+      "en": "Merchants gained legal channels for shipping while customs officials monitored traffic.",
+      "zh-HK": "商人取得合法航運渠道，海關監察船運。",
+      "zh-CN": "商人取得合法航运渠道，海关监察船运。"
+    }
+  },
+  {
+    "id": "t4-lei-cheng-uk-excavation",
+    "grade": "s1",
+    "year": 1955,
+    "yearLabel": {
+      "en": "1955",
+      "zh-HK": "1955年",
+      "zh-CN": "1955年"
+    },
+    "title": {
+      "en": "Lei Cheng Uk excavation",
+      "zh-HK": "李鄭屋發掘",
+      "zh-CN": "李郑屋发掘"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "heritage",
+    "background": {
+      "en": "Housing works exposed a brick tomb.",
+      "zh-HK": "建屋工程發現磚墓。",
+      "zh-CN": "建屋工程发现砖墓。"
+    },
+    "detail": {
+      "en": "Archaeologists recorded its plan and burial objects before protection works.",
+      "zh-HK": "考古人員在保護工程前記錄布局和隨葬品。",
+      "zh-CN": "考古人员在保护工程前记录布局和随葬品。"
+    }
+  },
+  {
+    "id": "t4-tomb-opens-to-visitors",
+    "grade": "s1",
+    "year": 1957,
+    "yearLabel": {
+      "en": "1957",
+      "zh-HK": "1957年",
+      "zh-CN": "1957年"
+    },
+    "title": {
+      "en": "Tomb opens to visitors",
+      "zh-HK": "漢墓開放",
+      "zh-CN": "汉墓开放"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "heritage",
+    "background": {
+      "en": "The tomb and an exhibition became accessible to the public.",
+      "zh-HK": "漢墓及展覽開放予公眾。",
+      "zh-CN": "汉墓及展览开放予公众。"
+    },
+    "detail": {
+      "en": "A museum could display objects in context near their findspot.",
+      "zh-HK": "博物館可在出土地點附近展示文物及其背景。",
+      "zh-CN": "博物馆可在出土地点附近展示文物及其背景。"
+    }
+  },
+  {
+    "id": "t4-ping-shan-heritage-trail-opens",
+    "grade": "s1",
+    "year": 1993,
+    "yearLabel": {
+      "en": "1993",
+      "zh-HK": "1993年",
+      "zh-CN": "1993年"
+    },
+    "title": {
+      "en": "Ping Shan Heritage Trail opens",
+      "zh-HK": "屏山文物徑開放",
+      "zh-CN": "屏山文物径开放"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "heritage",
+    "background": {
+      "en": "Hong Kong’s first heritage trail linked clan buildings, temples and other sites.",
+      "zh-HK": "香港首條文物徑連繫宗族建築、廟宇等。",
+      "zh-CN": "香港首条文物径连系宗族建筑、庙宇等。"
+    },
+    "detail": {
+      "en": "A route can reveal connections that isolated display cases conceal.",
+      "zh-HK": "步行路線可揭示獨立展櫃難以呈現的關係。",
+      "zh-CN": "步行路线可揭示独立展柜难以呈现的关系。"
+    }
+  },
+  {
+    "id": "t4-tang-clan-gallery-opens",
+    "grade": "s1",
+    "year": 2007,
+    "yearLabel": {
+      "en": "2007",
+      "zh-HK": "2007年",
+      "zh-CN": "2007年"
+    },
+    "title": {
+      "en": "Tang Clan Gallery opens",
+      "zh-HK": "鄧族文物館開放",
+      "zh-CN": "邓族文物馆开放"
+    },
+    "era": {
+      "en": "History, culture and heritage of early Hong Kong region",
+      "zh-HK": "早期香港地區的歷史、文化與傳承",
+      "zh-CN": "早期香港地区的历史、文化与传承"
+    },
+    "level": "supplement",
+    "topicId": "early-hong-kong",
+    "noteAnchor": "heritage",
+    "background": {
+      "en": "A former police station became a gallery developed with clan participation.",
+      "zh-HK": "舊警署改為宗族參與籌建的展館。",
+      "zh-CN": "旧警署改为宗族参与筹建的展馆。"
+    },
+    "detail": {
+      "en": "Residents could help choose what visitors learn about their history.",
+      "zh-HK": "居民可協助選擇訪客認識的地方歷史。",
+      "zh-CN": "居民可协助选择访客认识的地方历史。"
+    }
   }
 ]

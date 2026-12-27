@@ -20,28 +20,28 @@
       "zh-CN": "黄地峒、深湾、大湾与马湾"
     },
     "reading": {
-      "en": "Modern Hong Kong coasts help locate the sites. Wong Tei Tung is an Old Stone Age site. Sham Wan, Tai Wan and Ma Wan belong to the New Stone Age.",
-      "zh-HK": "現代香港海岸有助找出遺址。黃地峒屬舊石器時代。深灣、大灣和馬灣屬新石器時代。",
-      "zh-CN": "现代香港海岸有助找出遗址。黄地峒属旧石器时代。深湾、大湾和马湾属新石器时代。"
+      "en": "Wong Tei Tung lies near Sham Chung on the Sai Kung Peninsula. Sham Wan, Tai Wan and Ma Wan have yielded Neolithic remains.",
+      "zh-HK": "黃地峒位於西貢半島深涌附近。深灣、大灣及馬灣均出土新石器時代遺物。",
+      "zh-CN": "黄地峒位于西贡半岛深涌附近。深湾、大湾及马湾均出土新石器时代遗物。"
     },
     "question": {
-      "en": "Which marked site is an Old Stone Age site?",
-      "zh-HK": "哪一個標示遺址屬舊石器時代？",
-      "zh-CN": "哪一个标示遗址属旧石器时代？"
+      "en": "Which marked site lies on the Sai Kung Peninsula?",
+      "zh-HK": "哪個標示遺址位於西貢半島？",
+      "zh-CN": "哪个标示遗址位于西贡半岛？"
     },
     "answer": {
-      "en": "Wong Tei Tung on Tung Lung Chau.",
-      "zh-HK": "位於東龍洲的黃地峒。",
-      "zh-CN": "位于东龙洲的黄地峒。"
+      "en": "Wong Tei Tung, near Sham Chung.",
+      "zh-HK": "深涌附近的黃地峒。",
+      "zh-CN": "深涌附近的黄地峒。"
     },
     "paths": [],
     "points": [
       {
         "type": "site",
-        "x": 319.4,
-        "y": 140.6,
-        "dx": -12,
-        "dy": -10,
+        "x": 296.4,
+        "y": 105.4,
+        "dx": -9,
+        "dy": -9,
         "label": {
           "en": "Wong Tei Tung",
           "zh-HK": "黃地峒",
@@ -960,5 +960,1217 @@
         }
       }
     ]
+  },
+  {
+    "id": "t1-study-0",
+    "topicId": "human-needs",
+    "section": "stone-age",
+    "base": "rivers",
+    "era": {
+      "en": "c.8000BCE–c.4800BCE",
+      "zh-HK": "c.8000BCE–c.4800BCE",
+      "zh-CN": "c.8000BCE–c.4800BCE"
+    },
+    "label": {
+      "en": "Farming and settlement",
+      "zh-HK": "農耕與聚落",
+      "zh-CN": "农耕与聚落"
+    },
+    "title": {
+      "en": "Farming and settlement",
+      "zh-HK": "農耕與聚落",
+      "zh-CN": "农耕与聚落"
+    },
+    "reading": {
+      "en": "People settled near a spring.",
+      "zh-HK": "居民在泉水附近定居。",
+      "zh-CN": "居民在泉水附近定居。"
+    },
+    "question": {
+      "en": "Why do the sites span several river systems?",
+      "zh-HK": "為何遺址分布在多個水系？",
+      "zh-CN": "为何遗址分布在多个水系？"
+    },
+    "answer": {
+      "en": "Communities in different regions domesticated local plants. Compare wheat in southwest Asia with rice and millet in China.",
+      "zh-HK": "不同地區社群馴化本地植物。可比較西亞小麥和中國稻米、小米。",
+      "zh-CN": "不同地区社群驯化本地植物。可比较西亚小麦和中国稻米、小米。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 137.5,
+        "y": 141.8,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Jericho",
+          "zh-HK": "耶利哥",
+          "zh-CN": "耶利哥"
+        }
+      },
+      {
+        "type": "site",
+        "x": 129.9,
+        "y": 100.7,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Çatalhöyük",
+          "zh-HK": "加泰土丘",
+          "zh-CN": "加泰土丘"
+        }
+      },
+      {
+        "type": "site",
+        "x": 364.3,
+        "y": 129.6,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Jiahu",
+          "zh-HK": "賈湖",
+          "zh-CN": "贾湖"
+        }
+      },
+      {
+        "type": "site",
+        "x": 350.7,
+        "y": 124.9,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Banpo",
+          "zh-HK": "半坡",
+          "zh-CN": "半坡"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t1-study-1",
+    "topicId": "human-needs",
+    "section": "fertile-crescent",
+    "base": "rivers",
+    "era": {
+      "en": "c.3300BCE–c.650BCE",
+      "zh-HK": "c.3300BCE–c.650BCE",
+      "zh-CN": "c.3300BCE–c.650BCE"
+    },
+    "label": {
+      "en": "Writing and power",
+      "zh-HK": "文字與權力",
+      "zh-CN": "文字与权力"
+    },
+    "title": {
+      "en": "Writing and power",
+      "zh-HK": "文字與權力",
+      "zh-CN": "文字与权力"
+    },
+    "reading": {
+      "en": "Clay tokens and tablets helped track goods.",
+      "zh-HK": "泥籌和泥板方便追蹤貨物。",
+      "zh-CN": "泥筹和泥板方便追踪货物。"
+    },
+    "question": {
+      "en": "Why did different rulers value records?",
+      "zh-HK": "不同統治者為何重視紀錄？",
+      "zh-CN": "不同统治者为何重视纪录？"
+    },
+    "answer": {
+      "en": "Uruk’s accounts managed goods. Later rulers also used written orders and grants to project power far beyond a single town.",
+      "zh-HK": "烏魯克帳目管理物資。後世君主亦以文書及授地紀錄把權力伸延至城外。",
+      "zh-CN": "乌鲁克帐目管理物资。后世君主亦以文书及授地纪录把权力伸延至城外。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 167.0,
+        "y": 145.8,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Uruk",
+          "zh-HK": "烏魯克",
+          "zh-CN": "乌鲁克"
+        }
+      },
+      {
+        "type": "site",
+        "x": 163.5,
+        "y": 137.1,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Babylon",
+          "zh-HK": "巴比倫",
+          "zh-CN": "巴比伦"
+        }
+      },
+      {
+        "type": "site",
+        "x": 159.9,
+        "y": 110.2,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Nineveh",
+          "zh-HK": "尼尼微",
+          "zh-CN": "尼尼微"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t1-study-2",
+    "topicId": "human-needs",
+    "section": "nile",
+    "base": "rivers",
+    "era": {
+      "en": "c.2650BCE–c.1274BCE",
+      "zh-HK": "c.2650BCE–c.1274BCE",
+      "zh-CN": "c.2650BCE–c.1274BCE"
+    },
+    "label": {
+      "en": "Power along the Nile",
+      "zh-HK": "尼羅河沿岸的權力",
+      "zh-CN": "尼罗河沿岸的权力"
+    },
+    "title": {
+      "en": "Power along the Nile",
+      "zh-HK": "尼羅河沿岸的權力",
+      "zh-CN": "尼罗河沿岸的权力"
+    },
+    "reading": {
+      "en": "Builders at Saqqara stacked diminishing stone stages.",
+      "zh-HK": "薩卡拉工匠把石層逐級收小。",
+      "zh-CN": "萨卡拉工匠把石层逐级收小。"
+    },
+    "question": {
+      "en": "Which way did a boat travel from Thebes to Giza?",
+      "zh-HK": "由底比斯往吉薩的船向哪方航行？",
+      "zh-CN": "由底比斯往吉萨的船向哪方航行？"
+    },
+    "answer": {
+      "en": "North, downstream. The prevailing northerly wind helped sailing boats travel back upstream.",
+      "zh-HK": "順流北上。盛行北風有助帆船逆流返回。",
+      "zh-CN": "顺流北上。盛行北风有助帆船逆流返回。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 125.0,
+        "y": 155.1,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Giza",
+          "zh-HK": "吉薩",
+          "zh-CN": "吉萨"
+        }
+      },
+      {
+        "type": "site",
+        "x": 129.4,
+        "y": 185.3,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Thebes",
+          "zh-HK": "底比斯",
+          "zh-CN": "底比斯"
+        }
+      },
+      {
+        "type": "site",
+        "x": 130.1,
+        "y": 196.6,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Aswan",
+          "zh-HK": "阿斯旺",
+          "zh-CN": "阿斯旺"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t1-study-3",
+    "topicId": "human-needs",
+    "section": "indus",
+    "base": "rivers",
+    "era": {
+      "en": "c.7000BCE–c.1900BCE",
+      "zh-HK": "c.7000BCE–c.1900BCE",
+      "zh-CN": "c.7000BCE–c.1900BCE"
+    },
+    "label": {
+      "en": "Tracing Indus towns",
+      "zh-HK": "追尋印度河城鎮",
+      "zh-CN": "追寻印度河城镇"
+    },
+    "title": {
+      "en": "Tracing Indus towns",
+      "zh-HK": "追尋印度河城鎮",
+      "zh-CN": "追寻印度河城镇"
+    },
+    "reading": {
+      "en": "Farmers kept animals near a mountain pass.",
+      "zh-HK": "農民在山口附近畜養動物。",
+      "zh-CN": "农民在山口附近畜养动物。"
+    },
+    "question": {
+      "en": "Why was the civilisation larger than one river valley?",
+      "zh-HK": "為何文明範圍超出一個河谷？",
+      "zh-CN": "为何文明范围超出一个河谷？"
+    },
+    "answer": {
+      "en": "Sites extend from inland Punjab to Gujarat near the sea. Shared measures and seals connect different environments.",
+      "zh-HK": "遺址由內陸旁遮普延伸至近海古吉拉特，共同度量和印章連繫不同環境。",
+      "zh-CN": "遗址由内陆旁遮普延伸至近海古吉拉特，共同度量和印章连系不同环境。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 246.0,
+        "y": 150.6,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Harappa",
+          "zh-HK": "哈拉帕",
+          "zh-CN": "哈拉帕"
+        }
+      },
+      {
+        "type": "site",
+        "x": 232.3,
+        "y": 173.8,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Mohenjo-daro",
+          "zh-HK": "摩亨佐達羅",
+          "zh-CN": "摩亨佐达罗"
+        }
+      },
+      {
+        "type": "site",
+        "x": 244.2,
+        "y": 207.7,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Lothal",
+          "zh-HK": "洛塔爾",
+          "zh-CN": "洛塔尔"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t2-study-0",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "base": "greece",
+    "era": {
+      "en": "490BCE–404BCE",
+      "zh-HK": "490BCE–404BCE",
+      "zh-CN": "490BCE–404BCE"
+    },
+    "label": {
+      "en": "Sea power and rivalry",
+      "zh-HK": "海權與競爭",
+      "zh-CN": "海权与竞争"
+    },
+    "title": {
+      "en": "Sea power and rivalry",
+      "zh-HK": "海權與競爭",
+      "zh-CN": "海权与竞争"
+    },
+    "reading": {
+      "en": "An invading Persian force landed near Athens.",
+      "zh-HK": "波斯軍在雅典附近登陸。",
+      "zh-CN": "波斯军在雅典附近登陆。"
+    },
+    "question": {
+      "en": "Which city could best turn sea trade into military power?",
+      "zh-HK": "哪個城邦最能把海貿轉為軍力？",
+      "zh-CN": "哪个城邦最能把海贸转为军力？"
+    },
+    "answer": {
+      "en": "Athens used nearby Piraeus as a naval base. Its long walls later protected access to supplies even during land attacks.",
+      "zh-HK": "雅典以鄰近的比雷埃夫斯為軍港，長牆後來使陸上遇襲時仍能獲得補給。",
+      "zh-CN": "雅典以邻近的比雷埃夫斯为军港，长墙后来使陆上遇袭时仍能获得补给。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 197.1,
+        "y": 160.2,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Athens",
+          "zh-HK": "雅典",
+          "zh-CN": "雅典"
+        }
+      },
+      {
+        "type": "site",
+        "x": 142.9,
+        "y": 199.3,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Sparta",
+          "zh-HK": "斯巴達",
+          "zh-CN": "斯巴达"
+        }
+      },
+      {
+        "type": "site",
+        "x": 163.7,
+        "y": 161.9,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Corinth",
+          "zh-HK": "科林斯",
+          "zh-CN": "科林斯"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t2-study-1",
+    "topicId": "european-civilisation",
+    "section": "rome",
+    "base": "roman-empire",
+    "era": {
+      "en": "264BCE–146BCE",
+      "zh-HK": "264BCE–146BCE",
+      "zh-CN": "264BCE–146BCE"
+    },
+    "label": {
+      "en": "A Mediterranean empire",
+      "zh-HK": "地中海帝國",
+      "zh-CN": "地中海帝国"
+    },
+    "title": {
+      "en": "A Mediterranean empire",
+      "zh-HK": "地中海帝國",
+      "zh-CN": "地中海帝国"
+    },
+    "reading": {
+      "en": "Rome intervened in a Sicilian dispute.",
+      "zh-HK": "羅馬介入西西里爭端。",
+      "zh-CN": "罗马介入西西里争端。"
+    },
+    "question": {
+      "en": "What made Sicily strategically important?",
+      "zh-HK": "西西里為何重要？",
+      "zh-CN": "西西里为何重要？"
+    },
+    "answer": {
+      "en": "It lay between Italy and Carthage and supplied grain. Command of the sea helped Rome protect shipments.",
+      "zh-HK": "位於意大利與迦太基之間，又盛產穀物。掌握海權有助羅馬保護糧運。",
+      "zh-CN": "位于意大利与迦太基之间，又盛产谷物。掌握海权有助罗马保护粮运。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 177.4,
+        "y": 158.8,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        }
+      },
+      {
+        "type": "site",
+        "x": 161.0,
+        "y": 213.7,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Carthage",
+          "zh-HK": "迦太基",
+          "zh-CN": "迦太基"
+        }
+      },
+      {
+        "type": "site",
+        "x": 198.4,
+        "y": 211.3,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Syracuse",
+          "zh-HK": "敘拉古",
+          "zh-CN": "叙拉古"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t2-study-2",
+    "topicId": "european-civilisation",
+    "section": "rome",
+    "base": "roman-empire",
+    "era": {
+      "en": "122–330",
+      "zh-HK": "122–330",
+      "zh-CN": "122–330"
+    },
+    "label": {
+      "en": "Governing distant provinces",
+      "zh-HK": "治理遠方行省",
+      "zh-CN": "治理远方行省"
+    },
+    "title": {
+      "en": "Governing distant provinces",
+      "zh-HK": "治理遠方行省",
+      "zh-CN": "治理远方行省"
+    },
+    "reading": {
+      "en": "Work began on a frontier wall.",
+      "zh-HK": "邊牆開始興建。",
+      "zh-CN": "边墙开始兴建。"
+    },
+    "question": {
+      "en": "How could law travel farther than an army?",
+      "zh-HK": "法律怎樣比軍隊傳得更遠？",
+      "zh-CN": "法律怎样比军队传得更远？"
+    },
+    "answer": {
+      "en": "Written grants and imperial orders were copied for provincial officials. Local courts could use them long after soldiers moved on.",
+      "zh-HK": "地方官員抄錄授權文書和帝令。軍隊離開後，地方法庭仍能使用。",
+      "zh-CN": "地方官员抄录授权文书和帝令。军队离开后，地方法庭仍能使用。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 177.4,
+        "y": 158.8,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        }
+      },
+      {
+        "type": "site",
+        "x": 74.9,
+        "y": 27.6,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "York",
+          "zh-HK": "約克",
+          "zh-CN": "约克"
+        }
+      },
+      {
+        "type": "site",
+        "x": 301.7,
+        "y": 168.5,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Byzantium",
+          "zh-HK": "拜占庭",
+          "zh-CN": "拜占庭"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t2-study-3",
+    "topicId": "european-civilisation",
+    "section": "church",
+    "base": "medieval-europe",
+    "era": {
+      "en": "c.529–1122",
+      "zh-HK": "c.529–1122",
+      "zh-CN": "c.529–1122"
+    },
+    "label": {
+      "en": "Kings and churchmen",
+      "zh-HK": "君主與教士",
+      "zh-CN": "君主与教士"
+    },
+    "title": {
+      "en": "Kings and churchmen",
+      "zh-HK": "君主與教士",
+      "zh-CN": "君主与教士"
+    },
+    "reading": {
+      "en": "Benedict established a religious community in Italy.",
+      "zh-HK": "本篤在意大利建立修道團體。",
+      "zh-CN": "本笃在意大利建立修道团体。"
+    },
+    "question": {
+      "en": "Why might a king travel south across the Alps?",
+      "zh-HK": "為何君主會越過阿爾卑斯山南行？",
+      "zh-CN": "为何君主会越过阿尔卑斯山南行？"
+    },
+    "answer": {
+      "en": "Courts in northern Europe sought recognition from popes in Italy. A journey could signal alliance or submission.",
+      "zh-HK": "北方宮廷尋求意大利教宗認可。旅程可代表結盟或服從。",
+      "zh-CN": "北方宫廷寻求意大利教宗认可。旅程可代表结盟或服从。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 158.9,
+        "y": 114.3,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Aachen",
+          "zh-HK": "亞琛",
+          "zh-CN": "亚琛"
+        }
+      },
+      {
+        "type": "site",
+        "x": 218.6,
+        "y": 224.4,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        }
+      },
+      {
+        "type": "site",
+        "x": 199.5,
+        "y": 191.2,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Canossa",
+          "zh-HK": "卡諾莎",
+          "zh-CN": "卡诺莎"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t3-study-0",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "islam-founding",
+    "base": "islamic-spread",
+    "era": {
+      "en": "c.610–630",
+      "zh-HK": "c.610–630",
+      "zh-CN": "c.610–630"
+    },
+    "label": {
+      "en": "The first community",
+      "zh-HK": "早期社群",
+      "zh-CN": "早期社群"
+    },
+    "title": {
+      "en": "The first community",
+      "zh-HK": "早期社群",
+      "zh-CN": "早期社群"
+    },
+    "reading": {
+      "en": "Islamic tradition places Muhammad’s first revelations near Mecca.",
+      "zh-HK": "伊斯蘭傳統指穆罕默德在麥加附近首次獲啟示。",
+      "zh-CN": "伊斯兰传统指穆罕默德在麦加附近首次获启示。"
+    },
+    "question": {
+      "en": "Why was a route between two towns also a political connection?",
+      "zh-HK": "兩城通道為何亦是政治聯繫？",
+      "zh-CN": "两城通道为何亦是政治联系？"
+    },
+    "answer": {
+      "en": "Mecca held the sanctuary while Medina provided a base for community government. Pilgrimage connected the two.",
+      "zh-HK": "麥加有聖所，麥地那則是社群管治基地。朝聖把兩者連繫。",
+      "zh-CN": "麦加有圣所，麦地那则是社群管治基地。朝圣把两者连系。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 280.2,
+        "y": 224.1,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Mecca",
+          "zh-HK": "麥加",
+          "zh-CN": "麦加"
+        }
+      },
+      {
+        "type": "site",
+        "x": 279.0,
+        "y": 196.3,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Medina",
+          "zh-HK": "麥地那",
+          "zh-CN": "麦地那"
+        }
+      },
+      {
+        "type": "site",
+        "x": 261.1,
+        "y": 113.9,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Damascus",
+          "zh-HK": "大馬士革",
+          "zh-CN": "大马士革"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t3-study-1",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "base": "islamic-spread",
+    "era": {
+      "en": "636–756",
+      "zh-HK": "636–756",
+      "zh-CN": "636–756"
+    },
+    "label": {
+      "en": "From Syria to Iberia",
+      "zh-HK": "從敘利亞到伊比利亞",
+      "zh-CN": "从叙利亚到伊比利亚"
+    },
+    "title": {
+      "en": "From Syria to Iberia",
+      "zh-HK": "從敘利亞到伊比利亞",
+      "zh-CN": "从叙利亚到伊比利亚"
+    },
+    "reading": {
+      "en": "Byzantine forces suffered a major defeat.",
+      "zh-HK": "拜占庭軍大敗。",
+      "zh-CN": "拜占庭军大败。"
+    },
+    "question": {
+      "en": "What does a conquest map leave out?",
+      "zh-HK": "征服地圖遺漏甚麼？",
+      "zh-CN": "征服地图遗漏甚么？"
+    },
+    "answer": {
+      "en": "Political control could change after a battle. Religious conversion and language change often took centuries.",
+      "zh-HK": "戰役後政權可迅速更替，改宗及語言變化卻往往歷時數百年。",
+      "zh-CN": "战役后政权可迅速更替，改宗及语言变化却往往历时数百年。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 261.1,
+        "y": 113.9,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Damascus",
+          "zh-HK": "大馬士革",
+          "zh-CN": "大马士革"
+        }
+      },
+      {
+        "type": "site",
+        "x": 233.7,
+        "y": 145.5,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Cairo",
+          "zh-HK": "開羅",
+          "zh-CN": "开罗"
+        }
+      },
+      {
+        "type": "site",
+        "x": 39.0,
+        "y": 73.9,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Córdoba",
+          "zh-HK": "科爾多瓦",
+          "zh-CN": "科尔多瓦"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t3-study-2",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "achievements",
+    "base": "islamic-eurasia",
+    "era": {
+      "en": "c.850–1154",
+      "zh-HK": "c.850–1154",
+      "zh-CN": "c.850–1154"
+    },
+    "label": {
+      "en": "Learning across languages",
+      "zh-HK": "跨語言學術交流",
+      "zh-CN": "跨语言学术交流"
+    },
+    "title": {
+      "en": "Learning across languages",
+      "zh-HK": "跨語言學術交流",
+      "zh-CN": "跨语言学术交流"
+    },
+    "reading": {
+      "en": "Hunayn’s circle compared Greek texts in Baghdad.",
+      "zh-HK": "侯奈因的團隊在巴格達比較希臘文本。",
+      "zh-CN": "侯奈因的团队在巴格达比较希腊文本。"
+    },
+    "question": {
+      "en": "Why is Sicily important on this map?",
+      "zh-HK": "西西里在圖上為何重要？",
+      "zh-CN": "西西里在图上为何重要？"
+    },
+    "answer": {
+      "en": "Situated between Europe and North Africa, its court could bring together Arabic scholarship and Latin readers.",
+      "zh-HK": "它位於歐洲和北非之間，宮廷可連繫阿拉伯文學術及拉丁文讀者。",
+      "zh-CN": "它位于欧洲和北非之间，宫廷可连系阿拉伯文学术及拉丁文读者。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 64.7,
+        "y": 107.6,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Palermo",
+          "zh-HK": "巴勒莫",
+          "zh-CN": "巴勒莫"
+        }
+      },
+      {
+        "type": "site",
+        "x": 118.9,
+        "y": 170.2,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Cairo",
+          "zh-HK": "開羅",
+          "zh-CN": "开罗"
+        }
+      },
+      {
+        "type": "site",
+        "x": 158.7,
+        "y": 144.8,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Baghdad",
+          "zh-HK": "巴格達",
+          "zh-CN": "巴格达"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t3-study-3",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "base": "islamic-eurasia",
+    "era": {
+      "en": "1325–c.1355",
+      "zh-HK": "1325–c.1355",
+      "zh-CN": "1325–c.1355"
+    },
+    "label": {
+      "en": "Long-distance travellers",
+      "zh-HK": "遠途旅人",
+      "zh-CN": "远途旅人"
+    },
+    "title": {
+      "en": "Long-distance travellers",
+      "zh-HK": "遠途旅人",
+      "zh-CN": "远途旅人"
+    },
+    "reading": {
+      "en": "A young scholar left Tangier for pilgrimage.",
+      "zh-HK": "年輕學者離開丹吉爾朝聖。",
+      "zh-CN": "年轻学者离开丹吉尔朝圣。"
+    },
+    "question": {
+      "en": "Could a traveller complete this journey on one ship?",
+      "zh-HK": "旅人能否只乘一艘船完成全程？",
+      "zh-CN": "旅人能否只乘一艘船完成全程？"
+    },
+    "answer": {
+      "en": "Delhi lay inland. Travellers changed transport at ports and depended on hosts along overland routes.",
+      "zh-HK": "德里位處內陸。旅人在港口轉換交通工具，陸路沿途有賴接待。",
+      "zh-CN": "德里位处内陆。旅人在港口转换交通工具，陆路沿途有赖接待。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 6.6,
+        "y": 125.9,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Tangier",
+          "zh-HK": "丹吉爾",
+          "zh-CN": "丹吉尔"
+        }
+      },
+      {
+        "type": "site",
+        "x": 258.2,
+        "y": 181.3,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Delhi",
+          "zh-HK": "德里",
+          "zh-CN": "德里"
+        }
+      },
+      {
+        "type": "site",
+        "x": 253.9,
+        "y": 315.8,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Calicut",
+          "zh-HK": "卡利卡特",
+          "zh-CN": "卡利卡特"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t4-study-0",
+    "topicId": "early-hong-kong",
+    "section": "early-groups",
+    "base": "pearl-river-delta",
+    "era": {
+      "en": "214BCE–331",
+      "zh-HK": "214BCE–331",
+      "zh-CN": "214BCE–331"
+    },
+    "label": {
+      "en": "Lingnan and the coast",
+      "zh-HK": "嶺南與沿海",
+      "zh-CN": "岭南与沿海"
+    },
+    "title": {
+      "en": "Lingnan and the coast",
+      "zh-HK": "嶺南與沿海",
+      "zh-CN": "岭南与沿海"
+    },
+    "reading": {
+      "en": "The Qin established commanderies in Lingnan.",
+      "zh-HK": "秦在嶺南設郡。",
+      "zh-CN": "秦在岭南设郡。"
+    },
+    "question": {
+      "en": "Why could finds in a local tomb resemble those in Guangzhou?",
+      "zh-HK": "本地墓葬出土物為何與廣州的相似？",
+      "zh-CN": "本地墓葬出土物为何与广州的相似？"
+    },
+    "answer": {
+      "en": "Boats linked communities around the delta. Goods, craftspeople and burial practices could travel between them.",
+      "zh-HK": "水路連繫三角洲社群。物品、工匠與喪葬習俗可往來傳播。",
+      "zh-CN": "水路连系三角洲社群。物品、工匠与丧葬习俗可往来传播。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 102.2,
+        "y": 55.8,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Panyu",
+          "zh-HK": "番禺",
+          "zh-CN": "番禺"
+        }
+      },
+      {
+        "type": "site",
+        "x": 302.2,
+        "y": 219.1,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Lei Cheng Uk",
+          "zh-HK": "李鄭屋",
+          "zh-CN": "李郑屋"
+        }
+      },
+      {
+        "type": "site",
+        "x": 262.2,
+        "y": 208.7,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Tuen Mun",
+          "zh-HK": "屯門",
+          "zh-CN": "屯门"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t4-study-1",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "base": "pearl-river-delta",
+    "era": {
+      "en": "1276–1279",
+      "zh-HK": "1276–1279",
+      "zh-CN": "1276–1279"
+    },
+    "label": {
+      "en": "A court at sea",
+      "zh-HK": "海上行朝",
+      "zh-CN": "海上行朝"
+    },
+    "title": {
+      "en": "A court at sea",
+      "zh-HK": "海上行朝",
+      "zh-CN": "海上行朝"
+    },
+    "reading": {
+      "en": "The Yuan captured the Southern Song capital.",
+      "zh-HK": "元軍攻陷南宋都城。",
+      "zh-CN": "元军攻陷南宋都城。"
+    },
+    "question": {
+      "en": "Why did islands offer only temporary safety?",
+      "zh-HK": "離島為何只能提供短暫庇護？",
+      "zh-CN": "离岛为何只能提供短暂庇护？"
+    },
+    "answer": {
+      "en": "Ships could move between sheltered anchorages, but supplies came from shore and enemy fleets could cut access.",
+      "zh-HK": "船隻可在避風錨地間轉移，但倚賴岸上補給，敵艦可切斷通道。",
+      "zh-CN": "船只可在避风锚地间转移，但倚赖岸上补给，敌舰可切断通道。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 304.4,
+        "y": 223.2,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Kowloon",
+          "zh-HK": "九龍",
+          "zh-CN": "九龙"
+        }
+      },
+      {
+        "type": "site",
+        "x": 253.3,
+        "y": 233.5,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Lantau",
+          "zh-HK": "大嶼山",
+          "zh-CN": "大屿山"
+        }
+      },
+      {
+        "type": "site",
+        "x": 62.2,
+        "y": 233.5,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Yamen",
+          "zh-HK": "崖山",
+          "zh-CN": "崖山"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t4-study-2",
+    "topicId": "early-hong-kong",
+    "section": "early-groups",
+    "base": "hong-kong",
+    "era": {
+      "en": "1573–1684",
+      "zh-HK": "1573–1684",
+      "zh-CN": "1573–1684"
+    },
+    "label": {
+      "en": "Coastal evacuation and return",
+      "zh-HK": "遷界與復界",
+      "zh-CN": "迁界与复界"
+    },
+    "title": {
+      "en": "Coastal evacuation and return",
+      "zh-HK": "遷界與復界",
+      "zh-CN": "迁界与复界"
+    },
+    "reading": {
+      "en": "The Ming separated coastal territory from Dongguan.",
+      "zh-HK": "明朝從東莞劃出沿海土地。",
+      "zh-CN": "明朝从东莞划出沿海土地。"
+    },
+    "question": {
+      "en": "Why would a coastal order affect both farmers and boat people?",
+      "zh-HK": "沿海命令為何同時影響農戶和艇戶？",
+      "zh-CN": "沿海命令为何同时影响农户和艇户？"
+    },
+    "answer": {
+      "en": "Farmers lost access to fields and boat families lost landing places and markets. The groups depended on exchange.",
+      "zh-HK": "農民失去耕地，艇戶失去登岸點及市場，兩者有賴交換。",
+      "zh-CN": "农民失去耕地，艇户失去登岸点及市场，两者有赖交换。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 152.4,
+        "y": 100.9,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Kam Tin",
+          "zh-HK": "錦田",
+          "zh-CN": "锦田"
+        }
+      },
+      {
+        "type": "site",
+        "x": 114.3,
+        "y": 100.9,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Ping Shan",
+          "zh-HK": "屏山",
+          "zh-CN": "屏山"
+        }
+      },
+      {
+        "type": "site",
+        "x": 133.3,
+        "y": 266.7,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Cheung Chau",
+          "zh-HK": "長洲",
+          "zh-CN": "长洲"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t4-study-3",
+    "topicId": "early-hong-kong",
+    "section": "heritage",
+    "base": "hong-kong",
+    "era": {
+      "en": "1955–2007",
+      "zh-HK": "1955–2007",
+      "zh-CN": "1955–2007"
+    },
+    "label": {
+      "en": "Who preserves a place?",
+      "zh-HK": "誰保存地方遺產？",
+      "zh-CN": "谁保存地方遗产？"
+    },
+    "title": {
+      "en": "Who preserves a place?",
+      "zh-HK": "誰保存地方遺產？",
+      "zh-CN": "谁保存地方遗产？"
+    },
+    "reading": {
+      "en": "Housing works exposed a brick tomb.",
+      "zh-HK": "建屋工程發現磚墓。",
+      "zh-CN": "建屋工程发现砖墓。"
+    },
+    "question": {
+      "en": "Why visit both a museum and a living village?",
+      "zh-HK": "為何既參觀博物館又走訪村落？",
+      "zh-CN": "为何既参观博物馆又走访村落？"
+    },
+    "answer": {
+      "en": "A museum protects fragile evidence. A village lets visitors see buildings in use and hear different accounts of their meaning.",
+      "zh-HK": "博物館保存脆弱實物。村落可見建築用途，也能聽取不同解釋。",
+      "zh-CN": "博物馆保存脆弱实物。村落可见建筑用途，也能听取不同解释。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 114.3,
+        "y": 100.9,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Ping Shan",
+          "zh-HK": "屏山",
+          "zh-CN": "屏山"
+        }
+      },
+      {
+        "type": "site",
+        "x": 215.9,
+        "y": 173.0,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Lei Cheng Uk",
+          "zh-HK": "李鄭屋",
+          "zh-CN": "李郑屋"
+        }
+      },
+      {
+        "type": "site",
+        "x": 234.9,
+        "y": 180.2,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Sung Wong Toi",
+          "zh-HK": "宋王臺",
+          "zh-CN": "宋王台"
+        }
+      }
+    ],
+    "paths": []
   }
 ]

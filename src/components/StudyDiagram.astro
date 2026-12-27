@@ -1,4 +1,5 @@
 ---
+import { allTimeline,uiText } from '../lib/data';
 import type { Locale, StudyDiagram } from '../lib/types';
 
 interface Props {
@@ -16,6 +17,23 @@ const stacked = ['rise-of-modern-europe', 'european-colonial-expansion', 'united
     <h3 id={titleId}>{diagram.title[locale]}</h3>
     <p>{diagram.caption[locale]}</p>
   </figcaption>
+  {diagram.kind==='sequence' && <>
+    <ol class="sequence">
+      {diagram.events!.map(id=>{
+        const event=allTimeline.find(e=>e.id===id)!;
+        return <li>
+          <b>{event.yearLabel[locale]}</b>
+          <div><h4>{event.title[locale]}</h4>
+            <p>{event.background[locale]} {event.detail[locale]}</p>
+          </div>
+        </li>
+      })}
+    </ol>
+    <details data-print-expand>
+      <summary>{uiText('atlasAnswer',locale)}</summary>
+      <p>{t('answer')}</p>
+    </details>
+  </>}
   {diagram.kind === 'flow' && stacked && (
     <svg viewBox="0 0 440 520" role="img" aria-labelledby={titleId}>
       {['s1', 's2', 's3', 's4', 's5'].map((key, i) => (
@@ -357,6 +375,16 @@ const stacked = ['rise-of-modern-europe', 'european-colonial-expansion', 'united
 </figure>
 
 <style>
+  .sequence {list-style:none;margin:1rem 0;padding:0 0 0 .5rem}
+  .sequence li {display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem 1rem;border-left:2px solid var(--line);position:relative;padding:0 0 1rem 1.1rem}
+  .sequence li::before {content:''; border-radius:100%;position:absolute;left:-.4rem;top:.55rem;width:.7rem;height:.7rem;background:var(--brick)}
+  .sequence li:last-child {padding-bottom:0}
+  .sequence b {color:var(--brick);font-variant-numeric:tabular-nums}
+  .sequence div {flex:1 1 18rem}
+  .sequence h4 {margin:0;color:var(--teal)}
+  .sequence p {margin:.25rem 0;line-height:1.65}
+  summary {cursor:pointer;font-weight:600;color:var(--teal);padding:.65rem 0}
+
   .study-diagram { margin: 1.3rem 0; background: var(--sheet); border: 1px solid var(--line); padding: 0.9rem 1rem 1rem; }
   h3 { margin: 0; color: var(--teal); font-size: 1.15rem; }
   p { margin: 0.4rem 0 0.8rem; }

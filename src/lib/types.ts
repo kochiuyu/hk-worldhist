@@ -88,6 +88,7 @@ export interface FigureRecord {
 }
 
 export interface GlossaryTerm {
+  pictureId?: string;
   id: string;
   grade: GradeId;
   topicIds: string[];
@@ -174,7 +175,8 @@ export interface StudyDiagram {
   id: string;
   topicId: string;
   section: string;
-  kind: 'flow' | 'pyramid' | 'manor' | 'pillars' | 'exchange' | 'heritage' | 'causes' | 'estates' | 'triangle' | 'powers' | 'colony' | 'bipolar' | 'organs';
+  events?: string[];
+  kind: 'sequence' | 'flow' | 'pyramid' | 'manor' | 'pillars' | 'exchange' | 'heritage' | 'causes' | 'estates' | 'triangle' | 'powers' | 'colony' | 'bipolar' | 'organs';
   title: Localized;
   caption: Localized;
   labels: Record<string, Localized>;

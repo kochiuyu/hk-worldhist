@@ -40,6 +40,7 @@ const entries = allGlossary.map((term) => {
             <p>{term.definition[locale]}</p>
             <p class="example"><strong>{uiText('termExample', locale)}</strong> {term.example[locale]}</p>
           </div>
+          {term.pictureId && <a href={localeHref(locale,topicPath(term.topicIds[0]),base)+'#picture-'+term.pictureId}>{uiText('pictureStudies',locale)} →</a>}
           <div class="more no-print">
             {lessons.map(({ id, anchor }) => (
               <a href={`${localeHref(locale, topicPath(id), base)}#${anchor}`}>{lessonLabel(id, locale)} →</a>

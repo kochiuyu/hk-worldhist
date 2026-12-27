@@ -684,5 +684,903 @@
       "zh-CN": "族谱保存记忆，但往往较晚编成，可能把历史与家族传统混在一起。"
     },
     "noteAnchor": "early-groups"
+  },
+  {
+    "id": "sargon",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Sargon of Akkad",
+      "zh-HK": "阿卡德的薩爾貢",
+      "zh-CN": "阿卡德的萨尔贡"
+    },
+    "dates": {
+      "en": "~2334–2279BCE",
+      "zh-HK": "~2334–2279BCE",
+      "zh-CN": "~2334–2279BCE"
+    },
+    "role": {
+      "en": "Mesopotamian ruler",
+      "zh-HK": "兩河流域統治者",
+      "zh-CN": "两河流域统治者"
+    },
+    "significance": {
+      "en": "His campaigns linked formerly rival cities in an empire. Governors, messengers and stores of grain helped a court command distant settlements.",
+      "zh-HK": "他征服各城，將昔日對手納入帝國。地方長官、信使和糧倉使宮廷能管理遠方聚落。",
+      "zh-CN": "他征服各城，将昔日对手纳入帝国。地方长官、信使和粮仓使宫廷能管理远方聚落。"
+    },
+    "noteAnchor": "fertile-crescent"
+  },
+  {
+    "id": "enheduanna",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Enheduanna",
+      "zh-HK": "恩赫杜安娜",
+      "zh-CN": "恩赫杜安娜"
+    },
+    "dates": {
+      "en": "~2300BCE",
+      "zh-HK": "~2300BCE",
+      "zh-CN": "~2300BCE"
+    },
+    "role": {
+      "en": "High priestess of Ur",
+      "zh-HK": "烏爾女祭司長",
+      "zh-CN": "乌尔女祭司长"
+    },
+    "significance": {
+      "en": "Hymns preserved in later copies bear her name. Her position connected the royal family of Akkad with a powerful southern temple.",
+      "zh-HK": "後世抄本保存署有她名字的讚歌。其職位連繫阿卡德王室與南方重要神廟。",
+      "zh-CN": "后世抄本保存署有她名字的赞歌。其职位连系阿卡德王室与南方重要神庙。"
+    },
+    "noteAnchor": "fertile-crescent"
+  },
+  {
+    "id": "nebuchadnezzar",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Nebuchadnezzar II",
+      "zh-HK": "尼布甲尼撒二世",
+      "zh-CN": "尼布甲尼撒二世"
+    },
+    "dates": {
+      "en": "605–562BCE",
+      "zh-HK": "605–562BCE",
+      "zh-CN": "605–562BCE"
+    },
+    "role": {
+      "en": "King of Babylon",
+      "zh-HK": "巴比倫國王",
+      "zh-CN": "巴比伦国王"
+    },
+    "significance": {
+      "en": "He rebuilt Babylon on a monumental scale. The Ishtar Gate projected wealth along a processional route used in public ritual.",
+      "zh-HK": "他大規模重建巴比倫。伊什塔爾城門在公開儀式巡遊路線上展示財富。",
+      "zh-CN": "他大规模重建巴比伦。伊什塔尔城门在公开仪式巡游路线上展示财富。"
+    },
+    "noteAnchor": "fertile-crescent"
+  },
+  {
+    "id": "narmer",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Narmer",
+      "zh-HK": "納爾邁",
+      "zh-CN": "纳尔迈"
+    },
+    "dates": {
+      "en": "~3100BCE",
+      "zh-HK": "~3100BCE",
+      "zh-CN": "~3100BCE"
+    },
+    "role": {
+      "en": "Early Egyptian king",
+      "zh-HK": "早期埃及國王",
+      "zh-CN": "早期埃及国王"
+    },
+    "significance": {
+      "en": "A ceremonial palette shows him wearing two crowns. Egyptologists debate how closely this symbolic image records political unification.",
+      "zh-HK": "禮儀調色板上他戴兩種王冠。學者仍討論這象徵圖像在多大程度上記錄政治統一。",
+      "zh-CN": "礼仪调色板上他戴两种王冠。学者仍讨论这象征图像在多大程度上记录政治统一。"
+    },
+    "noteAnchor": "nile"
+  },
+  {
+    "id": "hatshepsut",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Hatshepsut",
+      "zh-HK": "哈特謝普蘇特",
+      "zh-CN": "哈特谢普苏特"
+    },
+    "dates": {
+      "en": "~1479–1458BCE",
+      "zh-HK": "~1479–1458BCE",
+      "zh-CN": "~1479–1458BCE"
+    },
+    "role": {
+      "en": "Female pharaoh",
+      "zh-HK": "女法老",
+      "zh-CN": "女法老"
+    },
+    "significance": {
+      "en": "She advertised an expedition to Punt in temple reliefs. Imported incense trees linked distant exchange with religious offerings.",
+      "zh-HK": "她以神廟浮雕宣揚遠航龐特，輸入香樹，把遠方貿易與祭祀連繫起來。",
+      "zh-CN": "她以神庙浮雕宣扬远航庞特，输入香树，把远方贸易与祭祀连系起来。"
+    },
+    "noteAnchor": "nile"
+  },
+  {
+    "id": "ramses-ii",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Ramesses II",
+      "zh-HK": "拉美西斯二世",
+      "zh-CN": "拉美西斯二世"
+    },
+    "dates": {
+      "en": "~1279–1213BCE",
+      "zh-HK": "~1279–1213BCE",
+      "zh-CN": "~1279–1213BCE"
+    },
+    "role": {
+      "en": "New Kingdom pharaoh",
+      "zh-HK": "新王國法老",
+      "zh-CN": "新王国法老"
+    },
+    "significance": {
+      "en": "He commemorated Kadesh as a triumph. Hittite evidence and a later peace treaty complicate a simple Egyptian victory story.",
+      "zh-HK": "他紀念卡迭石戰役為勝利。赫梯史料與其後和約使埃及單方面大勝的說法受到質疑。",
+      "zh-CN": "他纪念卡迭石战役为胜利。赫梯史料与其后和约使埃及单方面大胜的说法受到质疑。"
+    },
+    "noteAnchor": "nile"
+  },
+  {
+    "id": "daya-ram-sahni",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Daya Ram Sahni",
+      "zh-HK": "薩赫尼",
+      "zh-CN": "萨赫尼"
+    },
+    "dates": {
+      "en": "1879–1939",
+      "zh-HK": "1879–1939",
+      "zh-CN": "1879–1939"
+    },
+    "role": {
+      "en": "Indian archaeologist",
+      "zh-HK": "印度考古學家",
+      "zh-CN": "印度考古学家"
+    },
+    "significance": {
+      "en": "He directed early excavations at Harappa in 1921. Comparing its seals with finds farther south helped identify a much wider civilisation.",
+      "zh-HK": "他於1921年主持哈拉帕早期發掘，把印章與南方出土物比較，有助確認更廣闊的文明。",
+      "zh-CN": "他于1921年主持哈拉帕早期发掘，把印章与南方出土物比较，有助确认更广阔的文明。"
+    },
+    "noteAnchor": "indus"
+  },
+  {
+    "id": "fu-hao",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Fu Hao",
+      "zh-HK": "婦好",
+      "zh-CN": "妇好"
+    },
+    "dates": {
+      "en": "~1200BCE",
+      "zh-HK": "~1200BCE",
+      "zh-CN": "~1200BCE"
+    },
+    "role": {
+      "en": "Shang royal consort and commander",
+      "zh-HK": "商朝王后及將領",
+      "zh-CN": "商朝王后及将领"
+    },
+    "significance": {
+      "en": "Her name occurs in divinations concerning warfare. Weapons and inscribed bronzes from her tomb let archaeologists compare texts and material remains.",
+      "zh-HK": "占卜戰事的卜辭出現她的名字。墓中兵器和有銘青銅器讓考古學家比較文字與實物。",
+      "zh-CN": "占卜战事的卜辞出现她的名字。墓中兵器和有铭青铜器让考古学家比较文字与实物。"
+    },
+    "noteAnchor": "huanghe"
+  },
+  {
+    "id": "plato",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Plato",
+      "zh-HK": "柏拉圖",
+      "zh-CN": "柏拉图"
+    },
+    "dates": {
+      "en": "427–347BCE",
+      "zh-HK": "427–347BCE",
+      "zh-CN": "427–347BCE"
+    },
+    "role": {
+      "en": "Athenian philosopher",
+      "zh-HK": "雅典哲學家",
+      "zh-CN": "雅典哲学家"
+    },
+    "significance": {
+      "en": "He used dialogues to test claims about justice. The trial of his teacher Socrates sharpened his doubts about majority rule.",
+      "zh-HK": "他以對話考驗公義主張。老師蘇格拉底受審，加深他對多數統治的疑慮。",
+      "zh-CN": "他以对话考验公义主张。老师苏格拉底受审，加深他对多数统治的疑虑。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "aristotle",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Aristotle",
+      "zh-HK": "亞里士多德",
+      "zh-CN": "亚里士多德"
+    },
+    "dates": {
+      "en": "384–322BCE",
+      "zh-HK": "384–322BCE",
+      "zh-CN": "384–322BCE"
+    },
+    "role": {
+      "en": "Philosopher and tutor",
+      "zh-HK": "哲學家及教師",
+      "zh-CN": "哲学家及教师"
+    },
+    "significance": {
+      "en": "He studied constitutions to compare forms of government. Later scholars translated and challenged his work in Arabic and Latin.",
+      "zh-HK": "他研究各城政制，比較政府形式。後世學者用阿拉伯文及拉丁文翻譯和質疑其著作。",
+      "zh-CN": "他研究各城政制，比较政府形式。后世学者用阿拉伯文及拉丁文翻译和质疑其著作。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "solon",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Solon",
+      "zh-HK": "梭倫",
+      "zh-CN": "梭伦"
+    },
+    "dates": {
+      "en": "~630–560BCE",
+      "zh-HK": "~630–560BCE",
+      "zh-CN": "~630–560BCE"
+    },
+    "role": {
+      "en": "Athenian lawgiver",
+      "zh-HK": "雅典立法者",
+      "zh-CN": "雅典立法者"
+    },
+    "significance": {
+      "en": "He ended enslavement for debt among Athenians and linked political office to wealth. These reforms left substantial inequality.",
+      "zh-HK": "他廢除雅典人因債務淪為奴隸的制度，按財產分配公職，改革後仍有明顯不平等。",
+      "zh-CN": "他废除雅典人因债务沦为奴隶的制度，按财产分配公职，改革后仍有明显不平等。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "trajan",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Trajan",
+      "zh-HK": "圖拉真",
+      "zh-CN": "图拉真"
+    },
+    "dates": {
+      "en": "53–117",
+      "zh-HK": "53–117",
+      "zh-CN": "53–117"
+    },
+    "role": {
+      "en": "Roman emperor",
+      "zh-HK": "羅馬皇帝",
+      "zh-CN": "罗马皇帝"
+    },
+    "significance": {
+      "en": "His campaigns carried Roman power into Dacia. A column in Rome tells the story from the victors’ perspective.",
+      "zh-HK": "他的戰事把羅馬勢力伸延至達契亞。羅馬的紀功柱以勝者角度敘事。",
+      "zh-CN": "他的战事把罗马势力伸延至达契亚。罗马的纪功柱以胜者角度叙事。"
+    },
+    "noteAnchor": "rome",
+    "portrait": "t2-source-397"
+  },
+  {
+    "id": "hadrian",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Hadrian",
+      "zh-HK": "哈德良",
+      "zh-CN": "哈德良"
+    },
+    "dates": {
+      "en": "76–138",
+      "zh-HK": "76–138",
+      "zh-CN": "76–138"
+    },
+    "role": {
+      "en": "Roman emperor",
+      "zh-HK": "羅馬皇帝",
+      "zh-CN": "罗马皇帝"
+    },
+    "significance": {
+      "en": "He travelled widely and consolidated frontiers. His wall in Britain linked forts and controlled movement between communities.",
+      "zh-HK": "他巡行各地鞏固邊界。在不列顛修築的長城連接堡壘，管制社群往來。",
+      "zh-CN": "他巡行各地巩固边界。在不列颠修筑的长城连接堡垒，管制社群往来。"
+    },
+    "noteAnchor": "rome",
+    "portrait": "t2-source-390"
+  },
+  {
+    "id": "constantine-i",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Constantine I",
+      "zh-HK": "君士坦丁一世",
+      "zh-CN": "君士坦丁一世"
+    },
+    "dates": {
+      "en": "~272–337",
+      "zh-HK": "~272–337",
+      "zh-CN": "~272–337"
+    },
+    "role": {
+      "en": "Roman emperor",
+      "zh-HK": "羅馬皇帝",
+      "zh-CN": "罗马皇帝"
+    },
+    "significance": {
+      "en": "He patronised Christianity and established a capital at Constantinople. Its position helped the eastern empire control sea traffic.",
+      "zh-HK": "他資助基督教，在君士坦丁堡建立首都，地理位置有利東帝國控制海運。",
+      "zh-CN": "他资助基督教，在君士坦丁堡建立首都，地理位置有利东帝国控制海运。"
+    },
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "theodoric",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Theodoric the Great",
+      "zh-HK": "狄奧多里克大帝",
+      "zh-CN": "狄奥多里克大帝"
+    },
+    "dates": {
+      "en": "454–526",
+      "zh-HK": "454–526",
+      "zh-CN": "454–526"
+    },
+    "role": {
+      "en": "Ostrogothic king",
+      "zh-HK": "東哥特國王",
+      "zh-CN": "东哥特国王"
+    },
+    "significance": {
+      "en": "He ruled Italy from Ravenna and employed Roman administrators. His court illustrates adaptation across a change of dynasty.",
+      "zh-HK": "他以拉文納為中心管治意大利，任用羅馬官員，反映政權更替中的調適。",
+      "zh-CN": "他以拉文纳为中心管治意大利，任用罗马官员，反映政权更替中的调适。"
+    },
+    "noteAnchor": "feudal"
+  },
+  {
+    "id": "benedict",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Benedict of Nursia",
+      "zh-HK": "聖本篤",
+      "zh-CN": "圣本笃"
+    },
+    "dates": {
+      "en": "~480–547",
+      "zh-HK": "~480–547",
+      "zh-CN": "~480–547"
+    },
+    "role": {
+      "en": "Monastic leader",
+      "zh-HK": "修道領袖",
+      "zh-CN": "修道领袖"
+    },
+    "significance": {
+      "en": "His rule organised a community around prayer, reading and manual work. Later monasteries adapted it across western Europe.",
+      "zh-HK": "他的會規以祈禱、閱讀和勞動組織生活，後來遍及西歐的修道院加以採用。",
+      "zh-CN": "他的会规以祈祷、阅读和劳动组织生活，后来遍及西欧的修道院加以采用。"
+    },
+    "noteAnchor": "church"
+  },
+  {
+    "id": "abu-bakr",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Abu Bakr",
+      "zh-HK": "阿布伯克爾",
+      "zh-CN": "阿布伯克尔"
+    },
+    "dates": {
+      "en": "~573–634",
+      "zh-HK": "~573–634",
+      "zh-CN": "~573–634"
+    },
+    "role": {
+      "en": "First caliph",
+      "zh-HK": "首任哈里發",
+      "zh-CN": "首任哈里发"
+    },
+    "significance": {
+      "en": "He faced communities rejecting Medina’s authority after Muhammad’s death. His campaigns restored political unity across much of Arabia.",
+      "zh-HK": "穆罕默德逝世後，部分社群拒絕麥地那權威。他通過戰事恢復阿拉伯大部分地區的政治統一。",
+      "zh-CN": "穆罕默德逝世后，部分社群拒绝麦地那权威。他通过战事恢复阿拉伯大部分地区的政治统一。"
+    },
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "umar",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Umar",
+      "zh-HK": "歐麥爾",
+      "zh-CN": "欧麦尔"
+    },
+    "dates": {
+      "en": "~584–644",
+      "zh-HK": "~584–644",
+      "zh-CN": "~584–644"
+    },
+    "role": {
+      "en": "Second caliph",
+      "zh-HK": "第二任哈里發",
+      "zh-CN": "第二任哈里发"
+    },
+    "significance": {
+      "en": "Conquests brought Syria and Egypt under his authority. New garrison towns helped organise soldiers and taxation.",
+      "zh-HK": "征服使敘利亞和埃及納入其統治，新駐軍城鎮有助管理軍隊和稅收。",
+      "zh-CN": "征服使叙利亚和埃及纳入其统治，新驻军城镇有助管理军队和税收。"
+    },
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "al-mansur",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Al-Mansur",
+      "zh-HK": "曼蘇爾",
+      "zh-CN": "曼苏尔"
+    },
+    "dates": {
+      "en": "~714–775",
+      "zh-HK": "~714–775",
+      "zh-CN": "~714–775"
+    },
+    "role": {
+      "en": "Abbasid caliph",
+      "zh-HK": "阿拔斯哈里發",
+      "zh-CN": "阿拔斯哈里发"
+    },
+    "significance": {
+      "en": "He founded Baghdad near river and overland routes. Its planned centre concentrated court offices and attracted merchants.",
+      "zh-HK": "他在水陸交通要道建立巴格達，有計劃的市中心匯聚宮廷官署並吸引商人。",
+      "zh-CN": "他在水陆交通要道建立巴格达，有计划的市中心汇聚宫廷官署并吸引商人。"
+    },
+    "noteAnchor": "eurasia-contact"
+  },
+  {
+    "id": "hunayn",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Hunayn ibn Ishaq",
+      "zh-HK": "侯奈因",
+      "zh-CN": "侯奈因"
+    },
+    "dates": {
+      "en": "809–873",
+      "zh-HK": "809–873",
+      "zh-CN": "809–873"
+    },
+    "role": {
+      "en": "Physician and translator",
+      "zh-HK": "醫生兼翻譯家",
+      "zh-CN": "医生兼翻译家"
+    },
+    "significance": {
+      "en": "A Christian scholar working in Baghdad, he compared Greek manuscripts before translating medical texts into Syriac and Arabic.",
+      "zh-HK": "他是在巴格達工作的基督徒學者，先比較希臘文抄本，再把醫書譯成敘利亞文和阿拉伯文。",
+      "zh-CN": "他是在巴格达工作的基督徒学者，先比较希腊文抄本，再把医书译成叙利亚文和阿拉伯文。"
+    },
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "al-idrisi",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Al-Idrisi",
+      "zh-HK": "伊德里西",
+      "zh-CN": "伊德里西"
+    },
+    "dates": {
+      "en": "~1100–1165",
+      "zh-HK": "~1100–1165",
+      "zh-CN": "~1100–1165"
+    },
+    "role": {
+      "en": "Geographer",
+      "zh-HK": "地理學家",
+      "zh-CN": "地理学家"
+    },
+    "significance": {
+      "en": "At the Sicilian court of Roger II he combined travellers’ reports and earlier texts to describe the known world.",
+      "zh-HK": "他在西西里羅傑二世宮廷匯集遊記及舊文獻，描述當時已知的世界。",
+      "zh-CN": "他在西西里罗杰二世宫廷汇集游记及旧文献，描述当时已知的世界。"
+    },
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "ibn-haytham",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Ibn al-Haytham",
+      "zh-HK": "伊本海賽姆",
+      "zh-CN": "伊本海赛姆"
+    },
+    "dates": {
+      "en": "~965–1040",
+      "zh-HK": "~965–1040",
+      "zh-CN": "~965–1040"
+    },
+    "role": {
+      "en": "Scholar of optics",
+      "zh-HK": "光學學者",
+      "zh-CN": "光学学者"
+    },
+    "significance": {
+      "en": "He studied light passing through apertures and argued that vision depends on light entering the eye. Latin translations spread his experiments.",
+      "zh-HK": "他研究光線穿孔，指出視覺有賴光進入眼睛。拉丁譯本傳播他的實驗。",
+      "zh-CN": "他研究光线穿孔，指出视觉有赖光进入眼睛。拉丁译本传播他的实验。"
+    },
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "ibn-battuta",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Ibn Battuta",
+      "zh-HK": "伊本白圖泰",
+      "zh-CN": "伊本白图泰"
+    },
+    "dates": {
+      "en": "1304–~1369",
+      "zh-HK": "1304–~1369",
+      "zh-CN": "1304–~1369"
+    },
+    "role": {
+      "en": "Traveller and judge",
+      "zh-HK": "旅行家兼法官",
+      "zh-CN": "旅行家兼法官"
+    },
+    "significance": {
+      "en": "He travelled from Morocco through pilgrimage and trading networks. His dictated account mixes observation with reports heard from others.",
+      "zh-HK": "他從摩洛哥沿朝聖和貿易網絡旅行，口述遊記結合見聞及他人轉述。",
+      "zh-CN": "他从摩洛哥沿朝圣和贸易网络旅行，口述游记结合见闻及他人转述。"
+    },
+    "noteAnchor": "eurasia-contact"
+  },
+  {
+    "id": "zhang-qian",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Zhang Qian",
+      "zh-HK": "張騫",
+      "zh-CN": "张骞"
+    },
+    "dates": {
+      "en": "~164–114BCE",
+      "zh-HK": "~164–114BCE",
+      "zh-CN": "~164–114BCE"
+    },
+    "role": {
+      "en": "Han envoy",
+      "zh-HK": "漢朝使者",
+      "zh-CN": "汉朝使者"
+    },
+    "significance": {
+      "en": "Sent west to seek an alliance, he reported on Central Asian states and products. His information encouraged further missions.",
+      "zh-HK": "他奉派西行尋求結盟，帶回中亞各國及物產情報，促進其後出使。",
+      "zh-CN": "他奉派西行寻求结盟，带回中亚各国及物产情报，促进其后出使。"
+    },
+    "noteAnchor": "pre-medieval"
+  },
+  {
+    "id": "qin-shihuang",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "name": {
+      "en": "Qin Shihuang",
+      "zh-HK": "秦始皇",
+      "zh-CN": "秦始皇"
+    },
+    "dates": {
+      "en": "259–210BCE",
+      "zh-HK": "259–210BCE",
+      "zh-CN": "259–210BCE"
+    },
+    "role": {
+      "en": "Qin emperor",
+      "zh-HK": "秦朝皇帝",
+      "zh-CN": "秦朝皇帝"
+    },
+    "significance": {
+      "en": "His armies expanded into Lingnan. Commanderies linked the coast to imperial administration, though local practices persisted.",
+      "zh-HK": "秦軍南下嶺南，以郡縣把沿海納入帝國行政，地方習俗仍然延續。",
+      "zh-CN": "秦军南下岭南，以郡县把沿海纳入帝国行政，地方习俗仍然延续。"
+    },
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "zhao-tuo",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "name": {
+      "en": "Zhao Tuo",
+      "zh-HK": "趙佗",
+      "zh-CN": "赵佗"
+    },
+    "dates": {
+      "en": "~230–137BCE",
+      "zh-HK": "~230–137BCE",
+      "zh-CN": "~230–137BCE"
+    },
+    "role": {
+      "en": "Ruler of Nanyue",
+      "zh-HK": "南越國君主",
+      "zh-CN": "南越国君主"
+    },
+    "significance": {
+      "en": "Based at Panyu, he built a kingdom across Lingnan after Qin authority collapsed. Maritime links connected it with the south.",
+      "zh-HK": "秦亡後他以番禺為中心在嶺南建立王國，海路連繫南方。",
+      "zh-CN": "秦亡后他以番禺为中心在岭南建立王国，海路连系南方。"
+    },
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "han-wudi",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "name": {
+      "en": "Emperor Wu of Han",
+      "zh-HK": "漢武帝",
+      "zh-CN": "汉武帝"
+    },
+    "dates": {
+      "en": "156–87BCE",
+      "zh-HK": "156–87BCE",
+      "zh-CN": "156–87BCE"
+    },
+    "role": {
+      "en": "Han emperor",
+      "zh-HK": "漢朝皇帝",
+      "zh-CN": "汉朝皇帝"
+    },
+    "significance": {
+      "en": "His forces conquered Nanyue in 111 BCE. Han administrative names later appear on bricks at Lei Cheng Uk.",
+      "zh-HK": "他於公元前111年征服南越，後世李鄭屋墓磚可見漢代行政區名。",
+      "zh-CN": "他于公元前111年征服南越，后世李郑屋墓砖可见汉代行政区名。"
+    },
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "duanzong",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "name": {
+      "en": "Emperor Duanzong",
+      "zh-HK": "宋端宗",
+      "zh-CN": "宋端宗"
+    },
+    "dates": {
+      "en": "1269–1278",
+      "zh-HK": "1269–1278",
+      "zh-CN": "1269–1278"
+    },
+    "role": {
+      "en": "Southern Song emperor",
+      "zh-HK": "南宋皇帝",
+      "zh-CN": "南宋皇帝"
+    },
+    "significance": {
+      "en": "His court fled south before Mongol armies. Later communities connected the child emperor with Kowloon’s Sung Wong Toi.",
+      "zh-HK": "朝廷為避蒙古軍南逃，後人把幼帝與九龍宋王臺聯繫起來。",
+      "zh-CN": "朝廷为避蒙古军南逃，后人把幼帝与九龙宋王台联系起来。"
+    },
+    "noteAnchor": "heritage"
+  },
+  {
+    "id": "zhao-bing",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "name": {
+      "en": "Zhao Bing",
+      "zh-HK": "趙昺",
+      "zh-CN": "赵昺"
+    },
+    "dates": {
+      "en": "1272–1279",
+      "zh-HK": "1272–1279",
+      "zh-CN": "1272–1279"
+    },
+    "role": {
+      "en": "Last Song emperor",
+      "zh-HK": "宋末帝",
+      "zh-CN": "宋末帝"
+    },
+    "significance": {
+      "en": "He succeeded his brother during the flight along the coast. His death at Yamen marked the end of Song resistance at court.",
+      "zh-HK": "他在沿海南逃期間繼兄即位，在崖山身亡，標誌宋廷抵抗結束。",
+      "zh-CN": "他在沿海南逃期间继兄即位，在崖山身亡，标志宋廷抵抗结束。"
+    },
+    "noteAnchor": "heritage"
+  },
+  {
+    "id": "lu-xiufu",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "name": {
+      "en": "Lu Xiufu",
+      "zh-HK": "陸秀夫",
+      "zh-CN": "陆秀夫"
+    },
+    "dates": {
+      "en": "1236–1279",
+      "zh-HK": "1236–1279",
+      "zh-CN": "1236–1279"
+    },
+    "role": {
+      "en": "Song minister",
+      "zh-HK": "宋臣",
+      "zh-CN": "宋臣"
+    },
+    "significance": {
+      "en": "He accompanied the last emperor to Yamen. Later writers used his death with the emperor to teach loyalty.",
+      "zh-HK": "他隨末帝到崖山。後世作者以他與皇帝殉國的事跡講述忠義。",
+      "zh-CN": "他随末帝到崖山。后世作者以他与皇帝殉国的事迹讲述忠义。"
+    },
+    "noteAnchor": "heritage"
+  },
+  {
+    "id": "wang-lairen",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "name": {
+      "en": "Wang Lairen",
+      "zh-HK": "王來任",
+      "zh-CN": "王来任"
+    },
+    "dates": {
+      "en": "1621–1680",
+      "zh-HK": "1621–1680",
+      "zh-CN": "1621–1680"
+    },
+    "role": {
+      "en": "Guangdong governor",
+      "zh-HK": "廣東巡撫",
+      "zh-CN": "广东巡抚"
+    },
+    "significance": {
+      "en": "He urged the Qing government to reverse coastal evacuation. Returning residents later commemorated him with Zhou Youde.",
+      "zh-HK": "他促請清廷撤銷遷界，復界居民後來把他與周有德一同紀念。",
+      "zh-CN": "他促请清廷撤销迁界，复界居民后来把他与周有德一同纪念。"
+    },
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "zhou-youde",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "name": {
+      "en": "Zhou Youde",
+      "zh-HK": "周有德",
+      "zh-CN": "周有德"
+    },
+    "dates": {
+      "en": "1620–1680",
+      "zh-HK": "1620–1680",
+      "zh-CN": "1620–1680"
+    },
+    "role": {
+      "en": "Qing official",
+      "zh-HK": "清朝官員",
+      "zh-CN": "清朝官员"
+    },
+    "significance": {
+      "en": "His support for coastal resettlement is remembered at the Chou Wong Yi Kung Study Hall in Kam Tin. Its name honours two officials.",
+      "zh-HK": "錦田周王二公書院紀念他支持沿海復界，書院名稱表揚兩位官員。",
+      "zh-CN": "锦田周王二公书院纪念他支持沿海复界，书院名称表扬两位官员。"
+    },
+    "noteAnchor": "early-groups"
   }
 ]

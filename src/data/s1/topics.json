@@ -17,9 +17,9 @@
         "part": "foundation",
         "body": [
           {
-            "en": "The Old Stone Age was a long prehistoric time. People made chipped stone tools, used fire, hunted animals and gathered plants. Many groups moved with the seasons. There were no written records, so we study this period mainly through archaeology. In the Hong Kong region, Wong Tei Tung on Tung Lung Chau is an Old Stone Age (Palaeolithic) site.",
-            "zh-HK": "舊石器時代是漫長的史前時期。人們製作打製石器、使用火、捕獵野獸和採集植物。許多群體隨季節遷徙。當時沒有文字紀錄，所以我們主要靠考古認識這個時期。香港地區方面，東龍洲黃地峒是舊石器時代遺址。",
-            "zh-CN": "旧石器时代是漫长的史前时期。人们制作打制石器、使用火、捕猎野兽和采集植物。许多群体随季节迁徙。当时没有文字纪录，所以我们主要靠考古认识这个时期。香港地区方面，东龙洲黄地峒是旧石器时代遗址。"
+            "en": "The Old Stone Age was a long prehistoric time. People made chipped stone tools, used fire, hunted animals and gathered plants. Many groups moved with the seasons. There were no written records, so we study this period mainly through archaeology. At Wong Tei Tung near Sham Chung on the Sai Kung Peninsula, the age of the worked stones has been debated. Chipping alone cannot date an object.",
+            "zh-HK": "舊石器時代是漫長的史前時期。人們製作打製石器、使用火、捕獵野獸和採集植物。許多群體隨季節遷徙。當時沒有文字紀錄，所以我們主要靠考古認識這個時期。西貢半島深涌附近的黃地峒出土石器，年代曾引起爭議。單憑打製技術無法斷代。",
+            "zh-CN": "旧石器时代是漫长的史前时期。人们制作打制石器、使用火、捕猎野兽和采集植物。许多群体随季节迁徙。当时没有文字纪录，所以我们主要靠考古认识这个时期。西贡半岛深涌附近的黄地峒出土石器，年代曾引起争议。单凭打制技术无法断代。"
           },
           {
             "en": "In the New Stone Age, some communities began to farm, herd animals, polish stone tools and make pottery. Settled villages appeared. In the Hong Kong region, New Stone Age (Neolithic) sites include Sham Wan and Tai Wan on Lamma Island, and Ma Wan. These finds show that Hong Kong’s human story reaches back through both the Old Stone Age and the New Stone Age.",
@@ -263,7 +263,32 @@
             "zh-HK": "漢模拉比法典",
             "zh-CN": "汉谟拉比法典"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "Laws of Hammurabi §§196–200, translated by L. W. King",
+              "zh-HK": "漢謨拉比法典第196至200條，金氏譯本",
+              "zh-CN": "汉谟拉比法典第196至200条，金氏译本"
+            },
+            "url": "https://avalon.law.yale.edu/ancient/hamframe.asp",
+            "reading": {
+              "en": "For certain injuries between men of equal standing the penalty repeated the injury. For injury to a person of lower status the penalty could be silver. (Adapted)",
+              "zh-HK": "身分相若的男子之間某些傷害按同等傷害懲罰，傷及較低身分者則可罰銀。（改寫）",
+              "zh-CN": "身分相若的男子之间某些伤害按同等伤害惩罚，伤及较低身分者则可罚银。（改写）"
+            },
+            "question": {
+              "en": "Did written rules guarantee equality? Use the two penalties and explain one limit of the source.",
+              "zh-HK": "成文規則是否保障平等？比較兩項刑罰及一項史料局限。",
+              "zh-CN": "成文规则是否保障平等？比较两项刑罚及一项史料局限。"
+            },
+            "answer": {
+              "en": "Public rules could limit arbitrary decisions. Retaliation in one case and payment for a similar injury in another show that rank affected the remedy. The inscription gives rules, while court records would help establish how often judges applied them.",
+              "zh-HK": "公開規則可限制任意裁決。類似傷害有時以傷還傷，有時罰銀，反映身分影響補償。碑文列明規定，實際執行情況仍需查閱審判紀錄。",
+              "zh-CN": "公开规则可限制任意裁决。类似伤害有时以伤还伤，有时罚银，反映身分影响补偿。碑文列明规定，实际执行情况仍需查阅审判纪录。"
+            }
+          }
+        ]
       },
       {
         "id": "nile",
@@ -466,9 +491,9 @@
         "zh-CN": "旧石器时代使用打制石器、采集狩猎；新石器时代出现农耕、畜牧、陶器和定居生活。"
       },
       {
-        "en": "Wong Tei Tung is a Hong Kong Old Stone Age site. Sham Wan, Tai Wan and Ma Wan are New Stone Age sites in this region.",
-        "zh-HK": "黃地峒是香港舊石器時代遺址。深灣、大灣和馬灣是本地新石器時代遺址。",
-        "zh-CN": "黄地峒是香港旧石器时代遗址。深湾、大湾和马湾是本地新石器时代遗址。"
+        "en": "Wong Tei Tung lies near Sham Chung on the Sai Kung Peninsula. Sham Wan, Tai Wan and Ma Wan have yielded Neolithic remains.",
+        "zh-HK": "黃地峒位於西貢半島深涌附近。深灣、大灣及馬灣均出土新石器時代遺物。",
+        "zh-CN": "黄地峒位于西贡半岛深涌附近。深湾、大湾及马湾均出土新石器时代遗物。"
       },
       {
         "en": "Prehistoric times lack written records; historic times have them. Primary sources come from the period; secondary sources interpret them later.",
@@ -607,7 +632,46 @@
             "zh-HK": "哲學",
             "zh-CN": "哲学"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "Athenian owl and bust of Pericles",
+              "zh-HK": "雅典貓頭鷹銀幣與佩里克利斯胸像",
+              "zh-CN": "雅典猫头鹰银币与佩里克利斯胸像"
+            },
+            "url": "https://commons.wikimedia.org/wiki/File:EarlyAthenianCoin.jpg",
+            "reading": {
+              "en": "One portable object bears a civic symbol. A portrait associates a leader with military office. Review both images below.",
+              "zh-HK": "一件便攜物品載有城邦標誌，一件肖像把領袖與軍職連繫。比較以下兩圖。",
+              "zh-CN": "一件便携物品载有城邦标志，一件肖像把领袖与军职连系。比较以下两图。"
+            },
+            "question": {
+              "en": "Are these objects enough to establish that Athens was a democracy? Suggest evidence you would need.",
+              "zh-HK": "兩件物品能否證明雅典實行民主？建議需要補充的證據。",
+              "zh-CN": "两件物品能否证明雅典实行民主？建议需要补充的证据。"
+            },
+            "answer": {
+              "en": "The owl identifies a community that issued coins. The helmet suggests military office. Neither shows how decisions were made. A record of the Assembly and a list of those entitled to vote would establish both participation and exclusions.",
+              "zh-HK": "貓頭鷹標示發行貨幣的社群，頭盔提示軍職。兩者都無法說明如何決策。公民大會紀錄及享有投票資格的名單能顯示參與和排除的情況。",
+              "zh-CN": "猫头鹰标示发行货币的社群，头盔提示军职。两者都无法说明如何决策。公民大会纪录及享有投票资格的名单能显示参与和排除的情况。"
+            }
+          }
+        ],
+        "episodes": [
+          {
+            "title": {
+              "en": "A day at the Assembly",
+              "zh-HK": "在公民大會的一天",
+              "zh-CN": "在公民大会的一天"
+            },
+            "text": {
+              "en": "Suppose a fleet needs repairs. An adult male citizen can attend the Assembly, hear speakers propose ways to pay and vote by a show of hands. A council of five hundred prepares business and many officials are chosen by lot. Generals are elected because military decisions call for experience. Now follow the cost. A resident foreign shipwright might carry out the repairs and a citizen’s wife might manage the household while he attends. Neither could vote. Direct participation by citizens could coexist with the exclusion of most residents.",
+              "zh-HK": "假設艦隊需要維修。成年男性公民可出席公民大會，聽取籌款建議並舉手投票。五百人議事會準備議程，許多公職以抽籤分配。將軍因需要經驗而由選舉產生。再追查誰付出代價，外來定居的造船工匠可能負責維修，公民的妻子在丈夫開會時照管家庭，兩者都無投票權。公民直接參與和大部分居民被排除可同時存在。",
+              "zh-CN": "假设舰队需要维修。成年男性公民可出席公民大会，听取筹款建议并举手投票。五百人议事会准备议程，许多公职以抽签分配。将军因需要经验而由选举产生。再追查谁付出代价，外来定居的造船工匠可能负责维修，公民的妻子在丈夫开会时照管家庭，两者都无投票权。公民直接参与和大部分居民被排除可同时存在。"
+            }
+          }
+        ]
       },
       {
         "id": "rome",
@@ -664,7 +728,21 @@
             "zh-HK": "十二銅表法",
             "zh-CN": "十二铜表法"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "What changed when Rome expanded?",
+              "zh-HK": "羅馬擴張改變了甚麼？",
+              "zh-CN": "罗马扩张改变了甚么？"
+            },
+            "text": {
+              "en": "A Roman farmer serving in a long campaign could return to find an unworked plot and unpaid debts. Wealthy buyers could acquire more land and use enslaved captives as labour. Generals who promised spoils or a plot after service could win loyalty from soldiers anxious about their future. Civil wars grew from struggles over command, resources and status as well as personal ambition. Augustus kept familiar republican offices while concentrating control of armies and important provinces. Look at his armour and gesture below and consider what such an image asks a viewer to accept.",
+              "zh-HK": "羅馬農民遠征歸來，可能面對荒田和債務。富人可買入更多土地，使用戰俘奴隸勞動。將領許諾分配戰利品或退役土地，能爭取憂慮前途的士兵效忠。內戰除了個人野心，也涉及軍權、資源及地位之爭。奧古斯都保留共和官職，卻集中控制軍隊及重要行省。留意下圖的鎧甲和姿勢，思考雕像想讓觀眾接受甚麼。",
+              "zh-CN": "罗马农民远征归来，可能面对荒田和债务。富人可买入更多土地，使用战俘奴隶劳动。将领许诺分配战利品或退役土地，能争取忧虑前途的士兵效忠。内战除了个人野心，也涉及军权、资源及地位之争。奥古斯都保留共和官职，却集中控制军队及重要行省。留意下图的铠甲和姿势，思考雕像想让观众接受甚么。"
+            }
+          }
+        ]
       },
       {
         "id": "feudal",
@@ -721,7 +799,21 @@
             "zh-HK": "大學",
             "zh-CN": "大学"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "Two kinds of obligation",
+              "zh-HK": "兩種義務",
+              "zh-CN": "两种义务"
+            },
+            "text": {
+              "en": "A lord might grant a vassal income from land in return for military service or advice. A peasant on the same estate might owe labour on the lord’s fields, a share of grain or a cash rent. These were different relationships. A diagram of ranks is useful for remembering vocabulary but cannot show every agreement. Read an estate record for the days of labour required and a charter for the rights granted to a knight. Both obligations varied by place and century.",
+              "zh-HK": "領主可把土地收益授予封臣，換取軍事服務或意見。同一莊園的農民可能要在領主田地服役、繳交穀物或現金地租。兩者是不同關係。等級圖有助記憶詞彙，但無法涵蓋所有協議。莊園帳目可查勞役日數，特許狀則可查騎士獲授權利。各地各時期的義務都有差異。",
+              "zh-CN": "领主可把土地收益授予封臣，换取军事服务或意见。同一庄园的农民可能要在领主田地服役、缴交谷物或现金地租。两者是不同关系。等级图有助记忆词汇，但无法涵盖所有协议。庄园帐目可查劳役日数，特许状则可查骑士获授权利。各地各时期的义务都有差异。"
+            }
+          }
+        ]
       },
       {
         "id": "church",
@@ -819,7 +911,21 @@
             }
           ]
         },
-        "terms": {}
+        "terms": {},
+        "episodes": [
+          {
+            "title": {
+              "en": "A town after plague",
+              "zh-HK": "疫症後的城鎮",
+              "zh-CN": "疫症后的城镇"
+            },
+            "text": {
+              "en": "When the Black Death reached Europe in the mid-fourteenth century, sudden losses of life left farms and workshops short of labour. Surviving workers in some regions could bargain for better wages or move in search of work. Landowners sought laws limiting wages and movement. A law ordering workers to accept old rates is evidence that authorities wanted to restrain wages. Historians still need payment records to see whether that law worked.",
+              "zh-HK": "十四世紀中黑死病傳入歐洲，大量人口突然死亡，農場和工場缺乏人手。部分地區倖存工人可爭取加薪或另覓工作。地主尋求法例限制工資和流動。規定工人接受舊工資的法例反映當局想壓低工資，史家仍須查工資紀錄才知道是否有效。",
+              "zh-CN": "十四世纪中黑死病传入欧洲，大量人口突然死亡，农场和工场缺乏人手。部分地区幸存工人可争取加薪或另觅工作。地主寻求法例限制工资和流动。规定工人接受旧工资的法例反映当局想压低工资，史家仍须查工资纪录才知道是否有效。"
+            }
+          }
+        ]
       }
     ],
     "keyPoints": [
@@ -975,7 +1081,46 @@
             "zh-HK": "海上絲綢之路",
             "zh-CN": "海上丝绸之路"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "Roman coin from Xinjiang and Northern Wei figurine",
+              "zh-HK": "新疆羅馬錢幣及北魏陶俑",
+              "zh-CN": "新疆罗马钱币及北魏陶俑"
+            },
+            "url": "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Contantius_II_337_361_found_in_Karghalik.jpg",
+            "reading": {
+              "en": "A coin was minted far from its findspot. A potter depicted a traveller riding a camel.",
+              "zh-HK": "一枚錢幣遠離鑄造地出土。陶工塑造一位騎駝旅人。",
+              "zh-CN": "一枚钱币远离铸造地出土。陶工塑造一位骑驼旅人。"
+            },
+            "question": {
+              "en": "Do these finds establish that a Roman merchant personally travelled to China? Explain an alternative.",
+              "zh-HK": "這些發現能否證明羅馬商人親自來華？試提出另一解釋。",
+              "zh-CN": "这些发现能否证明罗马商人亲自来华？试提出另一解释。"
+            },
+            "answer": {
+              "en": "The coin connects distant regions, and the figurine shows familiarity with camel travel. Neither identifies a merchant. A succession of traders exchanging goods at oasis markets could carry the coin east without any individual travelling the entire route.",
+              "zh-HK": "錢幣連繫遠方，陶俑顯示人們認識駱駝運輸。兩者均不能確認商人身分。商人在綠洲市場逐站交換，也能把錢幣傳到東方，無須一人走完全程。",
+              "zh-CN": "钱币连系远方，陶俑显示人们认识骆驼运输。两者均不能确认商人身分。商人在绿洲市场逐站交换，也能把钱币传到东方，无须一人走完全程。"
+            }
+          }
+        ],
+        "episodes": [
+          {
+            "title": {
+              "en": "Choosing a season to sail",
+              "zh-HK": "選擇航季",
+              "zh-CN": "选择航季"
+            },
+            "text": {
+              "en": "Imagine a merchant sailing from Arabia towards India. In the northern summer winds blow generally from the southwest across the Arabian Sea. In winter they reverse. A ship might wait months before returning. During that wait, crews rented rooms, hired interpreters, worshipped and made agreements with local partners. Port communities therefore grew through repeated visits. This helps explain how Muslim merchants could introduce practices to Southeast Asian ports without a conquering army and why conversion varied among neighbouring towns.",
+              "zh-HK": "假設商人從阿拉伯航向印度。北半球夏季阿拉伯海多吹西南風，冬季風向相反。船隻或須等候數月才回航。船員在等待期間租房、聘請翻譯、禮拜、與當地伙伴訂約。反覆到訪促進港口社群發展，解釋穆斯林商人如何毋須軍隊征服而傳播習俗至東南亞港口，以及鄰近城鎮改宗情況為何不同。",
+              "zh-CN": "假设商人从阿拉伯航向印度。北半球夏季阿拉伯海多吹西南风，冬季风向相反。船只或须等候数月才回航。船员在等待期间租房、聘请翻译、礼拜、与当地伙伴订约。反复到访促进港口社群发展，解释穆斯林商人如何毋须军队征服而传播习俗至东南亚港口，以及邻近城镇改宗情况为何不同。"
+            }
+          }
+        ]
       },
       {
         "id": "achievements",
@@ -1032,7 +1177,21 @@
             "zh-HK": "伊本西那",
             "zh-CN": "伊本西那"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "What happens to a book in translation?",
+              "zh-HK": "書籍翻譯時發生甚麼？",
+              "zh-CN": "书籍翻译时发生甚么？"
+            },
+            "text": {
+              "en": "Suppose a physician finds two copies of a Greek prescription. One gives a different quantity for the same ingredient. Copying the first without comparison may transmit a dangerous error. A translator has to compare manuscripts, identify the plant in a new language and decide how to express the measure. A teacher can then add observations from patients. Knowledge changes during this process. The diagram of the eye below shows how pictures could carry an argument when technical vocabulary differed.",
+              "zh-HK": "假設醫生找到同一希臘藥方的兩個抄本，一味藥的用量不同。不作比較便照抄可能傳播危險錯誤。譯者須比較抄本、辨認另一語言的植物名稱及決定如何表達份量。教師還可補充臨床觀察。知識在過程中改變。下方眼球圖顯示當專業詞彙不同時，圖像如何傳達論點。",
+              "zh-CN": "假设医生找到同一希腊药方的两个抄本，一味药的用量不同。不作比较便照抄可能传播危险错误。译者须比较抄本、辨认另一语言的植物名称及决定如何表达份量。教师还可补充临床观察。知识在过程中改变。下方眼球图显示当专业词汇不同时，图像如何传达论点。"
+            }
+          }
+        ]
       },
       {
         "id": "pre-medieval",
@@ -1183,7 +1342,21 @@
             "zh-HK": "客家",
             "zh-CN": "客家"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "Who belonged to a village?",
+              "zh-HK": "誰屬於村落？",
+              "zh-CN": "谁属于村落？"
+            },
+            "text": {
+              "en": "Membership in a lineage could bring access to land, schooling or help in a dispute. A genealogy records descent and may emphasise prestigious ancestors. It may say little about tenants, women who married into a family or boat people who delivered supplies. Compare the genealogy with an agreement to rent a field and an inscription listing donors to a temple. Each record draws a different boundary around the same community. Labels for language and occupation could change over generations and should never be used to infer a person’s character.",
+              "zh-HK": "宗族成員可獲土地、教育或糾紛援助。族譜記錄世系，可能強調顯赫祖先，較少談及佃戶、嫁入家族的婦女或運貨艇戶。把族譜與租田契約及廟宇捐款碑比較，三種紀錄對同一社群劃出不同界線。語言及職業稱呼可隨世代改變，不宜用以推斷個人性格。",
+              "zh-CN": "宗族成员可获土地、教育或纠纷援助。族谱记录世系，可能强调显赫祖先，较少谈及佃户、嫁入家族的妇女或运货艇户。把族谱与租田契约及庙宇捐款碑比较，三种纪录对同一社群划出不同界线。语言及职业称呼可随世代改变，不宜用以推断个人性格。"
+            }
+          }
+        ]
       },
       {
         "id": "heritage",
@@ -1250,7 +1423,32 @@
             "zh-HK": "大澳端午龍舟遊涌",
             "zh-CN": "大澳端午龙舟游涌"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "Lei Cheng Uk excavation photograph and model",
+              "zh-HK": "李鄭屋發掘照片和模型",
+              "zh-CN": "李郑屋发掘照片和模型"
+            },
+            "url": "https://commons.wikimedia.org/wiki/File:Lcutomb_1955.jpg",
+            "reading": {
+              "en": "Compare a photograph taken when the site came to light with a cutaway model made for visitors.",
+              "zh-HK": "比較遺址發現時的照片與為訪客製作的剖面模型。",
+              "zh-CN": "比较遗址发现时的照片与为访客制作的剖面模型。"
+            },
+            "question": {
+              "en": "Which would you choose to explain the tomb layout? Which to study how its discovery changed the neighbourhood?",
+              "zh-HK": "要解釋墓室布局應選哪一項？研究發現古墓怎樣影響社區又應選哪一項？",
+              "zh-CN": "要解释墓室布局应选哪一项？研究发现古墓怎样影响社区又应选哪一项？"
+            },
+            "answer": {
+              "en": "The model shows how the chambers connect but omits the surrounding buildings. The photograph records activity at the site during housing works. To establish effects on neighbours we also need testimony or plans showing what development changed.",
+              "zh-HK": "模型顯示墓室連接方式，卻略去周圍建築。照片記錄建屋時現場活動。要確定對鄰里的影響，還需要口述紀錄或展示工程改動的圖則。",
+              "zh-CN": "模型显示墓室连接方式，却略去周围建筑。照片记录建屋时现场活动。要确定对邻里的影响，还需要口述纪录或展示工程改动的图则。"
+            }
+          }
+        ]
       },
       {
         "id": "heritage-compare",
@@ -1291,7 +1489,21 @@
             }
           ]
         },
-        "terms": {}
+        "terms": {},
+        "episodes": [
+          {
+            "title": {
+              "en": "Keeping a festival alive",
+              "zh-HK": "傳承節慶",
+              "zh-CN": "传承节庆"
+            },
+            "text": {
+              "en": "Compare the work of repairing a temple with teaching a festival. A surveyor can record the size and condition of a beam before replacing rotten wood. To preserve a procession, organisers need people who remember the route, musicians who can teach rhythms and families willing to spend time preparing. Safety rules and transport changes may alter the route itself. An interview with an older participant and a recording of a current performance help distinguish continuity of purpose from changes in technique.",
+              "zh-HK": "比較修廟和傳授節慶的工作。測量人員可在更換腐木前記錄橫樑大小和狀況。保存巡遊則需熟悉路線的組織者、能教節奏的樂師及願意花時間準備的家庭。安全規則和交通變化可令路線改動。訪問年長參與者，配合現今表演錄像，可分辨目的延續與技術改變。",
+              "zh-CN": "比较修庙和传授节庆的工作。测量人员可在更换腐木前记录横梁大小和状况。保存巡游则需熟悉路线的组织者、能教节奏的乐师及愿意花时间准备的家庭。安全规则和交通变化可令路线改动。访问年长参与者，配合现今表演录像，可分辨目的延续与技术改变。"
+            }
+          }
+        ]
       }
     ],
     "keyPoints": [

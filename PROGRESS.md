@@ -18,3 +18,10 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Date controls compare archival maps in Topics 8 and 9. These are distinct maps with their own projections, dates and legends. Place names in originals retain their original language.
 - Checks passed on 460 pages and 19,072 links to fragments. Tested all three locales in Chromium including stepping to the 1945 map.
 - Next up are S1 Topics 1–4.
+
+## S1 ancient, medieval and local history
+
+- GitHub Pages deployed f79fe01. Verified all three public Topic 9 routes for the historical maps.
+- Expanded Topics 1–4 with 77 more images, 32 people, 64 dated events in 16 illustrated chronological sequences, 16 locator maps and four written enquiries. Added links from the new glossary entries to their source studies.
+- Updated the position and disputed dating of Wong Tei Tung near Sham Chung (see Tracey L-D Lu, *Report on the Date of the Wong Tei Tung Archaeological Assemblage*, 2007). The original one-off Python seed scripts predate this work. Edit the JSON files directly to preserve the expanded curriculum.
+- Build produced 568 pages, with 24,961 fragment links checked.
