@@ -37,3 +37,11 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Verified S2 release 5e6923a on all three public Topic 5 pages.
 - Added 57 picture studies, 24 profiles, 13 map and timeline pairs and three investigations to Topics 10–12. These include occupation-era newspapers, the UN Charter and photographic evidence presented to the Security Council.
 - The build produced 736 pages with 34,186 fragment links. Chromium checks now cover all 12 chapters in three languages.
+
+## Library, linked glossary and map review
+
+- Verified the deployment of 3091d78 and the public Topic 10 and 12 pages in all three languages.
+- Added four historical sequences for Topic 8 and 64 source-linked concepts for Topics 8–9. Replaced a repeated Tang Ancestral Hall image with a view of the central hall. Added licence links and selected catalogue dates.
+- The library now shows labelled maps and accepts shareable filters. The revision page links straight to the 14 written investigations.
+- Verified 735 locale routes and 37,831 fragment links in 736 HTML files. Checked the 84 locator maps for clipping and overlapping labels and exercised the library, writing activities, map controls and revision links in Chromium.
+- The resource targets have been met. Counts include 992 generated multiple-choice exercises. The amount of explanatory prose varies by chapter. The collection has not had an independent subject or language review.

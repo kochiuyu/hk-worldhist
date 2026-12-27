@@ -168,6 +168,7 @@ export interface PictureStudy {
   studyAnswer: Localized;
   credit: string;
   licence: string;
+  recordDate?: string;
   sourceUrl: string;
 }
 

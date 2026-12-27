@@ -881,5 +881,121 @@
       "t7-yick-wo-decision",
       "t7-wong-kim-ark-decision"
     ]
+  },
+  {
+    "id": "t8-sequence-0",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "kind": "sequence",
+    "title": {
+      "en": "From Canton trade to a colonial port",
+      "zh-HK": "從廣州貿易到殖民港口",
+      "zh-CN": "从广州贸易到殖民港口"
+    },
+    "caption": {
+      "en": "How did the location of British trading facilities change?",
+      "zh-HK": "英國商貿據點的位置如何改變？",
+      "zh-CN": "英国商贸据点的位置如何改变？"
+    },
+    "labels": {
+      "answer": {
+        "en": "British merchants had rented premises near Guangzhou and used Macao. Control of Hong Kong Island gave Britain a base at the mouth of the estuary under its own administration.",
+        "zh-HK": "英商原在廣州附近租用商館，也以澳門為基地。控制香港島讓英國在珠江口擁有自行管治的據點。",
+        "zh-CN": "英商原在广州附近租用商馆，也以澳门为基地。控制香港岛让英国在珠江口拥有自行管治的据点。"
+      }
+    },
+    "events": [
+      "t8-canton-system-consolidated",
+      "t8-east-india-company-monopoly-ends-in-china",
+      "t8-destruction-of-opium-at-humen",
+      "t8-british-occupation-of-hong-kong-island"
+    ]
+  },
+  {
+    "id": "t8-sequence-1",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "kind": "sequence",
+    "title": {
+      "en": "Linking the two shores",
+      "zh-HK": "連接兩岸",
+      "zh-CN": "连接两岸"
+    },
+    "caption": {
+      "en": "Why did steam transport create work on both sides of the harbour?",
+      "zh-HK": "輪船運輸為何在海港兩岸創造就業機會？",
+      "zh-CN": "轮船运输为何在海港两岸创造就业机会？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Ships needed repair yards, fuel and cargo handlers. Ferries also carried workers and customers between commercial districts and the developing Kowloon shore.",
+        "zh-HK": "輪船需要船塢、燃料和裝卸工人。渡輪又接載工人與顧客往來商業區和發展中的九龍海旁。",
+        "zh-CN": "轮船需要船坞、燃料和装卸工人。渡轮又接载工人与顾客往来商业区和发展中的九龙海旁。"
+      }
+    },
+    "events": [
+      "t8-hongkong-and-whampoa-dock-company-established",
+      "t8-hsbc-opens-for-business",
+      "t8-kowloon-ferry-company-begins-service",
+      "t8-star-ferry-company-formed"
+    ]
+  },
+  {
+    "id": "t8-sequence-2",
+    "topicId": "hong-kong-late-19th",
+    "section": "local-organisations",
+    "kind": "sequence",
+    "title": {
+      "en": "Health and trust in western Victoria",
+      "zh-HK": "維多利亞城西部的衞生與信任",
+      "zh-CN": "维多利亚城西部的衞生与信任"
+    },
+    "caption": {
+      "en": "How could proximity help local organisations respond to disease?",
+      "zh-HK": "地理上的接近如何幫助地方組織應付疫症？",
+      "zh-CN": "地理上的接近如何帮助地方组织应付疫症？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Tung Wah directors had contacts among residents near Tai Ping Shan. Officials needed intermediaries who understood family fears about removal and burial.",
+        "zh-HK": "東華值理與太平山一帶居民有聯繫。官員需要了解家屬對隔離及安葬憂慮的中介人。",
+        "zh-CN": "东华值理与太平山一带居民有联系。官员需要了解家属对隔离及安葬忧虑的中介人。"
+      }
+    },
+    "events": [
+      "t8-man-mo-temple-takes-shape",
+      "t8-tung-wah-hospital-incorporated",
+      "t8-plague-reaches-hong-kong",
+      "t8-public-health-and-buildings-ordinance"
+    ]
+  },
+  {
+    "id": "t8-sequence-3",
+    "topicId": "hong-kong-late-19th",
+    "section": "minorities",
+    "kind": "sequence",
+    "title": {
+      "en": "Schools and community networks",
+      "zh-HK": "學校與社群網絡",
+      "zh-CN": "学校与社群网络"
+    },
+    "caption": {
+      "en": "Who provided opportunities for education in the colony?",
+      "zh-HK": "誰為殖民地居民提供教育機會？",
+      "zh-CN": "谁为殖民地居民提供教育机会？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Mission societies, the government and individual donors established schools. Fees, language and gender shaped which families could use them.",
+        "zh-HK": "傳教團體、政府和個人捐助者均有辦學。學費、語言與性別影響哪些家庭能夠入學。",
+        "zh-CN": "传教团体、政府和个人捐助者均有办学。学费、语言与性别影响哪些家庭能够入学。"
+      }
+    },
+    "events": [
+      "t8-morrison-education-society-school-moves-to-hong-kong",
+      "t8-central-school-opens",
+      "t8-college-of-medicine-for-chinese-opens",
+      "t8-belilios-public-school-takes-its-name"
+    ]
   }
 ]

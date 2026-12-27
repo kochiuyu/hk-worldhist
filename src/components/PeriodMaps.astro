@@ -1,4 +1,5 @@
 ---
+import SourceCredit from '../components/SourceCredit.astro';
 import type { PictureStudy, Locale } from '../lib/types';
 import { uiText } from '../lib/data';
 interface Props { layers: PictureStudy[]; locale: Locale }
@@ -21,7 +22,7 @@ const t=(key:string)=>uiText(key, locale);
     </div>
     <figcaption>
       <label hidden class="no-print">{t('zoomMap')} <input type="range" min="100" max="450" value="100" step="25"/></label>
-      <p><a href={p.sourceUrl}>{p.credit}</a> · {p.licence}</p>
+      <p><SourceCredit picture={p} {locale} /></p>
       <details data-print-expand><summary>{p.studyQuestion[locale]}</summary><p>{p.studyAnswer[locale]}</p></details>
     </figcaption>
   </figure>)}

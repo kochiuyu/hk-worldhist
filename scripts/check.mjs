@@ -667,7 +667,22 @@ for (const q of bank.questions) {
 }
 const atlas = [...maps, ...s2Maps, ...s3Maps];
 const people = [...figures, ...s2Figures, ...s3Figures];
-for (const group of [photos, atlas, people]) {
+const visuals = [...diagrams, ...s2Diagrams, ...s3Diagrams];
+for (const [label, count, minimum] of [
+  ['distinct picture sources', new Set(photos.map(p => p.sourceUrl)).size, 300],
+  ['maps', atlas.length, 80], ['figures', people.length, 150],
+  ['timeline', allDates.length, 300], ['diagrams', visuals.length, 80],
+  ['terms', allGradeGlossaryIds.length, 400], ['questions', items.length, 800],
+]) {
+  if (count < minimum) fail(`Expected at least ${minimum} ${label}, got ${count}`);
+}
+if (new Set(photos.map(p => p.sourceUrl)).size !== photos.length) fail('Repeated picture source');
+for (const map of atlas) {
+  for (const {x, y} of map.points) {
+    if (!(x >= 5 && x <= 395 && y >= 5 && y <= 305)) fail('Map marker outside frame in ' + map.id);
+  }
+}
+for (const group of [photos, atlas, people, visuals, allDates]) {
   if (new Set(group.map(item => item.id)).size !== group.length) fail('Duplicate resource id across grades');
 }
 for (const chapter of chapters) {
@@ -677,6 +692,12 @@ for (const chapter of chapters) {
     for (const task of section.investigations ?? []) {
       if (!/^https:\/\//.test(task.url) || !['reading','source','question','answer'].every(k=>isLocalized(task[k]))) fail('Invalid investigation in ' + section.id);
     }
+  }
+  const investigations = chapter.sections.flatMap(s => s.investigations ?? []);
+  if (!investigations.length) fail('Missing source enquiry in ' + chapter.id);
+  for (const [kind, minimum] of [['words', 4], ['dates', 4], ['sources', 4]]) {
+    const set = bank.sets.find(s => s.id === kind + '-' + chapter.id);
+    if (!set || set.questionIds.length < minimum) fail('Incomplete practice set ' + kind + '-' + chapter.id);
   }
   const images = photos.filter(p=>p.topicId === chapter.id);
   for (const p of images) {

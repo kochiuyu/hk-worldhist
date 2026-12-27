@@ -841,7 +841,8 @@
     },
     "credit": "John H. Collins",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barren_Kowloon.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barren_Kowloon.jpg",
+    "recordDate": "1841"
   },
   {
     "id": "t8-source-8",
@@ -877,7 +878,8 @@
     },
     "credit": "Francis Grant",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_Pottinger.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_Pottinger.jpg",
+    "recordDate": "1845"
   },
   {
     "id": "t8-source-28",
@@ -985,7 +987,8 @@
     },
     "credit": "Qing and British governments",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treaty_of_Nanking_(part_of).png"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treaty_of_Nanking_(part_of).png",
+    "recordDate": "1842-08-29"
   },
   {
     "id": "t8-source-26",
@@ -1094,7 +1097,8 @@
     "credit": "Simeone Volonteri",
     "licence": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_San_On_in_Kwangtung_1866.jpg",
-    "layer": "1866"
+    "layer": "1866",
+    "recordDate": "1866-05"
   },
   {
     "id": "t8-source-31",
@@ -1130,7 +1134,8 @@
     },
     "credit": "The Government of Ch'ing (China)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Convention_for_the_Extension_of_Hong_Kong_Territory_(Ch%27ing_version).png"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Convention_for_the_Extension_of_Hong_Kong_Territory_(Ch%27ing_version).png",
+    "recordDate": "1898"
   },
   {
     "id": "t8-source-40",
@@ -1204,7 +1209,8 @@
     "credit": "Waterlow & Sons (printer)",
     "licence": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:1900_Map_of_the_Colony_of_Hong_Kong.jpg",
-    "layer": "1900"
+    "layer": "1900",
+    "recordDate": "1900"
   },
   {
     "id": "t8-source-3",
@@ -1240,7 +1246,8 @@
     },
     "credit": "Lai Afong",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beaconsfield_House_1890.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beaconsfield_House_1890.jpg",
+    "recordDate": "1890"
   },
   {
     "id": "t8-source-6",
@@ -1348,7 +1355,8 @@
     },
     "credit": "Arnold Wright",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tcitp_d201_hong_kong_and_whampoa_dock_co.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tcitp_d201_hong_kong_and_whampoa_dock_co.jpg",
+    "recordDate": "1908"
   },
   {
     "id": "t8-source-43",
@@ -1492,7 +1500,8 @@
     },
     "credit": "James Norton-Kyshe",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ho_Kai,_Hong_Kong_Barrister.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ho_Kai,_Hong_Kong_Barrister.jpg",
+    "recordDate": "1898"
   },
   {
     "id": "t8-source-78",
@@ -1564,7 +1573,8 @@
     },
     "credit": "James Legge",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lun_Yu_James_Legge_page121.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lun_Yu_James_Legge_page121.jpg",
+    "recordDate": "1861"
   },
   {
     "id": "t8-source-59",
@@ -1708,7 +1718,8 @@
     },
     "credit": "Lithographer H. Maguire; M. & N. Hanhart Printer; Publisher John W. Parker and Son, London",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_John_Bowring.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_John_Bowring.jpg",
+    "recordDate": "1857"
   },
   {
     "id": "t5-source-544",
@@ -1733,7 +1744,7 @@
       "zh-CN": "文艺复兴学者・近代早期欧洲研究古典语文及人类知识的学者。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate renaissance scholar?",
+      "en": "What evidence does this source offer for the study of “Renaissance scholar”?",
       "zh-HK": "這項史料如何幫助我們研究「文藝復興學者」？",
       "zh-CN": "这项史料如何帮助我们研究「文艺复兴学者」？"
     },
@@ -1769,7 +1780,7 @@
       "zh-CN": "理想化・按理想特质表现对象。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate idealisation?",
+      "en": "What evidence does this source offer for the study of “Idealisation”?",
       "zh-HK": "這項史料如何幫助我們研究「理想化」？",
       "zh-CN": "这项史料如何帮助我们研究「理想化」？"
     },
@@ -1805,7 +1816,7 @@
       "zh-CN": "赞助制度・富裕委托人给予艺术家或学者的支持。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate patronage?",
+      "en": "What evidence does this source offer for the study of “Patronage”?",
       "zh-HK": "這項史料如何幫助我們研究「贊助制度」？",
       "zh-CN": "这项史料如何帮助我们研究「赞助制度」？"
     },
@@ -1841,7 +1852,7 @@
       "zh-CN": "教宗诏书・教宗正式颁布的文书。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate papal bull?",
+      "en": "What evidence does this source offer for the study of “Papal bull”?",
       "zh-HK": "這項史料如何幫助我們研究「教宗詔書」？",
       "zh-CN": "这项史料如何帮助我们研究「教宗诏书」？"
     },
@@ -1852,7 +1863,8 @@
     },
     "credit": "Torsten Schleese",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bulla-contra-errores.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bulla-contra-errores.jpg",
+    "recordDate": "1520-06-15"
   },
   {
     "id": "t5-source-555",
@@ -1877,7 +1889,7 @@
       "zh-CN": "木刻版画・以雕刻木板印出的图像。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate woodcut?",
+      "en": "What evidence does this source offer for the study of “Woodcut”?",
       "zh-HK": "這項史料如何幫助我們研究「木刻版畫」？",
       "zh-CN": "这项史料如何帮助我们研究「木刻版画」？"
     },
@@ -1888,7 +1900,8 @@
     },
     "credit": "Pvasiliadis",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeorg_Breu_Elder_A_Question_to_a_Mintmaker_c1500.png"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeorg_Breu_Elder_A_Question_to_a_Mintmaker_c1500.png",
+    "recordDate": "2007-05-17"
   },
   {
     "id": "t5-source-557",
@@ -1913,7 +1926,7 @@
       "zh-CN": "改革者・主张改变既有习俗或制度的人。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate reformer?",
+      "en": "What evidence does this source offer for the study of “Reformer”?",
       "zh-HK": "這項史料如何幫助我們研究「改革者」？",
       "zh-CN": "这项史料如何帮助我们研究「改革者」？"
     },
@@ -1949,7 +1962,7 @@
       "zh-CN": "帝国议会・神圣罗马帝国各政治等级的会议。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate imperial diet?",
+      "en": "What evidence does this source offer for the study of “Imperial Diet”?",
       "zh-HK": "這項史料如何幫助我們研究「帝國議會」？",
       "zh-CN": "这项史料如何帮助我们研究「帝国议会」？"
     },
@@ -1985,7 +1998,7 @@
       "zh-CN": "日心说・地球绕太阳运行的模型。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate heliocentrism?",
+      "en": "What evidence does this source offer for the study of “Heliocentrism”?",
       "zh-HK": "這項史料如何幫助我們研究「日心說」？",
       "zh-CN": "这项史料如何帮助我们研究「日心说」？"
     },
@@ -1996,7 +2009,8 @@
     },
     "credit": "Künstler des 16. Jahrhunderts",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kopernikus,_Nikolaus_Epitaph_Thorn.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kopernikus,_Nikolaus_Epitaph_Thorn.jpg",
+    "recordDate": "2011-04-08"
   },
   {
     "id": "t5-source-592",
@@ -2021,7 +2035,7 @@
       "zh-CN": "望远镜观测・以放大影像的仪器研究远方物体。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate telescopic observation?",
+      "en": "What evidence does this source offer for the study of “Telescopic observation”?",
       "zh-HK": "這項史料如何幫助我們研究「望遠鏡觀測」？",
       "zh-CN": "这项史料如何帮助我们研究「望远镜观测」？"
     },
@@ -2057,7 +2071,7 @@
       "zh-CN": "椭圆・有两个焦点的封闭曲线。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate ellipse?",
+      "en": "What evidence does this source offer for the study of “Ellipse”?",
       "zh-HK": "這項史料如何幫助我們研究「橢圓」？",
       "zh-CN": "这项史料如何帮助我们研究「椭圆」？"
     },
@@ -2093,7 +2107,7 @@
       "zh-CN": "万有引力・牛顿定律描述物体质量之间的引力。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate universal gravitation?",
+      "en": "What evidence does this source offer for the study of “Universal gravitation”?",
       "zh-HK": "這項史料如何幫助我們研究「萬有引力」？",
       "zh-CN": "这项史料如何帮助我们研究「万有引力」？"
     },
@@ -2129,7 +2143,7 @@
       "zh-CN": "工厂制度・工人与机械集中受管理的生产方式。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate factory system?",
+      "en": "What evidence does this source offer for the study of “Factory system”?",
       "zh-HK": "這項史料如何幫助我們研究「工廠制度」？",
       "zh-CN": "这项史料如何帮助我们研究「工厂制度」？"
     },
@@ -2165,7 +2179,7 @@
       "zh-CN": "机械化・以机器完成原由人手负责的工序。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate mechanisation?",
+      "en": "What evidence does this source offer for the study of “Mechanisation”?",
       "zh-HK": "這項史料如何幫助我們研究「機械化」？",
       "zh-CN": "这项史料如何帮助我们研究「机械化」？"
     },
@@ -2176,7 +2190,8 @@
     },
     "credit": "Pezzab",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mule-jenny.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mule-jenny.jpg",
+    "recordDate": "2007-07-11"
   },
   {
     "id": "t5-source-571",
@@ -2201,7 +2216,7 @@
       "zh-CN": "动力织布机・由外来动力驱动的织布机。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate power loom?",
+      "en": "What evidence does this source offer for the study of “Power loom”?",
       "zh-HK": "這項史料如何幫助我們研究「動力織布機」？",
       "zh-CN": "这项史料如何帮助我们研究「动力织布机」？"
     },
@@ -2212,7 +2227,8 @@
     },
     "credit": "Illustrator T. Allom, Engraver J. Tingle",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg",
+    "recordDate": "1835"
   },
   {
     "id": "t5-source-574",
@@ -2237,7 +2253,7 @@
       "zh-CN": "珍妮纺纱机・以人力同时转动多枚纱锭的装置。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate spinning jenny?",
+      "en": "What evidence does this source offer for the study of “Spinning jenny”?",
       "zh-HK": "這項史料如何幫助我們研究「珍妮紡紗機」？",
       "zh-CN": "这项史料如何帮助我们研究「珍妮纺纱机」？"
     },
@@ -2273,7 +2289,7 @@
       "zh-CN": "大气压蒸汽机・蒸汽凝结后以气压推动活塞的机器。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate atmospheric engine?",
+      "en": "What evidence does this source offer for the study of “Atmospheric engine”?",
       "zh-HK": "這項史料如何幫助我們研究「大氣壓蒸汽機」？",
       "zh-CN": "这项史料如何帮助我们研究「大气压蒸汽机」？"
     },
@@ -2284,7 +2300,8 @@
     },
     "credit": "Meyers Konversationslexikon 1890",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newcomens_Dampfmaschine_aus_Meyers_1890.png"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newcomens_Dampfmaschine_aus_Meyers_1890.png",
+    "recordDate": "1890"
   },
   {
     "id": "t5-source-584",
@@ -2309,7 +2326,7 @@
       "zh-CN": "民众起义・群众公开挑战当权者的集体行动。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate popular uprising?",
+      "en": "What evidence does this source offer for the study of “Popular uprising”?",
       "zh-HK": "這項史料如何幫助我們研究「民眾起義」？",
       "zh-CN": "这项史料如何帮助我们研究「民众起义」？"
     },
@@ -2320,7 +2337,8 @@
     },
     "credit": "Jean-Pierre Houël",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg",
+    "recordDate": "1789"
   },
   {
     "id": "t5-source-586",
@@ -2345,7 +2363,7 @@
       "zh-CN": "国民议会・1789年宣称代表法国国民的机构。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate national assembly?",
+      "en": "What evidence does this source offer for the study of “National Assembly”?",
       "zh-HK": "這項史料如何幫助我們研究「國民議會」？",
       "zh-CN": "这项史料如何帮助我们研究「国民议会」？"
     },
@@ -2381,7 +2399,7 @@
       "zh-CN": "第三等级・不属教士或贵族的平民。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate third estate?",
+      "en": "What evidence does this source offer for the study of “Third Estate”?",
       "zh-HK": "這項史料如何幫助我們研究「第三等級」？",
       "zh-CN": "这项史料如何帮助我们研究「第三等级」？"
     },
@@ -2392,7 +2410,8 @@
     },
     "credit": "M. P.",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Troisordres.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Troisordres.jpg",
+    "recordDate": "1789"
   },
   {
     "id": "t5-source-588",
@@ -2417,7 +2436,7 @@
       "zh-CN": "政治殉道者・被纪念为政治信念牺牲的人。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate political martyr?",
+      "en": "What evidence does this source offer for the study of “Political martyr”?",
       "zh-HK": "這項史料如何幫助我們研究「政治殉道者」？",
       "zh-CN": "这项史料如何帮助我们研究「政治殉道者」？"
     },
@@ -2453,7 +2472,7 @@
       "zh-CN": "平面世界图・把世界绘在平面上的图。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate planisphere?",
+      "en": "What evidence does this source offer for the study of “Planisphere”?",
       "zh-HK": "這項史料如何幫助我們研究「平面世界圖」？",
       "zh-CN": "这项史料如何帮助我们研究「平面世界图」？"
     },
@@ -2464,7 +2483,8 @@
     },
     "credit": "anonymous Portuguese (1502)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg",
+    "recordDate": "1502"
   },
   {
     "id": "t6-source-610",
@@ -2489,7 +2509,7 @@
       "zh-CN": "航海探险者・为资助者探索陌生航线的航海者。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate maritime explorer?",
+      "en": "What evidence does this source offer for the study of “Maritime explorer”?",
       "zh-HK": "這項史料如何幫助我們研究「航海探險者」？",
       "zh-CN": "这项史料如何帮助我们研究「航海探险者」？"
     },
@@ -2500,7 +2520,8 @@
     },
     "credit": "Anonymous",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasco_Da_Gama.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasco_Da_Gama.jpg",
+    "recordDate": "1898"
   },
   {
     "id": "t6-source-611",
@@ -2525,7 +2546,7 @@
       "zh-CN": "地名・给地理位置的名称。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate toponym?",
+      "en": "What evidence does this source offer for the study of “Toponym”?",
       "zh-HK": "這項史料如何幫助我們研究「地名」？",
       "zh-CN": "这项史料如何帮助我们研究「地名」？"
     },
@@ -2536,7 +2557,8 @@
     },
     "credit": "Martin Waldseemüller",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waldseemuller_map_2.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waldseemuller_map_2.jpg",
+    "recordDate": "1507"
   },
   {
     "id": "t6-source-612",
@@ -2561,7 +2583,7 @@
       "zh-CN": "船尾舵・安装在船尾控制方向的舵板。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate sternpost rudder?",
+      "en": "What evidence does this source offer for the study of “Sternpost rudder”?",
       "zh-HK": "這項史料如何幫助我們研究「船尾舵」？",
       "zh-CN": "这项史料如何帮助我们研究「船尾舵」？"
     },
@@ -2572,7 +2594,8 @@
     },
     "credit": "Bernd Klabunde",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adler_von_L%C3%BCbeck._Model_ship_05.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adler_von_L%C3%BCbeck._Model_ship_05.jpg",
+    "recordDate": "2008-04"
   },
   {
     "id": "t6-source-615",
@@ -2597,7 +2620,7 @@
       "zh-CN": "复制品・后人仿照较早物件制成的作品。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate replica?",
+      "en": "What evidence does this source offer for the study of “Replica”?",
       "zh-HK": "這項史料如何幫助我們研究「複製品」？",
       "zh-CN": "这项史料如何帮助我们研究「复制品」？"
     },
@@ -2633,7 +2656,7 @@
       "zh-CN": "三角帆・挂在斜桁上的三角形船帆。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate lateen sail?",
+      "en": "What evidence does this source offer for the study of “Lateen sail”?",
       "zh-HK": "這項史料如何幫助我們研究「三角帆」？",
       "zh-CN": "这项史料如何帮助我们研究「三角帆」？"
     },
@@ -2669,7 +2692,7 @@
       "zh-CN": "动产奴隶制・法律把人当作财产买卖的制度。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate chattel slavery?",
+      "en": "What evidence does this source offer for the study of “Chattel slavery”?",
       "zh-HK": "這項史料如何幫助我們研究「動產奴隸制」？",
       "zh-CN": "这项史料如何帮助我们研究「动产奴隶制」？"
     },
@@ -2680,7 +2703,8 @@
     },
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slave_Auction_Ad.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slave_Auction_Ad.jpg",
+    "recordDate": "1769"
   },
   {
     "id": "t6-source-624",
@@ -2705,7 +2729,7 @@
       "zh-CN": "强迫迁徙・在威胁或强制下迁移。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate forced migration?",
+      "en": "What evidence does this source offer for the study of “Forced migration”?",
       "zh-HK": "這項史料如何幫助我們研究「強迫遷徙」？",
       "zh-CN": "这项史料如何帮助我们研究「强迫迁徙」？"
     },
@@ -2716,7 +2740,8 @@
     },
     "credit": "KuroNekoNiyah",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_Slave_Trade.png"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_Slave_Trade.png",
+    "recordDate": "2021-02-15"
   },
   {
     "id": "t6-source-633",
@@ -2741,7 +2766,7 @@
       "zh-CN": "中途航程・被奴役非洲人被迫渡过大西洋前往美洲的航程。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate middle passage?",
+      "en": "What evidence does this source offer for the study of “Middle Passage”?",
       "zh-HK": "這項史料如何幫助我們研究「中途航程」？",
       "zh-CN": "这项史料如何帮助我们研究「中途航程」？"
     },
@@ -2752,7 +2777,8 @@
     },
     "credit": "René Lhermitte",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plan,_profil_et_distribution_du_navire_La_Marie_S%C3%A9raphique_de_Nantes.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plan,_profil_et_distribution_du_navire_La_Marie_S%C3%A9raphique_de_Nantes.jpg",
+    "recordDate": "1770"
   },
   {
     "id": "t6-source-634",
@@ -2777,7 +2803,7 @@
       "zh-CN": "种植园・主要生产商品作物的大型农场。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate plantation?",
+      "en": "What evidence does this source offer for the study of “Plantation”?",
       "zh-HK": "這項史料如何幫助我們研究「種植園」？",
       "zh-CN": "这项史料如何帮助我们研究「种植园」？"
     },
@@ -2788,7 +2814,8 @@
     },
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slaves_working_in_the_tobacco_sheds_on_a_plantation_(1670_painting).jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slaves_working_in_the_tobacco_sheds_on_a_plantation_(1670_painting).jpg",
+    "recordDate": "1670"
   },
   {
     "id": "t6-source-636",
@@ -2813,7 +2840,7 @@
       "zh-CN": "灌溉渠・把水引往农田的人工渠道。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate irrigation canal?",
+      "en": "What evidence does this source offer for the study of “Irrigation canal”?",
       "zh-HK": "這項史料如何幫助我們研究「灌溉渠」？",
       "zh-CN": "这项史料如何帮助我们研究「灌溉渠」？"
     },
@@ -2849,7 +2876,7 @@
       "zh-CN": "殖民地基建・殖民管治下建设的运输及公用系统。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate colonial infrastructure?",
+      "en": "What evidence does this source offer for the study of “Colonial infrastructure”?",
       "zh-HK": "這項史料如何幫助我們研究「殖民地基建」？",
       "zh-CN": "这项史料如何帮助我们研究「殖民地基建」？"
     },
@@ -2860,7 +2887,8 @@
     },
     "credit": "John Bartholomew and Company/Edinburgh Geographical Institute",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_railways1909a.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_railways1909a.jpg",
+    "recordDate": "1909"
   },
   {
     "id": "t6-source-643",
@@ -2885,7 +2913,7 @@
       "zh-CN": "反殖民抵抗・反对外来政治控制的行动。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate anti-colonial resistance?",
+      "en": "What evidence does this source offer for the study of “Anti-colonial resistance”?",
       "zh-HK": "這項史料如何幫助我們研究「反殖民抵抗」？",
       "zh-CN": "这项史料如何帮助我们研究「反殖民抵抗」？"
     },
@@ -2921,7 +2949,7 @@
       "zh-CN": "铁路总站・铁路线的终点车站。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate rail terminus?",
+      "en": "What evidence does this source offer for the study of “Rail terminus”?",
       "zh-HK": "這項史料如何幫助我們研究「鐵路總站」？",
       "zh-CN": "这项史料如何帮助我们研究「铁路总站」？"
     },
@@ -2932,7 +2960,8 @@
     },
     "credit": "James Ricalton",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoriaterminus1903.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoriaterminus1903.JPG",
+    "recordDate": "1903"
   },
   {
     "id": "t6-source-649",
@@ -2957,7 +2986,7 @@
       "zh-CN": "领土声索・声称拥有管治土地的权利。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate territorial claim?",
+      "en": "What evidence does this source offer for the study of “Territorial claim”?",
       "zh-HK": "這項史料如何幫助我們研究「領土聲索」？",
       "zh-CN": "这项史料如何帮助我们研究「领土声索」？"
     },
@@ -2968,7 +2997,8 @@
     },
     "credit": "Lopo Homem",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazil_16thc_map.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazil_16thc_map.jpg",
+    "recordDate": "1519"
   },
   {
     "id": "t6-source-657",
@@ -2993,7 +3023,7 @@
       "zh-CN": "哥伦布抵达前的社会・与欧洲持续接触前的美洲社群。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate pre-columbian society?",
+      "en": "What evidence does this source offer for the study of “Pre-Columbian society”?",
       "zh-HK": "這項史料如何幫助我們研究「哥倫布抵達前的社會」？",
       "zh-CN": "这项史料如何帮助我们研究「哥伦布抵达前的社会」？"
     },
@@ -3002,7 +3032,7 @@
       "zh-HK": "細緻布局顯示本地工藝知識。由葡人抵達才說起會忽略較早成就。",
       "zh-CN": "细致布局显示本地工艺知识。由葡人抵达才说起会忽略较早成就。"
     },
-    "credit": "Unknown / Wikimedia Commons",
+    "credit": "The Metropolitan Museum of Art, 2005.461",
     "licence": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plate_MET_2005.461_a.jpg"
   },
@@ -3029,7 +3059,7 @@
       "zh-CN": "原住民结盟・当地族群为本身目标商议合作。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate indigenous alliance?",
+      "en": "What evidence does this source offer for the study of “Indigenous alliance”?",
       "zh-HK": "這項史料如何幫助我們研究「原住民結盟」？",
       "zh-CN": "这项史料如何帮助我们研究「原住民结盟」？"
     },
@@ -3040,7 +3070,8 @@
     },
     "credit": "Wilhelm Sievers (1860 - 1921)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aztec_Indians_Mexico_Tlaxcalan_Cortez.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aztec_Indians_Mexico_Tlaxcalan_Cortez.jpg",
+    "recordDate": "1914"
   },
   {
     "id": "t6-source-662",
@@ -3065,7 +3096,7 @@
       "zh-CN": "图画抄本・用图像和符号编排传递资讯的手抄本。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate pictorial codex?",
+      "en": "What evidence does this source offer for the study of “Pictorial codex”?",
       "zh-HK": "這項史料如何幫助我們研究「圖畫抄本」？",
       "zh-CN": "这项史料如何帮助我们研究「图画抄本」？"
     },
@@ -3101,7 +3132,7 @@
       "zh-CN": "废奴・依法终止奴隶制度或奴隶买卖。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate abolition?",
+      "en": "What evidence does this source offer for the study of “Abolition”?",
       "zh-HK": "這項史料如何幫助我們研究「廢奴」？",
       "zh-CN": "这项史料如何帮助我们研究「废奴」？"
     },
@@ -3137,7 +3168,7 @@
       "zh-CN": "杯葛・有组织地拒绝购买或使用。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate boycott?",
+      "en": "What evidence does this source offer for the study of “Boycott”?",
       "zh-HK": "這項史料如何幫助我們研究「杯葛」？",
       "zh-CN": "这项史料如何帮助我们研究「杯葛」？"
     },
@@ -3173,7 +3204,7 @@
       "zh-CN": "大陆会议・美洲殖民地代表组成的议会。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate continental congress?",
+      "en": "What evidence does this source offer for the study of “Continental Congress”?",
       "zh-HK": "這項史料如何幫助我們研究「大陸會議」？",
       "zh-CN": "这项史料如何帮助我们研究「大陆会议」？"
     },
@@ -3209,7 +3240,7 @@
       "zh-CN": "海关执法・监管贸易及征收进口费的措施。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate customs enforcement?",
+      "en": "What evidence does this source offer for the study of “Customs enforcement”?",
       "zh-HK": "這項史料如何幫助我們研究「海關執法」？",
       "zh-CN": "这项史料如何帮助我们研究「海关执法」？"
     },
@@ -3245,7 +3276,7 @@
       "zh-CN": "政论小册子・就公共议题提出论点的短篇刊物。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate political pamphlet?",
+      "en": "What evidence does this source offer for the study of “Political pamphlet”?",
       "zh-HK": "這項史料如何幫助我們研究「政論小冊子」？",
       "zh-CN": "这项史料如何帮助我们研究「政论小册子」？"
     },
@@ -3256,7 +3287,8 @@
     },
     "credit": "John Dickinson, The Pennsylvania Chronicle",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dickinson%27s_Letter_III_in_The_Pennsylvania_Chronicle.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dickinson%27s_Letter_III_in_The_Pennsylvania_Chronicle.jpg",
+    "recordDate": "1767-12-14"
   },
   {
     "id": "t7-source-687",
@@ -3281,7 +3313,7 @@
       "zh-CN": "通讯委员会・各地交流政治消息的网络。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate committee of correspondence?",
+      "en": "What evidence does this source offer for the study of “Committee of correspondence”?",
       "zh-HK": "這項史料如何幫助我們研究「通訊委員會」？",
       "zh-CN": "这项史料如何帮助我们研究「通讯委员会」？"
     },
@@ -3317,7 +3349,7 @@
       "zh-CN": "拟人法・把抽象概念或地方描绘成人物。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate personification?",
+      "en": "What evidence does this source offer for the study of “Personification”?",
       "zh-HK": "這項史料如何幫助我們研究「擬人法」？",
       "zh-CN": "这项史料如何帮助我们研究「拟人法」？"
     },
@@ -3328,7 +3360,8 @@
     },
     "credit": "Scan by NYPL",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_able_doctor,_or_America_swallowing_the_bitter_draught_(NYPL_Hades-248165-425086)_(cropped).jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_able_doctor,_or_America_swallowing_the_bitter_draught_(NYPL_Hades-248165-425086)_(cropped).jpg",
+    "recordDate": "1774"
   },
   {
     "id": "t7-source-694",
@@ -3353,7 +3386,7 @@
       "zh-CN": "历史画・按历史事件构图的绘画。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate history painting?",
+      "en": "What evidence does this source offer for the study of “History painting”?",
       "zh-HK": "這項史料如何幫助我們研究「歷史畫」？",
       "zh-CN": "这项史料如何帮助我们研究「历史画」？"
     },
@@ -3389,7 +3422,7 @@
       "zh-CN": "历史地点・与重要历史活动有关的地点。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate historic site?",
+      "en": "What evidence does this source offer for the study of “Historic site”?",
       "zh-HK": "這項史料如何幫助我們研究「歷史地點」？",
       "zh-CN": "这项史料如何帮助我们研究「历史地点」？"
     },
@@ -3400,7 +3433,8 @@
     },
     "credit": "Beyond My Ken",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Declaration_House_Graff_House.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Declaration_House_Graff_House.jpg",
+    "recordDate": "2013-04-21"
   },
   {
     "id": "t7-source-712",
@@ -3425,7 +3459,7 @@
       "zh-CN": "自然权利・被认为人与生俱来的权利。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate natural rights?",
+      "en": "What evidence does this source offer for the study of “Natural rights”?",
       "zh-HK": "這項史料如何幫助我們研究「自然權利」？",
       "zh-CN": "这项史料如何帮助我们研究「自然权利」？"
     },
@@ -3436,7 +3470,8 @@
     },
     "credit": "Godfrey Kneller",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JohnLocke.png"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JohnLocke.png",
+    "recordDate": "1697"
   },
   {
     "id": "t7-source-716",
@@ -3461,7 +3496,7 @@
       "zh-CN": "被管治者同意・合法权力源于受管治人民的原则。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate consent of the governed?",
+      "en": "What evidence does this source offer for the study of “Consent of the governed”?",
       "zh-HK": "這項史料如何幫助我們研究「被管治者同意」？",
       "zh-CN": "这项史料如何帮助我们研究「被管治者同意」？"
     },
@@ -3472,7 +3507,8 @@
     },
     "credit": "Continental Congress",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:US-original-Declaration-1776.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:US-original-Declaration-1776.jpg",
+    "recordDate": "1776-07-04"
   },
   {
     "id": "t7-source-685",
@@ -3497,7 +3533,7 @@
       "zh-CN": "内战前线・一国内敌对军队直接交战的地带。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate civil war battlefront?",
+      "en": "What evidence does this source offer for the study of “Civil War battlefront”?",
       "zh-HK": "這項史料如何幫助我們研究「內戰前線」？",
       "zh-CN": "这项史料如何帮助我们研究「内战前线」？"
     },
@@ -3533,7 +3569,7 @@
       "zh-CN": "野战炮兵・支援陆军的机动火炮及操作人员。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate field artillery?",
+      "en": "What evidence does this source offer for the study of “Field artillery”?",
       "zh-HK": "這項史料如何幫助我們研究「野戰炮兵」？",
       "zh-CN": "这项史料如何帮助我们研究「野战炮兵」？"
     },
@@ -3544,7 +3580,8 @@
     },
     "credit": "James F. Gibson / Adam Cuerden",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tidball%27s_Battery,_near_Fair_Oaks,_Va._-_Lt._Robert_Clarke,_Capt._John_C._Tidball,_Lt._William_N._Dennison,_and_Capt._Alexander_C.M._Pennington.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tidball%27s_Battery,_near_Fair_Oaks,_Va._-_Lt._Robert_Clarke,_Capt._John_C._Tidball,_Lt._William_N._Dennison,_and_Capt._Alexander_C.M._Pennington.jpg",
+    "recordDate": "1862-06"
   },
   {
     "id": "t7-source-697",
@@ -3569,7 +3606,7 @@
       "zh-CN": "共和党・十九世纪五十年代成立、反对奴隶制扩张的美国政党。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate republican party?",
+      "en": "What evidence does this source offer for the study of “Republican Party”?",
       "zh-HK": "這項史料如何幫助我們研究「共和黨」？",
       "zh-CN": "这项史料如何帮助我们研究「共和党」？"
     },
@@ -3605,7 +3642,7 @@
       "zh-CN": "铁甲舰・以铁甲保护的战舰。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate ironclad?",
+      "en": "What evidence does this source offer for the study of “Ironclad”?",
       "zh-HK": "這項史料如何幫助我們研究「鐵甲艦」？",
       "zh-CN": "这项史料如何帮助我们研究「铁甲舰」？"
     },
@@ -3641,7 +3678,7 @@
       "zh-CN": "脱离联邦・成员州退出政治联盟。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate secession?",
+      "en": "What evidence does this source offer for the study of “Secession”?",
       "zh-HK": "這項史料如何幫助我們研究「脫離聯邦」？",
       "zh-CN": "这项史料如何帮助我们研究「脱离联邦」？"
     },
@@ -3652,7 +3689,8 @@
     },
     "credit": "Currier & Ives. Uploaded by Christophe cagé 12:52, 6 September 2006 (UTC)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombardment_of_Fort_Sumter.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombardment_of_Fort_Sumter.jpg",
+    "recordDate": "1861"
   },
   {
     "id": "t7-source-703",
@@ -3677,7 +3715,7 @@
       "zh-CN": "南部邦联・脱离联邦的蓄奴州组成的政府。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate confederacy?",
+      "en": "What evidence does this source offer for the study of “Confederacy”?",
       "zh-HK": "這項史料如何幫助我們研究「南部邦聯」？",
       "zh-CN": "这项史料如何帮助我们研究「南部邦联」？"
     },
@@ -3688,7 +3726,8 @@
     },
     "credit": "Mathew Benjamin Brady",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President-Jefferson-Davis.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President-Jefferson-Davis.jpg",
+    "recordDate": "1859"
   },
   {
     "id": "t7-source-705",
@@ -3713,7 +3752,7 @@
       "zh-CN": "选举权・在政治选举中投票的权利。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate suffrage?",
+      "en": "What evidence does this source offer for the study of “Suffrage”?",
       "zh-HK": "這項史料如何幫助我們研究「選舉權」？",
       "zh-CN": "这项史料如何帮助我们研究「选举权」？"
     },
@@ -3749,7 +3788,7 @@
       "zh-CN": "南北战争后重建・内战后重整政府及公民权的过程。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate reconstruction?",
+      "en": "What evidence does this source offer for the study of “Reconstruction”?",
       "zh-HK": "這項史料如何幫助我們研究「南北戰爭後重建」？",
       "zh-CN": "这项史料如何帮助我们研究「南北战争后重建」？"
     },
@@ -3785,7 +3824,7 @@
       "zh-CN": "赋予选举权・把投票权给予过往被排除的人。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate enfranchisement?",
+      "en": "What evidence does this source offer for the study of “Enfranchisement”?",
       "zh-HK": "這項史料如何幫助我們研究「賦予選舉權」？",
       "zh-CN": "这项史料如何帮助我们研究「赋予选举权」？"
     },
@@ -3796,6 +3835,7 @@
     },
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FreedmenVotingInNewOrleans1867.jpeg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FreedmenVotingInNewOrleans1867.jpeg",
+    "recordDate": "1867"
   }
 ]

@@ -2120,5 +2120,281 @@
       }
     ],
     "paths": []
+  },
+  {
+    "id": "t8-study-0",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "base": "pearl-river-delta",
+    "era": {
+      "en": "1757–1841",
+      "zh-HK": "1757–1841",
+      "zh-CN": "1757–1841"
+    },
+    "label": {
+      "en": "From Canton trade to a colonial port",
+      "zh-HK": "從廣州貿易到殖民港口",
+      "zh-CN": "从广州贸易到殖民港口"
+    },
+    "title": {
+      "en": "From Canton trade to a colonial port",
+      "zh-HK": "從廣州貿易到殖民港口",
+      "zh-CN": "从广州贸易到殖民港口"
+    },
+    "reading": {
+      "en": "The Qing restricted Western maritime trade to Guangzhou.",
+      "zh-HK": "清廷限制西方商人只可在廣州進行海上貿易。",
+      "zh-CN": "清廷限制西方商人只可在广州进行海上贸易。"
+    },
+    "question": {
+      "en": "How did the location of British trading facilities change?",
+      "zh-HK": "英國商貿據點的位置如何改變？",
+      "zh-CN": "英国商贸据点的位置如何改变？"
+    },
+    "answer": {
+      "en": "British merchants had rented premises near Guangzhou and used Macao. Control of Hong Kong Island gave Britain a base at the mouth of the estuary under its own administration.",
+      "zh-HK": "英商原在廣州附近租用商館，也以澳門為基地。控制香港島讓英國在珠江口擁有自行管治的據點。",
+      "zh-CN": "英商原在广州附近租用商馆，也以澳门为基地。控制香港岛让英国在珠江口拥有自行管治的据点。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 102.2,
+        "y": 55.8,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Guangzhou",
+          "zh-HK": "廣州",
+          "zh-CN": "广州"
+        }
+      },
+      {
+        "type": "site",
+        "x": 164.4,
+        "y": 250.1,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Macao",
+          "zh-HK": "澳門",
+          "zh-CN": "澳门"
+        }
+      },
+      {
+        "type": "site",
+        "x": 302.2,
+        "y": 231.5,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Victoria",
+          "zh-HK": "維多利亞城",
+          "zh-CN": "维多利亚城"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t8-study-1",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "base": "hong-kong-20c",
+    "era": {
+      "en": "1863–1898",
+      "zh-HK": "1863–1898",
+      "zh-CN": "1863–1898"
+    },
+    "label": {
+      "en": "Linking the two shores",
+      "zh-HK": "連接兩岸",
+      "zh-CN": "连接两岸"
+    },
+    "title": {
+      "en": "Linking the two shores",
+      "zh-HK": "連接兩岸",
+      "zh-CN": "连接两岸"
+    },
+    "reading": {
+      "en": "Steam shipping increased demand for repairs.",
+      "zh-HK": "輪船運輸增加維修需求。",
+      "zh-CN": "轮船运输增加维修需求。"
+    },
+    "question": {
+      "en": "Why did steam transport create work on both sides of the harbour?",
+      "zh-HK": "輪船運輸為何在海港兩岸創造就業機會？",
+      "zh-CN": "轮船运输为何在海港两岸创造就业机会？"
+    },
+    "answer": {
+      "en": "Ships needed repair yards, fuel and cargo handlers. Ferries also carried workers and customers between commercial districts and the developing Kowloon shore.",
+      "zh-HK": "輪船需要船塢、燃料和裝卸工人。渡輪又接載工人與顧客往來商業區和發展中的九龍海旁。",
+      "zh-CN": "轮船需要船坞、燃料和装卸工人。渡轮又接载工人与顾客往来商业区和发展中的九龙海旁。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 213.3,
+        "y": 214.8,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Central",
+          "zh-HK": "中環",
+          "zh-CN": "中环"
+        }
+      },
+      {
+        "type": "site",
+        "x": 234.9,
+        "y": 197.5,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Hung Hom",
+          "zh-HK": "紅磡",
+          "zh-CN": "红磡"
+        }
+      },
+      {
+        "type": "site",
+        "x": 222.2,
+        "y": 205.5,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Tsim Sha Tsui",
+          "zh-HK": "尖沙咀",
+          "zh-CN": "尖沙咀"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t8-study-2",
+    "topicId": "hong-kong-late-19th",
+    "section": "local-organisations",
+    "base": "hong-kong-20c",
+    "era": {
+      "en": "c.1847–1903",
+      "zh-HK": "c.1847–1903",
+      "zh-CN": "c.1847–1903"
+    },
+    "label": {
+      "en": "Health and trust in western Victoria",
+      "zh-HK": "維多利亞城西部的衞生與信任",
+      "zh-CN": "维多利亚城西部的衞生与信任"
+    },
+    "title": {
+      "en": "Health and trust in western Victoria",
+      "zh-HK": "維多利亞城西部的衞生與信任",
+      "zh-CN": "维多利亚城西部的衞生与信任"
+    },
+    "reading": {
+      "en": "Chinese merchants supported a temple on Hollywood Road.",
+      "zh-HK": "華商支持在荷李活道建廟。",
+      "zh-CN": "华商支持在荷李活道建庙。"
+    },
+    "question": {
+      "en": "How could proximity help local organisations respond to disease?",
+      "zh-HK": "地理上的接近如何幫助地方組織應付疫症？",
+      "zh-CN": "地理上的接近如何帮助地方组织应付疫症？"
+    },
+    "answer": {
+      "en": "Tung Wah directors had contacts among residents near Tai Ping Shan. Officials needed intermediaries who understood family fears about removal and burial.",
+      "zh-HK": "東華值理與太平山一帶居民有聯繫。官員需要了解家屬對隔離及安葬憂慮的中介人。",
+      "zh-CN": "东华值理与太平山一带居民有联系。官员需要了解家属对隔离及安葬忧虑的中介人。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 208.3,
+        "y": 213.4,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Tai Ping Shan",
+          "zh-HK": "太平山區",
+          "zh-CN": "太平山区"
+        }
+      },
+      {
+        "type": "site",
+        "x": 206.3,
+        "y": 212.7,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Tung Wah",
+          "zh-HK": "東華醫院",
+          "zh-CN": "东华医院"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t8-study-3",
+    "topicId": "hong-kong-late-19th",
+    "section": "minorities",
+    "base": "hong-kong-20c",
+    "era": {
+      "en": "1842–1890",
+      "zh-HK": "1842–1890",
+      "zh-CN": "1842–1890"
+    },
+    "label": {
+      "en": "Schools and community networks",
+      "zh-HK": "學校與社群網絡",
+      "zh-CN": "学校与社群网络"
+    },
+    "title": {
+      "en": "Schools and community networks",
+      "zh-HK": "學校與社群網絡",
+      "zh-CN": "学校与社群网络"
+    },
+    "reading": {
+      "en": "A school established in Macao relocated to Morrison Hill.",
+      "zh-HK": "原設於澳門的學堂遷至摩理臣山。",
+      "zh-CN": "原设于澳门的学堂迁至摩理臣山。"
+    },
+    "question": {
+      "en": "Who provided opportunities for education in the colony?",
+      "zh-HK": "誰為殖民地居民提供教育機會？",
+      "zh-CN": "谁为殖民地居民提供教育机会？"
+    },
+    "answer": {
+      "en": "Mission societies, the government and individual donors established schools. Fees, language and gender shaped which families could use them.",
+      "zh-HK": "傳教團體、政府和個人捐助者均有辦學。學費、語言與性別影響哪些家庭能夠入學。",
+      "zh-CN": "传教团体、政府和个人捐助者均有办学。学费、语言与性别影响哪些家庭能够入学。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 228.6,
+        "y": 220.6,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Morrison Hill",
+          "zh-HK": "摩理臣山",
+          "zh-CN": "摩理臣山"
+        }
+      },
+      {
+        "type": "site",
+        "x": 211.4,
+        "y": 212.7,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Gough Street",
+          "zh-HK": "歌賦街",
+          "zh-CN": "歌赋街"
+        }
+      }
+    ],
+    "paths": []
   }
 ]

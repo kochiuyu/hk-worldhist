@@ -1,0 +1,13 @@
+---
+import type { PictureStudy, Locale } from '../lib/types';
+interface Props { picture: PictureStudy; locale: Locale }
+const { picture, locale } = Astro.props;
+const cc = /^CC (BY(?:-SA)?) ([\d.]+)( IGO)?$/.exec(picture.licence);
+const licenceUrl = cc
+  ? `https://creativecommons.org/licenses/${cc[1].toLowerCase()}/${cc[2]}/${cc[3] ? 'igo/' : ''}`
+  : picture.licence === 'CC0' ? 'https://creativecommons.org/publicdomain/zero/1.0/' : undefined;
+const dateLabel = {en:'Date in source record', 'zh-HK':'來源所列日期', 'zh-CN':'来源所列日期'};
+---
+<a href={picture.sourceUrl}>{picture.credit}</a>
+{picture.recordDate && <> · {dateLabel[locale]} <time datetime={picture.recordDate}>{picture.recordDate}</time></>}
+ · {licenceUrl ? <a href={licenceUrl} rel="license">{picture.licence}</a> : picture.licence}

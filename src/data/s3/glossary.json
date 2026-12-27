@@ -3107,5 +3107,1049 @@
       "zh-CN": "刘德华在电影颁奖礼接受访问"
     },
     "pictureId": "t12-source-998"
+  },
+  {
+    "id": "concept-t9-source-157",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "pre-wwi-relations",
+    "term": {
+      "en": "Balkan Wars",
+      "zh-HK": "巴爾幹戰爭",
+      "zh-CN": "巴尔干战争"
+    },
+    "short": {
+      "en": "Two conflicts in 1912–13 over territories in south-eastern Europe.",
+      "zh-HK": "1912至1913年間爭奪歐洲東南部領土的兩次戰爭。",
+      "zh-CN": "1912至1913年间争夺欧洲东南部领土的两次战争。"
+    },
+    "definition": {
+      "en": "Serbia gained territory, alarming Austria-Hungary. Rivalry over influence among South Slavs intensified before the Sarajevo assassination.",
+      "zh-HK": "塞爾維亞取得領土，令奧匈帝國不安。薩拉熱窩暗殺前，雙方爭奪南斯拉夫人支持的角力加劇。",
+      "zh-CN": "塞尔维亚取得领土，令奥匈帝国不安。萨拉热窝暗杀前，双方争夺南斯拉夫人支持的角力加剧。"
+    },
+    "example": {
+      "en": "Serbia after the Balkan Wars, 1913",
+      "zh-HK": "巴爾幹戰爭後的塞爾維亞，1913",
+      "zh-CN": "巴尔干战争后的塞尔维亚，1913"
+    },
+    "pictureId": "t9-source-157"
+  },
+  {
+    "id": "concept-t9-source-140",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "pre-wwi-relations",
+    "term": {
+      "en": "Dual monarchy",
+      "zh-HK": "二元君主國",
+      "zh-CN": "二元君主国"
+    },
+    "short": {
+      "en": "Two political units sharing a monarch and some common institutions.",
+      "zh-HK": "兩個政治單位共戴一君並共享部分機構的體制。",
+      "zh-CN": "两个政治单位共戴一君并共享部分机构的体制。"
+    },
+    "definition": {
+      "en": "Austria and Hungary had separate parliaments after 1867 but shared foreign policy. Other national groups sought greater autonomy.",
+      "zh-HK": "1867年後奧地利與匈牙利各有議會，共同處理外交。其他民族也爭取更大自治權。",
+      "zh-CN": "1867年后奥地利与匈牙利各有议会，共同处理外交。其他民族也争取更大自治权。"
+    },
+    "example": {
+      "en": "Franz Joseph in uniform",
+      "zh-HK": "身穿軍服的法蘭茲約瑟夫",
+      "zh-CN": "身穿军服的法兰兹约瑟夫"
+    },
+    "pictureId": "t9-source-140"
+  },
+  {
+    "id": "concept-t9-source-142",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "pre-wwi-relations",
+    "term": {
+      "en": "Naval arms race",
+      "zh-HK": "海軍軍備競賽",
+      "zh-CN": "海军军备竞赛"
+    },
+    "short": {
+      "en": "Competition to expand the size or power of rival fleets.",
+      "zh-HK": "競相擴大艦隊規模或提升海軍實力。",
+      "zh-CN": "竞相扩大舰队规模或提升海军实力。"
+    },
+    "definition": {
+      "en": "British and German battleship building created mutual suspicion. Each government could describe its own programme as defensive.",
+      "zh-HK": "英德建造戰艦引起互相猜疑。兩國政府都可以把本身的計劃形容為防衞措施。",
+      "zh-CN": "英德建造战舰引起互相猜疑。两国政府都可以把本身的计划形容为防衞措施。"
+    },
+    "example": {
+      "en": "Kaiser Wilhelm II",
+      "zh-HK": "德皇威廉二世",
+      "zh-CN": "德皇威廉二世"
+    },
+    "pictureId": "t9-source-142"
+  },
+  {
+    "id": "concept-t9-source-155",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "pre-wwi-relations",
+    "term": {
+      "en": "Mobilisation",
+      "zh-HK": "動員",
+      "zh-CN": "动员"
+    },
+    "short": {
+      "en": "Preparing troops and resources for military action.",
+      "zh-HK": "調集軍隊及資源以準備軍事行動。",
+      "zh-CN": "调集军队及资源以准备军事行动。"
+    },
+    "definition": {
+      "en": "Russian orders in July 1914 alarmed German leaders. Railway schedules made commanders fear that waiting would give a rival a decisive head start.",
+      "zh-HK": "1914年七月俄國的命令令德國領袖不安。鐵路調度時間表令指揮官擔心等待會讓對方搶佔先機。",
+      "zh-CN": "1914年七月俄国的命令令德国领袖不安。铁路调度时间表令指挥官担心等待会让对方抢占先机。"
+    },
+    "example": {
+      "en": "Tsar Nicholas II",
+      "zh-HK": "沙皇尼古拉二世",
+      "zh-CN": "沙皇尼古拉二世"
+    },
+    "pictureId": "t9-source-155"
+  },
+  {
+    "id": "concept-t9-source-138",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wwi-outbreak",
+    "term": {
+      "en": "Political assassination",
+      "zh-HK": "政治暗殺",
+      "zh-CN": "政治暗杀"
+    },
+    "short": {
+      "en": "Targeted killing of a public figure for political reasons.",
+      "zh-HK": "出於政治動機蓄意殺害公眾人物。",
+      "zh-CN": "出于政治动机蓄意杀害公众人物。"
+    },
+    "definition": {
+      "en": "The killing of Franz Ferdinand triggered a diplomatic crisis. An illustration of the attack cannot explain why several governments chose war.",
+      "zh-HK": "斐迪南大公遇刺觸發外交危機。襲擊插圖無法解釋多國政府為何選擇開戰。",
+      "zh-CN": "斐迪南大公遇刺触发外交危机。袭击插图无法解释多国政府为何选择开战。"
+    },
+    "example": {
+      "en": "Illustrated report of Sarajevo, 1914",
+      "zh-HK": "1914年薩拉熱窩事件畫報",
+      "zh-CN": "1914年萨拉热窝事件画报"
+    },
+    "pictureId": "t9-source-138"
+  },
+  {
+    "id": "concept-t9-source-100",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wwi-outbreak",
+    "term": {
+      "en": "Collective blame",
+      "zh-HK": "集體歸罪",
+      "zh-CN": "集体归罪"
+    },
+    "short": {
+      "en": "Holding a whole community responsible for actions of individuals.",
+      "zh-HK": "把個人的行為歸咎整個社群。",
+      "zh-CN": "把个人的行为归咎整个社群。"
+    },
+    "definition": {
+      "en": "After the assassination crowds attacked Serb property in Sarajevo. Damage to shops records reprisals against people with no proven involvement.",
+      "zh-HK": "暗殺後人群襲擊薩拉熱窩塞族人的財產。店舖受損反映未證實涉案者也遭報復。",
+      "zh-CN": "暗杀后人群袭击萨拉热窝塞族人的财产。店舖受损反映未证实涉案者也遭报复。"
+    },
+    "example": {
+      "en": "Sarajevo after attacks on Serb property, June 1914",
+      "zh-HK": "1914年6月薩拉熱窩塞族財產遇襲後",
+      "zh-CN": "1914年6月萨拉热窝塞族财产遇袭后"
+    },
+    "pictureId": "t9-source-100"
+  },
+  {
+    "id": "concept-t9-source-146",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wwi-outbreak",
+    "term": {
+      "en": "Ultimatum",
+      "zh-HK": "最後通牒",
+      "zh-CN": "最后通牒"
+    },
+    "short": {
+      "en": "A final demand backed by a threatened consequence and deadline.",
+      "zh-HK": "訂有期限並威脅採取行動的最後要求。",
+      "zh-CN": "订有期限并威胁采取行动的最后要求。"
+    },
+    "definition": {
+      "en": "Austria-Hungary demanded involvement in investigations inside Serbia. Accepting such a demand raised questions about Serbian sovereignty.",
+      "zh-HK": "奧匈要求參與塞爾維亞境內的調查。接受這項要求涉及塞爾維亞主權問題。",
+      "zh-CN": "奥匈要求参与塞尔维亚境内的调查。接受这项要求涉及塞尔维亚主权问题。"
+    },
+    "example": {
+      "en": "The accused at the Sarajevo trial, 1914",
+      "zh-HK": "1914年薩拉熱窩案被告",
+      "zh-CN": "1914年萨拉热窝案被告"
+    },
+    "pictureId": "t9-source-146"
+  },
+  {
+    "id": "concept-t9-source-147",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wwi-outbreak",
+    "term": {
+      "en": "Enemy stereotype",
+      "zh-HK": "敵國刻板印象",
+      "zh-CN": "敌国刻板印象"
+    },
+    "short": {
+      "en": "A simplified image assigning fixed traits to an opposing population.",
+      "zh-HK": "把敵方民眾描繪成具有固定特徵的簡化形象。",
+      "zh-CN": "把敌方民众描绘成具有固定特征的简化形象。"
+    },
+    "definition": {
+      "en": "A cartoon can reveal the prejudices a publisher expected readers to recognise. It is unreliable evidence of the conduct of an entire people.",
+      "zh-HK": "漫畫反映出版者預期讀者熟悉的偏見。用它推斷整個民族的行為並不可靠。",
+      "zh-CN": "漫画反映出版者预期读者熟悉的偏见。用它推断整个民族的行为并不可靠。"
+    },
+    "example": {
+      "en": "Anti-Serbian wartime cartoon",
+      "zh-HK": "戰時反塞爾維亞漫畫",
+      "zh-CN": "战时反塞尔维亚漫画"
+    },
+    "pictureId": "t9-source-147"
+  },
+  {
+    "id": "concept-t9-source-116",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wwi-outbreak",
+    "term": {
+      "en": "Schlieffen Plan",
+      "zh-HK": "施里芬計劃",
+      "zh-CN": "施里芬计划"
+    },
+    "short": {
+      "en": "German strategy to defeat France quickly before concentrating on Russia.",
+      "zh-HK": "德國計劃迅速擊敗法國後集中對付俄國的戰略。",
+      "zh-CN": "德国计划迅速击败法国后集中对付俄国的战略。"
+    },
+    "definition": {
+      "en": "The modified plan used in 1914 took German troops through neutral Belgium. Britain cited the invasion when entering the war.",
+      "zh-HK": "1914年採用的修訂方案使德軍經過中立國比利時。英國參戰時援引了這場入侵。",
+      "zh-CN": "1914年采用的修订方案使德军经过中立国比利时。英国参战时援引了这场入侵。"
+    },
+    "example": {
+      "en": "German soldiers travelling by rail, 1914",
+      "zh-HK": "1914年乘火車出發的德軍",
+      "zh-CN": "1914年乘火车出发的德军"
+    },
+    "pictureId": "t9-source-116"
+  },
+  {
+    "id": "concept-t9-source-103",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wwi-outbreak",
+    "term": {
+      "en": "War of attrition",
+      "zh-HK": "消耗戰",
+      "zh-CN": "消耗战"
+    },
+    "short": {
+      "en": "A strategy of wearing down an opponent’s people and resources.",
+      "zh-HK": "逐步耗盡敵方人力和物資的戰略。",
+      "zh-CN": "逐步耗尽敌方人力和物资的战略。"
+    },
+    "definition": {
+      "en": "At Verdun both armies suffered heavy losses over months. Territory gained alone gives a poor measure of the cost of fighting.",
+      "zh-HK": "凡爾登戰事歷時多月，雙方傷亡慘重。僅看所得土地難以衡量作戰代價。",
+      "zh-CN": "凡尔登战事历时多月，双方伤亡惨重。仅看所得土地难以衡量作战代价。"
+    },
+    "example": {
+      "en": "French troops at Verdun, 1916",
+      "zh-HK": "1916年凡爾登的法軍",
+      "zh-CN": "1916年凡尔登的法军"
+    },
+    "pictureId": "t9-source-103"
+  },
+  {
+    "id": "concept-t9-source-102",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wwi-outbreak",
+    "term": {
+      "en": "Imperial manpower",
+      "zh-HK": "帝國人力資源",
+      "zh-CN": "帝国人力资源"
+    },
+    "short": {
+      "en": "Soldiers and workers recruited across an empire.",
+      "zh-HK": "在帝國各地招募的士兵和工人。",
+      "zh-CN": "在帝国各地招募的士兵和工人。"
+    },
+    "definition": {
+      "en": "Campaigns beyond Europe relied on people familiar with local transport, terrain and languages. Their motives varied with pay, obligation and political hopes.",
+      "zh-HK": "歐洲以外的戰役依靠熟悉當地交通、地形和語言的人員。報酬、義務和政治期望都影響參與動機。",
+      "zh-CN": "欧洲以外的战役依靠熟悉当地交通、地形和语言的人员。报酬、义务和政治期望都影响参与动机。"
+    },
+    "example": {
+      "en": "Arab Camel Corps, 1916",
+      "zh-HK": "1916年阿拉伯駱駝部隊",
+      "zh-CN": "1916年阿拉伯骆驼部队"
+    },
+    "pictureId": "t9-source-102"
+  },
+  {
+    "id": "concept-t9-source-124",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "Council of Four",
+      "zh-HK": "四巨頭會議",
+      "zh-CN": "四巨头会议"
+    },
+    "short": {
+      "en": "The leaders of Britain, France, Italy and the US negotiating peace in Paris.",
+      "zh-HK": "英法意美四國領袖在巴黎磋商和約的會議。",
+      "zh-CN": "英法意美四国领袖在巴黎磋商和约的会议。"
+    },
+    "definition": {
+      "en": "A small group took key decisions affecting many territories. Other delegations petitioned the negotiators without equal access to deliberations.",
+      "zh-HK": "少數領袖作出影響眾多地區的重要決策。其他代表團可提出請願，卻沒有平等參與商議的機會。",
+      "zh-CN": "少数领袖作出影响众多地区的重要决策。其他代表团可提出请愿，却没有平等参与商议的机会。"
+    },
+    "example": {
+      "en": "Council of Four in Paris, 1919",
+      "zh-HK": "1919年巴黎四巨頭",
+      "zh-CN": "1919年巴黎四巨头"
+    },
+    "pictureId": "t9-source-124"
+  },
+  {
+    "id": "concept-t9-source-128",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "Reparations",
+      "zh-HK": "戰爭賠償",
+      "zh-CN": "战争赔偿"
+    },
+    "short": {
+      "en": "Payments required to compensate for wartime damage.",
+      "zh-HK": "為補償戰爭損失而須支付的款項。",
+      "zh-CN": "为补偿战争损失而须支付的款项。"
+    },
+    "definition": {
+      "en": "The Versailles settlement established Germany’s obligation. The amount was fixed later in 1921, an important distinction when dating the dispute.",
+      "zh-HK": "凡爾賽和約確立德國的賠償責任，金額其後於1921年才釐定。研究爭議時間時須分清兩者。",
+      "zh-CN": "凡尔赛和约确立德国的赔偿责任，金额其后于1921年才厘定。研究争议时间时须分清两者。"
+    },
+    "example": {
+      "en": "David Lloyd George",
+      "zh-HK": "勞合佐治",
+      "zh-CN": "劳合佐治"
+    },
+    "pictureId": "t9-source-128"
+  },
+  {
+    "id": "concept-t9-source-135",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "Official war art",
+      "zh-HK": "官方戰爭藝術",
+      "zh-CN": "官方战争艺术"
+    },
+    "short": {
+      "en": "Art commissioned by public authorities to record conflict or its aftermath.",
+      "zh-HK": "由政府委託創作，記錄戰爭或戰後情況的藝術作品。",
+      "zh-CN": "由政府委托创作，记录战争或战后情况的艺术作品。"
+    },
+    "definition": {
+      "en": "Orpen used the mirrors and architecture to frame the delegates. The composition invites interpretation even when named participants can be identified.",
+      "zh-HK": "奧本利用鏡面和建築襯托代表。即使人物身分可辨，構圖仍有詮釋空間。",
+      "zh-CN": "奥本利用镜面和建筑衬托代表。即使人物身分可辨，构图仍有诠释空间。"
+    },
+    "example": {
+      "en": "Orpen’s painting of the signing at Versailles",
+      "zh-HK": "奧本筆下的凡爾賽簽約場景",
+      "zh-CN": "奥本笔下的凡尔赛签约场景"
+    },
+    "pictureId": "t9-source-135"
+  },
+  {
+    "id": "concept-t9-source-143",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "War guilt clause",
+      "zh-HK": "戰爭罪責條款",
+      "zh-CN": "战争罪责条款"
+    },
+    "short": {
+      "en": "Common name for Article 231 of the Treaty of Versailles.",
+      "zh-HK": "凡爾賽和約第二百三十一條的通稱。",
+      "zh-CN": "凡尔赛和约第二百三十一条的通称。"
+    },
+    "definition": {
+      "en": "The article provided a basis for compensation from Germany and its allies. Many Germans understood it as an accusation of sole moral guilt.",
+      "zh-HK": "條文為要求德國及其盟國賠償提供依據。許多德國人理解為指控德國須獨負道德罪責。",
+      "zh-CN": "条文为要求德国及其盟国赔偿提供依据。许多德国人理解为指控德国须独负道德罪责。"
+    },
+    "example": {
+      "en": "Berlin protest against the peace terms, May 1919",
+      "zh-HK": "1919年5月柏林反對和約條款的示威",
+      "zh-CN": "1919年5月柏林反对和约条款的示威"
+    },
+    "pictureId": "t9-source-143"
+  },
+  {
+    "id": "concept-t9-source-226",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "Lobbying",
+      "zh-HK": "游說",
+      "zh-CN": "游说"
+    },
+    "short": {
+      "en": "Organised efforts to influence people who make decisions.",
+      "zh-HK": "有組織地向決策者施加影響的行動。",
+      "zh-CN": "有组织地向决策者施加影响的行动。"
+    },
+    "definition": {
+      "en": "Women’s groups meeting in Paris pressed for labour protections and political rights despite their limited role in official negotiations.",
+      "zh-HK": "婦女團體在巴黎爭取勞工保障及政治權利，儘管她們參與正式談判的機會有限。",
+      "zh-CN": "妇女团体在巴黎争取劳工保障及政治权利，尽管她们参与正式谈判的机会有限。"
+    },
+    "example": {
+      "en": "Inter-Allied Women’s Conference, 1919",
+      "zh-HK": "1919年協約國婦女會議",
+      "zh-CN": "1919年协约国妇女会议"
+    },
+    "pictureId": "t9-source-226"
+  },
+  {
+    "id": "concept-t9-source-208",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "Internationalism",
+      "zh-HK": "國際主義",
+      "zh-CN": "国际主义"
+    },
+    "short": {
+      "en": "Belief that states should cooperate through shared rules and institutions.",
+      "zh-HK": "主張國家透過共同規則與制度合作的理念。",
+      "zh-CN": "主张国家透过共同规则与制度合作的理念。"
+    },
+    "definition": {
+      "en": "US campaigners urged support for a League. A printed appeal shows an attempt to persuade readers, while Senate votes show the political limits of that campaign.",
+      "zh-HK": "美國倡議者呼籲支持國聯。印刷品反映說服讀者的嘗試，參議院投票則顯示運動的政治限制。",
+      "zh-CN": "美国倡议者呼吁支持国联。印刷品反映说服读者的尝试，参议院投票则显示运动的政治限制。"
+    },
+    "example": {
+      "en": "American newspaper appeal for a League, 1918",
+      "zh-HK": "1918年美國報章支持成立國聯的呼籲",
+      "zh-CN": "1918年美国报章支持成立国联的呼吁"
+    },
+    "pictureId": "t9-source-208"
+  },
+  {
+    "id": "concept-t9-source-236",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "versailles-interwar",
+    "term": {
+      "en": "Successor state",
+      "zh-HK": "繼承國",
+      "zh-CN": "继承国"
+    },
+    "short": {
+      "en": "A state assuming authority over part or all of a former state’s territory.",
+      "zh-HK": "在舊國部分或全部領土上接掌管治的國家。",
+      "zh-CN": "在旧国部分或全部领土上接掌管治的国家。"
+    },
+    "definition": {
+      "en": "Czechoslovakia emerged from former Habsburg lands. New borders left minorities on either side, complicating claims to national self-rule.",
+      "zh-HK": "捷克斯洛伐克從哈布斯堡王朝舊地建立。新邊界兩旁仍有少數民族，令民族自治主張更複雜。",
+      "zh-CN": "捷克斯洛伐克从哈布斯堡王朝旧地建立。新边界两旁仍有少数民族，令民族自治主张更复杂。"
+    },
+    "example": {
+      "en": "Europe in 1914 and 1924",
+      "zh-HK": "1914年與1924年的歐洲",
+      "zh-CN": "1914年与1924年的欧洲"
+    },
+    "pictureId": "t9-source-236"
+  },
+  {
+    "id": "concept-t9-source-164",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Mukden Incident",
+      "zh-HK": "九一八事變",
+      "zh-CN": "九一八事变"
+    },
+    "short": {
+      "en": "The 1931 railway explosion used as a pretext for Japanese military expansion in Manchuria.",
+      "zh-HK": "1931年日軍藉以擴大侵佔東北的鐵路爆炸事件。",
+      "zh-CN": "1931年日军借以扩大侵占东北的铁路爆炸事件。"
+    },
+    "definition": {
+      "en": "Officers of the Kwantung Army staged the explosion near Shenyang. The subsequent occupation tested the League’s ability to reverse aggression.",
+      "zh-HK": "關東軍軍官在瀋陽附近策劃爆炸。隨後的佔領考驗國聯制止侵略的能力。",
+      "zh-CN": "关东军军官在沈阳附近策划爆炸。随后的占领考验国联制止侵略的能力。"
+    },
+    "example": {
+      "en": "Japanese cavalry entering Mukden, 1931",
+      "zh-HK": "1931年日軍騎兵進入瀋陽",
+      "zh-CN": "1931年日军骑兵进入沈阳"
+    },
+    "pictureId": "t9-source-164"
+  },
+  {
+    "id": "concept-t9-source-118",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Fascism",
+      "zh-HK": "法西斯主義",
+      "zh-CN": "法西斯主义"
+    },
+    "short": {
+      "en": "An authoritarian ultranationalist movement hostile to pluralist democracy.",
+      "zh-HK": "反對多元民主的極端民族主義威權運動。",
+      "zh-CN": "反对多元民主的极端民族主义威权运动。"
+    },
+    "definition": {
+      "en": "Mussolini used party violence, censorship and mass ceremonies to marginalise opponents and project unity in Italy.",
+      "zh-HK": "墨索里尼利用黨派暴力、新聞審查和群眾儀式排擠反對者，展示意大利團結的形象。",
+      "zh-CN": "墨索里尼利用党派暴力、新闻审查和群众仪式排挤反对者，展示意大利团结的形象。"
+    },
+    "example": {
+      "en": "Mussolini reviewing troops",
+      "zh-HK": "墨索里尼檢閱軍隊",
+      "zh-CN": "墨索里尼检阅军队"
+    },
+    "pictureId": "t9-source-118"
+  },
+  {
+    "id": "concept-t9-source-238",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Munich Agreement",
+      "zh-HK": "慕尼黑協定",
+      "zh-CN": "慕尼黑协定"
+    },
+    "short": {
+      "en": "The September 1938 settlement allowing Germany to take the Sudetenland.",
+      "zh-HK": "1938年九月容許德國取得蘇台德地區的協議。",
+      "zh-CN": "1938年九月容许德国取得苏台德地区的协议。"
+    },
+    "definition": {
+      "en": "The document Chamberlain displayed on his return was a separate Anglo-German declaration. Captions can easily confuse the two texts.",
+      "zh-HK": "張伯倫回國展示的文件是另一份英德宣言。圖片說明容易混淆兩份文本。",
+      "zh-CN": "张伯伦回国展示的文件是另一份英德宣言。图片说明容易混淆两份文本。"
+    },
+    "example": {
+      "en": "Chamberlain holding the Anglo-German declaration, 1938",
+      "zh-HK": "1938年張伯倫高舉英德宣言",
+      "zh-CN": "1938年张伯伦高举英德宣言"
+    },
+    "pictureId": "t9-source-238"
+  },
+  {
+    "id": "concept-t9-source-298",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Sudetenland",
+      "zh-HK": "蘇台德地區",
+      "zh-CN": "苏台德地区"
+    },
+    "short": {
+      "en": "Borderlands of Czechoslovakia with a large German-speaking population.",
+      "zh-HK": "捷克斯洛伐克有大量德語人口的邊境地區。",
+      "zh-CN": "捷克斯洛伐克有大量德语人口的边境地区。"
+    },
+    "definition": {
+      "en": "Loss of the region also meant loss of fortifications and industrial resources. Its strategic importance extended beyond language politics.",
+      "zh-HK": "失去地區也意味失去防禦工事和工業資源。其戰略重要性超越語言政治。",
+      "zh-CN": "失去地区也意味失去防御工事和工业资源。其战略重要性超越语言政治。"
+    },
+    "example": {
+      "en": "Edvard Beneš of Czechoslovakia",
+      "zh-HK": "捷克斯洛伐克的貝奈斯",
+      "zh-CN": "捷克斯洛伐克的贝奈斯"
+    },
+    "pictureId": "t9-source-298"
+  },
+  {
+    "id": "concept-t9-source-168",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Urban warfare",
+      "zh-HK": "城市戰",
+      "zh-CN": "城市战"
+    },
+    "short": {
+      "en": "Combat fought through streets and built-up districts.",
+      "zh-HK": "在街道及密集市區進行的戰鬥。",
+      "zh-CN": "在街道及密集市区进行的战斗。"
+    },
+    "definition": {
+      "en": "In Shanghai in 1937, fighting in industrial and residential districts endangered workers, families and transport infrastructure at once.",
+      "zh-HK": "1937年上海工業區和住宅區發生戰鬥，同時危及工人、家庭與交通設施。",
+      "zh-CN": "1937年上海工业区和住宅区发生战斗，同时危及工人、家庭与交通设施。"
+    },
+    "example": {
+      "en": "A Chinese position in Shanghai, 1937",
+      "zh-HK": "1937年上海的中國守軍據點",
+      "zh-CN": "1937年上海的中国守军据点"
+    },
+    "pictureId": "t9-source-168"
+  },
+  {
+    "id": "concept-t9-source-122",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Battle of Taierzhuang",
+      "zh-HK": "台兒莊戰役",
+      "zh-CN": "台儿庄战役"
+    },
+    "short": {
+      "en": "A major Chinese battlefield victory against Japan in spring 1938.",
+      "zh-HK": "1938年春中國軍隊抗日的重要勝仗。",
+      "zh-CN": "1938年春中国军队抗日的重要胜仗。"
+    },
+    "definition": {
+      "en": "The victory raised morale after successive retreats. Japan’s later capture of Xuzhou shows why a local success cannot determine the course of an entire campaign.",
+      "zh-HK": "接連撤退後的勝利鼓舞士氣。日軍其後佔領徐州，反映局部勝利未能決定整場戰役的走向。",
+      "zh-CN": "接连撤退后的胜利鼓舞士气。日军其后占领徐州，反映局部胜利未能决定整场战役的走向。"
+    },
+    "example": {
+      "en": "Chinese troops at Taierzhuang, 1938",
+      "zh-HK": "1938年台兒莊的中國軍人",
+      "zh-CN": "1938年台儿庄的中国军人"
+    },
+    "pictureId": "t9-source-122"
+  },
+  {
+    "id": "concept-t9-source-186",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Garrison",
+      "zh-HK": "駐軍",
+      "zh-CN": "驻军"
+    },
+    "short": {
+      "en": "Troops stationed to defend a particular place.",
+      "zh-HK": "派駐特定地點執行防守任務的軍隊。",
+      "zh-CN": "派驻特定地点执行防守任务的军队。"
+    },
+    "definition": {
+      "en": "Canadian battalions reinforced Hong Kong in November 1941. They joined British, Indian and locally recruited defenders shortly before the Japanese attack.",
+      "zh-HK": "加拿大部隊於1941年十一月增援香港。日軍進攻前不久，他們加入英軍、印度部隊和本地守軍。",
+      "zh-CN": "加拿大部队于1941年十一月增援香港。日军进攻前不久，他们加入英军、印度部队和本地守军。"
+    },
+    "example": {
+      "en": "Canadian troops in Hong Kong, 1941",
+      "zh-HK": "1941年駐港加拿大軍人",
+      "zh-CN": "1941年驻港加拿大军人"
+    },
+    "pictureId": "t9-source-186"
+  },
+  {
+    "id": "concept-t9-source-190",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Beachhead",
+      "zh-HK": "灘頭陣地",
+      "zh-CN": "滩头阵地"
+    },
+    "short": {
+      "en": "A position secured on a hostile shore to allow further landings.",
+      "zh-HK": "登陸後在敵岸建立以供後續部隊上岸的據點。",
+      "zh-CN": "登陆后在敌岸建立以供后续部队上岸的据点。"
+    },
+    "definition": {
+      "en": "On Hong Kong Island the landing areas gave Japanese troops access to inland routes. Defenders tried to prevent separate positions from joining up.",
+      "zh-HK": "日軍在港島的登陸地點通往內陸道路。守軍力圖阻止各據點連成一線。",
+      "zh-CN": "日军在港岛的登陆地点通往内陆道路。守军力图阻止各据点连成一线。"
+    },
+    "example": {
+      "en": "Invasion of Hong Kong Island, 18–25 December 1941",
+      "zh-HK": "1941年12月18至25日港島戰況圖",
+      "zh-CN": "1941年12月18至25日港岛战况图"
+    },
+    "pictureId": "t9-source-190"
+  },
+  {
+    "id": "concept-t9-source-119",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "totalitarianism-wwii",
+    "term": {
+      "en": "Atomic bombing",
+      "zh-HK": "原子彈轟炸",
+      "zh-CN": "原子弹轰炸"
+    },
+    "short": {
+      "en": "An air attack using a weapon powered by nuclear reactions.",
+      "zh-HK": "使用核反應釋放能量的武器進行空襲。",
+      "zh-CN": "使用核反应释放能量的武器进行空袭。"
+    },
+    "definition": {
+      "en": "The cloud over Nagasaki gives a sense of scale. Survivors’ testimony and medical records help trace burns, radiation injury and long-term effects.",
+      "zh-HK": "長崎上空的雲團顯示爆炸規模。倖存者證詞和醫療紀錄有助追查灼傷、輻射傷害和長期影響。",
+      "zh-CN": "长崎上空的云团显示爆炸规模。幸存者证词和医疗纪录有助追查灼伤、辐射伤害和长期影响。"
+    },
+    "example": {
+      "en": "Cloud over Nagasaki, 9 August 1945",
+      "zh-HK": "1945年8月9日長崎上空的雲團",
+      "zh-CN": "1945年8月9日长崎上空的云团"
+    },
+    "pictureId": "t9-source-119"
+  },
+  {
+    "id": "concept-t9-source-210",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "decolonisation",
+    "term": {
+      "en": "National liberation movement",
+      "zh-HK": "民族解放運動",
+      "zh-CN": "民族解放运动"
+    },
+    "short": {
+      "en": "Organised struggle to end foreign rule and establish independence.",
+      "zh-HK": "有組織地爭取結束外來統治及建立獨立國家的運動。",
+      "zh-CN": "有组织地争取结束外来统治及建立独立国家的运动。"
+    },
+    "definition": {
+      "en": "In Algeria women carried messages, provided shelter and participated in fighting. Independence in 1962 left disputes over political and social rights unresolved.",
+      "zh-HK": "阿爾及利亞婦女傳遞訊息、提供庇護及參戰。1962年獨立後，政治和社會權利的爭議仍待解決。",
+      "zh-CN": "阿尔及利亚妇女传递讯息、提供庇护及参战。1962年独立后，政治和社会权利的争议仍待解决。"
+    },
+    "example": {
+      "en": "Women in Algeria’s independence struggle",
+      "zh-HK": "阿爾及利亞獨立運動中的婦女",
+      "zh-CN": "阿尔及利亚独立运动中的妇女"
+    },
+    "pictureId": "t9-source-210"
+  },
+  {
+    "id": "concept-t9-source-206",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "decolonisation",
+    "term": {
+      "en": "Afro-Asian solidarity",
+      "zh-HK": "亞非團結",
+      "zh-CN": "亚非团结"
+    },
+    "short": {
+      "en": "Cooperation among African and Asian peoples against colonial domination.",
+      "zh-HK": "非洲和亞洲人民共同反對殖民統治的合作。",
+      "zh-CN": "非洲和亚洲人民共同反对殖民统治的合作。"
+    },
+    "definition": {
+      "en": "Delegates at Bandung found common ground on racial discrimination while differing over relations with the Cold War blocs.",
+      "zh-HK": "萬隆會議代表在反對種族歧視方面取得共識，對如何與冷戰陣營相處仍有分歧。",
+      "zh-CN": "万隆会议代表在反对种族歧视方面取得共识，对如何与冷战阵营相处仍有分歧。"
+    },
+    "example": {
+      "en": "Bandung plenary meeting, 1955",
+      "zh-HK": "1955年萬隆會議全體會議",
+      "zh-CN": "1955年万隆会议全体会议"
+    },
+    "pictureId": "t9-source-206"
+  },
+  {
+    "id": "concept-t9-source-272",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "decolonisation",
+    "term": {
+      "en": "Nationalisation",
+      "zh-HK": "國有化",
+      "zh-CN": "国有化"
+    },
+    "short": {
+      "en": "Transfer of a company or asset into state ownership.",
+      "zh-HK": "把企業或資產轉為國家所有。",
+      "zh-CN": "把企业或资产转为国家所有。"
+    },
+    "definition": {
+      "en": "Nasser announced the takeover of the Suez Canal Company in 1956. Control of revenue from a global shipping route was at stake.",
+      "zh-HK": "納賽爾於1956年宣布接管蘇彝士運河公司。事件涉及全球航道收入的控制權。",
+      "zh-CN": "纳赛尔于1956年宣布接管苏彝士运河公司。事件涉及全球航道收入的控制权。"
+    },
+    "example": {
+      "en": "Egypt’s Gamal Abdel Nasser",
+      "zh-HK": "埃及的納賽爾",
+      "zh-CN": "埃及的纳赛尔"
+    },
+    "pictureId": "t9-source-272"
+  },
+  {
+    "id": "concept-t9-source-264",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "decolonisation",
+    "term": {
+      "en": "Non-Aligned Movement",
+      "zh-HK": "不結盟運動",
+      "zh-CN": "不结盟运动"
+    },
+    "short": {
+      "en": "A grouping seeking independent foreign policies outside the superpower blocs.",
+      "zh-HK": "在超級大國陣營以外追求獨立外交政策的國家組織。",
+      "zh-CN": "在超级大国阵营以外追求独立外交政策的国家组织。"
+    },
+    "definition": {
+      "en": "Tito hosted the first summit in Belgrade in 1961. Members could accept aid from either side while resisting formal alignment.",
+      "zh-HK": "鐵托於1961年在貝爾格萊德主持首次峰會。成員可接受任何一方援助，同時避免正式加入陣營。",
+      "zh-CN": "铁托于1961年在贝尔格莱德主持首次峰会。成员可接受任何一方援助，同时避免正式加入阵营。"
+    },
+    "example": {
+      "en": "Yugoslav leader Josip Broz Tito",
+      "zh-HK": "南斯拉夫領袖鐵托",
+      "zh-CN": "南斯拉夫领袖铁托"
+    },
+    "pictureId": "t9-source-264"
+  },
+  {
+    "id": "concept-t9-source-104",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wars-inventions",
+    "term": {
+      "en": "Artillery barrage",
+      "zh-HK": "炮火齊射",
+      "zh-CN": "炮火齐射"
+    },
+    "short": {
+      "en": "Concentrated gunfire directed at an area or moving ahead of troops.",
+      "zh-HK": "集中轟擊某地或隨部隊前進而移動的炮火。",
+      "zh-CN": "集中轰击某地或随部队前进而移动的炮火。"
+    },
+    "definition": {
+      "en": "A bombardment could damage wire and trenches but also churn the ground, making an infantry advance more difficult.",
+      "zh-HK": "炮擊可破壞鐵絲網與戰壕，亦會翻起泥土，增加步兵前進的困難。",
+      "zh-CN": "炮击可破坏铁丝网与战壕，亦会翻起泥土，增加步兵前进的困难。"
+    },
+    "example": {
+      "en": "British heavy artillery on the Somme, 1916",
+      "zh-HK": "1916年索姆河的英軍重炮",
+      "zh-CN": "1916年索姆河的英军重炮"
+    },
+    "pictureId": "t9-source-104"
+  },
+  {
+    "id": "concept-t9-source-253",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "wars-inventions",
+    "term": {
+      "en": "Vocational rehabilitation",
+      "zh-HK": "職業康復",
+      "zh-CN": "职业康复"
+    },
+    "short": {
+      "en": "Training and support to resume work after injury or illness.",
+      "zh-HK": "協助傷病者重新就業的訓練與支援。",
+      "zh-CN": "协助伤病者重新就业的训练与支援。"
+    },
+    "definition": {
+      "en": "Blind veterans learned new occupations after the fighting ended. Their experiences show why wartime costs extended beyond the armistice.",
+      "zh-HK": "失明退伍軍人在戰後學習新職業。他們的經歷反映戰爭代價延續至停戰之後。",
+      "zh-CN": "失明退伍军人在战后学习新职业。他们的经历反映战争代价延续至停战之后。"
+    },
+    "example": {
+      "en": "French veterans retraining after loss of sight",
+      "zh-HK": "失明後接受再培訓的法國退伍軍人",
+      "zh-CN": "失明后接受再培训的法国退伍军人"
+    },
+    "pictureId": "t9-source-253"
+  },
+  {
+    "id": "concept-t9-source-169",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "holocaust",
+    "term": {
+      "en": "Antisemitism",
+      "zh-HK": "反猶主義",
+      "zh-CN": "反犹主义"
+    },
+    "short": {
+      "en": "Prejudice, hostility or discrimination directed against Jews.",
+      "zh-HK": "針對猶太人的偏見、敵意或歧視。",
+      "zh-CN": "针对犹太人的偏见、敌意或歧视。"
+    },
+    "definition": {
+      "en": "Attacks on synagogues targeted the institutions of community life. A pre-war photograph also records the presence of a flourishing community before persecution.",
+      "zh-HK": "攻擊猶太會堂破壞社群生活的制度。戰前照片也記錄了迫害前蓬勃發展的社群。",
+      "zh-CN": "攻击犹太会堂破坏社群生活的制度。战前照片也记录了迫害前蓬勃发展的社群。"
+    },
+    "example": {
+      "en": "Nuremberg synagogue before Nazi rule",
+      "zh-HK": "納粹掌權前的紐倫堡猶太會堂",
+      "zh-CN": "纳粹掌权前的纽伦堡犹太会堂"
+    },
+    "pictureId": "t9-source-169"
+  },
+  {
+    "id": "concept-t9-source-177",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "holocaust",
+    "term": {
+      "en": "Deportation",
+      "zh-HK": "強制遣送",
+      "zh-CN": "强制遣送"
+    },
+    "short": {
+      "en": "Forcible removal of people from their place of residence by authorities.",
+      "zh-HK": "當局以強制手段把居民遷離原居地。",
+      "zh-CN": "当局以强制手段把居民迁离原居地。"
+    },
+    "definition": {
+      "en": "Nazi officials organised transports of Jews to ghettos and killing centres. A photograph of departure may conceal the coercion involved and the victims’ destination.",
+      "zh-HK": "納粹官員安排把猶太人運往隔都和屠殺中心。出發照片可能掩蓋過程中的脅迫和受害者的目的地。",
+      "zh-CN": "纳粹官员安排把犹太人运往隔都和屠杀中心。出发照片可能掩盖过程中的胁迫和受害者的目的地。"
+    },
+    "example": {
+      "en": "Deportation from Würzburg",
+      "zh-HK": "從維爾茨堡強制遣送猶太人",
+      "zh-CN": "从维尔茨堡强制遣送犹太人"
+    },
+    "pictureId": "t9-source-177"
+  },
+  {
+    "id": "concept-t9-source-282",
+    "grade": "s3",
+    "topicIds": [
+      "two-world-wars"
+    ],
+    "noteAnchor": "holocaust",
+    "term": {
+      "en": "Crimes against humanity",
+      "zh-HK": "危害人類罪",
+      "zh-CN": "危害人类罪"
+    },
+    "short": {
+      "en": "Grave acts such as murder and persecution committed against civilian populations.",
+      "zh-HK": "針對平民的謀殺和迫害等嚴重罪行。",
+      "zh-CN": "针对平民的谋杀和迫害等严重罪行。"
+    },
+    "definition": {
+      "en": "The Nuremberg tribunal examined individual responsibility for organised crimes. Holding a government position did not automatically protect a defendant from judgement.",
+      "zh-HK": "紐倫堡法庭審理有組織罪行中的個人責任。擔任政府職務不能自動讓被告免受審判。",
+      "zh-CN": "纽伦堡法庭审理有组织罪行中的个人责任。担任政府职务不能自动让被告免受审判。"
+    },
+    "example": {
+      "en": "Defendants at the Nuremberg tribunal",
+      "zh-HK": "紐倫堡法庭上的被告",
+      "zh-CN": "纽伦堡法庭上的被告"
+    },
+    "pictureId": "t9-source-282"
   }
 ]

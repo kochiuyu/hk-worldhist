@@ -200,7 +200,7 @@
         "x": 246.0,
         "y": 150.6,
         "dx": 10,
-        "dy": -8,
+        "dy": 3,
         "label": {
           "en": "Harappa",
           "zh-HK": "哈拉巴",
@@ -211,8 +211,8 @@
         "type": "site",
         "x": 366.2,
         "y": 111.9,
-        "dx": -12,
-        "dy": 18,
+        "dx": -8,
+        "dy": 8,
         "label": {
           "en": "Anyang",
           "zh-HK": "安陽",
@@ -1802,7 +1802,7 @@
     "id": "t3-study-3",
     "topicId": "islamic-civilisation-eurasia",
     "section": "eurasia-contact",
-    "base": "islamic-eurasia",
+    "base": "rivers",
     "era": {
       "en": "1325–c.1355",
       "zh-HK": "1325–c.1355",
@@ -1836,8 +1836,8 @@
     "points": [
       {
         "type": "site",
-        "x": 6.6,
-        "y": 125.9,
+        "x": 17.9,
+        "y": 114.5,
         "dx": 10,
         "dy": -9,
         "label": {
@@ -1848,8 +1848,8 @@
       },
       {
         "type": "site",
-        "x": 258.2,
-        "y": 181.3,
+        "x": 258.6,
+        "y": 164.8,
         "dx": 10,
         "dy": -9,
         "label": {
@@ -1860,8 +1860,8 @@
       },
       {
         "type": "site",
-        "x": 253.9,
-        "y": 315.8,
+        "x": 254.5,
+        "y": 287.1,
         "dx": 10,
         "dy": -9,
         "label": {
@@ -1988,7 +1988,7 @@
         "type": "site",
         "x": 304.4,
         "y": 223.2,
-        "dx": -10,
+        "dx": 10,
         "dy": 16,
         "label": {
           "en": "Kowloon",

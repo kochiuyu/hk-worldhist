@@ -2548,5 +2548,533 @@
       "zh-HK": "最高法院按第十四修正案確認其公民身分。",
       "zh-CN": "最高法院按第十四修正案确认其公民身分。"
     }
+  },
+  {
+    "id": "t8-canton-system-consolidated",
+    "grade": "s2",
+    "year": 1757,
+    "yearLabel": {
+      "en": "1757",
+      "zh-HK": "1757年",
+      "zh-CN": "1757年"
+    },
+    "title": {
+      "en": "Canton system consolidated",
+      "zh-HK": "廣州一口通商",
+      "zh-CN": "广州一口通商"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "colonial-rule",
+    "background": {
+      "en": "The Qing restricted Western maritime trade to Guangzhou.",
+      "zh-HK": "清廷限制西方商人只可在廣州進行海上貿易。",
+      "zh-CN": "清廷限制西方商人只可在广州进行海上贸易。"
+    },
+    "detail": {
+      "en": "Licensed Chinese merchants mediated between foreign traders and officials.",
+      "zh-HK": "獲准經營的中國商人在外商和官員間居中聯繫。",
+      "zh-CN": "获准经营的中国商人在外商和官员间居中联系。"
+    }
+  },
+  {
+    "id": "t8-east-india-company-monopoly-ends-in-china",
+    "grade": "s2",
+    "year": 1834,
+    "yearLabel": {
+      "en": "1834",
+      "zh-HK": "1834年",
+      "zh-CN": "1834年"
+    },
+    "title": {
+      "en": "East India Company monopoly ends in China",
+      "zh-HK": "東印度公司對華貿易專利終止",
+      "zh-CN": "东印度公司对华贸易专利终止"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "colonial-rule",
+    "background": {
+      "en": "Private British merchants gained greater access to the China trade.",
+      "zh-HK": "英國私商有更多機會參與對華貿易。",
+      "zh-CN": "英国私商有更多机会参与对华贸易。"
+    },
+    "detail": {
+      "en": "British officials now had to seek direct contact with Qing officials over trade disputes.",
+      "zh-HK": "英方官員須設法與清朝官員直接接觸，處理商業糾紛。",
+      "zh-CN": "英方官员须设法与清朝官员直接接触，处理商业纠纷。"
+    }
+  },
+  {
+    "id": "t8-destruction-of-opium-at-humen",
+    "grade": "s2",
+    "year": 1839,
+    "yearLabel": {
+      "en": "1839",
+      "zh-HK": "1839年",
+      "zh-CN": "1839年"
+    },
+    "title": {
+      "en": "Destruction of opium at Humen",
+      "zh-HK": "虎門銷煙",
+      "zh-CN": "虎门销烟"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "colonial-rule",
+    "background": {
+      "en": "Lin Zexu compelled foreign merchants to surrender opium stocks.",
+      "zh-HK": "林則徐勒令外商交出鴉片。",
+      "zh-CN": "林则徐勒令外商交出鸦片。"
+    },
+    "detail": {
+      "en": "British officials sought compensation and the government sent an expedition amid wider trading disputes.",
+      "zh-HK": "英方官員要求賠償，在多項貿易爭議下英國政府派出遠征軍。",
+      "zh-CN": "英方官员要求赔偿，在多项贸易争议下英国政府派出远征军。"
+    }
+  },
+  {
+    "id": "t8-british-occupation-of-hong-kong-island",
+    "grade": "s2",
+    "year": 1841,
+    "yearLabel": {
+      "en": "1841",
+      "zh-HK": "1841年",
+      "zh-CN": "1841年"
+    },
+    "title": {
+      "en": "British occupation of Hong Kong Island",
+      "zh-HK": "英軍佔領香港島",
+      "zh-CN": "英军占领香港岛"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "colonial-rule",
+    "background": {
+      "en": "British forces landed in January and raised the flag.",
+      "zh-HK": "英軍一月登陸升旗。",
+      "zh-CN": "英军一月登陆升旗。"
+    },
+    "detail": {
+      "en": "Occupation preceded formal cession by treaty the following year.",
+      "zh-HK": "先有軍事佔領，翌年才以條約正式割讓。",
+      "zh-CN": "先有军事占领，翌年才以条约正式割让。"
+    }
+  },
+  {
+    "id": "t8-hongkong-and-whampoa-dock-company-established",
+    "grade": "s2",
+    "year": 1863,
+    "yearLabel": {
+      "en": "1863",
+      "zh-HK": "1863年",
+      "zh-CN": "1863年"
+    },
+    "title": {
+      "en": "Hongkong and Whampoa Dock Company established",
+      "zh-HK": "香港黃埔船塢公司成立",
+      "zh-CN": "香港黄埔船坞公司成立"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "economy-livelihood",
+    "background": {
+      "en": "Steam shipping increased demand for repairs.",
+      "zh-HK": "輪船運輸增加維修需求。",
+      "zh-CN": "轮船运输增加维修需求。"
+    },
+    "detail": {
+      "en": "The company later developed major dock facilities at Hung Hom.",
+      "zh-HK": "公司其後在紅磡發展大型船塢。",
+      "zh-CN": "公司其后在红磡发展大型船坞。"
+    }
+  },
+  {
+    "id": "t8-hsbc-opens-for-business",
+    "grade": "s2",
+    "year": 1865,
+    "yearLabel": {
+      "en": "1865",
+      "zh-HK": "1865年",
+      "zh-CN": "1865年"
+    },
+    "title": {
+      "en": "HSBC opens for business",
+      "zh-HK": "滙豐銀行開業",
+      "zh-CN": "汇丰银行开业"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "economy-livelihood",
+    "background": {
+      "en": "Merchants needed credit and settlement across currencies.",
+      "zh-HK": "商人需要信貸和跨貨幣結算。",
+      "zh-CN": "商人需要信贷和跨货币结算。"
+    },
+    "detail": {
+      "en": "The bank linked local firms to regional and overseas commercial networks.",
+      "zh-HK": "銀行把本地公司連接到區內及海外商業網絡。",
+      "zh-CN": "银行把本地公司连接到区内及海外商业网络。"
+    }
+  },
+  {
+    "id": "t8-kowloon-ferry-company-begins-service",
+    "grade": "s2",
+    "year": 1888,
+    "yearLabel": {
+      "en": "1888",
+      "zh-HK": "1888年",
+      "zh-CN": "1888年"
+    },
+    "title": {
+      "en": "Kowloon Ferry Company begins service",
+      "zh-HK": "九龍小輪公司開辦服務",
+      "zh-CN": "九龙小轮公司开办服务"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "economy-livelihood",
+    "background": {
+      "en": "Dorabjee Naorojee operated steam ferries across the harbour.",
+      "zh-HK": "米泰華拉經營蒸汽渡輪橫渡海港。",
+      "zh-CN": "米泰华拉经营蒸汽渡轮横渡海港。"
+    },
+    "detail": {
+      "en": "Regular services reduced uncertainty for people travelling between the two shores.",
+      "zh-HK": "定期航班讓來往兩岸的人更易預計行程。",
+      "zh-CN": "定期航班让来往两岸的人更易预计行程。"
+    }
+  },
+  {
+    "id": "t8-star-ferry-company-formed",
+    "grade": "s2",
+    "year": 1898,
+    "yearLabel": {
+      "en": "1898",
+      "zh-HK": "1898年",
+      "zh-CN": "1898年"
+    },
+    "title": {
+      "en": "Star Ferry Company formed",
+      "zh-HK": "天星小輪公司成立",
+      "zh-CN": "天星小轮公司成立"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "economy-livelihood",
+    "background": {
+      "en": "A new company took over the ferry enterprise.",
+      "zh-HK": "新公司接手渡輪業務。",
+      "zh-CN": "新公司接手渡轮业务。"
+    },
+    "detail": {
+      "en": "The change of ownership explains why histories of the service and of the company give different starting dates.",
+      "zh-HK": "業權轉變解釋了航線歷史和公司歷史為何有不同起始年份。",
+      "zh-CN": "业权转变解释了航线历史和公司历史为何有不同起始年份。"
+    }
+  },
+  {
+    "id": "t8-man-mo-temple-takes-shape",
+    "grade": "s2",
+    "year": 1847,
+    "yearLabel": {
+      "en": "c. 1847",
+      "zh-HK": "約1847年",
+      "zh-CN": "约1847年"
+    },
+    "title": {
+      "en": "Man Mo Temple takes shape",
+      "zh-HK": "文武廟興建",
+      "zh-CN": "文武庙兴建"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "local-organisations",
+    "background": {
+      "en": "Chinese merchants supported a temple on Hollywood Road.",
+      "zh-HK": "華商支持在荷李活道建廟。",
+      "zh-CN": "华商支持在荷李活道建庙。"
+    },
+    "detail": {
+      "en": "The complex became a place to settle disputes and organise local affairs.",
+      "zh-HK": "廟宇群逐漸成為調解糾紛及處理地方事務的場所。",
+      "zh-CN": "庙宇群逐渐成为调解纠纷及处理地方事务的场所。"
+    }
+  },
+  {
+    "id": "t8-tung-wah-hospital-incorporated",
+    "grade": "s2",
+    "year": 1870,
+    "yearLabel": {
+      "en": "1870",
+      "zh-HK": "1870年",
+      "zh-CN": "1870年"
+    },
+    "title": {
+      "en": "Tung Wah Hospital incorporated",
+      "zh-HK": "東華醫院立案",
+      "zh-CN": "东华医院立案"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "local-organisations",
+    "background": {
+      "en": "An ordinance gave the hospital a legal foundation.",
+      "zh-HK": "條例為醫院奠定法律基礎。",
+      "zh-CN": "条例为医院奠定法律基础。"
+    },
+    "detail": {
+      "en": "Chinese merchants organised subscriptions and managed its charitable work.",
+      "zh-HK": "華商組織募捐，管理慈善工作。",
+      "zh-CN": "华商组织募捐，管理慈善工作。"
+    }
+  },
+  {
+    "id": "t8-plague-reaches-hong-kong",
+    "grade": "s2",
+    "year": 1894,
+    "yearLabel": {
+      "en": "1894",
+      "zh-HK": "1894年",
+      "zh-CN": "1894年"
+    },
+    "title": {
+      "en": "Plague reaches Hong Kong",
+      "zh-HK": "鼠疫傳入香港",
+      "zh-CN": "鼠疫传入香港"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "local-organisations",
+    "background": {
+      "en": "Deaths spread rapidly in densely occupied Tai Ping Shan.",
+      "zh-HK": "人口稠密的太平山區死亡人數迅速增加。",
+      "zh-CN": "人口稠密的太平山区死亡人数迅速增加。"
+    },
+    "detail": {
+      "en": "House searches and removals alarmed families and strained relations with officials.",
+      "zh-HK": "搜屋和遷移病人使家庭恐慌，官民關係緊張。",
+      "zh-CN": "搜屋和迁移病人使家庭恐慌，官民关系紧张。"
+    }
+  },
+  {
+    "id": "t8-public-health-and-buildings-ordinance",
+    "grade": "s2",
+    "year": 1903,
+    "yearLabel": {
+      "en": "1903",
+      "zh-HK": "1903年",
+      "zh-CN": "1903年"
+    },
+    "title": {
+      "en": "Public Health and Buildings Ordinance",
+      "zh-HK": "公共衞生及建築物條例",
+      "zh-CN": "公共衞生及建筑物条例"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "local-organisations",
+    "background": {
+      "en": "The experience of epidemic disease strengthened arguments for housing regulation.",
+      "zh-HK": "疫症經驗加強了規管住屋的理據。",
+      "zh-CN": "疫症经验加强了规管住屋的理据。"
+    },
+    "detail": {
+      "en": "New rules connected building design with ventilation and sanitation.",
+      "zh-HK": "新規例把建築設計與通風和環境衞生連繫起來。",
+      "zh-CN": "新规例把建筑设计与通风和环境衞生连系起来。"
+    }
+  },
+  {
+    "id": "t8-morrison-education-society-school-moves-to-hong-kong",
+    "grade": "s2",
+    "year": 1842,
+    "yearLabel": {
+      "en": "1842",
+      "zh-HK": "1842年",
+      "zh-CN": "1842年"
+    },
+    "title": {
+      "en": "Morrison Education Society school moves to Hong Kong",
+      "zh-HK": "馬禮遜學堂遷港",
+      "zh-CN": "马礼逊学堂迁港"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "minorities",
+    "background": {
+      "en": "A school established in Macao relocated to Morrison Hill.",
+      "zh-HK": "原設於澳門的學堂遷至摩理臣山。",
+      "zh-CN": "原设于澳门的学堂迁至摩理臣山。"
+    },
+    "detail": {
+      "en": "Students studied English as well as Chinese and some later worked as interpreters.",
+      "zh-HK": "學生兼習中英文，部分人後來擔任翻譯。",
+      "zh-CN": "学生兼习中英文，部分人后来担任翻译。"
+    }
+  },
+  {
+    "id": "t8-central-school-opens",
+    "grade": "s2",
+    "year": 1862,
+    "yearLabel": {
+      "en": "1862",
+      "zh-HK": "1862年",
+      "zh-CN": "1862年"
+    },
+    "title": {
+      "en": "Central School opens",
+      "zh-HK": "中央書院開辦",
+      "zh-CN": "中央书院开办"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "minorities",
+    "background": {
+      "en": "The government opened a boys’ school on Gough Street.",
+      "zh-HK": "政府在歌賦街開辦男校。",
+      "zh-CN": "政府在歌赋街开办男校。"
+    },
+    "detail": {
+      "en": "English teaching helped prepare pupils for jobs in administration and trade.",
+      "zh-HK": "教授英文有助學生投身行政與商貿工作。",
+      "zh-CN": "教授英文有助学生投身行政与商贸工作。"
+    }
+  },
+  {
+    "id": "t8-college-of-medicine-for-chinese-opens",
+    "grade": "s2",
+    "year": 1887,
+    "yearLabel": {
+      "en": "1887",
+      "zh-HK": "1887年",
+      "zh-CN": "1887年"
+    },
+    "title": {
+      "en": "College of Medicine for Chinese opens",
+      "zh-HK": "香港華人西醫書院開辦",
+      "zh-CN": "香港华人西医书院开办"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "minorities",
+    "background": {
+      "en": "Teaching at Alice Memorial Hospital combined lectures and clinical experience.",
+      "zh-HK": "雅麗氏利濟醫院的教學結合課堂及臨床經驗。",
+      "zh-CN": "雅丽氏利济医院的教学结合课堂及临床经验。"
+    },
+    "detail": {
+      "en": "Graduates included Sun Yat-sen, who completed his studies in 1892.",
+      "zh-HK": "畢業生包括1892年完成學業的孫中山。",
+      "zh-CN": "毕业生包括1892年完成学业的孙中山。"
+    }
+  },
+  {
+    "id": "t8-belilios-public-school-takes-its-name",
+    "grade": "s2",
+    "year": 1890,
+    "yearLabel": {
+      "en": "1890",
+      "zh-HK": "1890年",
+      "zh-CN": "1890年"
+    },
+    "title": {
+      "en": "Belilios Public School takes its name",
+      "zh-HK": "庇理羅士女子中學得名",
+      "zh-CN": "庇理罗士女子中学得名"
+    },
+    "era": {
+      "en": "Growth and development of Hong Kong up to the late 19th century",
+      "zh-HK": "香港直至 19 世紀末的成長與發展",
+      "zh-CN": "香港直至 19 世纪末的成长与发展"
+    },
+    "level": "supplement",
+    "topicId": "hong-kong-late-19th",
+    "noteAnchor": "minorities",
+    "background": {
+      "en": "A donation from Emanuel Belilios supported government schooling for girls.",
+      "zh-HK": "庇理羅士捐助政府興辦女學。",
+      "zh-CN": "庇理罗士捐助政府兴办女学。"
+    },
+    "detail": {
+      "en": "Public recognition of the benefactor linked education to the reputation of a merchant family.",
+      "zh-HK": "公開表揚捐款人把教育和商人家族聲望聯繫起來。",
+      "zh-CN": "公开表扬捐款人把教育和商人家族声望联系起来。"
+    }
   }
 ]

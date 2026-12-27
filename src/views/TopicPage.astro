@@ -33,7 +33,7 @@ const events = allTimeline.filter((event) => event.topicId === topicId);
 const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId));
 const glossaryHref = localeHref(locale, 'glossary', base);
 const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
-const terms = allGlossary.filter((term) => termIds.has(term.id));
+const terms = allGlossary.filter((term) => termIds.has(term.id) || term.topicIds.includes(topicId));
 const tables = tablesByTopic.get(topicId) ?? [];
 const diagrams = diagramsByTopic.get(topicId) ?? [];
 const pictures = picturesByTopic.get(topicId) ?? [];
@@ -172,6 +172,7 @@ const next = lessons[index + 1];
               <summary>{term.term[locale]}{locale === 'en' && <span lang="zh-HK"> · {term.term['zh-HK']}</span>}</summary>
               <p>{term.short[locale]}</p>
               <p>{term.definition[locale]}</p>
+              {term.pictureId && <p><a href={'#picture-'+term.pictureId}>{term.example[locale]} →</a></p>}
               <a class="no-print" href={`${glossaryHref}#term-${term.id}`}>{uiText('termFull', locale)} →</a>
             </details>
           ))}
@@ -205,7 +206,7 @@ const next = lessons[index + 1];
     </div>
   </div>
 
-  <TermLookup {locale} {terms} {glossaryHref} />
+  <TermLookup {locale} terms={terms.filter(term=>termIds.has(term.id))} {glossaryHref} />
   <nav class="more no-print" aria-label={uiText('topicNav', locale)}>
     {previous && (
       <a href={previous.href} rel="prev">

@@ -66,6 +66,11 @@ for (const prefix of localePrefixes) {
   for (const topic of s1Topics) expected.push(`${prefix}s1/${topic.id}/`);
   for (const topic of s2Topics) expected.push(`${prefix}s2/${topic.id}/`);
   for (const topic of s3Topics) expected.push(`${prefix}s3/${topic.id}/`);
+  for (const topic of curriculum.topics.filter(t => t.status === 'available')) {
+    for (const kind of ['words', 'dates', 'sources']) {
+      expected.push(`${prefix}revision/${kind}-${topic.id}/`);
+    }
+  }
   for (const figure of figures) expected.push(`${prefix}figures/${figure.id}/`);
   for (const set of quizzes.sets) expected.push(`${prefix}revision/${set.id}/`);
 }

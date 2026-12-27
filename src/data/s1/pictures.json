@@ -722,7 +722,7 @@
       "zh-CN": "磨制石器・以研磨及抛光加工的石器。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate ground stone?",
+      "en": "What evidence does this source offer for the study of “Ground stone”?",
       "zh-HK": "這項史料如何幫助我們研究「磨製石器」？",
       "zh-CN": "这项史料如何帮助我们研究「磨制石器」？"
     },
@@ -733,7 +733,8 @@
     },
     "credit": "Gary Todd",
     "licence": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neolithic_Stone_Spades_%26_Axes.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neolithic_Stone_Spades_%26_Axes.jpg",
+    "recordDate": "2010-04-09"
   },
   {
     "id": "t1-source-371",
@@ -758,7 +759,7 @@
       "zh-CN": "定居生活・长期居住于同一地点的生活方式。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate sedentism?",
+      "en": "What evidence does this source offer for the study of “Sedentism”?",
       "zh-HK": "這項史料如何幫助我們研究「定居生活」？",
       "zh-CN": "这项史料如何帮助我们研究「定居生活」？"
     },
@@ -769,7 +770,8 @@
     },
     "credit": "Wknight94",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skara_Brae_house_1_5.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skara_Brae_house_1_5.jpg",
+    "recordDate": "2007-05-21"
   },
   {
     "id": "t1-source-343",
@@ -794,7 +796,7 @@
       "zh-CN": "复原模型・按残存证据推想原貌的模型。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate reconstruction?",
+      "en": "What evidence does this source offer for the study of “Reconstruction”?",
       "zh-HK": "這項史料如何幫助我們研究「復原模型」？",
       "zh-CN": "这项史料如何帮助我们研究「复原模型」？"
     },
@@ -805,7 +807,8 @@
     },
     "credit": "Prof. Gary Lee Todd",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jiangzhai_settlement_model,_Yangshao_culture,_Lintong,_Shaanxi.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jiangzhai_settlement_model,_Yangshao_culture,_Lintong,_Shaanxi.jpg",
+    "recordDate": "2011-09-02"
   },
   {
     "id": "t1-source-305",
@@ -830,7 +833,7 @@
       "zh-CN": "时代错置・把证据置于不相符的年代。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate anachronism?",
+      "en": "What evidence does this source offer for the study of “Anachronism”?",
       "zh-HK": "這項史料如何幫助我們研究「時代錯置」？",
       "zh-CN": "这项史料如何帮助我们研究「时代错置」？"
     },
@@ -866,7 +869,7 @@
       "zh-CN": "标准化・采用共同单位或规格。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate standardisation?",
+      "en": "What evidence does this source offer for the study of “Standardisation”?",
       "zh-HK": "這項史料如何幫助我們研究「標準化」？",
       "zh-CN": "这项史料如何帮助我们研究「标准化」？"
     },
@@ -877,7 +880,8 @@
     },
     "credit": "Gary Todd",
     "licence": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harappan_(Indus_Valley)_Balance_%26_Weights.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harappan_(Indus_Valley)_Balance_%26_Weights.jpg",
+    "recordDate": "2015-11-12"
   },
   {
     "id": "t1-source-335",
@@ -902,7 +906,7 @@
       "zh-CN": "史诗・讲述非凡事迹的长篇叙事作品。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate epic?",
+      "en": "What evidence does this source offer for the study of “Epic”?",
       "zh-HK": "這項史料如何幫助我們研究「史詩」？",
       "zh-CN": "这项史料如何帮助我们研究「史诗」？"
     },
@@ -913,7 +917,8 @@
     },
     "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tablet_XI_or_the_Flood_Tablet_of_the_Epic_of_Gilgamesh,_currently_housed_in_the_British_Museum_in_London.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tablet_XI_or_the_Flood_Tablet_of_the_Epic_of_Gilgamesh,_currently_housed_in_the_British_Museum_in_London.jpg",
+    "recordDate": "2016-03-16"
   },
   {
     "id": "t1-source-341",
@@ -938,7 +943,7 @@
       "zh-CN": "书吏・受训抄写文献或管理纪录的人。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate scribe?",
+      "en": "What evidence does this source offer for the study of “Scribe”?",
       "zh-HK": "這項史料如何幫助我們研究「書吏」？",
       "zh-CN": "这项史料如何帮助我们研究「书吏」？"
     },
@@ -949,7 +954,8 @@
     },
     "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clay_tablet,_mathematical,_geometric-algebraic,_similar_to_the_Euclidean_geometry._From_Tell_Harmal,_Iraq._2003-1595_BCE._Iraq_Museum.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clay_tablet,_mathematical,_geometric-algebraic,_similar_to_the_Euclidean_geometry._From_Tell_Harmal,_Iraq._2003-1595_BCE._Iraq_Museum.jpg",
+    "recordDate": "2019-03-14"
   },
   {
     "id": "t1-source-345",
@@ -974,7 +980,7 @@
       "zh-CN": "授地・统治者分配土地权利的行为。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate land grant?",
+      "en": "What evidence does this source offer for the study of “Land grant”?",
       "zh-HK": "這項史料如何幫助我們研究「授地」？",
       "zh-CN": "这项史料如何帮助我们研究「授地」？"
     },
@@ -1010,7 +1016,7 @@
       "zh-CN": "药方・记录配药或用药方法的文字。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate prescription?",
+      "en": "What evidence does this source offer for the study of “Prescription”?",
       "zh-HK": "這項史料如何幫助我們研究「藥方」？",
       "zh-CN": "这项史料如何帮助我们研究「药方」？"
     },
@@ -1021,7 +1027,8 @@
     },
     "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medical_recipe_concerning_poisoning._Terracotta_tablet,_from_Nippur,_Iraq,_18th_century_BCE._Ancient_Orient_Museum,_Istanbul.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medical_recipe_concerning_poisoning._Terracotta_tablet,_from_Nippur,_Iraq,_18th_century_BCE._Ancient_Orient_Museum,_Istanbul.jpg",
+    "recordDate": "2018-04-24"
   },
   {
     "id": "t1-source-327",
@@ -1046,7 +1053,7 @@
       "zh-CN": "釉砖・表面有玻璃状釉层的烧制砖块。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate glazed brick?",
+      "en": "What evidence does this source offer for the study of “Glazed brick”?",
       "zh-HK": "這項史料如何幫助我們研究「釉磚」？",
       "zh-CN": "这项史料如何帮助我们研究「釉砖」？"
     },
@@ -1057,7 +1064,8 @@
     },
     "credit": "Miguel Hermoso Cuesta",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn_Ishtar_05.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn_Ishtar_05.JPG",
+    "recordDate": "2014-04-19"
   },
   {
     "id": "t1-source-307",
@@ -1082,7 +1090,7 @@
       "zh-CN": "陪葬品・安放于墓中伴随死者的物品。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate funerary object?",
+      "en": "What evidence does this source offer for the study of “Funerary object”?",
       "zh-HK": "這項史料如何幫助我們研究「陪葬品」？",
       "zh-CN": "这项史料如何帮助我们研究「陪葬品」？"
     },
@@ -1093,7 +1101,8 @@
     },
     "credit": "The Metropolitan Museum.",
     "licence": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GuardianStatueofAmenemhmatII.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GuardianStatueofAmenemhmatII.jpg",
+    "recordDate": "2021-02-03"
   },
   {
     "id": "t1-source-309",
@@ -1118,7 +1127,7 @@
       "zh-CN": "王权标志・象征统治权的服饰及器物。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate royal regalia?",
+      "en": "What evidence does this source offer for the study of “Royal regalia”?",
       "zh-HK": "這項史料如何幫助我們研究「王權標誌」？",
       "zh-CN": "这项史料如何帮助我们研究「王权标志」？"
     },
@@ -1154,7 +1163,7 @@
       "zh-CN": "尊卑比例・艺术中以大小表示身分高低。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate hierarchical scale?",
+      "en": "What evidence does this source offer for the study of “Hierarchical scale”?",
       "zh-HK": "這項史料如何幫助我們研究「尊卑比例」？",
       "zh-CN": "这项史料如何帮助我们研究「尊卑比例」？"
     },
@@ -1165,7 +1174,8 @@
     },
     "credit": "Georges Émile Jules Daressy (19 March 1864 – 28 February 1938)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pharaoh_Ahmose_I_slaying_a_Hyksos_(axe_of_Ahmose_I,_from_the_Treasure_of_Queen_Aahhotep_II)_Colorized_per_source.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pharaoh_Ahmose_I_slaying_a_Hyksos_(axe_of_Ahmose_I,_from_the_Treasure_of_Queen_Aahhotep_II)_Colorized_per_source.jpg",
+    "recordDate": "2020-07-02"
   },
   {
     "id": "t1-source-318",
@@ -1190,7 +1200,7 @@
       "zh-CN": "聚落分布・居民点在空间上的分布方式。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate settlement pattern?",
+      "en": "What evidence does this source offer for the study of “Settlement pattern”?",
       "zh-HK": "這項史料如何幫助我們研究「聚落分布」？",
       "zh-CN": "这项史料如何帮助我们研究「聚落分布」？"
     },
@@ -1201,7 +1211,8 @@
     },
     "credit": "Avantiputra7",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indus_Valley_Civilization,_Early_Phase_(3300-2600_BCE).png"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indus_Valley_Civilization,_Early_Phase_(3300-2600_BCE).png",
+    "recordDate": "2014-06-04"
   },
   {
     "id": "t1-source-319",
@@ -1226,7 +1237,7 @@
       "zh-CN": "城市化・人口及活动逐渐集中到城镇的过程。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate urbanisation?",
+      "en": "What evidence does this source offer for the study of “Urbanisation”?",
       "zh-HK": "這項史料如何幫助我們研究「城市化」？",
       "zh-CN": "这项史料如何帮助我们研究「城市化」？"
     },
@@ -1237,7 +1248,8 @@
     },
     "credit": "Avantiputra7",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indus_Valley_Civilization,_Mature_Phase_(2600-1900_BCE).png"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indus_Valley_Civilization,_Mature_Phase_(2600-1900_BCE).png",
+    "recordDate": "2014-06-04"
   },
   {
     "id": "t1-source-328",
@@ -1262,7 +1274,7 @@
       "zh-CN": "蓄水池・收集用水以备后用的设施。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate reservoir?",
+      "en": "What evidence does this source offer for the study of “Reservoir”?",
       "zh-HK": "這項史料如何幫助我們研究「蓄水池」？",
       "zh-CN": "这项史料如何帮助我们研究「蓄水池」？"
     },
@@ -1273,7 +1285,8 @@
     },
     "credit": "Lalit Gajjer",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DHOLAVIRA_SITE_(24).jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DHOLAVIRA_SITE_(24).jpg",
+    "recordDate": "2016-09-11"
   },
   {
     "id": "t1-source-336",
@@ -1298,7 +1311,7 @@
       "zh-CN": "排水系统・把积水或废水引走的渠道。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate drainage?",
+      "en": "What evidence does this source offer for the study of “Drainage”?",
       "zh-HK": "這項史料如何幫助我們研究「排水系統」？",
       "zh-CN": "这项史料如何帮助我们研究「排水系统」？"
     },
@@ -1334,7 +1347,7 @@
       "zh-CN": "塑形・把柔软材料塑成立体形状。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate modelling?",
+      "en": "What evidence does this source offer for the study of “Modelling”?",
       "zh-HK": "這項史料如何幫助我們研究「塑形」？",
       "zh-CN": "这项史料如何帮助我们研究「塑形」？"
     },
@@ -1345,7 +1358,8 @@
     },
     "credit": "Siyuwj",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beishouling_head_%E5%8C%97%E9%A6%96%E5%B2%AD%E9%81%97%E5%9D%80%E9%99%B6%E4%BA%BA%E9%9D%A2%E5%83%8F.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beishouling_head_%E5%8C%97%E9%A6%96%E5%B2%AD%E9%81%97%E5%9D%80%E9%99%B6%E4%BA%BA%E9%9D%A2%E5%83%8F.jpg",
+    "recordDate": "2025-04-28"
   },
   {
     "id": "t1-source-361",
@@ -1370,7 +1384,7 @@
       "zh-CN": "绳纹・以扭绳在软泥上压成的花纹。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate cord marking?",
+      "en": "What evidence does this source offer for the study of “Cord marking”?",
       "zh-HK": "這項史料如何幫助我們研究「繩紋」？",
       "zh-CN": "这项史料如何帮助我们研究「绳纹」？"
     },
@@ -1381,7 +1395,8 @@
     },
     "credit": "PHGCOM",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:YangshaoCordmarkedAmphoraBanpoPhase4800BCEShaanxi.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:YangshaoCordmarkedAmphoraBanpoPhase4800BCEShaanxi.jpg",
+    "recordDate": "2008"
   },
   {
     "id": "t2-source-370",
@@ -1406,7 +1421,7 @@
       "zh-CN": "丧礼仪式・悼念死者的习俗。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate funeral rite?",
+      "en": "What evidence does this source offer for the study of “Funeral rite”?",
       "zh-HK": "這項史料如何幫助我們研究「喪禮儀式」？",
       "zh-CN": "这项史料如何帮助我们研究「丧礼仪式」？"
     },
@@ -1442,7 +1457,7 @@
       "zh-CN": "希腊殖民城邦・希腊城邦移民在海外建立的社群。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate greek colony?",
+      "en": "What evidence does this source offer for the study of “Greek colony”?",
       "zh-HK": "這項史料如何幫助我們研究「希臘殖民城邦」？",
       "zh-CN": "这项史料如何帮助我们研究「希腊殖民城邦」？"
     },
@@ -1453,7 +1468,8 @@
     },
     "credit": "Evan Erickson",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrigento-Tempio_della_Concordia01.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrigento-Tempio_della_Concordia01.JPG",
+    "recordDate": "2004-03-07"
   },
   {
     "id": "t2-source-375",
@@ -1478,7 +1494,7 @@
       "zh-CN": "镶嵌画・由小块材料拼成的图画。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate mosaic?",
+      "en": "What evidence does this source offer for the study of “Mosaic”?",
       "zh-HK": "這項史料如何幫助我們研究「鑲嵌畫」？",
       "zh-CN": "这项史料如何帮助我们研究「镶嵌画」？"
     },
@@ -1514,7 +1530,7 @@
       "zh-CN": "雅典将军・雅典民选的军事指挥官。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate strategos?",
+      "en": "What evidence does this source offer for the study of “Strategos”?",
       "zh-HK": "這項史料如何幫助我們研究「雅典將軍」？",
       "zh-CN": "这项史料如何帮助我们研究「雅典将军」？"
     },
@@ -1550,7 +1566,7 @@
       "zh-CN": "铸币・制造带当局印记的钱币。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate minting?",
+      "en": "What evidence does this source offer for the study of “Minting”?",
       "zh-HK": "這項史料如何幫助我們研究「鑄幣」？",
       "zh-CN": "这项史料如何帮助我们研究「铸币」？"
     },
@@ -1561,7 +1577,8 @@
     },
     "credit": "PHGCOM",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EarlyAthenianCoin.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EarlyAthenianCoin.jpg",
+    "recordDate": "2007"
   },
   {
     "id": "t2-source-382",
@@ -1586,7 +1603,7 @@
       "zh-CN": "铭文・刻在耐久材料上的文字。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate inscription?",
+      "en": "What evidence does this source offer for the study of “Inscription”?",
       "zh-HK": "這項史料如何幫助我們研究「銘文」？",
       "zh-CN": "这项史料如何帮助我们研究「铭文」？"
     },
@@ -1622,7 +1639,7 @@
       "zh-CN": "柏拉图学园・柏拉图在雅典城外设立的学校。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate academy?",
+      "en": "What evidence does this source offer for the study of “Academy”?",
       "zh-HK": "這項史料如何幫助我們研究「柏拉圖學園」？",
       "zh-CN": "这项史料如何帮助我们研究「柏拉图学园」？"
     },
@@ -1658,7 +1675,7 @@
       "zh-CN": "帝国宣传・争取人们支持帝国统治的信息。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate imperial propaganda?",
+      "en": "What evidence does this source offer for the study of “Imperial propaganda”?",
       "zh-HK": "這項史料如何幫助我們研究「帝國宣傳」？",
       "zh-CN": "这项史料如何帮助我们研究「帝国宣传」？"
     },
@@ -1694,7 +1711,7 @@
       "zh-CN": "边疆・不同势力和社群交接的地带。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate frontier?",
+      "en": "What evidence does this source offer for the study of “Frontier”?",
       "zh-HK": "這項史料如何幫助我們研究「邊疆」？",
       "zh-CN": "这项史料如何帮助我们研究「边疆」？"
     },
@@ -1705,7 +1722,8 @@
     },
     "credit": "Adam Cuerden",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milecastle_39_on_Hadrian%27s_Wall.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milecastle_39_on_Hadrian%27s_Wall.jpg",
+    "recordDate": "2007-06"
   },
   {
     "id": "t2-source-397",
@@ -1730,7 +1748,7 @@
       "zh-CN": "罗马皇帝・帝国时期最高军政统治者。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate roman emperor?",
+      "en": "What evidence does this source offer for the study of “Roman emperor”?",
       "zh-HK": "這項史料如何幫助我們研究「羅馬皇帝」？",
       "zh-CN": "这项史料如何帮助我们研究「罗马皇帝」？"
     },
@@ -1766,7 +1784,7 @@
       "zh-CN": "加冕礼・为君主戴上王冠的典礼。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate coronation?",
+      "en": "What evidence does this source offer for the study of “Coronation”?",
       "zh-HK": "這項史料如何幫助我們研究「加冕禮」？",
       "zh-CN": "这项史料如何帮助我们研究「加冕礼」？"
     },
@@ -1777,7 +1795,8 @@
     },
     "credit": "CaS2000",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_Pfalzkapelle_vom_M%C3%BCnsterplatz_2014.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_Pfalzkapelle_vom_M%C3%BCnsterplatz_2014.jpg",
+    "recordDate": "2014-05-14"
   },
   {
     "id": "t2-source-400",
@@ -1802,7 +1821,7 @@
       "zh-CN": "《凡尔登条约》・三兄弟瓜分加洛林帝国的协议。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate treaty of verdun?",
+      "en": "What evidence does this source offer for the study of “Treaty of Verdun”?",
       "zh-HK": "這項史料如何幫助我們研究「《凡爾登條約》」？",
       "zh-CN": "这项史料如何帮助我们研究「《凡尔登条约》」？"
     },
@@ -1813,7 +1832,8 @@
     },
     "credit": "Brianann MacAmhlaidh",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carolingian_territorial_divisions,_843.png"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carolingian_territorial_divisions,_843.png",
+    "recordDate": "2012-04-14"
   },
   {
     "id": "t2-source-405",
@@ -1838,7 +1858,7 @@
       "zh-CN": "大修道院・由院长领导的修道团体。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate abbey?",
+      "en": "What evidence does this source offer for the study of “Abbey”?",
       "zh-HK": "這項史料如何幫助我們研究「大修道院」？",
       "zh-CN": "这项史料如何帮助我们研究「大修道院」？"
     },
@@ -1849,7 +1869,8 @@
     },
     "credit": "Kuebi - Armin Kübelbeck",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloster_Lorsch_07.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloster_Lorsch_07.jpg",
+    "recordDate": "2009-04-09"
   },
   {
     "id": "t2-source-407",
@@ -1874,7 +1895,7 @@
       "zh-CN": "拜占庭帝国・以君士坦丁堡为中心的东罗马国家。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate byzantine empire?",
+      "en": "What evidence does this source offer for the study of “Byzantine Empire”?",
       "zh-HK": "這項史料如何幫助我們研究「拜占庭帝國」？",
       "zh-CN": "这项史料如何帮助我们研究「拜占庭帝国」？"
     },
@@ -1885,7 +1906,8 @@
     },
     "credit": "Roger Culos",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanvitale03.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanvitale03.jpg",
+    "recordDate": "2015-10-05"
   },
   {
     "id": "t2-source-408",
@@ -1910,7 +1932,7 @@
       "zh-CN": "东哥特人・在意大利建立王国的哥特族群。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate ostrogoths?",
+      "en": "What evidence does this source offer for the study of “Ostrogoths”?",
       "zh-HK": "這項史料如何幫助我們研究「東哥特人」？",
       "zh-CN": "这项史料如何帮助我们研究「东哥特人」？"
     },
@@ -1946,7 +1968,7 @@
       "zh-CN": "女像柱・作为建筑支柱的女性雕像。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate caryatid?",
+      "en": "What evidence does this source offer for the study of “Caryatid”?",
       "zh-HK": "這項史料如何幫助我們研究「女像柱」？",
       "zh-CN": "这项史料如何帮助我们研究「女像柱」？"
     },
@@ -1957,7 +1979,8 @@
     },
     "credit": "Jebulon",
     "licence": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg",
+    "recordDate": "2015-10-26"
   },
   {
     "id": "t2-source-417",
@@ -1982,7 +2005,7 @@
       "zh-CN": "山门・通往圣域的宏伟入口。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate propylaea?",
+      "en": "What evidence does this source offer for the study of “Propylaea”?",
       "zh-HK": "這項史料如何幫助我們研究「山門」？",
       "zh-CN": "这项史料如何帮助我们研究「山门」？"
     },
@@ -1993,7 +2016,8 @@
     },
     "credit": "Ricardo André Frantz ( User:Tetraktys )",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Propylaea-athens.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Propylaea-athens.jpg",
+    "recordDate": "2005"
   },
   {
     "id": "t2-source-420",
@@ -2018,7 +2042,7 @@
       "zh-CN": "围城・包围设防地点迫使投降。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate siege?",
+      "en": "What evidence does this source offer for the study of “Siege”?",
       "zh-HK": "這項史料如何幫助我們研究「圍城」？",
       "zh-CN": "这项史料如何帮助我们研究「围城」？"
     },
@@ -2054,7 +2078,7 @@
       "zh-CN": "衞城・希腊城市中设防的高地。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate acropolis?",
+      "en": "What evidence does this source offer for the study of “Acropolis”?",
       "zh-HK": "這項史料如何幫助我們研究「衞城」？",
       "zh-CN": "这项史料如何帮助我们研究「衞城」？"
     },
@@ -2065,7 +2089,8 @@
     },
     "credit": "George E. Koronaios",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Acropolis_of_Athens_from_Mt_Lycabettus_on_April_22,_2022.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Acropolis_of_Athens_from_Mt_Lycabettus_on_April_22,_2022.jpg",
+    "recordDate": "2022-04-22"
   },
   {
     "id": "t2-source-390",
@@ -2101,7 +2126,8 @@
     },
     "credit": "Marie-Lan Nguyen",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_Hadrian_Musei_Capitolini_MC817.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_Hadrian_Musei_Capitolini_MC817.jpg",
+    "recordDate": "2006"
   },
   {
     "id": "t3-source-426",
@@ -2126,7 +2152,7 @@
       "zh-CN": "玉石贸易・区域网络中珍贵硬石的交换。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate jade trade?",
+      "en": "What evidence does this source offer for the study of “Jade trade”?",
       "zh-HK": "這項史料如何幫助我們研究「玉石貿易」？",
       "zh-CN": "这项史料如何帮助我们研究「玉石贸易」？"
     },
@@ -2162,7 +2188,7 @@
       "zh-CN": "蚕桑业・饲养蚕只以生产丝纤维。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate sericulture?",
+      "en": "What evidence does this source offer for the study of “Sericulture”?",
       "zh-HK": "這項史料如何幫助我們研究「蠶桑業」？",
       "zh-CN": "这项史料如何帮助我们研究「蚕桑业」？"
     },
@@ -2173,7 +2199,8 @@
     },
     "credit": "drs2biz",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silk_from_Mawangdui.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silk_from_Mawangdui.jpg",
+    "recordDate": "2008-08-18"
   },
   {
     "id": "t3-source-432",
@@ -2198,7 +2225,7 @@
       "zh-CN": "图像研究・研究图像题材和符号。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate iconography?",
+      "en": "What evidence does this source offer for the study of “Iconography”?",
       "zh-HK": "這項史料如何幫助我們研究「圖像研究」？",
       "zh-CN": "这项史料如何帮助我们研究「图像研究」？"
     },
@@ -2209,7 +2236,8 @@
     },
     "credit": "Ismoon ( talk ) 23:05, 20 December 2012 (UTC)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UrumqiWarrior.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UrumqiWarrior.jpg",
+    "recordDate": "2012-12-20"
   },
   {
     "id": "t3-source-433",
@@ -2234,7 +2262,7 @@
       "zh-CN": "奢侈品・超出日常需要的昂贵物品。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate luxury good?",
+      "en": "What evidence does this source offer for the study of “Luxury good”?",
       "zh-HK": "這項史料如何幫助我們研究「奢侈品」？",
       "zh-CN": "这项史料如何帮助我们研究「奢侈品」？"
     },
@@ -2270,7 +2298,7 @@
       "zh-CN": "圆城・阿拔斯王朝巴格达的环形行政中心。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate round city?",
+      "en": "What evidence does this source offer for the study of “Round City”?",
       "zh-HK": "這項史料如何幫助我們研究「圓城」？",
       "zh-CN": "这项史料如何帮助我们研究「圆城」？"
     },
@@ -2281,7 +2309,8 @@
     },
     "credit": "William Muir",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baghdad_150_to_300_AH.png"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baghdad_150_to_300_AH.png",
+    "recordDate": "1883"
   },
   {
     "id": "t3-source-438",
@@ -2306,7 +2335,7 @@
       "zh-CN": "出土地点・发现器物时记录的位置。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate findspot?",
+      "en": "What evidence does this source offer for the study of “Findspot”?",
       "zh-HK": "這項史料如何幫助我們研究「出土地點」？",
       "zh-CN": "这项史料如何帮助我们研究「出土地点」？"
     },
@@ -2317,7 +2346,8 @@
     },
     "credit": "Uploadalt",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Contantius_II_337_361_found_in_Karghalik.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Contantius_II_337_361_found_in_Karghalik.jpg",
+    "recordDate": "2009"
   },
   {
     "id": "t3-source-439",
@@ -2342,7 +2372,7 @@
       "zh-CN": "商队・带同货物及驮兽结伴往来的群体。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate caravan?",
+      "en": "What evidence does this source offer for the study of “Caravan”?",
       "zh-HK": "這項史料如何幫助我們研究「商隊」？",
       "zh-CN": "这项史料如何帮助我们研究「商队」？"
     },
@@ -2353,7 +2383,8 @@
     },
     "credit": "Guillaume Jacquet",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cernuschi_Museum_20060812_150.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cernuschi_Museum_20060812_150.jpg",
+    "recordDate": "2006-08-12"
   },
   {
     "id": "t3-source-441",
@@ -2378,7 +2409,7 @@
       "zh-CN": "贡品・外交关系中进献予统治者的礼物。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate tribute?",
+      "en": "What evidence does this source offer for the study of “Tribute”?",
       "zh-HK": "這項史料如何幫助我們研究「貢品」？",
       "zh-CN": "这项史料如何帮助我们研究「贡品」？"
     },
@@ -2414,7 +2445,7 @@
       "zh-CN": "天文观测・量度天体位置或运行。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate astronomical observation?",
+      "en": "What evidence does this source offer for the study of “Astronomical observation”?",
       "zh-HK": "這項史料如何幫助我們研究「天文觀測」？",
       "zh-CN": "这项史料如何帮助我们研究「天文观测」？"
     },
@@ -2425,7 +2456,8 @@
     },
     "credit": "Pom² - https://commons.wikimedia.org/wiki/User:Pom%C2%B2",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astrolabe_planisf%C3%A9rique_closeup800x600x300.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astrolabe_planisf%C3%A9rique_closeup800x600x300.jpg",
+    "recordDate": "2008-05-12"
   },
   {
     "id": "t3-source-450",
@@ -2450,7 +2482,7 @@
       "zh-CN": "蒙古征服・蒙古统治者率军横跨欧亚的扩张。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate mongol conquest?",
+      "en": "What evidence does this source offer for the study of “Mongol conquest”?",
       "zh-HK": "這項史料如何幫助我們研究「蒙古征服」？",
       "zh-CN": "这项史料如何帮助我们研究「蒙古征服」？"
     },
@@ -2486,7 +2518,7 @@
       "zh-CN": "使团・出访另一统治者的官方代表团。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate embassy?",
+      "en": "What evidence does this source offer for the study of “Embassy”?",
       "zh-HK": "這項史料如何幫助我們研究「使團」？",
       "zh-CN": "这项史料如何帮助我们研究「使团」？"
     },
@@ -2522,7 +2554,7 @@
       "zh-CN": "翻译运动・有组织地把学术著作译成不同语言。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate translation movement?",
+      "en": "What evidence does this source offer for the study of “Translation movement”?",
       "zh-HK": "這項史料如何幫助我們研究「翻譯運動」？",
       "zh-CN": "这项史料如何帮助我们研究「翻译运动」？"
     },
@@ -2558,7 +2590,7 @@
       "zh-CN": "城门・穿越城市防御设施的受控入口。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate city gate?",
+      "en": "What evidence does this source offer for the study of “City gate”?",
       "zh-HK": "這項史料如何幫助我們研究「城門」？",
       "zh-CN": "这项史料如何帮助我们研究「城门」？"
     },
@@ -2569,7 +2601,8 @@
     },
     "credit": "Friedrich Paul Theodor Sarre (22 June 1865, in Berlin – 31 May 1945, in Neubabelsberg)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talisman_Gate_in_Baghdad.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talisman_Gate_in_Baghdad.jpg",
+    "recordDate": "1911"
   },
   {
     "id": "t3-source-458",
@@ -2594,7 +2627,7 @@
       "zh-CN": "清真寺・穆斯林礼拜及聚会场所。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate mosque?",
+      "en": "What evidence does this source offer for the study of “Mosque”?",
       "zh-HK": "這項史料如何幫助我們研究「清真寺」？",
       "zh-CN": "这项史料如何帮助我们研究「清真寺」？"
     },
@@ -2605,7 +2638,8 @@
     },
     "credit": "Tentoila",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Azhar_(inside)_2006.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Azhar_(inside)_2006.jpg",
+    "recordDate": "2006-06"
   },
   {
     "id": "t3-source-459",
@@ -2630,7 +2664,7 @@
       "zh-CN": "制图学・以地图表达地理资料的技术。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate cartography?",
+      "en": "What evidence does this source offer for the study of “Cartography”?",
       "zh-HK": "這項史料如何幫助我們研究「製圖學」？",
       "zh-CN": "这项史料如何帮助我们研究「制图学」？"
     },
@@ -2666,7 +2700,7 @@
       "zh-CN": "眼科学・研究眼睛及治疗眼疾的学科。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate ophthalmology?",
+      "en": "What evidence does this source offer for the study of “Ophthalmology”?",
       "zh-HK": "這項史料如何幫助我們研究「眼科學」？",
       "zh-CN": "这项史料如何帮助我们研究「眼科学」？"
     },
@@ -2702,7 +2736,7 @@
       "zh-CN": "双峰驼・适应寒冷干燥内陆地区的驮兽。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate bactrian camel?",
+      "en": "What evidence does this source offer for the study of “Bactrian camel”?",
       "zh-HK": "這項史料如何幫助我們研究「雙峰駝」？",
       "zh-CN": "这项史料如何帮助我们研究「双峰驼」？"
     },
@@ -2713,7 +2747,8 @@
     },
     "credit": "Petar Milošević",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bactrian_camel_in_Kazakhstan.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bactrian_camel_in_Kazakhstan.jpg",
+    "recordDate": "2013-04-18"
   },
   {
     "id": "t3-source-475",
@@ -2738,7 +2773,7 @@
       "zh-CN": "斯瓦希里海岸・由语言及印度洋商贸联系的东非沿海城镇。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate swahili coast?",
+      "en": "What evidence does this source offer for the study of “Swahili coast”?",
       "zh-HK": "這項史料如何幫助我們研究「斯瓦希里海岸」？",
       "zh-CN": "这项史料如何帮助我们研究「斯瓦希里海岸」？"
     },
@@ -2749,7 +2784,8 @@
     },
     "credit": "en:user:Claude McNab",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GreatMosque.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GreatMosque.jpg",
+    "recordDate": "2005-06"
   },
   {
     "id": "t3-source-480",
@@ -2774,7 +2810,7 @@
       "zh-CN": "中途停靠港・长途航行期间停泊的港口。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate port of call?",
+      "en": "What evidence does this source offer for the study of “Port of call”?",
       "zh-HK": "這項史料如何幫助我們研究「中途停靠港」？",
       "zh-CN": "这项史料如何帮助我们研究「中途停靠港」？"
     },
@@ -2810,7 +2846,7 @@
       "zh-CN": "河口湾・河水与海水混合的海湾。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate estuary?",
+      "en": "What evidence does this source offer for the study of “Estuary”?",
       "zh-HK": "這項史料如何幫助我們研究「河口灣」？",
       "zh-CN": "这项史料如何帮助我们研究「河口湾」？"
     },
@@ -2821,7 +2857,8 @@
     },
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canton_Macau_and_Hong_Kong_MKL_Bd._9_1890_(130810410).jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canton_Macau_and_Hong_Kong_MKL_Bd._9_1890_(130810410).jpg",
+    "recordDate": "1890"
   },
   {
     "id": "t4-source-494",
@@ -2846,7 +2883,7 @@
       "zh-CN": "谷仓・储藏谷物的建筑。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate granary?",
+      "en": "What evidence does this source offer for the study of “Granary”?",
       "zh-HK": "這項史料如何幫助我們研究「穀倉」？",
       "zh-CN": "这项史料如何帮助我们研究「谷仓」？"
     },
@@ -2857,7 +2894,8 @@
     },
     "credit": "Chong Fat",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_LeiChengUkHanTombMuseum_GranaryPotteryModel.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_LeiChengUkHanTombMuseum_GranaryPotteryModel.jpg",
+    "recordDate": "2008-01-21"
   },
   {
     "id": "t4-source-495",
@@ -2882,7 +2920,7 @@
       "zh-CN": "鼎・以足支撑、用于烹煮或礼仪的容器。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate ding?",
+      "en": "What evidence does this source offer for the study of “Ding”?",
       "zh-HK": "這項史料如何幫助我們研究「鼎」？",
       "zh-CN": "这项史料如何帮助我们研究「鼎」？"
     },
@@ -2893,7 +2931,8 @@
     },
     "credit": "Chong Fat",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_LeiChengUkHanTombMuseum_PotteryDingTripod.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_LeiChengUkHanTombMuseum_PotteryDingTripod.jpg",
+    "recordDate": "2008-01-21"
   },
   {
     "id": "t4-source-497",
@@ -2918,7 +2957,7 @@
       "zh-CN": "原址保存・在发现地保护遗迹。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate in situ conservation?",
+      "en": "What evidence does this source offer for the study of “In situ conservation”?",
       "zh-HK": "這項史料如何幫助我們研究「原址保存」？",
       "zh-CN": "这项史料如何帮助我们研究「原址保存」？"
     },
@@ -2929,7 +2968,8 @@
     },
     "credit": "Chong Fat",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Image-HK_LeiChengUkHanTombMuseum_Outside.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Image-HK_LeiChengUkHanTombMuseum_Outside.jpg",
+    "recordDate": "2008-01-21"
   },
   {
     "id": "t4-source-500",
@@ -2954,7 +2994,7 @@
       "zh-CN": "抢救考古・在发展威胁下紧急记录遗迹。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate rescue archaeology?",
+      "en": "What evidence does this source offer for the study of “Rescue archaeology”?",
       "zh-HK": "這項史料如何幫助我們研究「搶救考古」？",
       "zh-CN": "这项史料如何帮助我们研究「抢救考古」？"
     },
@@ -2990,7 +3030,7 @@
       "zh-CN": "墓室・安放死者和随葬品的密闭空间。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate burial chamber?",
+      "en": "What evidence does this source offer for the study of “Burial chamber”?",
       "zh-HK": "這項史料如何幫助我們研究「墓室」？",
       "zh-CN": "这项史料如何帮助我们研究「墓室」？"
     },
@@ -3001,7 +3041,8 @@
     },
     "credit": "Mk2010",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_the_Lei_Cheng_Uk_Han_Tomb.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_the_Lei_Cheng_Uk_Han_Tomb.jpg",
+    "recordDate": "2011-07-06"
   },
   {
     "id": "t4-source-513",
@@ -3026,7 +3067,7 @@
       "zh-CN": "活化再用・赋予旧址或建筑新功能。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate adaptive reuse?",
+      "en": "What evidence does this source offer for the study of “Adaptive reuse”?",
       "zh-HK": "這項史料如何幫助我們研究「活化再用」？",
       "zh-CN": "这项史料如何帮助我们研究「活化再用」？"
     },
@@ -3037,7 +3078,8 @@
     },
     "credit": "Wpcpey",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_Park_Overview_201807.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_Park_Overview_201807.jpg",
+    "recordDate": "2018-07-27"
   },
   {
     "id": "t4-source-516",
@@ -3062,7 +3104,7 @@
       "zh-CN": "文物径・串连相关历史地点的步行路线。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate heritage trail?",
+      "en": "What evidence does this source offer for the study of “Heritage trail”?",
       "zh-HK": "這項史料如何幫助我們研究「文物徑」？",
       "zh-CN": "这项史料如何帮助我们研究「文物径」？"
     },
@@ -3073,7 +3115,8 @@
     },
     "credit": "Quality of life HK",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping_Shan_Tang_Clan_Gallery_12.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping_Shan_Tang_Clan_Gallery_12.JPG",
+    "recordDate": "2013-09-29"
   },
   {
     "id": "t4-source-518",
@@ -3098,7 +3141,7 @@
       "zh-CN": "客舍・接待外地访客的住宿地方。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate guest house?",
+      "en": "What evidence does this source offer for the study of “Guest house”?",
       "zh-HK": "這項史料如何幫助我們研究「客舍」？",
       "zh-CN": "这项史料如何帮助我们研究「客舍」？"
     },
@@ -3109,7 +3152,8 @@
     },
     "credit": "Mk2010",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ching_Shu_Hin_(Hong_Kong).jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ching_Shu_Hin_(Hong_Kong).jpg",
+    "recordDate": "2011-08-04"
   },
   {
     "id": "t4-source-519",
@@ -3134,7 +3178,7 @@
       "zh-CN": "地方信仰・以特定神祇或英雄为中心的共同崇拜。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate local cult?",
+      "en": "What evidence does this source offer for the study of “Local cult”?",
       "zh-HK": "這項史料如何幫助我們研究「地方信仰」？",
       "zh-CN": "这项史料如何帮助我们研究「地方信仰」？"
     },
@@ -3145,7 +3189,8 @@
     },
     "credit": "Chong Fat",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_PingShanYeungHauTemple_Front.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_PingShanYeungHauTemple_Front.JPG",
+    "recordDate": "2009-01-17"
   },
   {
     "id": "t4-source-521",
@@ -3170,7 +3215,7 @@
       "zh-CN": "公共资源・群体共用及维护的设施。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate communal resource?",
+      "en": "What evidence does this source offer for the study of “Communal resource”?",
       "zh-HK": "這項史料如何幫助我們研究「公共資源」？",
       "zh-CN": "这项史料如何帮助我们研究「公共资源」？"
     },
@@ -3181,7 +3226,8 @@
     },
     "credit": "Mk2010",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping_Shan_Old_Well_(Hong_Kong).jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping_Shan_Old_Well_(Hong_Kong).jpg",
+    "recordDate": "2011-08-04"
   },
   {
     "id": "t4-source-522",
@@ -3206,7 +3252,7 @@
       "zh-CN": "纪念活动・公开保存集体记忆的行动。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate commemoration?",
+      "en": "What evidence does this source offer for the study of “Commemoration”?",
       "zh-HK": "這項史料如何幫助我們研究「紀念活動」？",
       "zh-CN": "这项史料如何帮助我们研究「纪念活动」？"
     },
@@ -3217,7 +3263,8 @@
     },
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SWT1950.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SWT1950.jpg",
+    "recordDate": "1950"
   },
   {
     "id": "t4-source-523",
@@ -3242,7 +3289,7 @@
       "zh-CN": "地域守护神・被视为保护一方土地的神明。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate territorial deity?",
+      "en": "What evidence does this source offer for the study of “Territorial deity”?",
       "zh-HK": "這項史料如何幫助我們研究「地域守護神」？",
       "zh-CN": "这项史料如何帮助我们研究「地域守护神」？"
     },
@@ -3278,7 +3325,7 @@
       "zh-CN": "迁置・把文物移至另一环境。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate relocation?",
+      "en": "What evidence does this source offer for the study of “Relocation”?",
       "zh-HK": "這項史料如何幫助我們研究「遷置」？",
       "zh-CN": "这项史料如何帮助我们研究「迁置」？"
     },
@@ -3289,7 +3336,8 @@
     },
     "credit": "K.C. Tang",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sung_Wong_Toi.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sung_Wong_Toi.jpg",
+    "recordDate": "2006-05-14"
   },
   {
     "id": "t4-source-528",
@@ -3314,7 +3362,7 @@
       "zh-CN": "族学・由宗族资助的学校。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate lineage school?",
+      "en": "What evidence does this source offer for the study of “Lineage school”?",
       "zh-HK": "這項史料如何幫助我們研究「族學」？",
       "zh-CN": "这项史料如何帮助我们研究「族学」？"
     },
@@ -3325,7 +3373,8 @@
     },
     "credit": "Underwaterbuffalo",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yan_Tun_Kong_Study_Hall_01.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yan_Tun_Kong_Study_Hall_01.jpg",
+    "recordDate": "2022"
   },
   {
     "id": "t4-source-529",
@@ -3333,16 +3382,16 @@
     "section": "heritage",
     "src": "history/t4-source-529.jpg",
     "width": 960,
-    "height": 640,
+    "height": 720,
     "alt": {
-      "en": "Entrance to the Tang hall",
-      "zh-HK": "鄧氏宗祠入口",
-      "zh-CN": "邓氏宗祠入口"
+      "en": "A paved path crosses the courtyard to a raised hall with stone pillars.",
+      "zh-HK": "石柱支撐的正廳前有一道穿過天井的磚路。",
+      "zh-CN": "石柱支撑的正厅前有一道穿过天井的砖路。"
     },
     "title": {
-      "en": "Entrance to the Tang hall",
-      "zh-HK": "鄧氏宗祠入口",
-      "zh-CN": "邓氏宗祠入口"
+      "en": "Central hall of the Tang Ancestral Hall, Ping Shan",
+      "zh-HK": "屏山鄧氏宗祠中進",
+      "zh-CN": "屏山邓氏宗祠中进"
     },
     "caption": {
       "en": "Ancestral hall · A building for honouring shared ancestors and conducting clan affairs.",
@@ -3350,18 +3399,19 @@
       "zh-CN": "宗祠・祭祀共同祖先及处理族务的建筑。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate ancestral hall?",
-      "zh-HK": "這項史料如何幫助我們研究「宗祠」？",
-      "zh-CN": "这项史料如何帮助我们研究「宗祠」？"
+      "en": "How might the layout help a clan hold ceremonies?",
+      "zh-HK": "這種建築佈局如何方便宗族舉行儀式？",
+      "zh-CN": "这种建筑布局如何方便宗族举行仪式？"
     },
     "studyAnswer": {
       "en": "A formal approach and courtyard provided space for collective rites. Genealogies help establish who could participate.",
       "zh-HK": "正式入口及庭院提供集體儀式空間，族譜有助查證參與資格。",
       "zh-CN": "正式入口及庭院提供集体仪式空间，族谱有助查证参与资格。"
     },
-    "credit": "Alan law",
-    "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B1%8F%E5%B1%B1%E9%84%A7%E6%B0%8F%E5%AE%97%E7%A5%A0.JPG"
+    "credit": "ystsoi",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping_Shan_-_Tang_Ancestral_Hall_-_Central_Hall.jpg",
+    "recordDate": "2017-04-05"
   },
   {
     "id": "t4-source-530",
@@ -3386,7 +3436,7 @@
       "zh-CN": "渔村・主要依靠捕鱼维生的聚落。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate fishing settlement?",
+      "en": "What evidence does this source offer for the study of “Fishing settlement”?",
       "zh-HK": "這項史料如何幫助我們研究「漁村」？",
       "zh-CN": "这项史料如何帮助我们研究「渔村」？"
     },
@@ -3397,7 +3447,8 @@
     },
     "credit": "Man77",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Cheung_Chau.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Cheung_Chau.JPG",
+    "recordDate": "2013-08-12"
   },
   {
     "id": "t4-source-531",
@@ -3422,7 +3473,7 @@
       "zh-CN": "活态传统・由参与者传承和调整的习俗。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate living tradition?",
+      "en": "What evidence does this source offer for the study of “Living tradition”?",
       "zh-HK": "這項史料如何幫助我們研究「活態傳統」？",
       "zh-CN": "这项史料如何帮助我们研究「活态传统」？"
     },
@@ -3433,7 +3484,8 @@
     },
     "credit": "Tksteven",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_Scrambling_Competition_2010.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_Scrambling_Competition_2010.JPG",
+    "recordDate": "2010-05-21"
   },
   {
     "id": "t4-source-537",
@@ -3458,7 +3510,7 @@
       "zh-CN": "醮仪・社群祈安及酬神的仪式。"
     },
     "studyQuestion": {
-      "en": "How does this source help us investigate jiao ritual?",
+      "en": "What evidence does this source offer for the study of “Jiao ritual”?",
       "zh-HK": "這項史料如何幫助我們研究「醮儀」？",
       "zh-CN": "这项史料如何帮助我们研究「醮仪」？"
     },
@@ -3469,6 +3521,7 @@
     },
     "credit": "Hauwah",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Cheung_Chau_Pak_Tei_Temple_n_Stairs_1.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Cheung_Chau_Pak_Tei_Temple_n_Stairs_1.JPG",
+    "recordDate": "2008-08-28"
   }
 ]

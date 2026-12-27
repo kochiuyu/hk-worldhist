@@ -1,4 +1,5 @@
 ---
+import SourceCredit from '../components/SourceCredit.astro';
 import { picturesByTopic, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -29,7 +30,7 @@ const anchor = section ? 'sources-'+section : 'pictures';
             <h3>{picture.title[locale]}</h3>
             {picture.caption[locale] !== picture.studyAnswer[locale] && <p>{picture.caption[locale]}</p>}
             <p class="credit">
-              <a href={picture.sourceUrl}>{picture.credit}</a> · {picture.licence}
+              <SourceCredit picture={picture} {locale} />
             </p>
             <details data-print-expand>
               <summary>{picture.studyQuestion[locale]}</summary>

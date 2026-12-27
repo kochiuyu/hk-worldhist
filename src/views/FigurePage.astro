@@ -1,4 +1,5 @@
 ---
+import SourceCredit from '../components/SourceCredit.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
@@ -25,7 +26,7 @@ const alt = locale === 'en' ? 'zh-HK' : 'en';
     {figure.extended && <p><span class="badge ext">{uiText('extended', locale)}</span></p>}
     {portrait && <figure>
       <a href={base+portrait.src}><img src={base+portrait.src} alt={portrait.alt[locale]} width={portrait.width} height={portrait.height} /></a>
-      <figcaption><a href={portrait.sourceUrl}>{portrait.credit}</a> · {portrait.licence}</figcaption>
+      <figcaption><SourceCredit picture={portrait} {locale} /></figcaption>
     </figure>}
     <dl>
       <dt>{uiText('dates', locale)}</dt>

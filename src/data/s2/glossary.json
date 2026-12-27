@@ -2828,5 +2828,817 @@
       "zh-CN": "1867年新奥尔良投票情景"
     },
     "pictureId": "t7-source-726"
+  },
+  {
+    "id": "concept-t8-source-22",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Canton factories",
+      "zh-HK": "廣州商館",
+      "zh-CN": "广州商馆"
+    },
+    "short": {
+      "en": "Waterfront trading compounds rented to foreign merchants.",
+      "zh-HK": "租給外商的沿江貿易商館。",
+      "zh-CN": "租给外商的沿江贸易商馆。"
+    },
+    "definition": {
+      "en": "A factory here housed agents, offices and stores. The name refers to commercial agents called factors.",
+      "zh-HK": "商館容納商人、辦公室和貨倉。英文名稱源自商業代理人的稱呼。",
+      "zh-CN": "商馆容纳商人、办公室和货仓。英文名称源自商业代理人的称呼。"
+    },
+    "example": {
+      "en": "Canton factories, 1805–10",
+      "zh-HK": "1805至1810年的廣州商館",
+      "zh-CN": "1805至1810年的广州商馆"
+    },
+    "pictureId": "t8-source-22"
+  },
+  {
+    "id": "concept-t8-source-15",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Imperial commissioner",
+      "zh-HK": "欽差大臣",
+      "zh-CN": "钦差大臣"
+    },
+    "short": {
+      "en": "An official delegated by the emperor to carry out a special assignment.",
+      "zh-HK": "皇帝特派處理重要事務的官員。",
+      "zh-CN": "皇帝特派处理重要事务的官员。"
+    },
+    "definition": {
+      "en": "Lin Zexu received authority to suppress the opium trade in Guangdong, bringing central policy into direct contact with foreign merchants.",
+      "zh-HK": "林則徐奉命到廣東禁煙，中央政策因而直接影響外商。",
+      "zh-CN": "林则徐奉命到广东禁烟，中央政策因而直接影响外商。"
+    },
+    "example": {
+      "en": "Lin Zexu in official dress, published 1843",
+      "zh-HK": "身穿官服的林則徐，1843年刊行",
+      "zh-CN": "身穿官服的林则徐，1843年刊行"
+    },
+    "pictureId": "t8-source-15"
+  },
+  {
+    "id": "concept-t8-source-17",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Contraband",
+      "zh-HK": "違禁品",
+      "zh-CN": "违禁品"
+    },
+    "short": {
+      "en": "Goods traded in violation of a legal ban.",
+      "zh-HK": "法例禁止買賣的貨品。",
+      "zh-CN": "法例禁止买卖的货品。"
+    },
+    "definition": {
+      "en": "Confiscation at Humen raised a dispute over whether foreign merchants could demand compensation for goods prohibited by Qing law.",
+      "zh-HK": "虎門沒收鴉片引起爭議，外商能否就清律禁止的貨物要求賠償？",
+      "zh-CN": "虎门没收鸦片引起争议，外商能否就清律禁止的货物要求赔偿？"
+    },
+    "example": {
+      "en": "Destruction of opium, Humen, 1839",
+      "zh-HK": "1839年虎門銷煙圖",
+      "zh-CN": "1839年虎门销烟图"
+    },
+    "pictureId": "t8-source-17"
+  },
+  {
+    "id": "concept-t8-source-14",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Coastal battery",
+      "zh-HK": "海防炮台",
+      "zh-CN": "海防炮台"
+    },
+    "short": {
+      "en": "A fixed group of guns defending a shoreline or channel.",
+      "zh-HK": "守衞海岸或航道的固定火炮陣地。",
+      "zh-CN": "守衞海岸或航道的固定火炮阵地。"
+    },
+    "definition": {
+      "en": "A battery could threaten vessels within range. Its value depended on where ships could approach and how far the guns could fire.",
+      "zh-HK": "炮台可威脅射程內的船隻，作用視乎船隻進路及火炮射程。",
+      "zh-CN": "炮台可威胁射程内的船只，作用视乎船只进路及火炮射程。"
+    },
+    "example": {
+      "en": "Fort on the Kowloon coast, 1841",
+      "zh-HK": "1841年九龍沿岸炮台",
+      "zh-CN": "1841年九龙沿岸炮台"
+    },
+    "pictureId": "t8-source-14"
+  },
+  {
+    "id": "concept-t8-source-8",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Plenipotentiary",
+      "zh-HK": "全權代表",
+      "zh-CN": "全权代表"
+    },
+    "short": {
+      "en": "A representative empowered to negotiate for a government.",
+      "zh-HK": "獲授權代表政府談判的人員。",
+      "zh-CN": "获授权代表政府谈判的人员。"
+    },
+    "definition": {
+      "en": "Pottinger could agree terms for Britain. Exchange of ratifications later confirmed official acceptance of the settlement.",
+      "zh-HK": "砵甸乍可代表英國議定條款。其後雙方交換批准書，確認正式接納協議。",
+      "zh-CN": "砵甸乍可代表英国议定条款。其后双方交换批准书，确认正式接纳协议。"
+    },
+    "example": {
+      "en": "Henry Pottinger at a desk, 1845",
+      "zh-HK": "1845年坐在書桌旁的砵甸乍",
+      "zh-CN": "1845年坐在书桌旁的砵甸乍"
+    },
+    "pictureId": "t8-source-8"
+  },
+  {
+    "id": "concept-t8-source-28",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Gunboat diplomacy",
+      "zh-HK": "炮艦外交",
+      "zh-CN": "炮舰外交"
+    },
+    "short": {
+      "en": "Using naval force or its threat to secure political concessions.",
+      "zh-HK": "使用海軍武力或威脅以迫使對方讓步。",
+      "zh-CN": "使用海军武力或威胁以迫使对方让步。"
+    },
+    "definition": {
+      "en": "British ships reached Nanking and threatened important inland transport links, increasing pressure on Qing negotiators.",
+      "zh-HK": "英艦抵達南京，威脅內陸運輸要道，加重清方談判壓力。",
+      "zh-CN": "英舰抵达南京，威胁内陆运输要道，加重清方谈判压力。"
+    },
+    "example": {
+      "en": "British squadron at Nanking, 1842",
+      "zh-HK": "1842年南京城外的英國艦隊",
+      "zh-CN": "1842年南京城外的英国舰队"
+    },
+    "pictureId": "t8-source-28"
+  },
+  {
+    "id": "concept-t8-source-32",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Unequal treaty",
+      "zh-HK": "不平等條約",
+      "zh-CN": "不平等条约"
+    },
+    "short": {
+      "en": "An agreement imposed under coercion with unequal obligations or privileges.",
+      "zh-HK": "在威迫下訂立，雙方義務或權利不對等的條約。",
+      "zh-CN": "在威迫下订立，双方义务或权利不对等的条约。"
+    },
+    "definition": {
+      "en": "The Qing ceded territory and opened ports following military defeat. Britain made no comparable territorial concession.",
+      "zh-HK": "清廷戰敗後割地通商，英國沒有相應割地。",
+      "zh-CN": "清廷战败后割地通商，英国没有相应割地。"
+    },
+    "example": {
+      "en": "Signing aboard HMS Cornwallis, 1842",
+      "zh-HK": "1842年在皋華麗號上簽約",
+      "zh-CN": "1842年在皋华丽号上签约"
+    },
+    "pictureId": "t8-source-32"
+  },
+  {
+    "id": "concept-t8-source-33",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Cession",
+      "zh-HK": "割讓",
+      "zh-CN": "割让"
+    },
+    "short": {
+      "en": "Transfer of sovereignty over territory by agreement.",
+      "zh-HK": "藉協議把領土主權轉交另一方。",
+      "zh-CN": "藉协议把领土主权转交另一方。"
+    },
+    "definition": {
+      "en": "The treaty concerning Hong Kong Island specified permanent possession. The New Territories arrangement had a fixed duration.",
+      "zh-HK": "香港島條約訂明永久管有，新界安排則有期限。",
+      "zh-CN": "香港岛条约订明永久管有，新界安排则有期限。"
+    },
+    "example": {
+      "en": "Seals and text of the Treaty of Nanking, 1842",
+      "zh-HK": "1842年《南京條約》的印章與文字",
+      "zh-CN": "1842年《南京条约》的印章与文字"
+    },
+    "pictureId": "t8-source-33"
+  },
+  {
+    "id": "concept-t8-source-26",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Ratification",
+      "zh-HK": "批准條約",
+      "zh-CN": "批准条约"
+    },
+    "short": {
+      "en": "Formal confirmation of a treaty by the authority of a state.",
+      "zh-HK": "國家權力機關正式確認條約。",
+      "zh-CN": "国家权力机关正式确认条约。"
+    },
+    "definition": {
+      "en": "In 1860 Britain and China exchanged ratifications of the earlier Treaty of Tientsin alongside a new convention in Peking.",
+      "zh-HK": "1860年中英在北京訂立新約，並交換較早訂立的天津條約批准書。",
+      "zh-CN": "1860年中英在北京订立新约，并交换较早订立的天津条约批准书。"
+    },
+    "example": {
+      "en": "Prince Gong, photographed in 1860",
+      "zh-HK": "1860年恭親王照片",
+      "zh-CN": "1860年恭亲王照片"
+    },
+    "pictureId": "t8-source-26"
+  },
+  {
+    "id": "concept-t8-source-30",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Indemnity",
+      "zh-HK": "賠款",
+      "zh-CN": "赔款"
+    },
+    "short": {
+      "en": "A payment required by a settlement for losses or war expenses.",
+      "zh-HK": "和約要求就損失或軍費作出的付款。",
+      "zh-CN": "和约要求就损失或军费作出的付款。"
+    },
+    "definition": {
+      "en": "After the Second Opium War the British convention raised the sum owed by the Qing, adding a financial burden to territorial losses.",
+      "zh-HK": "第二次鴉片戰爭後中英條約增加清廷須付的金額，割地以外又添財政負擔。",
+      "zh-CN": "第二次鸦片战争后中英条约增加清廷须付的金额，割地以外又添财政负担。"
+    },
+    "example": {
+      "en": "Peking convention of 1860, print published 1883",
+      "zh-HK": "1860年北京議約，1883年刊行",
+      "zh-CN": "1860年北京议约，1883年刊行"
+    },
+    "pictureId": "t8-source-30"
+  },
+  {
+    "id": "concept-t8-source-10",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "County jurisdiction",
+      "zh-HK": "縣級管轄權",
+      "zh-CN": "县级管辖权"
+    },
+    "short": {
+      "en": "The geographical extent of a county government’s authority.",
+      "zh-HK": "縣政府行使權力的地域範圍。",
+      "zh-CN": "县政府行使权力的地域范围。"
+    },
+    "definition": {
+      "en": "Much of present-day Hong Kong once belonged to San On County. Modern administrative boundaries can obscure older market and kinship ties.",
+      "zh-HK": "今日香港大部分地區曾屬新安縣。現時行政界線可能掩蓋昔日墟市和宗族聯繫。",
+      "zh-CN": "今日香港大部分地区曾属新安县。现时行政界线可能掩盖昔日墟市和宗族联系。"
+    },
+    "example": {
+      "en": "San On district map, 1866",
+      "zh-HK": "1866年新安縣地圖",
+      "zh-CN": "1866年新安县地图"
+    },
+    "pictureId": "t8-source-10"
+  },
+  {
+    "id": "concept-t8-source-31",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Territorial lease",
+      "zh-HK": "領土租借",
+      "zh-CN": "领土租借"
+    },
+    "short": {
+      "en": "A transfer of control over an area for a specified term.",
+      "zh-HK": "在指定期限內移交某地區的管治權。",
+      "zh-CN": "在指定期限内移交某地区的管治权。"
+    },
+    "definition": {
+      "en": "The 1898 convention used a 99-year term. Counting forward explains why 1997 became central to negotiations over Hong Kong’s future.",
+      "zh-HK": "1898年專條訂明租期九十九年。由此推算可知為何1997年成為香港前途談判的關鍵。",
+      "zh-CN": "1898年专条订明租期九十九年。由此推算可知为何1997年成为香港前途谈判的关键。"
+    },
+    "example": {
+      "en": "Chinese text of the extension convention, 1898",
+      "zh-HK": "1898年《展拓香港界址專條》中文本",
+      "zh-CN": "1898年《展拓香港界址专条》中文本"
+    },
+    "pictureId": "t8-source-31"
+  },
+  {
+    "id": "concept-t8-source-40",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Boundary delimitation",
+      "zh-HK": "邊界劃定",
+      "zh-CN": "边界划定"
+    },
+    "short": {
+      "en": "Defining a boundary in a written agreement or on a map.",
+      "zh-HK": "利用書面協議或地圖界定邊界。",
+      "zh-CN": "利用书面协议或地图界定边界。"
+    },
+    "definition": {
+      "en": "A treaty map expresses an agreed line at a particular scale. Marking it on the ground may require a further joint survey.",
+      "zh-HK": "條約附圖按比例展示議定界線，實地立界可能還須聯合勘測。",
+      "zh-CN": "条约附图按比例展示议定界线，实地立界可能还须联合勘测。"
+    },
+    "example": {
+      "en": "Boundary map attached to the 1898 convention",
+      "zh-HK": "1898年專條附圖",
+      "zh-CN": "1898年专条附图"
+    },
+    "pictureId": "t8-source-40"
+  },
+  {
+    "id": "concept-t8-source-0",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Cartographic scale",
+      "zh-HK": "地圖比例尺",
+      "zh-CN": "地图比例尺"
+    },
+    "short": {
+      "en": "The relationship between distance on a map and distance on the ground.",
+      "zh-HK": "圖上距離與實地距離的比例。",
+      "zh-CN": "图上距离与实地距离的比例。"
+    },
+    "definition": {
+      "en": "A map covering the whole colony can show the extent of the lease but omit lanes, small villages and individual property boundaries.",
+      "zh-HK": "全港地圖可顯示租借範圍，卻可能略去小巷、細村及個別地段界線。",
+      "zh-CN": "全港地图可显示租借范围，却可能略去小巷、细村及个别地段界线。"
+    },
+    "example": {
+      "en": "Map of the colony, 1900",
+      "zh-HK": "1900年香港殖民地圖",
+      "zh-CN": "1900年香港殖民地图"
+    },
+    "pictureId": "t8-source-0"
+  },
+  {
+    "id": "concept-t8-source-3",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "economy-livelihood",
+    "term": {
+      "en": "Trade finance",
+      "zh-HK": "貿易融資",
+      "zh-CN": "贸易融资"
+    },
+    "short": {
+      "en": "Credit and payment services supporting the exchange of goods.",
+      "zh-HK": "為貨品交易提供的信貸與付款服務。",
+      "zh-CN": "为货品交易提供的信贷与付款服务。"
+    },
+    "definition": {
+      "en": "A merchant might need to pay suppliers weeks before an overseas buyer received the shipment. A bank could bridge that interval.",
+      "zh-HK": "商人可能在海外買家收貨前數周便要付款給供應商。銀行可在這段時間提供周轉。",
+      "zh-CN": "商人可能在海外买家收货前数周便要付款给供应商。银行可在这段时间提供周转。"
+    },
+    "example": {
+      "en": "Banks and shops on Queen’s Road, 1890",
+      "zh-HK": "1890年皇后大道的銀行與商店",
+      "zh-CN": "1890年皇后大道的银行与商店"
+    },
+    "pictureId": "t8-source-3"
+  },
+  {
+    "id": "concept-t8-source-6",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "economy-livelihood",
+    "term": {
+      "en": "Porterage",
+      "zh-HK": "挑運",
+      "zh-CN": "挑运"
+    },
+    "short": {
+      "en": "Carrying goods for payment between landing places, shops and stores.",
+      "zh-HK": "收費在碼頭、店舖和貨倉之間搬運貨物。",
+      "zh-CN": "收费在码头、店舖和货仓之间搬运货物。"
+    },
+    "definition": {
+      "en": "Even where steamships handled long journeys, moving individual loads through narrow streets depended heavily on human labour.",
+      "zh-HK": "即使遠程運輸採用輪船，貨物穿過狹窄街巷仍十分依靠人力。",
+      "zh-CN": "即使远程运输采用轮船，货物穿过狭窄街巷仍十分依靠人力。"
+    },
+    "example": {
+      "en": "Street traffic in nineteenth-century Hong Kong",
+      "zh-HK": "十九世紀香港街道上的交通",
+      "zh-CN": "十九世纪香港街道上的交通"
+    },
+    "pictureId": "t8-source-6"
+  },
+  {
+    "id": "concept-t8-source-96",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "economy-livelihood",
+    "term": {
+      "en": "Boat dwellers",
+      "zh-HK": "水上居民",
+      "zh-CN": "水上居民"
+    },
+    "short": {
+      "en": "People whose homes and livelihoods were based largely on boats.",
+      "zh-HK": "主要在船上居住及謀生的人。",
+      "zh-CN": "主要在船上居住及谋生的人。"
+    },
+    "definition": {
+      "en": "Transport, fishing and services to ocean-going ships connected floating communities to shore markets. Photographers often presented workers as picturesque types.",
+      "zh-HK": "運輸、捕魚和服務遠洋船隻把水上社群與岸上市場連繫起來。攝影者往往把勞動者塑造成風景人物。",
+      "zh-CN": "运输、捕鱼和服务远洋船只把水上社群与岸上市场连系起来。摄影者往往把劳动者塑造成风景人物。"
+    },
+    "example": {
+      "en": "Cantonese boat girl, photographed in 1869",
+      "zh-HK": "1869年廣東水上少女照片",
+      "zh-CN": "1869年广东水上少女照片"
+    },
+    "pictureId": "t8-source-96"
+  },
+  {
+    "id": "concept-t8-source-46",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "economy-livelihood",
+    "term": {
+      "en": "Dry dock",
+      "zh-HK": "乾船塢",
+      "zh-CN": "干船坞"
+    },
+    "short": {
+      "en": "An enclosure drained of water to expose the hull of a ship.",
+      "zh-HK": "可排水以露出船底的圍封設施。",
+      "zh-CN": "可排水以露出船底的围封设施。"
+    },
+    "definition": {
+      "en": "Repairs below the waterline drew engineers and skilled labourers to the Kowloon shore and supported local suppliers.",
+      "zh-HK": "維修水線以下的船身吸引工程師和技工到九龍海旁，也帶動本地供應商的生意。",
+      "zh-CN": "维修水线以下的船身吸引工程师和技工到九龙海旁，也带动本地供应商的生意。"
+    },
+    "example": {
+      "en": "Kowloon docks and shipbuilding, published 1908",
+      "zh-HK": "1908年刊行的九龍船塢與造船圖",
+      "zh-CN": "1908年刊行的九龙船坞与造船图"
+    },
+    "pictureId": "t8-source-46"
+  },
+  {
+    "id": "concept-t8-source-43",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "economy-livelihood",
+    "term": {
+      "en": "Sanitary inspection",
+      "zh-HK": "衞生巡查",
+      "zh-CN": "衞生巡查"
+    },
+    "short": {
+      "en": "Examination of buildings or streets for risks to public health.",
+      "zh-HK": "檢查樓宇或街道是否危害公眾健康。",
+      "zh-CN": "检查楼宇或街道是否危害公众健康。"
+    },
+    "definition": {
+      "en": "During the plague, entry into private homes could provoke resistance when officials ignored family privacy and customs.",
+      "zh-HK": "鼠疫期間，官員入屋如忽視家庭私隱及習俗，便可能引起反抗。",
+      "zh-CN": "鼠疫期间，官员入屋如忽视家庭私隐及习俗，便可能引起反抗。"
+    },
+    "example": {
+      "en": "Men clearing a street during the 1894 plague",
+      "zh-HK": "1894年鼠疫期間人員清理街道",
+      "zh-CN": "1894年鼠疫期间人员清理街道"
+    },
+    "pictureId": "t8-source-43"
+  },
+  {
+    "id": "concept-t8-source-39",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "economy-livelihood",
+    "term": {
+      "en": "Commemorative medal",
+      "zh-HK": "紀念章",
+      "zh-CN": "纪念章"
+    },
+    "short": {
+      "en": "A token awarded to mark service or an important occasion.",
+      "zh-HK": "表揚服務或紀念重要事件的徽章。",
+      "zh-CN": "表扬服务或纪念重要事件的徽章。"
+    },
+    "definition": {
+      "en": "Selection for a plague service medal reveals whom authorities chose to honour. Many forms of care inside homes left no such official trace.",
+      "zh-HK": "鼠疫服務獎章顯示當局選擇表揚哪些人。許多家中照顧工作沒有留下同類官方紀錄。",
+      "zh-CN": "鼠疫服务奖章显示当局选择表扬哪些人。许多家中照顾工作没有留下同类官方纪录。"
+    },
+    "example": {
+      "en": "Ribbon and medal for plague service, 1894",
+      "zh-HK": "1894年抗疫服務獎章與緞帶",
+      "zh-CN": "1894年抗疫服务奖章与缎带"
+    },
+    "pictureId": "t8-source-39"
+  },
+  {
+    "id": "concept-t8-source-42",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "economy-livelihood",
+    "term": {
+      "en": "Bacteriology",
+      "zh-HK": "細菌學",
+      "zh-CN": "细菌学"
+    },
+    "short": {
+      "en": "The scientific study of bacteria and their effects.",
+      "zh-HK": "研究細菌及其影響的科學。",
+      "zh-CN": "研究细菌及其影响的科学。"
+    },
+    "definition": {
+      "en": "In 1894 Yersin and Kitasato investigated the cause of plague in Hong Kong. Identifying a bacterium and explaining how infection spread were separate problems.",
+      "zh-HK": "1894年耶爾森和北里柴三郎在香港研究鼠疫成因。識別細菌與解釋傳播途徑是兩個不同課題。",
+      "zh-CN": "1894年耶尔森和北里柴三郎在香港研究鼠疫成因。识别细菌与解释传播途径是两个不同课题。"
+    },
+    "example": {
+      "en": "Alexandre Yersin, later portrait",
+      "zh-HK": "耶爾森後期肖像",
+      "zh-CN": "耶尔森后期肖像"
+    },
+    "pictureId": "t8-source-42"
+  },
+  {
+    "id": "concept-t8-source-75",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "local-organisations",
+    "term": {
+      "en": "Unofficial member",
+      "zh-HK": "非官守議員",
+      "zh-CN": "非官守议员"
+    },
+    "short": {
+      "en": "A councillor serving outside their duties as a government official.",
+      "zh-HK": "並非以政府官員身分出任議席的人士。",
+      "zh-CN": "并非以政府官员身分出任议席的人士。"
+    },
+    "definition": {
+      "en": "Appointing a Chinese professional such as Ho Kai created a channel for advice. Appointment gave residents no general right to choose the representative.",
+      "zh-HK": "委任何啟等華人專業人士開闢諮詢渠道。市民仍沒有普遍選擇代表的權利。",
+      "zh-CN": "委任何启等华人专业人士开辟咨询渠道。市民仍没有普遍选择代表的权利。"
+    },
+    "example": {
+      "en": "Ho Kai in barrister’s robes, 1898",
+      "zh-HK": "1898年穿大律師袍的何啟",
+      "zh-CN": "1898年穿大律师袍的何启"
+    },
+    "pictureId": "t8-source-75"
+  },
+  {
+    "id": "concept-t8-source-78",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "local-organisations",
+    "term": {
+      "en": "Mission school",
+      "zh-HK": "教會學校",
+      "zh-CN": "教会学校"
+    },
+    "short": {
+      "en": "A school established by a religious mission.",
+      "zh-HK": "由傳教團體創辦的學校。",
+      "zh-CN": "由传教团体创办的学校。"
+    },
+    "definition": {
+      "en": "Instruction in languages could equip pupils for commercial careers even when the founders’ central purpose was evangelism.",
+      "zh-HK": "創辦者以傳教為主要目的，語言教育也可裝備學生投身商界。",
+      "zh-CN": "创办者以传教为主要目的，语言教育也可装备学生投身商界。"
+    },
+    "example": {
+      "en": "James Legge with three Chinese pupils",
+      "zh-HK": "理雅各與三名華人學生",
+      "zh-CN": "理雅各与三名华人学生"
+    },
+    "pictureId": "t8-source-78"
+  },
+  {
+    "id": "concept-t8-source-79",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "local-organisations",
+    "term": {
+      "en": "Sinology",
+      "zh-HK": "漢學",
+      "zh-CN": "汉学"
+    },
+    "short": {
+      "en": "The study of Chinese texts, languages, history and culture.",
+      "zh-HK": "研究中國典籍、語文、歷史和文化的學問。",
+      "zh-CN": "研究中国典籍、语文、历史和文化的学问。"
+    },
+    "definition": {
+      "en": "Legge worked with Chinese scholars on translations of classical works. Choices of English terms influenced how overseas readers understood Chinese ideas.",
+      "zh-HK": "理雅各與中國學者合作翻譯經典。英文用詞的選擇影響海外讀者理解中國思想。",
+      "zh-CN": "理雅各与中国学者合作翻译经典。英文用词的选择影响海外读者理解中国思想。"
+    },
+    "example": {
+      "en": "Chinese text and Legge’s translation, 1861",
+      "zh-HK": "1861年《論語》原文及理雅各譯文",
+      "zh-CN": "1861年《论语》原文及理雅各译文"
+    },
+    "pictureId": "t8-source-79"
+  },
+  {
+    "id": "concept-t8-source-59",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "minorities",
+    "term": {
+      "en": "Cross-harbour ferry",
+      "zh-HK": "過海渡輪",
+      "zh-CN": "过海渡轮"
+    },
+    "short": {
+      "en": "A regular boat service linking opposite shores of a harbour.",
+      "zh-HK": "定期往來海港兩岸的船運服務。",
+      "zh-CN": "定期往来海港两岸的船运服务。"
+    },
+    "definition": {
+      "en": "Before road tunnels, the time and cost of a crossing shaped where workers could live relative to jobs.",
+      "zh-HK": "海底隧道出現前，渡海時間和費用影響工人可在距離工作地點多遠之處居住。",
+      "zh-CN": "海底隧道出现前，渡海时间和费用影响工人可在距离工作地点多远之处居住。"
+    },
+    "example": {
+      "en": "Star Ferry in the early twentieth century",
+      "zh-HK": "二十世紀初的天星小輪",
+      "zh-CN": "二十世纪初的天星小轮"
+    },
+    "pictureId": "t8-source-59"
+  },
+  {
+    "id": "concept-t8-source-70",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "minorities",
+    "term": {
+      "en": "Comprador",
+      "zh-HK": "買辦",
+      "zh-CN": "买办"
+    },
+    "short": {
+      "en": "A local commercial intermediary employed by a foreign firm.",
+      "zh-HK": "受外商聘用的本地商業中介人。",
+      "zh-CN": "受外商聘用的本地商业中介人。"
+    },
+    "definition": {
+      "en": "Ho Tung helped connect overseas firms with Chinese customers. Knowledge of language, reputation and credit reduced risks for traders.",
+      "zh-HK": "何東協助外商聯繫華人顧客。熟悉語言、信譽及信貸情況有助降低交易風險。",
+      "zh-CN": "何东协助外商联系华人顾客。熟悉语言、信誉及信贷情况有助降低交易风险。"
+    },
+    "example": {
+      "en": "Robert Ho Tung, early twentieth century",
+      "zh-HK": "二十世紀初的何東",
+      "zh-CN": "二十世纪初的何东"
+    },
+    "pictureId": "t8-source-70"
+  },
+  {
+    "id": "concept-t8-source-73",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "minorities",
+    "term": {
+      "en": "Land reclamation",
+      "zh-HK": "填海造地",
+      "zh-CN": "填海造地"
+    },
+    "short": {
+      "en": "Creating usable land by filling part of a water body.",
+      "zh-HK": "填平部分水域以開闢可用土地。",
+      "zh-CN": "填平部分水域以开辟可用土地。"
+    },
+    "definition": {
+      "en": "Chater promoted reclamation along the Central waterfront. New lots could attract offices and raise the value of adjacent property.",
+      "zh-HK": "遮打推動中環海旁填海。新地段可吸引辦公樓，並提高毗鄰物業價值。",
+      "zh-CN": "遮打推动中环海旁填海。新地段可吸引办公楼，并提高毗邻物业价值。"
+    },
+    "example": {
+      "en": "Paul Chater, around 1903",
+      "zh-HK": "約1903年的遮打",
+      "zh-CN": "约1903年的遮打"
+    },
+    "pictureId": "t8-source-73"
+  },
+  {
+    "id": "concept-t8-source-81",
+    "grade": "s2",
+    "topicIds": [
+      "hong-kong-late-19th"
+    ],
+    "noteAnchor": "colonial-rule",
+    "term": {
+      "en": "Colonial governor",
+      "zh-HK": "殖民地總督",
+      "zh-CN": "殖民地总督"
+    },
+    "short": {
+      "en": "An appointed representative directing a colony’s administration.",
+      "zh-HK": "受委任領導殖民地政府的代表。",
+      "zh-CN": "受委任领导殖民地政府的代表。"
+    },
+    "definition": {
+      "en": "Bowring combined his local responsibilities with British diplomatic duties in China. Decisions in Hong Kong could therefore affect relations with the Qing.",
+      "zh-HK": "寶寧兼負香港管治及英國對華外交職務，香港的決策因而可能影響與清廷的關係。",
+      "zh-CN": "宝宁兼负香港管治及英国对华外交职务，香港的决策因而可能影响与清廷的关系。"
+    },
+    "example": {
+      "en": "John Bowring, lithograph of 1857",
+      "zh-HK": "1857年寶寧石印像",
+      "zh-CN": "1857年宝宁石印像"
+    },
+    "pictureId": "t8-source-81"
   }
 ]

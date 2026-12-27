@@ -7,8 +7,9 @@ interface Props {
   map: StudyMap;
   id: string;
   recall?: boolean;
+  preview?: boolean;
 }
-const { locale, map, id, recall = false } = Astro.props;
+const { locale, map, id, preview = false, recall = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const keys = new Set([...map.points, ...map.paths].map((item) => String(item.type)));
 const places = map.points.filter((point) => ['site', 'capital', 'battle'].includes(point.type));
@@ -45,11 +46,11 @@ const legend: Record<string, string> = {
     </g>
   ))}
 </svg>
-<ul class="legend">
+{!preview && <ul class="legend">
   {Object.entries(legend).filter(([key]) => keys.has(key)).map(([key, label]) => (
     <li><i class={key} aria-hidden="true"></i>{uiText(label, locale)}</li>
   ))}
-</ul>
+</ul>}
 
 <style>
   svg { display: block; width: 100%; height: auto; background: #f6efdb; }
