@@ -144,7 +144,21 @@
             "zh-HK": "甲骨",
             "zh-CN": "甲骨"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "How a layer gives an object a date",
+              "zh-HK": "地層如何協助判斷年代",
+              "zh-CN": "地层如何协助判断年代"
+            },
+            "text": {
+              "en": "Suppose a stone flake and charcoal lie on the same buried floor. The charcoal came from living wood and may provide a radiocarbon date. The stone itself contains no suitable organic material for that test. Before using the result to date the flake, check whether a later pit cut through the floor or an animal moved the charcoal. Even undisturbed charcoal may come from old wood. This is why an excavation drawing showing the relationship between layers can be as important as the object in a museum case.",
+              "zh-HK": "假設石片和木炭出土於同一埋藏地面。木炭來自曾經生長的木材，可用放射性碳測年。石片本身沒有適合這項測試的有機物。以結果推斷石片年代前，須檢查有否後期坑穴穿過地面，或動物搬動木炭。即使木炭未受擾動，也可能來自舊木。因此，顯示地層關係的發掘圖可與博物館櫃內的實物同樣重要。",
+              "zh-CN": "假设石片和木炭出土于同一埋藏地面。木炭来自曾经生长的木材，可用放射性碳测年。石片本身没有适合这项测试的有机物。以结果推断石片年代前，须检查有否后期坑穴穿过地面，或动物搬动木炭。即使木炭未受扰动，也可能来自旧木。因此，显示地层关系的发掘图可与博物馆柜内的实物同样重要。"
+            }
+          }
+        ]
       },
       {
         "id": "civilisations",
@@ -387,7 +401,21 @@
             "zh-HK": "哈拉巴",
             "zh-CN": "哈拉巴"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "How to argue from a missing palace",
+              "zh-HK": "沒有發現宮殿，能推論甚麼？",
+              "zh-CN": "没有发现宫殿，能推论甚么？"
+            },
+            "text": {
+              "en": "At several Indus sites excavators have found bricks in standard proportions and weights that fit common systems. Such similarities suggest coordination between communities. At Mohenjo-daro, however, archaeologists have yet to identify a royal palace with the certainty possible for some Egyptian monuments. It would be risky to infer that no rulers existed. Authority might have been shared, rulers might have used buildings that looked like other large houses, or later rebuilding might have destroyed the evidence. An undeciphered script makes it especially difficult to choose between these possibilities.",
+              "zh-HK": "印度河流域多個遺址出土的磚塊比例一致，砝碼也符合共同制度，反映社群之間可能有所協調。然而考古學者至今仍無法像辨認部分埃及遺蹟般，確定摩亨佐達羅哪座建築是王宮。據此推斷沒有統治者並不穩妥。權力可能由多人分享，統治者住所可能與其他大宅相似，後期重建也可能破壞證據。文字尚未解讀，尤其難以判別這些可能性。",
+              "zh-CN": "印度河流域多个遗址出土的砖块比例一致，砝码也符合共同制度，反映社群之间可能有所协调。然而考古学者至今仍无法像辨认部分埃及遗迹般，确定摩亨佐达罗哪座建筑是王宫。据此推断没有统治者并不稳妥。权力可能由多人分享，统治者住所可能与其他大宅相似，后期重建也可能破坏证据。文字尚未解读，尤其难以判别这些可能性。"
+            }
+          }
+        ]
       },
       {
         "id": "huanghe",
@@ -565,7 +593,21 @@
             "zh-HK": "中古時代",
             "zh-CN": "中古时代"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "What changed when an emperor disappeared?",
+              "zh-HK": "皇帝不在，甚麼改變了？",
+              "zh-CN": "皇帝不在，甚么改变了？"
+            },
+            "text": {
+              "en": "In 476 the military leader Odoacer removed Romulus Augustulus from the western imperial throne. Imagine trying to date the end of Rome from the viewpoint of a family in northern Italy. Its members might have paid taxes to a different ruler yet continued to speak Latin, worship at the same church and travel along a Roman road. A merchant in Constantinople still lived under a Roman emperor. The date marks a change in western political authority. It is less useful for dating changes to language, religious life or the eastern empire. Choose a different kind of evidence for each question.",
+              "zh-HK": "476年，軍事領袖奧多亞塞廢黜西羅馬皇帝羅慕路斯・奧古斯都。試從意大利北部一個家庭的角度思考羅馬何時結束。家人可能改向另一位統治者納稅，仍說拉丁語、到原來的教堂禮拜，沿羅馬道路出行。君士坦丁堡的商人仍受羅馬皇帝統治。這一年標誌西部政權轉變，卻難以界定語言、宗教生活和東部帝國的變化。各個問題需要不同類別的證據。",
+              "zh-CN": "476年，军事领袖奥多亚塞废黜西罗马皇帝罗慕路斯・奥古斯都。试从意大利北部一个家庭的角度思考罗马何时结束。家人可能改向另一位统治者纳税，仍说拉丁语、到原来的教堂礼拜，沿罗马道路出行。君士坦丁堡的商人仍受罗马皇帝统治。这一年标志西部政权转变，却难以界定语言、宗教生活和东部帝国的变化。各个问题需要不同类别的证据。"
+            }
+          }
+        ]
       },
       {
         "id": "greece",
@@ -670,6 +712,18 @@
               "zh-HK": "假設艦隊需要維修。成年男性公民可出席公民大會，聽取籌款建議並舉手投票。五百人議事會準備議程，許多公職以抽籤分配。將軍因需要經驗而由選舉產生。再追查誰付出代價，外來定居的造船工匠可能負責維修，公民的妻子在丈夫開會時照管家庭，兩者都無投票權。公民直接參與和大部分居民被排除可同時存在。",
               "zh-CN": "假设舰队需要维修。成年男性公民可出席公民大会，听取筹款建议并举手投票。五百人议事会准备议程，许多公职以抽签分配。将军因需要经验而由选举产生。再追查谁付出代价，外来定居的造船工匠可能负责维修，公民的妻子在丈夫开会时照管家庭，两者都无投票权。公民直接参与和大部分居民被排除可同时存在。"
             }
+          },
+          {
+            "title": {
+              "en": "Who paid for a citizen’s time?",
+              "zh-HK": "誰負擔公民參政的時間成本？",
+              "zh-CN": "谁负担公民参政的时间成本？"
+            },
+            "text": {
+              "en": "An Athenian farmer walking to an assembly meeting gave up time in the fields. Distance and lost earnings could restrict participation even among citizens with equal voting rights. Payments for jury service introduced in the fifth century BCE helped poorer citizens spend a day judging cases. Assembly pay came later. Selection by lot for many offices spread opportunities among citizens, while generals were elected because military experience mattered. Compare these arrangements with a modern legislature. Ask separately who may vote, who may serve, how officials are selected and who has enough time to take part.",
+              "zh-HK": "雅典農民步行前往公民大會，便要放下農務。即使享有同等投票權，路程與收入損失仍會限制參與。公元前五世紀引入陪審津貼，幫助較貧窮的公民抽空審案。出席公民大會的津貼則較遲出現。許多公職以抽籤分配，讓更多公民有機會任職，將軍則因軍事經驗重要而由選舉產生。與現代議會比較時，可分別追問誰能投票、誰能任職、如何選人及誰有時間參與。",
+              "zh-CN": "雅典农民步行前往公民大会，便要放下农务。即使享有同等投票权，路程与收入损失仍会限制参与。公元前五世纪引入陪审津贴，帮助较贫穷的公民抽空审案。出席公民大会的津贴则较迟出现。许多公职以抽签分配，让更多公民有机会任职，将军则因军事经验重要而由选举产生。与现代议会比较时，可分别追问谁能投票、谁能任职、如何选人及谁有时间参与。"
+            }
           }
         ]
       },
@@ -740,6 +794,30 @@
               "en": "A Roman farmer serving in a long campaign could return to find an unworked plot and unpaid debts. Wealthy buyers could acquire more land and use enslaved captives as labour. Generals who promised spoils or a plot after service could win loyalty from soldiers anxious about their future. Civil wars grew from struggles over command, resources and status as well as personal ambition. Augustus kept familiar republican offices while concentrating control of armies and important provinces. Look at his armour and gesture below and consider what such an image asks a viewer to accept.",
               "zh-HK": "羅馬農民遠征歸來，可能面對荒田和債務。富人可買入更多土地，使用戰俘奴隸勞動。將領許諾分配戰利品或退役土地，能爭取憂慮前途的士兵效忠。內戰除了個人野心，也涉及軍權、資源及地位之爭。奧古斯都保留共和官職，卻集中控制軍隊及重要行省。留意下圖的鎧甲和姿勢，思考雕像想讓觀眾接受甚麼。",
               "zh-CN": "罗马农民远征归来，可能面对荒田和债务。富人可买入更多土地，使用战俘奴隶劳动。将领许诺分配战利品或退役土地，能争取忧虑前途的士兵效忠。内战除了个人野心，也涉及军权、资源及地位之争。奥古斯都保留共和官职，却集中控制军队及重要行省。留意下图的铠甲和姿势，思考雕像想让观众接受甚么。"
+            }
+          },
+          {
+            "title": {
+              "en": "Conquest changes politics at home",
+              "zh-HK": "征服如何改變本土政治",
+              "zh-CN": "征服如何改变本土政治"
+            },
+            "text": {
+              "en": "Rome’s victories brought captives, tribute and land into the republic. Wealthy owners could buy land and employ enslaved labour. Some citizen farmers spent long periods on campaign and struggled to maintain their holdings. In 133 BCE Tiberius Gracchus proposed enforcing limits on the use of public land and distributing plots to poorer citizens. His opponents killed him during the political conflict. The episode exposes a difficulty for republican government. Assemblies and magistracies provided ways to propose laws, but powerful groups could also use violence when a vote threatened control over valuable resources.",
+              "zh-HK": "羅馬戰勝後，共和國獲得俘虜、貢賦和土地。富裕地主能購地並使用奴隸勞動。部分自耕農長期出征，難以維持田產。公元前133年，提比略・格拉古建議執行公地使用上限，分地給貧窮公民。政敵在衝突中殺害了他。事件暴露共和政體的難題。公民大會和官職提供立法途徑，但當投票威脅到重要資源的控制權時，權勢集團也會使用暴力。",
+              "zh-CN": "罗马战胜后，共和国获得俘虏、贡赋和土地。富裕地主能购地并使用奴隶劳动。部分自耕农长期出征，难以维持田产。公元前133年，提比略・格拉古建议执行公地使用上限，分地给贫穷公民。政敌在冲突中杀害了他。事件暴露共和政体的难题。公民大会和官职提供立法途径，但当投票威胁到重要资源的控制权时，权势集团也会使用暴力。"
+            }
+          },
+          {
+            "title": {
+              "en": "A road seen from two ends",
+              "zh-HK": "從兩端看羅馬道路",
+              "zh-CN": "从两端看罗马道路"
+            },
+            "text": {
+              "en": "A paved road helped a governor send orders and move troops. The same route let a provincial potter sell wares in distant towns. If archaeologists find pottery bearing the same workshop stamp in two places, they have evidence that products travelled. Establishing the route is harder. Transport by ship was often cheaper for heavy loads. Compare findspots with rivers, ports and roads before concluding that the army’s road network carried most trade. This distinction matters when using the survival of monumental engineering to explain imperial prosperity.",
+              "zh-HK": "鋪設的道路方便總督傳令調兵，也讓行省陶工把器皿售往遠方。兩地出土帶相同工場印記的陶器，可證明產品曾流通，要確定路線則較難。重貨走水路往往費用較低。判斷軍事道路是否承擔大部分貿易前，須把出土地點與河流、港口及道路比較。利用遺留的大型工程解釋帝國繁榮時，這項區分很重要。",
+              "zh-CN": "铺设的道路方便总督传令调兵，也让行省陶工把器皿售往远方。两地出土带相同工场印记的陶器，可证明产品曾流通，要确定路线则较难。重货走水路往往费用较低。判断军事道路是否承担大部分贸易前，须把出土地点与河流、港口及道路比较。利用遗留的大型工程解释帝国繁荣时，这项区分很重要。"
             }
           }
         ]
@@ -812,6 +890,18 @@
               "zh-HK": "領主可把土地收益授予封臣，換取軍事服務或意見。同一莊園的農民可能要在領主田地服役、繳交穀物或現金地租。兩者是不同關係。等級圖有助記憶詞彙，但無法涵蓋所有協議。莊園帳目可查勞役日數，特許狀則可查騎士獲授權利。各地各時期的義務都有差異。",
               "zh-CN": "领主可把土地收益授予封臣，换取军事服务或意见。同一庄园的农民可能要在领主田地服役、缴交谷物或现金地租。两者是不同关系。等级图有助记忆词汇，但无法涵盖所有协议。庄园帐目可查劳役日数，特许状则可查骑士获授权利。各地各时期的义务都有差异。"
             }
+          },
+          {
+            "title": {
+              "en": "Two obligations on one estate",
+              "zh-HK": "同一莊園上的兩種義務",
+              "zh-CN": "同一庄园上的两种义务"
+            },
+            "text": {
+              "en": "A knight could owe military service to a lord in return for rights over land. A farming family on that land might owe several days of work at harvest and a fee to use the lord’s mill. These obligations involved different people, different work and different forms of dependence. A charter recording a grant to the knight may tell us little about the family’s workload. A manor court roll might instead record a fine for failing to perform labour. Reading both sources helps separate military relationships among elites from the organisation of agricultural production.",
+              "zh-HK": "騎士可能以軍役換取領主授予的土地權利。在這片土地耕作的家庭，收成時或須服役數天，使用領主磨坊亦要繳費。兩種義務涉及不同人物、工作和依附關係。記錄騎士獲授土地的文書未必交代農戶負擔。莊園法庭紀錄則可能載有缺席勞役的罰款。對讀兩者，有助區分上層的軍事關係和農業生產的組織方式。",
+              "zh-CN": "骑士可能以军役换取领主授予的土地权利。在这片土地耕作的家庭，收成时或须服役数天，使用领主磨坊亦要缴费。两种义务涉及不同人物、工作和依附关系。记录骑士获授土地的文书未必交代农户负担。庄园法庭纪录则可能载有缺席劳役的罚款。对读两者，有助区分上层的军事关系和农业生产的组织方式。"
+            }
           }
         ]
       },
@@ -870,7 +960,21 @@
             "zh-HK": "修道院",
             "zh-CN": "修道院"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "Why was appointing a bishop so contentious?",
+              "zh-HK": "任命主教為何引起爭議？",
+              "zh-CN": "任命主教为何引起争议？"
+            },
+            "text": {
+              "en": "A bishop might supervise priests, own extensive lands on behalf of a diocese and advise a king. A ruler therefore had strong reasons to favour a trusted candidate. Reformers feared that control by rulers would make spiritual office a reward for political loyalty. The Concordat of Worms in 1122 distinguished the symbols of spiritual office from the grant of temporal rights. Its compromise shows how closely political and religious authority overlapped. It also helps explain why disagreements between one pope and one emperor affected the government of many towns.",
+              "zh-HK": "主教可能監督神父、代表教區擁有大片土地，並向國王提供意見。君主因而希望任用親信。改革派擔心君主控制任命，會使聖職淪為政治效忠的獎賞。1122年沃爾姆斯宗教協定把授予聖職象徵和世俗權利區分開來。這項妥協顯示政治和宗教權力緊密交疊，也解釋為何教宗與皇帝的爭執會影響許多城鎮的管治。",
+              "zh-CN": "主教可能监督神父、代表教区拥有大片土地，并向国王提供意见。君主因而希望任用亲信。改革派担心君主控制任命，会使圣职沦为政治效忠的奖赏。1122年沃尔姆斯宗教协定把授予圣职象征和世俗权利区分开来。这项妥协显示政治和宗教权力紧密交叠，也解释为何教宗与皇帝的争执会影响许多城镇的管治。"
+            }
+          }
+        ]
       },
       {
         "id": "medieval-life",
@@ -923,6 +1027,18 @@
               "en": "When the Black Death reached Europe in the mid-fourteenth century, sudden losses of life left farms and workshops short of labour. Surviving workers in some regions could bargain for better wages or move in search of work. Landowners sought laws limiting wages and movement. A law ordering workers to accept old rates is evidence that authorities wanted to restrain wages. Historians still need payment records to see whether that law worked.",
               "zh-HK": "十四世紀中黑死病傳入歐洲，大量人口突然死亡，農場和工場缺乏人手。部分地區倖存工人可爭取加薪或另覓工作。地主尋求法例限制工資和流動。規定工人接受舊工資的法例反映當局想壓低工資，史家仍須查工資紀錄才知道是否有效。",
               "zh-CN": "十四世纪中黑死病传入欧洲，大量人口突然死亡，农场和工场缺乏人手。部分地区幸存工人可争取加薪或另觅工作。地主寻求法例限制工资和流动。规定工人接受旧工资的法例反映当局想压低工资，史家仍须查工资纪录才知道是否有效。"
+            }
+          },
+          {
+            "title": {
+              "en": "A labour shortage changes bargaining power",
+              "zh-HK": "勞工短缺改變議價能力",
+              "zh-CN": "劳工短缺改变议价能力"
+            },
+            "text": {
+              "en": "After the Black Death reached England in 1348, survivors in some villages found several employers competing for their work. A worker could ask for higher pay or leave for another manor. Parliament’s Statute of Labourers in 1351 attempted to restrain wages and compel people to work. Why would legislators act if wages were unchanged? The law suggests that landowners felt threatened. To find out what workers actually earned, compare estate accounts before and after the epidemic. A law is good evidence of what authorities wanted to happen. Enforcement is a separate question.",
+              "zh-HK": "1348年黑死病傳入英格蘭後，部分村莊的倖存者發現多名僱主爭相聘請他們。工人可要求加薪或轉往另一莊園。1351年議會制定勞工法令，試圖限制工資，強迫人們工作。如果工資沒有變化，立法者為何要干預？法令顯示地主感到受威脅。要查明工人實際收入，可比較疫症前後的莊園帳簿。法例能反映當局期望，執行情況則須另行查證。",
+              "zh-CN": "1348年黑死病传入英格兰后，部分村庄的幸存者发现多名雇主争相聘请他们。工人可要求加薪或转往另一庄园。1351年议会制定劳工法令，试图限制工资，强迫人们工作。如果工资没有变化，立法者为何要干预？法令显示地主感到受威胁。要查明工人实际收入，可比较疫症前后的庄园帐簿。法例能反映当局期望，执行情况则须另行查证。"
             }
           }
         ]

@@ -913,7 +913,21 @@
             "zh-HK": "圍堵政策",
             "zh-CN": "围堵政策"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "When security for one side alarmed the other",
+              "zh-HK": "一方尋求安全為何令另一方不安？",
+              "zh-CN": "一方寻求安全为何令另一方不安？"
+            },
+            "text": {
+              "en": "The Soviet Union had suffered devastating invasions from the west. Stalin saw control over neighbouring governments as a safeguard against another attack. In Poland, however, pressure on opposition politicians and the manipulation of the 1947 election undermined promises of political choice. Western leaders interpreted these actions as signs that Soviet influence would continue to expand. The US offer of reconstruction aid required European governments to discuss needs together. Moscow feared that participation would expose economic information and draw its neighbours into a US-led trading system. It pressed Eastern European governments to stay away. Each decision narrowed the choices available to smaller countries.",
+              "zh-HK": "蘇聯曾遭來自西面的入侵，損失慘重。斯大林視控制鄰國政府為防止再度遇襲的保障。然而在波蘭，反對派政客受到壓力，1947年選舉受到操控，破壞了讓人民自由選擇的承諾。西方領袖視之為蘇聯勢力繼續擴張的跡象。美國提供重建援助，要求歐洲各國共同商討需要。莫斯科擔心參與計劃會暴露經濟資料，讓鄰國加入美國主導的貿易體系，因而施壓阻止東歐政府參與。每一步決策都縮窄了小國的選擇。",
+              "zh-CN": "苏联曾遭来自西面的入侵，损失惨重。斯大林视控制邻国政府为防止再度遇袭的保障。然而在波兰，反对派政客受到压力，1947年选举受到操控，破坏了让人民自由选择的承诺。西方领袖视之为苏联势力继续扩张的迹象。美国提供重建援助，要求欧洲各国共同商讨需要。莫斯科担心参与计划会暴露经济资料，让邻国加入美国主导的贸易体系，因而施压阻止东欧政府参与。每一步决策都缩窄了小国的选择。"
+            }
+          }
+        ]
       },
       {
         "id": "cold-war-developments",
@@ -1005,6 +1019,20 @@
               "zh-CN": "放大图片让代表查看被指为发射场的设施。公开场合迫使苏联代表回应。相片能显示建设工程，却无法证明莫斯科是否打算先发制人。"
             }
           }
+        ],
+        "episodes": [
+          {
+            "title": {
+              "en": "Reading an agreement through its silences",
+              "zh-HK": "從協議沒有提及的事理解談判",
+              "zh-CN": "从协议没有提及的事理解谈判"
+            },
+            "text": {
+              "en": "In October 1962 a newspaper reader could learn that the Soviet Union would remove missiles from Cuba and that the US had offered assurances against invasion. A reader might conclude that Kennedy made only a limited concession. An account of Robert Kennedy’s meeting with Soviet ambassador Anatoly Dobrynin adds a private understanding about American missiles in Turkey. Secrecy protected relations with a NATO ally but also affected the public judgement of the crisis. A historian comparing the newspaper with a later diplomatic record must ask when each author learned of the assurance and what each was free to reveal.",
+              "zh-HK": "1962年十月，讀者從報章得知蘇聯會從古巴撤走導彈，美國保證不入侵古巴，可能認為甘迺迪只作出有限讓步。羅拔・甘迺迪與蘇聯大使多勃雷寧會面的紀錄，補充了雙方對美國在土耳其部署導彈的秘密諒解。保密有助維持與北約盟國的關係，也影響公眾對危機的判斷。歷史學者比較報章和後來公開的外交紀錄時，須追問作者何時得悉保證，以及當時能公開哪些內容。",
+              "zh-CN": "1962年十月，读者从报章得知苏联会从古巴撤走导弹，美国保证不入侵古巴，可能认为甘迺迪只作出有限让步。罗拔・甘迺迪与苏联大使多勃雷宁会面的纪录，补充了双方对美国在土耳其部署导弹的秘密谅解。保密有助维持与北约盟国的关系，也影响公众对危机的判断。历史学者比较报章和后来公开的外交纪录时，须追问作者何时得悉保证，以及当时能公开哪些内容。"
+            }
+          }
         ]
       },
       {
@@ -1057,7 +1085,33 @@
             "zh-HK": "柏林圍牆",
             "zh-CN": "柏林墙"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "Three endings between 1989 and 1991",
+              "zh-HK": "1989至1991年的三個終點",
+              "zh-CN": "1989至1991年的三个终点"
+            },
+            "text": {
+              "en": "The opening of the Berlin Wall in November 1989 allowed people to cross a border that had divided families. Two German governments continued to exist. Reunification on 3 October 1990 followed negotiations involving both German states and the four former occupying powers. The Soviet Union survived for another year. In December 1991 leaders of several republics declared that it had ceased to exist and Gorbachev resigned as president. Choose a date for the end of the Cold War and state your criterion. Freedom of movement in Berlin, the settlement of Germany’s status and the dissolution of a superpower answer different historical questions.",
+              "zh-HK": "1989年十一月柏林圍牆開放，人們可跨越曾分隔家人的邊界，兩個德國政府仍然存在。兩德與原來四個佔領國談判後，德國於1990年十月三日統一。蘇聯再維持了一年多。1991年十二月，多個加盟共和國領袖宣布蘇聯不復存在，戈爾巴喬夫辭去總統職務。試為冷戰結束選擇日期，並交代準則。柏林的通行自由、德國地位的解決和超級大國的解體，各自回答不同歷史問題。",
+              "zh-CN": "1989年十一月柏林围墙开放，人们可跨越曾分隔家人的边界，两个德国政府仍然存在。两德与原来四个占领国谈判后，德国于1990年十月三日统一。苏联再维持了一年多。1991年十二月，多个加盟共和国领袖宣布苏联不复存在，戈尔巴乔夫辞去总统职务。试为冷战结束选择日期，并交代准则。柏林的通行自由、德国地位的解决和超级大国的解体，各自回答不同历史问题。"
+            }
+          },
+          {
+            "title": {
+              "en": "Could the Security Council act more easily?",
+              "zh-HK": "安理會是否更容易採取行動？",
+              "zh-CN": "安理会是否更容易采取行动？"
+            },
+            "text": {
+              "en": "Iraq invaded Kuwait in August 1990. The Soviet Union joined the US in supporting Security Council Resolution 678 that November. It authorised states cooperating with Kuwait to use force if Iraq failed to comply by the January deadline. A US-led coalition drove Iraqi forces out in 1991. Compare this vote with repeated disagreements over Cold War crises. Cooperation among permanent members opened possibilities for collective action. The failure to prevent genocide in Rwanda three years later shows that agreement on a mandate still left governments to decide whether to supply soldiers, equipment and political support.",
+              "zh-HK": "伊拉克於1990年八月入侵科威特。同年十一月，蘇聯和美國均支持安理會第678號決議，授權與科威特合作的國家在伊拉克未能於一月限期前遵守要求時使用武力。美國領導的聯軍於1991年逐走伊軍。對照冷戰危機期間的多次分歧，常任理事國合作為集體行動提供機會。三年後未能阻止盧旺達種族滅絕，顯示即使授權取得共識，各國政府仍須決定是否提供士兵、裝備和政治支持。",
+              "zh-CN": "伊拉克于1990年八月入侵科威特。同年十一月，苏联和美国均支持安理会第678号决议，授权与科威特合作的国家在伊拉克未能于一月限期前遵守要求时使用武力。美国领导的联军于1991年逐走伊军。对照冷战危机期间的多次分歧，常任理事国合作为集体行动提供机会。三年后未能阻止卢旺达种族灭绝，显示即使授权取得共识，各国政府仍须决定是否提供士兵、装备和政治支持。"
+            }
+          }
+        ]
       },
       {
         "id": "cold-war-leaders",
@@ -1098,7 +1152,21 @@
             }
           ]
         },
-        "terms": {}
+        "terms": {},
+        "episodes": [
+          {
+            "title": {
+              "en": "How far could a leader control events?",
+              "zh-HK": "領袖能在多大程度上控制局勢？",
+              "zh-CN": "领袖能在多大程度上控制局势？"
+            },
+            "text": {
+              "en": "Gorbachev wanted to revitalise the Soviet economy and secure public backing for reform. Greater openness allowed people to discuss shortages, past state violence and environmental damage. Competitive elections gave critics a platform and provided republican leaders with their own claims to public authority. In August 1991 a failed coup by opponents of reform weakened central institutions further. To assess Gorbachev’s responsibility, distinguish his original aims from the opportunities his policies gave others. Then test the explanation against two other factors, economic difficulties inherited from earlier governments and demands for independence within the republics.",
+              "zh-HK": "戈爾巴喬夫希望振興蘇聯經濟，爭取民眾支持改革。開放政策讓人們討論物資短缺、過去的國家暴力及環境破壞。有競爭的選舉讓批評者發聲，也讓加盟共和國領袖聲稱擁有民意授權。1991年八月反改革派政變失敗，進一步削弱中央機構。評估戈爾巴喬夫的責任時，先區分他的原意與政策給別人帶來的機會，再與兩項因素比較，即歷屆政府遺下的經濟困難及各共和國的獨立訴求。",
+              "zh-CN": "戈尔巴乔夫希望振兴苏联经济，争取民众支持改革。开放政策让人们讨论物资短缺、过去的国家暴力及环境破坏。有竞争的选举让批评者发声，也让加盟共和国领袖声称拥有民意授权。1991年八月反改革派政变失败，进一步削弱中央机构。评估戈尔巴乔夫的责任时，先区分他的原意与政策给别人带来的机会，再与两项因素比较，即历届政府遗下的经济困难及各共和国的独立诉求。"
+            }
+          }
+        ]
       }
     ],
     "keyPoints": [
@@ -1559,7 +1627,33 @@
             "zh-HK": "一國兩制",
             "zh-CN": "一国两制"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "Why did the factory and the office move apart?",
+              "zh-HK": "為何工廠和寫字樓分處兩地？",
+              "zh-CN": "为何工厂和写字楼分处两地？"
+            },
+            "text": {
+              "en": "After reforms began on the mainland in 1978, some Hong Kong manufacturers moved production across the border. A toy exporter could arrange assembly in Dongguan while keeping design, finance, quality control and overseas sales in Hong Kong. A decline in local factory employment could therefore accompany rising trade in manufactured goods. Different households experienced the change differently. A machine operator might need retraining or a long journey to a new job. A freight forwarder could gain business organising repeated deliveries across the border. Compare employment figures with re-export statistics before deciding whether Hong Kong had stopped participating in manufacturing.",
+              "zh-HK": "內地於1978年開始改革後，部分香港廠商把生產工序遷往境外。玩具出口商可在東莞安排裝配，在香港保留設計、融資、品質監控及海外銷售。於是本地工廠職位減少，製成品貿易卻可上升。不同家庭的經歷也有差異。機器操作員可能要再培訓或長途上班，貨運代理則可能因安排跨境運輸而增加生意。判斷香港是否已經脫離製造業前，須比較就業數字和轉口統計。",
+              "zh-CN": "内地于1978年开始改革后，部分香港厂商把生产工序迁往境外。玩具出口商可在东莞安排装配，在香港保留设计、融资、品质监控及海外销售。于是本地工厂职位减少，制成品贸易却可上升。不同家庭的经历也有差异。机器操作员可能要再培训或长途上班，货运代理则可能因安排跨境运输而增加生意。判断香港是否已经脱离制造业前，须比较就业数字和转口统计。"
+            }
+          },
+          {
+            "title": {
+              "en": "Three documents and a date",
+              "zh-HK": "三份文件與一個日期",
+              "zh-CN": "三份文件与一个日期"
+            },
+            "text": {
+              "en": "The New Territories lease was due to expire in 1997. By the 1980s a single network of water supply, transport and housing linked the leased land with Hong Kong Island and Kowloon. The Sino-British Joint Declaration signed in 1984 set out arrangements for the whole of Hong Kong and stated China’s basic policies. The National People’s Congress adopted the Basic Law in 1990. It came into effect on 1 July 1997 when the Hong Kong Special Administrative Region was established. In a document comparison, distinguish the parties to the lease, the governments making the declaration and the legislature enacting the Basic Law.",
+              "zh-HK": "新界租約於1997年屆滿。到1980年代，供水、交通和住屋網絡早已把租借地與香港島及九龍連成一體。1984年簽署的中英聯合聲明為整個香港作出安排，列出中國的基本方針政策。全國人民代表大會於1990年通過基本法，於1997年七月一日香港特別行政區成立時生效。比較文獻時，須辨別訂立租約的雙方、發表聲明的政府和制定基本法的立法機關。",
+              "zh-CN": "新界租约于1997年届满。到1980年代，供水、交通和住屋网络早已把租借地与香港岛及九龙连成一体。1984年签署的中英联合声明为整个香港作出安排，列出中国的基本方针政策。全国人民代表大会于1990年通过基本法，于1997年七月一日香港特别行政区成立时生效。比较文献时，须辨别订立租约的双方、发表声明的政府和制定基本法的立法机关。"
+            }
+          }
+        ]
       },
       {
         "id": "popular-culture",

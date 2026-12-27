@@ -70,6 +70,30 @@
               "zh-HK": "試想羊毛行會為教堂銅門挑選雕刻家。合約可規定題材、青銅質素、期限及鑄造失敗的責任。藝術家在限制中研究人體、借鑑古典形態、使用透視表現距離。成品既講述宗教故事，也向進入教堂的人展示行會財富。重視人的經驗可以和宗教信仰並存。",
               "zh-CN": "试想羊毛行会为教堂铜门挑选雕刻家。合约可规定题材、青铜质素、期限及铸造失败的责任。艺术家在限制中研究人体、借鉴古典形态、使用透视表现距离。成品既讲述宗教故事，也向进入教堂的人展示行会财富。重视人的经验可以和宗教信仰并存。"
             }
+          },
+          {
+            "title": {
+              "en": "Who paid for a masterpiece?",
+              "zh-HK": "誰為傑作付費？",
+              "zh-CN": "谁为杰作付费？"
+            },
+            "text": {
+              "en": "A painter needed pigments, assistants and time away from other work. A merchant family could pay those costs in exchange for a chapel painting that associated its name with a respected church. A guild could commission a public sculpture to advertise its wealth and civic importance. In Florence the wool merchants’ guild supervised work on the cathedral. The same project could express religious devotion, commercial pride and competition between cities. Look for a family emblem, the placement of a donor or a guild symbol in a work of art. Each offers a clue to the intended audience and the purpose of the commission.",
+              "zh-HK": "畫家需要顏料、助手及專心創作的時間。商人家族可支付費用，委託繪製小堂畫作，把家族聲望與受尊敬的教堂連繫起來。行會可委託製作公共雕塑，展示財富和城市地位。在佛羅倫斯，羊毛商人行會負責監督主教座堂工程。同一項目可以表達宗教虔誠、商業自豪感和城市之間的競爭。在藝術品中尋找家徽、捐助人所處的位置或行會標記，各項細節都可提示預期觀眾和委託目的。",
+              "zh-CN": "画家需要颜料、助手及专心创作的时间。商人家族可支付费用，委托绘制小堂画作，把家族声望与受尊敬的教堂连系起来。行会可委托制作公共雕塑，展示财富和城市地位。在佛罗伦斯，羊毛商人行会负责监督主教座堂工程。同一项目可以表达宗教虔诚、商业自豪感和城市之间的竞争。在艺术品中寻找家徽、捐助人所处的位置或行会标记，各项细节都可提示预期观众和委托目的。"
+            }
+          },
+          {
+            "title": {
+              "en": "How humanists tested a document",
+              "zh-HK": "人文學者如何考證文獻",
+              "zh-CN": "人文学者如何考证文献"
+            },
+            "text": {
+              "en": "A document known as the Donation of Constantine claimed that the Roman emperor had granted extensive powers to the pope. Around 1440 Lorenzo Valla examined its Latin. He identified expressions and references to institutions that did not belong to Constantine’s time. A scribe might modernise a spelling while copying an older text, so one unusual word alone would be weak evidence. A pattern of later vocabulary and institutions made the claim much harder to defend. Training in classical languages could therefore have political consequences. It allowed scholars to challenge the authority of documents used to justify the distribution of power.",
+              "zh-HK": "一份稱為《君士坦丁贈禮》的文獻聲稱羅馬皇帝曾賦予教宗廣泛權力。約1440年，瓦拉研究文獻中的拉丁文，找出君士坦丁時代尚未出現的用語和制度。抄寫員謄錄古文時可能改用當代拼法，單憑一個怪異字詞證據薄弱。但多處出現後世詞彙和制度，使文件聲稱的年代難以成立。古典語文訓練因而可帶來政治影響，讓學者質疑用以證明權力分配合理的文獻。",
+              "zh-CN": "一份称为《君士坦丁赠礼》的文献声称罗马皇帝曾赋予教宗广泛权力。约1440年，瓦拉研究文献中的拉丁文，找出君士坦丁时代尚未出现的用语和制度。抄写员誊录古文时可能改用当代拼法，单凭一个怪异字词证据薄弱。但多处出现后世词汇和制度，使文件声称的年代难以成立。古典语文训练因而可带来政治影响，让学者质疑用以证明权力分配合理的文献。"
+            }
           }
         ]
       },
@@ -123,7 +147,45 @@
             "zh-HK": "贖罪券",
             "zh-CN": "赎罪券"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "Following a pamphlet from press to audience",
+              "zh-HK": "跟隨小冊子從印刷所到讀者",
+              "zh-CN": "跟随小册子从印刷所到读者"
+            },
+            "text": {
+              "en": "Printing a short pamphlet required less paper and capital than producing a complete Bible. A printer expecting brisk sales could issue a local-language edition of a controversial argument and sell it at a fair. Another printer in a different town could reset the text and add a striking woodcut. Readers might repeat its claims aloud in a workshop, reaching neighbours who could not read. Luther’s opponents used the same methods. The survival of many editions is evidence of repeated investment in the controversy. It cannot tell us exactly how many listeners agreed with a particular argument or why they did so.",
+              "zh-HK": "印製短篇小冊子所需的紙張和資金比整本聖經少。印刷商看好銷情，可用地方語言印製爭議文章，在市集發售。另一城鎮的印刷商可以重新排版，加上搶眼的木刻畫。讀者可能在工場朗讀，讓不識字的鄰居也聽到。路德的反對者同樣使用這些方法。多個版本流傳至今，反映人們反覆投資於這場爭論，卻無法確定多少聽眾認同某一論點及其原因。",
+              "zh-CN": "印制短篇小册子所需的纸张和资金比整本圣经少。印刷商看好销情，可用地方语言印制争议文章，在市集发售。另一城镇的印刷商可以重新排版，加上抢眼的木刻画。读者可能在工场朗读，让不识字的邻居也听到。路德的反对者同样使用这些方法。多个版本流传至今，反映人们反复投资于这场争论，却无法确定多少听众认同某一论点及其原因。"
+            }
+          },
+          {
+            "title": {
+              "en": "Why did princes matter to religious reform?",
+              "zh-HK": "宗教改革為何牽涉諸侯？",
+              "zh-CN": "宗教改革为何牵涉诸侯？"
+            },
+            "text": {
+              "en": "After the Diet of Worms in 1521, Luther faced an imperial ban. Frederick of Saxony provided protection at the Wartburg, where Luther worked on a German translation of the New Testament. A reformer’s ability to write and publish depended partly on which ruler controlled the territory. The Peace of Augsburg in 1555 gave imperial estates a choice between Catholicism and Lutheranism. Subjects who disagreed could face the costly decision to move. Calvinists remained outside the settlement. A political compromise could reduce conflict between rulers while leaving individual freedom of worship sharply limited.",
+              "zh-HK": "1521年沃爾姆斯會議後，路德受到帝國禁令制裁。薩克森的腓特烈保護他到瓦特堡，他在當地翻譯德文新約聖經。改革者能否繼續寫作出版，部分取決於誰控制當地。1555年奧格斯堡和約讓帝國各邦選擇天主教或路德宗。持不同信仰的臣民可能面對代價高昂的遷居決定。加爾文派仍未納入協議。政治妥協可減少統治者之間的衝突，個人宗教自由卻仍受嚴格限制。",
+              "zh-CN": "1521年沃尔姆斯会议后，路德受到帝国禁令制裁。萨克森的腓特烈保护他到瓦特堡，他在当地翻译德文新约圣经。改革者能否继续写作出版，部分取决于谁控制当地。1555年奥格斯堡和约让帝国各邦选择天主教或路德宗。持不同信仰的臣民可能面对代价高昂的迁居决定。加尔文派仍未纳入协议。政治妥协可减少统治者之间的冲突，个人宗教自由却仍受严格限制。"
+            }
+          },
+          {
+            "title": {
+              "en": "Catholic reform in the parish",
+              "zh-HK": "堂區內的天主教改革",
+              "zh-CN": "堂区内的天主教改革"
+            },
+            "text": {
+              "en": "The Council of Trent met in several sessions between 1545 and 1563. It reaffirmed Catholic teachings disputed by Protestants and called for better training of priests. Consider the experience of a village congregation. A resident priest who had studied in a seminary could explain doctrine regularly and keep parish records more systematically. Jesuit colleges also helped shape the education of urban families. These changes required money, trained teachers and cooperation from bishops. To test the effects in one place, compare the date of a council decree with local visitation reports that describe whether the parish actually had a resident priest.",
+              "zh-HK": "特倫托大公會議在1545至1563年間分期舉行。會議重申受新教徒質疑的天主教教義，要求改善神父訓練。試想一群村民的經歷。經修院培訓並常駐堂區的神父可定期講解教義，更有系統地保存紀錄。耶穌會學院也影響城市家庭的教育。這些改變需要經費、受訓教師和主教合作。研究一地的成效時，可比較會議法令的日期和堂區巡察報告，查證當地有否常駐神父。",
+              "zh-CN": "特伦托大公会议在1545至1563年间分期举行。会议重申受新教徒质疑的天主教教义，要求改善神父训练。试想一群村民的经历。经修院培训并常驻堂区的神父可定期讲解教义，更有系统地保存纪录。耶稣会学院也影响城市家庭的教育。这些改变需要经费、受训教师和主教合作。研究一地的成效时，可比较会议法令的日期和堂区巡察报告，查证当地有否常驻神父。"
+            }
+          }
+        ]
       },
       {
         "id": "science-enlightenment",
@@ -175,7 +237,33 @@
             "zh-HK": "啟蒙運動",
             "zh-CN": "启蒙运动"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "What did Galileo’s telescope settle?",
+              "zh-HK": "伽利略的望遠鏡能解決哪些爭論？",
+              "zh-CN": "伽利略的望远镜能解决哪些争论？"
+            },
+            "text": {
+              "en": "In 1610 Galileo reported four small bodies changing position near Jupiter. By recording them over successive nights he could argue that they travelled around Jupiter. The observation challenged the idea that every celestial body circled Earth directly. It left another question open. Did Earth itself move? A model in which the planets travelled around the Sun while the Sun travelled around a stationary Earth could accommodate the moons of Jupiter too. Distinguishing those models required further evidence. Draw the two systems and mark which observation they share. This is why a discovery can eliminate one explanation while leaving several alternatives in contention.",
+              "zh-HK": "1610年，伽利略報告木星附近有四個位置變動的小天體。連續多夜記錄後，他指出這些天體繞木星運行，挑戰了所有天體都直接繞地球運行的說法。另一個問題仍未解決。地球本身會移動嗎？假如各行星繞太陽運行，太陽又繞靜止的地球運行，同樣能解釋木星的衞星。分辨兩個模型需要更多證據。畫出兩個系統並標示兩者都能解釋的觀察，可見新發現能排除一種解釋，同時保留其他可能。",
+              "zh-CN": "1610年，伽利略报告木星附近有四个位置变动的小天体。连续多夜记录后，他指出这些天体绕木星运行，挑战了所有天体都直接绕地球运行的说法。另一个问题仍未解决。地球本身会移动吗？假如各行星绕太阳运行，太阳又绕静止的地球运行，同样能解释木星的衞星。分辨两个模型需要更多证据。画出两个系统并标示两者都能解释的观察，可见新发现能排除一种解释，同时保留其他可能。"
+            }
+          },
+          {
+            "title": {
+              "en": "From a reader’s complaint to political theory",
+              "zh-HK": "從讀者的怨言到政治理論",
+              "zh-CN": "从读者的怨言到政治理论"
+            },
+            "text": {
+              "en": "Suppose a ruler imposes a tax, orders an arrest and judges the complaint against his own officer. Locke’s arguments about consent invite us to ask who authorised the tax and whether the government protected property. Montesquieu’s analysis of political liberty raises a different question. What institution can check the officer if the same authority makes the law, enforces it and decides disputes? Readers in salons and coffee houses could connect abstract principles to familiar grievances. Yet entry into these discussions depended on education, leisure and social networks. The spread of debate did not give every subject a vote.",
+              "zh-HK": "假設君主徵稅、下令拘捕居民，又親自裁決針對其官員的申訴。洛克關於同意的論述引導我們追問誰授權徵稅，政府有否保障財產。孟德斯鳩對政治自由的分析提出另一問題。如果同一權力制定法律、執法並裁決爭議，甚麼機構能制衡官員？沙龍和咖啡館的讀者能把抽象原則連繫到熟悉的不滿。然而參與討論有賴教育、閒暇及人際網絡。辯論日益普及，並未使每位臣民都獲得投票權。",
+              "zh-CN": "假设君主征税、下令拘捕居民，又亲自裁决针对其官员的申诉。洛克关于同意的论述引导我们追问谁授权征税，政府有否保障财产。孟德斯鸠对政治自由的分析提出另一问题。如果同一权力制定法律、执法并裁决争议，甚么机构能制衡官员？沙龙和咖啡馆的读者能把抽象原则连系到熟悉的不满。然而参与讨论有赖教育、闲暇及人际网络。辩论日益普及，并未使每位臣民都获得投票权。"
+            }
+          }
+        ]
       },
       {
         "id": "industrial",
@@ -234,6 +322,42 @@
               "en": "A faster loom consumed more yarn than one household spinner could supply. Several spindles driven together helped meet that demand. Then a larger supply of yarn made weaving the slow stage. Changes in one workshop created a reason to invest in another. A cheaper shirt for the buyer might involve longer hours for a child tending machines. Trace raw cotton farther back and the chain could reach enslaved workers in the American South. One price cannot measure those different experiences.",
               "zh-HK": "織機加快耗用的紗線超過一名家庭紡工的供應。多紗錠同時運作有助滿足需求。紗線增加後，織布又成較慢一環。一個工場的變化促使另一工場投資。買家較便宜的襯衣可能牽涉看管機器的童工長時間工作。追查原棉可連繫到美國南部的被奴役者。單一價格無法量度這些不同經歷。",
               "zh-CN": "织机加快耗用的纱线超过一名家庭纺工的供应。多纱锭同时运作有助满足需求。纱线增加后，织布又成较慢一环。一个工场的变化促使另一工场投资。买家较便宜的衬衣可能牵涉看管机器的童工长时间工作。追查原棉可连系到美国南部的被奴役者。单一价格无法量度这些不同经历。"
+            }
+          },
+          {
+            "title": {
+              "en": "How one machine created demand for another",
+              "zh-HK": "一項發明如何帶動另一項發明",
+              "zh-CN": "一项发明如何带动另一项发明"
+            },
+            "text": {
+              "en": "A weaver using a flying shuttle could work faster and needed more yarn each week. A shortage of yarn made it profitable to improve spinning. The spinning jenny let one operator manage several spindles, while the water frame used water power to spin strong yarn. As spinning output grew, weaving again became a bottleneck. Power looms addressed that problem gradually. Early machines were expensive, broke down and required skilled maintenance. A manufacturer deciding whether to buy one had to compare the cost of credit, power and repairs with local wages and likely sales. An invention could exist for decades before widespread adoption made its effect visible.",
+              "zh-HK": "織工使用飛梭後工作加快，每星期需要更多紗線。紗線短缺令改良紡紗有利可圖。珍妮紡紗機讓一人操作多個紗錠，水力紡紗機則利用水力紡出結實的紗線。紡紗產量上升後，織布再次成為生產瓶頸，動力織布機逐步解決問題。早期機器昂貴，容易故障，需要技工保養。廠商購買前須比較借貸、動力、維修成本與當地工資及預期銷量。發明面世數十年後，才可能因廣泛採用而顯出影響。",
+              "zh-CN": "织工使用飞梭后工作加快，每星期需要更多纱线。纱线短缺令改良纺纱有利可图。珍妮纺纱机让一人操作多个纱锭，水力纺纱机则利用水力纺出结实的纱线。纺纱产量上升后，织布再次成为生产瓶颈，动力织布机逐步解决问题。早期机器昂贵，容易故障，需要技工保养。厂商购买前须比较借贷、动力、维修成本与当地工资及预期销量。发明面世数十年后，才可能因广泛采用而显出影响。"
+            }
+          },
+          {
+            "title": {
+              "en": "A cotton shirt connects three continents",
+              "zh-HK": "一件棉衣連繫三大洲",
+              "zh-CN": "一件棉衣连系三大洲"
+            },
+            "text": {
+              "en": "Follow raw cotton from a plantation in the southern United States in the 1840s. Enslaved workers picked it, merchants shipped bales to Liverpool and Lancashire mills spun the fibre into yarn. Finished cloth could travel to markets in India where handloom weavers faced competition from imports. Cheap cloth benefited many consumers. A factory wage also offered some households a regular cash income. For other people the same chain involved coerced labour or the loss of customers. A British table of output per worker measures one part of this story. Pair it with plantation records and evidence of Indian textile prices to investigate who gained.",
+              "zh-HK": "追蹤1840年代美國南部種植園的原棉。被奴役的工人採棉，商人把棉包運往利物浦，蘭開夏郡的工廠把纖維紡成紗。成布可運到印度市場，當地手織工人面對進口貨競爭。廉價布匹惠及許多消費者，工廠工資亦為部分家庭提供穩定現金收入。其他人在同一生產過程中卻遭強迫勞動或流失顧客。英國人均產量表只量度其中一環。結合種植園紀錄和印度紡織品價格資料，才能研究誰人得益。",
+              "zh-CN": "追踪1840年代美国南部种植园的原棉。被奴役的工人采棉，商人把棉包运往利物浦，兰开夏郡的工厂把纤维纺成纱。成布可运到印度市场，当地手织工人面对进口货竞争。廉价布匹惠及许多消费者，工厂工资亦为部分家庭提供稳定现金收入。其他人在同一生产过程中却遭强迫劳动或流失顾客。英国人均产量表只量度其中一环。结合种植园纪录和印度纺织品价格资料，才能研究谁人得益。"
+            }
+          },
+          {
+            "title": {
+              "en": "Counting hours under the Factory Act",
+              "zh-HK": "從工廠法計算工時",
+              "zh-CN": "从工厂法计算工时"
+            },
+            "text": {
+              "en": "Britain’s Factory Act of 1833 restricted the hours of children in specified textile mills. For workers aged nine to twelve the weekly limit was 48 hours, with a daily ceiling of nine. Six days of nine hours would add up to 54, so a manager had to shorten at least some shifts. Inspectors could enter mills, yet four inspectors initially covered a vast number of workplaces. A child’s age could also be disputed. A factory timetable and an inspector’s report could reveal whether an employer observed the limits. Family budgets would help explain why parents sometimes resisted losing a child’s earnings.",
+              "zh-HK": "英國1833年工廠法限制指定紡織廠的童工工時。九至十二歲工人每星期上限四十八小時，每天最多九小時。六天各做九小時便達五十四小時，廠方須縮短部分更次。督察有權進廠，但最初只有四名督察，負責大量工場。兒童年齡也可能引起爭議。工廠時間表和督察報告可揭示僱主有否守法。家庭收支紀錄則有助解釋父母為何有時不願失去孩子的收入。",
+              "zh-CN": "英国1833年工厂法限制指定纺织厂的童工工时。九至十二岁工人每星期上限四十八小时，每天最多九小时。六天各做九小时便达五十四小时，厂方须缩短部分更次。督察有权进厂，但最初只有四名督察，负责大量工场。儿童年龄也可能引起争议。工厂时间表和督察报告可揭示雇主有否守法。家庭收支纪录则有助解释父母为何有时不愿失去孩子的收入。"
             }
           }
         ]
@@ -328,6 +452,44 @@
               "zh-CN": "漫画以劳动男子概括第三等级。宣誓图强调代表团结，许多代表受过法律训练。地主及佃户可同属第三等级，却对租金意见相反。各地陈情书能补充这些分歧。"
             }
           }
+        ],
+        "episodes": [
+          {
+            "title": {
+              "en": "Why did voting rules matter in 1789?",
+              "zh-HK": "1789年的表決規則為何重要？",
+              "zh-CN": "1789年的表决规则为何重要？"
+            },
+            "text": {
+              "en": "Facing a shortage of revenue, Louis XVI called the Estates-General to meet in May. The Third Estate had gained twice as many representatives as before. If each estate cast one vote, however, clergy and nobles could still combine to defeat it by two votes to one. Counting individual votes would let commoners seek allies among reform-minded priests and nobles. The dispute turned a financial emergency into a constitutional question about who spoke for France. In June deputies of the Third Estate and their allies proclaimed a National Assembly. They claimed authority to represent the nation as a whole.",
+              "zh-HK": "路易十六面對財政短缺，於五月召開三級會議。第三等級代表人數增至以往兩倍。可是若每級只投一票，教士與貴族仍可聯手以二比一取勝。若按人頭投票，平民可爭取支持改革的教士和貴族結盟。爭端把財政危機轉化為誰能代表法國的憲制問題。六月，第三等級代表和盟友宣布成立國民議會，聲稱有權代表全國。",
+              "zh-CN": "路易十六面对财政短缺，于五月召开三级会议。第三等级代表人数增至以往两倍。可是若每级只投一票，教士与贵族仍可联手以二比一取胜。若按人头投票，平民可争取支持改革的教士和贵族结盟。争端把财政危机转化为谁能代表法国的宪制问题。六月，第三等级代表和盟友宣布成立国民议会，声称有权代表全国。"
+            }
+          },
+          {
+            "title": {
+              "en": "Testing the promise of equality",
+              "zh-HK": "檢驗平等的承諾",
+              "zh-CN": "检验平等的承诺"
+            },
+            "text": {
+              "en": "The declaration adopted in August 1789 placed rights and legal equality at the centre of the revolution. Two years later Olympe de Gouges used the form of the declaration to demand political rights for women. In the French colony of Saint-Domingue, enslaved people rose in revolt in 1791. The National Convention abolished slavery in French colonies in 1794, although implementation varied and Napoleon restored slavery where he could in 1802. Haiti became independent in 1804. Setting these dates alongside events in Paris reveals how people excluded from political rights used revolutionary ideas and their own organised action to press claims that legislators had resisted.",
+              "zh-HK": "1789年八月通過的宣言把權利和法律平等置於革命中心。兩年後，德古熱仿照宣言形式要求婦女享有政治權利。1791年，法屬聖多明各的奴隸起義。國民公會於1794年廢除法國殖民地的奴隸制度，各地實施情況不一，拿破崙於1802年在能夠控制的地區恢復奴隸制。海地於1804年獨立。把這些年份與巴黎事件並列，可見被排除於政治權利之外的人如何運用革命思想和集體行動，爭取立法者一直抗拒的權利。",
+              "zh-CN": "1789年八月通过的宣言把权利和法律平等置于革命中心。两年后，德古热仿照宣言形式要求妇女享有政治权利。1791年，法属圣多明各的奴隶起义。国民公会于1794年废除法国殖民地的奴隶制度，各地实施情况不一，拿破仑于1802年在能够控制的地区恢复奴隶制。海地于1804年独立。把这些年份与巴黎事件并列，可见被排除于政治权利之外的人如何运用革命思想和集体行动，争取立法者一直抗拒的权利。"
+            }
+          },
+          {
+            "title": {
+              "en": "Bread prices and political pressure",
+              "zh-HK": "麵包價格與政治壓力",
+              "zh-CN": "面包价格与政治压力"
+            },
+            "text": {
+              "en": "Imagine a household spending half its weekly income on bread. If the price rises by half while income stays fixed, bread now takes three quarters of the budget. The amount left for rent, fuel and clothing has halved. This illustrative calculation helps explain why reports of grain shortages could mobilise crowds. In October 1789 women marched from Paris to Versailles demanding bread. The royal family moved back to Paris under pressure, bringing the court closer to the population of the capital. A protest rooted in the price of food changed the physical setting in which political decisions were made.",
+              "zh-HK": "假設一戶人家每星期用一半收入買麵包。若麵包加價一半而收入不變，麵包便佔預算四分之三。餘下支付租金、燃料和衣服的金額減半。這個假設例子有助解釋為何糧荒消息足以動員群眾。1789年十月，婦女從巴黎遊行至凡爾賽要求麵包。王室受壓遷回巴黎，宮廷更接近首都市民。源於糧價的抗議改變了政治決策的地點。",
+              "zh-CN": "假设一户人家每星期用一半收入买面包。若面包加价一半而收入不变，面包便占预算四分之三。余下支付租金、燃料和衣服的金额减半。这个假设例子有助解释为何粮荒消息足以动员群众。1789年十月，妇女从巴黎游行至凡尔赛要求面包。王室受压迁回巴黎，宫廷更接近首都市民。源于粮价的抗议改变了政治决策的地点。"
+            }
+          }
         ]
       },
       {
@@ -392,6 +554,18 @@
               "en": "Akbar drew Hindu Rajput elites into Mughal service through appointments and alliances. The Ottoman court recruited some Christian boys through the compulsory devshirme levy, converted and trained them for military or administrative service. Each ruler sought loyal officials across a diverse empire. For a court historian the result might look like integration. For a family forced to surrender a child the cost was personal. A comparison should identify the degree of choice and the interests served by each arrangement.",
               "zh-HK": "阿克巴透過任命和結盟吸納印度教拉傑普特精英效力莫臥兒帝國。奧斯曼宮廷以強制徵集制度招收部分基督徒男童，讓他們改宗及接受軍政訓練。兩國統治者均在多元帝國中尋求忠心官員。宮廷史官或視為融合，家庭卻可能被迫交出孩子。比較時須辨別選擇程度和各安排服務的利益。",
               "zh-CN": "阿克巴透过任命和结盟吸纳印度教拉杰普特精英效力莫卧儿帝国。奥斯曼宫廷以强制征集制度招收部分基督徒男童，让他们改宗及接受军政训练。两国统治者均在多元帝国中寻求忠心官员。宫廷史官或视为融合，家庭却可能被迫交出孩子。比较时须辨别选择程度和各安排服务的利益。"
+            }
+          },
+          {
+            "title": {
+              "en": "How did emperors govern distant communities?",
+              "zh-HK": "皇帝如何管治遠方社群？",
+              "zh-CN": "皇帝如何管治远方社群？"
+            },
+            "text": {
+              "en": "The Mughal emperor Akbar recruited Rajput elites into imperial service and used a ranking system to organise officials’ pay and military obligations. A grant could give an officer rights to collect revenue from a district for a time. In the Ottoman Empire, holders of timars also drew revenue in return for military service. Both arrangements helped support forces across large territories without sending every payment through the capital. They also raised a problem of supervision. How could a ruler check that the correct number of troops appeared and that collectors left farmers enough to plant the next crop? Compare a revenue register with a palace monument when judging imperial capacity.",
+              "zh-HK": "莫臥兒皇帝阿克巴招攬拉傑普特精英入仕，用品級制度規管官員薪酬和軍事責任。官員可獲授權在一段時期內徵收某地的賦稅。在奧斯曼帝國，蒂馬爾持有人同樣以軍役換取稅收。兩者都能支援廣大領土上的軍隊，毋須每筆款項經首都轉交，卻也引起監管難題。君主如何核實出兵人數，確保徵稅後農民仍有能力播種？判斷帝國實力時，可比較稅冊與宮殿建築各自提供的證據。",
+              "zh-CN": "莫卧儿皇帝阿克巴招揽拉杰普特精英入仕，用品级制度规管官员薪酬和军事责任。官员可获授权在一段时期内征收某地的赋税。在奥斯曼帝国，蒂马尔持有人同样以军役换取税收。两者都能支援广大领土上的军队，毋须每笔款项经首都转交，却也引起监管难题。君主如何核实出兵人数，确保征税后农民仍有能力播种？判断帝国实力时，可比较税册与宫殿建筑各自提供的证据。"
             }
           }
         ]

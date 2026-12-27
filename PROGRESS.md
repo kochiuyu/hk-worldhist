@@ -45,3 +45,10 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - The library now shows labelled maps and accepts shareable filters. The revision page links straight to the 14 written investigations.
 - Verified 735 locale routes and 37,831 fragment links in 736 HTML files. Checked the 84 locator maps for clipping and overlapping labels and exercised the library, writing activities, map controls and revision links in Chromium.
 - The resource targets have been met. Counts include 992 generated multiple-choice exercises. The amount of explanatory prose varies by chapter. The collection has not had an independent subject or language review.
+
+## Further lesson reading
+
+- Confirmed deployment of 5040c77 and checked the labelled maps in the public library in each language.
+- Added 30 explanations across Topics 1, 2, 5, 10 and 12. The weakest areas by teaching time were European civilisation and the rise of modern Europe. Examples now include jury payments, estate records, printing costs, theories of planetary motion, child labour and the purchasing power of wages.
+- Clarified the distinction between the founding of the Central School for Girls and its later naming for Belilios. Grouped the Vietnamisation study with Cold War developments.
+- The shortest English chapter by teaching time now provides about 308 words per suggested period across its reading materials. This rough measure includes captions, tables, glossary panels, headings and model answers. It excludes multiple-choice questions and is not a measure of continuous narrative or a textbook equivalence rating.
