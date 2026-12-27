@@ -115,6 +115,7 @@ export interface LessonTable {
 export interface QuizQuestion {
   timeline?: { skill: 'sequence' | 'connection'; eventIds: string[] };
   map?: boolean | string;
+  pictureId?: string;
   source?: {
     citation: Localized;
     reading: Localized;
@@ -138,6 +139,32 @@ export interface QuizSet {
   topicId?: string;
   title: Localized;
   questionIds: string[];
+}
+
+export interface PictureStudy {
+  id: string;
+  topicId: string;
+  src: string;
+  width: number;
+  height: number;
+  alt: Localized;
+  title: Localized;
+  caption: Localized;
+  studyQuestion: Localized;
+  studyAnswer: Localized;
+  credit: string;
+  licence: string;
+  sourceUrl: string;
+}
+
+export interface StudyDiagram {
+  id: string;
+  topicId: string;
+  section: string;
+  kind: 'flow' | 'pyramid' | 'manor' | 'pillars' | 'exchange' | 'heritage';
+  title: Localized;
+  caption: Localized;
+  labels: Record<string, Localized>;
 }
 
 export interface StudyMap {

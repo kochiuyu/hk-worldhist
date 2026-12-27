@@ -7,6 +7,8 @@ import s1TimelineJson from '../data/s1/timeline.json';
 import s1QuizzesJson from '../data/s1/quizzes.json';
 import s1MapsJson from '../data/s1/maps.json';
 import s1TablesJson from '../data/s1/tables.json';
+import s1PicturesJson from '../data/s1/pictures.json';
+import s1DiagramsJson from '../data/s1/diagrams.json';
 import type {
   CurriculumFile,
   CurriculumTopic,
@@ -15,8 +17,10 @@ import type {
   GradeId,
   LessonTable,
   Locale,
+  PictureStudy,
   QuizQuestion,
   QuizSet,
+  StudyDiagram,
   StudyMap,
   TimelineEvent,
   TopicContent,
@@ -33,6 +37,8 @@ export const s1Questions = s1QuizzesJson.questions as QuizQuestion[];
 export const s1QuizSets = s1QuizzesJson.sets as QuizSet[];
 export const s1Maps = s1MapsJson as StudyMap[];
 export const s1Tables = s1TablesJson as LessonTable[];
+export const s1Pictures = s1PicturesJson as PictureStudy[];
+export const s1Diagrams = s1DiagramsJson as unknown as StudyDiagram[];
 
 export const allTopics = [...s1Topics];
 export const allFigures = [...s1Figures];
@@ -53,6 +59,19 @@ for (const table of s1Tables) {
   const list = tablesByTopic.get(table.topicId) ?? [];
   list.push(table);
   tablesByTopic.set(table.topicId, list);
+}
+export const picturesByTopic = new Map<string, PictureStudy[]>();
+export const picturesById = new Map(s1Pictures.map((picture) => [picture.id, picture]));
+for (const picture of s1Pictures) {
+  const list = picturesByTopic.get(picture.topicId) ?? [];
+  list.push(picture);
+  picturesByTopic.set(picture.topicId, list);
+}
+export const diagramsByTopic = new Map<string, StudyDiagram[]>();
+for (const diagram of s1Diagrams) {
+  const list = diagramsByTopic.get(diagram.topicId) ?? [];
+  list.push(diagram);
+  diagramsByTopic.set(diagram.topicId, list);
 }
 
 export const timelineLevels = {

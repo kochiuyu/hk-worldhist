@@ -49,6 +49,8 @@ const timeline = readJson('src/data/s1/timeline.json');
 const tables = readJson('src/data/s1/tables.json');
 const maps = readJson('src/data/s1/maps.json');
 const quizzes = readJson('src/data/s1/quizzes.json');
+const pictures = readJson('src/data/s1/pictures.json');
+const diagrams = readJson('src/data/s1/diagrams.json');
 
 walkLocalized(curriculum, 'curriculum');
 walkLocalized(ui, 'ui');
@@ -59,6 +61,8 @@ walkLocalized(timeline, 's1.timeline');
 walkLocalized(tables, 's1.tables');
 walkLocalized(maps, 's1.maps');
 walkLocalized(quizzes, 's1.quizzes');
+walkLocalized(pictures, 's1.pictures');
+walkLocalized(diagrams, 's1.diagrams');
 
 if (curriculum.sources.curriculumGuideEn !== 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/Hist_Curr_Guide_S1-3_Eng_final_10072019.pdf') {
   fail('English curriculum guide URL mismatch');
@@ -141,8 +145,10 @@ if (timeline.length < 40) fail(`timeline needs 40+ events, got ${timeline.length
 if (new Set(timeline.map((event) => event.id)).size !== timeline.length) fail('duplicate timeline ID');
 if (figures.length < 16 || figures.length > 20) fail(`figures must be 16–20, got ${figures.length}`);
 if (new Set(figures.map((figure) => figure.id)).size !== figures.length) fail('duplicate figure ID');
-if (maps.length < 4) fail('need maps for all 4 S1 topics');
-if (tables.length < 4) fail('need the four study comparison tables');
+if (maps.length < 8 || maps.length > 9) fail(`need 8–9 S1 maps, got ${maps.length}`);
+if (tables.length < 8) fail(`need 2–3 comparison tables per S1 topic, got ${tables.length}`);
+if (pictures.length < 16 || pictures.length > 20) fail(`need 16–20 picture studies, got ${pictures.length}`);
+if (diagrams.length < 5 || diagrams.length > 6) fail(`need 5–6 study diagrams, got ${diagrams.length}`);
 
 const topicAnchors = Object.fromEntries(topics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
 for (const event of timeline) {
@@ -168,9 +174,46 @@ for (const map of maps) {
   if (!topicAnchors[map.topicId]?.has(map.section)) fail(`map ${map.id} missing section ${map.section}`);
   const svg = join('public/maps', `${map.base}.svg`);
   if (!existsSync(svg)) fail(`missing map asset ${svg}`);
+  else {
+    const markup = readFileSync(svg, 'utf8');
+    if (!markup.includes('<svg') || !markup.includes('viewBox="0 0 400 310"')) fail(`map asset ${svg} is not a valid 400×310 SVG`);
+    if (!markup.includes('Natural Earth')) fail(`map asset ${svg} should credit Natural Earth`);
+  }
 }
 for (const topicId of s1Ids) {
   if (!maps.some((map) => map.topicId === topicId)) fail(`no map for ${topicId}`);
+  const topicTables = tables.filter((table) => table.topicId === topicId);
+  if (topicTables.length < 2 || topicTables.length > 3) fail(`${topicId} needs 2–3 tables, got ${topicTables.length}`);
+  const topicPictures = pictures.filter((picture) => picture.topicId === topicId);
+  if (topicPictures.length < 4 || topicPictures.length > 5) fail(`${topicId} needs 4–5 pictures, got ${topicPictures.length}`);
+}
+const pictureIds = new Set();
+for (const picture of pictures) {
+  if (pictureIds.has(picture.id)) fail(`duplicate picture ${picture.id}`);
+  pictureIds.add(picture.id);
+  if (!s1Ids.includes(picture.topicId)) fail(`picture ${picture.id} unknown topic`);
+  if (!picture.credit?.trim() || !picture.licence?.trim() || !picture.sourceUrl?.trim()) {
+    fail(`picture ${picture.id} missing credit, licence or sourceUrl`);
+  }
+  if (!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(picture.sourceUrl)) {
+    fail(`picture ${picture.id} sourceUrl must be a Wikimedia Commons file page`);
+  }
+  const image = join('public', picture.src);
+  if (!existsSync(image)) fail(`missing picture asset ${image}`);
+  else if (statSync(image).size < 1000) fail(`picture asset ${image} is empty or too small`);
+}
+const diagramIds = new Set();
+const diagramKinds = new Set(['flow', 'pyramid', 'manor', 'pillars', 'exchange', 'heritage']);
+for (const diagram of diagrams) {
+  if (diagramIds.has(diagram.id)) fail(`duplicate diagram ${diagram.id}`);
+  diagramIds.add(diagram.id);
+  if (!s1Ids.includes(diagram.topicId)) fail(`diagram ${diagram.id} unknown topic`);
+  if (!topicAnchors[diagram.topicId]?.has(diagram.section)) fail(`diagram ${diagram.id} missing section ${diagram.section}`);
+  if (!diagramKinds.has(diagram.kind)) fail(`diagram ${diagram.id} unknown kind ${diagram.kind}`);
+  if (!diagram.labels || typeof diagram.labels !== 'object') fail(`diagram ${diagram.id} missing labels`);
+}
+for (const topicId of s1Ids) {
+  if (!diagrams.some((diagram) => diagram.topicId === topicId)) fail(`no diagram for ${topicId}`);
 }
 
 const questions = quizzes.questions;
@@ -189,6 +232,7 @@ for (const question of questions) {
     if (!question.explanation[locale]?.trim()) fail(`${question.id} empty explanation in ${locale}`);
   }
   if (question.map && question.map !== true && !mapIds.has(question.map)) fail(`${question.id} unknown map ${question.map}`);
+  if (question.pictureId && !pictureIds.has(question.pictureId)) fail(`${question.id} unknown picture ${question.pictureId}`);
   if (question.timeline) {
     for (const eventId of question.timeline.eventIds) {
       if (!timelineIds.has(eventId)) fail(`${question.id} unknown timeline event ${eventId}`);
@@ -198,7 +242,7 @@ for (const question of questions) {
 
 const requiredSets = [
   'topic-human-needs', 'topic-european-civilisation', 'topic-islamic-civilisation-eurasia', 'topic-early-hong-kong',
-  's1-mixed', 's1-timeline', 's1-maps', 's1-sources', 's1-causes',
+  's1-mixed', 's1-timeline', 's1-maps', 's1-sources', 's1-causes', 'picture-study',
 ];
 for (const id of requiredSets) {
   if (!quizzes.sets.some((set) => set.id === id)) fail(`missing quiz set ${id}`);
@@ -221,7 +265,12 @@ for (const locale of LOCALES) {
   if (/Chiu Yu KO|高肖玉/.test(ui.siteByline[locale])) fail(`byline still contains a personal name in ${locale}`);
 }
 
-for (const asset of ['public/.nojekyll', 'public/site.js', 'public/favicon.svg', 'public/globe.svg', 'public/maps/rivers.svg', 'public/maps/greece-rome.svg', 'public/maps/medieval-europe.svg', 'public/maps/islamic-eurasia.svg', 'public/maps/hong-kong.svg']) {
+for (const asset of [
+  'public/.nojekyll', 'public/site.js', 'public/favicon.svg', 'public/globe.svg',
+  'public/maps/rivers.svg', 'public/maps/greece.svg', 'public/maps/greece-rome.svg',
+  'public/maps/roman-empire.svg', 'public/maps/medieval-europe.svg', 'public/maps/islamic-spread.svg',
+  'public/maps/islamic-eurasia.svg', 'public/maps/hong-kong.svg', 'public/maps/hk-stone-age.svg',
+]) {
   if (!existsSync(asset)) fail(`missing asset ${asset}`);
 }
 
@@ -245,4 +294,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`check: ${curriculum.topics.length} topics; ${topics.length} S1 lessons; ${glossary.length} glossary terms; ${timeline.length} timeline events; ${figures.length} figures; ${maps.length} maps; ${questions.length} questions.`);
+console.log(`check: ${curriculum.topics.length} topics; ${topics.length} S1 lessons; ${glossary.length} glossary terms; ${timeline.length} timeline events; ${figures.length} figures; ${maps.length} maps; ${pictures.length} pictures; ${diagrams.length} diagrams; ${questions.length} questions.`);

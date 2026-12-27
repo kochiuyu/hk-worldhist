@@ -1,0 +1,275 @@
+[
+  {
+    "id": "nomad-to-civilisation",
+    "topicId": "human-needs",
+    "section": "stone-age",
+    "kind": "flow",
+    "title": {
+      "en": "From nomadism to early civilisation",
+      "zh-HK": "從游牧到早期文明",
+      "zh-CN": "从游牧到早期文明"
+    },
+    "caption": {
+      "en": "Follow the arrows. Each change made the next more likely, but not every group followed the same path.",
+      "zh-HK": "順著箭咀閱讀。每項轉變使下一步更可能出現，但並非每個群體都走同一條路。",
+      "zh-CN": "顺着箭头阅读。每项转变使下一步更可能出现，但并非每个群体都走同一条路。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Hunting and gathering",
+        "zh-HK": "採集與狩獵",
+        "zh-CN": "采集与狩猎"
+      },
+      "s2": {
+        "en": "Farming and herding",
+        "zh-HK": "農耕與畜牧",
+        "zh-CN": "农耕与畜牧"
+      },
+      "s3": {
+        "en": "Settled villages",
+        "zh-HK": "定居村落",
+        "zh-CN": "定居村落"
+      },
+      "s4": {
+        "en": "Surplus and crafts",
+        "zh-HK": "剩餘與工藝",
+        "zh-CN": "剩余与工艺"
+      },
+      "s5": {
+        "en": "Cities, writing, rule",
+        "zh-HK": "城市、文字、管治",
+        "zh-CN": "城市、文字、管治"
+      }
+    }
+  },
+  {
+    "id": "feudal-pyramid",
+    "topicId": "european-civilisation",
+    "section": "feudal",
+    "kind": "pyramid",
+    "title": {
+      "en": "Medieval feudal pyramid",
+      "zh-HK": "中古封建金字塔",
+      "zh-CN": "中古封建金字塔"
+    },
+    "caption": {
+      "en": "Land and protection moved down. Loyalty and service moved up.",
+      "zh-HK": "土地與保護向下分配。效忠與服務向上回報。",
+      "zh-CN": "土地与保护向下分配。效忠与服务向上回报。"
+    },
+    "labels": {
+      "king": {
+        "en": "King",
+        "zh-HK": "國王",
+        "zh-CN": "国王"
+      },
+      "nobles": {
+        "en": "Nobles and lords",
+        "zh-HK": "貴族與領主",
+        "zh-CN": "贵族与领主"
+      },
+      "knights": {
+        "en": "Knights",
+        "zh-HK": "騎士",
+        "zh-CN": "骑士"
+      },
+      "peasants": {
+        "en": "Peasants and serfs",
+        "zh-HK": "農民與農奴",
+        "zh-CN": "农民与农奴"
+      },
+      "down": {
+        "en": "Land and protection",
+        "zh-HK": "土地與保護",
+        "zh-CN": "土地与保护"
+      },
+      "up": {
+        "en": "Loyalty and service",
+        "zh-HK": "效忠與服務",
+        "zh-CN": "效忠与服务"
+      }
+    }
+  },
+  {
+    "id": "medieval-manor",
+    "topicId": "european-civilisation",
+    "section": "medieval-life",
+    "kind": "manor",
+    "title": {
+      "en": "Inside a medieval manor",
+      "zh-HK": "中古莊園內部",
+      "zh-CN": "中古庄园内部"
+    },
+    "caption": {
+      "en": "A manor joined the lord’s house, church, village, open fields, mill and common pasture.",
+      "zh-HK": "莊園把領主宅第、教堂、村落、敞田、磨坊和公共牧場連在一起。",
+      "zh-CN": "庄园把领主宅第、教堂、村落、敞田、磨坊和公共牧场连在一起。"
+    },
+    "labels": {
+      "hall": {
+        "en": "Manor house",
+        "zh-HK": "領主宅第",
+        "zh-CN": "领主宅第"
+      },
+      "church": {
+        "en": "Church",
+        "zh-HK": "教堂",
+        "zh-CN": "教堂"
+      },
+      "village": {
+        "en": "Village",
+        "zh-HK": "村落",
+        "zh-CN": "村落"
+      },
+      "fields": {
+        "en": "Three-field strips",
+        "zh-HK": "三圃田塊",
+        "zh-CN": "三圃田块"
+      },
+      "mill": {
+        "en": "Mill",
+        "zh-HK": "磨坊",
+        "zh-CN": "磨坊"
+      },
+      "pasture": {
+        "en": "Common pasture",
+        "zh-HK": "公共牧場",
+        "zh-CN": "公共牧场"
+      }
+    }
+  },
+  {
+    "id": "five-pillars",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "islam-founding",
+    "kind": "pillars",
+    "title": {
+      "en": "The Five Pillars of Islam",
+      "zh-HK": "伊斯蘭教五功",
+      "zh-CN": "伊斯兰教五功"
+    },
+    "caption": {
+      "en": "The Five Pillars are shared duties of worship. They helped bind a growing Muslim community.",
+      "zh-HK": "五功是共同的宗教功課，有助凝聚日益擴大的穆斯林社群。",
+      "zh-CN": "五功是共同的宗教功课，有助凝聚日益扩大的穆斯林社群。"
+    },
+    "labels": {
+      "p1": {
+        "en": "Shahada: faith",
+        "zh-HK": "念功：信仰宣言",
+        "zh-CN": "念功：信仰宣言"
+      },
+      "p2": {
+        "en": "Salat: prayer",
+        "zh-HK": "禮功：禮拜",
+        "zh-CN": "礼功：礼拜"
+      },
+      "p3": {
+        "en": "Zakat: alms",
+        "zh-HK": "課功：天課",
+        "zh-CN": "课功：天课"
+      },
+      "p4": {
+        "en": "Sawm: fasting",
+        "zh-HK": "齋功：齋戒",
+        "zh-CN": "斋功：斋戒"
+      },
+      "p5": {
+        "en": "Hajj: pilgrimage",
+        "zh-HK": "朝功：朝覲",
+        "zh-CN": "朝功：朝觐"
+      }
+    }
+  },
+  {
+    "id": "eurasia-exchange",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "kind": "exchange",
+    "title": {
+      "en": "Medieval Eurasian cultural exchange",
+      "zh-HK": "中古歐亞文化交流",
+      "zh-CN": "中古欧亚文化交流"
+    },
+    "caption": {
+      "en": "Knowledge and technology moved both ways among Asia, the Islamic world and Europe.",
+      "zh-HK": "知識與技術在亞洲、伊斯蘭世界和歐洲之間雙向流動。",
+      "zh-CN": "知识与技术在亚洲、伊斯兰世界和欧洲之间双向流动。"
+    },
+    "labels": {
+      "asia": {
+        "en": "Asia",
+        "zh-HK": "亞洲",
+        "zh-CN": "亚洲"
+      },
+      "islam": {
+        "en": "Islamic world",
+        "zh-HK": "伊斯蘭世界",
+        "zh-CN": "伊斯兰世界"
+      },
+      "europe": {
+        "en": "Europe",
+        "zh-HK": "歐洲",
+        "zh-CN": "欧洲"
+      },
+      "goods": {
+        "en": "Silk, spices, paper, numbers",
+        "zh-HK": "絲綢、香料、紙、數字",
+        "zh-CN": "丝绸、香料、纸、数字"
+      },
+      "ideas": {
+        "en": "Medicine, astronomy, maps",
+        "zh-HK": "醫學、天文、地圖",
+        "zh-CN": "医学、天文、地图"
+      }
+    }
+  },
+  {
+    "id": "hk-heritage",
+    "topicId": "early-hong-kong",
+    "section": "heritage-compare",
+    "kind": "heritage",
+    "title": {
+      "en": "Early Hong Kong society and living heritage",
+      "zh-HK": "早期香港社會與活態遺產",
+      "zh-CN": "早期香港社会与活态遗产"
+    },
+    "caption": {
+      "en": "Clans and coastal communities kept festivals that are now intangible cultural heritage.",
+      "zh-HK": "宗族與沿岸社群保存節慶，這些節慶現已列為非物質文化遺產。",
+      "zh-CN": "宗族与沿岸社群保存节庆，这些节庆现已列为非物质文化遗产。"
+    },
+    "labels": {
+      "clans": {
+        "en": "Five Great Clans",
+        "zh-HK": "五大姓族",
+        "zh-CN": "五大姓族"
+      },
+      "groups": {
+        "en": "Punti, Hakka, Tanka, Hoklo",
+        "zh-HK": "本地、客家、蜑家、鶴佬",
+        "zh-CN": "本地、客家、蜑家、鹤佬"
+      },
+      "f1": {
+        "en": "Hungry Ghost Festival",
+        "zh-HK": "盂蘭勝會",
+        "zh-CN": "盂兰胜会"
+      },
+      "f2": {
+        "en": "Cheung Chau Jiao",
+        "zh-HK": "長洲太平清醮",
+        "zh-CN": "长洲太平清醮"
+      },
+      "f3": {
+        "en": "Tai Hang Fire Dragon",
+        "zh-HK": "大坑舞火龍",
+        "zh-CN": "大坑舞火龙"
+      },
+      "f4": {
+        "en": "Tai O dragon boats",
+        "zh-HK": "大澳龍舟遊涌",
+        "zh-CN": "大澳龙舟游涌"
+      }
+    }
+  }
+]

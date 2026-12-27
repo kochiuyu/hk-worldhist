@@ -2,7 +2,7 @@
 import MapDrawing from './MapDrawing.astro';
 import QuizProgress from './QuizProgress.astro';
 import { localeHref } from '../lib/i18n';
-import { allTimeline, topicPath, lessonLabel, mapsById, uiText } from '../lib/data';
+import { allTimeline, topicPath, lessonLabel, mapsById, picturesById, uiText } from '../lib/data';
 import type { Locale, QuizQuestion } from '../lib/types';
 
 interface Props {
@@ -41,6 +41,7 @@ const base = import.meta.env.BASE_URL;
   <div id="questions">
     {questions.map((question, index) => {
       const map = question.map && mapsById.get(question.map === true ? question.topicId : question.map);
+      const picture = question.pictureId ? picturesById.get(question.pictureId) : undefined;
       const timeline = question.timeline;
       const sequence = timeline?.skill === 'sequence';
       const events = timeline ? allTimeline.filter((event) => timeline.eventIds.includes(event.id)) : [];
@@ -55,6 +56,15 @@ const base = import.meta.env.BASE_URL;
                 <strong>{map.era[locale]} · {map.label[locale]}</strong>
               </figcaption>
               <MapDrawing locale={locale} map={map} id={question.id} />
+            </figure>
+          )}
+          {picture && (
+            <figure class="quiz-picture">
+              <img src={`${base}${picture.src}`} width={picture.width} height={picture.height}
+                alt={picture.alt[locale]} />
+              <figcaption>
+                <a href={picture.sourceUrl}>{picture.credit}</a> · {picture.licence}
+              </figcaption>
             </figure>
           )}
           {question.source && (
@@ -158,6 +168,9 @@ const base = import.meta.env.BASE_URL;
   .quiz-q:target { border-color: var(--brick); }
   .quiz-map { max-width: 31rem; margin: 0.35rem auto 1rem; }
   .quiz-map figcaption { margin-bottom: 0.35rem; color: var(--teal); font-size: 0.95rem; }
+  .quiz-picture { max-width: 32rem; margin: 0.35rem auto 1rem; }
+  .quiz-picture img { display: block; width: 100%; height: auto; background: #eee8db; }
+  .quiz-picture figcaption { margin-top: 0.35rem; color: var(--muted); font-size: 0.92rem; }
   .source {
     margin: 0.75rem 0 1rem;
     padding: clamp(0.75rem, 2vw, 1.35rem);

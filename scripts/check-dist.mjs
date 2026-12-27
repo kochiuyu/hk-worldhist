@@ -26,6 +26,8 @@ if (!existsSync(DIST)) {
 const curriculum = JSON.parse(readFileSync('src/data/curriculum.json', 'utf8'));
 const figures = JSON.parse(readFileSync('src/data/s1/figures.json', 'utf8'));
 const quizzes = JSON.parse(readFileSync('src/data/s1/quizzes.json', 'utf8'));
+const pictures = JSON.parse(readFileSync('src/data/s1/pictures.json', 'utf8'));
+const maps = JSON.parse(readFileSync('src/data/s1/maps.json', 'utf8'));
 const s1Topics = curriculum.topics.filter((topic) => topic.grade === 's1' && topic.status === 'available');
 
 const localePrefixes = ['', 'zh-hk/', 'zh-cn/'];
@@ -79,8 +81,21 @@ for (const file of htmlFiles) {
   if (!html.includes('<main') || !html.includes('<header') || !html.includes('<footer') || !html.includes('<nav')) {
     fail(`${file} missing accessible landmarks`);
   }
-  if (html.includes('Chiu Yu KO') || html.includes('高肖玉')) {
+  if (html.includes('Chiu Yu KO') || html.includes('高肖玉') || html.includes('Prof. Chiu Yu KO')) {
     fail(`${file} contains a personal name that must not appear on the website`);
+  }
+  for (const [, src] of html.matchAll(/\ssrc="([^"]+)"/g)) {
+    if (/\.(jpe?g|png|svg|webp)$/i.test(src.split('?')[0])) {
+      const page = `https://example.org${BASE}/${file.slice(DIST.length + 1).replaceAll('\\', '/')}`;
+      const url = new URL(src, page);
+      if (url.origin === 'https://example.org') {
+        const relative = decodeURIComponent(url.pathname.slice(BASE.length + 1));
+        const asset = join(DIST, relative);
+        if (!existsSync(asset) || !statSync(asset).isFile() || statSync(asset).size === 0) {
+          fail(`${file} broken image: ${src}`);
+        }
+      }
+    }
   }
   anchors.set(file, ids);
   for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
@@ -111,6 +126,14 @@ for (const { file, href } of hrefs) {
 }
 
 if (!existsSync(join(DIST, '.nojekyll')) && !existsSync('public/.nojekyll')) fail('missing .nojekyll');
+for (const picture of pictures) {
+  const asset = join(DIST, picture.src);
+  if (!existsSync(asset) || statSync(asset).size === 0) fail(`dist missing picture ${picture.src}`);
+}
+for (const map of maps) {
+  const asset = join(DIST, 'maps', `${map.base}.svg`);
+  if (!existsSync(asset) || statSync(asset).size === 0) fail(`dist missing map ${map.base}.svg`);
+}
 
 if (errors.length) {
   console.error(`check:dist failed with ${errors.length} error(s):`);
