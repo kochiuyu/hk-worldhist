@@ -1,0 +1,702 @@
+[
+  {
+    "id": "somme-trench",
+    "topicId": "two-world-wars",
+    "src": "history/somme-trench.jpg",
+    "width": 960,
+    "height": 733,
+    "alt": {
+      "en": "British soldiers in a captured trench during the Battle of the Somme, 1916.",
+      "zh-HK": "1916 年索姆河戰役中，英軍身處奪得的戰壕。",
+      "zh-CN": "1916 年索姆河战役中，英军身处夺得的战壕。"
+    },
+    "title": {
+      "en": "A Somme trench, 1916",
+      "zh-HK": "1916 年索姆河戰壕",
+      "zh-CN": "1916 年索姆河战壕"
+    },
+    "caption": {
+      "en": "This 1916 photograph shows soldiers living and fighting in a trench on the Western Front.",
+      "zh-HK": "這張 1916 年照片顯示士兵在西線戰壕中生活和作戰。",
+      "zh-CN": "这张 1916 年照片显示士兵在西线战壕中生活和作战。"
+    },
+    "studyQuestion": {
+      "en": "What does the trench suggest about fighting in the First World War?",
+      "zh-HK": "戰壕對第一次世界大戰的作戰方式有何提示？",
+      "zh-CN": "战壕对第一次世界大战的作战方式有何提示？"
+    },
+    "studyAnswer": {
+      "en": "It shows static, muddy warfare in which soldiers faced danger, discomfort and little rapid advance.",
+      "zh-HK": "它顯示戰事膠着、環境泥濘，士兵面對危險與困苦，難以迅速推進。",
+      "zh-CN": "它显示战事胶着、环境泥泞，士兵面对危险与困苦，难以迅速推进。"
+    },
+    "credit": "John Warwick Brooke",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg"
+  },
+  {
+    "id": "versailles-hall-of-mirrors",
+    "topicId": "two-world-wars",
+    "src": "history/versailles-hall-of-mirrors.jpg",
+    "width": 960,
+    "height": 637,
+    "alt": {
+      "en": "The Hall of Mirrors in the Palace of Versailles.",
+      "zh-HK": "凡爾賽宮鏡廳。",
+      "zh-CN": "凡尔赛宫镜厅。"
+    },
+    "title": {
+      "en": "Hall of Mirrors, Versailles",
+      "zh-HK": "凡爾賽宮鏡廳",
+      "zh-CN": "凡尔赛宫镜厅"
+    },
+    "caption": {
+      "en": "The Treaty of Versailles was signed in this hall on 28 June 1919.",
+      "zh-HK": "《凡爾賽條約》於 1919 年 6 月 28 日在此廳簽署。",
+      "zh-CN": "《凡尔赛条约》于 1919 年 6 月 28 日在此厅签署。"
+    },
+    "studyQuestion": {
+      "en": "Why is this palace linked with the peace settlement after the First World War?",
+      "zh-HK": "為甚麼這座宮殿與第一次世界大戰後的和平安排有關？",
+      "zh-CN": "为什么这座宫殿与第一次世界大战后的和平安排有关？"
+    },
+    "studyAnswer": {
+      "en": "The victors signed the Treaty of Versailles here. The settlement punished Germany and left bitterness that later leaders exploited.",
+      "zh-HK": "戰勝國在此簽署《凡爾賽條約》。和約懲罰德國，留下的怨恨後來被領袖利用。",
+      "zh-CN": "战胜国在此签署《凡尔赛条约》。和约惩罚德国，留下的怨恨后来被领袖利用。"
+    },
+    "credit": "Myrabella",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg"
+  },
+  {
+    "id": "pearl-harbor-arizona",
+    "topicId": "two-world-wars",
+    "src": "history/pearl-harbor-arizona.jpg",
+    "width": 960,
+    "height": 760,
+    "alt": {
+      "en": "USS Arizona burning after the Japanese attack on Pearl Harbor.",
+      "zh-HK": "珍珠港遇襲後正在燃燒的美國軍艦亞利桑那號。",
+      "zh-CN": "珍珠港遇袭后正在燃烧的美国军舰亚利桑那号。"
+    },
+    "title": {
+      "en": "Pearl Harbor, 1941",
+      "zh-HK": "1941 年珍珠港",
+      "zh-CN": "1941 年珍珠港"
+    },
+    "caption": {
+      "en": "Japan’s attack on Pearl Harbor on 7 December 1941 brought the United States into the Second World War.",
+      "zh-HK": "1941 年 12 月 7 日日本偷襲珍珠港，促使美國加入第二次世界大戰。",
+      "zh-CN": "1941 年 12 月 7 日日本偷袭珍珠港，促使美国加入第二次世界大战。"
+    },
+    "studyQuestion": {
+      "en": "How did this attack change the Second World War?",
+      "zh-HK": "這次襲擊如何改變第二次世界大戰？",
+      "zh-CN": "这次袭击如何改变第二次世界大战？"
+    },
+    "studyAnswer": {
+      "en": "It ended American isolation and opened a major Pacific war between Japan and the United States.",
+      "zh-HK": "它結束美國的孤立，並在太平洋展開日本與美國之間的大戰。",
+      "zh-CN": "它结束美国的孤立，并在太平洋展开日本与美国之间的大战。"
+    },
+    "credit": "U.S. Navy / National Archives",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_USS_Arizona_(BB-39)_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg"
+  },
+  {
+    "id": "d-day-omaha",
+    "topicId": "two-world-wars",
+    "src": "history/d-day-omaha.jpg",
+    "width": 960,
+    "height": 773,
+    "alt": {
+      "en": "Allied soldiers landing at Omaha Beach on D-Day, 1944.",
+      "zh-HK": "1944 年諾曼第登陸日，盟軍士兵登上奧馬哈海灘。",
+      "zh-CN": "1944 年诺曼底登陆日，盟军士兵登上奥马哈海滩。"
+    },
+    "title": {
+      "en": "D-Day landings, 1944",
+      "zh-HK": "1944 年諾曼第登陸",
+      "zh-CN": "1944 年诺曼底登陆"
+    },
+    "caption": {
+      "en": "On 6 June 1944 Allied forces landed in Normandy and opened a western front against Nazi Germany.",
+      "zh-HK": "1944 年 6 月 6 日盟軍在諾曼第登陸，向納粹德國開闢西線。",
+      "zh-CN": "1944 年 6 月 6 日盟军在诺曼底登陆，向纳粹德国开辟西线。"
+    },
+    "studyQuestion": {
+      "en": "Why was the Normandy landing a turning point in Europe?",
+      "zh-HK": "為甚麼諾曼第登陸是歐洲戰場的轉捩點？",
+      "zh-CN": "为什么诺曼底登陆是欧洲战场的转折点？"
+    },
+    "studyAnswer": {
+      "en": "It allowed the Allies to fight Germany from the west while Soviet forces advanced from the east.",
+      "zh-HK": "它使盟軍能從西面進攻德國，同時蘇聯軍隊從東面推進。",
+      "zh-CN": "它使盟军能从西面进攻德国，同时苏联军队从东面推进。"
+    },
+    "credit": "Robert F. Sargent, U.S. Coast Guard",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"
+  },
+  {
+    "id": "auschwitz-birkenau-gate",
+    "topicId": "two-world-wars",
+    "src": "history/auschwitz-birkenau-gate.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "The gatehouse and railway entrance of Auschwitz-Birkenau.",
+      "zh-HK": "奧斯威辛－比克瑙集中營的門樓與鐵路入口。",
+      "zh-CN": "奥斯威辛－比克瑙集中营的门楼与铁路入口。"
+    },
+    "title": {
+      "en": "Auschwitz-Birkenau gate",
+      "zh-HK": "奧斯威辛－比克瑙門樓",
+      "zh-CN": "奥斯威辛－比克瑙门楼"
+    },
+    "caption": {
+      "en": "Auschwitz-Birkenau was a Nazi camp where Jews and other victims were imprisoned and murdered.",
+      "zh-HK": "奧斯威辛－比克瑙是納粹囚禁和殺害猶太人及其他受害者的營區。",
+      "zh-CN": "奥斯威辛－比克瑙是纳粹囚禁和杀害犹太人及其他受害者的营区。"
+    },
+    "studyQuestion": {
+      "en": "What does this site help students understand about the Holocaust?",
+      "zh-HK": "這個地點如何幫助學生認識猶太大屠殺？",
+      "zh-CN": "这个地点如何帮助学生认识犹太大屠杀？"
+    },
+    "studyAnswer": {
+      "en": "It is evidence of organised genocide. The railway gate shows how victims were transported to camps for imprisonment and murder.",
+      "zh-HK": "它是有組織種族滅絕的證據。鐵路門樓顯示受害者如何被運到營區囚禁和殺害。",
+      "zh-CN": "它是有组织种族灭绝的证据。铁路门楼显示受害者如何被运到营区囚禁和杀害。"
+    },
+    "credit": "Dakstor",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auschwitz-Birkenau_gate.jpg"
+  },
+  {
+    "id": "berlin-wall",
+    "topicId": "cold-war",
+    "src": "history/berlin-wall.jpg",
+    "width": 960,
+    "height": 561,
+    "alt": {
+      "en": "The Berlin Wall at Potsdamer Platz in 1975, with a death strip beyond.",
+      "zh-HK": "1975 年波茨坦廣場的柏林圍牆，牆外是死亡地帶。",
+      "zh-CN": "1975 年波茨坦广场的柏林墙，墙外是死亡地带。"
+    },
+    "title": {
+      "en": "Berlin Wall, 1975",
+      "zh-HK": "1975 年柏林圍牆",
+      "zh-CN": "1975 年柏林墙"
+    },
+    "caption": {
+      "en": "East Germany built the Berlin Wall in 1961 to stop people fleeing to the West.",
+      "zh-HK": "東德在 1961 年築起柏林圍牆，阻止人民逃往西方。",
+      "zh-CN": "东德在 1961 年筑起柏林墙，阻止人民逃往西方。"
+    },
+    "studyQuestion": {
+      "en": "What did the Wall show about Cold War Berlin?",
+      "zh-HK": "圍牆顯示冷戰時期的柏林有何特點？",
+      "zh-CN": "围墙显示冷战时期的柏林有何特点？"
+    },
+    "studyAnswer": {
+      "en": "It turned a divided city into a physical frontier between the communist East and the Western bloc.",
+      "zh-HK": "它把分裂的城市變成共產東方與西方陣營之間的實質邊界。",
+      "zh-CN": "它把分裂的城市变成共产东方与西方阵营之间的实质边界。"
+    },
+    "credit": "Edward Valachovic",
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_Potsdamer_Platz_November_1975_looking_east.jpg"
+  },
+  {
+    "id": "checkpoint-charlie-1961",
+    "topicId": "cold-war",
+    "src": "history/checkpoint-charlie-1961.jpg",
+    "width": 960,
+    "height": 723,
+    "alt": {
+      "en": "American and Soviet tanks facing each other at Checkpoint Charlie in Berlin, 1961.",
+      "zh-HK": "1961 年柏林查理檢查站，美蘇坦克對峙。",
+      "zh-CN": "1961 年柏林查理检查站，美苏坦克对峙。"
+    },
+    "title": {
+      "en": "Tanks at Checkpoint Charlie, 1961",
+      "zh-HK": "1961 年查理檢查站坦克對峙",
+      "zh-CN": "1961 年查理检查站坦克对峙"
+    },
+    "caption": {
+      "en": "In October 1961 US and Soviet tanks faced each other at the Berlin crossing after the Wall was built.",
+      "zh-HK": "圍牆築起後，1961 年 10 月美蘇坦克在柏林通道對峙。",
+      "zh-CN": "围墙筑起后，1961 年 10 月美苏坦克在柏林通道对峙。"
+    },
+    "studyQuestion": {
+      "en": "Why was this standoff dangerous even without a declared war?",
+      "zh-HK": "即使沒有宣戰，這次對峙為甚麼仍然危險？",
+      "zh-CN": "即使没有宣战，这次对峙为什么仍然危险？"
+    },
+    "studyAnswer": {
+      "en": "A clash in Berlin could have drawn the two nuclear powers into direct fighting.",
+      "zh-HK": "柏林衝突可能把兩個核武大國拖入直接交戰。",
+      "zh-CN": "柏林冲突可能把两个核武大国拖入直接交战。"
+    },
+    "credit": "U.S. Army",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Army_tanks_face_off_against_Soviet_tanks,_Berlin_1961.jpg"
+  },
+  {
+    "id": "panmunjom-jsa",
+    "topicId": "cold-war",
+    "src": "history/panmunjom-jsa.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Soldiers standing on the line at the Joint Security Area in Panmunjom.",
+      "zh-HK": "板門店共同警備區分界線上站崗的士兵。",
+      "zh-CN": "板门店共同警备区分界线上站岗的士兵。"
+    },
+    "title": {
+      "en": "Panmunjom Joint Security Area",
+      "zh-HK": "板門店共同警備區",
+      "zh-CN": "板门店共同警备区"
+    },
+    "caption": {
+      "en": "The Korean War ended in an armistice in 1953. The peninsula remained divided near the 38th parallel.",
+      "zh-HK": "韓戰在 1953 年以停戰結束。半島仍在北緯 38 度附近分裂。",
+      "zh-CN": "韩战在 1953 年以停战结束。半岛仍在北纬 38 度附近分裂。"
+    },
+    "studyQuestion": {
+      "en": "What does this guarded line show about the Korean War?",
+      "zh-HK": "這條有士兵把守的界線對韓戰有何提示？",
+      "zh-CN": "这条有士兵把守的界线对韩战有何提示？"
+    },
+    "studyAnswer": {
+      "en": "Fighting stopped without a peace treaty, so Korea remained a Cold War frontier.",
+      "zh-HK": "戰事停止但沒有和平條約，朝鮮半島因此仍是冷戰前線。",
+      "zh-CN": "战事停止但没有和平条约，朝鲜半岛因此仍是冷战前线。"
+    },
+    "credit": "Kok Leng Yeo",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joint_Security_Area.jpg"
+  },
+  {
+    "id": "cuban-missiles",
+    "topicId": "cold-war",
+    "src": "history/cuban-missiles.jpg",
+    "width": 960,
+    "height": 928,
+    "alt": {
+      "en": "A 1962 aerial photograph of a missile launch site at San Cristobal, Cuba.",
+      "zh-HK": "1962 年古巴聖克里斯托瓦爾導彈發射場的空中照片。",
+      "zh-CN": "1962 年古巴圣克里斯托瓦尔导弹发射场的空中照片。"
+    },
+    "title": {
+      "en": "Missile site in Cuba, 1962",
+      "zh-HK": "1962 年古巴導彈基地",
+      "zh-CN": "1962 年古巴导弹基地"
+    },
+    "caption": {
+      "en": "US reconnaissance photographs of Soviet missiles in Cuba triggered the Cuban Missile Crisis of October 1962.",
+      "zh-HK": "美國偵察機拍攝到蘇聯在古巴部署導彈，引發 1962 年 10 月古巴導彈危機。",
+      "zh-CN": "美国侦察机拍摄到苏联在古巴部署导弹，引发 1962 年 10 月古巴导弹危机。"
+    },
+    "studyQuestion": {
+      "en": "Why did missiles in Cuba alarm the United States?",
+      "zh-HK": "古巴的導彈為甚麼令美國警惕？",
+      "zh-CN": "古巴的导弹为什么令美国警惕？"
+    },
+    "studyAnswer": {
+      "en": "Cuba is close to the US mainland, so the missiles shortened warning time and brought the superpowers near nuclear war.",
+      "zh-HK": "古巴接近美國本土，導彈縮短預警時間，使超級大國瀕臨核戰。",
+      "zh-CN": "古巴接近美国本土，导弹缩短预警时间，使超级大国濒临核战。"
+    },
+    "credit": "U.S. Department of Defense",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuban_missiles.jpg"
+  },
+  {
+    "id": "berlin-wall-1989",
+    "topicId": "cold-war",
+    "src": "history/berlin-wall-1989.jpg",
+    "width": 960,
+    "height": 723,
+    "alt": {
+      "en": "Crowds of East and West Germans at the Brandenburg Gate in 1989.",
+      "zh-HK": "1989 年東西德民眾聚集在勃蘭登堡門。",
+      "zh-CN": "1989 年东西德民众聚集在勃兰登堡门。"
+    },
+    "title": {
+      "en": "Berlin, November 1989",
+      "zh-HK": "1989 年 11 月的柏林",
+      "zh-CN": "1989 年 11 月的柏林"
+    },
+    "caption": {
+      "en": "The opening of the Berlin Wall in November 1989 became a symbol of the end of the Cold War in Europe.",
+      "zh-HK": "1989 年 11 月柏林圍牆開放，成為歐洲冷戰結束的象徵。",
+      "zh-CN": "1989 年 11 月柏林墙开放，成为欧洲冷战结束的象征。"
+    },
+    "studyQuestion": {
+      "en": "What change does this photograph record?",
+      "zh-HK": "這張照片記錄了甚麼轉變？",
+      "zh-CN": "这张照片记录了什么转变？"
+    },
+    "studyAnswer": {
+      "en": "Germans who had been separated by the Wall could meet again as communist rule in the East weakened.",
+      "zh-HK": "隨着東德共黨統治動搖，被圍牆分隔的德國人得以重聚。",
+      "zh-CN": "随着东德共党统治动摇，被围墙分隔的德国人得以重聚。"
+    },
+    "credit": "Unknown photographer; reproduction by Lear 21",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+  },
+  {
+    "id": "un-headquarters",
+    "topicId": "international-cooperation",
+    "src": "history/un-headquarters.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": {
+      "en": "The United Nations Secretariat building in New York.",
+      "zh-HK": "紐約聯合國秘書處大樓。",
+      "zh-CN": "纽约联合国秘书处大楼。"
+    },
+    "title": {
+      "en": "United Nations Headquarters",
+      "zh-HK": "聯合國總部",
+      "zh-CN": "联合国总部"
+    },
+    "caption": {
+      "en": "The United Nations was founded in 1945. Its headquarters in New York is a centre for diplomacy.",
+      "zh-HK": "聯合國在 1945 年成立。紐約總部是外交活動的中心。",
+      "zh-CN": "联合国在 1945 年成立。纽约总部是外交活动的中心。"
+    },
+    "studyQuestion": {
+      "en": "What kind of international work is this building meant to support?",
+      "zh-HK": "這座大樓旨在支援哪一類國際工作？",
+      "zh-CN": "这座大楼旨在支援哪一类国际工作？"
+    },
+    "studyAnswer": {
+      "en": "It supports meetings, negotiation and the daily work of an organisation created to keep peace and promote cooperation.",
+      "zh-HK": "它支援會議、談判，以及一個為維持和平和促進合作而設的組織的日常工作。",
+      "zh-CN": "它支援会议、谈判，以及一个为维持和平和促进合作而设的组织的日常工作。"
+    },
+    "credit": "Clare Cridland",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN_Headquarters.jpg"
+  },
+  {
+    "id": "palace-of-nations",
+    "topicId": "international-cooperation",
+    "src": "history/palace-of-nations.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "The Palace of Nations in Geneva.",
+      "zh-HK": "日內瓦萬國宮。",
+      "zh-CN": "日内瓦万国宫。"
+    },
+    "title": {
+      "en": "Palace of Nations, Geneva",
+      "zh-HK": "日內瓦萬國宮",
+      "zh-CN": "日内瓦万国宫"
+    },
+    "caption": {
+      "en": "The Palace of Nations housed the League of Nations and later became the United Nations Office at Geneva.",
+      "zh-HK": "萬國宮曾是國際聯盟所在地，後來成為聯合國日內瓦辦事處。",
+      "zh-CN": "万国宫曾是国际联盟所在地，后来成为联合国日内瓦办事处。"
+    },
+    "studyQuestion": {
+      "en": "How does this building link the League of Nations with the United Nations?",
+      "zh-HK": "這座建築如何把國際聯盟與聯合國連起來？",
+      "zh-CN": "这座建筑如何把国际联盟与联合国连起来？"
+    },
+    "studyAnswer": {
+      "en": "It shows continuity in the search for collective security, even though the League failed to stop aggression in the 1930s.",
+      "zh-HK": "它顯示追求集體安全的延續，儘管國際聯盟未能阻止 1930 年代的侵略。",
+      "zh-CN": "它显示追求集体安全的延续，尽管国际联盟未能阻止 1930 年代的侵略。"
+    },
+    "credit": "andi475",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations.jpg"
+  },
+  {
+    "id": "european-parliament-strasbourg",
+    "topicId": "international-cooperation",
+    "src": "history/european-parliament-strasbourg.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "The debating chamber of the European Parliament in Strasbourg.",
+      "zh-HK": "斯特拉斯堡歐洲議會會議廳。",
+      "zh-CN": "斯特拉斯堡欧洲议会会议厅。"
+    },
+    "title": {
+      "en": "European Parliament chamber",
+      "zh-HK": "歐洲議會會議廳",
+      "zh-CN": "欧洲议会会议厅"
+    },
+    "caption": {
+      "en": "The European Union is a regional organisation. Its Parliament debates laws that affect member states.",
+      "zh-HK": "歐洲聯盟是區域性組織。其議會辯論影響成員國的法規。",
+      "zh-CN": "欧洲联盟是区域性组织。其议会辩论影响成员国的法规。"
+    },
+    "studyQuestion": {
+      "en": "What does the chamber suggest about how the EU works?",
+      "zh-HK": "會議廳對歐盟的運作有何提示？",
+      "zh-CN": "会议厅对欧盟的运作有何提示？"
+    },
+    "studyAnswer": {
+      "en": "Member states send representatives to debate and vote, so cooperation is organised through shared institutions.",
+      "zh-HK": "成員國派出代表辯論和表決，合作透過共同機構進行。",
+      "zh-CN": "成员国派出代表辩论和表决，合作透过共同机构进行。"
+    },
+    "credit": "Cédric Puisney",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:European-parliament-strasbourg-inside.jpg"
+  },
+  {
+    "id": "asean-hq",
+    "topicId": "international-cooperation",
+    "src": "history/asean-hq.jpg",
+    "width": 960,
+    "height": 682,
+    "alt": {
+      "en": "The ASEAN Secretariat building in Jakarta, with the organisation’s name on the facade.",
+      "zh-HK": "雅加達東南亞國家聯盟秘書處大樓，外牆寫有組織名稱。",
+      "zh-CN": "雅加达东南亚国家联盟秘书处大楼，外墙写有组织名称。"
+    },
+    "title": {
+      "en": "ASEAN Secretariat, Jakarta",
+      "zh-HK": "雅加達東盟秘書處",
+      "zh-CN": "雅加达东盟秘书处"
+    },
+    "caption": {
+      "en": "ASEAN, founded in 1967, promotes regional cooperation in Southeast Asia.",
+      "zh-HK": "東盟在 1967 年成立，推動東南亞區域合作。",
+      "zh-CN": "东盟在 1967 年成立，推动东南亚区域合作。"
+    },
+    "studyQuestion": {
+      "en": "Why do neighbouring states keep a shared secretariat?",
+      "zh-HK": "鄰近國家為甚麼設立共同秘書處？",
+      "zh-CN": "邻近国家为什么设立共同秘书处？"
+    },
+    "studyAnswer": {
+      "en": "A secretariat helps members coordinate trade, meetings and practical cooperation that one country cannot manage alone.",
+      "zh-HK": "秘書處協助成員協調貿易、會議和實際合作，這些工作不是一國可以單獨完成的。",
+      "zh-CN": "秘书处协助成员协调贸易、会议和实际合作，这些工作不是一国可以单独完成的。"
+    },
+    "credit": "Gunawan Kartapranata",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASEAN_HQ_1.jpg"
+  },
+  {
+    "id": "geneva-conventions-1949",
+    "topicId": "international-cooperation",
+    "src": "history/geneva-conventions-1949.jpg",
+    "width": 960,
+    "height": 646,
+    "alt": {
+      "en": "Delegates signing the Geneva Conventions in 1949.",
+      "zh-HK": "1949 年各國代表簽署《日內瓦公約》。",
+      "zh-CN": "1949 年各国代表签署《日内瓦公约》。"
+    },
+    "title": {
+      "en": "Signing the Geneva Conventions, 1949",
+      "zh-HK": "1949 年簽署《日內瓦公約》",
+      "zh-CN": "1949 年签署《日内瓦公约》"
+    },
+    "caption": {
+      "en": "After the Second World War, states signed the 1949 Geneva Conventions to protect wounded people, prisoners and civilians in war.",
+      "zh-HK": "第二次世界大戰後，各國簽署 1949 年《日內瓦公約》，保護戰時傷者、戰俘和平民。",
+      "zh-CN": "第二次世界大战后，各国签署 1949 年《日内瓦公约》，保护战时伤者、战俘和平民。"
+    },
+    "studyQuestion": {
+      "en": "How does this photograph show international cooperation after war?",
+      "zh-HK": "這張照片如何顯示戰後的國際合作？",
+      "zh-CN": "这张照片如何显示战后的国际合作？"
+    },
+    "studyAnswer": {
+      "en": "Governments agreed common rules for wartime protection, work closely linked with the International Committee of the Red Cross.",
+      "zh-HK": "各國同意共同的戰時保護規則，這與紅十字國際委員會的工作密切相關。",
+      "zh-CN": "各国同意共同的战时保护规则，这与红十字国际委员会的工作密切相关。"
+    },
+    "credit": "British Red Cross",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geneva_Conventions_-_signing_in_1949.jpg"
+  },
+  {
+    "id": "kai-tak-airport",
+    "topicId": "hong-kong-20th-century",
+    "src": "history/kai-tak-airport.jpg",
+    "width": 960,
+    "height": 545,
+    "alt": {
+      "en": "A passenger jet approaching Kai Tak Airport above Kowloon streets.",
+      "zh-HK": "客機飛越九龍街道，準備降落啟德機場。",
+      "zh-CN": "客机飞越九龙街道，准备降落启德机场。"
+    },
+    "title": {
+      "en": "Kai Tak Airport",
+      "zh-HK": "啟德機場",
+      "zh-CN": "启德机场"
+    },
+    "caption": {
+      "en": "Kai Tak was Hong Kong’s international airport until 1998, when flights moved to Chek Lap Kok.",
+      "zh-HK": "啟德曾是香港國際機場，直至 1998 年航班遷往赤鱲角。",
+      "zh-CN": "启德曾是香港国际机场，直至 1998 年航班迁往赤鱲角。"
+    },
+    "studyQuestion": {
+      "en": "What does Kai Tak show about Hong Kong as a modern city?",
+      "zh-HK": "啟德如何顯示香港作為現代城市的一面？",
+      "zh-CN": "启德如何显示香港作为现代城市的一面？"
+    },
+    "studyAnswer": {
+      "en": "It linked Hong Kong with world trade and travel, even though the runway sat close to dense housing.",
+      "zh-HK": "它把香港與世界貿易和旅遊連接起來，儘管跑道緊貼密集住宅。",
+      "zh-CN": "它把香港与世界贸易和旅游连接起来，尽管跑道紧贴密集住宅。"
+    },
+    "credit": "Ozzy Delaney",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kai_Tak.jpg"
+  },
+  {
+    "id": "sha-tin-new-town",
+    "topicId": "hong-kong-20th-century",
+    "src": "history/sha-tin.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "High-rise housing in Sha Tin New Town beside the Shing Mun River.",
+      "zh-HK": "城門河畔沙田新市鎮的高層住宅。",
+      "zh-CN": "城门河畔沙田新市镇的高层住宅。"
+    },
+    "title": {
+      "en": "Sha Tin New Town",
+      "zh-HK": "沙田新市鎮",
+      "zh-CN": "沙田新市镇"
+    },
+    "caption": {
+      "en": "From the 1970s the government built new towns such as Sha Tin, Tsuen Wan and Tuen Mun to house a growing population.",
+      "zh-HK": "1970 年代起，政府興建沙田、荃灣、屯門等新市鎮，安置不斷增加的人口。",
+      "zh-CN": "1970 年代起，政府兴建沙田、荃湾、屯门等新市镇，安置不断增加的人口。"
+    },
+    "studyQuestion": {
+      "en": "How did new towns change living space in Hong Kong?",
+      "zh-HK": "新市鎮如何改變香港的居住空間？",
+      "zh-CN": "新市镇如何改变香港的居住空间？"
+    },
+    "studyAnswer": {
+      "en": "They moved many families from crowded urban districts into planned estates with housing, transport and community facilities.",
+      "zh-HK": "它們把許多家庭從擠迫市區遷到有房屋、交通和社區設施的規劃屋邨。",
+      "zh-CN": "它们把许多家庭从挤迫市区迁到有房屋、交通和社区设施的规划屋村。"
+    },
+    "credit": "Deutsch Fetisch",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shatin.jpg"
+  },
+  {
+    "id": "mei-ho-house",
+    "topicId": "hong-kong-20th-century",
+    "src": "history/mei-ho-house.jpg",
+    "width": 960,
+    "height": 718,
+    "alt": {
+      "en": "Mei Ho House, a surviving resettlement block from Shek Kip Mei.",
+      "zh-HK": "美荷樓，石硤尾僅存的徙置大廈。",
+      "zh-CN": "美荷楼，石硖尾仅存的徙置大厦。"
+    },
+    "title": {
+      "en": "Mei Ho House, Shek Kip Mei",
+      "zh-HK": "石硤尾美荷樓",
+      "zh-CN": "石硖尾美荷楼"
+    },
+    "caption": {
+      "en": "After the 1953 Shek Kip Mei fire, the government began a public housing programme. Mei Ho House is a surviving early block.",
+      "zh-HK": "1953 年石硤尾大火後，政府開展公營房屋計劃。美荷樓是現存的早期大廈。",
+      "zh-CN": "1953 年石硖尾大火后，政府开展公营房屋计划。美荷楼是现存的早期大厦。"
+    },
+    "studyQuestion": {
+      "en": "Why is this building important in post-war Hong Kong history?",
+      "zh-HK": "這座建築在戰後香港歷史中為甚麼重要？",
+      "zh-CN": "这座建筑在战后香港历史中为什么重要？"
+    },
+    "studyAnswer": {
+      "en": "It is evidence of the start of public housing, a major government response to fire, refugees and overcrowding.",
+      "zh-HK": "它是公營房屋起步的證據，反映政府對火災、難民和擠迫居住的重要回應。",
+      "zh-CN": "它是公营房屋起步的证据，反映政府对火灾、难民和挤迫居住的重要回应。"
+    },
+    "credit": "姒姓賢寧",
+    "licence": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mei_Ho_House_in_2024.jpg"
+  },
+  {
+    "id": "hkcec-handover",
+    "topicId": "hong-kong-20th-century",
+    "src": "history/hkcec.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "The Hong Kong Convention and Exhibition Centre on Victoria Harbour.",
+      "zh-HK": "維多利亞港畔的香港會議展覽中心。",
+      "zh-CN": "维多利亚港畔的香港会议展览中心。"
+    },
+    "title": {
+      "en": "Hong Kong Convention and Exhibition Centre",
+      "zh-HK": "香港會議展覽中心",
+      "zh-CN": "香港会议展览中心"
+    },
+    "caption": {
+      "en": "The handover ceremony on 30 June–1 July 1997 was held at this harbour-front centre.",
+      "zh-HK": "1997 年 6 月 30 日至 7 月 1 日的政權交接儀式在這座海旁中心舉行。",
+      "zh-CN": "1997 年 6 月 30 日至 7 月 1 日的政权交接仪式在这座海旁中心举行。"
+    },
+    "studyQuestion": {
+      "en": "Why is this building linked with Hong Kong’s return to China?",
+      "zh-HK": "這座建築為甚麼與香港回歸中國相關？",
+      "zh-CN": "这座建筑为什么与香港回归中国相关？"
+    },
+    "studyAnswer": {
+      "en": "It was the venue of the 1997 handover, when Hong Kong became a Special Administrative Region of the People’s Republic of China.",
+      "zh-HK": "它是 1997 年政權交接的場地，當時香港成為中華人民共和國的特別行政區。",
+      "zh-CN": "它是 1997 年政权交接的场地，当时香港成为中华人民共和国的特别行政区。"
+    },
+    "credit": "Baycrest",
+    "licence": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HKCEC.jpg"
+  },
+  {
+    "id": "victoria-harbour-finance",
+    "topicId": "hong-kong-20th-century",
+    "src": "history/victoria-harbour.jpg",
+    "width": 960,
+    "height": 638,
+    "alt": {
+      "en": "Victoria Harbour with Hong Kong Island and Kowloon skylines.",
+      "zh-HK": "維多利亞港與港島、九龍的高樓天際線。",
+      "zh-CN": "维多利亚港与港岛、九龙的高楼天际线。"
+    },
+    "title": {
+      "en": "Victoria Harbour skyline",
+      "zh-HK": "維多利亞港天際線",
+      "zh-CN": "维多利亚港天际线"
+    },
+    "caption": {
+      "en": "By the late 20th century the harbour skyline reflected Hong Kong’s shift from factories to finance and services.",
+      "zh-HK": "到 20 世紀後期，維港天際線反映香港由工廠轉向金融和服務業。",
+      "zh-CN": "到 20 世纪后期，维港天际线反映香港由工厂转向金融和服务业。"
+    },
+    "studyQuestion": {
+      "en": "What economic change can the skyline suggest?",
+      "zh-HK": "天際線可以提示哪一種經濟轉變？",
+      "zh-CN": "天际线可以提示哪一种经济转变？"
+    },
+    "studyAnswer": {
+      "en": "Office towers around the harbour show the growth of banking, trade and services after the industrial decades.",
+      "zh-HK": "維港兩岸的商業大廈顯示工業年代之後銀行、貿易和服務業的增長。",
+      "zh-CN": "维港两岸的商业大厦显示工业年代之后银行、贸易和服务业的增长。"
+    },
+    "credit": "Wilfredo Rodríguez",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Harbour.jpg"
+  }
+]

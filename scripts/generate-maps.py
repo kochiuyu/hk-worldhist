@@ -71,6 +71,38 @@ MAPS = {
         "west": 18, "east": 92, "north": 46, "south": 6, "land": "50m-land",
         "rivers": ["Nile", "Tigris", "Euphrates", "Indus", "Ganges"],
     },
+    "wwi-europe": {
+        "west": -12, "east": 40, "north": 60, "south": 35, "land": "50m-land",
+        "rivers": ["Rhine", "Danube"],
+    },
+    "wwii-europe": {
+        "west": -12, "east": 48, "north": 62, "south": 34, "land": "50m-land",
+        "rivers": ["Rhine", "Danube"],
+    },
+    "wwii-pacific": {
+        "west": 95, "east": 150, "north": 50, "south": -12, "land": "50m-land",
+        "rivers": [],
+    },
+    "cold-war-europe": {
+        "west": -12, "east": 42, "north": 62, "south": 35, "land": "50m-land",
+        "rivers": [],
+    },
+    "cold-war-world": {
+        "west": -170, "east": 180, "north": 72, "south": -40, "land": "50m-land",
+        "rivers": [],
+    },
+    "international-orgs": {
+        "west": -130, "east": 150, "north": 62, "south": -40, "land": "50m-land",
+        "rivers": [],
+    },
+    "hong-kong-20c": {
+        "west": 113.82, "east": 114.45, "north": 22.58, "south": 22.15, "land": "10m-land",
+        "rivers": [],
+    },
+    "pearl-river-delta": {
+        "west": 112.8, "east": 114.6, "north": 23.4, "south": 21.9, "land": "10m-land",
+        "rivers": [],
+    },
 }
 
 

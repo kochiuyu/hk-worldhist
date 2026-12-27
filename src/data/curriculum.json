@@ -41,7 +41,7 @@
         "zh-CN": "现代世界（20 世纪至今）：迈向多极与相互依存"
       },
       "lessons": 50,
-      "status": "upcoming"
+      "status": "available"
     }
   ],
   "topics": [
@@ -224,7 +224,7 @@
       "number": 9,
       "grade": "s3",
       "periods": 18,
-      "status": "upcoming",
+      "status": "available",
       "name": { "en": "International conflicts and crises in the 20th century (I) – the two World Wars", "zh-HK": "20 世紀的國際紛爭及危機 (I) — 兩次世界大戰", "zh-CN": "20 世纪的国际纷争及危机 (I) — 两次世界大战" },
       "enquiry": {
         "en": "What did people learn from the two world wars?",
@@ -245,7 +245,7 @@
       "number": 10,
       "grade": "s3",
       "periods": 16,
-      "status": "upcoming",
+      "status": "available",
       "name": { "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period", "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代", "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代" },
       "enquiry": {
         "en": "What were the major conflicts during the Cold War? What were the changes in the international situation after the end of the Cold War?",
@@ -265,7 +265,7 @@
       "number": 11,
       "grade": "s3",
       "periods": 6,
-      "status": "upcoming",
+      "status": "available",
       "name": { "en": "International cooperation since the 20th century", "zh-HK": "20 世紀以來的國際合作", "zh-CN": "20 世纪以来的国际合作" },
       "enquiry": {
         "en": "How did international cooperation in the 20th century work for peace?",
@@ -285,7 +285,7 @@
       "number": 12,
       "grade": "s3",
       "periods": 10,
-      "status": "upcoming",
+      "status": "available",
       "name": { "en": "The growth and transformation of Hong Kong in the 20th century", "zh-HK": "20 世紀香港的成長與蛻變", "zh-CN": "20 世纪香港的成长与蜕变" },
       "enquiry": {
         "en": "What are the factors that enable modernisation in Hong Kong in the 20th century?",
