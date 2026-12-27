@@ -466,8 +466,8 @@
         "type": "site",
         "x": 347.5,
         "y": 118.1,
-        "dx": 8,
-        "dy": -10,
+        "dx": -10,
+        "dy": 16,
         "label": {
           "en": "Guangzhou",
           "zh-HK": "廣州",
@@ -633,8 +633,8 @@
         "type": "capital",
         "x": 326.4,
         "y": 132.3,
-        "dx": 8,
-        "dy": 12,
+        "dx": -12,
+        "dy": 16,
         "label": {
           "en": "Washington",
           "zh-HK": "華盛頓",
@@ -669,8 +669,8 @@
         "type": "battle",
         "x": 325.1,
         "y": 121.2,
-        "dx": 8,
-        "dy": -10,
+        "dx": -12,
+        "dy": -12,
         "label": {
           "en": "Gettysburg",
           "zh-HK": "吉提斯堡",
