@@ -1,0 +1,61 @@
+---
+import StudyFilters from '../components/StudyFilters.astro';
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { localeHref } from '../lib/i18n';
+import { topicPath, getCurriculumTopic, lessonLabel, allGlossary, allTopics, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const entries = allGlossary.map((term) => {
+  const lessons = term.topicIds.map((id) => ({ id, anchor: term.noteAnchor }));
+  for (const topic of allTopics) {
+    if (term.topicIds.includes(topic.id)) continue;
+    const section = topic.sections.find((section) => section.terms[term.id]);
+    if (section) lessons.push({ id: topic.id, anchor: section.id });
+  }
+  return { term, lessons };
+});
+---
+
+<Base locale={locale} current="glossary" title={`${uiText('navGlossary', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('glossaryIntro', locale)}>
+  <Crumbs locale={locale} items={[{ label: uiText('navGlossary', locale) }]} />
+  <h1>{uiText('navGlossary', locale)}</h1>
+  <p class="lede">{uiText('glossaryIntro', locale)}</p>
+  <div data-filter-root>
+    <StudyFilters locale={locale} kind="glossary" count={allGlossary.length} />
+    <ul class="grid directory">
+      {entries.map(({ term, lessons }) => (
+        <li class="card" tabindex="-1" id={`term-${term.id}`} data-item data-grade={term.grade} data-topic={term.topicIds[0]}
+          data-search={[term.term, term.short, term.definition, term.example].flatMap((field) => Object.values(field)).join(' ')}>
+          <p class="kicker">{getCurriculumTopic(term.topicIds[0]).name[locale]}</p>
+          <h2>
+            {term.term[locale]}
+            <small lang={locale === 'en' ? 'zh-HK' : 'en'}>{term.term[locale === 'en' ? 'zh-HK' : 'en']}</small>
+          </h2>
+          <div data-memory id={`definition-${term.id}`}>
+            <p><strong>{term.short[locale]}</strong></p>
+            <p>{term.definition[locale]}</p>
+            <p class="example"><strong>{uiText('termExample', locale)}</strong> {term.example[locale]}</p>
+          </div>
+          <div class="more no-print">
+            {lessons.map(({ id, anchor }) => (
+              <a href={`${localeHref(locale, topicPath(id), base)}#${anchor}`}>{lessonLabel(id, locale)} →</a>
+            ))}
+          </div>
+        </li>
+      ))}
+    </ul>
+    <p data-empty hidden>{uiText('noResults', locale)}</p>
+  </div>
+</Base>
+
+<style>
+  .card { scroll-margin-top: 1rem; }
+  .card:target { outline: 3px solid var(--brick); outline-offset: 2px; border-top-color: var(--brick); }
+  [data-memory] p + p { margin-top: 0.65rem; }
+  .example { border-left: 3px solid var(--line); padding-left: 0.75rem; }
+  .example strong { display: block; font-size: 0.93rem; color: var(--brick); }
+</style>

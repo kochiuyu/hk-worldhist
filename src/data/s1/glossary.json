@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "prehistoric-times",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "prehistoric times",
+      "zh-HK": "史前時期",
+      "zh-CN": "史前时期"
+    },
+    "short": {
+      "en": "The long period before written records.",
+      "zh-HK": "未有文字紀錄的漫長時期。",
+      "zh-CN": "未有文字纪录的漫长时期。"
+    },
+    "definition": {
+      "en": "Historians divide the past into prehistoric times, known mainly from archaeology, and historic times, known from written records.",
+      "zh-HK": "歷史學家把過去分為主要依靠考古認識的史前時期，以及依靠文字紀錄認識的信史時期。",
+      "zh-CN": "历史学家把过去分为主要依靠考古认识的史前时期，以及依靠文字纪录认识的信史时期。"
+    },
+    "example": {
+      "en": "Stone tools from Sham Wan belong to prehistoric times because they come without a written account.",
+      "zh-HK": "深灣出土的石器屬於史前時期，因為當時沒有留下文字記述。",
+      "zh-CN": "深湾出土的石器属于史前时期，因为当时没有留下文字记述。"
+    },
+    "noteAnchor": "stone-age"
+  },
+  {
+    "id": "historic-times",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "historic times",
+      "zh-HK": "信史時期",
+      "zh-CN": "信史时期"
+    },
+    "short": {
+      "en": "The period after writing began to record events.",
+      "zh-HK": "開始以文字紀錄事件之後的時期。",
+      "zh-CN": "开始以文字纪录事件之后的时期。"
+    },
+    "definition": {
+      "en": "Historic times begin when people leave written records that later readers can study.",
+      "zh-HK": "當人們留下後人可以研讀的文字紀錄，信史時期便開始。",
+      "zh-CN": "当人们留下后人可以研读的文字纪录，信史时期便开始。"
+    },
+    "example": {
+      "en": "Oracle-bone inscriptions help mark the start of historic times in the Huanghe Valley.",
+      "zh-HK": "甲骨文有助標示黃河流域信史時期的開始。",
+      "zh-CN": "甲骨文有助标示黄河流域信史时期的开始。"
+    },
+    "noteAnchor": "stone-age"
+  },
+  {
+    "id": "old-stone-age",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Old Stone Age",
+      "zh-HK": "舊石器時代",
+      "zh-CN": "旧石器时代"
+    },
+    "short": {
+      "en": "The long prehistoric period of chipped stone tools, hunting and gathering.",
+      "zh-HK": "使用打製石器、以採集狩獵為生的漫長史前時期。",
+      "zh-CN": "使用打制石器、以采集狩猎为生的漫长史前时期。"
+    },
+    "definition": {
+      "en": "In the Old Stone Age people made simple stone tools, used fire, and moved to follow food.",
+      "zh-HK": "舊石器時代的人製作簡單石器、使用火，並隨食物來源遷徙。",
+      "zh-CN": "旧石器时代的人制作简单石器、使用火，并随食物来源迁徙。"
+    },
+    "example": {
+      "en": "A chipped hand-axe is typical of Old Stone Age technology.",
+      "zh-HK": "打製手斧是舊石器時代技術的典型例子。",
+      "zh-CN": "打制手斧是旧石器时代技术的典型例子。"
+    },
+    "noteAnchor": "stone-age"
+  },
+  {
+    "id": "new-stone-age",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "New Stone Age",
+      "zh-HK": "新石器時代",
+      "zh-CN": "新石器时代"
+    },
+    "short": {
+      "en": "The prehistoric period of farming, herding and polished stone tools.",
+      "zh-HK": "出現農耕、畜牧和磨製石器的史前時期。",
+      "zh-CN": "出现农耕、畜牧和磨制石器的史前时期。"
+    },
+    "definition": {
+      "en": "In the New Stone Age many communities settled, grew crops, kept animals and made pottery.",
+      "zh-HK": "新石器時代許多社群定居下來，種植作物、飼養牲畜並製作陶器。",
+      "zh-CN": "新石器时代许多社群定居下来，种植作物、饲养牲畜并制作陶器。"
+    },
+    "example": {
+      "en": "Hong Kong sites such as Sham Wan and Tai Wan preserve New Stone Age remains.",
+      "zh-HK": "深灣、大灣等香港遺址保存了新石器時代遺物。",
+      "zh-CN": "深湾、大湾等香港遗址保存了新石器时代遗物。"
+    },
+    "noteAnchor": "stone-age"
+  },
+  {
+    "id": "primary-source",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "primary source",
+      "zh-HK": "原始資料",
+      "zh-CN": "原始资料"
+    },
+    "short": {
+      "en": "Evidence from the time being studied.",
+      "zh-HK": "來自所研習時代的證據。",
+      "zh-CN": "来自所研习时代的证据。"
+    },
+    "definition": {
+      "en": "Primary sources include artefacts, monuments, inscriptions and documents produced in the period under study.",
+      "zh-HK": "原始資料包括所研習時期留下的文物、古蹟、銘文和文獻。",
+      "zh-CN": "原始资料包括所研习时期留下的文物、古迹、铭文和文献。"
+    },
+    "example": {
+      "en": "A Shang oracle bone is a primary source for early Chinese writing and religion.",
+      "zh-HK": "商代甲骨是認識早期中國文字與宗教的原始資料。",
+      "zh-CN": "商代甲骨是认识早期中国文字与宗教的原始资料。"
+    },
+    "noteAnchor": "sources"
+  },
+  {
+    "id": "secondary-source",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "secondary source",
+      "zh-HK": "二手資料",
+      "zh-CN": "二手资料"
+    },
+    "short": {
+      "en": "A later account or study of the past.",
+      "zh-HK": "後人對過去的記述或研究。",
+      "zh-CN": "后人对过去的记述或研究。"
+    },
+    "definition": {
+      "en": "Secondary sources interpret earlier evidence. Textbooks and later histories are common examples.",
+      "zh-HK": "二手資料詮釋較早的證據。教科書和後世史書是常見例子。",
+      "zh-CN": "二手资料诠释较早的证据。教科书和后世史书是常见例子。"
+    },
+    "example": {
+      "en": "A modern museum label explaining a Neolithic pot is a secondary source.",
+      "zh-HK": "博物館解說新石器陶罐的說明牌屬於二手資料。",
+      "zh-CN": "博物馆解说新石器陶罐的说明牌属于二手资料。"
+    },
+    "noteAnchor": "sources"
+  },
+  {
+    "id": "civilisation",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "civilisation",
+      "zh-HK": "文明",
+      "zh-CN": "文明"
+    },
+    "short": {
+      "en": "A complex society with cities, organised government and shared culture.",
+      "zh-HK": "具有城市、有組織政府和共同文化的複雜社會。",
+      "zh-CN": "具有城市、有组织政府和共同文化的复杂社会。"
+    },
+    "definition": {
+      "en": "Early civilisations usually show writing or record-keeping, social ranks, specialised crafts, religion and public building.",
+      "zh-HK": "早期文明通常可見文字或紀錄、社會等級、專門工藝、宗教和公共建築。",
+      "zh-CN": "早期文明通常可见文字或纪录、社会等级、专门工艺、宗教和公共建筑。"
+    },
+    "example": {
+      "en": "Meeting food needs alone does not prove that a civilisation has appeared.",
+      "zh-HK": "單是解決食物需要，並不足以證明文明已經出現。",
+      "zh-CN": "单是解决食物需要，并不足以证明文明已经出现。"
+    },
+    "noteAnchor": "civilisations"
+  },
+  {
+    "id": "fertile-crescent",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Fertile Crescent",
+      "zh-HK": "新月沃土",
+      "zh-CN": "新月沃土"
+    },
+    "short": {
+      "en": "The arc of well-watered land from the Persian Gulf to the eastern Mediterranean.",
+      "zh-HK": "由波斯灣延伸至地中海東岸、水源較充足的弧形地帶。",
+      "zh-CN": "由波斯湾延伸至地中海东岸、水源较充足的弧形地带。"
+    },
+    "definition": {
+      "en": "Early farming and some of the first cities developed in the Fertile Crescent, including Sumer in Mesopotamia.",
+      "zh-HK": "早期農業和一些最早的城市在新月沃土發展，包括美索不達米亞的蘇美爾。",
+      "zh-CN": "早期农业和一些最早的城市在新月沃土发展，包括美索不达米亚的苏美尔。"
+    },
+    "example": {
+      "en": "Cuneiform writing first developed among Sumerian city communities in this region.",
+      "zh-HK": "楔形文字最早在這一地區的蘇美爾城邦社群中發展。",
+      "zh-CN": "楔形文字最早在这一地区的苏美尔城邦社群中发展。"
+    },
+    "noteAnchor": "fertile-crescent"
+  },
+  {
+    "id": "cuneiform",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "cuneiform",
+      "zh-HK": "楔形文字",
+      "zh-CN": "楔形文字"
+    },
+    "short": {
+      "en": "Wedge-shaped writing pressed into clay tablets.",
+      "zh-HK": "壓印在泥板上的楔形文字。",
+      "zh-CN": "压印在泥板上的楔形文字。"
+    },
+    "definition": {
+      "en": "Sumerians used cuneiform to record goods, laws and stories. It is among the earliest known writing.",
+      "zh-HK": "蘇美爾人用楔形文字紀錄貨物、法律和故事，是已知最早的文字之一。",
+      "zh-CN": "苏美尔人用楔形文字纪录货物、法律和故事，是已知最早的文字之一。"
+    },
+    "example": {
+      "en": "A clay tablet listing grain deliveries is a cuneiform record.",
+      "zh-HK": "紀錄穀物交付的泥板是一份楔形文字紀錄。",
+      "zh-CN": "纪录谷物交付的泥板是一份楔形文字纪录。"
+    },
+    "noteAnchor": "fertile-crescent"
+  },
+  {
+    "id": "nile-valley",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Nile Valley",
+      "zh-HK": "尼羅河流域",
+      "zh-CN": "尼罗河流域"
+    },
+    "short": {
+      "en": "The river valley where ancient Egyptian civilisation developed.",
+      "zh-HK": "古埃及文明發展的河谷。",
+      "zh-CN": "古埃及文明发展的河谷。"
+    },
+    "definition": {
+      "en": "Yearly Nile floods watered fields. Egyptian rulers, called pharaohs, organised labour, writing and religion around this cycle.",
+      "zh-HK": "尼羅河每年氾濫灌溉田地。稱為法老的埃及統治者圍繞這一周期組織勞力、文字和宗教。",
+      "zh-CN": "尼罗河每年泛滥灌溉田地。称为法老的埃及统治者围绕这一周期组织劳力、文字和宗教。"
+    },
+    "example": {
+      "en": "Pyramids and hieroglyphs are lasting marks of Nile Valley civilisation.",
+      "zh-HK": "金字塔和象形文字是尼羅河流域文明留下的標記。",
+      "zh-CN": "金字塔和象形文字是尼罗河流域文明留下的标记。"
+    },
+    "noteAnchor": "nile"
+  },
+  {
+    "id": "hieroglyph",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "hieroglyphs",
+      "zh-HK": "象形文字",
+      "zh-CN": "象形文字"
+    },
+    "short": {
+      "en": "The picture-based writing of ancient Egypt.",
+      "zh-HK": "古埃及以圖形為基礎的文字。",
+      "zh-CN": "古埃及以图形为基础的文字。"
+    },
+    "definition": {
+      "en": "Egyptian scribes used hieroglyphs on monuments and papyrus to record royal, religious and administrative matters.",
+      "zh-HK": "埃及書吏在紀念建築和紙草上使用象形文字，紀錄王室、宗教和行政事務。",
+      "zh-CN": "埃及书吏在纪念建筑和纸草上使用象形文字，纪录王室、宗教和行政事务。"
+    },
+    "example": {
+      "en": "Temple walls carved with hieroglyphs are primary sources.",
+      "zh-HK": "刻有象形文字的神廟牆壁是原始資料。",
+      "zh-CN": "刻有象形文字的神庙墙壁是原始资料。"
+    },
+    "noteAnchor": "nile"
+  },
+  {
+    "id": "indus-valley",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Indus Valley",
+      "zh-HK": "印度河流域",
+      "zh-CN": "印度河流域"
+    },
+    "short": {
+      "en": "The river region of the ancient Indus civilisation.",
+      "zh-HK": "古代印度河文明所在的河谷地區。",
+      "zh-CN": "古代印度河文明所在的河谷地区。"
+    },
+    "definition": {
+      "en": "Cities such as Harappa and Mohenjo-daro show planned streets, brick houses and drainage. The Indus script is still undeciphered.",
+      "zh-HK": "哈拉巴和模漢祖達盧等城市顯示規劃街道、磚屋和排水系統。印度河文字至今仍未解讀。",
+      "zh-CN": "哈拉巴和摩亨佐-达罗等城市显示规划街道、砖屋和排水系统。印度河文字至今仍未解读。"
+    },
+    "example": {
+      "en": "A covered drain in Mohenjo-daro is evidence of urban planning.",
+      "zh-HK": "模漢祖達盧的有蓋排水道是城市規劃的證據。",
+      "zh-CN": "摩亨佐-达罗的有盖排水道是城市规划的证据。"
+    },
+    "noteAnchor": "indus"
+  },
+  {
+    "id": "huanghe-valley",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Huanghe Valley",
+      "zh-HK": "黃河流域",
+      "zh-CN": "黄河流域"
+    },
+    "short": {
+      "en": "The Yellow River region where early Chinese civilisation developed.",
+      "zh-HK": "早期中國文明發展的黃河地區。",
+      "zh-CN": "早期中国文明发展的黄河地区。"
+    },
+    "definition": {
+      "en": "In the Huanghe Valley, Shang communities left bronze vessels and oracle bones. Writing recorded divination and royal activity.",
+      "zh-HK": "黃河流域的商代社群留下青銅器和甲骨。文字用來紀錄占卜和王室活動。",
+      "zh-CN": "黄河流域的商代社群留下青铜器和甲骨。文字用来纪录占卜和王室活动。"
+    },
+    "example": {
+      "en": "Oracle bones from the late Shang period are key primary sources.",
+      "zh-HK": "商代晚期的甲骨是重要原始資料。",
+      "zh-CN": "商代晚期的甲骨是重要原始资料。"
+    },
+    "noteAnchor": "huanghe"
+  },
+  {
+    "id": "oracle-bone",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "oracle bones",
+      "zh-HK": "甲骨",
+      "zh-CN": "甲骨"
+    },
+    "short": {
+      "en": "Animal bones and turtle shells used for Shang divination and writing.",
+      "zh-HK": "商代用於占卜和書寫的獸骨與龜甲。",
+      "zh-CN": "商代用于占卜和书写的兽骨与龟甲。"
+    },
+    "definition": {
+      "en": "Shang diviners heated oracle bones, read the cracks, and sometimes inscribed the question and result.",
+      "zh-HK": "商代占卜者加熱甲骨、觀察裂紋，有時並刻上問題和結果。",
+      "zh-CN": "商代占卜者加热甲骨、观察裂纹，有时并刻上问题和结果。"
+    },
+    "example": {
+      "en": "An inscribed oracle bone is both a religious object and a written record.",
+      "zh-HK": "有刻辭的甲骨既是宗教用品，也是文字紀錄。",
+      "zh-CN": "有刻辞的甲骨既是宗教用品，也是文字纪录。"
+    },
+    "noteAnchor": "huanghe"
+  },
+  {
+    "id": "classical-civilisation",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "classical civilisation",
+      "zh-HK": "古典文明",
+      "zh-CN": "古典文明"
+    },
+    "short": {
+      "en": "The Greek and Roman civilisations of ancient Europe.",
+      "zh-HK": "古代歐洲的希臘與羅馬文明。",
+      "zh-CN": "古代欧洲的希腊与罗马文明。"
+    },
+    "definition": {
+      "en": "The Curriculum Guide treats European classical civilisation as beginning around the 8th century BCE and lasting into the early Middle Ages.",
+      "zh-HK": "課程指引把歐洲古典文明視為約始於公元前 8 世紀，並延續至中世紀初期。",
+      "zh-CN": "课程指引把欧洲古典文明视为约始于公元前 8 世纪，并延续至中世纪初期。"
+    },
+    "example": {
+      "en": "A Greek temple column and a Roman law code are both classical legacies.",
+      "zh-HK": "希臘神廟石柱和羅馬法典都是古典遺產。",
+      "zh-CN": "希腊神庙石柱和罗马法典都是古典遗产。"
+    },
+    "noteAnchor": "classical-overview"
+  },
+  {
+    "id": "polis",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "city-state",
+      "zh-HK": "城邦",
+      "zh-CN": "城邦"
+    },
+    "short": {
+      "en": "A self-governing city and its surrounding land.",
+      "zh-HK": "自治的城市及其周圍土地。",
+      "zh-CN": "自治的城市及其周围土地。"
+    },
+    "definition": {
+      "en": "Ancient Greece was divided into many city-states. Athens and Sparta developed different political systems.",
+      "zh-HK": "古希臘分成許多城邦。雅典和斯巴達發展出不同的政治制度。",
+      "zh-CN": "古希腊分成许多城邦。雅典和斯巴达发展出不同的政治制度。"
+    },
+    "example": {
+      "en": "Athens is the best-known example of a Greek city-state with citizen assembly politics.",
+      "zh-HK": "雅典是以公民大會政治聞名的希臘城邦。",
+      "zh-CN": "雅典是以公民大会政治闻名的希腊城邦。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "democracy",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "democracy",
+      "zh-HK": "民主政治",
+      "zh-CN": "民主政治"
+    },
+    "short": {
+      "en": "Rule in which citizens take part in public decisions.",
+      "zh-HK": "公民參與公共決策的管治方式。",
+      "zh-CN": "公民参与公共决策的管治方式。"
+    },
+    "definition": {
+      "en": "In classical Athens, adult male citizens could speak and vote in the assembly. Women, slaves and foreigners were excluded.",
+      "zh-HK": "古典雅典的成年男性公民可在公民大會發言和投票。婦女、奴隸和外邦人被排除在外。",
+      "zh-CN": "古典雅典的成年男性公民可在公民大会发言和投票。妇女、奴隶和外邦人被排除在外。"
+    },
+    "example": {
+      "en": "Athenian democracy is a limited ancient form, not the same as modern universal suffrage.",
+      "zh-HK": "雅典民主是有限的古代形式，並不等同現代普及選舉。",
+      "zh-CN": "雅典民主是有限的古代形式，并不等同现代普及选举。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "sparta",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "Sparta",
+      "zh-HK": "斯巴達",
+      "zh-CN": "斯巴达"
+    },
+    "short": {
+      "en": "A Greek city-state known for military discipline and oligarchic rule.",
+      "zh-HK": "以軍事紀律和少數人統治聞名的希臘城邦。",
+      "zh-CN": "以军事纪律和少数人统治闻名的希腊城邦。"
+    },
+    "definition": {
+      "en": "Sparta trained citizens for war and was ruled by kings, a council of elders and elected officials, not by a wide citizen assembly like Athens.",
+      "zh-HK": "斯巴達訓練公民作戰，由國王、長老會議和民選官員管治，並非如雅典般由廣泛公民大會主導。",
+      "zh-CN": "斯巴达训练公民作战，由国王、长老会议和民选官员管治，并非如雅典般由广泛公民大会主导。"
+    },
+    "example": {
+      "en": "The contrast between Athens and Sparta is a standard comparison in this topic.",
+      "zh-HK": "雅典與斯巴達的對比是本課題的標準比較。",
+      "zh-CN": "雅典与斯巴达的对比是本课题的标准比较。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "roman-republic",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "Roman Republic",
+      "zh-HK": "羅馬共和國",
+      "zh-CN": "罗马共和国"
+    },
+    "short": {
+      "en": "The Roman state before emperors, governed by elected magistrates and the Senate.",
+      "zh-HK": "皇帝出現之前，由民選長官和元老院管治的羅馬國家。",
+      "zh-CN": "皇帝出现之前，由民选长官和元老院管治的罗马国家。"
+    },
+    "definition": {
+      "en": "Tradition dates the Republic from 509 BCE. Consuls, the Senate and popular assemblies shared power, though elites held great influence.",
+      "zh-HK": "傳統以公元前 509 年為共和開始。執政官、元老院和公民大會分享權力，但精英仍有很大影響力。",
+      "zh-CN": "传统以公元前 509 年为共和开始。执政官、元老院和公民大会分享权力，但精英仍有很大影响力。"
+    },
+    "example": {
+      "en": "The Twelve Tables were published during the Republic.",
+      "zh-HK": "《十二銅表法》在共和時期公布。",
+      "zh-CN": "《十二铜表法》在共和时期公布。"
+    },
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "roman-empire",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "Roman Empire",
+      "zh-HK": "羅馬帝國",
+      "zh-CN": "罗马帝国"
+    },
+    "short": {
+      "en": "The Roman state under emperors, beginning with Augustus.",
+      "zh-HK": "由皇帝統治、始於奧古斯都的羅馬國家。",
+      "zh-CN": "由皇帝统治、始于奥古斯都的罗马国家。"
+    },
+    "definition": {
+      "en": "After civil wars, Augustus became the first emperor in 27 BCE. Imperial government, roads and law spread across a large territory.",
+      "zh-HK": "內戰之後，奧古斯都於公元前 27 年成為首位皇帝。帝國政府、道路和法律擴展到廣大地區。",
+      "zh-CN": "内战之后，奥古斯都于公元前 27 年成为首位皇帝。帝国政府、道路和法律扩展到广大地区。"
+    },
+    "example": {
+      "en": "Roman roads and aqueducts are engineering works of the imperial age as well as the Republic.",
+      "zh-HK": "羅馬道路和水道是共和與帝國時期都可見的工程。",
+      "zh-CN": "罗马道路和水道是共和与帝国时期都可见的工程。"
+    },
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "twelve-tables",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "Twelve Tables",
+      "zh-HK": "十二銅表法",
+      "zh-CN": "十二铜表法"
+    },
+    "short": {
+      "en": "Rome’s early written law code.",
+      "zh-HK": "羅馬早期成文法律。",
+      "zh-CN": "罗马早期成文法律。"
+    },
+    "definition": {
+      "en": "The Twelve Tables, published in 451–450 BCE, made important laws public so that citizens could know the rules.",
+      "zh-HK": "《十二銅表法》於公元前 451 至 450 年公布，把重要法律公開，讓公民知道規則。",
+      "zh-CN": "《十二铜表法》于公元前 451 至 450 年公布，把重要法律公开，让公民知道规则。"
+    },
+    "example": {
+      "en": "Publishing the Twelve Tables supported the idea that law should be known, not secret.",
+      "zh-HK": "公布《十二銅表法》支持法律應當公開而非保密的觀念。",
+      "zh-CN": "公布《十二铜表法》支持法律应当公开而非保密的观念。"
+    },
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "feudal-system",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "feudal system",
+      "zh-HK": "封建制度",
+      "zh-CN": "封建制度"
+    },
+    "short": {
+      "en": "A medieval order of lords, vassals and land held in return for service.",
+      "zh-HK": "中古時代以土地換取服務的領主與附庸秩序。",
+      "zh-CN": "中古时代以土地换取服务的领主与附庸秩序。"
+    },
+    "definition": {
+      "en": "In medieval Europe, lords granted land or protection, and vassals owed loyalty, military service and counsel.",
+      "zh-HK": "中古歐洲的領主授予土地或保護，附庸則須效忠、服兵役並提供意見。",
+      "zh-CN": "中古欧洲的领主授予土地或保护，附庸则须效忠、服兵役并提供意见。"
+    },
+    "example": {
+      "en": "A knight holding land from a lord illustrates feudal ties.",
+      "zh-HK": "騎士從領主取得土地，說明封建關係。",
+      "zh-CN": "骑士从领主取得土地，说明封建关系。"
+    },
+    "noteAnchor": "feudal"
+  },
+  {
+    "id": "manor",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "manor",
+      "zh-HK": "莊園",
+      "zh-CN": "庄园"
+    },
+    "short": {
+      "en": "A medieval estate worked mainly by peasants.",
+      "zh-HK": "主要由農民耕作的中古地產。",
+      "zh-CN": "主要由农民耕作的中古地产。"
+    },
+    "definition": {
+      "en": "The manor was the basic unit of the medieval rural economy. Peasants farmed the lord’s land and their own plots.",
+      "zh-HK": "莊園是中古農村經濟的基本單位。農民耕種領主土地和自己的份地。",
+      "zh-CN": "庄园是中古农村经济的基本单位。农民耕种领主土地和自己的份地。"
+    },
+    "example": {
+      "en": "A manor usually included fields, a mill, housing and often a church.",
+      "zh-HK": "莊園通常包括田地、磨坊、房屋，並且往往有教堂。",
+      "zh-CN": "庄园通常包括田地、磨坊、房屋，并且往往有教堂。"
+    },
+    "noteAnchor": "feudal"
+  },
+  {
+    "id": "christian-church",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "Christian Church",
+      "zh-HK": "基督宗教教會",
+      "zh-CN": "基督宗教教会"
+    },
+    "short": {
+      "en": "The organised Christian institution that shaped medieval European life.",
+      "zh-HK": "塑造中古歐洲生活的基督宗教組織。",
+      "zh-CN": "塑造中古欧洲生活的基督宗教组织。"
+    },
+    "definition": {
+      "en": "After Christianity became the official religion of the Roman Empire, the Church guided worship, learning, charity and, often, politics.",
+      "zh-HK": "基督宗教成為羅馬帝國官方宗教之後，教會指導崇拜、學問、慈善，並且往往參與政治。",
+      "zh-CN": "基督宗教成为罗马帝国官方宗教之后，教会指导崇拜、学问、慈善，并且往往参与政治。"
+    },
+    "example": {
+      "en": "Monasteries copied books and ran schools when few other institutions did so.",
+      "zh-HK": "在其他機構很少這樣做時，修道院抄寫書籍並辦學。",
+      "zh-CN": "在其他机构很少这样做时，修道院抄写书籍并办学。"
+    },
+    "noteAnchor": "church"
+  },
+  {
+    "id": "gothic",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "Gothic architecture",
+      "zh-HK": "哥德式建築",
+      "zh-CN": "哥特式建筑"
+    },
+    "short": {
+      "en": "A medieval European style of pointed arches, ribbed vaults and large windows.",
+      "zh-HK": "以尖拱、肋拱和大型窗戶為特色的中古歐洲建築風格。",
+      "zh-CN": "以尖拱、肋拱和大型窗户为特色的中古欧洲建筑风格。"
+    },
+    "definition": {
+      "en": "Gothic cathedrals used height and light to express religious devotion and civic pride.",
+      "zh-HK": "哥德式主教座堂以高度和光線表達宗教虔誠和城市自豪。",
+      "zh-CN": "哥特式主教座堂以高度和光线表达宗教虔诚和城市自豪。"
+    },
+    "example": {
+      "en": "Pointed arches distinguish many Gothic churches from earlier Romanesque buildings.",
+      "zh-HK": "尖拱使許多哥德式教堂有別於較早的羅馬式建築。",
+      "zh-CN": "尖拱使许多哥特式教堂有别于较早的罗马式建筑。"
+    },
+    "noteAnchor": "church"
+  },
+  {
+    "id": "medieval-times",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "Medieval Times",
+      "zh-HK": "中古時代",
+      "zh-CN": "中古时代"
+    },
+    "short": {
+      "en": "The period in European history between ancient and modern times.",
+      "zh-HK": "歐洲史上介乎古代與近代之間的時期。",
+      "zh-CN": "欧洲史上介于古代与近代之间的时期。"
+    },
+    "definition": {
+      "en": "The Guide asks students to distinguish ancient times, Medieval Times, modern times and contemporary times.",
+      "zh-HK": "課程指引要求學生分辨古代、中古時代、近代和現代。",
+      "zh-CN": "课程指引要求学生分辨古代、中古时代、近代和现代。"
+    },
+    "example": {
+      "en": "Feudal ties and the medieval Church belong mainly to Medieval Times.",
+      "zh-HK": "封建關係和中古教會主要屬於中古時代。",
+      "zh-CN": "封建关系和中古教会主要属于中古时代。"
+    },
+    "noteAnchor": "classical-overview"
+  },
+  {
+    "id": "islam",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "Islam",
+      "zh-HK": "伊斯蘭教",
+      "zh-CN": "伊斯兰教"
+    },
+    "short": {
+      "en": "The monotheistic religion taught by the Prophet Muhammad.",
+      "zh-HK": "先知穆罕默德所傳的一神宗教。",
+      "zh-CN": "先知穆罕默德所传的一神宗教。"
+    },
+    "definition": {
+      "en": "Islam began in Arabia in the early 7th century. Muslims believe in one God and follow the teachings of the Quran.",
+      "zh-HK": "伊斯蘭教於 7 世紀初在阿拉伯興起。穆斯林相信獨一真主，並遵從《古蘭經》的教導。",
+      "zh-CN": "伊斯兰教于 7 世纪初在阿拉伯兴起。穆斯林相信独一真主，并遵从《古兰经》的教导。"
+    },
+    "example": {
+      "en": "The Five Pillars summarise core duties of Muslim life.",
+      "zh-HK": "五功概括穆斯林生活的核心責任。",
+      "zh-CN": "五功概括穆斯林生活的核心责任。"
+    },
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "five-pillars",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "Five Pillars of Islam",
+      "zh-HK": "伊斯蘭教的五功",
+      "zh-CN": "伊斯兰教的五功"
+    },
+    "short": {
+      "en": "The five basic duties of Muslim practice.",
+      "zh-HK": "穆斯林實踐的五項基本責任。",
+      "zh-CN": "穆斯林实践的五项基本责任。"
+    },
+    "definition": {
+      "en": "The Five Pillars are the declaration of faith, prayer, almsgiving, fasting in Ramadan, and pilgrimage to Mecca for those who are able.",
+      "zh-HK": "五功是清真言、禮拜、課功、萊麥丹月齋戒，以及有能力者前往麥加朝覲。",
+      "zh-CN": "五功是清真言、礼拜、课功、莱麦丹月斋戒，以及有能力者前往麦加朝觐。"
+    },
+    "example": {
+      "en": "Fasting during Ramadan is one of the Five Pillars.",
+      "zh-HK": "萊麥丹月齋戒是五功之一。",
+      "zh-CN": "莱麦丹月斋戒是五功之一。"
+    },
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "mecca",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "Mecca",
+      "zh-HK": "麥加",
+      "zh-CN": "麦加"
+    },
+    "short": {
+      "en": "The holy city of Islam in western Arabia.",
+      "zh-HK": "伊斯蘭教在阿拉伯西部的聖城。",
+      "zh-CN": "伊斯兰教在阿拉伯西部的圣城。"
+    },
+    "definition": {
+      "en": "Muhammad was born in Mecca. The Kaaba in Mecca is the direction of Muslim prayer and the goal of pilgrimage.",
+      "zh-HK": "穆罕默德生於麥加。麥加的克爾白是穆斯林禮拜的方向，也是朝覲的目的地。",
+      "zh-CN": "穆罕默德生于麦加。麦加的克尔白是穆斯林礼拜的方向，也是朝觐的目的地。"
+    },
+    "example": {
+      "en": "The Hijra was the journey from Mecca to Medina in 622.",
+      "zh-HK": "希吉拉是 622 年從麥加遷往麥地那的行程。",
+      "zh-CN": "希吉拉是 622 年从麦加迁往麦地那的行程。"
+    },
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "hijra",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "Hijra",
+      "zh-HK": "希吉拉",
+      "zh-CN": "希吉拉"
+    },
+    "short": {
+      "en": "Muhammad’s migration from Mecca to Medina in 622.",
+      "zh-HK": "穆罕默德於 622 年從麥加遷往麥地那。",
+      "zh-CN": "穆罕默德于 622 年从麦加迁往麦地那。"
+    },
+    "definition": {
+      "en": "The Hijra marks year 1 of the Islamic calendar and the start of a Muslim community in Medina.",
+      "zh-HK": "希吉拉是伊斯蘭曆元年，也標誌麥地那穆斯林社群的開始。",
+      "zh-CN": "希吉拉是伊斯兰历元年，也标志麦地那穆斯林社群的开始。"
+    },
+    "example": {
+      "en": "Historians use 622 as a key date for the founding period of Islam.",
+      "zh-HK": "歷史學家以 622 年作為伊斯蘭教創立時期的關鍵年份。",
+      "zh-CN": "历史学家以 622 年作为伊斯兰教创立时期的关键年份。"
+    },
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "crusades",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "Crusades",
+      "zh-HK": "十字軍東征",
+      "zh-CN": "十字军东征"
+    },
+    "short": {
+      "en": "Medieval wars in which western European Christians fought for control of holy places in the eastern Mediterranean.",
+      "zh-HK": "中古西歐基督徒為爭奪東地中海聖地而進行的戰爭。",
+      "zh-CN": "中古西欧基督徒为争夺东地中海圣地而进行的战争。"
+    },
+    "definition": {
+      "en": "The First Crusade was launched after Pope Urban II’s appeal in 1095. Crusading continued, with interruptions, into the late 13th century.",
+      "zh-HK": "第一次十字軍東征在教宗烏爾班二世 1095 年呼籲後展開。東征斷續延至 13 世紀後期。",
+      "zh-CN": "第一次十字军东征在教宗乌尔班二世 1095 年呼吁后展开。东征断续延至 13 世纪后期。"
+    },
+    "example": {
+      "en": "The Crusades were one form of medieval contact between Europe and the Islamic world.",
+      "zh-HK": "十字軍東征是中古歐洲與伊斯蘭世界接觸的一種形式。",
+      "zh-CN": "十字军东征是中古欧洲与伊斯兰世界接触的一种形式。"
+    },
+    "noteAnchor": "eurasia-contact"
+  },
+  {
+    "id": "silk-road",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "Silk Road",
+      "zh-HK": "絲綢之路",
+      "zh-CN": "丝绸之路"
+    },
+    "short": {
+      "en": "Overland routes linking East Asia, Central Asia, the Islamic world and the Mediterranean.",
+      "zh-HK": "連接東亞、中亞、伊斯蘭世界和地中海的陸上路線。",
+      "zh-CN": "连接东亚、中亚、伊斯兰世界和地中海的陆上路线。"
+    },
+    "definition": {
+      "en": "Merchants carried silk, spices, ideas and religions along the Silk Road. Arab traders also served as middlemen.",
+      "zh-HK": "商人沿絲綢之路運送絲綢、香料、思想和宗教。阿拉伯商人也擔當中介。",
+      "zh-CN": "商人沿丝绸之路运送丝绸、香料、思想和宗教。阿拉伯商人也担当中介。"
+    },
+    "example": {
+      "en": "Chinese silk reaching the Roman world is an example of ancient Silk Road exchange.",
+      "zh-HK": "中國絲綢到達羅馬世界，是古代絲綢之路交流的例子。",
+      "zh-CN": "中国丝绸到达罗马世界，是古代丝绸之路交流的例子。"
+    },
+    "noteAnchor": "eurasia-contact"
+  },
+  {
+    "id": "maritime-silk-road",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "Maritime Silk Road",
+      "zh-HK": "海上絲綢之路",
+      "zh-CN": "海上丝绸之路"
+    },
+    "short": {
+      "en": "Sea routes linking East Asia, Southeast Asia, the Indian Ocean and the Middle East.",
+      "zh-HK": "連接東亞、東南亞、印度洋和中東的海上路線。",
+      "zh-CN": "连接东亚、东南亚、印度洋和中东的海上路线。"
+    },
+    "definition": {
+      "en": "Arab and other merchants used monsoon winds to trade along the Maritime Silk Road.",
+      "zh-HK": "阿拉伯及其他商人利用季風，沿海上絲綢之路貿易。",
+      "zh-CN": "阿拉伯及其他商人利用季风，沿海上丝绸之路贸易。"
+    },
+    "example": {
+      "en": "A dhow carrying spices across the Indian Ocean illustrates maritime exchange.",
+      "zh-HK": "載着香料橫渡印度洋的阿拉伯帆船說明海上交流。",
+      "zh-CN": "载着香料横渡印度洋的阿拉伯帆船说明海上交流。"
+    },
+    "noteAnchor": "eurasia-contact"
+  },
+  {
+    "id": "house-of-wisdom",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "House of Wisdom",
+      "zh-HK": "智慧宮",
+      "zh-CN": "智慧宫"
+    },
+    "short": {
+      "en": "A major centre of translation and learning in Abbasid Baghdad.",
+      "zh-HK": "阿拔斯王朝巴格達的重要翻譯與學術中心。",
+      "zh-CN": "阿拔斯王朝巴格达的重要翻译与学术中心。"
+    },
+    "definition": {
+      "en": "Scholars at the House of Wisdom translated Greek, Persian and Indian works into Arabic and developed new studies.",
+      "zh-HK": "智慧宮的學者把希臘、波斯和印度著作譯成阿拉伯文，並發展新的研究。",
+      "zh-CN": "智慧宫的学者把希腊、波斯和印度著作译成阿拉伯文，并发展新的研究。"
+    },
+    "example": {
+      "en": "The translation movement helped preserve and extend classical learning.",
+      "zh-HK": "翻譯運動有助保存並延伸古典學問。",
+      "zh-CN": "翻译运动有助保存并延伸古典学问。"
+    },
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "algebra",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "algebra",
+      "zh-HK": "代數",
+      "zh-CN": "代数"
+    },
+    "short": {
+      "en": "A branch of mathematics developed further in the Islamic world.",
+      "zh-HK": "在伊斯蘭世界得到進一步發展的數學分支。",
+      "zh-CN": "在伊斯兰世界得到进一步发展的数学分支。"
+    },
+    "definition": {
+      "en": "The word algebra comes from the Arabic title of al-Khwarizmi’s book. Islamic scholars also advanced astronomy and medicine.",
+      "zh-HK": "algebra 一詞來自花拉子米著作的阿拉伯文書名。伊斯蘭學者也推進了天文學和醫學。",
+      "zh-CN": "algebra 一词来自花拉子米著作的阿拉伯文书名。伊斯兰学者也推进了天文学和医学。"
+    },
+    "example": {
+      "en": "Al-Khwarizmi’s work on equations is a landmark in the history of algebra.",
+      "zh-HK": "花拉子米關於方程的著作是代數史上的里程碑。",
+      "zh-CN": "花拉子米关于方程的著作是代数史上的里程碑。"
+    },
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "alexander",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "Alexander the Great",
+      "zh-HK": "亞歷山大大帝",
+      "zh-CN": "亚历山大大帝"
+    },
+    "short": {
+      "en": "The Macedonian king whose conquests spread Greek culture across western Asia.",
+      "zh-HK": "把希臘文化傳播到西亞的馬其頓國王。",
+      "zh-CN": "把希腊文化传播到西亚的马其顿国王。"
+    },
+    "definition": {
+      "en": "Alexander conquered the Persian Empire in the 4th century BCE. Greek language and city life then spread widely.",
+      "zh-HK": "亞歷山大在公元前 4 世紀征服波斯帝國。希臘語言和城市生活其後廣泛傳播。",
+      "zh-CN": "亚历山大在公元前 4 世纪征服波斯帝国。希腊语言和城市生活其后广泛传播。"
+    },
+    "example": {
+      "en": "The Guide uses Alexander’s eastern campaigns as an example of pre-medieval Eurasian contact.",
+      "zh-HK": "課程指引以亞歷山大東征作為中古以前歐亞接觸的例子。",
+      "zh-CN": "课程指引以亚历山大东征作为中古以前欧亚接触的例子。"
+    },
+    "noteAnchor": "pre-medieval"
+  },
+  {
+    "id": "five-great-clans",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "Five Great Clans",
+      "zh-HK": "五大姓族",
+      "zh-CN": "五大姓族"
+    },
+    "short": {
+      "en": "The Tang, Hau, Pang, Liu and Man clans of the New Territories.",
+      "zh-HK": "新界的鄧、侯、彭、廖、文五大姓族。",
+      "zh-CN": "新界的邓、侯、彭、廖、文五大姓族。"
+    },
+    "definition": {
+      "en": "These Punti clans settled on fertile northern plains of the New Territories from about the Song–Yuan period and lived mainly by farming.",
+      "zh-HK": "這些本地姓族約自宋元時期在新界北部肥沃平原定居，主要以務農為生。",
+      "zh-CN": "这些本地姓族约自宋元时期在新界北部肥沃平原定居，主要以务农为生。"
+    },
+    "example": {
+      "en": "Kam Tin is closely associated with the Tang clan.",
+      "zh-HK": "錦田與鄧族關係密切。",
+      "zh-CN": "锦田与邓族关系密切。"
+    },
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "punti",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "Punti",
+      "zh-HK": "本地人",
+      "zh-CN": "本地人"
+    },
+    "short": {
+      "en": "Long-settled Cantonese-speaking clans of the Hong Kong region, including the Five Great Clans.",
+      "zh-HK": "香港地區定居較早的粵語姓族，包括五大姓族。",
+      "zh-CN": "香港地区定居较早的粤语姓族，包括五大姓族。"
+    },
+    "definition": {
+      "en": "In local history, Punti usually means the established clan communities, distinct from later Hakka arrivals and from boat-dwelling Tanka.",
+      "zh-HK": "在本地歷史中，本地人通常指已建立的姓族社群，有別於後來的客家移民和水上的蜑家。",
+      "zh-CN": "在本地历史中，本地人通常指已建立的姓族社群，有别于后来的客家移民和水上的蜑家。"
+    },
+    "example": {
+      "en": "Punti villages often stood on alluvial plains suitable for rice farming.",
+      "zh-HK": "本地村落多位於適合種稻的沖積平原。",
+      "zh-CN": "本地村落多位于适合种稻的冲积平原。"
+    },
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "tanka",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "Tanka",
+      "zh-HK": "蜑家",
+      "zh-CN": "蜑家"
+    },
+    "short": {
+      "en": "Boat-dwelling people of the Hong Kong and South China coasts, also called boat people.",
+      "zh-HK": "香港和華南沿海以船為家的居民，又稱水上人。",
+      "zh-CN": "香港和华南沿海以船为家的居民，又称水上人。"
+    },
+    "definition": {
+      "en": "The Guide notes that Tanka, or boat people, lived on boats and made a living by fishing and, in earlier times, pearl collecting.",
+      "zh-HK": "課程指引指出蜑家／水上人以船為家，以捕魚為業，較早時期亦採珠。",
+      "zh-CN": "课程指引指出蜑家／水上人以船为家，以捕鱼为业，较早时期亦采珠。"
+    },
+    "example": {
+      "en": "Tai O’s fishing community is closely linked with boat-dwelling traditions.",
+      "zh-HK": "大澳的漁業社群與水上傳統關係密切。",
+      "zh-CN": "大澳的渔业社群与水上传统关系密切。"
+    },
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "hoklo",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "Hoklo",
+      "zh-HK": "鶴佬",
+      "zh-CN": "鹤佬"
+    },
+    "short": {
+      "en": "Migrants from Fujian and eastern Guangdong, also called Fulao.",
+      "zh-HK": "來自福建和粵東的移民，又稱福佬。",
+      "zh-CN": "来自福建和粤东的移民，又称福佬。"
+    },
+    "definition": {
+      "en": "Hoklo people came from Fujian and eastern Guangdong. Many fished; some farmed.",
+      "zh-HK": "鶴佬人來自福建和粵東。許多人捕魚，也有人務農。",
+      "zh-CN": "鹤佬人来自福建和粤东。许多人捕鱼，也有人务农。"
+    },
+    "example": {
+      "en": "Chiu Chow communities in Hong Kong are part of this wider eastern Guangdong background.",
+      "zh-HK": "居港潮人社群屬於這一粵東背景的一部分。",
+      "zh-CN": "居港潮人社群属于这一粤东背景的一部分。"
+    },
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "hakka",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "Hakka",
+      "zh-HK": "客家",
+      "zh-CN": "客家"
+    },
+    "short": {
+      "en": "A Chinese group that often settled in hillier or less fertile parts of Hong Kong.",
+      "zh-HK": "多在香港較崎嶇或較貧瘠地區立村的民系。",
+      "zh-CN": "多在香港较崎岖或较贫瘠地区立村的民系。"
+    },
+    "definition": {
+      "en": "Hakka villagers commonly farmed. Their later arrival often meant they took land that earlier Punti clans had not occupied.",
+      "zh-HK": "客家村民普遍務農。他們較遲到達，往往在較早本地姓族未佔用的土地立村。",
+      "zh-CN": "客家村民普遍务农。他们较迟到达，往往在较早本地姓族未占用的土地立村。"
+    },
+    "example": {
+      "en": "Hillside Hakka villages show how landscape shaped livelihood.",
+      "zh-HK": "山邊客家村落顯示地形如何影響生計。",
+      "zh-CN": "山边客家村落显示地形如何影响生计。"
+    },
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "intangible-heritage",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "intangible cultural heritage",
+      "zh-HK": "非物質文化遺產",
+      "zh-CN": "非物质文化遗产"
+    },
+    "short": {
+      "en": "Living traditions such as festivals, skills and oral practices.",
+      "zh-HK": "節日、技藝和口述實踐等活態傳統。",
+      "zh-CN": "节日、技艺和口述实践等活态传统。"
+    },
+    "definition": {
+      "en": "UNESCO’s 2003 Convention covers oral traditions, performing arts, social practices and festivals, knowledge of nature, and traditional craftsmanship.",
+      "zh-HK": "聯合國教科文組織 2003 年公約涵蓋口述傳統、表演藝術、社會實踐與節慶、自然界知識，以及傳統手工藝。",
+      "zh-CN": "联合国教科文组织 2003 年公约涵盖口述传统、表演艺术、社会实践与节庆、自然界知识，以及传统手工艺。"
+    },
+    "example": {
+      "en": "The four Hong Kong festivals in this topic are studied as intangible cultural heritage.",
+      "zh-HK": "本課題的四個香港節慶作為非物質文化遺產來研習。",
+      "zh-CN": "本课题的四个香港节庆作为非物质文化遗产来研习。"
+    },
+    "noteAnchor": "heritage"
+  },
+  {
+    "id": "hungry-ghost",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "Chiu Chow Hungry Ghost Festival",
+      "zh-HK": "潮人盂蘭勝會",
+      "zh-CN": "潮人盂兰胜会"
+    },
+    "short": {
+      "en": "A Chiu Chow festival honouring the dead and strengthening community ties.",
+      "zh-HK": "祭祀先人並加強社群聯繫的潮人節慶。",
+      "zh-CN": "祭祀先人并加强社群联系的潮人节庆。"
+    },
+    "definition": {
+      "en": "The Chiu Chow Hungry Ghost Festival uses offerings and ritual to show respect for the deceased and to bind Hong Kong Chiu Chow communities.",
+      "zh-HK": "潮人盂蘭勝會以祭祀儀式表達對逝世者的尊重，並凝聚居港潮人。",
+      "zh-CN": "潮人盂兰胜会以祭祀仪式表达对逝世者的尊重，并凝聚居港潮人。"
+    },
+    "example": {
+      "en": "Temporary altars and communal meals are part of the festival’s social life.",
+      "zh-HK": "臨時祭壇和社群聚餐是節慶社會生活的一部分。",
+      "zh-CN": "临时祭坛和社群聚餐是节庆社会生活的一部分。"
+    },
+    "noteAnchor": "heritage"
+  },
+  {
+    "id": "jiao-festival",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "Cheung Chau Jiao Festival",
+      "zh-HK": "長洲太平清醮",
+      "zh-CN": "长洲太平清醮"
+    },
+    "short": {
+      "en": "Cheung Chau’s community festival of peace and purification.",
+      "zh-HK": "長洲祈求平安與清淨的社區節慶。",
+      "zh-CN": "长洲祈求平安与清净的社区节庆。"
+    },
+    "definition": {
+      "en": "The Cheung Chau Jiao Festival has been held for more than a century. It combines folk and religious performances and links island communities.",
+      "zh-HK": "長洲太平清醮流傳超過一百年，結合民俗與宗教表演，並連結島上社群。",
+      "zh-CN": "长洲太平清醮流传超过一百年，结合民俗与宗教表演，并连结岛上社群。"
+    },
+    "example": {
+      "en": "The bun scrambling and parade are widely known parts of the festival.",
+      "zh-HK": "搶包山和會景巡遊是廣為人知的節慶部分。",
+      "zh-CN": "抢包山和会景巡游是广为人知的节庆部分。"
+    },
+    "noteAnchor": "heritage"
+  },
+  {
+    "id": "fire-dragon",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "Tai Hang Fire Dragon Dance",
+      "zh-HK": "大坑舞火龍",
+      "zh-CN": "大坑舞火龙"
+    },
+    "short": {
+      "en": "A Mid-Autumn fire-dragon dance originating in Tai Hang.",
+      "zh-HK": "源於大坑的中秋舞火龍。",
+      "zh-CN": "源于大坑的中秋舞火龙。"
+    },
+    "definition": {
+      "en": "The Guide states that the Tai Hang Fire Dragon Dance began in the 19th century to drive away plague and is now a distinctive Hong Kong custom.",
+      "zh-HK": "課程指引指出大坑舞火龍起源於 19 世紀，用作消除瘟疫，如今成為香港獨特風俗。",
+      "zh-CN": "课程指引指出大坑舞火龙起源于 19 世纪，用作消除瘟疫，如今成为香港独特风俗。"
+    },
+    "example": {
+      "en": "The dragon is studded with incense sticks and paraded through Tai Hang.",
+      "zh-HK": "火龍插滿香枝，在大坑巡遊。",
+      "zh-CN": "火龙插满香枝，在大坑巡游。"
+    },
+    "noteAnchor": "heritage"
+  },
+  {
+    "id": "tai-o-parade",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "Tai O Traditional Dragon Boat Parade",
+      "zh-HK": "大澳端午龍舟遊涌",
+      "zh-CN": "大澳端午龙舟游涌"
+    },
+    "short": {
+      "en": "Tai O’s Dragon Boat Festival water parade of deities and boats.",
+      "zh-HK": "大澳端午節以龍舟恭迎神像巡遊水道的活動。",
+      "zh-CN": "大澳端午节以龙舟恭迎神像巡游水道的活动。"
+    },
+    "definition": {
+      "en": "The Tai O parade joins fishing life, religious belief and ritual into a large community event that binds the water village.",
+      "zh-HK": "大澳遊涌把漁業、宗教信仰和儀式結合成大型社區活動，維繫水鄉。",
+      "zh-CN": "大澳游涌把渔业、宗教信仰和仪式结合成大型社区活动，维系水乡。"
+    },
+    "example": {
+      "en": "Dragon boats visit temples around the creek during the festival.",
+      "zh-HK": "節日期間龍舟沿涌拜訪廟宇。",
+      "zh-CN": "节日期间龙舟沿涌拜访庙宇。"
+    },
+    "noteAnchor": "heritage"
+  },
+  {
+    "id": "sham-wan",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Sham Wan",
+      "zh-HK": "深灣",
+      "zh-CN": "深湾"
+    },
+    "short": {
+      "en": "A Lamma Island site with important prehistoric remains.",
+      "zh-HK": "南丫島上有重要史前遺物的遺址。",
+      "zh-CN": "南丫岛上有重要史前遗物的遗址。"
+    },
+    "definition": {
+      "en": "Excavations at Sham Wan revealed Neolithic pottery and later layers, showing that people lived in the Hong Kong region thousands of years ago.",
+      "zh-HK": "深灣發掘出土新石器陶器和較晚地層，顯示數千年前已有人在香港地區生活。",
+      "zh-CN": "深湾发掘出土新石器陶器和较晚地层，显示数千年前已有人在香港地区生活。"
+    },
+    "example": {
+      "en": "Sham Wan is one of the Hong Kong examples named for Stone Age study.",
+      "zh-HK": "深灣是研習石器時代時常用的香港例子之一。",
+      "zh-CN": "深湾是研习石器时代时常用的香港例子之一。"
+    },
+    "noteAnchor": "stone-age"
+  },
+  {
+    "id": "ma-wan",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Ma Wan",
+      "zh-HK": "馬灣",
+      "zh-CN": "马湾"
+    },
+    "short": {
+      "en": "An island site in Hong Kong with prehistoric burials and settlement remains.",
+      "zh-HK": "香港一處有史前墓葬和聚落遺物的島嶼遺址。",
+      "zh-CN": "香港一处有史前墓葬和聚落遗物的岛屿遗址。"
+    },
+    "definition": {
+      "en": "Finds from Ma Wan add to the picture of New Stone Age life in the Hong Kong region.",
+      "zh-HK": "馬灣出土文物補充了香港地區新石器時代生活的面貌。",
+      "zh-CN": "马湾出土文物补充了香港地区新石器时代生活的面貌。"
+    },
+    "example": {
+      "en": "Ma Wan burials are archaeological, non-written primary sources.",
+      "zh-HK": "馬灣墓葬是考古、非文字的原始資料。",
+      "zh-CN": "马湾墓葬是考古、非文字的原始资料。"
+    },
+    "noteAnchor": "stone-age"
+  },
+  {
+    "id": "tai-wan",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Tai Wan",
+      "zh-HK": "大灣",
+      "zh-CN": "大湾"
+    },
+    "short": {
+      "en": "A Lamma Island site with Neolithic and Bronze Age remains.",
+      "zh-HK": "南丫島一處有新石器和青銅時代遺物的遺址。",
+      "zh-CN": "南丫岛一处有新石器和青铜时代遗物的遗址。"
+    },
+    "definition": {
+      "en": "Tai Wan, like Sham Wan, helps students see that Hong Kong’s history can be traced back to the New Stone Age.",
+      "zh-HK": "大灣與深灣一樣，幫助學生看到香港歷史可追溯至新石器時代。",
+      "zh-CN": "大湾与深湾一样，帮助学生看到香港历史可追溯至新石器时代。"
+    },
+    "example": {
+      "en": "Pottery from Tai Wan is studied as archaeological evidence.",
+      "zh-HK": "大灣陶器作為考古證據來研習。",
+      "zh-CN": "大湾陶器作为考古证据来研习。"
+    },
+    "noteAnchor": "stone-age"
+  },
+  {
+    "id": "wong-tei-tung",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Wong Tei Tung",
+      "zh-HK": "黃地峒",
+      "zh-CN": "黄地峒"
+    },
+    "short": {
+      "en": "An Old Stone Age (Palaeolithic) site on Tung Lung Chau.",
+      "zh-HK": "東龍洲一處舊石器時代遺址。",
+      "zh-CN": "东龙洲一处旧石器时代遗址。"
+    },
+    "definition": {
+      "en": "Wong Tei Tung is a Hong Kong Old Stone Age archaeological site. It is distinct from New Stone Age sites such as Sham Wan, Tai Wan and Ma Wan.",
+      "zh-HK": "黃地峒是香港舊石器時代考古遺址，與深灣、大灣和馬灣等新石器時代遺址不同。",
+      "zh-CN": "黄地峒是香港旧石器时代考古遗址，与深湾、大湾和马湾等新石器时代遗址不同。"
+    },
+    "example": {
+      "en": "Chipped stone tools from Wong Tei Tung are non-written primary sources for the Old Stone Age.",
+      "zh-HK": "黃地峒的打製石器是舊石器時代的非文字原始資料。",
+      "zh-CN": "黄地峒的打制石器是旧石器时代的非文字原始资料。"
+    },
+    "noteAnchor": "stone-age"
+  },
+  {
+    "id": "hammurabi-code",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Code of Hammurabi",
+      "zh-HK": "漢模拉比法典",
+      "zh-CN": "汉谟拉比法典"
+    },
+    "short": {
+      "en": "A Babylonian law collection associated with King Hammurabi.",
+      "zh-HK": "與漢模拉比王相關的巴比倫法律彙編。",
+      "zh-CN": "与汉谟拉比王相关的巴比伦法律汇编。"
+    },
+    "definition": {
+      "en": "The laws were carved on a stone stele and show that river-valley states used writing to record rules.",
+      "zh-HK": "法典刻在石碑上，顯示河谷國家用文字紀錄規則。",
+      "zh-CN": "法典刻在石碑上，显示河谷国家用文字纪录规则。"
+    },
+    "example": {
+      "en": "A stele of the Code of Hammurabi is a primary written source.",
+      "zh-HK": "漢模拉比法典石碑是原始文字資料。",
+      "zh-CN": "汉谟拉比法典石碑是原始文字资料。"
+    },
+    "noteAnchor": "fertile-crescent"
+  },
+  {
+    "id": "pharaoh",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "pharaoh",
+      "zh-HK": "法老",
+      "zh-CN": "法老"
+    },
+    "short": {
+      "en": "The title of the king of ancient Egypt.",
+      "zh-HK": "古埃及國王的稱號。",
+      "zh-CN": "古埃及国王的称号。"
+    },
+    "definition": {
+      "en": "The pharaoh stood at the head of government and was closely linked with religion. Officials helped administer the Nile kingdom.",
+      "zh-HK": "法老位居政府之首，並與宗教緊密相連。官員協助治理尼羅河王國。",
+      "zh-CN": "法老位居政府之首，并与宗教紧密相连。官员协助治理尼罗河王国。"
+    },
+    "example": {
+      "en": "Pyramid building depended on royal command and organised labour.",
+      "zh-HK": "興建金字塔依靠王室命令和有組織的勞力。",
+      "zh-CN": "兴建金字塔依靠王室命令和有组织的劳力。"
+    },
+    "noteAnchor": "nile"
+  },
+  {
+    "id": "harappa",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "term": {
+      "en": "Harappa",
+      "zh-HK": "哈拉巴",
+      "zh-CN": "哈拉巴"
+    },
+    "short": {
+      "en": "One of the major planned cities of the Indus civilisation.",
+      "zh-HK": "印度河文明的主要規劃城市之一。",
+      "zh-CN": "印度河文明的主要规划城市之一。"
+    },
+    "definition": {
+      "en": "Harappa and Mohenjo-daro show streets, standardised bricks and drainage, evidence of organised urban life.",
+      "zh-HK": "哈拉巴和模漢祖達盧顯示街道、標準化磚塊和排水系統，是有組織城市生活的證據。",
+      "zh-CN": "哈拉巴和摩亨佐-达罗显示街道、标准化砖块和排水系统，是有组织城市生活的证据。"
+    },
+    "example": {
+      "en": "The Guide names Harappa and Mohenjo-daro as well-planned Indus cities.",
+      "zh-HK": "課程指引點名哈拉巴和模漢祖達盧為規劃完善的印度河城市。",
+      "zh-CN": "课程指引点名哈拉巴和摩亨佐-达罗为规划完善的印度河城市。"
+    },
+    "noteAnchor": "indus"
+  },
+  {
+    "id": "olympic-games",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "Olympic Games",
+      "zh-HK": "奧林匹克運動會",
+      "zh-CN": "奥林匹克运动会"
+    },
+    "short": {
+      "en": "An ancient Greek religious and athletic festival held at Olympia.",
+      "zh-HK": "在奧林匹亞舉行的古希臘宗教與體育節慶。",
+      "zh-CN": "在奥林匹亚举行的古希腊宗教与体育节庆。"
+    },
+    "definition": {
+      "en": "Tradition dates the ancient Olympics from 776 BCE. The modern Games revived the name and ideal of peaceful contest.",
+      "zh-HK": "傳統以公元前 776 年為古代奧運會之始。現代奧運復興了這一名稱與和平競賽的理想。",
+      "zh-CN": "传统以公元前 776 年为古代奥运会之始。现代奥运复兴了这一名称与和平竞赛的理想。"
+    },
+    "example": {
+      "en": "The Olympic Games are a classical legacy still visible today.",
+      "zh-HK": "奧林匹克運動會是今日仍可見的古典遺產。",
+      "zh-CN": "奥林匹克运动会是今日仍可见的古典遗产。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "philosophy",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "philosophy",
+      "zh-HK": "哲學",
+      "zh-CN": "哲学"
+    },
+    "short": {
+      "en": "The Greek tradition of asking reasoned questions about life, knowledge and justice.",
+      "zh-HK": "希臘人以理性追問人生、知識和公義的傳統。",
+      "zh-CN": "希腊人以理性追问人生、知识和公义的传统。"
+    },
+    "definition": {
+      "en": "Socrates questioned Athenians about virtue and knowledge. Greek philosophy still shapes education and public debate.",
+      "zh-HK": "蘇格拉底向雅典人追問德行與知識。希臘哲學至今仍影響教育和公共討論。",
+      "zh-CN": "苏格拉底向雅典人追问德行与知识。希腊哲学至今仍影响教育和公共讨论。"
+    },
+    "example": {
+      "en": "A classroom discussion of justice can be linked to Socratic questioning.",
+      "zh-HK": "課堂上討論公義，可以連繫蘇格拉底式的提問。",
+      "zh-CN": "课堂上讨论公义，可以联系苏格拉底式的提问。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "monastery",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "monastery",
+      "zh-HK": "修道院",
+      "zh-CN": "修道院"
+    },
+    "short": {
+      "en": "A community of monks or nuns living under religious rule.",
+      "zh-HK": "在宗教規條下生活的修士或修女團體。",
+      "zh-CN": "在宗教规条下生活的修士或修女团体。"
+    },
+    "definition": {
+      "en": "Medieval monasteries preserved books, taught students and organised farming on their lands.",
+      "zh-HK": "中古修道院保存書籍、教導學生，並組織土地上的耕作。",
+      "zh-CN": "中古修道院保存书籍、教导学生，并组织土地上的耕作。"
+    },
+    "example": {
+      "en": "A copied manuscript from a monastery is evidence of the Church’s cultural role.",
+      "zh-HK": "修道院抄本是教會文化角色的證據。",
+      "zh-CN": "修道院抄本是教会文化角色的证据。"
+    },
+    "noteAnchor": "church"
+  },
+  {
+    "id": "university",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "term": {
+      "en": "university",
+      "zh-HK": "大學",
+      "zh-CN": "大学"
+    },
+    "short": {
+      "en": "A medieval institution of higher learning that grew in European towns.",
+      "zh-HK": "在歐洲城鎮興起的中古高等學府。",
+      "zh-CN": "在欧洲城镇兴起的中古高等学府。"
+    },
+    "definition": {
+      "en": "The Guide notes the rise of universities as part of medieval Europe’s legacy, alongside towns and ideas of contract.",
+      "zh-HK": "課程指引把大學的出現，與城市興起和契約觀念一起，列為中古歐洲的遺產。",
+      "zh-CN": "课程指引把大学的出现，与城市兴起和契约观念一起，列为中古欧洲的遗产。"
+    },
+    "example": {
+      "en": "Bologna, Paris and Oxford are well-known early university centres.",
+      "zh-HK": "博洛尼亞、巴黎和牛津是著名的早期大學中心。",
+      "zh-CN": "博洛尼亚、巴黎和牛津是著名的早期大学中心。"
+    },
+    "noteAnchor": "feudal"
+  },
+  {
+    "id": "quran",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "Quran",
+      "zh-HK": "《古蘭經》",
+      "zh-CN": "《古兰经》"
+    },
+    "short": {
+      "en": "The holy scripture of Islam.",
+      "zh-HK": "伊斯蘭教的經典。",
+      "zh-CN": "伊斯兰教的经典。"
+    },
+    "definition": {
+      "en": "Muslims regard the Quran as God’s revelation to Muhammad. It guides belief, worship and community life.",
+      "zh-HK": "穆斯林視《古蘭經》為真主對穆罕默德的啟示，用以指導信仰、崇拜和社群生活。",
+      "zh-CN": "穆斯林视《古兰经》为真主对穆罕默德的启示，用以指导信仰、崇拜和社群生活。"
+    },
+    "example": {
+      "en": "Reciting the Quran is a central religious practice.",
+      "zh-HK": "誦讀《古蘭經》是核心宗教實踐。",
+      "zh-CN": "诵读《古兰经》是核心宗教实践。"
+    },
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "avicenna",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "term": {
+      "en": "Ibn Sina",
+      "zh-HK": "伊本西那",
+      "zh-CN": "伊本西那"
+    },
+    "short": {
+      "en": "The Islamic physician known in Europe as Avicenna.",
+      "zh-HK": "在歐洲被稱為阿維森納的伊斯蘭醫學家。",
+      "zh-CN": "在欧洲被称为阿维森纳的伊斯兰医学家。"
+    },
+    "definition": {
+      "en": "The Guide notes that Ibn Sina’s Canon of Medicine remained a major European medical textbook until the 17th century.",
+      "zh-HK": "課程指引指出伊本西那的《醫典》直至 17 世紀仍是歐洲醫學的主要教科書。",
+      "zh-CN": "课程指引指出伊本西那的《医典》直至 17 世纪仍是欧洲医学的主要教科书。"
+    },
+    "example": {
+      "en": "The Canon’s long use in Europe shows the cultural impact of Islamic learning.",
+      "zh-HK": "《醫典》在歐洲長期使用，顯示伊斯蘭學問的文化影響。",
+      "zh-CN": "《医典》在欧洲长期使用，显示伊斯兰学问的文化影响。"
+    },
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "kam-tin",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "term": {
+      "en": "Kam Tin",
+      "zh-HK": "錦田",
+      "zh-CN": "锦田"
+    },
+    "short": {
+      "en": "A New Territories plain closely associated with the Tang clan.",
+      "zh-HK": "與鄧族關係密切的新界平原。",
+      "zh-CN": "与邓族关系密切的新界平原。"
+    },
+    "definition": {
+      "en": "Kam Tin’s clan halls and villages illustrate Punti settlement on fertile land.",
+      "zh-HK": "錦田的祠堂和村落說明本地姓族在肥沃土地上定居。",
+      "zh-CN": "锦田的祠堂和村落说明本地姓族在肥沃土地上定居。"
+    },
+    "example": {
+      "en": "A visit to Kam Tin can connect Topic 4 with surviving heritage buildings.",
+      "zh-HK": "參觀錦田可以把課題 4 與留存的文物建築連起來。",
+      "zh-CN": "参观锦田可以把课题 4 与留存的文物建筑连起来。"
+    },
+    "noteAnchor": "early-groups"
+  }
+]

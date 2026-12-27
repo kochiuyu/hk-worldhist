@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { localeHref } from '../lib/i18n';
+import { getFigure, getCurriculumTopic, allFigures, uiText, topicPath } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale; figureId: string }
+const { locale, figureId } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const figure = getFigure(figureId);
+const related = allFigures.filter((person) => person.id !== figureId && person.topicIds.some((id) => figure.topicIds.includes(id)));
+const alt = locale === 'en' ? 'zh-HK' : 'en';
+---
+
+<Base locale={locale} current="figures" title={`${figure.name[locale]} · ${uiText('siteTitle', locale)}`} description={figure.significance[locale]}>
+  <Crumbs locale={locale} items={[
+    { href: localeHref(locale, 'figures', base), label: uiText('navFigures', locale) },
+    { label: figure.name[locale] },
+  ]} />
+  <article>
+    <p class="kicker">{getCurriculumTopic(figure.topicIds[0]).name[locale]}</p>
+    <h1>{figure.name[locale]} <small lang={alt}>{figure.name[alt]}</small></h1>
+    {figure.extended && <p><span class="badge ext">{uiText('extended', locale)}</span></p>}
+    <dl>
+      <dt>{uiText('dates', locale)}</dt>
+      <dd>{figure.dates[locale]}</dd>
+      <dt>{uiText('role', locale)}</dt>
+      <dd>{figure.role[locale]}</dd>
+    </dl>
+    <h2>{uiText('significance', locale)}</h2>
+    <p class="lede">{figure.significance[locale]}</p>
+    {figure.question && figure.answer && <div class="callout">
+      <p class="kicker">{uiText('evidenceHint', locale)}</p>
+      <h2>{figure.question[locale]}</h2>
+      <details>
+        <summary>{uiText('atlasAnswer', locale)}</summary>
+        <p>{figure.answer[locale]}</p>
+      </details>
+    </div>}
+    <h2>{uiText('relatedTopics', locale)}</h2>
+    <ul>
+      {figure.topicIds.map((topicId, i) => {
+        const topic = getCurriculumTopic(topicId);
+        const href = localeHref(locale, topicPath(topic), base);
+        return <li><a href={i === 0 && figure.noteAnchor ? `${href}#${figure.noteAnchor}` : href}>{topic.name[locale]} →</a></li>;
+      })}
+    </ul>
+    {related.length > 0 && (
+      <nav class="no-print" aria-label={uiText('relatedFigures', locale)}>
+        <h2>{uiText('relatedFigures', locale)}</h2>
+        <ul class="related">
+          {related.map((person) => <li><a href={localeHref(locale, `figures/${person.id}`, base)}>{person.name[locale]}</a></li>)}
+        </ul>
+      </nav>
+    )}
+  </article>
+</Base>
+
+<style>
+  article { max-width: 48rem; }
+  h1 small { display: inline-block; font-size: 0.6em; color: var(--teal); }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem 1.5rem; padding: 1rem 0; border-block: 1px solid var(--line); }
+  dt { font-weight: 600; color: var(--teal); }
+  dd { margin: 0; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li a { display: inline-block; min-height: 44px; padding: 0.5rem 0; }
+  .related { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+  summary { color: var(--teal); font-weight: 600; cursor: pointer; padding: 0.55rem 0; min-height: 44px; }
+</style>

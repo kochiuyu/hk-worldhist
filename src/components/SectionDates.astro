@@ -1,0 +1,51 @@
+---
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import type { Locale, TimelineEvent } from '../lib/types';
+
+interface Props {
+  events: TimelineEvent[];
+  locale: Locale;
+}
+
+const { events, locale } = Astro.props;
+const timeline = localeHref(locale, 'timeline', import.meta.env.BASE_URL);
+---
+
+<details class="section-dates" data-print-expand>
+  <summary>{uiText('sectionDates', locale)} ({events.length})</summary>
+  <ol>
+    {events.map((event) => (
+      <li>
+        <b>{event.yearLabel[locale]}</b>
+        <div>
+          <a href={`${timeline}#event-${event.id}`}>{event.title[locale]}</a>
+          <span class="no-print">{event.detail[locale]}</span>
+        </div>
+      </li>
+    ))}
+  </ol>
+</details>
+
+<style>
+  details { margin: 1.2rem 0; border-block: 1px solid var(--line); }
+  summary { color: var(--teal); font-weight: bold; padding: 0.65rem 0; cursor: pointer; }
+  ol { margin: 0; padding: 0; list-style: none; }
+  li {
+    display: grid;
+    grid-template-columns: minmax(7rem, 22%) 1fr;
+    gap: 0 1rem;
+    border-top: 1px dotted var(--line);
+    padding: 0.7rem 0;
+    break-inside: avoid;
+  }
+  b { color: var(--brick); }
+  span { display: block; margin-top: 0.2rem; color: var(--muted); }
+  @media screen and (max-width: 38rem) {
+    li { display: block; }
+  }
+  @media print {
+    details { margin-block: 0.5rem; }
+    li { padding: 0.15rem 0; }
+  }
+</style>

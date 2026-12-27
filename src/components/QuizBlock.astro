@@ -1,0 +1,205 @@
+---
+import MapDrawing from './MapDrawing.astro';
+import QuizProgress from './QuizProgress.astro';
+import { localeHref } from '../lib/i18n';
+import { allTimeline, topicPath, lessonLabel, mapsById, uiText } from '../lib/data';
+import type { Locale, QuizQuestion } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  questions: QuizQuestion[];
+  review?: boolean;
+}
+
+const { locale, questions, review = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<div class="quiz-box" data-quiz data-review={review || undefined}>
+  <div class="quiz-status" id="quiz-results" tabindex="-1">
+    <QuizProgress locale={locale} ids={questions.map((q) => q.id)} review={review} />
+    <div class="quiz-actions no-print">
+      {review ? (
+        <button type="button" class="secondary" data-redo hidden>{uiText('redoMissed', locale)}</button>
+      ) : (
+        <>
+          <button type="button" class="secondary" data-retry-missed data-all={uiText('allQuestions', locale)} hidden>{uiText('retryMissed', locale)}</button>
+          <a href="#questions" data-first-unanswered hidden>{uiText('resumeQuiz', locale)} ↓</a>
+        </>
+      )}
+    </div>
+    {review && <p role="status" data-review-done hidden>{uiText('reviewDone', locale)}</p>}
+  </div>
+  {review && (
+    <div data-review-empty hidden>
+      <p>{uiText('noMissed', locale)}</p>
+      <div class="page-actions">
+        <a href={localeHref(locale, 'revision/s1-mixed', base)}>{uiText('allS1Quiz', locale)} →</a>
+      </div>
+    </div>
+  )}
+  <div id="questions">
+    {questions.map((question, index) => {
+      const map = question.map && mapsById.get(question.map === true ? question.topicId : question.map);
+      const timeline = question.timeline;
+      const sequence = timeline?.skill === 'sequence';
+      const events = timeline ? allTimeline.filter((event) => timeline.eventIds.includes(event.id)) : [];
+      const answer = question.options[question.answer][locale];
+      const noteHref = `${localeHref(locale, topicPath(question.topicId), base)}#${question.noteAnchor}`;
+      return (
+        <fieldset id={question.id} class="quiz-q" tabindex="-1" hidden={review} data-quiz-q data-qid={question.id} data-answer={String(question.answer)} data-choose={uiText('chooseFirst', locale)} data-correct-text={uiText('correct', locale)} data-incorrect-text={uiText('incorrect', locale)}>
+          <legend><span data-number>{index + 1}</span>. {question.stem[locale]}</legend>
+          {map && (
+            <figure class="quiz-map">
+              <figcaption id={`${question.id}-title`}>
+                <strong>{map.era[locale]} · {map.label[locale]}</strong>
+              </figcaption>
+              <MapDrawing locale={locale} map={map} id={question.id} />
+            </figure>
+          )}
+          {question.source && (
+            <figure class="source">
+              <figcaption>
+                <span class="kicker">{uiText('sourcePractice', locale)}</span>
+                <cite>{question.source.citation[locale]}</cite>
+              </figcaption>
+              <blockquote>{question.source.original}</blockquote>
+              <p>
+                <strong>{uiText('sourceReading', locale)}</strong>
+                {question.source.reading[locale]}
+              </p>
+              <details>
+                <summary>{uiText('wordNote', locale)}</summary>
+                <p>{question.source.hint[locale]}</p>
+              </details>
+            </figure>
+          )}
+          {sequence && timeline && (
+            <ol class="event-list" id={`${question.id}-events`}>
+              {timeline.eventIds.map((id) => <li>{events.find((event) => event.id === id)!.title[locale]}</li>)}
+            </ol>
+          )}
+          <ul class:list={['quiz-options', { sequence }]}>
+            {question.options.map((option, optionIndex) => (
+              <li>
+                <label>
+                  <input type="radio" name={question.id} value={String(optionIndex)}
+                    aria-describedby={sequence ? `${question.id}-events` : undefined} />
+                  <span class="choice-letter" aria-hidden="true">{String.fromCharCode(65 + optionIndex)}.</span>
+                  <span>{option[locale]}</span>
+                </label>
+              </li>
+            ))}
+          </ul>
+          <div class="quiz-actions no-print" data-controls hidden>
+            <button type="button" data-check>{uiText('checkAnswer', locale)}</button>
+            <button type="button" class="secondary" data-reset>{uiText('reset', locale)}</button>
+          </div>
+          <p class="quiz-feedback" data-feedback role="status"></p>
+          <div class="quiz-explain" data-explain hidden>
+            <div class="right-answer"><strong>{uiText('rightAnswer', locale)}</strong> · <span class="choice-letter">{String.fromCharCode(65 + question.answer)}. </span>{answer}</div>
+            <p>{question.explanation[locale]}</p>
+            {timeline && (
+              <ul class="event-key">
+                {events.map((event) => (
+                  <li>
+                    <b>{event.yearLabel[locale]}</b>
+                    <a href={`${localeHref(locale, 'timeline', base)}#event-${event.id}`}>{event.title[locale]}</a>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {map && <a href={`${localeHref(locale, topicPath(question.topicId), base)}#map-${map.id}`}>{uiText('atlasTopic', locale)} →</a>}
+            <p class="no-print"><a href={noteHref}>{uiText('seeNotes', locale)}</a> · {lessonLabel(question.topicId, locale)}</p>
+            <a class="continue no-print" href="#quiz-results" data-continue
+              data-next={uiText('nextQuestion', locale)} data-results={uiText('viewResults', locale)}></a>
+          </div>
+          <noscript>
+            <details class="no-print">
+              <summary>{uiText('answerKey', locale)}</summary>
+              <strong>{answer}</strong>
+              <p>{question.explanation[locale]}</p>
+              <a href={noteHref}>{uiText('seeNotes', locale)}</a>
+            </details>
+          </noscript>
+        </fieldset>
+      );
+    })}
+  </div>
+</div>
+
+<style>
+  .event-list { padding-left: 2.4rem; margin: 0.35rem 0 1rem; }
+  .event-list li { padding: 0.15rem 0 0.15rem 0.25rem; }
+  .event-list li::marker { font-weight: 700; color: var(--brick); }
+  .sequence { grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); }
+  .sequence label { align-items: center; min-height: 2.75rem; }
+  .quiz-options.sequence input { margin: 0; }
+  .event-key { list-style: none; margin: 0.75rem 0; padding: 0; }
+  .event-key li { display: flex; gap: 0 0.9rem; align-items: baseline; flex-wrap: wrap; border-top: 1px solid var(--line); padding: 0.3rem 0; }
+  .event-key b { color: var(--brick); }
+  .choice-letter { display: none; }
+  .quiz-status { margin-bottom: 1.5rem; scroll-margin-top: 1.5rem; }
+  .continue { display: inline-flex; min-height: 44px; align-items: center; }
+  .quiz-q:focus { outline-offset: 0.25rem; }
+  .quiz-status .quiz-actions { gap: 0.5rem 1.25rem; font-size: 0.95rem; }
+  .quiz-status .quiz-actions > :not([hidden]) { margin-top: 0.75rem; }
+  .quiz-box { border: none; padding: 0; background: none; }
+  .quiz-q { background: var(--sheet); border-top: 3px solid var(--line); padding: 0.9rem 1.15rem 1rem; }
+  legend { font-size: 1.15rem; padding: 0.45rem 0.65rem; margin-left: -0.5rem; background: var(--sheet); }
+  .quiz-feedback:empty { margin: 0; }
+  .is-correct .quiz-feedback { color: var(--teal); }
+  .is-incorrect .quiz-feedback { color: var(--brick); }
+  .is-correct .right-answer { display: none; }
+  .quiz-explain { background: #e5eeeb; padding: 0.85rem 1rem; }
+  .quiz-explain p { margin: 0.4rem 0; }
+  .quiz-explain a { font-weight: 600; }
+  .quiz-q { min-inline-size: 0; scroll-margin-top: 2rem; }
+  .quiz-q:target { border-color: var(--brick); }
+  .quiz-map { max-width: 31rem; margin: 0.35rem auto 1rem; }
+  .quiz-map figcaption { margin-bottom: 0.35rem; color: var(--teal); font-size: 0.95rem; }
+  .source {
+    margin: 0.75rem 0 1rem;
+    padding: clamp(0.75rem, 2vw, 1.35rem);
+    border-inline-start: 4px solid var(--brick);
+    background: var(--paper);
+  }
+  figcaption { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; align-items: baseline; }
+  cite { font-size: 0.95rem; color: var(--muted); }
+  blockquote {
+    text-wrap: balance;
+    margin: 0.6rem 0;
+    font: 600 1.15rem/1.7 var(--serif);
+    color: var(--teal);
+  }
+  .source p { margin: 0.4rem 0 0; max-width: var(--measure); }
+  .source details { margin-top: 0.6rem; border-top: 1px solid var(--line); }
+  .source summary { padding-top: 0.6rem; min-height: 44px; font-weight: 600; cursor: pointer; color: var(--teal); }
+  .quiz-options label { cursor: pointer; }
+  @media screen {
+    .quiz-options label:has(input:checked) { border-color: var(--teal); background: #e4efeb; }
+  }
+  .quiz-options input { accent-color: var(--teal); flex-shrink: 0; margin-top: 0.45rem; }
+  @media (max-width: 36rem) {
+    .quiz-q { padding: 0.65rem; }
+    legend { margin-left: 0; padding-inline: 0.25rem; font-size: 1.07rem; }
+  }
+  @media print {
+    :global([data-print-mode]) .choice-letter { display: inline; font-weight: 600; }
+    :global([data-print-mode]) .quiz-feedback,
+    :global([data-print-mode="worksheet"]) .quiz-explain,
+    :global([data-print-mode="answers"]) .source,
+    :global([data-print-mode="answers"]) .quiz-map,
+    :global([data-print-mode="answers"]) .quiz-options,
+    :global([data-print-mode="answers"]) .quiz-explain a { display: none; }
+    :global([data-print-mode]) .quiz-q { border: 1px solid var(--line) !important; }
+    :global([data-print-mode="worksheet"]) .quiz-options label { background: white; border-color: var(--line); }
+    :global([data-print-mode="worksheet"]) .quiz-options input { display: none; }
+    :global([data-print-mode="answers"]) .quiz-explain,
+    :global([data-print-mode="answers"]) .right-answer { display: block !important; }
+    :global([data-print-mode="answers"]) .quiz-explain { padding: 0 0.45rem; background: white; margin: 0; }
+    .quiz-status { display: none; }
+    .quiz-q { padding: 0.45rem; border-top-width: 1px; margin-bottom: 0.7rem; }
+    legend { font-size: 11pt; padding-block: 0.25rem; }
+  }
+</style>

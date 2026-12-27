@@ -1,0 +1,71 @@
+---
+import { curriculum, timelineLevels, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale; kind: 'timeline' | 'figure' | 'glossary' | 'revision'; count: number }
+const { locale, kind, count } = Astro.props;
+const [search, conceal, show, reveal] = {
+  revision: ['', '', '', ''],
+  timeline: ['searchEvents', 'hideDates', 'showDates', 'showDate'],
+  figure: ['searchPeople', 'hideNames', 'showNames', 'showName'],
+  glossary: ['searchGlossary', 'hideDefinitions', 'showDefinitions', 'showDefinition'],
+}[kind];
+const liveTopics = curriculum.topics.filter((topic) => topic.status === 'available');
+---
+<form class="filters no-print" hidden>
+  <div>
+    <label for={`${kind}-grade`}>{uiText('filterGrade', locale)}</label>
+    <select id={`${kind}-grade`} data-filter="grade">
+      <option value="all">{uiText('filterAll', locale)}</option>
+      {curriculum.grades.map((grade) => <option value={grade.id}>{grade.name[locale]}</option>)}
+    </select>
+  </div>
+  {search && <div class="query">
+    <label for={`${kind}-query`}>{uiText(search, locale)}</label>
+    <input id={`${kind}-query`} type="search" data-filter="query" placeholder={uiText('filterHelp', locale)} />
+  </div>}
+  <div>
+    <label for={`${kind}-topic`}>{uiText('filterTopic', locale)}</label>
+    <select id={`${kind}-topic`} data-filter="topic">
+      <option value="all">{uiText('filterAll', locale)}</option>
+      {liveTopics.map((topic) => <option data-grade={topic.grade} value={topic.id}>{topic.number}. {topic.name[locale]}</option>)}
+    </select>
+  </div>
+  {kind === 'timeline' && <div>
+    <label for="timeline-level">{uiText('timelineLevel', locale)}</label>
+    <select id="timeline-level" data-filter="level">
+      <option value="all">{uiText('filterAll', locale)}</option>
+      {Object.entries(timelineLevels).map(([value, label]) =>
+        <option value={value}>{uiText(label, locale)}</option>)}
+    </select>
+  </div>}
+  <div class="actions">
+    <span role="status" aria-atomic="true">{uiText('resultCount', locale)} <b data-count>{count}</b></span>
+    <button type="button" class="secondary" data-clear-filters disabled>{uiText('filterClear', locale)}</button>
+    {kind === 'timeline' && <button type="button" class="secondary" data-expand-timeline
+      data-compact={uiText('timelineCollapse', locale)}>{uiText('timelineExpand', locale)}</button>}
+    {conceal && <button type="button" data-recall data-show={uiText(show, locale)} data-reveal={uiText(reveal, locale)}>{uiText(conceal, locale)}</button>}
+  </div>
+</form>
+
+<style>
+  .filters { grid-template-columns: 1.25fr 1fr; align-items: end; }
+  .filters:has(.query) { grid-template-columns: 0.8fr 1.35fr 1.2fr 1fr; }
+  @media (min-width: 48.01rem) {
+    .filters:has(.query) { grid-template-columns: 0.75fr 1.4fr 1.2fr 1fr; }
+  }
+  .filters > div { min-width: 0; }
+  .actions { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; grid-column: 1 / -1; }
+  .actions span { margin-right: auto; }
+  button { padding-inline: 0.8rem; font-size: 1rem; }
+  button:disabled { cursor: default; border: 1px solid var(--line); color: var(--muted); background: transparent; }
+  input::placeholder { color: #625e55; }
+  @media (max-width: 48rem) {
+    .filters, .filters:has(.query) { grid-template-columns: 1fr 1fr; gap: 0.65rem; }
+    .actions span { flex-basis: 100%; }
+    .actions button { flex: 1 1 auto; padding-inline: 0.5rem; font-size: 0.95rem; }
+  }
+  @media (max-width: 22rem) {
+    .filters, .filters:has(.query) { grid-template-columns: 1fr; padding: 0.7rem; }
+  }
+</style>

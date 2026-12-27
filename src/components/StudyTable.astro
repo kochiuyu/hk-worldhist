@@ -1,0 +1,50 @@
+---
+import type { LessonTable, Locale } from '../lib/types';
+
+interface Props {
+  table: LessonTable;
+  locale: Locale;
+}
+const { table, locale } = Astro.props;
+---
+<div class="study-table">
+  <table>
+    <caption>{table.title[locale]}</caption>
+    <thead>
+      <tr>{table.headers.map((header) => <th scope="col">{header[locale]}</th>)}</tr>
+    </thead>
+    <tbody>
+      {table.rows.map(([heading, ...cells]) => (
+        <tr>
+          <th scope="row">{heading[locale]}</th>
+          {cells.map((cell) => <td>{cell[locale]}</td>)}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <p>{table.detail[locale]}</p>
+</div>
+
+<style>
+  .study-table { margin-block: 1.3rem; border-top: 3px solid var(--teal); }
+  table { width: 100%; border-collapse: collapse; text-align: start; line-height: 1.5; }
+  caption { text-align: start; font: bold 1.15rem var(--serif); color: var(--teal); padding: 0.8rem 0; }
+  th, td { text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); padding: 0.6rem; }
+  thead { background: var(--teal); color: var(--on-teal); }
+  tbody th { color: var(--teal); }
+  tbody tr:nth-child(even) { background: #e5eeeb; }
+  p { margin: 0.85rem 0; line-height: 1.7; }
+  @media (max-width: 40rem) {
+    table { font-size: 0.94rem; hyphens: auto; overflow-wrap: normal; }
+    th, td { padding: 0.45rem 0.3rem; }
+  }
+  @media (max-width: 19rem) {
+    table { overflow-wrap: anywhere; }
+  }
+  @media print {
+    .study-table { break-inside: avoid; }
+    thead { color: black; background: none; }
+    th, td { padding: 0.25rem; }
+    p { line-height: 1.4; }
+  }
+</style>

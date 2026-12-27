@@ -1,0 +1,25 @@
+{
+  "name": "hk-worldhist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hong Kong Junior Secondary World History (S1–S3 / 中一至中三) study and revision website aligned with the EDB 2019 History Curriculum Guide.",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node scripts/check.mjs && astro check",
+    "check:dist": "node scripts/check-dist.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "astro": "^5.16.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.9.2"
+  }
+}

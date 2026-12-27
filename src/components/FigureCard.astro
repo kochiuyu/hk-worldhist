@@ -1,0 +1,23 @@
+---
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import type { FigureRecord, Locale } from '../lib/types';
+
+interface Props { figure: FigureRecord; locale: Locale; caption: 'role' | 'dates' }
+const { figure, locale, caption } = Astro.props;
+const href = localeHref(locale, `figures/${figure.id}`, import.meta.env.BASE_URL);
+---
+
+<li class="card">
+  <h3>
+    <a href={href}>{figure.name[locale]}</a>
+    {locale === 'en' && <small lang="zh-HK">{figure.name['zh-HK']}</small>}
+  </h3>
+  <p>{figure[caption][locale]}</p>
+  {figure.extended && <span class="badge ext">{uiText(caption === 'role' ? 'caseStudy' : 'extended', locale)}</span>}
+</li>
+
+<style>
+  h3 a { display: inline-block; padding-block: 0.35rem; }
+  small { display: block; font: 500 1rem/1.4 var(--sans); }
+</style>

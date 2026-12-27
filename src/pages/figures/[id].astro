@@ -1,0 +1,11 @@
+---
+import FigurePage from '../../views/FigurePage.astro';
+import { allFigures } from '../../lib/data';
+
+export function getStaticPaths() {
+  return allFigures.map((figure) => ({ params: { id: figure.id } }));
+}
+
+const { id } = Astro.params;
+---
+<FigurePage locale="en" figureId={id!} />

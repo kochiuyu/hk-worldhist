@@ -1,0 +1,190 @@
+---
+import MapDrawing from './MapDrawing.astro';
+import { mapsByTopic, uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  topicId: string;
+}
+
+const { locale, topicId } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const maps = mapsByTopic.get(topicId) ?? [];
+---
+{maps.length > 0 && (
+<section id="map" class="atlas" aria-labelledby="atlas-title">
+  <h2 id="atlas-title">{uiText('atlasTitle', locale)}</h2>
+  <nav aria-label={uiText('atlasTitle', locale)} class="switches no-print">
+    {maps.map((map) => (
+      <a href={`#map-${map.id}`} data-map-switch>{map.label[locale]}</a>
+    ))}
+  </nav>
+  {maps.map((map) => {
+    const id = `map-${map.id}`;
+    const topicHref = localeHref(locale, `s1/${map.topicId}`, base);
+    const places = map.points.filter((point) => ['site', 'capital', 'battle'].includes(point.type));
+    return (
+      <figure id={id} class="map-view" data-map-view aria-labelledby={`${id}-title`}>
+        <div class="drawing">
+          <MapDrawing locale={locale} map={map} id={id} recall />
+          <div class="recall no-print" hidden>
+            <button type="button" class="secondary" data-toggle-labels
+              data-restore={uiText('mapRestore', locale)}>{uiText('mapConceal', locale)}</button>
+            <div class="hints" hidden>
+              <p>{uiText('mapHint', locale)}</p>
+              <div class="pin-buttons">
+                {places.map((point, index) => (
+                  <button type="button" class="secondary" data-place={point.label[locale]}>
+                    <span class="sr-only">{uiText('mapPin', locale)} </span>{index + 1}
+                  </button>
+                ))}
+              </div>
+              <output aria-live="polite"></output>
+            </div>
+          </div>
+        </div>
+        <figcaption>
+          <p class="kicker">{map.era[locale]}</p>
+          <h3 id={`${id}-title`}>{map.title[locale]}</h3>
+          <p>{map.reading[locale]}</p>
+          <div class="prompt">
+            <strong>{uiText('atlasRead', locale)}</strong>
+            <p>{map.question[locale]}</p>
+            <details>
+              <summary>{uiText('atlasAnswer', locale)}</summary>
+              <p>{map.answer[locale]}</p>
+            </details>
+          </div>
+          <div class="study-links no-print">
+            <a href={`${topicHref}#${map.section}`}>{uiText('atlasStudy', locale)} →</a>
+            <a href={`${topicHref}#self-check`}>{uiText('tryMap', locale)} ↓</a>
+          </div>
+        </figcaption>
+      </figure>
+    );
+  })}
+  <p class="credit">{uiText('schematicNote', locale)}</p>
+</section>
+)}
+
+<script>
+  const atlas = document.querySelector<HTMLElement>('.atlas');
+  if (atlas) {
+    const links = Array.from(atlas.querySelectorAll<HTMLAnchorElement>('[data-map-switch]'));
+    const maps = atlas.querySelectorAll<HTMLElement>('[data-map-view]');
+
+    function selectMap(hash: string) {
+      const selected = links.find((a) => a.hash === hash);
+      if (!selected && links.some((a) => a.hasAttribute('aria-current'))) return;
+      const current = selected ?? links[0];
+      links.forEach((a) => {
+        if (a === current) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+      maps.forEach((map) => map.classList.toggle('inactive', '#' + map.id !== current.hash));
+    }
+
+    links.forEach((a) => a.addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      history.replaceState(history.state, '', a.hash);
+      selectMap(a.hash);
+    }));
+    maps.forEach((map) => {
+      const controls = map.querySelector<HTMLElement>('.recall')!;
+      const toggle = controls.querySelector<HTMLButtonElement>('[data-toggle-labels]')!;
+      const hideText = toggle.textContent;
+      const hints = controls.querySelector<HTMLElement>('.hints')!;
+      const answer = hints.querySelector('output')!;
+      const pins = map.querySelectorAll('.pin');
+      const buttons = hints.querySelectorAll<HTMLButtonElement>('[data-place]');
+      controls.hidden = false;
+      toggle.addEventListener('click', () => {
+        const conceal = map.classList.toggle('conceal');
+        toggle.textContent = conceal ? toggle.dataset.restore! : hideText;
+        hints.hidden = !conceal;
+        answer.textContent = '';
+        pins.forEach((pin, i) => {
+          pin.parentElement?.classList.toggle('masked', conceal);
+          buttons[i].setAttribute('aria-pressed', 'false');
+        });
+      });
+      buttons.forEach((button, i) => button.addEventListener('click', () => {
+        const hidden = pins[i].parentElement!.classList.toggle('masked');
+        button.setAttribute('aria-pressed', String(!hidden));
+        answer.textContent = hidden ? '' : (i + 1) + ' · ' + button.dataset.place;
+      }));
+    });
+
+    function followMapLink() {
+      const target = Array.from(maps).find((map) => '#' + map.id === location.hash);
+      selectMap(location.hash);
+      target?.scrollIntoView({ block: 'start' });
+    }
+    followMapLink();
+    window.addEventListener('hashchange', followMapLink);
+  }
+</script>
+
+<style>
+  .atlas { scroll-margin-top: 1rem; margin: 2rem 0; }
+  .switches { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 0.85rem; }
+  .switches a {
+    display: flex;
+    align-items: center;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    min-height: 44px;
+    padding: 0.45rem 1rem;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  .switches a:hover { border-color: var(--teal); }
+  .switches a[aria-current] { background: var(--teal); color: var(--sheet); border-color: var(--teal); }
+  .map-view {
+    display: grid;
+    grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr);
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    margin: 0 0 0.85rem;
+    scroll-margin-top: 5rem;
+  }
+  .drawing { align-self: center; padding: 1rem; }
+  figcaption { align-self: center; padding: clamp(1rem, 2.5vw, 2rem); }
+  figcaption h3 { font-size: 1.6rem; margin: 0.2rem 0; color: var(--teal-deep); }
+  figcaption p { margin: 0.6rem 0; }
+  .study-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+  figcaption a { display: inline-block; font-weight: 600; padding: 0.55rem 0; }
+  .prompt { margin: 1rem 0 0.35rem; padding: 0.85rem 1rem 0.35rem; background: var(--paper); border-left: 3px solid var(--brick); }
+  .prompt strong { font-size: 0.95rem; color: var(--brick); }
+  .prompt p { margin: 0.2rem 0; }
+  summary { cursor: pointer; color: var(--teal); font-weight: 600; min-height: 44px; padding: 0.5rem 0; }
+  details[open] p { padding-bottom: 0.5rem; }
+  .credit { font-size: 0.91rem; color: var(--muted); margin: 0; }
+  .recall { margin: 0.75rem 0 0; }
+  .recall button { padding: 0.35rem 0.75rem; border-width: 1px; font-size: 0.95rem; }
+  .pin-buttons { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .hints { font-size: 0.95rem; }
+  .hints p { margin: 0.6rem 0; }
+  .hints button { min-width: 44px; }
+  .hints [aria-pressed="true"] { background: var(--teal); color: var(--sheet); }
+  output { display: block; font-weight: 600; min-height: 1.65em; margin-top: 0.45rem; }
+  @media screen {
+    .map-view.inactive { display: none; }
+  }
+  @media screen and (max-width: 54rem) {
+    .map-view { display: block; scroll-margin-top: 8rem; }
+    .drawing { max-width: 36rem; margin: 0 auto; padding: 0; }
+    .legend, .recall { padding: 0 0.85rem; }
+    .switches a { padding-inline: 0.65rem; font-size: 0.95rem; }
+  }
+  @media print {
+    .map-view { grid-template-columns: 1fr 1fr; break-inside: avoid; font-size: 10pt; }
+    .map-view h3 { font-size: 13pt; }
+    .drawing, figcaption { padding: 0.4rem; }
+    .prompt summary { display: none; }
+  }
+</style>

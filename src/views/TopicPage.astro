@@ -1,0 +1,249 @@
+---
+import FigureCard from '../components/FigureCard.astro';
+import TermLookup from '../components/TermLookup.astro';
+import { linkTerms } from '../lib/term-links.mjs';
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import SectionDates from '../components/SectionDates.astro';
+import StudyTable from '../components/StudyTable.astro';
+import QuizBlock from '../components/QuizBlock.astro';
+import MapFigure from '../components/MapFigure.astro';
+import { localeHref } from '../lib/i18n';
+import {
+  getCurriculumTopic, getQuizSet, getTopicContent, lessonLabel, topicsByGrade,
+  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, uiText, topicPath,
+} from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  topicId: string;
+}
+
+const { locale, topicId } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const topic = getCurriculumTopic(topicId);
+const content = getTopicContent(topicId);
+const events = allTimeline.filter((event) => event.topicId === topicId);
+const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId));
+const glossaryHref = localeHref(locale, 'glossary', base);
+const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
+const terms = allGlossary.filter((term) => termIds.has(term.id));
+const tables = tablesByTopic.get(topicId) ?? [];
+const quiz = getQuizSet(topicQuizId(topicId));
+const questions = questionsForSet(quiz);
+const lessons = topicsByGrade(topic.grade).filter((item) => item.status === 'available').map((item) => ({
+  id: item.id, label: lessonLabel(item.id, locale), href: localeHref(locale, topicPath(item), base),
+}));
+const index = lessons.findIndex((lesson) => lesson.id === topicId);
+const previous = lessons[index - 1];
+const next = lessons[index + 1];
+---
+
+<Base locale={locale} current={topic.grade} title={`${topic.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.summary[locale]}>
+  <Crumbs locale={locale} items={[
+    { href: localeHref(locale, topic.grade, base), label: uiText(topic.grade, locale) },
+    { label: `${uiText('currentTopic', locale)} ${topic.number}` },
+  ]} />
+
+  <div class="lesson" data-lesson={topicId}>
+    <header>
+      <h1>{topic.name[locale]}</h1>
+      <p class="lede">{content.summary[locale]}</p>
+      <p class="note">{topic.enquiry[locale]}</p>
+    </header>
+
+    <nav class="lesson-guide no-print" aria-label={uiText('contents', locale)}>
+      <details open>
+        <summary>{uiText('contents', locale)}</summary>
+        <ol>
+          {content.sections.map((section) => (
+            <li><a href={`#${section.id}`}>{section.heading[locale]}</a></li>
+          ))}
+        </ol>
+        <div class="links">
+          <a href="#map">{uiText('lessonMap', locale)}</a>
+          <a href="#key-points">{uiText('keyPoints', locale)}</a>
+          {terms.length > 0 && <a href="#terms">{uiText('terms', locale)}</a>}
+          {figures.length > 0 && <a href="#people">{uiText('relatedFigures', locale)}</a>}
+          <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
+        </div>
+      </details>
+    </nav>
+
+    <div class="reading">
+      <details class="outline" data-print-expand>
+        <summary>
+          {uiText('outline', locale)} · {uiText('suggestedLessons', locale)} {topic.periods} {uiText('lessons', locale)}
+        </summary>
+        <h2>{uiText('expected', locale)}</h2>
+        <ul>{topic.expected.map((item) => <li>{item[locale]}</li>)}</ul>
+        {topic.extended && (
+          <div class="extended">
+            <h2>{uiText('extended', locale)}</h2>
+            <p class="note">{uiText('extendedNote', locale)}</p>
+            <ul>{topic.extended.map((item) => <li>{item[locale]}</li>)}</ul>
+          </div>
+        )}
+      </details>
+
+      <h2 id="notes">{uiText('studyNotes', locale)}</h2>
+      {terms.length > 0 && <p class="term-hint no-print">{uiText('termHint', locale)}</p>}
+      {content.sections.map((section, i) => (
+        <>
+          <section id={section.id}>
+            <p>
+              <span class={section.part === 'extended' ? 'badge ext' : 'badge'}>
+                {section.part === 'extended' ? uiText('extended', locale) : uiText('foundation', locale)}
+              </span>
+            </p>
+            <h3><span aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>{section.heading[locale]}</h3>
+            {linkTerms(section, locale).map((parts) => (
+              <p>{parts.map(({ id, text }) => id
+                ? <a id={`word-${section.id}-${id}`} data-term={id} href={`${glossaryHref}#term-${id}`}>{text}</a>
+                : text)}</p>
+            ))}
+            <div class="case-study">
+              <h4 id={`case-${section.id}`}>{section.caseStudy.title[locale]}</h4>
+              {section.caseStudy.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
+            </div>
+            <SectionDates locale={locale} events={events.filter((event) => event.noteAnchor === section.id)} />
+            {tables.filter((table) => table.section === section.id).map((table) => (
+              <StudyTable table={table} locale={locale} />
+            ))}
+          </section>
+          {section.comparison && (
+            <aside class="compare" aria-labelledby={`compare-${section.id}`}>
+              <h3 id={`compare-${section.id}`}>{section.comparison.title[locale]}</h3>
+              <dl>
+                {section.comparison.items.map((item) => (
+                  <div>
+                    <dt>{item.label[locale]}</dt>
+                    <dd>{item.text[locale]}</dd>
+                  </div>
+                ))}
+              </dl>
+            </aside>
+          )}
+        </>
+      ))}
+
+      <MapFigure locale={locale} topicId={topicId} />
+
+      <div class="points">
+        <h2 id="key-points">{uiText('keyPoints', locale)}</h2>
+        <ul>{content.keyPoints.map((item) => <li>{item[locale]}</li>)}</ul>
+      </div>
+
+      {terms.length > 0 && (
+        <div class="terms">
+          <h2 id="terms">{uiText('terms', locale)}</h2>
+          {terms.map((term) => (
+            <details data-print-expand>
+              <summary>{term.term[locale]}{locale === 'en' && <span lang="zh-HK"> · {term.term['zh-HK']}</span>}</summary>
+              <p>{term.short[locale]}</p>
+              <p>{term.definition[locale]}</p>
+              <a class="no-print" href={`${glossaryHref}#term-${term.id}`}>{uiText('termFull', locale)} →</a>
+            </details>
+          ))}
+        </div>
+      )}
+
+      {figures.length > 0 && (
+        <>
+          <h2 id="people">{uiText('relatedFigures', locale)}</h2>
+          <ul class="grid">
+            {figures.map((figure) => (
+              <FigureCard {figure} {locale} caption="role" />
+            ))}
+          </ul>
+        </>
+      )}
+
+      <div class="page-actions no-print">
+        <button type="button" class="secondary" data-print>{uiText('print', locale)}</button>
+        <a href="#content">{uiText('toTop', locale)} ↑</a>
+      </div>
+      <div class="check-header">
+        <h2 id="self-check">{uiText('topicQuiz', locale)}</h2>
+        <a class="no-print" href={localeHref(locale, `revision/${quiz.id}`, base)}>{uiText('quizOnly', locale)} ↗</a>
+      </div>
+      <QuizBlock locale={locale} questions={questions} />
+    </div>
+  </div>
+
+  <TermLookup {locale} {terms} {glossaryHref} />
+  <nav class="more no-print" aria-label={uiText('topicNav', locale)}>
+    {previous && (
+      <a href={previous.href} rel="prev">
+        <span>← {uiText('previousTopic', locale)}</span>
+        {previous.label}
+      </a>
+    )}
+    <a href={localeHref(locale, topic.grade, base)}>{uiText('periodNav', locale)}</a>
+    {next && (
+      <a href={next.href} rel="next">
+        <span>{uiText('nextTopic', locale)} →</span>
+        {next.label}
+      </a>
+    )}
+  </nav>
+</Base>
+
+<style>
+  .lesson { display: grid; grid-template-columns: minmax(0, 1fr) minmax(17rem, 29%); column-gap: clamp(2rem, 5vw, 5rem); }
+  .lesson header, .reading { grid-column: 1; }
+  .lesson-guide {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    align-self: start;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--brick);
+    padding: 0.35rem 1.15rem 0.65rem;
+    font-size: 1rem;
+  }
+  @media (min-width: 60rem) and (min-height: 40rem) {
+    .lesson-guide { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; }
+  }
+  .lesson-guide summary { font-family: var(--serif); font-size: 1.3rem; }
+  .lesson-guide ol { margin: 0; padding-left: 1.35rem; }
+  .lesson-guide a { display: inline-block; padding: 0.45rem 0; text-decoration-color: var(--line); }
+  .links { display: flex; flex-wrap: wrap; gap: 0 1.1rem; padding-top: 0.2rem; border-top: 1px solid var(--line); }
+  summary { color: var(--teal); min-height: 44px; font-weight: 600; cursor: pointer; padding: 0.6rem 0; }
+  .outline { font-size: 1rem; border-block: 1px solid var(--line); }
+  .reading [id] { scroll-margin-top: 1.5rem; }
+  section { margin-bottom: 2rem; }
+  section h3 { display: flex; gap: 0.65rem; align-items: baseline; font-size: clamp(1.28rem, 2.4vw, 1.55rem); color: var(--teal); }
+  section h3 span { font: italic 1.16rem var(--serif); color: var(--brick); }
+  section p { max-width: var(--measure); margin: 0.8rem 0; font-size: 1.125rem; line-height: 1.8; }
+  .case-study h4 {
+    margin: 1.45rem 0 0;
+    padding-inline-start: 0.65rem;
+    border-inline-start: 0.2rem solid var(--brick);
+    font: bold 1.23rem/1.45 var(--serif);
+    color: var(--brick);
+  }
+  a[data-term] { text-decoration: underline dotted 0.1em; text-underline-offset: 0.2em; }
+  .compare { border-block: 1px solid var(--line); background: var(--sheet); margin-block: -0.5rem 2rem; padding: 1rem 1.2rem; }
+  .compare h3 { font-size: 1.2rem; margin: 0; color: var(--brick); }
+  .compare dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 0.75rem 0 0; }
+  .compare dt { font-weight: 650; color: var(--teal); }
+  .compare dd { margin: 0.2rem 0 0; }
+  .points { margin-top: 1.8rem; padding: 1.1rem 1.25rem; background: #e3ebe7; border-left: 4px solid var(--teal); }
+  .points h2 { margin: 0; color: var(--teal); }
+  .terms details { border-bottom: 1px solid var(--line); }
+  .page-actions, .check-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: 1.6rem; }
+  .more { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1rem; margin-top: 2rem; border-top: 1px solid var(--line); padding: 1rem 0; }
+  .more span { display: block; color: var(--brick); font-size: 0.95rem; }
+  .more a { font-weight: 600; padding-block: 0.5rem; }
+  .more a:not([rel]) { grid-column: 2; }
+  .more a[rel="next"] { text-align: right; }
+  @media (max-width: 59.999rem) {
+    .lesson { display: block; max-width: 46rem; margin-inline: auto; }
+  }
+  @media print {
+    .lesson { display: block; }
+    a[data-term] { color: inherit; text-decoration: none; }
+  }
+</style>

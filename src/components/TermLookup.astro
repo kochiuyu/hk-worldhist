@@ -1,0 +1,103 @@
+---
+import { uiText } from '../lib/data';
+import type { GlossaryTerm, Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  terms: GlossaryTerm[];
+  glossaryHref: string;
+}
+
+const { locale, terms, glossaryHref } = Astro.props;
+const second = locale === 'en' ? 'zh-HK' : 'en';
+---
+
+{terms.map((term) => (
+  <dialog class="lookup no-print" id={`lookup-${term.id}`}
+    aria-labelledby={`title-${term.id}`} aria-describedby={`short-${term.id}`}>
+    <div class="entry">
+      <form method="dialog">
+        <button class="secondary" aria-label={uiText('termClose', locale)}>×</button>
+      </form>
+      <h2 id={`title-${term.id}`}>{term.term[locale]}</h2>
+      <span lang={second}>{term.term[second]}</span>
+      <p id={`short-${term.id}`}>{term.short[locale]}</p>
+      <div class="example">
+        <strong>{uiText('termExample', locale)}</strong>
+        <p>{term.example[locale]}</p>
+      </div>
+      <a class="full-entry" href={`${glossaryHref}#term-${term.id}`}>{uiText('termFull', locale)} →</a>
+    </div>
+  </dialog>
+))}
+
+<script>
+  if (typeof HTMLDialogElement !== 'undefined' && typeof HTMLDialogElement.prototype.showModal === 'function') {
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('a[data-term]')) {
+      const dialog = document.getElementById('lookup-' + link.dataset.term);
+      if (!(dialog instanceof HTMLDialogElement)) continue;
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.setAttribute('aria-controls', dialog.id);
+      link.addEventListener('click', (event) => {
+        if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        link.focus({ preventScroll: true });
+        dialog.dataset.trigger = link.id;
+        dialog.showModal();
+      });
+    }
+    for (const dialog of document.querySelectorAll<HTMLDialogElement>('dialog.lookup')) {
+      dialog.addEventListener('click', (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.querySelector<HTMLAnchorElement>('.full-entry')?.addEventListener('click', (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        dialog.close();
+        history.replaceState({ ...history.state, returnTerm: dialog.dataset.trigger }, '');
+      });
+    }
+    window.addEventListener('pageshow', () => {
+      if (!history.state?.returnTerm) return;
+      const { returnTerm, ...state } = history.state;
+      history.replaceState(state, '');
+      document.getElementById(returnTerm)?.focus({ preventScroll: true });
+    });
+  }
+</script>
+
+<style>
+  .lookup {
+    width: min(26rem, calc(100% - 2rem));
+    max-height: 85dvh;
+    padding: 0;
+    background: var(--sheet);
+    color: var(--ink);
+    border: 0;
+    border-top: 4px solid var(--teal);
+    box-shadow: 0 0.7rem 3rem #00171f38;
+    overflow-wrap: anywhere;
+    overscroll-behavior: contain;
+  }
+  .lookup:not([open]) { display: none; }
+  .lookup::backdrop { background: #0a242e63; }
+  .entry { padding: 1.2rem 1.4rem 0.7rem; }
+  form { float: right; margin: -0.35rem -0.45rem 0.25rem 0.7rem; }
+  button { width: 44px; height: 44px; padding: 0; font: 1.7rem/1 var(--sans); border: 1px solid var(--line); }
+  h2 { margin: 0; color: var(--teal); font-size: 1.55rem; }
+  span { color: var(--muted); font-size: 1rem; }
+  p { margin: 0.8rem 0; }
+  .example { background: var(--paper); border-left: 3px solid var(--brick); padding: 0.6rem 0.9rem; }
+  strong { color: var(--brick); font-size: 0.92rem; }
+  .example p { margin: 0.15rem 0 0; }
+  a { display: inline-block; padding: 0.65rem 0; font-weight: 600; }
+  @media screen {
+    :global(html:has(dialog.lookup[open])) { overflow: hidden; }
+  }
+  @media (max-width: 32rem) {
+    .lookup { margin: auto 0 0; width: 100%; max-width: 100%; border-radius: 0.8rem 0.8rem 0 0; }
+    .entry { padding-bottom: max(0.7rem, env(safe-area-inset-bottom)); }
+  }
+  @media print {
+    .lookup::backdrop { display: none; }
+  }
+</style>

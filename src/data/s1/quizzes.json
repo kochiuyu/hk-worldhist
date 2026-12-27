@@ -1,0 +1,3949 @@
+{
+  "questions": [
+    {
+      "id": "t1-01",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "stone-age",
+      "stem": {
+        "en": "Which change best marks the New Stone Age?",
+        "zh-HK": "哪一項轉變最能標誌新石器時代？",
+        "zh-CN": "哪一项转变最能标志新石器时代？"
+      },
+      "options": [
+        {
+          "en": "Farming, herding, pottery and settled villages",
+          "zh-HK": "農耕、畜牧、陶器和定居村落",
+          "zh-CN": "农耕、畜牧、陶器和定居村落"
+        },
+        {
+          "en": "The first iron empires",
+          "zh-HK": "最早的鐵器帝國",
+          "zh-CN": "最早的铁器帝国"
+        },
+        {
+          "en": "Printed books in every village",
+          "zh-HK": "每個村落都有印刷書籍",
+          "zh-CN": "每个村落都有印刷书籍"
+        },
+        {
+          "en": "The end of all hunting",
+          "zh-HK": "所有狩獵完全停止",
+          "zh-CN": "所有狩猎完全停止"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The New Stone Age brought food production and settled life, not iron empires or printing.",
+        "zh-HK": "新石器時代出現食物生產和定居生活，而不是鐵器帝國或印刷術。",
+        "zh-CN": "新石器时代出现食物生产和定居生活，而不是铁器帝国或印刷术。"
+      }
+    },
+    {
+      "id": "t1-02",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "stone-age",
+      "stem": {
+        "en": "Which statement correctly distinguishes these Hong Kong Stone Age sites?",
+        "zh-HK": "哪一項正確區分這些香港石器時代遺址？",
+        "zh-CN": "哪一项正确区分这些香港石器时代遗址？"
+      },
+      "options": [
+        {
+          "en": "Wong Tei Tung is an Old Stone Age site; Sham Wan, Tai Wan and Ma Wan are New Stone Age sites",
+          "zh-HK": "黃地峒是舊石器時代遺址；深灣、大灣和馬灣是新石器時代遺址",
+          "zh-CN": "黄地峒是旧石器时代遗址；深湾、大湾和马湾是新石器时代遗址"
+        },
+        {
+          "en": "Sham Wan, Tai Wan, Ma Wan and Wong Tei Tung are all New Stone Age farming villages",
+          "zh-HK": "深灣、大灣、馬灣和黃地峒都是新石器時代農耕村落",
+          "zh-CN": "深湾、大湾、马湾和黄地峒都是新石器时代农耕村落"
+        },
+        {
+          "en": "All four Hong Kong sites belong only to the Old Stone Age",
+          "zh-HK": "這四處香港遺址都只屬於舊石器時代",
+          "zh-CN": "这四处香港遗址都只属于旧石器时代"
+        },
+        {
+          "en": "These Hong Kong sites are Roman towns in Italy",
+          "zh-HK": "這些香港遺址是意大利的羅馬城鎮",
+          "zh-CN": "这些香港遗址是意大利的罗马城镇"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Wong Tei Tung on Tung Lung Chau is an Old Stone Age (Palaeolithic) site. Sham Wan, Tai Wan and Ma Wan are New Stone Age (Neolithic) sites.",
+        "zh-HK": "東龍洲黃地峒是舊石器時代遺址。深灣、大灣和馬灣是新石器時代遺址。",
+        "zh-CN": "东龙洲黄地峒是旧石器时代遗址。深湾、大湾和马湾是新石器时代遗址。"
+      }
+    },
+    {
+      "id": "t1-03",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "sources",
+      "stem": {
+        "en": "When do historic times begin?",
+        "zh-HK": "信史時期何時開始？",
+        "zh-CN": "信史时期何时开始？"
+      },
+      "options": [
+        {
+          "en": "When written records appear",
+          "zh-HK": "有文字紀錄出現時",
+          "zh-CN": "有文字纪录出现时"
+        },
+        {
+          "en": "When the first stone tools appear",
+          "zh-HK": "最早石器出現時",
+          "zh-CN": "最早石器出现时"
+        },
+        {
+          "en": "When the first railway opens",
+          "zh-HK": "第一條鐵路通車時",
+          "zh-CN": "第一条铁路通车时"
+        },
+        {
+          "en": "When printing is invented in Europe",
+          "zh-HK": "歐洲發明印刷術時",
+          "zh-CN": "欧洲发明印刷术时"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Prehistoric times lack written records. Historic times begin with writing.",
+        "zh-HK": "史前時期沒有文字紀錄。信史時期從文字開始。",
+        "zh-CN": "史前时期没有文字纪录。信史时期从文字开始。"
+      }
+    },
+    {
+      "id": "t1-04",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "sources",
+      "stem": {
+        "en": "A Shang oracle bone is best described as which kind of source?",
+        "zh-HK": "商代甲骨最宜稱為哪一類史料？",
+        "zh-CN": "商代甲骨最宜称为哪一类史料？"
+      },
+      "options": [
+        {
+          "en": "A written primary source",
+          "zh-HK": "文字原始資料",
+          "zh-CN": "文字原始资料"
+        },
+        {
+          "en": "A modern secondary textbook",
+          "zh-HK": "現代二手教科書",
+          "zh-CN": "现代二手教科书"
+        },
+        {
+          "en": "A 20th-century newspaper",
+          "zh-HK": "20 世紀報紙",
+          "zh-CN": "20 世纪报纸"
+        },
+        {
+          "en": "A fictional novel",
+          "zh-HK": "虛構小說",
+          "zh-CN": "虚构小说"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The bone was made in the Shang period and carries writing, so it is a primary written source.",
+        "zh-HK": "甲骨在商代製成並帶有文字，因此是文字原始資料。",
+        "zh-CN": "甲骨在商代制成并带有文字，因此是文字原始资料。"
+      }
+    },
+    {
+      "id": "t1-05",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "civilisations",
+      "stem": {
+        "en": "Which four early civilisations are the official case studies?",
+        "zh-HK": "哪四個早期文明是官方個案？",
+        "zh-CN": "哪四个早期文明是官方个案？"
+      },
+      "options": [
+        {
+          "en": "Fertile Crescent, Nile, Indus and Huanghe",
+          "zh-HK": "新月沃土、尼羅河、印度河和黃河",
+          "zh-CN": "新月沃土、尼罗河、印度河和黄河"
+        },
+        {
+          "en": "Only the Roman Empire",
+          "zh-HK": "只有羅馬帝國",
+          "zh-CN": "只有罗马帝国"
+        },
+        {
+          "en": "The Aztec, Inca, Maya and Olmec",
+          "zh-HK": "阿茲特克、印加、瑪雅和奧爾梅克",
+          "zh-CN": "阿兹特克、印加、玛雅和奥尔梅克"
+        },
+        {
+          "en": "Medieval France, England, Spain and Portugal",
+          "zh-HK": "中古法國、英國、西班牙和葡萄牙",
+          "zh-CN": "中古法国、英国、西班牙和葡萄牙"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Guide names these four river-valley civilisations.",
+        "zh-HK": "課程指引點名這四個河谷文明。",
+        "zh-CN": "课程指引点名这四个河谷文明。"
+      }
+    },
+    {
+      "id": "t1-06",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "fertile-crescent",
+      "stem": {
+        "en": "What writing did Sumerians press into clay?",
+        "zh-HK": "蘇美爾人把哪種文字壓在泥板上？",
+        "zh-CN": "苏美尔人把哪种文字压在泥板上？"
+      },
+      "options": [
+        {
+          "en": "Cuneiform",
+          "zh-HK": "楔形文字",
+          "zh-CN": "楔形文字"
+        },
+        {
+          "en": "Latin letters",
+          "zh-HK": "拉丁字母",
+          "zh-CN": "拉丁字母"
+        },
+        {
+          "en": "Arabic script",
+          "zh-HK": "阿拉伯字母",
+          "zh-CN": "阿拉伯字母"
+        },
+        {
+          "en": "Greek alphabet only",
+          "zh-HK": "只有希臘字母",
+          "zh-CN": "只有希腊字母"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Cuneiform was the early writing of Mesopotamia.",
+        "zh-HK": "楔形文字是美索不達米亞的早期文字。",
+        "zh-CN": "楔形文字是美索不达米亚的早期文字。"
+      }
+    },
+    {
+      "id": "t1-07",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "nile",
+      "stem": {
+        "en": "Who headed government and religion in ancient Egypt?",
+        "zh-HK": "古埃及由誰統領政府和宗教？",
+        "zh-CN": "古埃及由谁统领政府和宗教？"
+      },
+      "options": [
+        {
+          "en": "The pharaoh",
+          "zh-HK": "法老",
+          "zh-CN": "法老"
+        },
+        {
+          "en": "A Roman consul",
+          "zh-HK": "羅馬執政官",
+          "zh-CN": "罗马执政官"
+        },
+        {
+          "en": "A medieval pope",
+          "zh-HK": "中古教宗",
+          "zh-CN": "中古教宗"
+        },
+        {
+          "en": "An Athenian jury",
+          "zh-HK": "雅典陪審團",
+          "zh-CN": "雅典陪审团"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The pharaoh stood at the head of Egyptian government and religion.",
+        "zh-HK": "法老位於埃及政府和宗教的頂端。",
+        "zh-CN": "法老位于埃及政府和宗教的顶端。"
+      }
+    },
+    {
+      "id": "t1-08",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "indus",
+      "stem": {
+        "en": "Why must historians be cautious about Indus government?",
+        "zh-HK": "歷史學家為甚麼要審慎討論印度河管治？",
+        "zh-CN": "历史学家为什么要审慎讨论印度河管治？"
+      },
+      "options": [
+        {
+          "en": "The Indus script is still undeciphered",
+          "zh-HK": "印度河文字仍未解讀",
+          "zh-CN": "印度河文字仍未解读"
+        },
+        {
+          "en": "No cities have been found",
+          "zh-HK": "沒有發現任何城市",
+          "zh-CN": "没有发现任何城市"
+        },
+        {
+          "en": "The Nile flooded the Indus every year",
+          "zh-HK": "尼羅河每年淹沒印度河",
+          "zh-CN": "尼罗河每年淹没印度河"
+        },
+        {
+          "en": "Harappa was a Roman colony",
+          "zh-HK": "哈拉巴是羅馬殖民地",
+          "zh-CN": "哈拉巴是罗马殖民地"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Without readable texts, government and religion are inferred mainly from archaeology.",
+        "zh-HK": "由於文字未能讀通，政府和宗教主要靠考古推斷。",
+        "zh-CN": "由于文字未能读通，政府和宗教主要靠考古推断。"
+      }
+    },
+    {
+      "id": "t1-09",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "huanghe",
+      "stem": {
+        "en": "What Shang objects carry some of the earliest surviving Chinese writing?",
+        "zh-HK": "哪些商代器物帶有現存最早的漢字之一？",
+        "zh-CN": "哪些商代器物带有现存最早的汉字之一？"
+      },
+      "options": [
+        {
+          "en": "Oracle bones",
+          "zh-HK": "甲骨",
+          "zh-CN": "甲骨"
+        },
+        {
+          "en": "Printed newspapers",
+          "zh-HK": "印刷報紙",
+          "zh-CN": "印刷报纸"
+        },
+        {
+          "en": "Roman coins",
+          "zh-HK": "羅馬錢幣",
+          "zh-CN": "罗马钱币"
+        },
+        {
+          "en": "Gothic stained glass",
+          "zh-HK": "哥德式彩色玻璃",
+          "zh-CN": "哥特式彩色玻璃"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Shang diviners inscribed questions on oracle bones.",
+        "zh-HK": "商代占卜者把問題刻在甲骨上。",
+        "zh-CN": "商代占卜者把问题刻在甲骨上。"
+      }
+    },
+    {
+      "id": "t1-10",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "comparison",
+      "stem": {
+        "en": "What do the four early civilisations share?",
+        "zh-HK": "四個早期文明有何共通點？",
+        "zh-CN": "四个早期文明有何共通点？"
+      },
+      "options": [
+        {
+          "en": "River farming and more complex organised society",
+          "zh-HK": "河谷農耕和較複雜的有組織社會",
+          "zh-CN": "河谷农耕和较复杂的有组织社会"
+        },
+        {
+          "en": "The same writing system",
+          "zh-HK": "相同的文字系統",
+          "zh-CN": "相同的文字系统"
+        },
+        {
+          "en": "Identical pyramids in every valley",
+          "zh-HK": "每個河谷都有相同的金字塔",
+          "zh-CN": "每个河谷都有相同的金字塔"
+        },
+        {
+          "en": "Rule by the Roman Senate",
+          "zh-HK": "由羅馬元老院統治",
+          "zh-CN": "由罗马元老院统治"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "They shared river farming and organised society, but differed in writing, rule and monuments.",
+        "zh-HK": "它們都有河谷農耕和有組織社會，但文字、管治和紀念建築各不相同。",
+        "zh-CN": "它们都有河谷农耕和有组织社会，但文字、管治和纪念建筑各不相同。"
+      }
+    },
+    {
+      "id": "t1-11",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "fertile-crescent",
+      "stem": {
+        "en": "Which ruler is linked with a famous Babylonian law collection?",
+        "zh-HK": "哪位統治者與著名的巴比倫法律匯編相關？",
+        "zh-CN": "哪位统治者与著名的巴比伦法律汇编相关？"
+      },
+      "options": [
+        {
+          "en": "Hammurabi",
+          "zh-HK": "漢模拉比",
+          "zh-CN": "汉谟拉比"
+        },
+        {
+          "en": "Pericles",
+          "zh-HK": "伯里克利",
+          "zh-CN": "伯里克利"
+        },
+        {
+          "en": "Charlemagne",
+          "zh-HK": "查理曼",
+          "zh-CN": "查理曼"
+        },
+        {
+          "en": "Saladin",
+          "zh-HK": "薩拉丁",
+          "zh-CN": "萨拉丁"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Hammurabi of Babylon issued the collection later called the Code of Hammurabi.",
+        "zh-HK": "巴比倫的漢模拉比頒布後來稱為《漢模拉比法典》的匯編。",
+        "zh-CN": "巴比伦的汉谟拉比颁布后来称为《汉谟拉比法典》的汇编。"
+      }
+    },
+    {
+      "id": "t1-12",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "nile",
+      "stem": {
+        "en": "Which Egyptian writing appears on temple walls?",
+        "zh-HK": "埃及神廟牆上出現哪種文字？",
+        "zh-CN": "埃及神庙墙上出现哪种文字？"
+      },
+      "options": [
+        {
+          "en": "Hieroglyphs",
+          "zh-HK": "象形文字",
+          "zh-CN": "象形文字"
+        },
+        {
+          "en": "Cuneiform only",
+          "zh-HK": "只有楔形文字",
+          "zh-CN": "只有楔形文字"
+        },
+        {
+          "en": "The Latin alphabet",
+          "zh-HK": "拉丁字母",
+          "zh-CN": "拉丁字母"
+        },
+        {
+          "en": "Arabic numerals only",
+          "zh-HK": "只有阿拉伯數字",
+          "zh-CN": "只有阿拉伯数字"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Egyptian scribes wrote hieroglyphs.",
+        "zh-HK": "埃及書吏書寫象形文字。",
+        "zh-CN": "埃及书吏书写象形文字。"
+      }
+    },
+    {
+      "id": "t1-13",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "indus",
+      "stem": {
+        "en": "Which two Indus cities does the Guide name?",
+        "zh-HK": "課程指引點名哪兩座印度河城市？",
+        "zh-CN": "课程指引点名哪两座印度河城市？"
+      },
+      "options": [
+        {
+          "en": "Harappa and Mohenjo-daro",
+          "zh-HK": "哈拉巴和模漢祖達盧",
+          "zh-CN": "哈拉巴和摩亨佐-达罗"
+        },
+        {
+          "en": "Athens and Sparta",
+          "zh-HK": "雅典和斯巴達",
+          "zh-CN": "雅典和斯巴达"
+        },
+        {
+          "en": "Mecca and Medina",
+          "zh-HK": "麥加和麥地那",
+          "zh-CN": "麦加和麦地那"
+        },
+        {
+          "en": "Paris and Oxford",
+          "zh-HK": "巴黎和牛津",
+          "zh-CN": "巴黎和牛津"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Harappa and Mohenjo-daro are the named Indus cities.",
+        "zh-HK": "哈拉巴和模漢祖達盧是點名的印度河城市。",
+        "zh-CN": "哈拉巴和摩亨佐-达罗是点名的印度河城市。"
+      }
+    },
+    {
+      "id": "t1-14",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "stone-age",
+      "stem": {
+        "en": "Why do we study the Old Stone Age mainly through archaeology?",
+        "zh-HK": "為甚麼主要靠考古認識舊石器時代？",
+        "zh-CN": "为什么主要靠考古认识旧石器时代？"
+      },
+      "options": [
+        {
+          "en": "There were no written records",
+          "zh-HK": "當時沒有文字紀錄",
+          "zh-CN": "当时没有文字纪录"
+        },
+        {
+          "en": "All bones were destroyed by printing",
+          "zh-HK": "所有骨頭都被印刷術摧毀",
+          "zh-CN": "所有骨头都被印刷术摧毁"
+        },
+        {
+          "en": "People refused to use tools",
+          "zh-HK": "人們拒絕使用工具",
+          "zh-CN": "人们拒绝使用工具"
+        },
+        {
+          "en": "The period began after 1900",
+          "zh-HK": "這個時期在 1900 年之後才開始",
+          "zh-CN": "这个时期在 1900 年之后才开始"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Without writing, tools, hearths and bones are the main evidence.",
+        "zh-HK": "沒有文字，工具、火塘和骨骼是主要證據。",
+        "zh-CN": "没有文字，工具、火塘和骨骼是主要证据。"
+      }
+    },
+    {
+      "id": "t1-15",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "civilisations",
+      "stem": {
+        "en": "Does meeting food and shelter needs alone mean a civilisation has appeared?",
+        "zh-HK": "單是滿足衣食住需要，是否代表文明已經出現？",
+        "zh-CN": "单是满足衣食住需要，是否代表文明已经出现？"
+      },
+      "options": [
+        {
+          "en": "No. Civilisation also involves cities, crafts, government, religion and public building",
+          "zh-HK": "不是。文明還涉及城市、工藝、政府、宗教和公共建築",
+          "zh-CN": "不是。文明还涉及城市、工艺、政府、宗教和公共建筑"
+        },
+        {
+          "en": "Yes. Any campfire is already a civilisation",
+          "zh-HK": "是。任何營火都已是文明",
+          "zh-CN": "是。任何营火都已是文明"
+        },
+        {
+          "en": "Yes, if people hunt one animal",
+          "zh-HK": "是，只要人們捕獵一隻動物",
+          "zh-CN": "是，只要人们捕猎一只动物"
+        },
+        {
+          "en": "No, because rivers never mattered",
+          "zh-HK": "不是，因為河流從不重要",
+          "zh-CN": "不是，因为河流从不重要"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The lesson distinguishes basic needs from the more complex features of early civilisation.",
+        "zh-HK": "本課分辨基本需要與早期文明較複雜的特徵。",
+        "zh-CN": "本课分辨基本需要与早期文明较复杂的特征。"
+      }
+    },
+    {
+      "id": "t1-16",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "huanghe",
+      "stem": {
+        "en": "What craft is a lasting Shang achievement named in the Guide?",
+        "zh-HK": "課程指引點名哪項流傳後世的商代工藝成就？",
+        "zh-CN": "课程指引点名哪项流传后世的商代工艺成就？"
+      },
+      "options": [
+        {
+          "en": "Bronze ritual art",
+          "zh-HK": "青銅禮器藝術",
+          "zh-CN": "青铜礼器艺术"
+        },
+        {
+          "en": "Steam engines",
+          "zh-HK": "蒸汽機",
+          "zh-CN": "蒸汽机"
+        },
+        {
+          "en": "Gothic cathedrals",
+          "zh-HK": "哥德式主教座堂",
+          "zh-CN": "哥特式主教座堂"
+        },
+        {
+          "en": "Printed paper money only",
+          "zh-HK": "只有印刷紙幣",
+          "zh-CN": "只有印刷纸币"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Guide highlights Shang writing and bronze art.",
+        "zh-HK": "課程指引強調商代文字和青銅藝術。",
+        "zh-CN": "课程指引强调商代文字和青铜艺术。"
+      }
+    },
+    {
+      "id": "t2-01",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "greece",
+      "stem": {
+        "en": "Who could take part in Athenian democracy?",
+        "zh-HK": "誰可以參與雅典民主政治？",
+        "zh-CN": "谁可以参与雅典民主政治？"
+      },
+      "options": [
+        {
+          "en": "Adult male citizens",
+          "zh-HK": "成年男性公民",
+          "zh-CN": "成年男性公民"
+        },
+        {
+          "en": "All residents, including slaves",
+          "zh-HK": "所有居民，包括奴隸",
+          "zh-CN": "所有居民，包括奴隶"
+        },
+        {
+          "en": "Only Spartan kings",
+          "zh-HK": "只有斯巴達國王",
+          "zh-CN": "只有斯巴达国王"
+        },
+        {
+          "en": "Only Roman emperors",
+          "zh-HK": "只有羅馬皇帝",
+          "zh-CN": "只有罗马皇帝"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Women, slaves and foreigners were excluded from Athenian citizenship.",
+        "zh-HK": "婦女、奴隸和外邦人被排除在雅典公民身份之外。",
+        "zh-CN": "妇女、奴隶和外邦人被排除在雅典公民身份之外。"
+      }
+    },
+    {
+      "id": "t2-02",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "greece",
+      "stem": {
+        "en": "How was Spartan society organised?",
+        "zh-HK": "斯巴達社會怎樣組織？",
+        "zh-CN": "斯巴达社会怎样组织？"
+      },
+      "options": [
+        {
+          "en": "Around military training and a small citizen body",
+          "zh-HK": "圍繞軍事訓練和少數公民",
+          "zh-CN": "围绕军事训练和少数公民"
+        },
+        {
+          "en": "Around Athenian jury pay only",
+          "zh-HK": "只圍繞雅典陪審津貼",
+          "zh-CN": "只围绕雅典陪审津贴"
+        },
+        {
+          "en": "Around medieval guilds",
+          "zh-HK": "圍繞中古行會",
+          "zh-CN": "围绕中古行会"
+        },
+        {
+          "en": "Around Islamic caliphs",
+          "zh-HK": "圍繞伊斯蘭哈里發",
+          "zh-CN": "围绕伊斯兰哈里发"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Sparta trained citizens for war and kept political power in a narrow group.",
+        "zh-HK": "斯巴達訓練公民作戰，並把政治權力留在狹窄群體手中。",
+        "zh-CN": "斯巴达训练公民作战，并把政治权力留在狭窄群体手中。"
+      }
+    },
+    {
+      "id": "t2-03",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "greece",
+      "stem": {
+        "en": "What did the Olympic Games honour?",
+        "zh-HK": "奧林匹克運動會尊崇甚麼？",
+        "zh-CN": "奥林匹克运动会尊崇什么？"
+      },
+      "options": [
+        {
+          "en": "Zeus, with athletes from different city-states",
+          "zh-HK": "宙斯，並有不同城邦的運動員",
+          "zh-CN": "宙斯，并有不同城邦的运动员"
+        },
+        {
+          "en": "A Roman emperor’s birthday only",
+          "zh-HK": "只慶祝羅馬皇帝生日",
+          "zh-CN": "只庆祝罗马皇帝生日"
+        },
+        {
+          "en": "The opening of the Suez Canal",
+          "zh-HK": "蘇伊士運河通航",
+          "zh-CN": "苏伊士运河通航"
+        },
+        {
+          "en": "A medieval university exam",
+          "zh-HK": "中古大學考試",
+          "zh-CN": "中古大学考试"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Games were a shared Greek religious and cultural event.",
+        "zh-HK": "這是希臘共同的宗教和文化盛事。",
+        "zh-CN": "这是希腊共同的宗教和文化盛事。"
+      }
+    },
+    {
+      "id": "t2-04",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "stem": {
+        "en": "What was the Roman Republic?",
+        "zh-HK": "甚麼是羅馬共和國？",
+        "zh-CN": "什么是罗马共和国？"
+      },
+      "options": [
+        {
+          "en": "A system of elected magistrates, the Senate and assemblies after kings were expelled",
+          "zh-HK": "國王被逐後由民選長官、元老院和公民大會組成的制度",
+          "zh-CN": "国王被逐后由民选长官、元老院和公民大会组成的制度"
+        },
+        {
+          "en": "Rule by a single pharaoh",
+          "zh-HK": "由單一法老統治",
+          "zh-CN": "由单一法老统治"
+        },
+        {
+          "en": "A medieval manor court",
+          "zh-HK": "中古莊園法庭",
+          "zh-CN": "中古庄园法庭"
+        },
+        {
+          "en": "An Indus city plan",
+          "zh-HK": "印度河城市規劃",
+          "zh-CN": "印度河城市规划"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Republic replaced kingship with shared offices.",
+        "zh-HK": "共和國以分享的官職取代王政。",
+        "zh-CN": "共和国以分享的官职取代王政。"
+      }
+    },
+    {
+      "id": "t2-05",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "stem": {
+        "en": "Why were the Twelve Tables important?",
+        "zh-HK": "《十二銅表法》為甚麼重要？",
+        "zh-CN": "《十二铜表法》为什么重要？"
+      },
+      "options": [
+        {
+          "en": "They made some Roman laws visible in writing",
+          "zh-HK": "它們使部分羅馬法律以文字公開",
+          "zh-CN": "它们使部分罗马法律以文字公开"
+        },
+        {
+          "en": "They created the Olympic Games",
+          "zh-HK": "它們創立奧林匹克運動會",
+          "zh-CN": "它们创立奥林匹克运动会"
+        },
+        {
+          "en": "They built the Great Wall",
+          "zh-HK": "它們修築長城",
+          "zh-CN": "它们修筑长城"
+        },
+        {
+          "en": "They founded Mecca",
+          "zh-HK": "它們建立麥加",
+          "zh-CN": "它们建立麦加"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Written law limited purely oral custom after conflict between patricians and plebeians.",
+        "zh-HK": "貴族與平民衝突後，成文法律限制了純粹口耳相傳的習慣。",
+        "zh-CN": "贵族与平民冲突后，成文法律限制了纯粹口耳相传的习惯。"
+      }
+    },
+    {
+      "id": "t2-06",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "stem": {
+        "en": "Who is treated as the first Roman emperor?",
+        "zh-HK": "誰被視為第一位羅馬皇帝？",
+        "zh-CN": "谁被视为第一位罗马皇帝？"
+      },
+      "options": [
+        {
+          "en": "Augustus",
+          "zh-HK": "奧古斯都",
+          "zh-CN": "奥古斯都"
+        },
+        {
+          "en": "Hammurabi",
+          "zh-HK": "漢模拉比",
+          "zh-CN": "汉谟拉比"
+        },
+        {
+          "en": "Socrates",
+          "zh-HK": "蘇格拉底",
+          "zh-CN": "苏格拉底"
+        },
+        {
+          "en": "Urban II",
+          "zh-HK": "烏爾班二世",
+          "zh-CN": "乌尔班二世"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "In 27 BCE the Senate granted Octavian the title Augustus.",
+        "zh-HK": "公元前 27 年元老院授予屋大維「奧古斯都」稱號。",
+        "zh-CN": "公元前 27 年元老院授予屋大维「奥古斯都」称号。"
+      }
+    },
+    {
+      "id": "t2-07",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "feudal",
+      "stem": {
+        "en": "What did a vassal owe a lord under the feudal system?",
+        "zh-HK": "在封建制度下，封臣要向領主盡甚麼義務？",
+        "zh-CN": "在封建制度下，封臣要向领主尽什么义务？"
+      },
+      "options": [
+        {
+          "en": "Loyalty and military service in return for land",
+          "zh-HK": "以忠誠和軍役換取土地",
+          "zh-CN": "以忠诚和军役换取土地"
+        },
+        {
+          "en": "A vote in the Athenian assembly",
+          "zh-HK": "在雅典公民大會投票",
+          "zh-CN": "在雅典公民大会投票"
+        },
+        {
+          "en": "A pilgrimage to Mecca only",
+          "zh-HK": "只前往麥加朝覲",
+          "zh-CN": "只前往麦加朝觐"
+        },
+        {
+          "en": "Building an Egyptian pyramid",
+          "zh-HK": "興建埃及金字塔",
+          "zh-CN": "兴建埃及金字塔"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Feudal ties joined landholding with personal obligation.",
+        "zh-HK": "封建關係把土地持有與人身義務連在一起。",
+        "zh-CN": "封建关系把土地持有与人身义务连在一起。"
+      }
+    },
+    {
+      "id": "t2-08",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "feudal",
+      "stem": {
+        "en": "What was a medieval manor?",
+        "zh-HK": "甚麼是中古莊園？",
+        "zh-CN": "什么是中古庄园？"
+      },
+      "options": [
+        {
+          "en": "A rural estate where peasants farmed and owed dues to a lord",
+          "zh-HK": "農民耕作並向領主負擔租役的農村產業",
+          "zh-CN": "农民耕作并向领主负担租役的农村产业"
+        },
+        {
+          "en": "A Greek theatre",
+          "zh-HK": "希臘劇場",
+          "zh-CN": "希腊剧场"
+        },
+        {
+          "en": "An Abbasid observatory",
+          "zh-HK": "阿拔斯天文台",
+          "zh-CN": "阿拔斯天文台"
+        },
+        {
+          "en": "A Hong Kong clan boat",
+          "zh-HK": "香港宗族船隻",
+          "zh-CN": "香港宗族船只"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The manor was the basic economic unit of much of medieval Europe.",
+        "zh-HK": "莊園是中古歐洲大部分地區的基本經濟單位。",
+        "zh-CN": "庄园是中古欧洲大部分地区的基本经济单位。"
+      }
+    },
+    {
+      "id": "t2-09",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "church",
+      "stem": {
+        "en": "What did monasteries preserve after Roman government collapsed in the West?",
+        "zh-HK": "西羅馬政權崩潰後，修道院保存了甚麼？",
+        "zh-CN": "西罗马政权崩溃后，修道院保存了什么？"
+      },
+      "options": [
+        {
+          "en": "Latin learning, by copying books",
+          "zh-HK": "透過抄書保存拉丁學問",
+          "zh-CN": "透过抄书保存拉丁学问"
+        },
+        {
+          "en": "Steam engines",
+          "zh-HK": "蒸汽機",
+          "zh-CN": "蒸汽机"
+        },
+        {
+          "en": "Printed daily newspapers",
+          "zh-HK": "印刷日報",
+          "zh-CN": "印刷日报"
+        },
+        {
+          "en": "The Indus script decipherment",
+          "zh-HK": "印度河文字的解讀",
+          "zh-CN": "印度河文字的解读"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Monks copied manuscripts when books were rare.",
+        "zh-HK": "書籍稀少時，修士抄寫抄本。",
+        "zh-CN": "书籍稀少时，修士抄写抄本。"
+      }
+    },
+    {
+      "id": "t2-10",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "church",
+      "stem": {
+        "en": "Which features belong to Gothic architecture?",
+        "zh-HK": "哪些特徵屬於哥德式建築？",
+        "zh-CN": "哪些特征属于哥特式建筑？"
+      },
+      "options": [
+        {
+          "en": "Pointed arches, ribbed vaults and large stained-glass windows",
+          "zh-HK": "尖拱、肋拱和大型彩色玻璃窗",
+          "zh-CN": "尖拱、肋拱和大型彩色玻璃窗"
+        },
+        {
+          "en": "Egyptian pyramids only",
+          "zh-HK": "只有埃及金字塔",
+          "zh-CN": "只有埃及金字塔"
+        },
+        {
+          "en": "Indus covered drains only",
+          "zh-HK": "只有印度河有蓋排水道",
+          "zh-CN": "只有印度河有盖排水道"
+        },
+        {
+          "en": "Roman concrete harbours only",
+          "zh-HK": "只有羅馬混凝土港口",
+          "zh-CN": "只有罗马混凝土港口"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Gothic churches used height and light as a religious and civic statement.",
+        "zh-HK": "哥德式教堂以高度和光線作為宗教與城市的宣示。",
+        "zh-CN": "哥特式教堂以高度和光线作为宗教与城市的宣示。"
+      }
+    },
+    {
+      "id": "t2-11",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "stem": {
+        "en": "Which Roman works are lasting engineering legacies?",
+        "zh-HK": "哪些羅馬工程是流傳後世的遺產？",
+        "zh-CN": "哪些罗马工程是流传后世的遗产？"
+      },
+      "options": [
+        {
+          "en": "Roads and aqueducts",
+          "zh-HK": "道路和水道",
+          "zh-CN": "道路和水道"
+        },
+        {
+          "en": "Oracle bones",
+          "zh-HK": "甲骨",
+          "zh-CN": "甲骨"
+        },
+        {
+          "en": "Bun mountains",
+          "zh-HK": "包山",
+          "zh-CN": "包山"
+        },
+        {
+          "en": "Cuneiform tablets only",
+          "zh-HK": "只有楔形文字泥板",
+          "zh-CN": "只有楔形文字泥板"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Roman roads and aqueducts showed large-scale organisation.",
+        "zh-HK": "羅馬道路和水道顯示大規模組織能力。",
+        "zh-CN": "罗马道路和水道显示大规模组织能力。"
+      }
+    },
+    {
+      "id": "t2-12",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "greece",
+      "stem": {
+        "en": "What did Greek philosophy ask about?",
+        "zh-HK": "希臘哲學追問甚麼？",
+        "zh-CN": "希腊哲学追问什么？"
+      },
+      "options": [
+        {
+          "en": "Nature, ethics and good government",
+          "zh-HK": "自然、倫理和良好管治",
+          "zh-CN": "自然、伦理和良好管治"
+        },
+        {
+          "en": "Only the price of silk",
+          "zh-HK": "只問絲綢價格",
+          "zh-CN": "只问丝绸价格"
+        },
+        {
+          "en": "Only medieval tithes",
+          "zh-HK": "只問中古什一稅",
+          "zh-CN": "只问中古什一税"
+        },
+        {
+          "en": "Only railway timetables",
+          "zh-HK": "只問鐵路時間表",
+          "zh-CN": "只问铁路时间表"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Thinkers such as Socrates questioned virtue and knowledge.",
+        "zh-HK": "蘇格拉底等思想家追問德性和知識。",
+        "zh-CN": "苏格拉底等思想家追问德性和知识。"
+      }
+    },
+    {
+      "id": "t2-13",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "feudal",
+      "stem": {
+        "en": "What did medieval universities such as Bologna, Paris and Oxford train?",
+        "zh-HK": "博洛尼亞、巴黎和牛津等中古大學培訓甚麼人？",
+        "zh-CN": "博洛尼亚、巴黎和牛津等中古大学培训什么人？"
+      },
+      "options": [
+        {
+          "en": "Clergy, lawyers and teachers",
+          "zh-HK": "教士、律師和教師",
+          "zh-CN": "教士、律师和教师"
+        },
+        {
+          "en": "Only Olympic athletes",
+          "zh-HK": "只有奧運運動員",
+          "zh-CN": "只有奥运运动员"
+        },
+        {
+          "en": "Only Shang diviners",
+          "zh-HK": "只有商代占卜者",
+          "zh-CN": "只有商代占卜者"
+        },
+        {
+          "en": "Only Tanka boat crews",
+          "zh-HK": "只有蜑家船民",
+          "zh-CN": "只有蜑家船民"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Universities grew from the 12th century and stayed linked to the Church.",
+        "zh-HK": "大學從 12 世紀起發展，並與教會保持聯繫。",
+        "zh-CN": "大学从 12 世纪起发展，并与教会保持联系。"
+      }
+    },
+    {
+      "id": "t2-14",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "medieval-life",
+      "stem": {
+        "en": "Who formed the majority in medieval western Europe?",
+        "zh-HK": "誰構成中古西歐的大多數？",
+        "zh-CN": "谁构成中古西欧的大多数？"
+      },
+      "options": [
+        {
+          "en": "Peasants",
+          "zh-HK": "農民",
+          "zh-CN": "农民"
+        },
+        {
+          "en": "University masters",
+          "zh-HK": "大學教師",
+          "zh-CN": "大学教师"
+        },
+        {
+          "en": "Crusader kings only",
+          "zh-HK": "只有十字軍國王",
+          "zh-CN": "只有十字军国王"
+        },
+        {
+          "en": "Roman senators",
+          "zh-HK": "羅馬元老",
+          "zh-CN": "罗马元老"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Most people were peasants who carried the heaviest labour.",
+        "zh-HK": "大多數人是負擔最重勞動的農民。",
+        "zh-CN": "大多数人是负担最重劳动的农民。"
+      }
+    },
+    {
+      "id": "t2-15",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "classical-overview",
+      "stem": {
+        "en": "What happened in western Europe after 476?",
+        "zh-HK": "476 年之後西歐發生甚麼？",
+        "zh-CN": "476 年之后西欧发生什么？"
+      },
+      "options": [
+        {
+          "en": "The western emperor was deposed and a more fragmented medieval order followed",
+          "zh-HK": "西羅馬皇帝被廢，其後出現較分裂的中古秩序",
+          "zh-CN": "西罗马皇帝被废，其后出现较分裂的中古秩序"
+        },
+        {
+          "en": "Athens invented democracy that same year",
+          "zh-HK": "雅典在同一年發明民主",
+          "zh-CN": "雅典在同一年发明民主"
+        },
+        {
+          "en": "The Shang began writing on oracle bones",
+          "zh-HK": "商代開始在甲骨上書寫",
+          "zh-CN": "商代开始在甲骨上书写"
+        },
+        {
+          "en": "Hong Kong became a British colony",
+          "zh-HK": "香港成為英國殖民地",
+          "zh-CN": "香港成为英国殖民地"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "476 is a conventional marker for the end of the western Roman Empire.",
+        "zh-HK": "476 年是西羅馬帝國結束的慣用標誌。",
+        "zh-CN": "476 年是西罗马帝国结束的惯用标志。"
+      }
+    },
+    {
+      "id": "t2-16",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "stem": {
+        "en": "Which calendar did Julius Caesar introduce?",
+        "zh-HK": "凱撒頒行哪一種曆法？",
+        "zh-CN": "凯撒颁行哪一种历法？"
+      },
+      "options": [
+        {
+          "en": "The Julian calendar",
+          "zh-HK": "儒略曆",
+          "zh-CN": "儒略历"
+        },
+        {
+          "en": "The Islamic lunar calendar only",
+          "zh-HK": "只有伊斯蘭陰曆",
+          "zh-CN": "只有伊斯兰阴历"
+        },
+        {
+          "en": "The French revolutionary calendar",
+          "zh-HK": "法國革命曆",
+          "zh-CN": "法国革命历"
+        },
+        {
+          "en": "A modern school timetable",
+          "zh-HK": "現代學校時間表",
+          "zh-CN": "现代学校时间表"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Julian calendar organised the year later Europe inherited.",
+        "zh-HK": "儒略曆整理了後來歐洲承繼的年份。",
+        "zh-CN": "儒略历整理了后来欧洲承继的年份。"
+      }
+    },
+    {
+      "id": "t3-01",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "islam-founding",
+      "stem": {
+        "en": "Where and when did Islam begin?",
+        "zh-HK": "伊斯蘭教在何時何地興起？",
+        "zh-CN": "伊斯兰教在何时何地兴起？"
+      },
+      "options": [
+        {
+          "en": "In Arabia in the early 7th century",
+          "zh-HK": "7 世紀初的阿拉伯",
+          "zh-CN": "7 世纪初的阿拉伯"
+        },
+        {
+          "en": "In Rome in 27 BCE",
+          "zh-HK": "公元前 27 年的羅馬",
+          "zh-CN": "公元前 27 年的罗马"
+        },
+        {
+          "en": "In Anyang in the Shang period",
+          "zh-HK": "商代的安陽",
+          "zh-CN": "商代的安阳"
+        },
+        {
+          "en": "In Paris in 1789",
+          "zh-HK": "1789 年的巴黎",
+          "zh-CN": "1789 年的巴黎"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Muhammad preached in Mecca in the early 7th century.",
+        "zh-HK": "穆罕默德於 7 世紀初在麥加傳教。",
+        "zh-CN": "穆罕默德于 7 世纪初在麦加传教。"
+      }
+    },
+    {
+      "id": "t3-02",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "islam-founding",
+      "stem": {
+        "en": "What is the Hijra?",
+        "zh-HK": "甚麼是希吉拉？",
+        "zh-CN": "什么是希吉拉？"
+      },
+      "options": [
+        {
+          "en": "Muhammad’s journey from Mecca to Medina in 622",
+          "zh-HK": "622 年穆罕默德從麥加遷往麥地那",
+          "zh-CN": "622 年穆罕默德从麦加迁往麦地那"
+        },
+        {
+          "en": "A Roman triumph",
+          "zh-HK": "羅馬凱旋式",
+          "zh-CN": "罗马凯旋式"
+        },
+        {
+          "en": "A Shang hunt",
+          "zh-HK": "商代狩獵",
+          "zh-CN": "商代狩猎"
+        },
+        {
+          "en": "A Cheung Chau bun scramble",
+          "zh-HK": "長洲搶包山",
+          "zh-CN": "长洲抢包山"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Hijra begins the Islamic calendar.",
+        "zh-HK": "希吉拉開始伊斯蘭曆。",
+        "zh-CN": "希吉拉开始伊斯兰历。"
+      }
+    },
+    {
+      "id": "t3-03",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "islam-founding",
+      "stem": {
+        "en": "Which list matches the Five Pillars of Islam?",
+        "zh-HK": "哪一項符合伊斯蘭教的五功？",
+        "zh-CN": "哪一项符合伊斯兰教的五功？"
+      },
+      "options": [
+        {
+          "en": "Faith, prayer, alms, fasting and pilgrimage",
+          "zh-HK": "唸功、拜功、課功、齋戒和朝覲",
+          "zh-CN": "念功、拜功、课功、斋戒和朝觐"
+        },
+        {
+          "en": "Five Roman emperors",
+          "zh-HK": "五位羅馬皇帝",
+          "zh-CN": "五位罗马皇帝"
+        },
+        {
+          "en": "Five Greek city-states only",
+          "zh-HK": "只有五個希臘城邦",
+          "zh-CN": "只有五个希腊城邦"
+        },
+        {
+          "en": "Five Hong Kong clans only",
+          "zh-HK": "只有香港五大姓族",
+          "zh-CN": "只有香港五大姓族"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Five Pillars are the core duties of Muslim practice.",
+        "zh-HK": "五功是穆斯林實踐的核心義務。",
+        "zh-CN": "五功是穆斯林实践的核心义务。"
+      }
+    },
+    {
+      "id": "t3-04",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "eurasia-contact",
+      "stem": {
+        "en": "What did Pope Urban II call for in 1095?",
+        "zh-HK": "1095 年教宗烏爾班二世號召甚麼？",
+        "zh-CN": "1095 年教宗乌尔班二世号召什么？"
+      },
+      "options": [
+        {
+          "en": "The First Crusade",
+          "zh-HK": "第一次十字軍東征",
+          "zh-CN": "第一次十字军东征"
+        },
+        {
+          "en": "The building of the Parthenon",
+          "zh-HK": "興建帕特農神廟",
+          "zh-CN": "兴建帕特农神庙"
+        },
+        {
+          "en": "The founding of Harappa",
+          "zh-HK": "建立哈拉巴",
+          "zh-CN": "建立哈拉巴"
+        },
+        {
+          "en": "The Song examination system",
+          "zh-HK": "宋代科舉",
+          "zh-CN": "宋代科举"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Crusades were a major medieval contact through war.",
+        "zh-HK": "十字軍東征是中古透過戰爭的重要接觸。",
+        "zh-CN": "十字军东征是中古透过战争的重要接触。"
+      }
+    },
+    {
+      "id": "t3-05",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "eurasia-contact",
+      "stem": {
+        "en": "What did the Silk Road carry?",
+        "zh-HK": "絲綢之路運送甚麼？",
+        "zh-CN": "丝绸之路运送什么？"
+      },
+      "options": [
+        {
+          "en": "Goods and ideas across Central Asia",
+          "zh-HK": "橫越中亞的貨物和觀念",
+          "zh-CN": "横越中亚的货物和观念"
+        },
+        {
+          "en": "Only Olympic torches",
+          "zh-HK": "只有奧運火炬",
+          "zh-CN": "只有奥运火炬"
+        },
+        {
+          "en": "Only Nile floodwater",
+          "zh-HK": "只有尼羅河洪水",
+          "zh-CN": "只有尼罗河洪水"
+        },
+        {
+          "en": "Only Gothic glass",
+          "zh-HK": "只有哥德式玻璃",
+          "zh-CN": "只有哥特式玻璃"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Silk Road was a land network of exchange.",
+        "zh-HK": "絲綢之路是陸上交流網絡。",
+        "zh-CN": "丝绸之路是陆上交流网络。"
+      }
+    },
+    {
+      "id": "t3-06",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "eurasia-contact",
+      "stem": {
+        "en": "What was the Maritime Silk Road?",
+        "zh-HK": "甚麼是海上絲綢之路？",
+        "zh-CN": "什么是海上丝绸之路？"
+      },
+      "options": [
+        {
+          "en": "Sea routes linking Chinese ports with Southeast Asia, India and the Islamic world",
+          "zh-HK": "連結中國港口與東南亞、印度和伊斯蘭世界的海路",
+          "zh-CN": "连结中国港口与东南亚、印度和伊斯兰世界的海路"
+        },
+        {
+          "en": "A Roman road in Italy",
+          "zh-HK": "意大利的一條羅馬道路",
+          "zh-CN": "意大利的一条罗马道路"
+        },
+        {
+          "en": "A path inside a pyramid",
+          "zh-HK": "金字塔內的通道",
+          "zh-CN": "金字塔内的通道"
+        },
+        {
+          "en": "A medieval manor lane",
+          "zh-HK": "中古莊園小徑",
+          "zh-CN": "中古庄园小径"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Sea trade was as important as land routes for Eurasian contact.",
+        "zh-HK": "對歐亞接觸來說，海路貿易與陸路同樣重要。",
+        "zh-CN": "对欧亚接触来说，海路贸易与陆路同样重要。"
+      }
+    },
+    {
+      "id": "t3-07",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "achievements",
+      "stem": {
+        "en": "What was the House of Wisdom?",
+        "zh-HK": "甚麼是智慧宮？",
+        "zh-CN": "什么是智慧宫？"
+      },
+      "options": [
+        {
+          "en": "A Baghdad centre of translation and learning",
+          "zh-HK": "巴格達的翻譯和學術中心",
+          "zh-CN": "巴格达的翻译和学术中心"
+        },
+        {
+          "en": "A Spartan barracks",
+          "zh-HK": "斯巴達兵營",
+          "zh-CN": "斯巴达兵营"
+        },
+        {
+          "en": "A Hong Kong clan hall",
+          "zh-HK": "香港祠堂",
+          "zh-CN": "香港祠堂"
+        },
+        {
+          "en": "An Egyptian tomb",
+          "zh-HK": "埃及陵墓",
+          "zh-CN": "埃及陵墓"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Scholars translated Greek, Persian and Indian works into Arabic.",
+        "zh-HK": "學者把希臘、波斯和印度著作譯成阿拉伯文。",
+        "zh-CN": "学者把希腊、波斯和印度著作译成阿拉伯文。"
+      }
+    },
+    {
+      "id": "t3-08",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "achievements",
+      "stem": {
+        "en": "Who wrote a major treatise later known in Europe as algebra?",
+        "zh-HK": "誰撰寫後來在歐洲稱為代數的重要著作？",
+        "zh-CN": "谁撰写后来在欧洲称为代数的重要著作？"
+      },
+      "options": [
+        {
+          "en": "Al-Khwarizmi",
+          "zh-HK": "花拉子米",
+          "zh-CN": "花拉子米"
+        },
+        {
+          "en": "Pericles",
+          "zh-HK": "伯里克利",
+          "zh-CN": "伯里克利"
+        },
+        {
+          "en": "Khufu",
+          "zh-HK": "胡夫",
+          "zh-CN": "胡夫"
+        },
+        {
+          "en": "Tang Fu-hip",
+          "zh-HK": "鄧符協",
+          "zh-CN": "邓符协"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Al-Khwarizmi worked in Abbasid Baghdad.",
+        "zh-HK": "花拉子米在阿拔斯巴格達工作。",
+        "zh-CN": "花拉子米在阿拔斯巴格达工作。"
+      }
+    },
+    {
+      "id": "t3-09",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "achievements",
+      "stem": {
+        "en": "Whose Canon of Medicine remained a European textbook until the 17th century?",
+        "zh-HK": "誰的《醫典》直至 17 世紀仍是歐洲教科書？",
+        "zh-CN": "谁的《医典》直至 17 世纪仍是欧洲教科书？"
+      },
+      "options": [
+        {
+          "en": "Ibn Sina",
+          "zh-HK": "伊本西那",
+          "zh-CN": "伊本西那"
+        },
+        {
+          "en": "Julius Caesar",
+          "zh-HK": "凱撒",
+          "zh-CN": "凯撒"
+        },
+        {
+          "en": "Cleisthenes",
+          "zh-HK": "克里斯提尼",
+          "zh-CN": "克里斯提尼"
+        },
+        {
+          "en": "Yu the Great",
+          "zh-HK": "大禹",
+          "zh-CN": "大禹"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Guide notes the long European use of Ibn Sina’s Canon.",
+        "zh-HK": "課程指引指出伊本西那《醫典》在歐洲長期使用。",
+        "zh-CN": "课程指引指出伊本西那《医典》在欧洲长期使用。"
+      }
+    },
+    {
+      "id": "t3-10",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "eurasia-contact",
+      "stem": {
+        "en": "Who recovered Jerusalem in 1187?",
+        "zh-HK": "誰在 1187 年收復耶路撒冷？",
+        "zh-CN": "谁在 1187 年收复耶路撒冷？"
+      },
+      "options": [
+        {
+          "en": "Saladin",
+          "zh-HK": "薩拉丁",
+          "zh-CN": "萨拉丁"
+        },
+        {
+          "en": "Augustus",
+          "zh-HK": "奧古斯都",
+          "zh-CN": "奥古斯都"
+        },
+        {
+          "en": "Hammurabi",
+          "zh-HK": "漢模拉比",
+          "zh-CN": "汉谟拉比"
+        },
+        {
+          "en": "Charlemagne",
+          "zh-HK": "查理曼",
+          "zh-CN": "查理曼"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Saladin defeated crusaders at Hattin and recovered Jerusalem.",
+        "zh-HK": "薩拉丁在哈丁擊敗十字軍並收復耶路撒冷。",
+        "zh-CN": "萨拉丁在哈丁击败十字军并收复耶路撒冷。"
+      }
+    },
+    {
+      "id": "t3-11",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "pre-medieval",
+      "stem": {
+        "en": "How did Alexander the Great spread Greek culture?",
+        "zh-HK": "亞歷山大大帝怎樣傳播希臘文化？",
+        "zh-CN": "亚历山大大帝怎样传播希腊文化？"
+      },
+      "options": [
+        {
+          "en": "By conquering the Persian Empire and founding Greek cities",
+          "zh-HK": "征服波斯帝國並建立希臘城市",
+          "zh-CN": "征服波斯帝国并建立希腊城市"
+        },
+        {
+          "en": "By inventing cuneiform",
+          "zh-HK": "發明楔形文字",
+          "zh-CN": "发明楔形文字"
+        },
+        {
+          "en": "By building Cheung Chau bun mountains",
+          "zh-HK": "興建長洲包山",
+          "zh-CN": "兴建长洲包山"
+        },
+        {
+          "en": "By writing the Twelve Tables",
+          "zh-HK": "撰寫《十二銅表法》",
+          "zh-CN": "撰写《十二铜表法》"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "This belongs to the Extended Part on pre-medieval contact.",
+        "zh-HK": "這屬於中古以前接觸的延伸部分。",
+        "zh-CN": "这属于中古以前接触的延伸部分。"
+      }
+    },
+    {
+      "id": "t3-12",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "islam-founding",
+      "stem": {
+        "en": "What do Muslims regard the Quran as?",
+        "zh-HK": "穆斯林視《古蘭經》為何？",
+        "zh-CN": "穆斯林视《古兰经》为何？"
+      },
+      "options": [
+        {
+          "en": "God’s revelation to Muhammad",
+          "zh-HK": "真主對穆罕默德的啟示",
+          "zh-CN": "真主对穆罕默德的启示"
+        },
+        {
+          "en": "A Roman law code",
+          "zh-HK": "羅馬法典",
+          "zh-CN": "罗马法典"
+        },
+        {
+          "en": "A Shang hunting record",
+          "zh-HK": "商代狩獵紀錄",
+          "zh-CN": "商代狩猎纪录"
+        },
+        {
+          "en": "A medieval manor account",
+          "zh-HK": "中古莊園帳冊",
+          "zh-CN": "中古庄园帐册"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Quran is the holy scripture of Islam.",
+        "zh-HK": "《古蘭經》是伊斯蘭教的經典。",
+        "zh-CN": "《古兰经》是伊斯兰教的经典。"
+      }
+    },
+    {
+      "id": "t3-13",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "achievements",
+      "stem": {
+        "en": "What happened to Baghdad in 1258?",
+        "zh-HK": "1258 年巴格達發生甚麼？",
+        "zh-CN": "1258 年巴格达发生什么？"
+      },
+      "options": [
+        {
+          "en": "Mongol forces captured the city and ended Abbasid rule there",
+          "zh-HK": "蒙古軍隊攻佔該城，結束當地阿拔斯統治",
+          "zh-CN": "蒙古军队攻占该城，结束当地阿拔斯统治"
+        },
+        {
+          "en": "Athens became a democracy",
+          "zh-HK": "雅典成為民主政體",
+          "zh-CN": "雅典成为民主政体"
+        },
+        {
+          "en": "The first Olympics were held",
+          "zh-HK": "舉行首屆奧運會",
+          "zh-CN": "举行首届奥运会"
+        },
+        {
+          "en": "Hong Kong’s ICH list was published",
+          "zh-HK": "公布香港非遺名錄",
+          "zh-CN": "公布香港非遗名录"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1258 closed a major chapter of Abbasid power in Baghdad.",
+        "zh-HK": "1258 年結束巴格達阿拔斯權力的重要一章。",
+        "zh-CN": "1258 年结束巴格达阿拔斯权力的重要一章。"
+      }
+    },
+    {
+      "id": "t3-14",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "eurasia-contact",
+      "stem": {
+        "en": "Why should students not treat war as the only Europe–Asia contact?",
+        "zh-HK": "學生為甚麼不應把戰爭當作唯一的歐亞接觸？",
+        "zh-CN": "学生为什么不应把战争当作唯一的欧亚接触？"
+      },
+      "options": [
+        {
+          "en": "Trade by Arab and other merchants also moved goods and ideas",
+          "zh-HK": "阿拉伯及其他商人的貿易也運送貨物和觀念",
+          "zh-CN": "阿拉伯及其他商人的贸易也运送货物和观念"
+        },
+        {
+          "en": "There was never any war",
+          "zh-HK": "從來沒有戰爭",
+          "zh-CN": "从来没有战争"
+        },
+        {
+          "en": "Europe and Asia never met",
+          "zh-HK": "歐洲與亞洲從未相遇",
+          "zh-CN": "欧洲与亚洲从未相遇"
+        },
+        {
+          "en": "Only modern aircraft created contact",
+          "zh-HK": "只有現代飛機才造成接觸",
+          "zh-CN": "只有现代飞机才造成接触"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Guide names both wars and trade.",
+        "zh-HK": "課程指引同時點名戰爭與貿易。",
+        "zh-CN": "课程指引同时点名战争与贸易。"
+      }
+    },
+    {
+      "id": "t4-01",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "Which families are the Five Great Clans of the New Territories?",
+        "zh-HK": "新界五大姓族是哪些家族？",
+        "zh-CN": "新界五大姓族是哪些家族？"
+      },
+      "options": [
+        {
+          "en": "Tang, Hau, Pang, Liu and Man",
+          "zh-HK": "鄧、侯、彭、廖、文",
+          "zh-CN": "邓、侯、彭、廖、文"
+        },
+        {
+          "en": "Only Roman patricians",
+          "zh-HK": "只有羅馬貴族",
+          "zh-CN": "只有罗马贵族"
+        },
+        {
+          "en": "Only Spartan kings",
+          "zh-HK": "只有斯巴達國王",
+          "zh-CN": "只有斯巴达国王"
+        },
+        {
+          "en": "Only Abbasid caliphs",
+          "zh-HK": "只有阿拔斯哈里發",
+          "zh-CN": "只有阿拔斯哈里发"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Five Great Clans settled New Territories plains from Song–Yuan times.",
+        "zh-HK": "五大姓族由宋元時期起在新界平原定居。",
+        "zh-CN": "五大姓族由宋元时期起在新界平原定居。"
+      }
+    },
+    {
+      "id": "t4-02",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "Why are the Five Great Clans often called Punti?",
+        "zh-HK": "五大姓族為甚麼常被稱為本地人？",
+        "zh-CN": "五大姓族为什么常被称为本地人？"
+      },
+      "options": [
+        {
+          "en": "They arrived earlier than later migrant groups",
+          "zh-HK": "他們比後來的移民群體更早到達",
+          "zh-CN": "他们比后来的移民群体更早到达"
+        },
+        {
+          "en": "They came from Sparta",
+          "zh-HK": "他們來自斯巴達",
+          "zh-CN": "他们来自斯巴达"
+        },
+        {
+          "en": "They lived only in Rome",
+          "zh-HK": "他們只住在羅馬",
+          "zh-CN": "他们只住在罗马"
+        },
+        {
+          "en": "They arrived after 1997",
+          "zh-HK": "他們在 1997 年之後才到達",
+          "zh-CN": "他们在 1997 年之后才到达"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Punti means local people in this historical contrast.",
+        "zh-HK": "在這個歷史對比中，本地人指較早定居的群體。",
+        "zh-CN": "在这个历史对比中，本地人指较早定居的群体。"
+      }
+    },
+    {
+      "id": "t4-03",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "How did the Tanka mainly live?",
+        "zh-HK": "蜑家主要怎樣生活？",
+        "zh-CN": "蜑家主要怎样生活？"
+      },
+      "options": [
+        {
+          "en": "On boats, fishing",
+          "zh-HK": "住在船上捕魚",
+          "zh-CN": "住在船上捕鱼"
+        },
+        {
+          "en": "In Gothic cathedrals",
+          "zh-HK": "住在哥德式主教座堂",
+          "zh-CN": "住在哥特式主教座堂"
+        },
+        {
+          "en": "In Egyptian pyramids",
+          "zh-HK": "住在埃及金字塔",
+          "zh-CN": "住在埃及金字塔"
+        },
+        {
+          "en": "In Roman Senate houses",
+          "zh-HK": "住在羅馬元老院",
+          "zh-CN": "住在罗马元老院"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Tanka, or boat people, were a major coastal community.",
+        "zh-HK": "蜑家又稱水上人，是重要的沿海社群。",
+        "zh-CN": "蜑家又称水上人，是重要的沿海社群。"
+      }
+    },
+    {
+      "id": "t4-04",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "Which group often farmed hill land after moving into Hong Kong in larger numbers in the Qing period?",
+        "zh-HK": "哪一群體在清代較多遷入香港後往往耕種山地？",
+        "zh-CN": "哪一群体在清代较多迁入香港后往往耕种山地？"
+      },
+      "options": [
+        {
+          "en": "Hakka",
+          "zh-HK": "客家",
+          "zh-CN": "客家"
+        },
+        {
+          "en": "Roman senators",
+          "zh-HK": "羅馬元老",
+          "zh-CN": "罗马元老"
+        },
+        {
+          "en": "Sumerian priests",
+          "zh-HK": "蘇美爾祭司",
+          "zh-CN": "苏美尔祭司"
+        },
+        {
+          "en": "Athenian jurors",
+          "zh-HK": "雅典陪審員",
+          "zh-CN": "雅典陪审员"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Hakka settlement is part of Topic 4’s major groups.",
+        "zh-HK": "客家定居是課題 4 主要民系的一部分。",
+        "zh-CN": "客家定居是课题 4 主要民系的一部分。"
+      }
+    },
+    {
+      "id": "t4-05",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "Which festival is centred on Pak Tai Temple, bun mountains and Piu Sik?",
+        "zh-HK": "哪項節慶以北帝廟、包山和飄色為中心？",
+        "zh-CN": "哪项节庆以北帝庙、包山和飘色为中心？"
+      },
+      "options": [
+        {
+          "en": "Cheung Chau Jiao Festival",
+          "zh-HK": "長洲太平清醮",
+          "zh-CN": "长洲太平清醮"
+        },
+        {
+          "en": "Tai Hang Fire Dragon Dance",
+          "zh-HK": "大坑舞火龍",
+          "zh-CN": "大坑舞火龙"
+        },
+        {
+          "en": "The Olympic Games",
+          "zh-HK": "奧林匹克運動會",
+          "zh-CN": "奥林匹克运动会"
+        },
+        {
+          "en": "The First Crusade",
+          "zh-HK": "第一次十字軍",
+          "zh-CN": "第一次十字军"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Cheung Chau Jiao Festival is one of the four official heritage cases.",
+        "zh-HK": "長洲太平清醮是四個官方保育個案之一。",
+        "zh-CN": "长洲太平清醮是四个官方保育个案之一。"
+      }
+    },
+    {
+      "id": "t4-06",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "When is the Tai Hang Fire Dragon Dance held?",
+        "zh-HK": "大坑舞火龍在何時舉行？",
+        "zh-CN": "大坑舞火龙在何时举行？"
+      },
+      "options": [
+        {
+          "en": "At Mid-Autumn",
+          "zh-HK": "中秋",
+          "zh-CN": "中秋"
+        },
+        {
+          "en": "At the Olympic Games",
+          "zh-HK": "奧運會期間",
+          "zh-CN": "奥运会期间"
+        },
+        {
+          "en": "On the Roman New Year only",
+          "zh-HK": "只在羅馬新年",
+          "zh-CN": "只在罗马新年"
+        },
+        {
+          "en": "During Ramadan only",
+          "zh-HK": "只在齋月",
+          "zh-CN": "只在斋月"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Villagers parade an incense-stick dragon at Mid-Autumn.",
+        "zh-HK": "村民在中秋巡遊香枝火龍。",
+        "zh-CN": "村民在中秋巡游香枝火龙。"
+      }
+    },
+    {
+      "id": "t4-07",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "What happens in the Tai O Traditional Dragon Boat Parade?",
+        "zh-HK": "大澳端午龍舟遊涌進行甚麼？",
+        "zh-CN": "大澳端午龙舟游涌进行什么？"
+      },
+      "options": [
+        {
+          "en": "Fishing associations row deity statues through Tai O waters",
+          "zh-HK": "漁民團體划龍舟載神像遊經大澳水道",
+          "zh-CN": "渔民团体划龙舟载神像游经大澳水道"
+        },
+        {
+          "en": "Crusaders capture Jerusalem",
+          "zh-HK": "十字軍攻佔耶路撒冷",
+          "zh-CN": "十字军攻占耶路撒冷"
+        },
+        {
+          "en": "A pharaoh is buried",
+          "zh-HK": "法老下葬",
+          "zh-CN": "法老下葬"
+        },
+        {
+          "en": "The Twelve Tables are published",
+          "zh-HK": "公布《十二銅表法》",
+          "zh-CN": "公布《十二铜表法》"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The parade is a living fishing-community ritual.",
+        "zh-HK": "遊涌是活態的漁民社群儀式。",
+        "zh-CN": "游涌是活态的渔民社群仪式。"
+      }
+    },
+    {
+      "id": "t4-08",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "Who organises the Chiu Chow Hungry Ghost Festival in Hong Kong?",
+        "zh-HK": "香港潮人盂蘭勝會由誰舉辦？",
+        "zh-CN": "香港潮人盂兰胜会由谁举办？"
+      },
+      "options": [
+        {
+          "en": "The Hong Kong Chiu Chow community",
+          "zh-HK": "香港潮人社群",
+          "zh-CN": "香港潮人社群"
+        },
+        {
+          "en": "The Roman Senate",
+          "zh-HK": "羅馬元老院",
+          "zh-CN": "罗马元老院"
+        },
+        {
+          "en": "Shang diviners",
+          "zh-HK": "商代占卜者",
+          "zh-CN": "商代占卜者"
+        },
+        {
+          "en": "Spartan kings",
+          "zh-HK": "斯巴達國王",
+          "zh-CN": "斯巴达国王"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The festival shows Chiu Chow migrant networks in Hong Kong.",
+        "zh-HK": "這項節慶顯示香港潮人移民網絡。",
+        "zh-CN": "这项节庆显示香港潮人移民网络。"
+      }
+    },
+    {
+      "id": "t4-09",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "When were the four official festivals inscribed on China’s national ICH list?",
+        "zh-HK": "四項官方節慶何時列入中國國家級非遺名錄？",
+        "zh-CN": "四项官方节庆何时列入中国国家级非遗名录？"
+      },
+      "options": [
+        {
+          "en": "2011",
+          "zh-HK": "2011 年",
+          "zh-CN": "2011 年"
+        },
+        {
+          "en": "776 BCE",
+          "zh-HK": "公元前 776 年",
+          "zh-CN": "公元前 776 年"
+        },
+        {
+          "en": "622",
+          "zh-HK": "622 年",
+          "zh-CN": "622 年"
+        },
+        {
+          "en": "1841",
+          "zh-HK": "1841 年",
+          "zh-CN": "1841 年"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "In 2011 they entered China’s third national list of intangible cultural heritage.",
+        "zh-HK": "2011 年它們列入中國第三批國家級非物質文化遺產名錄。",
+        "zh-CN": "2011 年它们列入中国第三批国家级非物质文化遗产名录。"
+      }
+    },
+    {
+      "id": "t4-10",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "Which place is closely associated with the Tang clan?",
+        "zh-HK": "哪一處與鄧族關係密切？",
+        "zh-CN": "哪一处与邓族关系密切？"
+      },
+      "options": [
+        {
+          "en": "Kam Tin",
+          "zh-HK": "錦田",
+          "zh-CN": "锦田"
+        },
+        {
+          "en": "Sparta",
+          "zh-HK": "斯巴達",
+          "zh-CN": "斯巴达"
+        },
+        {
+          "en": "Babylon",
+          "zh-HK": "巴比倫",
+          "zh-CN": "巴比伦"
+        },
+        {
+          "en": "Medina",
+          "zh-HK": "麥地那",
+          "zh-CN": "麦地那"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Kam Tin’s clan halls illustrate Punti settlement.",
+        "zh-HK": "錦田祠堂說明本地姓族定居。",
+        "zh-CN": "锦田祠堂说明本地姓族定居。"
+      }
+    },
+    {
+      "id": "t4-11",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage-compare",
+      "stem": {
+        "en": "What do the four heritage festivals share?",
+        "zh-HK": "四項保育節慶有何共通點？",
+        "zh-CN": "四项保育节庆有何共通点？"
+      },
+      "options": [
+        {
+          "en": "They are communal practices passed down by local organisers",
+          "zh-HK": "它們是由本地組織者傳承的社群實踐",
+          "zh-CN": "它们是由本地组织者传承的社群实践"
+        },
+        {
+          "en": "They are all Olympic events",
+          "zh-HK": "它們都是奧運項目",
+          "zh-CN": "它们都是奥运项目"
+        },
+        {
+          "en": "They were all invented in 2020",
+          "zh-HK": "它們都在 2020 年發明",
+          "zh-CN": "它们都在 2020 年发明"
+        },
+        {
+          "en": "They all take place in Rome",
+          "zh-HK": "它們都在羅馬舉行",
+          "zh-CN": "它们都在罗马举行"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Comparison shows shared community transmission and different symbols.",
+        "zh-HK": "比較顯示共同的社群傳承和不同的象徵。",
+        "zh-CN": "比较显示共同的社群传承和不同的象征。"
+      }
+    },
+    {
+      "id": "t4-12",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "Was early Hong Kong empty land before 1841?",
+        "zh-HK": "1841 年以前早期香港是否空地？",
+        "zh-CN": "1841 年以前早期香港是否空地？"
+      },
+      "options": [
+        {
+          "en": "No. Farming, fishing and clan organisation were already present",
+          "zh-HK": "不是。農耕、漁業和宗族組織早已存在",
+          "zh-CN": "不是。农耕、渔业和宗族组织早已存在"
+        },
+        {
+          "en": "Yes. No people lived there",
+          "zh-HK": "是。那裏沒有人居住",
+          "zh-CN": "是。那里没有人居住"
+        },
+        {
+          "en": "Yes, until the Crusades",
+          "zh-HK": "是，直至十字軍東征",
+          "zh-CN": "是，直至十字军东征"
+        },
+        {
+          "en": "Yes, until the Olympics",
+          "zh-HK": "是，直至奧運會",
+          "zh-CN": "是，直至奥运会"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Topic 4 asks students to find historical imprints of the Hong Kong region.",
+        "zh-HK": "課題 4 要求學生尋找香港地區的歷史印記。",
+        "zh-CN": "课题 4 要求学生寻找香港地区的历史印记。"
+      }
+    },
+    {
+      "id": "tl-01",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "greece",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "First Olympics, Cleisthenes’ reforms, Augustus as emperor",
+          "zh-HK": "首屆奧運會、克里斯提尼改革、奧古斯都稱帝",
+          "zh-CN": "首届奥运会、克里斯提尼改革、奥古斯都称帝"
+        },
+        {
+          "en": "Augustus, first Olympics, Cleisthenes",
+          "zh-HK": "奧古斯都、首屆奧運會、克里斯提尼",
+          "zh-CN": "奥古斯都、首届奥运会、克里斯提尼"
+        },
+        {
+          "en": "Cleisthenes, Augustus, first Olympics",
+          "zh-HK": "克里斯提尼、奧古斯都、首屆奧運會",
+          "zh-CN": "克里斯提尼、奥古斯都、首届奥运会"
+        },
+        {
+          "en": "Augustus, Cleisthenes, first Olympics",
+          "zh-HK": "奧古斯都、克里斯提尼、首屆奧運會",
+          "zh-CN": "奥古斯都、克里斯提尼、首届奥运会"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "776 BCE, 508 BCE and 27 BCE give that order.",
+        "zh-HK": "公元前 776、508 和 27 年構成這個次序。",
+        "zh-CN": "公元前 776、508 和 27 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "olympics",
+          "cleisthenes",
+          "augustus"
+        ]
+      }
+    },
+    {
+      "id": "tl-02",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "islam-founding",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Hijra, Muhammad’s death, First Crusade",
+          "zh-HK": "希吉拉、穆罕默德去世、第一次十字軍",
+          "zh-CN": "希吉拉、穆罕默德去世、第一次十字军"
+        },
+        {
+          "en": "First Crusade, Hijra, Muhammad’s death",
+          "zh-HK": "第一次十字軍、希吉拉、穆罕默德去世",
+          "zh-CN": "第一次十字军、希吉拉、穆罕默德去世"
+        },
+        {
+          "en": "Muhammad’s death, First Crusade, Hijra",
+          "zh-HK": "穆罕默德去世、第一次十字軍、希吉拉",
+          "zh-CN": "穆罕默德去世、第一次十字军、希吉拉"
+        },
+        {
+          "en": "First Crusade, Muhammad’s death, Hijra",
+          "zh-HK": "第一次十字軍、穆罕默德去世、希吉拉",
+          "zh-CN": "第一次十字军、穆罕默德去世、希吉拉"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "622, 632 and 1095 give that order.",
+        "zh-HK": "622、632 和 1095 年構成這個次序。",
+        "zh-CN": "622、632 和 1095 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "hijra",
+          "muhammad-dies",
+          "first-crusade"
+        ]
+      }
+    },
+    {
+      "id": "tl-03",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "fertile-crescent",
+      "stem": {
+        "en": "Which came first?",
+        "zh-HK": "哪一項最早？",
+        "zh-CN": "哪一项最早？"
+      },
+      "options": [
+        {
+          "en": "Sumerian cities",
+          "zh-HK": "蘇美爾城市",
+          "zh-CN": "苏美尔城市"
+        },
+        {
+          "en": "The Twelve Tables",
+          "zh-HK": "《十二銅表法》",
+          "zh-CN": "《十二铜表法》"
+        },
+        {
+          "en": "The Hijra",
+          "zh-HK": "希吉拉",
+          "zh-CN": "希吉拉"
+        },
+        {
+          "en": "The 2011 ICH inscription",
+          "zh-HK": "2011 年非遺列入",
+          "zh-CN": "2011 年非遗列入"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Sumerian cities rose in the 4th millennium BCE, long before Rome, Islam or modern heritage lists.",
+        "zh-HK": "蘇美爾城市興起於公元前 4 千紀，遠早於羅馬、伊斯蘭或現代保育名錄。",
+        "zh-CN": "苏美尔城市兴起于公元前 4 千纪，远早于罗马、伊斯兰或现代保育名录。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "sumer-cities",
+          "twelve-tables",
+          "hijra",
+          "ich-2011"
+        ]
+      }
+    },
+    {
+      "id": "tl-04",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Roman Republic, Twelve Tables, Augustus",
+          "zh-HK": "羅馬共和國、《十二銅表法》、奧古斯都",
+          "zh-CN": "罗马共和国、《十二铜表法》、奥古斯都"
+        },
+        {
+          "en": "Augustus, Twelve Tables, Republic",
+          "zh-HK": "奧古斯都、《十二銅表法》、共和國",
+          "zh-CN": "奥古斯都、《十二铜表法》、共和国"
+        },
+        {
+          "en": "Twelve Tables, Augustus, Republic",
+          "zh-HK": "《十二銅表法》、奧古斯都、共和國",
+          "zh-CN": "《十二铜表法》、奥古斯都、共和国"
+        },
+        {
+          "en": "Augustus, Republic, Twelve Tables",
+          "zh-HK": "奧古斯都、共和國、《十二銅表法》",
+          "zh-CN": "奥古斯都、共和国、《十二铜表法》"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Tradition dates the Republic to 509 BCE, the Tables to about 451 BCE, and Augustus to 27 BCE.",
+        "zh-HK": "傳統把共和國定於公元前 509 年，銅表法約公元前 451 年，奧古斯都公元前 27 年。",
+        "zh-CN": "传统把共和国定于公元前 509 年，铜表法约公元前 451 年，奥古斯都公元前 27 年。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "roman-republic",
+          "twelve-tables",
+          "augustus"
+        ]
+      }
+    },
+    {
+      "id": "tl-05",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "eurasia-contact",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "First Crusade, capture of Jerusalem, Saladin recovers Jerusalem",
+          "zh-HK": "第一次十字軍、攻佔耶路撒冷、薩拉丁收復耶路撒冷",
+          "zh-CN": "第一次十字军、攻占耶路撒冷、萨拉丁收复耶路撒冷"
+        },
+        {
+          "en": "Saladin, First Crusade, capture of Jerusalem",
+          "zh-HK": "薩拉丁、第一次十字軍、攻佔耶路撒冷",
+          "zh-CN": "萨拉丁、第一次十字军、攻占耶路撒冷"
+        },
+        {
+          "en": "Capture of Jerusalem, Saladin, First Crusade",
+          "zh-HK": "攻佔耶路撒冷、薩拉丁、第一次十字軍",
+          "zh-CN": "攻占耶路撒冷、萨拉丁、第一次十字军"
+        },
+        {
+          "en": "Saladin, capture of Jerusalem, First Crusade",
+          "zh-HK": "薩拉丁、攻佔耶路撒冷、第一次十字軍",
+          "zh-CN": "萨拉丁、攻占耶路撒冷、第一次十字军"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1095, 1099 and 1187 give that order.",
+        "zh-HK": "1095、1099 和 1187 年構成這個次序。",
+        "zh-CN": "1095、1099 和 1187 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "first-crusade",
+          "jerusalem-1099",
+          "saladin"
+        ]
+      }
+    },
+    {
+      "id": "tl-06",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "Which event is later?",
+        "zh-HK": "哪一事件較晚？",
+        "zh-CN": "哪一事件较晚？"
+      },
+      "options": [
+        {
+          "en": "The 2011 national ICH inscription",
+          "zh-HK": "2011 年國家級非遺列入",
+          "zh-CN": "2011 年国家级非遗列入"
+        },
+        {
+          "en": "The Song founding in 960",
+          "zh-HK": "960 年宋朝建立",
+          "zh-CN": "960 年宋朝建立"
+        },
+        {
+          "en": "The Tai Hang plague tradition of 1880",
+          "zh-HK": "1880 年大坑瘟疫傳統",
+          "zh-CN": "1880 年大坑瘟疫传统"
+        },
+        {
+          "en": "The Yuan unification in 1279",
+          "zh-HK": "1279 年元朝統一",
+          "zh-CN": "1279 年元朝统一"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "2011 is later than the Song, Yuan and 1880.",
+        "zh-HK": "2011 年晚於宋、元和 1880 年。",
+        "zh-CN": "2011 年晚于宋、元和 1880 年。"
+      },
+      "timeline": {
+        "skill": "connection",
+        "eventIds": [
+          "song-founded",
+          "tai-hang-1880",
+          "ich-2011"
+        ]
+      }
+    },
+    {
+      "id": "tl-07",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "nile",
+      "stem": {
+        "en": "Which pair is in the correct time order?",
+        "zh-HK": "哪一對符合正確時序？",
+        "zh-CN": "哪一对符合正确时序？"
+      },
+      "options": [
+        {
+          "en": "Unification of Egypt, then Khufu’s pyramid",
+          "zh-HK": "先統一埃及，後建胡夫金字塔",
+          "zh-CN": "先统一埃及，后建胡夫金字塔"
+        },
+        {
+          "en": "Khufu’s pyramid, then unification of Egypt",
+          "zh-HK": "先建胡夫金字塔，後統一埃及",
+          "zh-CN": "先建胡夫金字塔，后统一埃及"
+        },
+        {
+          "en": "The Hijra, then Khufu’s pyramid",
+          "zh-HK": "先希吉拉，後胡夫金字塔",
+          "zh-CN": "先希吉拉，后胡夫金字塔"
+        },
+        {
+          "en": "The ICH list, then unification of Egypt",
+          "zh-HK": "先非遺名錄，後統一埃及",
+          "zh-CN": "先非遗名录，后统一埃及"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Traditional unification is about 3100 BCE; Khufu’s pyramid is about 2560 BCE.",
+        "zh-HK": "傳統統一約在公元前 3100 年；胡夫金字塔約在公元前 2560 年。",
+        "zh-CN": "传统统一约在公元前 3100 年；胡夫金字塔约在公元前 2560 年。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "egypt-unify",
+          "khufu"
+        ]
+      }
+    },
+    {
+      "id": "tl-08",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "church",
+      "stem": {
+        "en": "Which came later?",
+        "zh-HK": "哪一項較晚？",
+        "zh-CN": "哪一项较晚？"
+      },
+      "options": [
+        {
+          "en": "Gothic building at Saint-Denis",
+          "zh-HK": "聖德尼的哥德式建築",
+          "zh-CN": "圣德尼的哥特式建筑"
+        },
+        {
+          "en": "The Parthenon",
+          "zh-HK": "帕特農神廟",
+          "zh-CN": "帕特农神庙"
+        },
+        {
+          "en": "The first Olympics",
+          "zh-HK": "首屆奧運會",
+          "zh-CN": "首届奥运会"
+        },
+        {
+          "en": "The Twelve Tables",
+          "zh-HK": "《十二銅表法》",
+          "zh-CN": "《十二铜表法》"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Saint-Denis is dated to 1144; the Greek and Roman events are BCE.",
+        "zh-HK": "聖德尼的年代是 1144 年；希臘和羅馬事件在公元前。",
+        "zh-CN": "圣德尼的年代是 1144 年；希腊和罗马事件在公元前。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "parthenon",
+          "gothic-rise"
+        ]
+      }
+    },
+    {
+      "id": "mp-01",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "civilisations",
+      "stem": {
+        "en": "On the river-valley map, which civilisation lies farthest east?",
+        "zh-HK": "在河谷地圖上，哪個文明最偏東？",
+        "zh-CN": "在河谷地图上，哪个文明最偏东？"
+      },
+      "options": [
+        {
+          "en": "Huanghe Valley",
+          "zh-HK": "黃河流域",
+          "zh-CN": "黄河流域"
+        },
+        {
+          "en": "Nile Valley",
+          "zh-HK": "尼羅河流域",
+          "zh-CN": "尼罗河流域"
+        },
+        {
+          "en": "Fertile Crescent",
+          "zh-HK": "新月沃土",
+          "zh-CN": "新月沃土"
+        },
+        {
+          "en": "Indus Valley",
+          "zh-HK": "印度河流域",
+          "zh-CN": "印度河流域"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Huanghe Valley is in north China, east of the other three.",
+        "zh-HK": "黃河流域在華北，位於其餘三者之東。",
+        "zh-CN": "黄河流域在华北，位于其余三者之东。"
+      },
+      "map": "rivers"
+    },
+    {
+      "id": "mp-02",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "nile",
+      "stem": {
+        "en": "Which river valley is in northeast Africa?",
+        "zh-HK": "哪個河谷位於東北非？",
+        "zh-CN": "哪个河谷位于东北非？"
+      },
+      "options": [
+        {
+          "en": "Nile Valley",
+          "zh-HK": "尼羅河流域",
+          "zh-CN": "尼罗河流域"
+        },
+        {
+          "en": "Huanghe Valley",
+          "zh-HK": "黃河流域",
+          "zh-CN": "黄河流域"
+        },
+        {
+          "en": "Indus Valley",
+          "zh-HK": "印度河流域",
+          "zh-CN": "印度河流域"
+        },
+        {
+          "en": "The Tiber only",
+          "zh-HK": "只有台伯河",
+          "zh-CN": "只有台伯河"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Egypt grew along the Nile in northeast Africa.",
+        "zh-HK": "埃及沿東北非的尼羅河發展。",
+        "zh-CN": "埃及沿东北非的尼罗河发展。"
+      },
+      "map": "rivers"
+    },
+    {
+      "id": "mp-03",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "greece",
+      "stem": {
+        "en": "On the Greece and Rome map, which city is on the Italian peninsula?",
+        "zh-HK": "在希臘與羅馬地圖上，哪座城市位於意大利半島？",
+        "zh-CN": "在希腊与罗马地图上，哪座城市位于意大利半岛？"
+      },
+      "options": [
+        {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        },
+        {
+          "en": "Athens",
+          "zh-HK": "雅典",
+          "zh-CN": "雅典"
+        },
+        {
+          "en": "Sparta",
+          "zh-HK": "斯巴達",
+          "zh-CN": "斯巴达"
+        },
+        {
+          "en": "Mecca",
+          "zh-HK": "麥加",
+          "zh-CN": "麦加"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Rome began in Italy; Athens and Sparta were Greek city-states.",
+        "zh-HK": "羅馬起初在意大利；雅典和斯巴達是希臘城邦。",
+        "zh-CN": "罗马起初在意大利；雅典和斯巴达是希腊城邦。"
+      },
+      "map": "greece-rome"
+    },
+    {
+      "id": "mp-04",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "feudal",
+      "stem": {
+        "en": "On the medieval Europe map, which city was the papal centre?",
+        "zh-HK": "在中古歐洲地圖上，哪座城市是教宗中心？",
+        "zh-CN": "在中古欧洲地图上，哪座城市是教宗中心？"
+      },
+      "options": [
+        {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        },
+        {
+          "en": "Oxford",
+          "zh-HK": "牛津",
+          "zh-CN": "牛津"
+        },
+        {
+          "en": "Anyang",
+          "zh-HK": "安陽",
+          "zh-CN": "安阳"
+        },
+        {
+          "en": "Tai O",
+          "zh-HK": "大澳",
+          "zh-CN": "大澳"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The pope’s seat remained in Rome.",
+        "zh-HK": "教宗駐地仍在羅馬。",
+        "zh-CN": "教宗驻地仍在罗马。"
+      },
+      "map": "medieval-europe"
+    },
+    {
+      "id": "mp-05",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "islam-founding",
+      "stem": {
+        "en": "On the Eurasia map, which city is on the Arabian Peninsula?",
+        "zh-HK": "在歐亞地圖上，哪座城市位於阿拉伯半島？",
+        "zh-CN": "在欧亚地图上，哪座城市位于阿拉伯半岛？"
+      },
+      "options": [
+        {
+          "en": "Mecca",
+          "zh-HK": "麥加",
+          "zh-CN": "麦加"
+        },
+        {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        },
+        {
+          "en": "Athens",
+          "zh-HK": "雅典",
+          "zh-CN": "雅典"
+        },
+        {
+          "en": "Kam Tin",
+          "zh-HK": "錦田",
+          "zh-CN": "锦田"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Mecca is in western Arabia.",
+        "zh-HK": "麥加位於阿拉伯西部。",
+        "zh-CN": "麦加位于阿拉伯西部。"
+      },
+      "map": "islamic-eurasia"
+    },
+    {
+      "id": "mp-06",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "achievements",
+      "stem": {
+        "en": "Which Abbasid capital is marked on the Eurasia map?",
+        "zh-HK": "歐亞地圖標出哪一座阿拔斯都城？",
+        "zh-CN": "欧亚地图标出哪一座阿拔斯都城？"
+      },
+      "options": [
+        {
+          "en": "Baghdad",
+          "zh-HK": "巴格達",
+          "zh-CN": "巴格达"
+        },
+        {
+          "en": "Sparta",
+          "zh-HK": "斯巴達",
+          "zh-CN": "斯巴达"
+        },
+        {
+          "en": "Harappa",
+          "zh-HK": "哈拉巴",
+          "zh-CN": "哈拉巴"
+        },
+        {
+          "en": "Cheung Chau",
+          "zh-HK": "長洲",
+          "zh-CN": "长洲"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Baghdad was the Abbasid capital and home of the House of Wisdom.",
+        "zh-HK": "巴格達是阿拔斯都城，也是智慧宮所在。",
+        "zh-CN": "巴格达是阿拔斯都城，也是智慧宫所在。"
+      },
+      "map": "islamic-eurasia"
+    },
+    {
+      "id": "mp-07",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "On the Hong Kong map, which island is linked with the Jiao Festival?",
+        "zh-HK": "在香港地圖上，哪一座島與太平清醮相關？",
+        "zh-CN": "在香港地图上，哪一座岛与太平清醮相关？"
+      },
+      "options": [
+        {
+          "en": "Cheung Chau",
+          "zh-HK": "長洲",
+          "zh-CN": "长洲"
+        },
+        {
+          "en": "A island in the Nile",
+          "zh-HK": "尼羅河中的島",
+          "zh-CN": "尼罗河中的岛"
+        },
+        {
+          "en": "Sicily",
+          "zh-HK": "西西里",
+          "zh-CN": "西西里"
+        },
+        {
+          "en": "Crete",
+          "zh-HK": "克里特",
+          "zh-CN": "克里特"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Cheung Chau Jiao Festival is held on Cheung Chau.",
+        "zh-HK": "長洲太平清醮在長洲舉行。",
+        "zh-CN": "长洲太平清醮在长洲举行。"
+      },
+      "map": "hong-kong"
+    },
+    {
+      "id": "mp-08",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "Which New Territories place on the Hong Kong map is linked with the Tang clan?",
+        "zh-HK": "香港地圖上哪一處新界地方與鄧族相關？",
+        "zh-CN": "香港地图上哪一处新界地方与邓族相关？"
+      },
+      "options": [
+        {
+          "en": "Kam Tin",
+          "zh-HK": "錦田",
+          "zh-CN": "锦田"
+        },
+        {
+          "en": "Jerusalem",
+          "zh-HK": "耶路撒冷",
+          "zh-CN": "耶路撒冷"
+        },
+        {
+          "en": "Giza",
+          "zh-HK": "吉薩",
+          "zh-CN": "吉萨"
+        },
+        {
+          "en": "Bologna",
+          "zh-HK": "博洛尼亞",
+          "zh-CN": "博洛尼亚"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Kam Tin is closely associated with the Tang clan.",
+        "zh-HK": "錦田與鄧族關係密切。",
+        "zh-CN": "锦田与邓族关系密切。"
+      },
+      "map": "hong-kong"
+    },
+    {
+      "id": "sc-01",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "sources",
+      "stem": {
+        "en": "A study note says a museum panel explains Sham Wan. What can the panel itself be?",
+        "zh-HK": "研習說明指博物館說明牌解說深灣。說明牌本身可以是甚麼？",
+        "zh-CN": "研习说明指博物馆说明牌解说深湾。说明牌本身可以是什么？"
+      },
+      "options": [
+        {
+          "en": "A secondary source",
+          "zh-HK": "二手資料",
+          "zh-CN": "二手资料"
+        },
+        {
+          "en": "A Shang oracle bone",
+          "zh-HK": "商代甲骨",
+          "zh-CN": "商代甲骨"
+        },
+        {
+          "en": "A primary clay tablet from Uruk",
+          "zh-HK": "烏魯克的原始泥板",
+          "zh-CN": "乌鲁克的原始泥板"
+        },
+        {
+          "en": "The Quran",
+          "zh-HK": "《古蘭經》",
+          "zh-CN": "《古兰经》"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The excavated objects are primary. A later museum explanation is secondary.",
+        "zh-HK": "出土器物是原始資料。後來的博物館解說是二手資料。",
+        "zh-CN": "出土器物是原始资料。后来的博物馆解说是二手资料。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase: museum interpretation of a Hong Kong excavation",
+          "zh-HK": "研習轉述：香港發掘的博物館解說",
+          "zh-CN": "研习转述：香港发掘的博物馆解说"
+        },
+        "reading": {
+          "en": "The note distinguishes objects from later explanation.",
+          "zh-HK": "說明分辨器物與後來的解說。",
+          "zh-CN": "说明分辨器物与后来的解说。"
+        },
+        "original": "A museum panel summarises pottery and tools found at Sham Wan. The panel was written long after the objects were buried.",
+        "hint": {
+          "en": "Ask when the panel was made, not only what it describes.",
+          "zh-HK": "要問說明牌何時寫成，而不只問它描述甚麼。",
+          "zh-CN": "要问说明牌何时写成，而不只问它描述什么。"
+        }
+      }
+    },
+    {
+      "id": "sc-02",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "huanghe",
+      "stem": {
+        "en": "A study note describes a Shang bone with a written question. What can the bone support?",
+        "zh-HK": "研習說明描述一塊寫有問題的商代骨頭。這塊骨頭能支持甚麼？",
+        "zh-CN": "研习说明描述一块写有问题的商代骨头。这块骨头能支持什么？"
+      },
+      "options": [
+        {
+          "en": "Shang writing, divination and royal concerns",
+          "zh-HK": "商代文字、占卜和王室關注",
+          "zh-CN": "商代文字、占卜和王室关注"
+        },
+        {
+          "en": "That the Shang used printed newspapers",
+          "zh-HK": "商代使用印刷報紙",
+          "zh-CN": "商代使用印刷报纸"
+        },
+        {
+          "en": "That the Indus script has been read",
+          "zh-HK": "印度河文字已經讀通",
+          "zh-CN": "印度河文字已经读通"
+        },
+        {
+          "en": "That Rome built the bone",
+          "zh-HK": "羅馬製造這塊骨頭",
+          "zh-CN": "罗马制造这块骨头"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Inscribed oracle bones are primary evidence for writing and religion.",
+        "zh-HK": "刻辭甲骨是文字和宗教的原始證據。",
+        "zh-CN": "刻辞甲骨是文字和宗教的原始证据。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase of Shang oracle-bone practice",
+          "zh-HK": "研習轉述：商代甲骨占卜做法",
+          "zh-CN": "研习转述：商代甲骨占卜做法"
+        },
+        "reading": {
+          "en": "The note describes a written question on bone, not a later textbook.",
+          "zh-HK": "說明描述骨上的文字問題，而不是後世教科書。",
+          "zh-CN": "说明描述骨上的文字问题，而不是后世教科书。"
+        },
+        "original": "A Shang diviner recorded a question on bone, heated it, and read the cracks. The inscribed bone survives as an object from that period.",
+        "hint": {
+          "en": "The object and the writing both come from the Shang period.",
+          "zh-HK": "器物和文字都來自商代。",
+          "zh-CN": "器物和文字都来自商代。"
+        }
+      }
+    },
+    {
+      "id": "sc-03",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "stem": {
+        "en": "A study note says early Roman laws were displayed in public. What can this support?",
+        "zh-HK": "研習說明指早期羅馬法律公開展示。這能支持甚麼？",
+        "zh-CN": "研习说明指早期罗马法律公开展示。这能支持什么？"
+      },
+      "options": [
+        {
+          "en": "Rome moved some law from oral custom to a visible written code",
+          "zh-HK": "羅馬把部分法律從口頭習慣轉為可見的成文法",
+          "zh-CN": "罗马把部分法律从口头习惯转为可见的成文法"
+        },
+        {
+          "en": "Rome had no laws",
+          "zh-HK": "羅馬沒有法律",
+          "zh-CN": "罗马没有法律"
+        },
+        {
+          "en": "The Twelve Tables created Islam",
+          "zh-HK": "《十二銅表法》創立伊斯蘭教",
+          "zh-CN": "《十二铜表法》创立伊斯兰教"
+        },
+        {
+          "en": "Sparta wrote the Tables",
+          "zh-HK": "斯巴達撰寫銅表法",
+          "zh-CN": "斯巴达撰写铜表法"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Public written law is the point of the Twelve Tables.",
+        "zh-HK": "公開成文法律是《十二銅表法》的重點。",
+        "zh-CN": "公开成文法律是《十二铜表法》的重点。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase: publication of the Twelve Tables",
+          "zh-HK": "研習轉述：《十二銅表法》的公布",
+          "zh-CN": "研习转述：《十二铜表法》的公布"
+        },
+        "reading": {
+          "en": "The note is about publicity of law, not a quoted statute.",
+          "zh-HK": "說明關乎法律公開，而不是引用條文。",
+          "zh-CN": "说明关乎法律公开，而不是引用条文。"
+        },
+        "original": "After conflict between patricians and plebeians, Rome published an early written code known as the Twelve Tables.",
+        "hint": {
+          "en": "Ask what changed when law became visible.",
+          "zh-HK": "要問法律變得可見之後改變了甚麼。",
+          "zh-CN": "要问法律变得可见之后改变了什么。"
+        }
+      }
+    },
+    {
+      "id": "sc-04",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "achievements",
+      "stem": {
+        "en": "A study note describes translators in Baghdad comparing manuscripts. What can this support?",
+        "zh-HK": "研習說明描述巴格達譯者對照抄本。這能支持甚麼？",
+        "zh-CN": "研习说明描述巴格达译者对照抄本。这能支持什么？"
+      },
+      "options": [
+        {
+          "en": "Islamic scholars transmitted and studied learning from several cultures",
+          "zh-HK": "伊斯蘭學者傳遞並研究多種文化的學問",
+          "zh-CN": "伊斯兰学者传递并研究多种文化的学问"
+        },
+        {
+          "en": "Baghdad had no books",
+          "zh-HK": "巴格達沒有書籍",
+          "zh-CN": "巴格达没有书籍"
+        },
+        {
+          "en": "The House of Wisdom was in Sparta",
+          "zh-HK": "智慧宮位於斯巴達",
+          "zh-CN": "智慧宫位于斯巴达"
+        },
+        {
+          "en": "Translation ended all cultural contact",
+          "zh-HK": "翻譯結束一切文化交流",
+          "zh-CN": "翻译结束一切文化交流"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The House of Wisdom is evidence of cultural interaction.",
+        "zh-HK": "智慧宮是文化交流的證據。",
+        "zh-CN": "智慧宫是文化交流的证据。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase: translation work associated with Abbasid Baghdad",
+          "zh-HK": "研習轉述：與阿拔斯巴格達相關的翻譯工作",
+          "zh-CN": "研习转述：与阿拔斯巴格达相关的翻译工作"
+        },
+        "reading": {
+          "en": "The note describes scholarly work, not a quoted manuscript line.",
+          "zh-HK": "說明描述學術工作，而不是引用抄本句子。",
+          "zh-CN": "说明描述学术工作，而不是引用抄本句子。"
+        },
+        "original": "In Abbasid Baghdad, scholars gathered Greek, Persian and Indian works and translated them into Arabic for study and teaching.",
+        "hint": {
+          "en": "Ask which cultures are named and what the scholars did.",
+          "zh-HK": "要問點名了哪些文化，以及學者做了甚麼。",
+          "zh-CN": "要问点名了哪些文化，以及学者做了什么。"
+        }
+      }
+    },
+    {
+      "id": "sc-05",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "A government note records that four Hong Kong festivals entered the national ICH list in 2011. What can this support?",
+        "zh-HK": "政府說明紀錄四項香港節慶於 2011 年列入國家級非遺名錄。這能支持甚麼？",
+        "zh-CN": "政府说明纪录四项香港节庆于 2011 年列入国家级非遗名录。这能支持什么？"
+      },
+      "options": [
+        {
+          "en": "Official recognition of living local festivals",
+          "zh-HK": "官方確認活態的本地節慶",
+          "zh-CN": "官方确认活态的本地节庆"
+        },
+        {
+          "en": "That the festivals began in 2011",
+          "zh-HK": "節慶在 2011 年才開始",
+          "zh-CN": "节庆在 2011 年才开始"
+        },
+        {
+          "en": "That Hong Kong had no earlier history",
+          "zh-HK": "香港沒有更早的歷史",
+          "zh-CN": "香港没有更早的历史"
+        },
+        {
+          "en": "That the festivals are Olympic sports",
+          "zh-HK": "這些節慶是奧運項目",
+          "zh-CN": "这些节庆是奥运项目"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Inscription recognises existing practice; it does not create the festivals.",
+        "zh-HK": "列入名錄是確認既有實踐，並非創造這些節慶。",
+        "zh-CN": "列入名录是确认既有实践，并非创造这些节庆。"
+      },
+      "source": {
+        "citation": {
+          "en": "HKSAR Government announcement, 3 June 2011, paraphrased",
+          "zh-HK": "香港特區政府 2011 年 6 月 3 日公布，轉述",
+          "zh-CN": "香港特区政府 2011 年 6 月 3 日公布，转述"
+        },
+        "reading": {
+          "en": "The announcement lists the four festivals named in the Guide.",
+          "zh-HK": "公布列出課程指引點名的四項節慶。",
+          "zh-CN": "公布列出课程指引点名的四项节庆。"
+        },
+        "original": "In 2011 the Cheung Chau Jiao Festival, Tai O dragon boat water parade, Tai Hang fire dragon dance and Yu Lan Festival of the Hong Kong Chiu Chow community were inscribed on China’s third national list of intangible cultural heritage.",
+        "hint": {
+          "en": "Ask what inscription recognises, and what it does not prove.",
+          "zh-HK": "要問列入確認了甚麼，以及它不能證明甚麼。",
+          "zh-CN": "要问列入确认了什么，以及它不能证明什么。"
+        }
+      }
+    },
+    {
+      "id": "sc-06",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "indus",
+      "stem": {
+        "en": "A study note describes covered drains at an Indus city. What can drains support?",
+        "zh-HK": "研習說明描述印度河城市的有蓋排水道。排水道能支持甚麼？",
+        "zh-CN": "研习说明描述印度河城市的有盖排水道。排水道能支持什么？"
+      },
+      "options": [
+        {
+          "en": "Planned urban life and organised maintenance",
+          "zh-HK": "有規劃的城市生活和有組織的維修",
+          "zh-CN": "有规划的城市生活和有组织的维修"
+        },
+        {
+          "en": "The name of every Indus king",
+          "zh-HK": "每一位印度河國王的名字",
+          "zh-CN": "每一位印度河国王的名字"
+        },
+        {
+          "en": "That the script has been fully read",
+          "zh-HK": "文字已經完全讀通",
+          "zh-CN": "文字已经完全读通"
+        },
+        {
+          "en": "That Harappa was a Roman fort",
+          "zh-HK": "哈拉巴是羅馬堡壘",
+          "zh-CN": "哈拉巴是罗马堡垒"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Drains are archaeological evidence of urban organisation, not a royal inscription.",
+        "zh-HK": "排水道是城市組織的考古證據，不是王室銘文。",
+        "zh-CN": "排水道是城市组织的考古证据，不是王室铭文。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase of Indus urban archaeology",
+          "zh-HK": "研習轉述：印度河城市考古",
+          "zh-CN": "研习转述：印度河城市考古"
+        },
+        "reading": {
+          "en": "The note uses a drain as evidence, not a readable text.",
+          "zh-HK": "說明以排水道為證據，而不是可讀文本。",
+          "zh-CN": "说明以排水道为证据，而不是可读文本。"
+        },
+        "original": "At Mohenjo-daro, fired bricks, straight streets and covered drains show careful urban planning. The Indus script on seals is still unread.",
+        "hint": {
+          "en": "Separate what objects show from what unread writing cannot yet tell us.",
+          "zh-HK": "分辨器物能顯示甚麼，以及未讀文字暫時不能告訴我們甚麼。",
+          "zh-CN": "分辨器物能显示什么，以及未读文字暂时不能告诉我们什么。"
+        }
+      }
+    },
+    {
+      "id": "sc-07",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "greece",
+      "stem": {
+        "en": "A study note says Athenian juries were chosen from citizens. What can this support?",
+        "zh-HK": "研習說明指雅典陪審團從公民中選出。這能支持甚麼？",
+        "zh-CN": "研习说明指雅典陪审团从公民中选出。这能支持什么？"
+      },
+      "options": [
+        {
+          "en": "Citizen participation in public decisions",
+          "zh-HK": "公民參與公共決策",
+          "zh-CN": "公民参与公共决策"
+        },
+        {
+          "en": "That women and slaves were citizens",
+          "zh-HK": "婦女和奴隸是公民",
+          "zh-CN": "妇女和奴隶是公民"
+        },
+        {
+          "en": "That Athens was a medieval manor",
+          "zh-HK": "雅典是中古莊園",
+          "zh-CN": "雅典是中古庄园"
+        },
+        {
+          "en": "That Sparta invented the jury",
+          "zh-HK": "斯巴達發明陪審團",
+          "zh-CN": "斯巴达发明陪审团"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Jury service was one form of Athenian democratic participation, limited to citizens.",
+        "zh-HK": "擔任陪審員是雅典民主參與的一種形式，並限於公民。",
+        "zh-CN": "担任陪审员是雅典民主参与的一种形式，并限于公民。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase of Athenian civic practice",
+          "zh-HK": "研習轉述：雅典公民實踐",
+          "zh-CN": "研习转述：雅典公民实践"
+        },
+        "reading": {
+          "en": "The note is about who could serve, not a quoted speech.",
+          "zh-HK": "說明關乎誰可以擔任，而不是引用演說。",
+          "zh-CN": "说明关乎谁可以担任，而不是引用演说。"
+        },
+        "original": "In classical Athens, adult male citizens could speak in the assembly and serve on juries. Women, slaves and foreigners could not.",
+        "hint": {
+          "en": "Ask who is included and who is excluded.",
+          "zh-HK": "要問誰被包括、誰被排除。",
+          "zh-CN": "要问谁被包括、谁被排除。"
+        }
+      }
+    },
+    {
+      "id": "sc-08",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "A study note describes a New Territories clan hall with ancestral tablets. What can the hall support?",
+        "zh-HK": "研習說明描述一座有祖先牌位的新界祠堂。祠堂能支持甚麼？",
+        "zh-CN": "研习说明描述一座有祖先牌位的新界祠堂。祠堂能支持什么？"
+      },
+      "options": [
+        {
+          "en": "Clan organisation and ancestral worship in early Hong Kong",
+          "zh-HK": "早期香港的宗族組織和祖先崇拜",
+          "zh-CN": "早期香港的宗族组织和祖先崇拜"
+        },
+        {
+          "en": "That the Five Great Clans lived in Rome",
+          "zh-HK": "五大姓族住在羅馬",
+          "zh-CN": "五大姓族住在罗马"
+        },
+        {
+          "en": "That Hong Kong had no villages",
+          "zh-HK": "香港沒有村落",
+          "zh-CN": "香港没有村落"
+        },
+        {
+          "en": "That clan halls are Egyptian pyramids",
+          "zh-HK": "祠堂是埃及金字塔",
+          "zh-CN": "祠堂是埃及金字塔"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Clan halls are surviving imprints of lineage settlement.",
+        "zh-HK": "祠堂是姓族定居留存的印記。",
+        "zh-CN": "祠堂是姓族定居留存的印记。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase: clan halls as settlement evidence",
+          "zh-HK": "研習轉述：祠堂作為定居證據",
+          "zh-CN": "研习转述：祠堂作为定居证据"
+        },
+        "reading": {
+          "en": "The note treats a building as historical evidence.",
+          "zh-HK": "說明把建築物當作歷史證據。",
+          "zh-CN": "说明把建筑物当作历史证据。"
+        },
+        "original": "A New Territories clan hall holds ancestral tablets and hosts lineage rites. Genealogies and land records often sit beside the building as further evidence.",
+        "hint": {
+          "en": "Ask what a clan hall shows about community organisation.",
+          "zh-HK": "要問祠堂顯示社群組織的甚麼。",
+          "zh-CN": "要问祠堂显示社群组织的什么。"
+        }
+      }
+    },
+    {
+      "id": "ca-01",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "stone-age",
+      "stem": {
+        "en": "Why did some New Stone Age communities settle?",
+        "zh-HK": "為甚麼一些新石器時代社群定居下來？",
+        "zh-CN": "为什么一些新石器时代社群定居下来？"
+      },
+      "options": [
+        {
+          "en": "Farming and herding made a more stable food supply possible",
+          "zh-HK": "農耕和畜牧使食物供應較穩定",
+          "zh-CN": "农耕和畜牧使食物供应较稳定"
+        },
+        {
+          "en": "They invented railways",
+          "zh-HK": "他們發明鐵路",
+          "zh-CN": "他们发明铁路"
+        },
+        {
+          "en": "They were ordered by a Roman emperor",
+          "zh-HK": "羅馬皇帝命令他們",
+          "zh-CN": "罗马皇帝命令他们"
+        },
+        {
+          "en": "They needed to print books",
+          "zh-HK": "他們需要印刷書籍",
+          "zh-CN": "他们需要印刷书籍"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Food production supported villages, though not every group settled at the same time.",
+        "zh-HK": "食物生產支持村落，儘管並非每個群體同時定居。",
+        "zh-CN": "食物生产支持村落，尽管并非每个群体同时定居。"
+      }
+    },
+    {
+      "id": "ca-02",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "civilisations",
+      "stem": {
+        "en": "Why did rivers matter to early civilisations?",
+        "zh-HK": "河流為甚麼對早期文明重要？",
+        "zh-CN": "河流为什么对早期文明重要？"
+      },
+      "options": [
+        {
+          "en": "Floods or irrigation supported dense farming",
+          "zh-HK": "氾濫或灌溉支持密集農耕",
+          "zh-CN": "泛滥或灌溉支持密集农耕"
+        },
+        {
+          "en": "Rivers printed the first books",
+          "zh-HK": "河流印刷最早的書",
+          "zh-CN": "河流印刷最早的书"
+        },
+        {
+          "en": "Rivers created the Olympic Games",
+          "zh-HK": "河流創立奧運會",
+          "zh-CN": "河流创立奥运会"
+        },
+        {
+          "en": "Rivers ended all trade",
+          "zh-HK": "河流結束一切貿易",
+          "zh-CN": "河流结束一切贸易"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Geography helped, but people still had to organise labour and rule.",
+        "zh-HK": "地理有幫助，但人們仍須組織勞力和管治。",
+        "zh-CN": "地理有帮助，但人们仍须组织劳力和管治。"
+      }
+    },
+    {
+      "id": "ca-03",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "stem": {
+        "en": "Why did the Roman Republic give way to empire?",
+        "zh-HK": "羅馬共和國為甚麼走向帝國？",
+        "zh-CN": "罗马共和国为什么走向帝国？"
+      },
+      "options": [
+        {
+          "en": "Civil wars and powerful generals undermined shared republican rule",
+          "zh-HK": "內戰和強大將領削弱共和共治",
+          "zh-CN": "内战和强大将领削弱共和共治"
+        },
+        {
+          "en": "Athens conquered Rome in 776 BCE",
+          "zh-HK": "雅典在公元前 776 年征服羅馬",
+          "zh-CN": "雅典在公元前 776 年征服罗马"
+        },
+        {
+          "en": "The Shang banned the Senate",
+          "zh-HK": "商朝禁止元老院",
+          "zh-CN": "商朝禁止元老院"
+        },
+        {
+          "en": "The Olympics abolished elections",
+          "zh-HK": "奧運會廢除選舉",
+          "zh-CN": "奥运会废除选举"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Caesar’s dictatorship and later Augustus’ settlement followed decades of civil war.",
+        "zh-HK": "凱撒獨裁和後來奧古斯都的安排，發生在數十年內戰之後。",
+        "zh-CN": "凯撒独裁和后来奥古斯都的安排，发生在数十年内战之后。"
+      }
+    },
+    {
+      "id": "ca-04",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "feudal",
+      "stem": {
+        "en": "Why did manors matter after Roman power weakened in the West?",
+        "zh-HK": "西羅馬權力衰弱後，莊園為甚麼重要？",
+        "zh-CN": "西罗马权力衰弱后，庄园为什么重要？"
+      },
+      "options": [
+        {
+          "en": "Local lords and peasant labour organised rural life when central power was weak",
+          "zh-HK": "中央權力薄弱時，地方領主和農民勞動組織農村生活",
+          "zh-CN": "中央权力薄弱时，地方领主和农民劳动组织农村生活"
+        },
+        {
+          "en": "Manors built the first pyramids",
+          "zh-HK": "莊園興建最早的金字塔",
+          "zh-CN": "庄园兴建最早的金字塔"
+        },
+        {
+          "en": "Manors deciphered the Indus script",
+          "zh-HK": "莊園解讀印度河文字",
+          "zh-CN": "庄园解读印度河文字"
+        },
+        {
+          "en": "Manors founded Mecca",
+          "zh-HK": "莊園建立麥加",
+          "zh-CN": "庄园建立麦加"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The manor joined farming, dues and local justice.",
+        "zh-HK": "莊園把農耕、租役和地方司法連在一起。",
+        "zh-CN": "庄园把农耕、租役和地方司法连在一起。"
+      }
+    },
+    {
+      "id": "ca-05",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "islam-founding",
+      "stem": {
+        "en": "Why was the Hijra a turning point?",
+        "zh-HK": "希吉拉為甚麼是轉捩點？",
+        "zh-CN": "希吉拉为什么是转折点？"
+      },
+      "options": [
+        {
+          "en": "It gave the Muslim community a new base in Medina and starts the Islamic calendar",
+          "zh-HK": "它讓穆斯林社群在麥地那有新基地，並開始伊斯蘭曆",
+          "zh-CN": "它让穆斯林社群在麦地那有新基地，并开始伊斯兰历"
+        },
+        {
+          "en": "It founded the Roman Republic",
+          "zh-HK": "它建立羅馬共和國",
+          "zh-CN": "它建立罗马共和国"
+        },
+        {
+          "en": "It completed the Parthenon",
+          "zh-HK": "它完成帕特農神廟",
+          "zh-CN": "它完成帕特农神庙"
+        },
+        {
+          "en": "It listed Hong Kong ICH items",
+          "zh-HK": "它列出香港非遺項目",
+          "zh-CN": "它列出香港非遗项目"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "622 joins a religious journey with community organisation.",
+        "zh-HK": "622 年把宗教遷徙與社群組織連在一起。",
+        "zh-CN": "622 年把宗教迁徙与社群组织连在一起。"
+      }
+    },
+    {
+      "id": "ca-06",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "achievements",
+      "stem": {
+        "en": "Why did Islamic learning later affect Europe?",
+        "zh-HK": "伊斯蘭學問為甚麼後來影響歐洲？",
+        "zh-CN": "伊斯兰学问为什么后来影响欧洲？"
+      },
+      "options": [
+        {
+          "en": "Translations, numerals, medicine and algebra travelled through contact and later Latin study",
+          "zh-HK": "翻譯、數字、醫學和代數透過接觸及後來的拉丁研習傳播",
+          "zh-CN": "翻译、数字、医学和代数透过接触及后来的拉丁研习传播"
+        },
+        {
+          "en": "Europe never received any Islamic books",
+          "zh-HK": "歐洲從未接收任何伊斯蘭書籍",
+          "zh-CN": "欧洲从未接收任何伊斯兰书籍"
+        },
+        {
+          "en": "Al-Khwarizmi lived in Sparta",
+          "zh-HK": "花拉子米住在斯巴達",
+          "zh-CN": "花拉子米住在斯巴达"
+        },
+        {
+          "en": "The Canon of Medicine was a Shang text",
+          "zh-HK": "《醫典》是商代文本",
+          "zh-CN": "《医典》是商代文本"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Guide asks students to see results and impact of Eurasian interaction.",
+        "zh-HK": "課程指引要求學生認識歐亞交流的結果和影響。",
+        "zh-CN": "课程指引要求学生认识欧亚交流的结果和影响。"
+      }
+    },
+    {
+      "id": "ca-07",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "Why did clan halls matter in early Hong Kong?",
+        "zh-HK": "祠堂在早期香港為甚麼重要？",
+        "zh-CN": "祠堂在早期香港为什么重要？"
+      },
+      "options": [
+        {
+          "en": "They organised lineage worship, records and local identity",
+          "zh-HK": "它們組織宗族祭祀、紀錄和本地身份",
+          "zh-CN": "它们组织宗族祭祀、纪录和本地身份"
+        },
+        {
+          "en": "They were Roman aqueducts",
+          "zh-HK": "它們是羅馬水道",
+          "zh-CN": "它们是罗马水道"
+        },
+        {
+          "en": "They were Olympic stadiums",
+          "zh-HK": "它們是奧運場館",
+          "zh-CN": "它们是奥运场馆"
+        },
+        {
+          "en": "They were Abbasid observatories",
+          "zh-HK": "它們是阿拔斯天文台",
+          "zh-CN": "它们是阿拔斯天文台"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Clan halls are surviving evidence of Punti settlement.",
+        "zh-HK": "祠堂是本地人定居的留存證據。",
+        "zh-CN": "祠堂是本地人定居的留存证据。"
+      }
+    },
+    {
+      "id": "ca-08",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "eurasia-contact",
+      "stem": {
+        "en": "What was one result of the Crusades besides warfare?",
+        "zh-HK": "除了戰爭，十字軍東征還有甚麼結果？",
+        "zh-CN": "除了战争，十字军东征还有什么结果？"
+      },
+      "options": [
+        {
+          "en": "More contact between western Europe and the eastern Mediterranean",
+          "zh-HK": "西歐與東地中海接觸增加",
+          "zh-CN": "西欧与东地中海接触增加"
+        },
+        {
+          "en": "The invention of cuneiform",
+          "zh-HK": "發明楔形文字",
+          "zh-CN": "发明楔形文字"
+        },
+        {
+          "en": "The first New Stone Age villages",
+          "zh-HK": "最早的新石器村落",
+          "zh-CN": "最早的新石器村落"
+        },
+        {
+          "en": "The founding of Harappa",
+          "zh-HK": "建立哈拉巴",
+          "zh-CN": "建立哈拉巴"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "War caused suffering, but it also moved people, goods and knowledge.",
+        "zh-HK": "戰爭帶來苦難，但也使人、貨物和知識流動。",
+        "zh-CN": "战争带来苦难，但也使人、货物和知识流动。"
+      }
+    }
+  ],
+  "sets": [
+    {
+      "id": "topic-human-needs",
+      "kind": "topic",
+      "grade": "s1",
+      "topicId": "human-needs",
+      "title": {
+        "en": "Topic 1 self-check",
+        "zh-HK": "課題 1 自測",
+        "zh-CN": "课题 1 自测"
+      },
+      "questionIds": [
+        "t1-01",
+        "t1-02",
+        "t1-03",
+        "t1-04",
+        "t1-05",
+        "t1-06",
+        "t1-07",
+        "t1-08",
+        "t1-09",
+        "t1-10",
+        "t1-11",
+        "t1-12",
+        "t1-13",
+        "t1-14",
+        "t1-15",
+        "t1-16"
+      ]
+    },
+    {
+      "id": "topic-european-civilisation",
+      "kind": "topic",
+      "grade": "s1",
+      "topicId": "european-civilisation",
+      "title": {
+        "en": "Topic 2 self-check",
+        "zh-HK": "課題 2 自測",
+        "zh-CN": "课题 2 自测"
+      },
+      "questionIds": [
+        "t2-01",
+        "t2-02",
+        "t2-03",
+        "t2-04",
+        "t2-05",
+        "t2-06",
+        "t2-07",
+        "t2-08",
+        "t2-09",
+        "t2-10",
+        "t2-11",
+        "t2-12",
+        "t2-13",
+        "t2-14",
+        "t2-15",
+        "t2-16"
+      ]
+    },
+    {
+      "id": "topic-islamic-civilisation-eurasia",
+      "kind": "topic",
+      "grade": "s1",
+      "topicId": "islamic-civilisation-eurasia",
+      "title": {
+        "en": "Topic 3 self-check",
+        "zh-HK": "課題 3 自測",
+        "zh-CN": "课题 3 自测"
+      },
+      "questionIds": [
+        "t3-01",
+        "t3-02",
+        "t3-03",
+        "t3-04",
+        "t3-05",
+        "t3-06",
+        "t3-07",
+        "t3-08",
+        "t3-09",
+        "t3-10",
+        "t3-11",
+        "t3-12",
+        "t3-13",
+        "t3-14"
+      ]
+    },
+    {
+      "id": "topic-early-hong-kong",
+      "kind": "topic",
+      "grade": "s1",
+      "topicId": "early-hong-kong",
+      "title": {
+        "en": "Topic 4 self-check",
+        "zh-HK": "課題 4 自測",
+        "zh-CN": "课题 4 自测"
+      },
+      "questionIds": [
+        "t4-01",
+        "t4-02",
+        "t4-03",
+        "t4-04",
+        "t4-05",
+        "t4-06",
+        "t4-07",
+        "t4-08",
+        "t4-09",
+        "t4-10",
+        "t4-11",
+        "t4-12"
+      ]
+    },
+    {
+      "id": "s1-mixed",
+      "kind": "grade",
+      "grade": "s1",
+      "title": {
+        "en": "S1 mixed self-check",
+        "zh-HK": "中一綜合自測",
+        "zh-CN": "中一综合自测"
+      },
+      "questionIds": [
+        "t1-01",
+        "t1-02",
+        "t1-03",
+        "t1-04",
+        "t2-01",
+        "t2-02",
+        "t2-03",
+        "t2-04",
+        "t3-01",
+        "t3-02",
+        "t3-03",
+        "t3-04",
+        "t4-01",
+        "t4-02",
+        "t4-03",
+        "t4-04"
+      ]
+    },
+    {
+      "id": "s1-timeline",
+      "kind": "skill",
+      "grade": "s1",
+      "title": {
+        "en": "Timeline and sequence",
+        "zh-HK": "年表與時序",
+        "zh-CN": "年表与时序"
+      },
+      "questionIds": [
+        "tl-01",
+        "tl-02",
+        "tl-03",
+        "tl-04",
+        "tl-05",
+        "tl-06",
+        "tl-07",
+        "tl-08"
+      ]
+    },
+    {
+      "id": "s1-maps",
+      "kind": "skill",
+      "grade": "s1",
+      "title": {
+        "en": "Map reading",
+        "zh-HK": "讀圖",
+        "zh-CN": "读图"
+      },
+      "questionIds": [
+        "mp-01",
+        "mp-02",
+        "mp-03",
+        "mp-04",
+        "mp-05",
+        "mp-06",
+        "mp-07",
+        "mp-08"
+      ]
+    },
+    {
+      "id": "s1-sources",
+      "kind": "skill",
+      "grade": "s1",
+      "title": {
+        "en": "Source analysis",
+        "zh-HK": "史料分析",
+        "zh-CN": "史料分析"
+      },
+      "questionIds": [
+        "sc-01",
+        "sc-02",
+        "sc-03",
+        "sc-04",
+        "sc-05",
+        "sc-06",
+        "sc-07",
+        "sc-08"
+      ]
+    },
+    {
+      "id": "s1-causes",
+      "kind": "skill",
+      "grade": "s1",
+      "title": {
+        "en": "Cause and effect",
+        "zh-HK": "因果",
+        "zh-CN": "因果"
+      },
+      "questionIds": [
+        "ca-01",
+        "ca-02",
+        "ca-03",
+        "ca-04",
+        "ca-05",
+        "ca-06",
+        "ca-07",
+        "ca-08"
+      ]
+    }
+  ]
+}

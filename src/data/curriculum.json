@@ -1,0 +1,305 @@
+{
+  "sources": {
+    "curriculumGuideEn": "https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/Hist_Curr_Guide_S1-3_Eng_final_10072019.pdf",
+    "curriculumGuideZh": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/Hist_Curr_Guide_S1-3_Chi_final_10072019.pdf",
+    "glossary": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/history/History_glossary_clear.pdf"
+  },
+  "totals": {
+    "lessonsPerYear": 50,
+    "lessonsTotal": 150,
+    "topics": 12
+  },
+  "grades": [
+    {
+      "id": "s1",
+      "name": { "en": "S1", "zh-HK": "中一", "zh-CN": "中一" },
+      "theme": {
+        "en": "The ancient world (From pre-historic period to the 14th century): The birth and interactions of regional civilisations",
+        "zh-HK": "古代世界（史前時期至 14 世紀）：區域文明的誕生與交流",
+        "zh-CN": "古代世界（史前时期至 14 世纪）：区域文明的诞生与交流"
+      },
+      "lessons": 50,
+      "status": "available"
+    },
+    {
+      "id": "s2",
+      "name": { "en": "S2", "zh-HK": "中二", "zh-CN": "中二" },
+      "theme": {
+        "en": "The modern world (From 15th to 19th centuries): The growth and expansion of the West",
+        "zh-HK": "近代世界（15 至 19 世紀）：西方的興起與擴張",
+        "zh-CN": "近代世界（15 至 19 世纪）：西方的兴起与扩张"
+      },
+      "lessons": 50,
+      "status": "upcoming"
+    },
+    {
+      "id": "s3",
+      "name": { "en": "S3", "zh-HK": "中三", "zh-CN": "中三" },
+      "theme": {
+        "en": "The contemporary world (From the 20th century to the present): Moving towards a multi-polar and interdependent world",
+        "zh-HK": "現代世界（20 世紀至今）：邁向多極與相互依存",
+        "zh-CN": "现代世界（20 世纪至今）：迈向多极与相互依存"
+      },
+      "lessons": 50,
+      "status": "upcoming"
+    }
+  ],
+  "topics": [
+    {
+      "id": "human-needs",
+      "number": 1,
+      "grade": "s1",
+      "periods": 14,
+      "status": "available",
+      "name": { "en": "Human needs: past and present", "zh-HK": "人類的需要：古與今", "zh-CN": "人类的需要：古与今" },
+      "enquiry": {
+        "en": "What basic human needs led to the emergence of early civilisations? What are the main characteristics of early civilisations?",
+        "zh-HK": "人類早期文明的出現是為了滿足哪些基本需要？早期文明的主要特徵是甚麼？",
+        "zh-CN": "人类早期文明的出现是为了满足哪些基本需要？早期文明的主要特征是什么？"
+      },
+      "expected": [
+        { "en": "Development of the Stone Age: from nomadism to agriculture, using major archaeological discoveries including those in Hong Kong.", "zh-HK": "石器時代的演進：從遊牧走向農耕，並以包括香港在內的重要考古發現為例。", "zh-CN": "石器时代的演进：从游牧走向农耕，并以包括香港在内的重要考古发现为例。" },
+        { "en": "Rise of ancient civilisations, and the distribution and characteristics of the major world civilisations.", "zh-HK": "古文明的興起及世界主要文明的分佈和特點。", "zh-CN": "古文明的兴起及世界主要文明的分布和特点。" },
+        { "en": "Case study of one of the Fertile Crescent, the Nile Valley, the Indus Valley or the Huanghe Valley, covering writing, government, cities, religion, architecture and science.", "zh-HK": "個案研習新月沃土、尼羅河流域、印度河流域或黃河流域其中一個，從文字、政府與管治、城市、宗教信仰、建築與科學五方面認識。", "zh-CN": "个案研习新月沃土、尼罗河流域、印度河流域或黄河流域其中一个，从文字、政府与管治、城市、宗教信仰、建筑与科学五方面认识。" }
+      ],
+      "extended": [
+        { "en": "Study more than one ancient civilisation and compare similarities and differences.", "zh-HK": "研習多於一個古文明，並比較不同地區古文明的異同。", "zh-CN": "研习多于一个古文明，并比较不同地区古文明的异同。" }
+      ]
+    },
+    {
+      "id": "european-civilisation",
+      "number": 2,
+      "grade": "s1",
+      "periods": 18,
+      "status": "available",
+      "name": { "en": "The development of European civilisation", "zh-HK": "歐洲文明的發展", "zh-CN": "欧洲文明的发展" },
+      "enquiry": {
+        "en": "What legacy has classical European civilisation left to us? What were the characteristics of medieval Europe?",
+        "zh-HK": "歐洲古典文明給我們留下了甚麼有意義的遺產？歐洲中古時代有甚麼特徵？",
+        "zh-CN": "欧洲古典文明给我们留下了什么有意义的遗产？欧洲中古时代有什么特征？"
+      },
+      "expected": [
+        { "en": "Overview of ancient Greek and ancient Roman civilisation, including forms of governance and cultural creation, and their meaning for today.", "zh-HK": "古希臘和古羅馬文明的概覽，包括管治方式與文化創造，以及對今日的意義。", "zh-CN": "古希腊和古罗马文明的概览，包括管治方式与文化创造，以及对今日的意义。" },
+        { "en": "Characteristics of medieval feudal society, and the making of Christendom and the role of the Church.", "zh-HK": "中古時代歐洲封建社會的特徵，以及基督宗教世界的形成與教會的角色。", "zh-CN": "中古时代欧洲封建社会的特征，以及基督宗教世界的形成与教会的角色。" }
+      ],
+      "extended": [
+        { "en": "Civilisation and living: life in the European Medieval Times, including the lifestyles of different social classes.", "zh-HK": "文明與生活：歐洲中古時代的生活，包括不同階級的生活特色。", "zh-CN": "文明与生活：欧洲中古时代的生活，包括不同阶级的生活特色。" }
+      ]
+    },
+    {
+      "id": "islamic-civilisation-eurasia",
+      "number": 3,
+      "grade": "s1",
+      "periods": 10,
+      "status": "available",
+      "name": {
+        "en": "The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times",
+        "zh-HK": "伊斯蘭文明的興起與中古時代歐亞的文化交流",
+        "zh-CN": "伊斯兰文明的兴起与中古时代欧亚的文化交流"
+      },
+      "enquiry": {
+        "en": "How related were the achievements of the Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times?",
+        "zh-HK": "伊斯蘭文明的成就與中古時代歐亞文化交流有何關係？",
+        "zh-CN": "伊斯兰文明的成就与中古时代欧亚文化交流有何关系？"
+      },
+      "expected": [
+        { "en": "The origins, teachings and development of Islam.", "zh-HK": "伊斯蘭教的起源、教義及發展。", "zh-CN": "伊斯兰教的起源、教义及发展。" },
+        { "en": "Cultural contacts between Europe and Asia and the spread of Islam in Medieval Times, through wars and trade.", "zh-HK": "中古時代歐亞的接觸及伊斯蘭教的傳播，包括戰爭與商業貿易。", "zh-CN": "中古时代欧亚的接触及伊斯兰教的传播，包括战争与商业贸易。" },
+        { "en": "Achievements of Islamic civilisation and the results and impact of cultural interactions between Europe and Asia.", "zh-HK": "伊斯蘭文明的成就，以及歐亞文化交流的結果及影響。", "zh-CN": "伊斯兰文明的成就，以及欧亚文化交流的结果及影响。" }
+      ],
+      "extended": [
+        { "en": "Cultural interactions between Europe and Asia before Medieval Times, including the spread of Greco-Roman civilisation through conquest and trade.", "zh-HK": "中古時代以前的歐亞文化交流，包括希羅文明透過武力擴張與商業貿易的傳播。", "zh-CN": "中古时代以前的欧亚文化交流，包括希罗文明透过武力扩张与商业贸易的传播。" }
+      ]
+    },
+    {
+      "id": "early-hong-kong",
+      "number": 4,
+      "grade": "s1",
+      "periods": 8,
+      "status": "available",
+      "name": {
+        "en": "History, culture and heritage of early Hong Kong region",
+        "zh-HK": "早期香港地區的歷史、文化與傳承",
+        "zh-CN": "早期香港地区的历史、文化与传承"
+      },
+      "enquiry": {
+        "en": "How do we find the imprints related to the historical development of Hong Kong region?",
+        "zh-HK": "我們如何尋找與香港地區歷史發展相關的印記？",
+        "zh-CN": "我们如何寻找与香港地区历史发展相关的印记？"
+      },
+      "expected": [
+        { "en": "The major groups and the great clans of early Hong Kong, including the Five Great Clans, Tanka, Hoklo and Hakka.", "zh-HK": "早期香港的主要民系與姓族，包括新界五大姓族、蜑家／水上人、鶴佬／福佬和客家。", "zh-CN": "早期香港的主要民系与姓族，包括新界五大姓族、蜑家／水上人、鹤佬／福佬和客家。" },
+        { "en": "Case study of one intangible cultural heritage: Chiu Chow Hungry Ghost Festival, Cheung Chau Jiao Festival, Tai Hang Fire Dragon Dance, or Tai O Traditional Dragon Boat Parade.", "zh-HK": "個案研習一項非物質文化遺產：潮人盂蘭勝會、長洲太平清醮、大坑舞火龍或大澳端午龍舟遊涌。", "zh-CN": "个案研习一项非物质文化遗产：潮人盂兰胜会、长洲太平清醮、大坑舞火龙或大澳端午龙舟游涌。" }
+      ],
+      "extended": [
+        { "en": "Study more than one heritage case and compare their similarities and differences.", "zh-HK": "研習多於一個非物質文化遺產個案，並比較異同。", "zh-CN": "研习多于一个非物质文化遗产个案，并比较异同。" }
+      ]
+    },
+    {
+      "id": "rise-of-modern-europe",
+      "number": 5,
+      "grade": "s2",
+      "periods": 22,
+      "status": "upcoming",
+      "name": { "en": "The rise of modern Europe", "zh-HK": "近代歐洲的興起", "zh-CN": "近代欧洲的兴起" },
+      "enquiry": {
+        "en": "How did new ideas and progress in science and technology foster significant development in the West?",
+        "zh-HK": "新思想、科學和技術上的進步如何促成西方的重大發展？",
+        "zh-CN": "新思想、科学和技术上的进步如何促成西方的重大发展？"
+      },
+      "expected": [
+        { "en": "From God-centred to human-centred: the Renaissance and the Reformation.", "zh-HK": "從神本走向人本：文藝復興與宗教改革。", "zh-CN": "从神本走向人本：文艺复兴与宗教改革。" },
+        { "en": "The Age of Reason: the Scientific Revolution and the Enlightenment.", "zh-HK": "理性時代：科學革命與啟蒙運動。", "zh-CN": "理性时代：科学革命与启蒙运动。" },
+        { "en": "Technological advancement: the Industrial Revolution.", "zh-HK": "技術的革新：工業革命。", "zh-CN": "技术的革新：工业革命。" },
+        { "en": "Pursuit of freedom and democracy: the French Revolution and its historical significance.", "zh-HK": "對自由和民主的追求：法國大革命及其歷史意義。", "zh-CN": "对自由和民主的追求：法国大革命及其历史意义。" }
+      ],
+      "extended": [
+        { "en": "The condition of Asian civilisations from the 15th to the 18th centuries, using the Mughal Empire in India and the Ottoman Empire as examples.", "zh-HK": "15 至 18 世紀亞洲文明的狀況（以印度蒙兀兒帝國和土耳其鄂圖曼帝國為例）。", "zh-CN": "15 至 18 世纪亚洲文明的状况（以印度莫卧儿帝国和土耳其奥斯曼帝国为例）。" }
+      ]
+    },
+    {
+      "id": "european-colonial-expansion",
+      "number": 6,
+      "grade": "s2",
+      "periods": 10,
+      "status": "upcoming",
+      "name": { "en": "European colonial expansion", "zh-HK": "歐洲國家的殖民擴張", "zh-CN": "欧洲国家的殖民扩张" },
+      "enquiry": {
+        "en": "What impact did European colonial expansion have on the peoples in the Americas, Africa and Asia?",
+        "zh-HK": "歐洲國家的殖民擴張對美洲、非洲及亞洲人民有何影響？",
+        "zh-CN": "欧洲国家的殖民扩张对美洲、非洲及亚洲人民有何影响？"
+      },
+      "expected": [
+        { "en": "Reasons for European colonial expansion, including early exploration, demand for markets and resources, and nationalism.", "zh-HK": "歐洲國家殖民擴張的原因，包括早期向外探索、對市場和資源的渴求，以及民族主義。", "zh-CN": "欧洲国家殖民扩张的原因，包括早期向外探索、对市场和资源的渴求，以及民族主义。" },
+        { "en": "The making of European colonial policy and the impact of colonial expansion on the Americas, Africa and Asia.", "zh-HK": "歐洲國家殖民政策的形成，及其在美洲、非洲及亞洲等地的殖民擴張與影響。", "zh-CN": "欧洲国家殖民政策的形成，及其在美洲、非洲及亚洲等地的殖民扩张与影响。" }
+      ],
+      "extended": [
+        { "en": "East Asia during European expansion, using China and Japan as examples.", "zh-HK": "歐洲擴張時期的東亞（以中國和日本為例）。", "zh-CN": "欧洲扩张时期的东亚（以中国和日本为例）。" }
+      ]
+    },
+    {
+      "id": "united-states",
+      "number": 7,
+      "grade": "s2",
+      "periods": 10,
+      "status": "upcoming",
+      "name": { "en": "The founding and development of the United States", "zh-HK": "美國的成立及發展", "zh-CN": "美国的成立及发展" },
+      "enquiry": {
+        "en": "How was the United States founded? What were the major internal and external developments of the country after its independence?",
+        "zh-HK": "美國是怎樣成立的？獨立後國家有哪些主要的內部和外部發展？",
+        "zh-CN": "美国是怎样成立的？独立后国家有哪些主要的内部和外部发展？"
+      },
+      "expected": [
+        { "en": "Internal and external factors and the impact of the American Revolution.", "zh-HK": "美國革命的內外因素及影響。", "zh-CN": "美国革命的内外因素及影响。" },
+        { "en": "Territorial expansion, the Westward Movement, and the Monroe Doctrine in the 19th century.", "zh-HK": "19 世紀美國的領土擴張、西進運動與「門羅主義」。", "zh-CN": "19 世纪美国的领土扩张、西进运动与「门罗主义」。" },
+        { "en": "The United States before and after the American Civil War.", "zh-HK": "南北戰爭前後的美國。", "zh-CN": "南北战争前后的美国。" }
+      ],
+      "extended": [
+        { "en": "Formation of different migrant communities in the 19th century, using the experience of Chinese labourers as an example.", "zh-HK": "19 世紀不同移民社群的形成：以華人勞工的經歷為例。", "zh-CN": "19 世纪不同移民社群的形成：以华人劳工的经历为例。" }
+      ]
+    },
+    {
+      "id": "hong-kong-late-19th",
+      "number": 8,
+      "grade": "s2",
+      "periods": 8,
+      "status": "upcoming",
+      "name": { "en": "Growth and development of Hong Kong up to the late 19th century", "zh-HK": "香港直至 19 世紀末的成長與發展", "zh-CN": "香港直至 19 世纪末的成长与发展" },
+      "enquiry": {
+        "en": "What impact did British colonial rule and different local organisations have on the development of Hong Kong?",
+        "zh-HK": "英國殖民統治和不同本地組織對香港發展有何影響？",
+        "zh-CN": "英国殖民统治和不同本地组织对香港发展有何影响？"
+      },
+      "expected": [
+        { "en": "Establishment of British colonial rule in Hong Kong.", "zh-HK": "英國殖民管治的建立。", "zh-CN": "英国殖民管治的建立。" },
+        { "en": "Economic condition and livelihood in Hong Kong up to the late 19th century.", "zh-HK": "直至 19 世紀末香港的經濟與社會民生狀況。", "zh-CN": "直至 19 世纪末香港的经济与社会民生状况。" },
+        { "en": "Contributions of various local organisations to Hong Kong, including Tung Wah and Po Leung Kuk, and Christian missionaries.", "zh-HK": "不同民間團體對香港的貢獻，包括東華三院、保良局，以及基督宗教傳教士。", "zh-CN": "不同民间团体对香港的贡献，包括东华三院、保良局，以及基督宗教传教士。" }
+      ],
+      "extended": [
+        { "en": "Contributions of Europeans, Americans and other ethnic minorities to Hong Kong.", "zh-HK": "歐美與其他少數族裔人士對香港的貢獻。", "zh-CN": "欧美与其他少数族裔人士对香港的贡献。" }
+      ]
+    },
+    {
+      "id": "two-world-wars",
+      "number": 9,
+      "grade": "s3",
+      "periods": 18,
+      "status": "upcoming",
+      "name": { "en": "International conflicts and crises in the 20th century (I) – the two World Wars", "zh-HK": "20 世紀的國際紛爭及危機 (I) — 兩次世界大戰", "zh-CN": "20 世纪的国际纷争及危机 (I) — 两次世界大战" },
+      "enquiry": {
+        "en": "What did people learn from the two world wars?",
+        "zh-HK": "人們從兩次世界大戰中學到甚麼？",
+        "zh-CN": "人们从两次世界大战中学到什么？"
+      },
+      "expected": [
+        { "en": "Relations among countries and reasons for conflicts before the two world wars.", "zh-HK": "兩次世界大戰前歐美、亞洲等國的關係和衝突的原因。", "zh-CN": "两次世界大战前欧美、亚洲等国的关系和冲突的原因。" },
+        { "en": "Decolonisation of Asia and Africa, and the rise of the Third World in the post-war period.", "zh-HK": "戰後亞洲及非洲的非殖民地化與「第三世界」的冒起。", "zh-CN": "战后亚洲及非洲的非殖民地化与「第三世界」的冒起。" },
+        { "en": "Case study: wars and inventions, or genocide using the Holocaust as an example.", "zh-HK": "個案研習：戰爭與發明，或以猶太大屠殺為例探討種族滅絕。", "zh-CN": "个案研习：战争与发明，或以犹太大屠杀为例探讨种族灭绝。" }
+      ],
+      "extended": [
+        { "en": "Study more than one case.", "zh-HK": "多選一項個案研習。", "zh-CN": "多选一项个案研习。" }
+      ]
+    },
+    {
+      "id": "cold-war",
+      "number": 10,
+      "grade": "s3",
+      "periods": 16,
+      "status": "upcoming",
+      "name": { "en": "International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period", "zh-HK": "20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代", "zh-CN": "20 世纪的国际纷争及危机 (II) — 冷战及后冷战时代" },
+      "enquiry": {
+        "en": "What were the major conflicts during the Cold War? What were the changes in the international situation after the end of the Cold War?",
+        "zh-HK": "冷戰期間有哪些主要衝突？冷戰結束後國際形勢有何轉變？",
+        "zh-CN": "冷战期间有哪些主要冲突？冷战结束后国际形势有何转变？"
+      },
+      "expected": [
+        { "en": "Causes and major developments of the Cold War.", "zh-HK": "冷戰的起因與主要發展。", "zh-CN": "冷战的起因与主要发展。" },
+        { "en": "The end of the Cold War and the international situation in the post-Cold War period.", "zh-HK": "冷戰的結束及後冷戰時期的國際形勢。", "zh-CN": "冷战的结束及后冷战时期的国际形势。" }
+      ],
+      "extended": [
+        { "en": "Case study of one historical figure representing different stages of the Cold War: Winston Churchill, Ho Chi Minh, Mao Zedong, J. F. Kennedy or Mikhail Gorbachev.", "zh-HK": "人物研習：邱吉爾、胡志明、毛澤東、甘迺迪或戈巴卓夫其中一人。", "zh-CN": "人物研习：丘吉尔、胡志明、毛泽东、肯尼迪或戈尔巴乔夫其中一人。" }
+      ]
+    },
+    {
+      "id": "international-cooperation",
+      "number": 11,
+      "grade": "s3",
+      "periods": 6,
+      "status": "upcoming",
+      "name": { "en": "International cooperation since the 20th century", "zh-HK": "20 世紀以來的國際合作", "zh-CN": "20 世纪以来的国际合作" },
+      "enquiry": {
+        "en": "How did international cooperation in the 20th century work for peace?",
+        "zh-HK": "20 世紀的國際合作如何促進和平？",
+        "zh-CN": "20 世纪的国际合作如何促进和平？"
+      },
+      "expected": [
+        { "en": "Background of international cooperation: general challenges for humanity since the 20th century.", "zh-HK": "國際合作的背景：20 世紀以來人類共同面對的挑戰。", "zh-CN": "国际合作的背景：20 世纪以来人类共同面对的挑战。" },
+        { "en": "Establishment of the United Nations and its work.", "zh-HK": "聯合國的成立及其工作。", "zh-CN": "联合国的成立及其工作。" }
+      ],
+      "extended": [
+        { "en": "Work of other regional organisations and international non-governmental organisations.", "zh-HK": "其他區域性組織及國際非政府組織的工作。", "zh-CN": "其他区域性组织及国际非政府组织的工作。" }
+      ]
+    },
+    {
+      "id": "hong-kong-20th-century",
+      "number": 12,
+      "grade": "s3",
+      "periods": 10,
+      "status": "upcoming",
+      "name": { "en": "The growth and transformation of Hong Kong in the 20th century", "zh-HK": "20 世紀香港的成長與蛻變", "zh-CN": "20 世纪香港的成长与蜕变" },
+      "enquiry": {
+        "en": "What are the factors that enable modernisation in Hong Kong in the 20th century?",
+        "zh-HK": "哪些因素使香港在 20 世紀走向現代化？",
+        "zh-CN": "哪些因素使香港在 20 世纪走向现代化？"
+      },
+      "expected": [
+        { "en": "Hong Kong between the two world wars.", "zh-HK": "兩次世界大戰之間的香港。", "zh-CN": "两次世界大战之间的香港。" },
+        { "en": "Hong Kong during the Japanese occupation.", "zh-HK": "日本佔領時期的香港。", "zh-CN": "日本占领时期的香港。" },
+        { "en": "Transformation of Hong Kong in the post-war era and the return of Hong Kong to the motherland.", "zh-HK": "戰後香港的蛻變與回歸祖國。", "zh-CN": "战后香港的蜕变与回归祖国。" }
+      ],
+      "extended": [
+        { "en": "Development of popular culture in post-war Hong Kong.", "zh-HK": "戰後香港流行文化的發展。", "zh-CN": "战后香港流行文化的发展。" }
+      ]
+    }
+  ]
+}

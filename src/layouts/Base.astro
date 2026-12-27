@@ -1,0 +1,51 @@
+---
+import '../styles/global.css';
+import Masthead from '../components/Masthead.astro';
+import { HTML_LANG, localeHref } from '../lib/i18n';
+import { curriculum, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  current?: string;
+}
+
+const { locale, title, description, current } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const base = import.meta.env.BASE_URL;
+---
+
+<!doctype html>
+<html lang={HTML_LANG[locale]}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical.href} />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#content">{uiText('skip', locale)}</a>
+    <Masthead locale={locale} current={current} />
+    <main id="content" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <p>{uiText('footerNote', locale)}</p>
+        <p>
+          <a href={curriculum.sources.curriculumGuideEn}>{uiText('guideLinkEn', locale)}</a>
+          ·
+          <a href={curriculum.sources.curriculumGuideZh}>{uiText('guideLinkZh', locale)}</a>
+          ·
+          <a href={curriculum.sources.glossary}>{uiText('glossaryLink', locale)}</a>
+        </p>
+        <p><a href={localeHref(locale, '', base)}>{uiText('siteTitle', locale)}</a></p>
+      </div>
+    </footer>
+    <script is:inline src={`${base}site.js`}></script>
+  </body>
+</html>

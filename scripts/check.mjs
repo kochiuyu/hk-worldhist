@@ -1,0 +1,248 @@
+import { linkTerms } from '../src/lib/term-links.mjs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+
+const LOCALES = ['en', 'zh-HK', 'zh-CN'];
+const errors = [];
+
+function fail(message) {
+  errors.push(message);
+}
+
+function readJson(path) {
+  return JSON.parse(readFileSync(path, 'utf8'));
+}
+
+function isLocalized(value) {
+  return value && typeof value === 'object' && LOCALES.every((locale) => typeof value[locale] === 'string' && value[locale].trim() !== '');
+}
+
+function walkLocalized(value, path) {
+  if (Array.isArray(value)) {
+    value.forEach((item, index) => walkLocalized(item, `${path}[${index}]`));
+    return;
+  }
+  if (!value || typeof value !== 'object') return;
+  const keys = Object.keys(value);
+  if (keys.includes('zh-HK') || keys.includes('zh-CN') || keys.includes('en')) {
+    if (!isLocalized(value)) fail(`Missing locale string at ${path}`);
+    return;
+  }
+  for (const key of keys) walkLocalized(value[key], `${path}.${key}`);
+}
+
+function walkFiles(dir, acc = []) {
+  for (const name of readdirSync(dir)) {
+    const path = join(dir, name);
+    if (statSync(path).isDirectory()) walkFiles(path, acc);
+    else acc.push(path);
+  }
+  return acc;
+}
+
+const curriculum = readJson('src/data/curriculum.json');
+const ui = readJson('src/data/ui.json');
+const topics = readJson('src/data/s1/topics.json');
+const figures = readJson('src/data/s1/figures.json');
+const glossary = readJson('src/data/s1/glossary.json');
+const timeline = readJson('src/data/s1/timeline.json');
+const tables = readJson('src/data/s1/tables.json');
+const maps = readJson('src/data/s1/maps.json');
+const quizzes = readJson('src/data/s1/quizzes.json');
+
+walkLocalized(curriculum, 'curriculum');
+walkLocalized(ui, 'ui');
+walkLocalized(topics, 's1.topics');
+walkLocalized(figures, 's1.figures');
+walkLocalized(glossary, 's1.glossary');
+walkLocalized(timeline, 's1.timeline');
+walkLocalized(tables, 's1.tables');
+walkLocalized(maps, 's1.maps');
+walkLocalized(quizzes, 's1.quizzes');
+
+if (curriculum.sources.curriculumGuideEn !== 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/Hist_Curr_Guide_S1-3_Eng_final_10072019.pdf') {
+  fail('English curriculum guide URL mismatch');
+}
+if (curriculum.sources.curriculumGuideZh !== 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/Hist_Curr_Guide_S1-3_Chi_final_10072019.pdf') {
+  fail('Chinese curriculum guide URL mismatch');
+}
+if (curriculum.sources.glossary !== 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/history/History_glossary_clear.pdf') {
+  fail('glossary URL mismatch');
+}
+if (curriculum.totals.lessonsPerYear !== 50 || curriculum.totals.lessonsTotal !== 150 || curriculum.totals.topics !== 12) {
+  fail('curriculum totals must be 50/year, 150 total and 12 topics');
+}
+
+const expectedTopics = {
+  'human-needs': { number: 1, grade: 's1', periods: 14, status: 'available', en: 'Human needs: past and present', zh: '人類的需要：古與今' },
+  'european-civilisation': { number: 2, grade: 's1', periods: 18, status: 'available', en: 'The development of European civilisation', zh: '歐洲文明的發展' },
+  'islamic-civilisation-eurasia': { number: 3, grade: 's1', periods: 10, status: 'available', en: 'The rise of Islamic civilisation and cultural interactions between Europe and Asia in Medieval Times', zh: '伊斯蘭文明的興起與中古時代歐亞的文化交流' },
+  'early-hong-kong': { number: 4, grade: 's1', periods: 8, status: 'available', en: 'History, culture and heritage of early Hong Kong region', zh: '早期香港地區的歷史、文化與傳承' },
+  'rise-of-modern-europe': { number: 5, grade: 's2', periods: 22, status: 'upcoming', en: 'The rise of modern Europe', zh: '近代歐洲的興起' },
+  'european-colonial-expansion': { number: 6, grade: 's2', periods: 10, status: 'upcoming', en: 'European colonial expansion', zh: '歐洲國家的殖民擴張' },
+  'united-states': { number: 7, grade: 's2', periods: 10, status: 'upcoming', en: 'The founding and development of the United States', zh: '美國的成立及發展' },
+  'hong-kong-late-19th': { number: 8, grade: 's2', periods: 8, status: 'upcoming', en: 'Growth and development of Hong Kong up to the late 19th century', zh: '香港直至 19 世紀末的成長與發展' },
+  'two-world-wars': { number: 9, grade: 's3', periods: 18, status: 'upcoming', en: 'International conflicts and crises in the 20th century (I) – the two World Wars', zh: '20 世紀的國際紛爭及危機 (I) — 兩次世界大戰' },
+  'cold-war': { number: 10, grade: 's3', periods: 16, status: 'upcoming', en: 'International conflicts and crises in the 20th century (II) – the Cold War and the post-Cold War period', zh: '20 世紀的國際紛爭及危機 (II) — 冷戰及後冷戰時代' },
+  'international-cooperation': { number: 11, grade: 's3', periods: 6, status: 'upcoming', en: 'International cooperation since the 20th century', zh: '20 世紀以來的國際合作' },
+  'hong-kong-20th-century': { number: 12, grade: 's3', periods: 10, status: 'upcoming', en: 'The growth and transformation of Hong Kong in the 20th century', zh: '20 世紀香港的成長與蛻變' },
+};
+
+if (curriculum.topics.length !== 12) fail(`expected 12 topics, got ${curriculum.topics.length}`);
+for (const topic of curriculum.topics) {
+  const spec = expectedTopics[topic.id];
+  if (!spec) fail(`unexpected topic ${topic.id}`);
+  else {
+    if (topic.number !== spec.number) fail(`${topic.id} number mismatch`);
+    if (topic.grade !== spec.grade) fail(`${topic.id} grade mismatch`);
+    if (topic.periods !== spec.periods) fail(`${topic.id} periods mismatch`);
+    if (topic.status !== spec.status) fail(`${topic.id} status mismatch`);
+    if (topic.name.en !== spec.en) fail(`${topic.id} English title mismatch`);
+    if (topic.name['zh-HK'] !== spec.zh) fail(`${topic.id} zh-HK title mismatch`);
+  }
+  if (!topic.enquiry || !topic.expected?.length) fail(`${topic.id} missing enquiry or expected content`);
+}
+
+for (const grade of curriculum.grades) {
+  const periods = curriculum.topics.filter((topic) => topic.grade === grade.id).reduce((sum, topic) => sum + topic.periods, 0);
+  if (grade.lessons !== 50 || periods !== 50) fail(`${grade.id} must total 50 lessons`);
+}
+if (curriculum.grades.find((grade) => grade.id === 's1')?.status !== 'available') fail('S1 should be available');
+if (curriculum.grades.find((grade) => grade.id === 's2')?.status !== 'upcoming') fail('S2 should be upcoming');
+if (curriculum.grades.find((grade) => grade.id === 's3')?.status !== 'upcoming') fail('S3 should be upcoming');
+
+const s1Ids = curriculum.topics.filter((topic) => topic.grade === 's1').map((topic) => topic.id);
+if (topics.length !== 4) fail(`expected 4 S1 topic notes, got ${topics.length}`);
+for (const id of s1Ids) {
+  const content = topics.find((topic) => topic.id === id);
+  if (!content) fail(`missing topic notes for ${id}`);
+  else {
+    if (!content.sections.some((section) => section.part === 'foundation')) fail(`${id} needs Foundation sections`);
+    if (!content.sections.some((section) => section.part === 'extended')) fail(`${id} needs an Extended section`);
+    const anchors = new Set(content.sections.map((section) => section.id));
+    for (const section of content.sections) {
+      for (const locale of LOCALES) {
+        try {
+          linkTerms(section, locale);
+        } catch (error) {
+          fail(String(error.message || error));
+        }
+      }
+    }
+    for (const term of glossary.filter((item) => item.topicIds.includes(id))) {
+      if (!anchors.has(term.noteAnchor)) fail(`glossary ${term.id} noteAnchor ${term.noteAnchor} missing in ${id}`);
+    }
+  }
+}
+
+if (glossary.length < 60) fail(`glossary needs 60+ terms, got ${glossary.length}`);
+if (new Set(glossary.map((term) => term.id)).size !== glossary.length) fail('duplicate glossary ID');
+if (timeline.length < 40) fail(`timeline needs 40+ events, got ${timeline.length}`);
+if (new Set(timeline.map((event) => event.id)).size !== timeline.length) fail('duplicate timeline ID');
+if (figures.length < 16 || figures.length > 20) fail(`figures must be 16–20, got ${figures.length}`);
+if (new Set(figures.map((figure) => figure.id)).size !== figures.length) fail('duplicate figure ID');
+if (maps.length < 4) fail('need maps for all 4 S1 topics');
+if (tables.length < 4) fail('need the four study comparison tables');
+
+const topicAnchors = Object.fromEntries(topics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
+for (const event of timeline) {
+  if (!s1Ids.includes(event.topicId)) fail(`timeline ${event.id} unknown topic`);
+  if (!topicAnchors[event.topicId]?.has(event.noteAnchor)) fail(`timeline ${event.id} missing anchor ${event.noteAnchor}`);
+}
+for (const figure of figures) {
+  for (const topicId of figure.topicIds) {
+    if (!s1Ids.includes(topicId)) fail(`figure ${figure.id} unknown topic ${topicId}`);
+  }
+  if (figure.noteAnchor && !topicAnchors[figure.topicIds[0]]?.has(figure.noteAnchor)) {
+    fail(`figure ${figure.id} missing anchor ${figure.noteAnchor}`);
+  }
+}
+for (const table of tables) {
+  if (!topicAnchors[table.topicId]?.has(table.section)) fail(`table ${table.id} missing section ${table.section}`);
+}
+const mapIds = new Set();
+for (const map of maps) {
+  if (mapIds.has(map.id)) fail(`duplicate map ${map.id}`);
+  mapIds.add(map.id);
+  if (!s1Ids.includes(map.topicId)) fail(`map ${map.id} unknown topic`);
+  if (!topicAnchors[map.topicId]?.has(map.section)) fail(`map ${map.id} missing section ${map.section}`);
+  const svg = join('public/maps', `${map.base}.svg`);
+  if (!existsSync(svg)) fail(`missing map asset ${svg}`);
+}
+for (const topicId of s1Ids) {
+  if (!maps.some((map) => map.topicId === topicId)) fail(`no map for ${topicId}`);
+}
+
+const questions = quizzes.questions;
+if (questions.length < 80 || questions.length > 100) fail(`need 80–100 questions, got ${questions.length}`);
+if (new Set(questions.map((question) => question.id)).size !== questions.length) fail('duplicate quiz question ids');
+const questionIds = new Set(questions.map((question) => question.id));
+const timelineIds = new Set(timeline.map((event) => event.id));
+for (const question of questions) {
+  if (!s1Ids.includes(question.topicId)) fail(`${question.id} unknown topic`);
+  if (!topicAnchors[question.topicId]?.has(question.noteAnchor)) fail(`${question.id} missing anchor ${question.noteAnchor}`);
+  if (!Array.isArray(question.options) || question.options.length !== 4) fail(`${question.id} must have 4 options`);
+  if (question.answer < 0 || question.answer > 3) fail(`${question.id} invalid answer index`);
+  for (const locale of LOCALES) {
+    const labels = question.options.map((option) => option[locale]);
+    if (new Set(labels).size !== 4) fail(`${question.id} options not unique in ${locale}`);
+    if (!question.explanation[locale]?.trim()) fail(`${question.id} empty explanation in ${locale}`);
+  }
+  if (question.map && question.map !== true && !mapIds.has(question.map)) fail(`${question.id} unknown map ${question.map}`);
+  if (question.timeline) {
+    for (const eventId of question.timeline.eventIds) {
+      if (!timelineIds.has(eventId)) fail(`${question.id} unknown timeline event ${eventId}`);
+    }
+  }
+}
+
+const requiredSets = [
+  'topic-human-needs', 'topic-european-civilisation', 'topic-islamic-civilisation-eurasia', 'topic-early-hong-kong',
+  's1-mixed', 's1-timeline', 's1-maps', 's1-sources', 's1-causes',
+];
+for (const id of requiredSets) {
+  if (!quizzes.sets.some((set) => set.id === id)) fail(`missing quiz set ${id}`);
+}
+for (const set of quizzes.sets) {
+  if (!set.questionIds.length) fail(`quiz set ${set.id} is empty`);
+  for (const id of set.questionIds) {
+    if (!questionIds.has(id)) fail(`quiz set ${set.id} unknown question ${id}`);
+  }
+}
+
+const requiredUi = ['siteTitle', 'siteByline', 'comingSoon', 'foundation', 'extended', 'footerNote', 'guideLinkEn', 'guideLinkZh', 'glossaryLink'];
+for (const key of requiredUi) {
+  if (!ui[key]) fail(`missing UI string ${key}`);
+}
+if (ui.siteByline.en !== 'S1–S3 World History Study Site') fail('English byline mismatch');
+if (ui.siteByline['zh-HK'] !== '中一至中三歷史科溫習網站') fail('zh-HK byline mismatch');
+if (ui.siteByline['zh-CN'] !== '中一至中三历史科温习网站') fail('zh-CN byline mismatch');
+for (const locale of LOCALES) {
+  if (/Chiu Yu KO|高肖玉/.test(ui.siteByline[locale])) fail(`byline still contains a personal name in ${locale}`);
+}
+
+for (const asset of ['public/.nojekyll', 'public/site.js', 'public/favicon.svg', 'public/globe.svg', 'public/maps/rivers.svg', 'public/maps/greece-rome.svg', 'public/maps/medieval-europe.svg', 'public/maps/islamic-eurasia.svg', 'public/maps/hong-kong.svg']) {
+  if (!existsSync(asset)) fail(`missing asset ${asset}`);
+}
+
+const siteJs = readFileSync('public/site.js', 'utf8');
+for (const key of ['hk-worldhist-locale', 'hk-worldhist-last-lesson']) {
+  if (!siteJs.includes(key)) fail(`site.js missing ${key}`);
+}
+const quizTs = readFileSync('src/lib/quiz.ts', 'utf8');
+if (!quizTs.includes('hk-worldhist-quiz-progress')) fail('quiz storage key mismatch');
+
+const sourceFiles = walkFiles('src').concat(walkFiles('public')).concat(['astro.config.mjs', 'package.json']);
+for (const file of sourceFiles) {
+  if (!/\.(astro|ts|mjs|js|json|css|svg|md)$/.test(file) && !file.endsWith('.nojekyll')) continue;
+  const text = readFileSync(file, 'utf8');
+  if (text.includes('hk-chhist')) fail(`${file} still mentions hk-chhist`);
+}
+
+if (errors.length) {
+  console.error(`check failed with ${errors.length} error(s):`);
+  for (const error of errors) console.error(`- ${error}`);
+  process.exit(1);
+}
+
+console.log(`check: ${curriculum.topics.length} topics; ${topics.length} S1 lessons; ${glossary.length} glossary terms; ${timeline.length} timeline events; ${figures.length} figures; ${maps.length} maps; ${questions.length} questions.`);
