@@ -8,6 +8,7 @@ interface Props {
 const { table, locale } = Astro.props;
 ---
 <div class="study-table">
+  <div class="table-scroll">
   <table>
     <caption>{table.title[locale]}</caption>
     <thead>
@@ -22,12 +23,14 @@ const { table, locale } = Astro.props;
       ))}
     </tbody>
   </table>
+  </div>
   <p>{table.detail[locale]}</p>
 </div>
 
 <style>
   .study-table { margin-block: 1.3rem; border-top: 3px solid var(--teal); }
-  table { width: 100%; border-collapse: collapse; text-align: start; line-height: 1.5; }
+  .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; min-width: 28rem; border-collapse: collapse; text-align: start; line-height: 1.5; }
   caption { text-align: start; font: bold 1.15rem var(--serif); color: var(--teal); padding: 0.8rem 0; }
   th, td { text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); padding: 0.6rem; }
   thead { background: var(--teal); color: var(--on-teal); }

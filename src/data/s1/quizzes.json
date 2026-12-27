@@ -2723,25 +2723,25 @@
       "grade": "s1",
       "noteAnchor": "greece",
       "stem": {
-        "en": "On the Greece and Rome map, which city is on the Italian peninsula?",
-        "zh-HK": "在希臘與羅馬地圖上，哪座城市位於意大利半島？",
-        "zh-CN": "在希腊与罗马地图上，哪座城市位于意大利半岛？"
+        "en": "On the Classical Greece map, which city lies south of Athens on the Peloponnese?",
+        "zh-HK": "在古典希臘地圖上，哪一座城市位於雅典以南的伯羅奔尼撒？",
+        "zh-CN": "在古典希腊地图上，哪一座城市位于雅典以南的伯罗奔尼撒？"
       },
       "options": [
-        {
-          "en": "Rome",
-          "zh-HK": "羅馬",
-          "zh-CN": "罗马"
-        },
-        {
-          "en": "Athens",
-          "zh-HK": "雅典",
-          "zh-CN": "雅典"
-        },
         {
           "en": "Sparta",
           "zh-HK": "斯巴達",
           "zh-CN": "斯巴达"
+        },
+        {
+          "en": "Delphi",
+          "zh-HK": "德爾斐",
+          "zh-CN": "德尔斐"
+        },
+        {
+          "en": "Olympia",
+          "zh-HK": "奧林匹亞",
+          "zh-CN": "奥林匹亚"
         },
         {
           "en": "Mecca",
@@ -2751,9 +2751,9 @@
       ],
       "answer": 0,
       "explanation": {
-        "en": "Rome began in Italy; Athens and Sparta were Greek city-states.",
-        "zh-HK": "羅馬起初在意大利；雅典和斯巴達是希臘城邦。",
-        "zh-CN": "罗马起初在意大利；雅典和斯巴达是希腊城邦。"
+        "en": "Sparta lay on the Peloponnese, south of Athens.",
+        "zh-HK": "斯巴達位於雅典以南的伯羅奔尼撒。",
+        "zh-CN": "斯巴达位于雅典以南的伯罗奔尼撒。"
       },
       "map": "greece-rome"
     },
@@ -3724,6 +3724,406 @@
         "zh-HK": "戰爭帶來苦難，但也使人、貨物和知識流動。",
         "zh-CN": "战争带来苦难，但也使人、货物和知识流动。"
       }
+    },
+    {
+      "id": "ps-01",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "stone-age",
+      "pictureId": "yangshao-pottery",
+      "stem": {
+        "en": "What does this painted bowl best show?",
+        "zh-HK": "這件彩陶盆最能顯示甚麼？",
+        "zh-CN": "这件彩陶盆最能显示什么？"
+      },
+      "options": [
+        {
+          "en": "New Stone Age farming villages made pottery",
+          "zh-HK": "新石器農耕村落已能製陶",
+          "zh-CN": "新石器农耕村落已能制陶"
+        },
+        {
+          "en": "The first iron empires",
+          "zh-HK": "最早的鐵器帝國",
+          "zh-CN": "最早的铁器帝国"
+        },
+        {
+          "en": "Printed books in every house",
+          "zh-HK": "每家都有印刷書籍",
+          "zh-CN": "每家都有印刷书籍"
+        },
+        {
+          "en": "Roman concrete harbours",
+          "zh-HK": "羅馬混凝土港口",
+          "zh-CN": "罗马混凝土港口"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Painted pottery belongs to settled Neolithic communities, not to iron empires or printing.",
+        "zh-HK": "彩陶屬於定居的新石器社群，而不是鐵器帝國或印刷術。",
+        "zh-CN": "彩陶属于定居的新石器社群，而不是铁器帝国或印刷术。"
+      }
+    },
+    {
+      "id": "ps-02",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "fertile-crescent",
+      "pictureId": "cuneiform-tablet",
+      "stem": {
+        "en": "Which civilisation used writing like this?",
+        "zh-HK": "哪個文明使用這類文字？",
+        "zh-CN": "哪个文明使用这类文字？"
+      },
+      "options": [
+        {
+          "en": "Mesopotamia in the Fertile Crescent",
+          "zh-HK": "新月沃土的美索不達米亞",
+          "zh-CN": "新月沃土的美索不达米亚"
+        },
+        {
+          "en": "Only the Indus Valley",
+          "zh-HK": "只有印度河流域",
+          "zh-CN": "只有印度河流域"
+        },
+        {
+          "en": "Medieval England",
+          "zh-HK": "中古英格蘭",
+          "zh-CN": "中古英格兰"
+        },
+        {
+          "en": "Early Hong Kong boat people",
+          "zh-HK": "早期香港水上人",
+          "zh-CN": "早期香港水上人"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Cuneiform was written on clay in Mesopotamia.",
+        "zh-HK": "楔形文字寫在美索不達米亞的泥板上。",
+        "zh-CN": "楔形文字写在美索不达米亚的泥板上。"
+      }
+    },
+    {
+      "id": "ps-03",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "nile",
+      "pictureId": "giza-pyramids",
+      "stem": {
+        "en": "These monuments belong to which river civilisation?",
+        "zh-HK": "這些紀念建築屬於哪個河谷文明？",
+        "zh-CN": "这些纪念建筑属于哪个河谷文明？"
+      },
+      "options": [
+        {
+          "en": "The Nile Valley",
+          "zh-HK": "尼羅河流域",
+          "zh-CN": "尼罗河流域"
+        },
+        {
+          "en": "The Huanghe Valley",
+          "zh-HK": "黃河流域",
+          "zh-CN": "黄河流域"
+        },
+        {
+          "en": "The Indus Valley",
+          "zh-HK": "印度河流域",
+          "zh-CN": "印度河流域"
+        },
+        {
+          "en": "The Tiber only",
+          "zh-HK": "只有台伯河",
+          "zh-CN": "只有台伯河"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Giza pyramids are royal tombs of ancient Egypt on the Nile.",
+        "zh-HK": "吉薩金字塔是尼羅河畔古埃及的王陵。",
+        "zh-CN": "吉萨金字塔是尼罗河畔古埃及的王陵。"
+      }
+    },
+    {
+      "id": "ps-04",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "greece",
+      "pictureId": "parthenon",
+      "stem": {
+        "en": "This temple stands in which city-state?",
+        "zh-HK": "這座神廟位於哪一個城邦？",
+        "zh-CN": "这座神庙位于哪一个城邦？"
+      },
+      "options": [
+        {
+          "en": "Athens",
+          "zh-HK": "雅典",
+          "zh-CN": "雅典"
+        },
+        {
+          "en": "Sparta",
+          "zh-HK": "斯巴達",
+          "zh-CN": "斯巴达"
+        },
+        {
+          "en": "Babylon",
+          "zh-HK": "巴比倫",
+          "zh-CN": "巴比伦"
+        },
+        {
+          "en": "Kam Tin",
+          "zh-HK": "錦田",
+          "zh-CN": "锦田"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Parthenon is the temple of Athena on the Athenian Acropolis.",
+        "zh-HK": "帕特農神廟是雅典衛城上的雅典娜神廟。",
+        "zh-CN": "帕特农神庙是雅典卫城上的雅典娜神庙。"
+      }
+    },
+    {
+      "id": "ps-05",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "pictureId": "pont-du-gard",
+      "stem": {
+        "en": "What was this Roman structure built to carry?",
+        "zh-HK": "這座羅馬建築用來運送甚麼？",
+        "zh-CN": "这座罗马建筑用来运送什么？"
+      },
+      "options": [
+        {
+          "en": "Water to a city",
+          "zh-HK": "把水送到城市",
+          "zh-CN": "把水送到城市"
+        },
+        {
+          "en": "Oracle bones",
+          "zh-HK": "甲骨",
+          "zh-CN": "甲骨"
+        },
+        {
+          "en": "Silk only",
+          "zh-HK": "只有絲綢",
+          "zh-CN": "只有丝绸"
+        },
+        {
+          "en": "Bun towers",
+          "zh-HK": "包山",
+          "zh-CN": "包山"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Pont du Gard is an aqueduct that carried water.",
+        "zh-HK": "加爾橋是運送食水的水道橋。",
+        "zh-CN": "加尔桥是运送食水的水道桥。"
+      }
+    },
+    {
+      "id": "ps-06",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "church",
+      "pictureId": "lindisfarne-gospels",
+      "stem": {
+        "en": "Who most likely produced a decorated book like this?",
+        "zh-HK": "誰最可能製作這類彩飾書籍？",
+        "zh-CN": "谁最可能制作这类彩饰书籍？"
+      },
+      "options": [
+        {
+          "en": "Monks in a monastery",
+          "zh-HK": "修道院的修士",
+          "zh-CN": "修道院的修士"
+        },
+        {
+          "en": "Shang diviners",
+          "zh-HK": "商代占卜者",
+          "zh-CN": "商代占卜者"
+        },
+        {
+          "en": "Indus city planners",
+          "zh-HK": "印度河城市規劃者",
+          "zh-CN": "印度河城市规划者"
+        },
+        {
+          "en": "Tai O boat builders",
+          "zh-HK": "大澳造船者",
+          "zh-CN": "大澳造船者"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Medieval monks copied and illuminated Gospel books.",
+        "zh-HK": "中古修士抄寫並彩飾福音書。",
+        "zh-CN": "中古修士抄写并彩饰福音书。"
+      }
+    },
+    {
+      "id": "ps-07",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "achievements",
+      "pictureId": "islamic-astrolabe",
+      "stem": {
+        "en": "What was an astrolabe mainly used for?",
+        "zh-HK": "星盤主要用來做甚麼？",
+        "zh-CN": "星盘主要用来做什么？"
+      },
+      "options": [
+        {
+          "en": "Measuring stars for time and direction",
+          "zh-HK": "測量星辰以判斷時間和方向",
+          "zh-CN": "测量星辰以判断时间和方向"
+        },
+        {
+          "en": "Printing paper money",
+          "zh-HK": "印刷紙幣",
+          "zh-CN": "印刷纸币"
+        },
+        {
+          "en": "Firing oracle bones",
+          "zh-HK": "灼燒甲骨",
+          "zh-CN": "灼烧甲骨"
+        },
+        {
+          "en": "Building bun mountains",
+          "zh-HK": "搭建包山",
+          "zh-CN": "搭建包山"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Astrolabes helped Islamic and later European scholars study the sky and navigate.",
+        "zh-HK": "星盤幫助伊斯蘭及後來的歐洲學者研究天空和導航。",
+        "zh-CN": "星盘帮助伊斯兰及后来的欧洲学者研究天空和导航。"
+      }
+    },
+    {
+      "id": "ps-08",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "eurasia-contact",
+      "pictureId": "caravanserai",
+      "stem": {
+        "en": "Why were inns like this important on the Silk Road?",
+        "zh-HK": "這類旅館為甚麼在絲綢之路上重要？",
+        "zh-CN": "这类旅馆为什么在丝绸之路上重要？"
+      },
+      "options": [
+        {
+          "en": "They gave caravans rest, water and safety",
+          "zh-HK": "它們為商隊提供休息、飲水和安全",
+          "zh-CN": "它们为商队提供休息、饮水和安全"
+        },
+        {
+          "en": "They stored Shang oracle bones",
+          "zh-HK": "它們存放商代甲骨",
+          "zh-CN": "它们存放商代甲骨"
+        },
+        {
+          "en": "They hosted the Olympic Games",
+          "zh-HK": "它們舉行奧林匹克運動會",
+          "zh-CN": "它们举行奥林匹克运动会"
+        },
+        {
+          "en": "They were Hong Kong ancestral halls",
+          "zh-HK": "它們是香港宗祠",
+          "zh-CN": "它们是香港宗祠"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Caravanserais supported long-distance land trade.",
+        "zh-HK": "商隊旅館支援長途陸上貿易。",
+        "zh-CN": "商队旅馆支援长途陆上贸易。"
+      }
+    },
+    {
+      "id": "ps-09",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "pictureId": "tang-ancestral-hall",
+      "stem": {
+        "en": "This hall is linked with which clan?",
+        "zh-HK": "這座祠堂與哪一族相關？",
+        "zh-CN": "这座祠堂与哪一族相关？"
+      },
+      "options": [
+        {
+          "en": "The Tang clan of Ping Shan",
+          "zh-HK": "屏山鄧族",
+          "zh-CN": "屏山邓族"
+        },
+        {
+          "en": "Roman senators",
+          "zh-HK": "羅馬元老",
+          "zh-CN": "罗马元老"
+        },
+        {
+          "en": "Spartan kings",
+          "zh-HK": "斯巴達國王",
+          "zh-CN": "斯巴达国王"
+        },
+        {
+          "en": "Abbasid caliphs",
+          "zh-HK": "阿拔斯哈里發",
+          "zh-CN": "阿拔斯哈里发"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Tang Ancestral Hall stands at Ping Shan and belongs to one of the Five Great Clans.",
+        "zh-HK": "鄧氏宗祠位於屏山，屬五大姓族之一。",
+        "zh-CN": "邓氏宗祠位于屏山，属五大姓族之一。"
+      }
+    },
+    {
+      "id": "ps-10",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "pictureId": "cheung-chau-bun-festival",
+      "stem": {
+        "en": "These bun towers belong to which festival?",
+        "zh-HK": "這些包山屬於哪一項節慶？",
+        "zh-CN": "这些包山属于哪一项节庆？"
+      },
+      "options": [
+        {
+          "en": "The Cheung Chau Jiao Festival",
+          "zh-HK": "長洲太平清醮",
+          "zh-CN": "长洲太平清醮"
+        },
+        {
+          "en": "The Olympic Games",
+          "zh-HK": "奧林匹克運動會",
+          "zh-CN": "奥林匹克运动会"
+        },
+        {
+          "en": "A Roman triumph",
+          "zh-HK": "羅馬凱旋儀式",
+          "zh-CN": "罗马凯旋仪式"
+        },
+        {
+          "en": "The Hajj in Mecca",
+          "zh-HK": "麥加朝覲",
+          "zh-CN": "麦加朝觐"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Bun mountains are a central sight of the Cheung Chau Jiao Festival.",
+        "zh-HK": "包山是長洲太平清醮的核心景象。",
+        "zh-CN": "包山是长洲太平清醮的核心景象。"
+      }
     }
   ],
   "sets": [
@@ -3943,6 +4343,28 @@
         "ca-06",
         "ca-07",
         "ca-08"
+      ]
+    },
+    {
+      "id": "picture-study",
+      "kind": "skill",
+      "grade": "s1",
+      "title": {
+        "en": "Picture study",
+        "zh-HK": "圖像研習",
+        "zh-CN": "图像研习"
+      },
+      "questionIds": [
+        "ps-01",
+        "ps-02",
+        "ps-03",
+        "ps-04",
+        "ps-05",
+        "ps-06",
+        "ps-07",
+        "ps-08",
+        "ps-09",
+        "ps-10"
       ]
     }
   ]

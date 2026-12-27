@@ -8,10 +8,13 @@ import SectionDates from '../components/SectionDates.astro';
 import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import MapFigure from '../components/MapFigure.astro';
+import PictureStudy from '../components/PictureStudy.astro';
+import StudyDiagram from '../components/StudyDiagram.astro';
 import { localeHref } from '../lib/i18n';
 import {
   getCurriculumTopic, getQuizSet, getTopicContent, lessonLabel, topicsByGrade,
-  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, uiText, topicPath,
+  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic,
+  diagramsByTopic, picturesByTopic, uiText, topicPath,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -30,6 +33,8 @@ const glossaryHref = localeHref(locale, 'glossary', base);
 const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
 const terms = allGlossary.filter((term) => termIds.has(term.id));
 const tables = tablesByTopic.get(topicId) ?? [];
+const diagrams = diagramsByTopic.get(topicId) ?? [];
+const pictures = picturesByTopic.get(topicId) ?? [];
 const quiz = getQuizSet(topicQuizId(topicId));
 const questions = questionsForSet(quiz);
 const lessons = topicsByGrade(topic.grade).filter((item) => item.status === 'available').map((item) => ({
@@ -62,7 +67,11 @@ const next = lessons[index + 1];
           ))}
         </ol>
         <div class="links">
+          {diagrams.map((diagram) => (
+            <a href={`#diagram-${diagram.id}`}>{diagram.title[locale]}</a>
+          ))}
           <a href="#map">{uiText('lessonMap', locale)}</a>
+          {pictures.length > 0 && <a href="#pictures">{uiText('pictureStudies', locale)}</a>}
           <a href="#key-points">{uiText('keyPoints', locale)}</a>
           {terms.length > 0 && <a href="#terms">{uiText('terms', locale)}</a>}
           {figures.length > 0 && <a href="#people">{uiText('relatedFigures', locale)}</a>}
@@ -111,6 +120,9 @@ const next = lessons[index + 1];
             {tables.filter((table) => table.section === section.id).map((table) => (
               <StudyTable table={table} locale={locale} />
             ))}
+            {diagrams.filter((diagram) => diagram.section === section.id).map((diagram) => (
+              <StudyDiagram {diagram} {locale} />
+            ))}
           </section>
           {section.comparison && (
             <aside class="compare" aria-labelledby={`compare-${section.id}`}>
@@ -129,6 +141,7 @@ const next = lessons[index + 1];
       ))}
 
       <MapFigure locale={locale} topicId={topicId} />
+      <PictureStudy locale={locale} topicId={topicId} />
 
       <div class="points">
         <h2 id="key-points">{uiText('keyPoints', locale)}</h2>

@@ -447,5 +447,583 @@
       "zh-HK": "延伸部分要求學生比較多於一個保育個案。",
       "zh-CN": "延伸部分要求学生比较多于一个保育个案。"
     }
+  },
+  {
+    "id": "stone-ages",
+    "topicId": "human-needs",
+    "section": "stone-age",
+    "title": {
+      "en": "Old Stone Age and New Stone Age",
+      "zh-HK": "舊石器時代與新石器時代",
+      "zh-CN": "旧石器时代与新石器时代"
+    },
+    "headers": [
+      {
+        "en": "Feature",
+        "zh-HK": "項目",
+        "zh-CN": "项目"
+      },
+      {
+        "en": "Old Stone Age",
+        "zh-HK": "舊石器時代",
+        "zh-CN": "旧石器时代"
+      },
+      {
+        "en": "New Stone Age",
+        "zh-HK": "新石器時代",
+        "zh-CN": "新石器时代"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Food",
+          "zh-HK": "食物",
+          "zh-CN": "食物"
+        },
+        {
+          "en": "Hunting and gathering",
+          "zh-HK": "狩獵與採集",
+          "zh-CN": "狩猎与采集"
+        },
+        {
+          "en": "Farming and herding",
+          "zh-HK": "農耕與畜牧",
+          "zh-CN": "农耕与畜牧"
+        }
+      ],
+      [
+        {
+          "en": "Tools",
+          "zh-HK": "工具",
+          "zh-CN": "工具"
+        },
+        {
+          "en": "Chipped stone tools",
+          "zh-HK": "打製石器",
+          "zh-CN": "打制石器"
+        },
+        {
+          "en": "Polished stone tools and pottery",
+          "zh-HK": "磨製石器與陶器",
+          "zh-CN": "磨制石器与陶器"
+        }
+      ],
+      [
+        {
+          "en": "Settlement",
+          "zh-HK": "居住",
+          "zh-CN": "居住"
+        },
+        {
+          "en": "Often moved with the seasons",
+          "zh-HK": "多隨季節遷徙",
+          "zh-CN": "多随季节迁徙"
+        },
+        {
+          "en": "Settled villages",
+          "zh-HK": "定居村落",
+          "zh-CN": "定居村落"
+        }
+      ],
+      [
+        {
+          "en": "Hong Kong example",
+          "zh-HK": "香港例子",
+          "zh-CN": "香港例子"
+        },
+        {
+          "en": "Wong Tei Tung",
+          "zh-HK": "黃地峒",
+          "zh-CN": "黄地峒"
+        },
+        {
+          "en": "Sham Wan, Tai Wan, Ma Wan",
+          "zh-HK": "深灣、大灣、馬灣",
+          "zh-CN": "深湾、大湾、马湾"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "The New Stone Age is marked by food production, not by the end of all hunting.",
+      "zh-HK": "新石器時代的標誌是食物生產，而不是所有狩獵完全停止。",
+      "zh-CN": "新石器时代的标志是食物生产，而不是所有狩猎完全停止。"
+    }
+  },
+  {
+    "id": "primary-secondary",
+    "topicId": "human-needs",
+    "section": "sources",
+    "title": {
+      "en": "Primary and secondary sources",
+      "zh-HK": "原始資料與二手資料",
+      "zh-CN": "原始资料与二手资料"
+    },
+    "headers": [
+      {
+        "en": "Feature",
+        "zh-HK": "項目",
+        "zh-CN": "项目"
+      },
+      {
+        "en": "Primary source",
+        "zh-HK": "原始資料",
+        "zh-CN": "原始资料"
+      },
+      {
+        "en": "Secondary source",
+        "zh-HK": "二手資料",
+        "zh-CN": "二手资料"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "When made",
+          "zh-HK": "產生時間",
+          "zh-CN": "产生时间"
+        },
+        {
+          "en": "From the time under study",
+          "zh-HK": "來自所研究的時代",
+          "zh-CN": "来自所研究的时代"
+        },
+        {
+          "en": "Later, using earlier evidence",
+          "zh-HK": "後世根據較早證據寫成",
+          "zh-CN": "后世根据较早证据写成"
+        }
+      ],
+      [
+        {
+          "en": "Examples",
+          "zh-HK": "例子",
+          "zh-CN": "例子"
+        },
+        {
+          "en": "Oracle bone, tool, inscription",
+          "zh-HK": "甲骨、工具、銘文",
+          "zh-CN": "甲骨、工具、铭文"
+        },
+        {
+          "en": "Textbook, museum panel, documentary",
+          "zh-HK": "教科書、博物館說明牌、紀錄片",
+          "zh-CN": "教科书、博物馆说明牌、纪录片"
+        }
+      ],
+      [
+        {
+          "en": "Use",
+          "zh-HK": "用途",
+          "zh-CN": "用途"
+        },
+        {
+          "en": "Direct evidence that still needs checking",
+          "zh-HK": "直接證據，但仍需核實",
+          "zh-CN": "直接证据，但仍需核实"
+        },
+        {
+          "en": "Explains and organises evidence",
+          "zh-HK": "解釋和整理證據",
+          "zh-CN": "解释和整理证据"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "A primary source is not automatically true. Historians compare sources and ask who made them.",
+      "zh-HK": "原始資料並非自動等於真相。歷史學家會比較史料，並追問作者是誰。",
+      "zh-CN": "原始资料并非自动等于真相。历史学家会比较史料，并追问作者是谁。"
+    }
+  },
+  {
+    "id": "republic-empire",
+    "topicId": "european-civilisation",
+    "section": "rome",
+    "title": {
+      "en": "Roman Republic and Roman Empire",
+      "zh-HK": "羅馬共和國與羅馬帝國",
+      "zh-CN": "罗马共和国与罗马帝国"
+    },
+    "headers": [
+      {
+        "en": "Feature",
+        "zh-HK": "項目",
+        "zh-CN": "项目"
+      },
+      {
+        "en": "Roman Republic",
+        "zh-HK": "羅馬共和國",
+        "zh-CN": "罗马共和国"
+      },
+      {
+        "en": "Roman Empire",
+        "zh-HK": "羅馬帝國",
+        "zh-CN": "罗马帝国"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Rule",
+          "zh-HK": "管治",
+          "zh-CN": "管治"
+        },
+        {
+          "en": "Consuls, Senate and assemblies",
+          "zh-HK": "執政官、元老院與公民大會",
+          "zh-CN": "执政官、元老院与公民大会"
+        },
+        {
+          "en": "Emperor with wide personal power",
+          "zh-HK": "皇帝擁有廣泛個人權力",
+          "zh-CN": "皇帝拥有广泛个人权力"
+        }
+      ],
+      [
+        {
+          "en": "Army",
+          "zh-HK": "軍隊",
+          "zh-CN": "军队"
+        },
+        {
+          "en": "Citizen soldiers serving the Republic",
+          "zh-HK": "為共和國服役的公民兵",
+          "zh-CN": "为共和国服役的公民兵"
+        },
+        {
+          "en": "Professional legions loyal to commanders and emperors",
+          "zh-HK": "效忠將領與皇帝的職業軍團",
+          "zh-CN": "效忠将领与皇帝的职业军团"
+        }
+      ],
+      [
+        {
+          "en": "Territory",
+          "zh-HK": "領域",
+          "zh-CN": "领域"
+        },
+        {
+          "en": "Italy, then overseas provinces",
+          "zh-HK": "意大利，其後海外行省",
+          "zh-CN": "意大利，其后海外行省"
+        },
+        {
+          "en": "A Mediterranean empire from Britain to Egypt",
+          "zh-HK": "由不列顛到埃及的地中海帝國",
+          "zh-CN": "由不列颠到埃及的地中海帝国"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "The change was gradual. Republican titles continued, but real power moved to the emperor.",
+      "zh-HK": "轉變是逐步的。共和官銜仍然存在，但實權轉到皇帝手中。",
+      "zh-CN": "转变是逐步的。共和官衔仍然存在，但实权转到皇帝手中。"
+    }
+  },
+  {
+    "id": "silk-roads",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "eurasia-contact",
+    "title": {
+      "en": "Land Silk Road and Maritime Silk Road",
+      "zh-HK": "陸上絲綢之路與海上絲綢之路",
+      "zh-CN": "陆上丝绸之路与海上丝绸之路"
+    },
+    "headers": [
+      {
+        "en": "Feature",
+        "zh-HK": "項目",
+        "zh-CN": "项目"
+      },
+      {
+        "en": "Land Silk Road",
+        "zh-HK": "陸上絲綢之路",
+        "zh-CN": "陆上丝绸之路"
+      },
+      {
+        "en": "Maritime Silk Road",
+        "zh-HK": "海上絲綢之路",
+        "zh-CN": "海上丝绸之路"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Route",
+          "zh-HK": "路線",
+          "zh-CN": "路线"
+        },
+        {
+          "en": "Oases and caravan roads across Central Asia",
+          "zh-HK": "穿越中亞的綠洲與商隊道路",
+          "zh-CN": "穿越中亚的绿洲与商队道路"
+        },
+        {
+          "en": "Ports from China to the Indian Ocean and beyond",
+          "zh-HK": "由中國通往印度洋及更遠的港口",
+          "zh-CN": "由中国通往印度洋及更远的港口"
+        }
+      ],
+      [
+        {
+          "en": "Stops",
+          "zh-HK": "停靠",
+          "zh-CN": "停靠"
+        },
+        {
+          "en": "Caravanserais and oasis towns",
+          "zh-HK": "商隊旅館與綠洲城鎮",
+          "zh-CN": "商队旅馆与绿洲城镇"
+        },
+        {
+          "en": "Harbour cities such as Quanzhou",
+          "zh-HK": "泉州等港口城市",
+          "zh-CN": "泉州等港口城市"
+        }
+      ],
+      [
+        {
+          "en": "Goods and ideas",
+          "zh-HK": "貨物與觀念",
+          "zh-CN": "货物与观念"
+        },
+        {
+          "en": "Silk, horses, religions and techniques",
+          "zh-HK": "絲綢、馬匹、宗教與技術",
+          "zh-CN": "丝绸、马匹、宗教与技术"
+        },
+        {
+          "en": "Spices, porcelain, faiths and navigation knowledge",
+          "zh-HK": "香料、瓷器、信仰與航海知識",
+          "zh-CN": "香料、瓷器、信仰与航海知识"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "Both routes carried people, goods and ideas. Islamic merchants were active on land and at sea.",
+      "zh-HK": "兩條路線都運送人口、貨物和觀念。伊斯蘭商人在陸路和海路都很活躍。",
+      "zh-CN": "两条路线都运送人口、货物和观念。伊斯兰商人在陆路和海路都很活跃。"
+    }
+  },
+  {
+    "id": "islamic-achievements",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "achievements",
+    "title": {
+      "en": "Islamic achievements and their impact on Europe",
+      "zh-HK": "伊斯蘭成就及其對歐洲的影響",
+      "zh-CN": "伊斯兰成就及其对欧洲的影响"
+    },
+    "headers": [
+      {
+        "en": "Field",
+        "zh-HK": "範疇",
+        "zh-CN": "范畴"
+      },
+      {
+        "en": "Islamic achievement",
+        "zh-HK": "伊斯蘭成就",
+        "zh-CN": "伊斯兰成就"
+      },
+      {
+        "en": "Impact on Europe",
+        "zh-HK": "對歐洲的影響",
+        "zh-CN": "对欧洲的影响"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Mathematics",
+          "zh-HK": "數學",
+          "zh-CN": "数学"
+        },
+        {
+          "en": "Algebra and Arabic numerals",
+          "zh-HK": "代數與阿拉伯數字",
+          "zh-CN": "代数与阿拉伯数字"
+        },
+        {
+          "en": "Easier calculation and later European mathematics",
+          "zh-HK": "方便計算，並影響後來的歐洲數學",
+          "zh-CN": "方便计算，并影响后来的欧洲数学"
+        }
+      ],
+      [
+        {
+          "en": "Medicine",
+          "zh-HK": "醫學",
+          "zh-CN": "医学"
+        },
+        {
+          "en": "Hospitals and works such as Ibn Sina’s Canon",
+          "zh-HK": "醫院與伊本西那《醫典》等著作",
+          "zh-CN": "医院与伊本西那《医典》等著作"
+        },
+        {
+          "en": "Translated texts used in European universities",
+          "zh-HK": "譯本在歐洲大學使用",
+          "zh-CN": "译本在欧洲大学使用"
+        }
+      ],
+      [
+        {
+          "en": "Astronomy",
+          "zh-HK": "天文學",
+          "zh-CN": "天文学"
+        },
+        {
+          "en": "Observatories and improved astrolabes",
+          "zh-HK": "天文台與改良星盤",
+          "zh-CN": "天文台与改良星盘"
+        },
+        {
+          "en": "Better navigation and star study",
+          "zh-HK": "更準確的航海與星象研究",
+          "zh-CN": "更准确的航海与星象研究"
+        }
+      ],
+      [
+        {
+          "en": "Paper and books",
+          "zh-HK": "紙與書籍",
+          "zh-CN": "纸与书籍"
+        },
+        {
+          "en": "Paper-making spread through the Islamic world",
+          "zh-HK": "造紙術經伊斯蘭世界傳播",
+          "zh-CN": "造纸术经伊斯兰世界传播"
+        },
+        {
+          "en": "Cheaper books before printing",
+          "zh-HK": "印刷術出現前已有較便宜的書籍",
+          "zh-CN": "印刷术出现前已有较便宜的书籍"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "Islamic scholars preserved and developed Greek learning, then passed knowledge westward through translation and trade.",
+      "zh-HK": "伊斯蘭學者保存並發展希臘學問，再經翻譯和貿易把知識西傳。",
+      "zh-CN": "伊斯兰学者保存并发展希腊学问，再经翻译和贸易把知识西传。"
+    }
+  },
+  {
+    "id": "hk-clans",
+    "topicId": "early-hong-kong",
+    "section": "early-groups",
+    "title": {
+      "en": "Major early groups and the Five Great Clans",
+      "zh-HK": "早期主要社群與五大姓族",
+      "zh-CN": "早期主要社群与五大姓族"
+    },
+    "headers": [
+      {
+        "en": "Group",
+        "zh-HK": "社群",
+        "zh-CN": "社群"
+      },
+      {
+        "en": "Way of life",
+        "zh-HK": "生活方式",
+        "zh-CN": "生活方式"
+      },
+      {
+        "en": "Hong Kong link",
+        "zh-HK": "與香港的關係",
+        "zh-CN": "与香港的关系"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Punti",
+          "zh-HK": "本地人",
+          "zh-CN": "本地人"
+        },
+        {
+          "en": "Settled farming villages",
+          "zh-HK": "定居農耕村落",
+          "zh-CN": "定居农耕村落"
+        },
+        {
+          "en": "Long-established New Territories clans",
+          "zh-HK": "新界歷史悠久的宗族",
+          "zh-CN": "新界历史悠久的宗族"
+        }
+      ],
+      [
+        {
+          "en": "Hakka",
+          "zh-HK": "客家",
+          "zh-CN": "客家"
+        },
+        {
+          "en": "Later hill and farm settlers",
+          "zh-HK": "較後來到的山地與農耕移民",
+          "zh-CN": "较后来到的山地与农耕移民"
+        },
+        {
+          "en": "Villages in the New Territories",
+          "zh-HK": "新界村落",
+          "zh-CN": "新界村落"
+        }
+      ],
+      [
+        {
+          "en": "Tanka",
+          "zh-HK": "蜑家",
+          "zh-CN": "蜑家"
+        },
+        {
+          "en": "Boat people living on the water",
+          "zh-HK": "在水上生活的水上人",
+          "zh-CN": "在水上生活的水上人"
+        },
+        {
+          "en": "Harbours such as Tai O",
+          "zh-HK": "大澳等港灣",
+          "zh-CN": "大澳等港湾"
+        }
+      ],
+      [
+        {
+          "en": "Hoklo",
+          "zh-HK": "鶴佬",
+          "zh-CN": "鹤佬"
+        },
+        {
+          "en": "Coastal and fishing communities",
+          "zh-HK": "沿岸與漁業社群",
+          "zh-CN": "沿岸与渔业社群"
+        },
+        {
+          "en": "Islands and shore settlements",
+          "zh-HK": "島嶼與沿岸聚落",
+          "zh-CN": "岛屿与沿岸聚落"
+        }
+      ],
+      [
+        {
+          "en": "Five Great Clans",
+          "zh-HK": "五大姓族",
+          "zh-CN": "五大姓族"
+        },
+        {
+          "en": "Tang, Man, Hau, Pang and Liu",
+          "zh-HK": "鄧、文、侯、彭、廖",
+          "zh-CN": "邓、文、侯、彭、廖"
+        },
+        {
+          "en": "Kam Tin, Ping Shan, Fanling, Sheung Shui, San Tin",
+          "zh-HK": "錦田、屏山、粉嶺、上水、新田",
+          "zh-CN": "锦田、屏山、粉岭、上水、新田"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "These groups overlapped. Clan halls, walls and festivals still mark early settlement.",
+      "zh-HK": "這些社群互相交疊。宗祠、圍村和節慶仍標示早期定居。",
+      "zh-CN": "这些社群互相交叠。宗祠、围村和节庆仍标示早期定居。"
+    }
   }
 ]

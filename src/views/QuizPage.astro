@@ -21,6 +21,7 @@ const introductions: Record<string, string> = {
   missed: 'missedIntro',
   's1-sources': 'sourceIntro',
   's1-maps': 'mapQuizIntro',
+  'picture-study': 'pictureQuizLead',
 };
 const intro = uiText(introductions[setId] ?? 'checkedHint', locale);
 const revision = localeHref(locale, 'revision', base);

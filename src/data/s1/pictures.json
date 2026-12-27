@@ -1,0 +1,702 @@
+[
+  {
+    "id": "yangshao-pottery",
+    "topicId": "human-needs",
+    "src": "history/yangshao-pottery.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "A painted Yangshao pottery bowl with black lattice designs.",
+      "zh-HK": "一件繪有黑色網格紋的仰韶彩陶盆。",
+      "zh-CN": "一件绘有黑色网格纹的仰韶彩陶盆。"
+    },
+    "title": {
+      "en": "Yangshao painted pottery",
+      "zh-HK": "仰韶彩陶",
+      "zh-CN": "仰韶彩陶"
+    },
+    "caption": {
+      "en": "This Neolithic bowl shows settled farming communities making pottery and painting repeated designs.",
+      "zh-HK": "這件新石器陶盆顯示定居農耕社群已能製陶，並繪畫重複紋飾。",
+      "zh-CN": "这件新石器陶盆显示定居农耕社群已能制陶，并绘画重复纹饰。"
+    },
+    "studyQuestion": {
+      "en": "What does pottery like this suggest about daily life?",
+      "zh-HK": "這類陶器對日常生活有何提示？",
+      "zh-CN": "这类陶器对日常生活有何提示？"
+    },
+    "studyAnswer": {
+      "en": "Fired pottery helped people store grain and water. Painted designs show craft skill after farming and settled villages appeared.",
+      "zh-HK": "燒製陶器有助儲存穀物和水。彩繪紋飾顯示農耕和定居村落出現後的工藝。",
+      "zh-CN": "烧制陶器有助储存谷物和水。彩绘纹饰显示农耕和定居村落出现后的工艺。"
+    },
+    "credit": "Gary Todd",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yangshao_Painted_Pottery_Bowl.jpg"
+  },
+  {
+    "id": "cuneiform-tablet",
+    "topicId": "human-needs",
+    "src": "history/cuneiform-tablet.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": {
+      "en": "A clay tablet covered with wedge-shaped cuneiform signs.",
+      "zh-HK": "一塊布滿楔形文字的泥板。",
+      "zh-CN": "一块布满楔形文字的泥板。"
+    },
+    "title": {
+      "en": "Cuneiform tablet from Nippur",
+      "zh-HK": "尼普爾出土的楔形文字泥板",
+      "zh-CN": "尼普尔出土的楔形文字泥板"
+    },
+    "caption": {
+      "en": "Sumerian scribes pressed signs into clay. Writing recorded goods, labour and rules in early Mesopotamian cities.",
+      "zh-HK": "蘇美爾書吏把符號壓在泥板上。文字用來記錄早期美索不達米亞城市的物資、勞動和規則。",
+      "zh-CN": "苏美尔书吏把符号压在泥板上。文字用来记录早期美索不达米亚城市的物资、劳动和规则。"
+    },
+    "studyQuestion": {
+      "en": "Why is a written tablet useful to historians?",
+      "zh-HK": "書寫泥板對歷史學家有何用處？",
+      "zh-CN": "书写泥板对历史学家有何用处？"
+    },
+    "studyAnswer": {
+      "en": "It is a primary source. The signs can show economic records, but they still need translation and comparison with other finds.",
+      "zh-HK": "它是原始資料。文字可顯示經濟紀錄，但仍需翻譯，並與其他出土物比較。",
+      "zh-CN": "它是原始资料。文字可显示经济记录，但仍需翻译，并与其他出土物比较。"
+    },
+    "credit": "Mary Harrsch",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuneiform_Tablet_from_Nippur,_Sumeria_(Modern_Iraq)_2300_-_2100_BCE.jpg"
+  },
+  {
+    "id": "giza-pyramids",
+    "topicId": "human-needs",
+    "src": "history/giza-pyramids.jpg",
+    "width": 960,
+    "height": 638,
+    "alt": {
+      "en": "The three main pyramids of Giza standing on desert sand.",
+      "zh-HK": "吉薩沙漠上的三座主要金字塔。",
+      "zh-CN": "吉萨沙漠上的三座主要金字塔。"
+    },
+    "title": {
+      "en": "Pyramids of Giza",
+      "zh-HK": "吉薩金字塔",
+      "zh-CN": "吉萨金字塔"
+    },
+    "caption": {
+      "en": "These royal tombs show the Nile state’s power to organise labour, stone transport and religious building.",
+      "zh-HK": "這些王陵顯示尼羅河國家能夠組織勞動、運送石材和興建宗教建築。",
+      "zh-CN": "这些王陵显示尼罗河国家能够组织劳动、运送石材和兴建宗教建筑。"
+    },
+    "studyQuestion": {
+      "en": "What can the pyramids tell us about Egyptian rule?",
+      "zh-HK": "金字塔能告訴我們埃及管治的甚麼？",
+      "zh-CN": "金字塔能告诉我们埃及管治的什么？"
+    },
+    "studyAnswer": {
+      "en": "They show a powerful ruler, skilled builders and a belief in the afterlife. They do not by themselves record ordinary farmers’ daily lives.",
+      "zh-HK": "它們顯示強大的統治者、熟練工匠和來世信仰。它們本身並沒有記錄普通農民的日常生活。",
+      "zh-CN": "它们显示强大的统治者、熟练工匠和来世信仰。它们本身并没有记录普通农民的日常生活。"
+    },
+    "credit": "Ricardo Liberato",
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+  },
+  {
+    "id": "mohenjo-daro",
+    "topicId": "human-needs",
+    "src": "history/mohenjo-daro.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Brick ruins and the Great Bath at Mohenjo-daro.",
+      "zh-HK": "模漢祖達盧的磚構遺址和大浴池。",
+      "zh-CN": "摩亨佐-达罗的砖构遗址和大浴池。"
+    },
+    "title": {
+      "en": "Mohenjo-daro",
+      "zh-HK": "模漢祖達盧",
+      "zh-CN": "摩亨佐-达罗"
+    },
+    "caption": {
+      "en": "Fired-brick streets, drains and the Great Bath show careful city planning in the Indus Valley.",
+      "zh-HK": "燒磚街道、排水系統和大浴池，顯示印度河流域城市規劃細密。",
+      "zh-CN": "烧砖街道、排水系统和大浴池，显示印度河流域城市规划细密。"
+    },
+    "studyQuestion": {
+      "en": "Which features show that this was a planned city?",
+      "zh-HK": "哪些特徵顯示這是一座規劃城市？",
+      "zh-CN": "哪些特征显示这是一座规划城市？"
+    },
+    "studyAnswer": {
+      "en": "Standard bricks, straight streets and covered drains suggest organised building. The later stupa on the mound is from a much later period.",
+      "zh-HK": "規格統一的磚、筆直街道和有蓋排水道顯示有組織的建築。土丘上較晚的佛塔屬於很後期。",
+      "zh-CN": "规格统一的砖、笔直街道和有盖排水道显示有组织的建筑。土丘上较晚的佛塔属于很后期。"
+    },
+    "credit": "Saqib Qayyum",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg"
+  },
+  {
+    "id": "shang-oracle-bone",
+    "topicId": "human-needs",
+    "src": "history/shang-oracle-bone.jpg",
+    "width": 960,
+    "height": 1478,
+    "alt": {
+      "en": "A Shang oracle bone inscribed with early Chinese characters.",
+      "zh-HK": "一片刻有早期漢字的商代甲骨。",
+      "zh-CN": "一片刻有早期汉字的商代甲骨。"
+    },
+    "title": {
+      "en": "Shang oracle bone",
+      "zh-HK": "商代甲骨",
+      "zh-CN": "商代甲骨"
+    },
+    "caption": {
+      "en": "Shang kings heated bones or shells and read the cracks. The inscriptions are early Chinese writing.",
+      "zh-HK": "商王灼燒甲骨，再解讀裂紋。上面的刻辭是早期漢字。",
+      "zh-CN": "商王灼烧甲骨，再解读裂纹。上面的刻辞是早期汉字。"
+    },
+    "studyQuestion": {
+      "en": "What kinds of questions do oracle bones often record?",
+      "zh-HK": "甲骨常記錄哪類問題？",
+      "zh-CN": "甲骨常记录哪类问题？"
+    },
+    "studyAnswer": {
+      "en": "They often record royal questions about harvests, war, weather and rituals. They are primary sources for Shang government and belief.",
+      "zh-HK": "它們常記錄王室對收成、戰爭、天氣和祭祀的提問。它們是研究商代管治和信仰的原始資料。",
+      "zh-CN": "它们常记录王室对收成、战争、天气和祭祀的提问。它们是研究商代管治和信仰的原始资料。"
+    },
+    "credit": "BabelStone",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shang_dynasty_inscribed_scapula.jpg"
+  },
+  {
+    "id": "parthenon",
+    "topicId": "european-civilisation",
+    "src": "history/parthenon.jpg",
+    "width": 960,
+    "height": 675,
+    "alt": {
+      "en": "The Parthenon temple on the Acropolis in Athens.",
+      "zh-HK": "雅典衛城上的帕特農神廟。",
+      "zh-CN": "雅典卫城上的帕特农神庙。"
+    },
+    "title": {
+      "en": "The Parthenon, Athens",
+      "zh-HK": "雅典帕特農神廟",
+      "zh-CN": "雅典帕特农神庙"
+    },
+    "caption": {
+      "en": "This temple to Athena shows classical Greek architecture and the civic pride of Athens.",
+      "zh-HK": "這座雅典娜神廟展現古典希臘建築，以及雅典的城邦自豪。",
+      "zh-CN": "这座雅典娜神庙展现古典希腊建筑，以及雅典的城邦自豪。"
+    },
+    "studyQuestion": {
+      "en": "What can a temple like this show about a city-state?",
+      "zh-HK": "這類神廟能顯示城邦的甚麼？",
+      "zh-CN": "这类神庙能显示城邦的什么？"
+    },
+    "studyAnswer": {
+      "en": "It shows wealth, craft skill and public religion. It does not prove that every Athenian could vote or take part in government.",
+      "zh-HK": "它顯示財富、工藝和公共宗教。它不能證明每個雅典人都能投票或參與管治。",
+      "zh-CN": "它显示财富、工艺和公共宗教。它不能证明每个雅典人都能投票或参与管治。"
+    },
+    "credit": "Steve Swayne",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+  },
+  {
+    "id": "colosseum",
+    "topicId": "european-civilisation",
+    "src": "history/colosseum.jpg",
+    "width": 960,
+    "height": 563,
+    "alt": {
+      "en": "The Roman Colosseum amphitheatre in Rome.",
+      "zh-HK": "羅馬的圓形競技場。",
+      "zh-CN": "罗马的圆形竞技场。"
+    },
+    "title": {
+      "en": "The Colosseum, Rome",
+      "zh-HK": "羅馬圓形競技場",
+      "zh-CN": "罗马圆形竞技场"
+    },
+    "caption": {
+      "en": "The amphitheatre held public games. Its size shows Roman engineering and imperial spectacle.",
+      "zh-HK": "這座競技場舉行公眾表演。其規模顯示羅馬工程技術和帝國場面。",
+      "zh-CN": "这座竞技场举行公众表演。其规模显示罗马工程技术和帝国场面。"
+    },
+    "studyQuestion": {
+      "en": "What does a building this large suggest about Roman power?",
+      "zh-HK": "如此巨大的建築對羅馬權力有何提示？",
+      "zh-CN": "如此巨大的建筑对罗马权力有何提示？"
+    },
+    "studyAnswer": {
+      "en": "It shows the empire could gather labour, money and crowds. Games also helped emperors display authority to the city.",
+      "zh-HK": "它顯示帝國能聚集勞動力、金錢和群眾。表演也幫助皇帝向城市展示權威。",
+      "zh-CN": "它显示帝国能聚集劳动力、金钱和群众。表演也帮助皇帝向城市展示权威。"
+    },
+    "credit": "Diliff",
+    "licence": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg"
+  },
+  {
+    "id": "pont-du-gard",
+    "topicId": "european-civilisation",
+    "src": "history/pont-du-gard.jpg",
+    "width": 960,
+    "height": 371,
+    "alt": {
+      "en": "The three-tiered Roman aqueduct Pont du Gard in southern France.",
+      "zh-HK": "法國南部三層拱券的羅馬水道橋加爾橋。",
+      "zh-CN": "法国南部三层拱券的罗马水道桥加尔桥。"
+    },
+    "title": {
+      "en": "Pont du Gard",
+      "zh-HK": "加爾橋",
+      "zh-CN": "加尔桥"
+    },
+    "caption": {
+      "en": "This aqueduct carried water to a Roman city. Arches and precise stonework show practical Roman engineering.",
+      "zh-HK": "這座水道橋把水送到羅馬城市。拱券和精確石工顯示羅馬實用工程。",
+      "zh-CN": "这座水道桥把水送到罗马城市。拱券和精确石工显示罗马实用工程。"
+    },
+    "studyQuestion": {
+      "en": "Why were aqueducts important to Roman towns?",
+      "zh-HK": "水道橋為甚麼對羅馬城鎮重要？",
+      "zh-CN": "水道桥为什么对罗马城镇重要？"
+    },
+    "studyAnswer": {
+      "en": "A reliable water supply supported baths, fountains and urban life far from a river source.",
+      "zh-HK": "穩定的供水支援浴場、噴泉，以及遠離水源的城市生活。",
+      "zh-CN": "稳定的供水支援浴场、喷泉，以及远离水源的城市生活。"
+    },
+    "credit": "Benh LIEU SONG",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg"
+  },
+  {
+    "id": "chartres-cathedral",
+    "topicId": "european-civilisation",
+    "src": "history/chartres-cathedral.jpg",
+    "width": 960,
+    "height": 627,
+    "alt": {
+      "en": "The west front of Chartres Cathedral with two towers.",
+      "zh-HK": "沙特爾大教堂西立面和兩座塔樓。",
+      "zh-CN": "沙特尔大教堂西立面和两座塔楼。"
+    },
+    "title": {
+      "en": "Chartres Cathedral",
+      "zh-HK": "沙特爾大教堂",
+      "zh-CN": "沙特尔大教堂"
+    },
+    "caption": {
+      "en": "This Gothic cathedral shows the wealth and faith of a medieval town, with tall towers and a sculpted entrance.",
+      "zh-HK": "這座哥德式大教堂顯示中古市鎮的財富與信仰，有高塔和雕塑入口。",
+      "zh-CN": "这座哥特式大教堂显示中古市镇的财富与信仰，有高塔和雕塑入口。"
+    },
+    "studyQuestion": {
+      "en": "What does a cathedral reveal about medieval Europe?",
+      "zh-HK": "大教堂能揭示中古歐洲的甚麼？",
+      "zh-CN": "大教堂能揭示中古欧洲的什么？"
+    },
+    "studyAnswer": {
+      "en": "It shows the Church’s central place, skilled masons and a town able to fund a long building project.",
+      "zh-HK": "它顯示教會的中心地位、熟練石匠，以及有能力資助長期工程的市鎮。",
+      "zh-CN": "它显示教会的中心地位、熟练石匠，以及有能力资助长期工程的市镇。"
+    },
+    "credit": "Gzen92",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_(Chartres)_(2).jpg"
+  },
+  {
+    "id": "lindisfarne-gospels",
+    "topicId": "european-civilisation",
+    "src": "history/lindisfarne-gospels.jpg",
+    "width": 960,
+    "height": 1363,
+    "alt": {
+      "en": "An illuminated page from the Lindisfarne Gospels.",
+      "zh-HK": "《林迪斯法恩福音書》的彩飾書頁。",
+      "zh-CN": "《林迪斯法恩福音书》的彩饰书页。"
+    },
+    "title": {
+      "en": "Lindisfarne Gospels",
+      "zh-HK": "《林迪斯法恩福音書》",
+      "zh-CN": "《林迪斯法恩福音书》"
+    },
+    "caption": {
+      "en": "Monks copied and decorated this Gospel book. Monasteries preserved learning in early medieval Europe.",
+      "zh-HK": "修士抄寫並裝飾這部福音書。修道院在中古早期歐洲保存學問。",
+      "zh-CN": "修士抄写并装饰这部福音书。修道院在中古早期欧洲保存学问。"
+    },
+    "studyQuestion": {
+      "en": "Why were monasteries important for learning?",
+      "zh-HK": "修道院為甚麼對學問重要？",
+      "zh-CN": "修道院为什么对学问重要？"
+    },
+    "studyAnswer": {
+      "en": "Monks copied books by hand, taught reading and kept Christian texts when few other schools existed.",
+      "zh-HK": "在其他學校很少的時候，修士手抄書籍、教導閱讀，並保存基督教典籍。",
+      "zh-CN": "在其他学校很少的时候，修士手抄书籍、教导阅读，并保存基督教典籍。"
+    },
+    "credit": "Eadfrith of Lindisfarne (presumed); British Library photograph",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg"
+  },
+  {
+    "id": "cordoba-mosque",
+    "topicId": "islamic-civilisation-eurasia",
+    "src": "history/cordoba-mosque.jpg",
+    "width": 960,
+    "height": 638,
+    "alt": {
+      "en": "Aerial view of the Great Mosque of Córdoba.",
+      "zh-HK": "科爾多瓦大清真寺鳥瞰。",
+      "zh-CN": "科尔多瓦大清真寺鸟瞰。"
+    },
+    "title": {
+      "en": "Great Mosque of Córdoba",
+      "zh-HK": "科爾多瓦大清真寺",
+      "zh-CN": "科尔多瓦大清真寺"
+    },
+    "caption": {
+      "en": "The mosque shows Islamic rule in Iberia, with a large prayer hall later altered by Christian rulers.",
+      "zh-HK": "這座清真寺顯示伊斯蘭勢力在伊比利亞的統治，其後基督教統治者改建了部分建築。",
+      "zh-CN": "这座清真寺显示伊斯兰势力在伊比利亚的统治，其后基督教统治者改建了部分建筑。"
+    },
+    "studyQuestion": {
+      "en": "What does this building show about cultural contact?",
+      "zh-HK": "這座建築顯示怎樣的文化交流？",
+      "zh-CN": "这座建筑显示怎样的文化交流？"
+    },
+    "studyAnswer": {
+      "en": "Islamic architecture took root in western Europe. Later changes show conquest and reuse, not a single unchanging style.",
+      "zh-HK": "伊斯蘭建築在西歐落地生根。後來的改建顯示征服與再利用，而不是單一不變的風格。",
+      "zh-CN": "伊斯兰建筑在西欧落地生根。后来的改建显示征服与再利用，而不是单一不变的风格。"
+    },
+    "credit": "Toni Castillo Quero",
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg"
+  },
+  {
+    "id": "dome-of-the-rock",
+    "topicId": "islamic-civilisation-eurasia",
+    "src": "history/dome-of-the-rock.jpg",
+    "width": 960,
+    "height": 694,
+    "alt": {
+      "en": "The Dome of the Rock in Jerusalem.",
+      "zh-HK": "耶路撒冷的圓頂清真寺。",
+      "zh-CN": "耶路撒冷的圆顶清真寺。"
+    },
+    "title": {
+      "en": "Dome of the Rock",
+      "zh-HK": "圓頂清真寺",
+      "zh-CN": "圆顶清真寺"
+    },
+    "caption": {
+      "en": "This early Islamic shrine in Jerusalem became a holy place for Muslims and a landmark of Umayyad building.",
+      "zh-HK": "這座位於耶路撒冷的早期伊斯蘭聖地，是穆斯林的重要聖地，也是倭馬亞建築的標誌。",
+      "zh-CN": "这座位于耶路撒冷的早期伊斯兰圣地，是穆斯林的重要圣地，也是倭马亚建筑的标志。"
+    },
+    "studyQuestion": {
+      "en": "Why is Jerusalem important in this topic?",
+      "zh-HK": "耶路撒冷為甚麼在本課題重要？",
+      "zh-CN": "耶路撒冷为什么在本课题重要？"
+    },
+    "studyAnswer": {
+      "en": "It was holy to Muslims, Christians and Jews. Later Crusaders fought to control the city.",
+      "zh-HK": "它是穆斯林、基督徒和猶太人的聖地。後來十字軍為控制這座城市而戰。",
+      "zh-CN": "它是穆斯林、基督徒和犹太人的圣地。后来十字军为控制这座城市而战。"
+    },
+    "credit": "Godot13",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013(2)-Temple_Mount-Dome_of_the_Rock_(SE_exposure).jpg"
+  },
+  {
+    "id": "islamic-astrolabe",
+    "topicId": "islamic-civilisation-eurasia",
+    "src": "history/islamic-astrolabe.jpg",
+    "width": 960,
+    "height": 1236,
+    "alt": {
+      "en": "The back of a medieval Islamic astrolabe with engraved scales.",
+      "zh-HK": "一件刻有度數的中古伊斯蘭星盤背面。",
+      "zh-CN": "一件刻有度数的中古伊斯兰星盘背面。"
+    },
+    "title": {
+      "en": "Islamic astrolabe",
+      "zh-HK": "伊斯蘭星盤",
+      "zh-CN": "伊斯兰星盘"
+    },
+    "caption": {
+      "en": "An astrolabe measured the height of stars. Islamic scholars refined Greek astronomy and later passed instruments to Europe.",
+      "zh-HK": "星盤用來測量星辰高度。伊斯蘭學者改進希臘天文學，後來把儀器傳到歐洲。",
+      "zh-CN": "星盘用来测量星辰高度。伊斯兰学者改进希腊天文学，后来把仪器传到欧洲。"
+    },
+    "studyQuestion": {
+      "en": "How could an astrolabe help travellers or scholars?",
+      "zh-HK": "星盤怎樣幫助旅人或學者？",
+      "zh-CN": "星盘怎样帮助旅人或学者？"
+    },
+    "studyAnswer": {
+      "en": "It helped find direction, time and prayer times, and supported navigation and astronomical study.",
+      "zh-HK": "它有助找出方向、時間和禮拜時刻，也支援航海和天文研究。",
+      "zh-CN": "它有助找出方向、时间和礼拜时刻，也支援航海和天文研究。"
+    },
+    "credit": "Khalili Collections",
+    "licence": "CC BY-SA 3.0 IGO",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Islamic_Art_sci_0430_back.jpg"
+  },
+  {
+    "id": "caravanserai",
+    "topicId": "islamic-civilisation-eurasia",
+    "src": "history/caravanserai.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "The courtyard of a caravanserai with arched rooms.",
+      "zh-HK": "一座有拱廊房間的商隊旅館庭院。",
+      "zh-CN": "一座有拱廊房间的商队旅馆庭院。"
+    },
+    "title": {
+      "en": "Caravanserai on a trade route",
+      "zh-HK": "商路上的商隊旅館",
+      "zh-CN": "商路上的商队旅馆"
+    },
+    "caption": {
+      "en": "Caravanserais gave merchants, animals and goods a safe stop on long land routes such as the Silk Road.",
+      "zh-HK": "商隊旅館為商人、牲畜和貨物在絲綢之路等漫長陸路上提供安全歇腳處。",
+      "zh-CN": "商队旅馆为商人、牲畜和货物在丝绸之路等漫长陆路上提供安全歇脚处。"
+    },
+    "studyQuestion": {
+      "en": "Why did long-distance trade need places like this?",
+      "zh-HK": "長途貿易為甚麼需要這類地方？",
+      "zh-CN": "长途贸易为什么需要这类地方？"
+    },
+    "studyAnswer": {
+      "en": "Travellers needed water, rest and protection. Inns also became places where goods and news were exchanged.",
+      "zh-HK": "旅人需要水、休息和保護。旅館也成為交換貨物和消息的地方。",
+      "zh-CN": "旅人需要水、休息和保护。旅馆也成为交换货物和消息的地方。"
+    },
+    "credit": "Bernard Gagnon",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Izadkhvast_Caravanserai_01.jpg"
+  },
+  {
+    "id": "krak-des-chevaliers",
+    "topicId": "islamic-civilisation-eurasia",
+    "src": "history/krak-des-chevaliers.jpg",
+    "width": 960,
+    "height": 543,
+    "alt": {
+      "en": "The hilltop fortress of Krak des Chevaliers.",
+      "zh-HK": "山上的騎士堡壘克拉克騎士堡。",
+      "zh-CN": "山上的骑士堡垒克拉克骑士堡。"
+    },
+    "title": {
+      "en": "Krak des Chevaliers",
+      "zh-HK": "克拉克騎士堡",
+      "zh-CN": "克拉克骑士堡"
+    },
+    "caption": {
+      "en": "This Crusader castle in Syria shows how European knights built strongholds during the Crusades.",
+      "zh-HK": "這座位於敘利亞的十字軍城堡，顯示十字軍東征期間歐洲騎士如何興建要塞。",
+      "zh-CN": "这座位于叙利亚的十字军城堡，显示十字军东征期间欧洲骑士如何兴建要塞。"
+    },
+    "studyQuestion": {
+      "en": "What can a fortress show about the Crusades?",
+      "zh-HK": "要塞能顯示十字軍東征的甚麼？",
+      "zh-CN": "要塞能显示十字军东征的什么？"
+    },
+    "studyAnswer": {
+      "en": "Thick walls and a hill site show military control. The castle alone cannot explain religious motives or later Muslim reconquest.",
+      "zh-HK": "厚牆和山地位置顯示軍事控制。單憑城堡不能解釋宗教動機或後來穆斯林的收復。",
+      "zh-CN": "厚墙和山地位置显示军事控制。单凭城堡不能解释宗教动机或后来穆斯林的收复。"
+    },
+    "credit": "Bernard Gagnon",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krak_des_Chevaliers_01.jpg"
+  },
+  {
+    "id": "tang-ancestral-hall",
+    "topicId": "early-hong-kong",
+    "src": "history/tang-ancestral-hall.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "The Tang Ancestral Hall at Ping Shan, Hong Kong.",
+      "zh-HK": "香港屏山鄧氏宗祠。",
+      "zh-CN": "香港屏山邓氏宗祠。"
+    },
+    "title": {
+      "en": "Tang Ancestral Hall, Ping Shan",
+      "zh-HK": "屏山鄧氏宗祠",
+      "zh-CN": "屏山邓氏宗祠"
+    },
+    "caption": {
+      "en": "The Tang clan built this hall at Ping Shan. Ancestral halls organised lineage worship and village life.",
+      "zh-HK": "鄧族在屏山興建此祠。宗祠組織祖先祭祀和村落生活。",
+      "zh-CN": "邓族在屏山兴建此祠。宗祠组织祖先祭祀和村落生活。"
+    },
+    "studyQuestion": {
+      "en": "What does an ancestral hall show about the Five Great Clans?",
+      "zh-HK": "宗祠能顯示五大姓族的甚麼？",
+      "zh-CN": "宗祠能显示五大姓族的什么？"
+    },
+    "studyAnswer": {
+      "en": "It shows lineage identity, shared rituals and a settled village community in the New Territories.",
+      "zh-HK": "它顯示宗族身份、共同儀式，以及新界定居村落社群。",
+      "zh-CN": "它显示宗族身份、共同仪式，以及新界定居村落社群。"
+    },
+    "credit": "Alan law",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B1%8F%E5%B1%B1%E9%84%A7%E6%B0%8F%E5%AE%97%E7%A5%A0.JPG"
+  },
+  {
+    "id": "kat-hing-wai",
+    "topicId": "early-hong-kong",
+    "src": "history/kat-hing-wai.jpg",
+    "width": 960,
+    "height": 712,
+    "alt": {
+      "en": "The entrance gate of Kat Hing Wai walled village in Kam Tin.",
+      "zh-HK": "錦田吉慶圍圍村入口。",
+      "zh-CN": "锦田吉庆围围村入口。"
+    },
+    "title": {
+      "en": "Kat Hing Wai, Kam Tin",
+      "zh-HK": "錦田吉慶圍",
+      "zh-CN": "锦田吉庆围"
+    },
+    "caption": {
+      "en": "Walled villages such as Kat Hing Wai protected clan settlements on the Kam Tin plain.",
+      "zh-HK": "吉慶圍等圍村保護錦田平原上的宗族聚落。",
+      "zh-CN": "吉庆围等围村保护锦田平原上的宗族聚落。"
+    },
+    "studyQuestion": {
+      "en": "Why did some New Territories villages build walls?",
+      "zh-HK": "為甚麼部分新界村落築起圍牆？",
+      "zh-CN": "为什么部分新界村落筑起围墙？"
+    },
+    "studyAnswer": {
+      "en": "Walls and gates helped defend people and grain. They also marked a clan community living together.",
+      "zh-HK": "圍牆和閘門有助保護人口和穀物，也標示聚居的宗族社群。",
+      "zh-CN": "围墙和闸门有助保护人口和谷物，也标示聚居的宗族社群。"
+    },
+    "credit": "Chong Fat",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_KamTin_KatHingWai_2014_(brighter_version).jpg"
+  },
+  {
+    "id": "cheung-chau-bun-festival",
+    "topicId": "early-hong-kong",
+    "src": "history/cheung-chau-bun-festival.jpg",
+    "width": 960,
+    "height": 643,
+    "alt": {
+      "en": "Three bun towers at the Cheung Chau Jiao Festival.",
+      "zh-HK": "長洲太平清醮的三座包山。",
+      "zh-CN": "长洲太平清醮的三座包山。"
+    },
+    "title": {
+      "en": "Cheung Chau bun mountains",
+      "zh-HK": "長洲包山",
+      "zh-CN": "长洲包山"
+    },
+    "caption": {
+      "en": "The Jiao Festival includes Pak Tai rites and bun mountains. It is listed as intangible cultural heritage.",
+      "zh-HK": "太平清醮包括北帝儀式和包山，並已列為非物質文化遺產。",
+      "zh-CN": "太平清醮包括北帝仪式和包山，并已列为非物质文化遗产。"
+    },
+    "studyQuestion": {
+      "en": "What can a festival photograph show, and what can it not show?",
+      "zh-HK": "節慶照片能顯示甚麼，又不能顯示甚麼？",
+      "zh-CN": "节庆照片能显示什么，又不能显示什么？"
+    },
+    "studyAnswer": {
+      "en": "It shows public celebration and the bun towers. Ritual meaning and island history still need oral accounts and written records.",
+      "zh-HK": "它顯示公眾慶典和包山。儀式意義和島上歷史仍需口述和文字紀錄。",
+      "zh-CN": "它显示公众庆典和包山。仪式意义和岛上历史仍需口述和文字记录。"
+    },
+    "credit": "．怪貓．",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CheungChaubun_mountain.jpg"
+  },
+  {
+    "id": "tai-hang-fire-dragon",
+    "topicId": "early-hong-kong",
+    "src": "history/tai-hang-fire-dragon.jpg",
+    "width": 960,
+    "height": 639,
+    "alt": {
+      "en": "The Tai Hang Fire Dragon Dance at night.",
+      "zh-HK": "夜間的大坑舞火龍。",
+      "zh-CN": "夜间的大坑舞火龙。"
+    },
+    "title": {
+      "en": "Tai Hang Fire Dragon Dance",
+      "zh-HK": "大坑舞火龍",
+      "zh-CN": "大坑舞火龙"
+    },
+    "caption": {
+      "en": "At Mid-Autumn, a dragon studded with incense sticks is paraded through Tai Hang. The dance is intangible cultural heritage.",
+      "zh-HK": "中秋期間，插滿香枝的火龍在大坑巡遊。這項舞蹈屬非物質文化遺產。",
+      "zh-CN": "中秋期间，插满香枝的火龙在大坑巡游。这项舞蹈属非物质文化遗产。"
+    },
+    "studyQuestion": {
+      "en": "How does this living tradition link past and present?",
+      "zh-HK": "這項活態傳統怎樣連繫古今？",
+      "zh-CN": "这项活态传统怎样连系古今？"
+    },
+    "studyAnswer": {
+      "en": "Residents still organise the dance each year. The custom keeps a local story and community cooperation alive.",
+      "zh-HK": "居民每年仍籌辦舞火龍。習俗延續地方故事和社群合作。",
+      "zh-CN": "居民每年仍筹办舞火龙。习俗延续地方故事和社群合作。"
+    },
+    "credit": "TheGarrulousMky",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tai_Hang_Fire_Dragon_Dance_2024_01.jpg"
+  },
+  {
+    "id": "tai-o",
+    "topicId": "early-hong-kong",
+    "src": "history/tai-o.jpg",
+    "width": 960,
+    "height": 641,
+    "alt": {
+      "en": "Stilt houses and boats at Tai O, Lantau Island.",
+      "zh-HK": "大嶼山大澳的棚屋和船隻。",
+      "zh-CN": "大屿山大澳的棚屋和船只。"
+    },
+    "title": {
+      "en": "Tai O stilt houses",
+      "zh-HK": "大澳棚屋",
+      "zh-CN": "大澳棚屋"
+    },
+    "caption": {
+      "en": "Tai O grew as a fishing settlement. Stilt houses and the Dragon Boat Water Parade belong to local living heritage.",
+      "zh-HK": "大澳以漁村發展起來。棚屋和端午龍舟遊涌都是地方活態遺產。",
+      "zh-CN": "大澳以渔村发展起来。棚屋和端午龙舟游涌都是地方活态遗产。"
+    },
+    "studyQuestion": {
+      "en": "Which early Hong Kong group is closely linked with Tai O?",
+      "zh-HK": "哪一個早期香港社群與大澳關係密切？",
+      "zh-CN": "哪一个早期香港社群与大澳关系密切？"
+    },
+    "studyAnswer": {
+      "en": "Tanka and other boat people lived on the water and along the shore. Fishing and boat festivals remain part of Tai O’s heritage.",
+      "zh-HK": "蜑家等水上人在水上和岸邊生活。漁業和龍舟節慶仍是大澳遺產的一部分。",
+      "zh-CN": "蜑家等水上人在水上和岸边生活。渔业和龙舟节庆仍是大澳遗产的一部分。"
+    },
+    "credit": "chensiyuan",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_tai_o_hong_kong_2013.jpg"
+  }
+]

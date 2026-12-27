@@ -1,5 +1,92 @@
 [
   {
+    "id": "hk-stone-age",
+    "topicId": "human-needs",
+    "section": "stone-age",
+    "base": "hk-stone-age",
+    "label": {
+      "en": "Hong Kong Stone Age sites",
+      "zh-HK": "香港石器時代遺址",
+      "zh-CN": "香港石器时代遗址"
+    },
+    "era": {
+      "en": "Prehistoric Hong Kong",
+      "zh-HK": "史前香港",
+      "zh-CN": "史前香港"
+    },
+    "title": {
+      "en": "Wong Tei Tung, Sham Wan, Tai Wan and Ma Wan",
+      "zh-HK": "黃地峒、深灣、大灣與馬灣",
+      "zh-CN": "黄地峒、深湾、大湾与马湾"
+    },
+    "reading": {
+      "en": "Modern Hong Kong coasts help locate the sites. Wong Tei Tung is an Old Stone Age site. Sham Wan, Tai Wan and Ma Wan belong to the New Stone Age.",
+      "zh-HK": "現代香港海岸有助找出遺址。黃地峒屬舊石器時代。深灣、大灣和馬灣屬新石器時代。",
+      "zh-CN": "现代香港海岸有助找出遗址。黄地峒属旧石器时代。深湾、大湾和马湾属新石器时代。"
+    },
+    "question": {
+      "en": "Which marked site is an Old Stone Age site?",
+      "zh-HK": "哪一個標示遺址屬舊石器時代？",
+      "zh-CN": "哪一个标示遗址属旧石器时代？"
+    },
+    "answer": {
+      "en": "Wong Tei Tung on Tung Lung Chau.",
+      "zh-HK": "位於東龍洲的黃地峒。",
+      "zh-CN": "位于东龙洲的黄地峒。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "x": 319.4,
+        "y": 140.6,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Wong Tei Tung",
+          "zh-HK": "黃地峒",
+          "zh-CN": "黄地峒"
+        }
+      },
+      {
+        "type": "site",
+        "x": 201.3,
+        "y": 282.6,
+        "dx": 10,
+        "dy": 14,
+        "label": {
+          "en": "Sham Wan",
+          "zh-HK": "深灣",
+          "zh-CN": "深湾"
+        }
+      },
+      {
+        "type": "site",
+        "x": 191.7,
+        "y": 262.4,
+        "dx": -12,
+        "dy": -8,
+        "label": {
+          "en": "Tai Wan",
+          "zh-HK": "大灣",
+          "zh-CN": "大湾"
+        }
+      },
+      {
+        "type": "site",
+        "x": 151.7,
+        "y": 166.5,
+        "dx": 10,
+        "dy": -10,
+        "label": {
+          "en": "Ma Wan",
+          "zh-HK": "馬灣",
+          "zh-CN": "马湾"
+        }
+      }
+    ]
+  },
+  {
     "id": "rivers",
     "topicId": "human-needs",
     "section": "civilisations",
@@ -20,9 +107,9 @@
       "zh-CN": "新月沃土、尼罗河、印度河与黄河"
     },
     "reading": {
-      "en": "The four official case studies lie in Southwest Asia, northeast Africa, South Asia and north China. Each grew beside a river that watered fields.",
-      "zh-HK": "四個官方個案位於西南亞、東北非、南亞和華北。它們都在灌溉田地的河流旁成長。",
-      "zh-CN": "四个官方个案位于西南亚、东北非、南亚和华北。它们都在灌溉田地的河流旁成长。"
+      "en": "The four official case studies lie beside the Tigris and Euphrates, the Nile, the Indus and the Huanghe. Modern coasts and rivers give orientation only.",
+      "zh-HK": "四個官方個案分別位於底格里斯河與幼發拉底河、尼羅河、印度河和黃河旁。現代海岸與河流只作定位。",
+      "zh-CN": "四个官方个案分别位于底格里斯河与幼发拉底河、尼罗河、印度河和黄河旁。现代海岸与河流只作定位。"
     },
     "question": {
       "en": "Which case study lies farthest east?",
@@ -34,29 +121,12 @@
       "zh-HK": "華北的黃河流域。",
       "zh-CN": "华北的黄河流域。"
     },
-    "paths": [
-      {
-        "type": "river",
-        "d": "M108 108c10 10 16 24 14 40"
-      },
-      {
-        "type": "river",
-        "d": "M96 150c2 22 0 42-6 62"
-      },
-      {
-        "type": "river",
-        "d": "M214 150c4 16 4 32 0 48"
-      },
-      {
-        "type": "river",
-        "d": "M312 132c8 12 10 26 4 42"
-      }
-    ],
+    "paths": [],
     "points": [
       {
         "type": "region",
-        "x": 118,
-        "y": 96,
+        "x": 162.3,
+        "y": 123.3,
         "dx": 0,
         "dy": -14,
         "label": {
@@ -67,10 +137,10 @@
       },
       {
         "type": "region",
-        "x": 92,
-        "y": 214,
-        "dx": 0,
-        "dy": 18,
+        "x": 125.2,
+        "y": 179.7,
+        "dx": -8,
+        "dy": 16,
         "label": {
           "en": "Nile Valley",
           "zh-HK": "尼羅河流域",
@@ -79,10 +149,10 @@
       },
       {
         "type": "region",
-        "x": 214,
-        "y": 214,
-        "dx": 0,
-        "dy": 18,
+        "x": 233.3,
+        "y": 170.5,
+        "dx": 10,
+        "dy": 16,
         "label": {
           "en": "Indus Valley",
           "zh-HK": "印度河流域",
@@ -91,10 +161,10 @@
       },
       {
         "type": "region",
-        "x": 318,
-        "y": 108,
-        "dx": 0,
-        "dy": -14,
+        "x": 363.8,
+        "y": 121.2,
+        "dx": -18,
+        "dy": -22,
         "label": {
           "en": "Huanghe Valley",
           "zh-HK": "黃河流域",
@@ -103,10 +173,10 @@
       },
       {
         "type": "site",
-        "x": 124,
-        "y": 128,
+        "x": 163.5,
+        "y": 137.1,
         "dx": 10,
-        "dy": 16,
+        "dy": 12,
         "label": {
           "en": "Babylon",
           "zh-HK": "巴比倫",
@@ -115,10 +185,10 @@
       },
       {
         "type": "site",
-        "x": 98,
-        "y": 168,
+        "x": 125.0,
+        "y": 155.1,
         "dx": -12,
-        "dy": 4,
+        "dy": -8,
         "label": {
           "en": "Giza",
           "zh-HK": "吉薩",
@@ -127,9 +197,9 @@
       },
       {
         "type": "site",
-        "x": 214,
-        "y": 158,
-        "dx": 12,
+        "x": 246.0,
+        "y": 150.6,
+        "dx": 10,
         "dy": -8,
         "label": {
           "en": "Harappa",
@@ -139,10 +209,10 @@
       },
       {
         "type": "site",
-        "x": 322,
-        "y": 156,
-        "dx": 10,
-        "dy": 16,
+        "x": 366.2,
+        "y": 111.9,
+        "dx": -12,
+        "dy": 18,
         "label": {
           "en": "Anyang",
           "zh-HK": "安陽",
@@ -155,48 +225,43 @@
     "id": "greece-rome",
     "topicId": "european-civilisation",
     "section": "greece",
-    "base": "greece-rome",
+    "base": "greece",
     "label": {
-      "en": "Greece and Rome",
-      "zh-HK": "希臘與羅馬",
-      "zh-CN": "希腊与罗马"
+      "en": "Classical Greece",
+      "zh-HK": "古典希臘",
+      "zh-CN": "古典希腊"
     },
     "era": {
-      "en": "Classical Mediterranean",
-      "zh-HK": "古典地中海",
-      "zh-CN": "古典地中海"
+      "en": "Classical Greece",
+      "zh-HK": "古典希臘",
+      "zh-CN": "古典希腊"
     },
     "title": {
-      "en": "Athens, Sparta and Rome",
-      "zh-HK": "雅典、斯巴達與羅馬",
-      "zh-CN": "雅典、斯巴达与罗马"
+      "en": "Athens, Sparta, Olympia, Delphi and Crete",
+      "zh-HK": "雅典、斯巴達、奧林匹亞、德爾斐與克里特",
+      "zh-CN": "雅典、斯巴达、奥林匹亚、德尔斐与克里特"
     },
     "reading": {
-      "en": "Athens and Sparta were Greek city-states. Rome began in Italy and later ruled the Mediterranean.",
-      "zh-HK": "雅典和斯巴達是希臘城邦。羅馬起初在意大利，後來統治地中海。",
-      "zh-CN": "雅典和斯巴达是希腊城邦。罗马起初在意大利，后来统治地中海。"
+      "en": "Greek city-states grew around the Aegean. Athens and Sparta were rival poleis. Olympia hosted the games, Delphi the oracle, and Crete lies to the south.",
+      "zh-HK": "希臘城邦在愛琴海周圍發展。雅典和斯巴達是互相競爭的城邦。奧林匹亞舉行運動會，德爾斐有神諭所，克里特位於南方。",
+      "zh-CN": "希腊城邦在爱琴海周围发展。雅典和斯巴达是互相竞争的城邦。奥林匹亚举行运动会，德尔斐有神谕所，克里特位于南方。"
     },
     "question": {
-      "en": "Which city lies on the Italian peninsula?",
-      "zh-HK": "哪一座城市位於意大利半島？",
-      "zh-CN": "哪一座城市位于意大利半岛？"
+      "en": "Which city lies on the Peloponnese, south of Athens?",
+      "zh-HK": "哪一座城市位於雅典以南的伯羅奔尼撒？",
+      "zh-CN": "哪一座城市位于雅典以南的伯罗奔尼撒？"
     },
     "answer": {
-      "en": "Rome.",
-      "zh-HK": "羅馬。",
-      "zh-CN": "罗马。"
+      "en": "Sparta.",
+      "zh-HK": "斯巴達。",
+      "zh-CN": "斯巴达。"
     },
-    "paths": [
-      {
-        "type": "ties",
-        "d": "M168 168 L210 150 L248 188"
-      }
-    ],
+    "paths": [],
     "points": [
       {
         "type": "capital",
-        "x": 248,
-        "y": 188,
+        "x": 197.1,
+        "y": 160.2,
         "dx": 10,
         "dy": 8,
         "label": {
@@ -207,10 +272,10 @@
       },
       {
         "type": "site",
-        "x": 228,
-        "y": 206,
+        "x": 142.9,
+        "y": 199.3,
         "dx": -10,
-        "dy": 16,
+        "dy": 14,
         "label": {
           "en": "Sparta",
           "zh-HK": "斯巴達",
@@ -218,11 +283,86 @@
         }
       },
       {
-        "type": "capital",
-        "x": 168,
-        "y": 168,
-        "dx": -10,
+        "type": "site",
+        "x": 109.6,
+        "y": 174.8,
+        "dx": -12,
+        "dy": -8,
+        "label": {
+          "en": "Olympia",
+          "zh-HK": "奧林匹亞",
+          "zh-CN": "奥林匹亚"
+        }
+      },
+      {
+        "type": "site",
+        "x": 145.8,
+        "y": 138.6,
+        "dx": 10,
         "dy": -10,
+        "label": {
+          "en": "Delphi",
+          "zh-HK": "德爾斐",
+          "zh-CN": "德尔斐"
+        }
+      },
+      {
+        "type": "region",
+        "x": 246.2,
+        "y": 278.1,
+        "dx": 0,
+        "dy": 16,
+        "label": {
+          "en": "Crete",
+          "zh-HK": "克里特",
+          "zh-CN": "克里特"
+        }
+      }
+    ]
+  },
+  {
+    "id": "roman-empire",
+    "topicId": "european-civilisation",
+    "section": "rome",
+    "base": "roman-empire",
+    "label": {
+      "en": "Roman Mediterranean",
+      "zh-HK": "羅馬地中海",
+      "zh-CN": "罗马地中海"
+    },
+    "era": {
+      "en": "Roman Republic and Empire",
+      "zh-HK": "羅馬共和國與帝國",
+      "zh-CN": "罗马共和国与帝国"
+    },
+    "title": {
+      "en": "Rome, Carthage, Athens, Alexandria and the provinces",
+      "zh-HK": "羅馬、迦太基、雅典、亞歷山大與行省",
+      "zh-CN": "罗马、迦太基、雅典、亚历山大与行省"
+    },
+    "reading": {
+      "en": "Rome began in Italy, defeated Carthage, and later ruled a Mediterranean empire that included Greece, Egypt, Gaul and Britain.",
+      "zh-HK": "羅馬起初在意大利，擊敗迦太基，後來統治包括希臘、埃及、高盧和不列顛的地中海帝國。",
+      "zh-CN": "罗马起初在意大利，击败迦太基，后来统治包括希腊、埃及、高卢和不列颠的地中海帝国。"
+    },
+    "question": {
+      "en": "Which city on this map stands on the Italian peninsula?",
+      "zh-HK": "這幅地圖上哪一座城市位於意大利半島？",
+      "zh-CN": "这幅地图上哪一座城市位于意大利半岛？"
+    },
+    "answer": {
+      "en": "Rome.",
+      "zh-HK": "羅馬。",
+      "zh-CN": "罗马。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "capital",
+        "x": 177.4,
+        "y": 158.8,
+        "dx": 10,
+        "dy": 12,
         "label": {
           "en": "Rome",
           "zh-HK": "羅馬",
@@ -230,15 +370,75 @@
         }
       },
       {
-        "type": "water",
-        "x": 210,
-        "y": 258,
-        "dx": 0,
-        "dy": 0,
+        "type": "site",
+        "x": 160.9,
+        "y": 213.7,
+        "dx": -12,
+        "dy": 12,
         "label": {
-          "en": "Mediterranean",
-          "zh-HK": "地中海",
-          "zh-CN": "地中海"
+          "en": "Carthage",
+          "zh-HK": "迦太基",
+          "zh-CN": "迦太基"
+        }
+      },
+      {
+        "type": "site",
+        "x": 262.1,
+        "y": 201.4,
+        "dx": 10,
+        "dy": 10,
+        "label": {
+          "en": "Athens",
+          "zh-HK": "雅典",
+          "zh-CN": "雅典"
+        }
+      },
+      {
+        "type": "site",
+        "x": 308.8,
+        "y": 275.2,
+        "dx": -12,
+        "dy": -8,
+        "label": {
+          "en": "Alexandria",
+          "zh-HK": "亞歷山大",
+          "zh-CN": "亚历山大"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 301.7,
+        "y": 168.5,
+        "dx": 0,
+        "dy": -16,
+        "label": {
+          "en": "Constantinople",
+          "zh-HK": "君士坦丁堡",
+          "zh-CN": "君士坦丁堡"
+        }
+      },
+      {
+        "type": "region",
+        "x": 100.8,
+        "y": 107.7,
+        "dx": 0,
+        "dy": -12,
+        "label": {
+          "en": "Gaul",
+          "zh-HK": "高盧",
+          "zh-CN": "高卢"
+        }
+      },
+      {
+        "type": "region",
+        "x": 71.7,
+        "y": 43.5,
+        "dx": 0,
+        "dy": -12,
+        "label": {
+          "en": "Britain",
+          "zh-HK": "不列顛",
+          "zh-CN": "不列颠"
         }
       }
     ]
@@ -259,14 +459,14 @@
       "zh-CN": "中古时代"
     },
     "title": {
-      "en": "Kingdoms, Church centres and universities",
-      "zh-HK": "王國、教會中心與大學",
-      "zh-CN": "王国、教会中心与大学"
+      "en": "Rome, Paris, Aachen, Canterbury and medieval realms",
+      "zh-HK": "羅馬、巴黎、亞琛、坎特伯里與中古政權",
+      "zh-CN": "罗马、巴黎、亚琛、坎特伯里与中古政权"
     },
     "reading": {
-      "en": "Medieval western Europe was a patchwork of kingdoms. Rome remained the papal centre. Paris, Bologna and Oxford became university towns.",
-      "zh-HK": "中古西歐是王國拼圖。羅馬仍是教宗中心。巴黎、博洛尼亞和牛津成為大學城。",
-      "zh-CN": "中古西欧是王国拼图。罗马仍是教宗中心。巴黎、博洛尼亚和牛津成为大学城。"
+      "en": "After Rome, western Europe became a patchwork of kingdoms. Rome remained the papal centre. Aachen recalls Charlemagne, Paris the French kings, and Canterbury the English Church.",
+      "zh-HK": "羅馬之後，西歐成為王國拼圖。羅馬仍是教宗中心。亞琛令人想起查理曼，巴黎是法蘭西國王所在，坎特伯里是英格蘭教會中心。",
+      "zh-CN": "罗马之后，西欧成为王国拼图。罗马仍是教宗中心。亚琛令人想起查理曼，巴黎是法兰西国王所在，坎特伯里是英格兰教会中心。"
     },
     "question": {
       "en": "Which city was the seat of the pope?",
@@ -282,8 +482,8 @@
     "points": [
       {
         "type": "capital",
-        "x": 168,
-        "y": 198,
+        "x": 218.6,
+        "y": 224.4,
         "dx": 10,
         "dy": 12,
         "label": {
@@ -294,10 +494,10 @@
       },
       {
         "type": "site",
-        "x": 152,
-        "y": 136,
-        "dx": 10,
-        "dy": 14,
+        "x": 124.2,
+        "y": 138.1,
+        "dx": -12,
+        "dy": 12,
         "label": {
           "en": "Paris",
           "zh-HK": "巴黎",
@@ -306,38 +506,178 @@
       },
       {
         "type": "site",
-        "x": 186,
-        "y": 168,
+        "x": 158.9,
+        "y": 114.3,
         "dx": 10,
-        "dy": 8,
-        "label": {
-          "en": "Bologna",
-          "zh-HK": "博洛尼亞",
-          "zh-CN": "博洛尼亚"
-        }
-      },
-      {
-        "type": "site",
-        "x": 112,
-        "y": 100,
-        "dx": -10,
-        "dy": 14,
-        "label": {
-          "en": "Oxford",
-          "zh-HK": "牛津",
-          "zh-CN": "牛津"
-        }
-      },
-      {
-        "type": "site",
-        "x": 178,
-        "y": 112,
-        "dx": 10,
-        "dy": -8,
+        "dy": -10,
         "label": {
           "en": "Aachen",
           "zh-HK": "亞琛",
           "zh-CN": "亚琛"
+        }
+      },
+      {
+        "type": "site",
+        "x": 112.4,
+        "y": 108.1,
+        "dx": -12,
+        "dy": -8,
+        "label": {
+          "en": "Canterbury",
+          "zh-HK": "坎特伯里",
+          "zh-CN": "坎特伯里"
+        }
+      },
+      {
+        "type": "region",
+        "x": 200.0,
+        "y": 117.8,
+        "dx": 12,
+        "dy": 8,
+        "label": {
+          "en": "Holy Roman Empire",
+          "zh-HK": "神聖羅馬帝國",
+          "zh-CN": "神圣罗马帝国"
+        }
+      },
+      {
+        "type": "region",
+        "x": 85.6,
+        "y": 89.3,
+        "dx": 0,
+        "dy": -12,
+        "label": {
+          "en": "England",
+          "zh-HK": "英格蘭",
+          "zh-CN": "英格兰"
+        }
+      },
+      {
+        "type": "region",
+        "x": 124.7,
+        "y": 163.7,
+        "dx": 0,
+        "dy": 14,
+        "label": {
+          "en": "France",
+          "zh-HK": "法蘭西",
+          "zh-CN": "法兰西"
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-spread",
+    "topicId": "islamic-civilisation-eurasia",
+    "section": "islam-founding",
+    "base": "islamic-spread",
+    "label": {
+      "en": "Rise of Islam",
+      "zh-HK": "伊斯蘭興起",
+      "zh-CN": "伊斯兰兴起"
+    },
+    "era": {
+      "en": "7th–8th centuries",
+      "zh-HK": "7至8世紀",
+      "zh-CN": "7至8世纪"
+    },
+    "title": {
+      "en": "Mecca, Medina, Damascus, Baghdad, Cairo and Córdoba",
+      "zh-HK": "麥加、麥地那、大馬士革、巴格達、開羅與科爾多瓦",
+      "zh-CN": "麦加、麦地那、大马士革、巴格达、开罗与科尔多瓦"
+    },
+    "reading": {
+      "en": "Islam began in Mecca and Medina. Capitals later moved to Damascus and Baghdad. Cairo and Córdoba show the faith’s spread west.",
+      "zh-HK": "伊斯蘭教興起於麥加和麥地那。都城其後移至大馬士革和巴格達。開羅和科爾多瓦顯示信仰向西傳播。",
+      "zh-CN": "伊斯兰教兴起于麦加和麦地那。都城其后移至大马士革和巴格达。开罗和科尔多瓦显示信仰向西传播。"
+    },
+    "question": {
+      "en": "Which city is farthest west on this map?",
+      "zh-HK": "這幅地圖上哪一座城市最偏西？",
+      "zh-CN": "这幅地图上哪一座城市最偏西？"
+    },
+    "answer": {
+      "en": "Córdoba in Iberia.",
+      "zh-HK": "伊比利亞的科爾多瓦。",
+      "zh-CN": "伊比利亚的科尔多瓦。"
+    },
+    "paths": [
+      {
+        "type": "move",
+        "d": "M280 224 L279 196 L261 114 L305 116"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 280.2,
+        "y": 224.1,
+        "dx": 10,
+        "dy": 12,
+        "label": {
+          "en": "Mecca",
+          "zh-HK": "麥加",
+          "zh-CN": "麦加"
+        }
+      },
+      {
+        "type": "site",
+        "x": 279.0,
+        "y": 196.3,
+        "dx": -12,
+        "dy": -8,
+        "label": {
+          "en": "Medina",
+          "zh-HK": "麥地那",
+          "zh-CN": "麦地那"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 261.0,
+        "y": 113.9,
+        "dx": -12,
+        "dy": -8,
+        "label": {
+          "en": "Damascus",
+          "zh-HK": "大馬士革",
+          "zh-CN": "大马士革"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 304.7,
+        "y": 115.7,
+        "dx": 10,
+        "dy": 12,
+        "label": {
+          "en": "Baghdad",
+          "zh-HK": "巴格達",
+          "zh-CN": "巴格达"
+        }
+      },
+      {
+        "type": "site",
+        "x": 233.7,
+        "y": 145.5,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Cairo",
+          "zh-HK": "開羅",
+          "zh-CN": "开罗"
+        }
+      },
+      {
+        "type": "site",
+        "x": 39.0,
+        "y": 74.0,
+        "dx": 10,
+        "dy": 12,
+        "label": {
+          "en": "Córdoba",
+          "zh-HK": "科爾多瓦",
+          "zh-CN": "科尔多瓦"
         }
       }
     ]
@@ -348,9 +688,9 @@
     "section": "eurasia-contact",
     "base": "islamic-eurasia",
     "label": {
-      "en": "Islamic world and Eurasia",
-      "zh-HK": "伊斯蘭世界與歐亞",
-      "zh-CN": "伊斯兰世界与欧亚"
+      "en": "Medieval Eurasia",
+      "zh-HK": "中古歐亞",
+      "zh-CN": "中古欧亚"
     },
     "era": {
       "en": "Medieval Times",
@@ -358,94 +698,54 @@
       "zh-CN": "中古时代"
     },
     "title": {
-      "en": "Mecca, Baghdad, Jerusalem and trade routes",
-      "zh-HK": "麥加、巴格達、耶路撒冷與商路",
-      "zh-CN": "麦加、巴格达、耶路撒冷与商路"
+      "en": "Silk Road, sea routes and Crusade cities",
+      "zh-HK": "絲綢之路、海路與十字軍城市",
+      "zh-CN": "丝绸之路、海路与十字军城市"
     },
     "reading": {
-      "en": "Islam began in Arabia. Baghdad became an Abbasid capital. Jerusalem was a Crusade goal. The Silk Road and sea routes linked Asia with the Mediterranean.",
-      "zh-HK": "伊斯蘭教興起於阿拉伯。巴格達成為阿拔斯都城。耶路撒冷是十字軍目標。絲綢之路和海路把亞洲與地中海連起來。",
-      "zh-CN": "伊斯兰教兴起于阿拉伯。巴格达成为阿拔斯都城。耶路撒冷是十字军目标。丝绸之路和海路把亚洲与地中海连起来。"
+      "en": "Venice and Constantinople linked Europe to Asia. Jerusalem was a Crusade goal. Baghdad, Samarkand, Chang’an and Quanzhou mark land and sea routes.",
+      "zh-HK": "威尼斯和君士坦丁堡把歐洲與亞洲連起來。耶路撒冷是十字軍目標。巴格達、撒馬爾罕、長安和泉州標示陸路與海路。",
+      "zh-CN": "威尼斯和君士坦丁堡把欧洲与亚洲连起来。耶路撒冷是十字军目标。巴格达、撒马尔罕、长安和泉州标示陆路与海路。"
     },
     "question": {
-      "en": "Which city is on the Arabian Peninsula?",
-      "zh-HK": "哪一座城市位於阿拉伯半島？",
-      "zh-CN": "哪一座城市位于阿拉伯半岛？"
+      "en": "Which Chinese port is marked on the southeast coast?",
+      "zh-HK": "東南海岸標出哪一座中國港口？",
+      "zh-CN": "东南海岸标出哪一座中国港口？"
     },
     "answer": {
-      "en": "Mecca.",
-      "zh-HK": "麥加。",
-      "zh-CN": "麦加。"
+      "en": "Quanzhou.",
+      "zh-HK": "泉州。",
+      "zh-CN": "泉州。"
     },
     "paths": [
       {
         "type": "trade",
-        "d": "M70 120 C140 90, 220 100, 320 130"
+        "d": "M62 51 L112 85 L159 145 L227 96 L354 137"
       },
       {
         "type": "route",
-        "d": "M90 200 C150 220, 230 210, 310 180"
-      },
-      {
-        "type": "move",
-        "d": "M120 140 L168 156"
+        "d": "M62 51 L112 85 L131 157 L200 210 L384 210"
       }
     ],
     "points": [
       {
         "type": "site",
-        "x": 204,
-        "y": 214,
-        "dx": 12,
-        "dy": 14,
+        "x": 61.6,
+        "y": 50.8,
+        "dx": 10,
+        "dy": 12,
         "label": {
-          "en": "Mecca",
-          "zh-HK": "麥加",
-          "zh-CN": "麦加"
-        }
-      },
-      {
-        "type": "site",
-        "x": 188,
-        "y": 186,
-        "dx": 14,
-        "dy": -6,
-        "label": {
-          "en": "Medina",
-          "zh-HK": "麥地那",
-          "zh-CN": "麦地那"
+          "en": "Venice",
+          "zh-HK": "威尼斯",
+          "zh-CN": "威尼斯"
         }
       },
       {
         "type": "capital",
-        "x": 214,
-        "y": 132,
-        "dx": 12,
-        "dy": -10,
-        "label": {
-          "en": "Baghdad",
-          "zh-HK": "巴格達",
-          "zh-CN": "巴格达"
-        }
-      },
-      {
-        "type": "battle",
-        "x": 146,
-        "y": 150,
-        "dx": -12,
-        "dy": -10,
-        "label": {
-          "en": "Jerusalem",
-          "zh-HK": "耶路撒冷",
-          "zh-CN": "耶路撒冷"
-        }
-      },
-      {
-        "type": "site",
-        "x": 78,
-        "y": 118,
-        "dx": 8,
-        "dy": -12,
+        "x": 112.1,
+        "y": 85.2,
+        "dx": 10,
+        "dy": 18,
         "label": {
           "en": "Constantinople",
           "zh-HK": "君士坦丁堡",
@@ -453,15 +753,75 @@
         }
       },
       {
+        "type": "battle",
+        "x": 131.0,
+        "y": 156.7,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Jerusalem",
+          "zh-HK": "耶路撒冷",
+          "zh-CN": "耶路撒冷"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 158.7,
+        "y": 144.8,
+        "dx": 10,
+        "dy": 12,
+        "label": {
+          "en": "Baghdad",
+          "zh-HK": "巴格達",
+          "zh-CN": "巴格达"
+        }
+      },
+      {
         "type": "site",
-        "x": 322,
-        "y": 136,
-        "dx": -8,
-        "dy": 16,
+        "x": 227.2,
+        "y": 95.7,
+        "dx": 10,
+        "dy": -12,
+        "label": {
+          "en": "Samarkand",
+          "zh-HK": "撒馬爾罕",
+          "zh-CN": "撒马尔罕"
+        }
+      },
+      {
+        "type": "site",
+        "x": 354.4,
+        "y": 137.4,
+        "dx": -12,
+        "dy": 14,
         "label": {
           "en": "Chang’an",
           "zh-HK": "長安",
           "zh-CN": "长安"
+        }
+      },
+      {
+        "type": "site",
+        "x": 383.6,
+        "y": 209.9,
+        "dx": -12,
+        "dy": -8,
+        "label": {
+          "en": "Quanzhou",
+          "zh-HK": "泉州",
+          "zh-CN": "泉州"
+        }
+      },
+      {
+        "type": "site",
+        "x": 144.9,
+        "y": 237.0,
+        "dx": 10,
+        "dy": 12,
+        "label": {
+          "en": "Mecca",
+          "zh-HK": "麥加",
+          "zh-CN": "麦加"
         }
       }
     ]
@@ -482,14 +842,14 @@
       "zh-CN": "宋元以来"
     },
     "title": {
-      "en": "Clans, coasts and heritage sites",
-      "zh-HK": "姓族、海岸與保育地點",
-      "zh-CN": "姓族、海岸与保育地点"
+      "en": "Five Great Clans and heritage sites",
+      "zh-HK": "五大姓族與保育地點",
+      "zh-CN": "五大姓族与保育地点"
     },
     "reading": {
-      "en": "The Five Great Clans settled New Territories plains such as Kam Tin. Heritage festivals are held at Cheung Chau, Tai Hang, Tai O and in Chiu Chow communities.",
-      "zh-HK": "五大姓族在錦田等新界平原定居。保育節慶在長洲、大坑、大澳和潮人社群舉行。",
-      "zh-CN": "五大姓族在锦田等新界平原定居。保育节庆在长洲、大坑、大澳和潮人社群举行。"
+      "en": "Tang, Man, Hau, Pang and Liu clans settled New Territories plains such as Kam Tin, Ping Shan, Fanling, Sheung Shui and San Tin. Heritage festivals continue at Cheung Chau, Tai Hang and Tai O.",
+      "zh-HK": "鄧、文、侯、彭、廖五族在錦田、屏山、粉嶺、上水和新田等新界平原定居。長洲、大坑和大澳的保育節慶延續至今。",
+      "zh-CN": "邓、文、侯、彭、廖五族在锦田、屏山、粉岭、上水和新田等新界平原定居。长洲、大坑和大澳的保育节庆延续至今。"
     },
     "question": {
       "en": "Which island is linked with the Jiao Festival?",
@@ -505,10 +865,10 @@
     "points": [
       {
         "type": "site",
-        "x": 168,
-        "y": 78,
+        "x": 153.0,
+        "y": 100.2,
         "dx": 10,
-        "dy": -8,
+        "dy": 14,
         "label": {
           "en": "Kam Tin",
           "zh-HK": "錦田",
@@ -517,10 +877,58 @@
       },
       {
         "type": "site",
-        "x": 214,
-        "y": 168,
+        "x": 119.4,
+        "y": 97.3,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Ping Shan",
+          "zh-HK": "屏山",
+          "zh-CN": "屏山"
+        }
+      },
+      {
+        "type": "site",
+        "x": 202.5,
+        "y": 63.4,
         "dx": 10,
-        "dy": 8,
+        "dy": 14,
+        "label": {
+          "en": "Fanling",
+          "zh-HK": "粉嶺",
+          "zh-CN": "粉岭"
+        }
+      },
+      {
+        "type": "site",
+        "x": 195.6,
+        "y": 51.2,
+        "dx": 10,
+        "dy": -10,
+        "label": {
+          "en": "Sheung Shui",
+          "zh-HK": "上水",
+          "zh-CN": "上水"
+        }
+      },
+      {
+        "type": "site",
+        "x": 163.8,
+        "y": 59.1,
+        "dx": -12,
+        "dy": -8,
+        "label": {
+          "en": "San Tin",
+          "zh-HK": "新田",
+          "zh-CN": "新田"
+        }
+      },
+      {
+        "type": "site",
+        "x": 236.8,
+        "y": 219.2,
+        "dx": 10,
+        "dy": 10,
         "label": {
           "en": "Tai Hang",
           "zh-HK": "大坑",
@@ -529,10 +937,10 @@
       },
       {
         "type": "site",
-        "x": 86,
-        "y": 214,
-        "dx": -8,
-        "dy": 14,
+        "x": 27.3,
+        "y": 235.0,
+        "dx": 12,
+        "dy": 12,
         "label": {
           "en": "Tai O",
           "zh-HK": "大澳",
@@ -541,26 +949,14 @@
       },
       {
         "type": "site",
-        "x": 292,
-        "y": 214,
-        "dx": 8,
+        "x": 132.7,
+        "y": 268.2,
+        "dx": 10,
         "dy": 12,
         "label": {
           "en": "Cheung Chau",
           "zh-HK": "長洲",
           "zh-CN": "长洲"
-        }
-      },
-      {
-        "type": "region",
-        "x": 150,
-        "y": 58,
-        "dx": 0,
-        "dy": -12,
-        "label": {
-          "en": "New Territories",
-          "zh-HK": "新界",
-          "zh-CN": "新界"
         }
       }
     ]
