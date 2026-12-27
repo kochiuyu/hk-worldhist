@@ -33,6 +33,39 @@
     "noteAnchor": "stone-age"
   },
   {
+    "id": "hk-palaeolithic",
+    "grade": "s1",
+    "year": -10001,
+    "yearLabel": {
+      "en": "Old Stone Age",
+      "zh-HK": "舊石器時代",
+      "zh-CN": "旧石器时代"
+    },
+    "era": {
+      "en": "Early civilisations",
+      "zh-HK": "早期文明",
+      "zh-CN": "早期文明"
+    },
+    "level": "core",
+    "background": {
+      "en": "Hong Kong archaeology includes both Old Stone Age and New Stone Age sites.",
+      "zh-HK": "香港考古包括舊石器時代和新石器時代遺址。",
+      "zh-CN": "香港考古包括旧石器时代和新石器时代遗址。"
+    },
+    "title": {
+      "en": "Old Stone Age remains at Wong Tei Tung",
+      "zh-HK": "黃地峒的舊石器時代遺物",
+      "zh-CN": "黄地峒的旧石器时代遗物"
+    },
+    "detail": {
+      "en": "Wong Tei Tung on Tung Lung Chau is a Hong Kong Old Stone Age (Palaeolithic) site. It is distinct from New Stone Age sites such as Sham Wan, Tai Wan and Ma Wan.",
+      "zh-HK": "東龍洲黃地峒是香港舊石器時代遺址，與深灣、大灣和馬灣等新石器時代遺址不同。",
+      "zh-CN": "东龙洲黄地峒是香港旧石器时代遗址，与深湾、大湾和马湾等新石器时代遗址不同。"
+    },
+    "topicId": "human-needs",
+    "noteAnchor": "stone-age"
+  },
+  {
     "id": "hk-neolithic",
     "grade": "s1",
     "year": -3000,
@@ -58,9 +91,9 @@
       "zh-CN": "香港地区的新石器时代生活"
     },
     "detail": {
-      "en": "Sites such as Sham Wan, Tai Wan, Ma Wan and Wong Tei Tung show pottery, tools and coastal settlement in prehistoric Hong Kong.",
-      "zh-HK": "深灣、大灣、馬灣和黃地峒等遺址顯示史前香港的陶器、工具和沿海聚落。",
-      "zh-CN": "深湾、大湾、马湾和黄地峒等遗址显示史前香港的陶器、工具和沿海聚落。"
+      "en": "New Stone Age sites such as Sham Wan, Tai Wan and Ma Wan show pottery, polished tools and coastal settlement in prehistoric Hong Kong.",
+      "zh-HK": "深灣、大灣和馬灣等新石器時代遺址顯示史前香港的陶器、磨製工具和沿海聚落。",
+      "zh-CN": "深湾、大湾和马湾等新石器时代遗址显示史前香港的陶器、磨制工具和沿海聚落。"
     },
     "topicId": "human-needs",
     "noteAnchor": "stone-age"

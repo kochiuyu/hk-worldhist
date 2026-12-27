@@ -45,37 +45,37 @@
       "grade": "s1",
       "noteAnchor": "stone-age",
       "stem": {
-        "en": "Which Hong Kong sites are New Stone Age examples named in this lesson?",
-        "zh-HK": "本課點名哪些香港新石器時代遺址？",
-        "zh-CN": "本课点名哪些香港新石器时代遗址？"
+        "en": "Which statement correctly distinguishes these Hong Kong Stone Age sites?",
+        "zh-HK": "哪一項正確區分這些香港石器時代遺址？",
+        "zh-CN": "哪一项正确区分这些香港石器时代遗址？"
       },
       "options": [
         {
-          "en": "Sham Wan, Tai Wan, Ma Wan and Wong Tei Tung",
-          "zh-HK": "深灣、大灣、馬灣和黃地峒",
-          "zh-CN": "深湾、大湾、马湾和黄地峒"
+          "en": "Wong Tei Tung is an Old Stone Age site; Sham Wan, Tai Wan and Ma Wan are New Stone Age sites",
+          "zh-HK": "黃地峒是舊石器時代遺址；深灣、大灣和馬灣是新石器時代遺址",
+          "zh-CN": "黄地峒是旧石器时代遗址；深湾、大湾和马湾是新石器时代遗址"
         },
         {
-          "en": "Only modern housing estates",
-          "zh-HK": "只有現代屋邨",
-          "zh-CN": "只有现代屋邨"
+          "en": "Sham Wan, Tai Wan, Ma Wan and Wong Tei Tung are all New Stone Age farming villages",
+          "zh-HK": "深灣、大灣、馬灣和黃地峒都是新石器時代農耕村落",
+          "zh-CN": "深湾、大湾、马湾和黄地峒都是新石器时代农耕村落"
         },
         {
-          "en": "The Great Wall and the Forbidden City",
-          "zh-HK": "長城和紫禁城",
-          "zh-CN": "长城和紫禁城"
+          "en": "All four Hong Kong sites belong only to the Old Stone Age",
+          "zh-HK": "這四處香港遺址都只屬於舊石器時代",
+          "zh-CN": "这四处香港遗址都只属于旧石器时代"
         },
         {
-          "en": "Roman roads in Italy",
-          "zh-HK": "意大利的羅馬道路",
-          "zh-CN": "意大利的罗马道路"
+          "en": "These Hong Kong sites are Roman towns in Italy",
+          "zh-HK": "這些香港遺址是意大利的羅馬城鎮",
+          "zh-CN": "这些香港遗址是意大利的罗马城镇"
         }
       ],
       "answer": 0,
       "explanation": {
-        "en": "The Guide asks for archaeological examples including Hong Kong. These four sites are used in the lesson.",
-        "zh-HK": "課程指引要求包括香港在內的考古例子。本課使用這四處遺址。",
-        "zh-CN": "课程指引要求包括香港在内的考古例子。本课使用这四处遗址。"
+        "en": "Wong Tei Tung on Tung Lung Chau is an Old Stone Age (Palaeolithic) site. Sham Wan, Tai Wan and Ma Wan are New Stone Age (Neolithic) sites.",
+        "zh-HK": "東龍洲黃地峒是舊石器時代遺址。深灣、大灣和馬灣是新石器時代遺址。",
+        "zh-CN": "东龙洲黄地峒是旧石器时代遗址。深湾、大湾和马湾是新石器时代遗址。"
       }
     },
     {

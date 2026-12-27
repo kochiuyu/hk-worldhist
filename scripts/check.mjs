@@ -214,9 +214,12 @@ const requiredUi = ['siteTitle', 'siteByline', 'comingSoon', 'foundation', 'exte
 for (const key of requiredUi) {
   if (!ui[key]) fail(`missing UI string ${key}`);
 }
-if (ui.siteByline.en !== 'Prof. Chiu Yu KO · S1–S3 World History Study Site') fail('English byline mismatch');
-if (ui.siteByline['zh-HK'] !== '高肖玉教授 · 中一至中三歷史科溫習網站') fail('zh-HK byline mismatch');
-if (ui.siteByline['zh-CN'] !== '高肖玉教授 · 中一至中三历史科温习网站') fail('zh-CN byline mismatch');
+if (ui.siteByline.en !== 'S1–S3 World History Study Site') fail('English byline mismatch');
+if (ui.siteByline['zh-HK'] !== '中一至中三歷史科溫習網站') fail('zh-HK byline mismatch');
+if (ui.siteByline['zh-CN'] !== '中一至中三历史科温习网站') fail('zh-CN byline mismatch');
+for (const locale of LOCALES) {
+  if (/Chiu Yu KO|高肖玉/.test(ui.siteByline[locale])) fail(`byline still contains a personal name in ${locale}`);
+}
 
 for (const asset of ['public/.nojekyll', 'public/site.js', 'public/favicon.svg', 'public/globe.svg', 'public/maps/rivers.svg', 'public/maps/greece-rome.svg', 'public/maps/medieval-europe.svg', 'public/maps/islamic-eurasia.svg', 'public/maps/hong-kong.svg']) {
   if (!existsSync(asset)) fail(`missing asset ${asset}`);

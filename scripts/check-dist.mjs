@@ -79,6 +79,9 @@ for (const file of htmlFiles) {
   if (!html.includes('<main') || !html.includes('<header') || !html.includes('<footer') || !html.includes('<nav')) {
     fail(`${file} missing accessible landmarks`);
   }
+  if (html.includes('Chiu Yu KO') || html.includes('高肖玉')) {
+    fail(`${file} contains a personal name that must not appear on the website`);
+  }
   anchors.set(file, ids);
   for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
     hrefs.push({ file, href: match[1] });

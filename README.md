@@ -1,6 +1,6 @@
 # hk-worldhist
 
-Trilingual Hong Kong Junior Secondary (S1–S3) World History study site for **Prof. Chiu Yu KO**, aligned with the EDB 2019 *History Curriculum Guide (Secondary 1–3)*.
+Trilingual Hong Kong Junior Secondary (S1–S3) World History study site, aligned with the EDB 2019 *History Curriculum Guide (Secondary 1–3)*.
 
 Live site: [https://kochiuyu.github.io/hk-worldhist/](https://kochiuyu.github.io/hk-worldhist/)
 
