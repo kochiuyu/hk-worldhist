@@ -1146,5 +1146,1687 @@
       "zh-CN": "新界氏族村落在租借期间仍保留地方习俗。"
     },
     "grade": "s2"
+  },
+  {
+    "id": "object-t5-source-544",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "renaissance",
+    "term": {
+      "en": "Renaissance scholar",
+      "zh-HK": "文藝復興學者",
+      "zh-CN": "文艺复兴学者"
+    },
+    "short": {
+      "en": "A student of classical languages and human knowledge in early modern Europe.",
+      "zh-HK": "近代早期歐洲研究古典語文及人類知識的學者。",
+      "zh-CN": "近代早期欧洲研究古典语文及人类知识的学者。"
+    },
+    "definition": {
+      "en": "Pico studied rival philosophical traditions. The portrait was painted decades after his death and reflects his reputation among later collectors.",
+      "zh-HK": "皮科研究不同哲學傳統。畫家在他去世數十年後作畫，反映後世收藏者如何看待他。",
+      "zh-CN": "皮科研究不同哲学传统。画家在他去世数十年后作画，反映后世收藏者如何看待他。"
+    },
+    "example": {
+      "en": "Posthumous portrait of Pico",
+      "zh-HK": "皮科身後肖像",
+      "zh-CN": "皮科身后肖像"
+    },
+    "pictureId": "t5-source-544"
+  },
+  {
+    "id": "object-t5-source-547",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "renaissance",
+    "term": {
+      "en": "Idealisation",
+      "zh-HK": "理想化",
+      "zh-CN": "理想化"
+    },
+    "short": {
+      "en": "Representing a subject according to preferred qualities.",
+      "zh-HK": "按理想特質表現對象。",
+      "zh-CN": "按理想特质表现对象。"
+    },
+    "definition": {
+      "en": "An elaborate hairstyle and classical profile express an ideal of beauty. The sitter cannot stand for all Florentine women.",
+      "zh-HK": "精緻髮式與古典側面體現審美理想，不能代表所有佛羅倫斯婦女。",
+      "zh-CN": "精致发式与古典侧面体现审美理想，不能代表所有佛罗伦斯妇女。"
+    },
+    "example": {
+      "en": "Botticelli’s idealised female portrait",
+      "zh-HK": "波提切利理想化女性肖像",
+      "zh-CN": "波提切利理想化女性肖像"
+    },
+    "pictureId": "t5-source-547"
+  },
+  {
+    "id": "object-t5-source-551",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "renaissance",
+    "term": {
+      "en": "Patronage",
+      "zh-HK": "贊助制度",
+      "zh-CN": "赞助制度"
+    },
+    "short": {
+      "en": "Support given to artists or scholars by a wealthy client.",
+      "zh-HK": "富裕委託人給予藝術家或學者的支持。",
+      "zh-CN": "富裕委托人给予艺术家或学者的支持。"
+    },
+    "definition": {
+      "en": "A banking family could turn wealth into cultural authority by commissioning paintings that celebrated its ancestors.",
+      "zh-HK": "銀行家族委託畫家表揚祖先，將財富轉化為文化權威。",
+      "zh-CN": "银行家族委托画家表扬祖先，将财富转化为文化权威。"
+    },
+    "example": {
+      "en": "Vasari’s Lorenzo de’ Medici",
+      "zh-HK": "瓦薩里筆下的羅倫素",
+      "zh-CN": "瓦萨里笔下的罗伦素"
+    },
+    "pictureId": "t5-source-551"
+  },
+  {
+    "id": "object-t5-source-553",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "reformation",
+    "term": {
+      "en": "Papal bull",
+      "zh-HK": "教宗詔書",
+      "zh-CN": "教宗诏书"
+    },
+    "short": {
+      "en": "A formal document issued by a pope.",
+      "zh-HK": "教宗正式頒布的文書。",
+      "zh-CN": "教宗正式颁布的文书。"
+    },
+    "definition": {
+      "en": "Printed copies carried Rome’s response to readers in many towns. Both critics and defenders of the Church used the press.",
+      "zh-HK": "印本把羅馬的回應帶到各城鎮。批評及維護教會者都使用印刷術。",
+      "zh-CN": "印本把罗马的回应带到各城镇。批评及维护教会者都使用印刷术。"
+    },
+    "example": {
+      "en": "Printed papal condemnation of Luther’s teachings",
+      "zh-HK": "教宗譴責路德主張的印本",
+      "zh-CN": "教宗谴责路德主张的印本"
+    },
+    "pictureId": "t5-source-553"
+  },
+  {
+    "id": "object-t5-source-555",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "reformation",
+    "term": {
+      "en": "Woodcut",
+      "zh-HK": "木刻版畫",
+      "zh-CN": "木刻版画"
+    },
+    "short": {
+      "en": "An image printed from a carved wooden block.",
+      "zh-HK": "以雕刻木板印出的圖像。",
+      "zh-CN": "以雕刻木板印出的图像。"
+    },
+    "definition": {
+      "en": "A crowded scene could communicate criticism of payments even to viewers unable to read the whole accompanying argument.",
+      "zh-HK": "即使讀者看不懂整篇文字，群眾場面也可傳達對收費的批評。",
+      "zh-CN": "即使读者看不懂整篇文字，群众场面也可传达对收费的批评。"
+    },
+    "example": {
+      "en": "Breu’s woodcut on money, about 1530",
+      "zh-HK": "約1530年布羅伊關於金錢的木刻",
+      "zh-CN": "约1530年布罗伊关于金钱的木刻"
+    },
+    "pictureId": "t5-source-555"
+  },
+  {
+    "id": "object-t5-source-557",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "reformation",
+    "term": {
+      "en": "Reformer",
+      "zh-HK": "改革者",
+      "zh-CN": "改革者"
+    },
+    "short": {
+      "en": "A person seeking change to established practices or institutions.",
+      "zh-HK": "主張改變既有習俗或制度的人。",
+      "zh-CN": "主张改变既有习俗或制度的人。"
+    },
+    "definition": {
+      "en": "Repeated portraits gave a recognisable face to demands for reform. Luther’s written arguments are needed to establish what he taught.",
+      "zh-HK": "反覆製作的肖像讓人認識改革領袖，仍要靠路德著作了解其主張。",
+      "zh-CN": "反复制作的肖像让人认识改革领袖，仍要靠路德著作了解其主张。"
+    },
+    "example": {
+      "en": "Cranach’s portrait of Luther",
+      "zh-HK": "克拉納赫筆下的路德",
+      "zh-CN": "克拉纳赫笔下的路德"
+    },
+    "pictureId": "t5-source-557"
+  },
+  {
+    "id": "object-t5-source-567",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "reformation",
+    "term": {
+      "en": "Imperial Diet",
+      "zh-HK": "帝國議會",
+      "zh-CN": "帝国议会"
+    },
+    "short": {
+      "en": "Assembly of political estates in the Holy Roman Empire.",
+      "zh-HK": "神聖羅馬帝國各政治等級的會議。",
+      "zh-CN": "神圣罗马帝国各政治等级的会议。"
+    },
+    "definition": {
+      "en": "A religious dispute drew in secular rulers because enforcing a ban depended on political authorities in each territory.",
+      "zh-HK": "信仰爭論牽涉世俗君主，因禁令有賴各地政權執行。",
+      "zh-CN": "信仰争论牵涉世俗君主，因禁令有赖各地政权执行。"
+    },
+    "example": {
+      "en": "Luther before the assembly at Worms",
+      "zh-HK": "路德出席沃爾姆斯會議",
+      "zh-CN": "路德出席沃尔姆斯会议"
+    },
+    "pictureId": "t5-source-567"
+  },
+  {
+    "id": "object-t5-source-556",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "science-enlightenment",
+    "term": {
+      "en": "Heliocentrism",
+      "zh-HK": "日心說",
+      "zh-CN": "日心说"
+    },
+    "short": {
+      "en": "A model placing Earth in orbit around the Sun.",
+      "zh-HK": "地球繞太陽運行的模型。",
+      "zh-CN": "地球绕太阳运行的模型。"
+    },
+    "definition": {
+      "en": "A portrait helps identify the scholar. Predictions of planetary positions supply a better test of his model than the authority of his likeness.",
+      "zh-HK": "肖像有助辨認學者。檢驗模型應比較行星位置預測，不能只憑人物威望。",
+      "zh-CN": "肖像有助辨认学者。检验模型应比较行星位置预测，不能只凭人物威望。"
+    },
+    "example": {
+      "en": "Copernicus portrait",
+      "zh-HK": "哥白尼肖像",
+      "zh-CN": "哥白尼肖像"
+    },
+    "pictureId": "t5-source-556"
+  },
+  {
+    "id": "object-t5-source-592",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "science-enlightenment",
+    "term": {
+      "en": "Telescopic observation",
+      "zh-HK": "望遠鏡觀測",
+      "zh-CN": "望远镜观测"
+    },
+    "short": {
+      "en": "Studying distant objects with an instrument that magnifies the view.",
+      "zh-HK": "以放大影像的儀器研究遠方物體。",
+      "zh-CN": "以放大影像的仪器研究远方物体。"
+    },
+    "definition": {
+      "en": "Galileo drew moons circling Jupiter. Their changing positions challenged the claim that everything orbited Earth.",
+      "zh-HK": "伽利略繪下繞木星運行的衞星。位置變化挑戰萬物均繞地球的說法。",
+      "zh-CN": "伽利略绘下绕木星运行的衞星。位置变化挑战万物均绕地球的说法。"
+    },
+    "example": {
+      "en": "Portrait of Galileo",
+      "zh-HK": "伽利略肖像",
+      "zh-CN": "伽利略肖像"
+    },
+    "pictureId": "t5-source-592"
+  },
+  {
+    "id": "object-t5-source-602",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "science-enlightenment",
+    "term": {
+      "en": "Ellipse",
+      "zh-HK": "橢圓",
+      "zh-CN": "椭圆"
+    },
+    "short": {
+      "en": "A closed curve with two focal points.",
+      "zh-HK": "有兩個焦點的封閉曲線。",
+      "zh-CN": "有两个焦点的封闭曲线。"
+    },
+    "definition": {
+      "en": "Kepler found that an oval orbit fitted Mars observations better than a circle. His conclusion relied on measurements collected by Tycho Brahe.",
+      "zh-HK": "開普勒發現橢圓軌道比圓形更符合火星觀測。他的結論依靠第谷蒐集的數據。",
+      "zh-CN": "开普勒发现椭圆轨道比圆形更符合火星观测。他的结论依靠第谷搜集的数据。"
+    },
+    "example": {
+      "en": "Portrait of Kepler",
+      "zh-HK": "開普勒肖像",
+      "zh-CN": "开普勒肖像"
+    },
+    "pictureId": "t5-source-602"
+  },
+  {
+    "id": "object-t5-source-604",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "science-enlightenment",
+    "term": {
+      "en": "Universal gravitation",
+      "zh-HK": "萬有引力",
+      "zh-CN": "万有引力"
+    },
+    "short": {
+      "en": "The attraction between masses described by Newton’s law.",
+      "zh-HK": "牛頓定律描述物體質量之間的引力。",
+      "zh-CN": "牛顿定律描述物体质量之间的引力。"
+    },
+    "definition": {
+      "en": "The emphasis on mathematics signals an attempt to explain falling objects and planetary motion with the same general rules.",
+      "zh-HK": "書名強調數學，反映嘗試用同一套規律解釋物體下墜和行星運動。",
+      "zh-CN": "书名强调数学，反映尝试用同一套规律解释物体下坠和行星运动。"
+    },
+    "example": {
+      "en": "Title page of Newton’s Principia",
+      "zh-HK": "牛頓《自然哲學的數學原理》書名頁",
+      "zh-CN": "牛顿《自然哲学的数学原理》书名页"
+    },
+    "pictureId": "t5-source-604"
+  },
+  {
+    "id": "object-t5-source-568",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "industrial",
+    "term": {
+      "en": "Factory system",
+      "zh-HK": "工廠制度",
+      "zh-CN": "工厂制度"
+    },
+    "short": {
+      "en": "Workers and machines concentrated under central supervision.",
+      "zh-HK": "工人與機械集中受管理的生產方式。",
+      "zh-CN": "工人与机械集中受管理的生产方式。"
+    },
+    "definition": {
+      "en": "Rows of machines share power and working space. A breakdown or change of speed could affect many workers together.",
+      "zh-HK": "成排機器共用動力和場地，故障或變速可同時影響多人。",
+      "zh-CN": "成排机器共用动力和场地，故障或变速可同时影响多人。"
+    },
+    "example": {
+      "en": "Marshall’s flax mill in Leeds",
+      "zh-HK": "列斯馬歇爾亞麻廠",
+      "zh-CN": "列斯马歇尔亚麻厂"
+    },
+    "pictureId": "t5-source-568"
+  },
+  {
+    "id": "object-t5-source-570",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "industrial",
+    "term": {
+      "en": "Mechanisation",
+      "zh-HK": "機械化",
+      "zh-CN": "机械化"
+    },
+    "short": {
+      "en": "Using machines for work once performed mainly by hand.",
+      "zh-HK": "以機器完成原由人手負責的工序。",
+      "zh-CN": "以机器完成原由人手负责的工序。"
+    },
+    "definition": {
+      "en": "A moving carriage stretched fibres while spindles twisted them. Operators had to coordinate motion and repair broken threads.",
+      "zh-HK": "移動架拉長纖維，紗錠加捻。操作員須配合機器動作及接駁斷線。",
+      "zh-CN": "移动架拉长纤维，纱锭加捻。操作员须配合机器动作及接驳断线。"
+    },
+    "example": {
+      "en": "Spinning mule",
+      "zh-HK": "走錠紡紗機",
+      "zh-CN": "走锭纺纱机"
+    },
+    "pictureId": "t5-source-570"
+  },
+  {
+    "id": "object-t5-source-571",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "industrial",
+    "term": {
+      "en": "Power loom",
+      "zh-HK": "動力織布機",
+      "zh-CN": "动力织布机"
+    },
+    "short": {
+      "en": "A weaving machine driven by an external source of power.",
+      "zh-HK": "由外來動力驅動的織布機。",
+      "zh-CN": "由外来动力驱动的织布机。"
+    },
+    "definition": {
+      "en": "Workers could supervise several machines. Compare their tasks with those of a hand weaver who controlled each movement.",
+      "zh-HK": "工人可監管多台機器。可把工作與自行控制每一動作的手織工比較。",
+      "zh-CN": "工人可监管多台机器。可把工作与自行控制每一动作的手织工比较。"
+    },
+    "example": {
+      "en": "Power looms in 1835",
+      "zh-HK": "1835年動力織布機",
+      "zh-CN": "1835年动力织布机"
+    },
+    "pictureId": "t5-source-571"
+  },
+  {
+    "id": "object-t5-source-574",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "industrial",
+    "term": {
+      "en": "Spinning jenny",
+      "zh-HK": "珍妮紡紗機",
+      "zh-CN": "珍妮纺纱机"
+    },
+    "short": {
+      "en": "A hand-powered device turning several spindles together.",
+      "zh-HK": "以人力同時轉動多枚紗錠的裝置。",
+      "zh-CN": "以人力同时转动多枚纱锭的装置。"
+    },
+    "definition": {
+      "en": "One wheel drove multiple threads. Mechanisation could begin in a household before widespread steam power.",
+      "zh-HK": "一個輪子同時帶動多條紗線。蒸汽動力普及前，家庭已可開始機械化。",
+      "zh-CN": "一个轮子同时带动多条纱线。蒸汽动力普及前，家庭已可开始机械化。"
+    },
+    "example": {
+      "en": "Model spinning jenny",
+      "zh-HK": "珍妮紡紗機模型",
+      "zh-CN": "珍妮纺纱机模型"
+    },
+    "pictureId": "t5-source-574"
+  },
+  {
+    "id": "object-t5-source-582",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "industrial",
+    "term": {
+      "en": "Atmospheric engine",
+      "zh-HK": "大氣壓蒸汽機",
+      "zh-CN": "大气压蒸汽机"
+    },
+    "short": {
+      "en": "A machine using air pressure on a piston after steam condenses.",
+      "zh-HK": "蒸汽凝結後以氣壓推動活塞的機器。",
+      "zh-CN": "蒸汽凝结后以气压推动活塞的机器。"
+    },
+    "definition": {
+      "en": "A rocking beam drove a pump. Removing water from mines allowed deeper working and supplied more coal.",
+      "zh-HK": "搖樑帶動水泵，排走礦井積水後可向深處開採，增加煤炭供應。",
+      "zh-CN": "摇梁带动水泵，排走矿井积水后可向深处开采，增加煤炭供应。"
+    },
+    "example": {
+      "en": "Diagram of Newcomen’s engine",
+      "zh-HK": "紐可門蒸汽機圖",
+      "zh-CN": "纽可门蒸汽机图"
+    },
+    "pictureId": "t5-source-582"
+  },
+  {
+    "id": "object-t5-source-584",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "french-revolution",
+    "term": {
+      "en": "Popular uprising",
+      "zh-HK": "民眾起義",
+      "zh-CN": "民众起义"
+    },
+    "short": {
+      "en": "Collective action openly challenging those in authority.",
+      "zh-HK": "群眾公開挑戰當權者的集體行動。",
+      "zh-CN": "群众公开挑战当权者的集体行动。"
+    },
+    "definition": {
+      "en": "Crowds sought gunpowder as well as a symbol of royal power. The image helps explain why armed citizens mattered to events in Paris.",
+      "zh-HK": "群眾尋找火藥，也攻擊王權象徵。畫面有助解釋武裝市民如何影響巴黎局勢。",
+      "zh-CN": "群众寻找火药，也攻击王权象征。画面有助解释武装市民如何影响巴黎局势。"
+    },
+    "example": {
+      "en": "Attack on the Bastille",
+      "zh-HK": "攻打巴士底獄",
+      "zh-CN": "攻打巴士底狱"
+    },
+    "pictureId": "t5-source-584"
+  },
+  {
+    "id": "object-t5-source-586",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "french-revolution",
+    "term": {
+      "en": "National Assembly",
+      "zh-HK": "國民議會",
+      "zh-CN": "国民议会"
+    },
+    "short": {
+      "en": "Body claiming to represent the French nation in 1789.",
+      "zh-HK": "1789年宣稱代表法國國民的機構。",
+      "zh-CN": "1789年宣称代表法国国民的机构。"
+    },
+    "definition": {
+      "en": "Converging arms suggest unity behind a constitution. A commemorative composition may minimise dissent.",
+      "zh-HK": "手臂集中指向同一方向，營造支持制憲的團結感，紀念畫可能淡化分歧。",
+      "zh-CN": "手臂集中指向同一方向，营造支持制宪的团结感，纪念画可能淡化分歧。"
+    },
+    "example": {
+      "en": "David’s Tennis Court Oath",
+      "zh-HK": "大衞筆下的網球場宣誓",
+      "zh-CN": "大衞笔下的网球场宣誓"
+    },
+    "pictureId": "t5-source-586"
+  },
+  {
+    "id": "object-t5-source-587",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "french-revolution",
+    "term": {
+      "en": "Third Estate",
+      "zh-HK": "第三等級",
+      "zh-CN": "第三等级"
+    },
+    "short": {
+      "en": "Commoners outside the clergy and nobility.",
+      "zh-HK": "不屬教士或貴族的平民。",
+      "zh-CN": "不属教士或贵族的平民。"
+    },
+    "definition": {
+      "en": "A bent figure carries two men. The contrast criticises unequal burdens while concealing differences between wealthy merchants and poor peasants.",
+      "zh-HK": "彎腰者背負兩人，對比批評負擔不均，卻掩蓋富商和貧農的差別。",
+      "zh-CN": "弯腰者背负两人，对比批评负担不均，却掩盖富商和贫农的差别。"
+    },
+    "example": {
+      "en": "Cartoon of the Three Estates",
+      "zh-HK": "三個等級漫畫",
+      "zh-CN": "三个等级漫画"
+    },
+    "pictureId": "t5-source-587"
+  },
+  {
+    "id": "object-t5-source-588",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "noteAnchor": "french-revolution",
+    "term": {
+      "en": "Political martyr",
+      "zh-HK": "政治殉道者",
+      "zh-CN": "政治殉道者"
+    },
+    "short": {
+      "en": "Someone remembered as dying for a political cause.",
+      "zh-HK": "被紀念為政治信念犧牲的人。",
+      "zh-CN": "被纪念为政治信念牺牲的人。"
+    },
+    "definition": {
+      "en": "A quiet pose and sparse setting invite sympathy for the murdered journalist. David was politically aligned with his subject.",
+      "zh-HK": "安靜姿勢與簡樸背景引起觀者同情。大衞與遇刺記者政治立場相近。",
+      "zh-CN": "安静姿势与简朴背景引起观者同情。大衞与遇刺记者政治立场相近。"
+    },
+    "example": {
+      "en": "David’s Death of Marat",
+      "zh-HK": "大衞《馬拉之死》",
+      "zh-CN": "大衞《马拉之死》"
+    },
+    "pictureId": "t5-source-588"
+  },
+  {
+    "id": "object-t6-source-540",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "reasons",
+    "term": {
+      "en": "Planisphere",
+      "zh-HK": "平面世界圖",
+      "zh-CN": "平面世界图"
+    },
+    "short": {
+      "en": "A representation of the world on a flat surface.",
+      "zh-HK": "把世界繪在平面上的圖。",
+      "zh-CN": "把世界绘在平面上的图。"
+    },
+    "definition": {
+      "en": "Detailed coastlines beside blank interiors reveal where sailors gathered information. Empty space on a European map does not imply empty land.",
+      "zh-HK": "海岸詳細、內陸空白，反映水手所收集的情報。歐洲地圖上的空白並非無人居住。",
+      "zh-CN": "海岸详细、内陆空白，反映水手所收集的情报。欧洲地图上的空白并非无人居住。"
+    },
+    "example": {
+      "en": "Cantino world map of 1502",
+      "zh-HK": "1502年坎蒂諾世界地圖",
+      "zh-CN": "1502年坎蒂诺世界地图"
+    },
+    "pictureId": "t6-source-540"
+  },
+  {
+    "id": "object-t6-source-610",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "reasons",
+    "term": {
+      "en": "Maritime explorer",
+      "zh-HK": "航海探險者",
+      "zh-CN": "航海探险者"
+    },
+    "short": {
+      "en": "A voyager charting routes unfamiliar to those financing a journey.",
+      "zh-HK": "為資助者探索陌生航線的航海者。",
+      "zh-CN": "为资助者探索陌生航线的航海者。"
+    },
+    "definition": {
+      "en": "Celebrating one captain leaves out pilots who already knew Indian Ocean routes. Compare the portrait with sailing instructions.",
+      "zh-HK": "歌頌一位船長會忽略早已熟悉印度洋航線的領航員。可把畫像與航海指南比較。",
+      "zh-CN": "歌颂一位船长会忽略早已熟悉印度洋航线的领航员。可把画像与航海指南比较。"
+    },
+    "example": {
+      "en": "Painted likeness of Vasco da Gama",
+      "zh-HK": "達伽馬畫像",
+      "zh-CN": "达伽马画像"
+    },
+    "pictureId": "t6-source-610"
+  },
+  {
+    "id": "object-t6-source-611",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "reasons",
+    "term": {
+      "en": "Toponym",
+      "zh-HK": "地名",
+      "zh-CN": "地名"
+    },
+    "short": {
+      "en": "A name assigned to a geographical place.",
+      "zh-HK": "給地理位置的名稱。",
+      "zh-CN": "给地理位置的名称。"
+    },
+    "definition": {
+      "en": "The printed label America spread a European name for lands already known by many Indigenous names.",
+      "zh-HK": "印刷的美洲名稱傳播歐洲命名，當地早已有多種原住民地名。",
+      "zh-CN": "印刷的美洲名称传播欧洲命名，当地早已有多种原住民地名。"
+    },
+    "example": {
+      "en": "Waldseemüller world map of 1507",
+      "zh-HK": "1507年瓦爾德澤米勒世界地圖",
+      "zh-CN": "1507年瓦尔德泽米勒世界地图"
+    },
+    "pictureId": "t6-source-611"
+  },
+  {
+    "id": "object-t6-source-612",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "reasons",
+    "term": {
+      "en": "Sternpost rudder",
+      "zh-HK": "船尾舵",
+      "zh-CN": "船尾舵"
+    },
+    "short": {
+      "en": "A steering blade mounted at the rear of a ship.",
+      "zh-HK": "安裝在船尾控制方向的舵板。",
+      "zh-CN": "安装在船尾控制方向的舵板。"
+    },
+    "definition": {
+      "en": "Turning the blade redirects water passing the stern. Steering a heavy vessel still depended on wind, sail handling and experience.",
+      "zh-HK": "轉動舵板改變船尾水流。操控重船仍須配合風向、帆具及經驗。",
+      "zh-CN": "转动舵板改变船尾水流。操控重船仍须配合风向、帆具及经验。"
+    },
+    "example": {
+      "en": "Model showing a ship’s rudder",
+      "zh-HK": "船舵模型",
+      "zh-CN": "船舵模型"
+    },
+    "pictureId": "t6-source-612"
+  },
+  {
+    "id": "object-t6-source-615",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "reasons",
+    "term": {
+      "en": "Replica",
+      "zh-HK": "複製品",
+      "zh-CN": "复制品"
+    },
+    "short": {
+      "en": "A later copy of an earlier object.",
+      "zh-HK": "後人仿照較早物件製成的作品。",
+      "zh-CN": "后人仿照较早物件制成的作品。"
+    },
+    "definition": {
+      "en": "The hull suggests the vessel’s form. Modern damage to a replica cannot establish what happened to Cartier’s original ship.",
+      "zh-HK": "船身提示外形，現代仿製品的損壞卻不能說明卡蒂埃原船的遭遇。",
+      "zh-CN": "船身提示外形，现代仿制品的损坏却不能说明卡蒂埃原船的遭遇。"
+    },
+    "example": {
+      "en": "Stranded replica of Grande Hermine",
+      "zh-HK": "大埃爾米娜號仿製船殘骸",
+      "zh-CN": "大埃尔米娜号仿制船残骸"
+    },
+    "pictureId": "t6-source-615"
+  },
+  {
+    "id": "object-t6-source-627",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "reasons",
+    "term": {
+      "en": "Lateen sail",
+      "zh-HK": "三角帆",
+      "zh-CN": "三角帆"
+    },
+    "short": {
+      "en": "A triangular sail suspended from a slanting yard.",
+      "zh-HK": "掛在斜桁上的三角形船帆。",
+      "zh-CN": "挂在斜桁上的三角形船帆。"
+    },
+    "definition": {
+      "en": "The angled yards supported sails that could catch side winds. Tacking widened the range of possible routes.",
+      "zh-HK": "斜桁支撐船帆，讓船利用側風。換舷航行擴大可選航線。",
+      "zh-CN": "斜桁支撑船帆，让船利用侧风。换舷航行扩大可选航线。"
+    },
+    "example": {
+      "en": "Drawing of a Portuguese caravel",
+      "zh-HK": "葡萄牙卡拉維爾帆船圖",
+      "zh-CN": "葡萄牙卡拉维尔帆船图"
+    },
+    "pictureId": "t6-source-627"
+  },
+  {
+    "id": "object-t6-source-620",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Chattel slavery",
+      "zh-HK": "動產奴隸制",
+      "zh-CN": "动产奴隶制"
+    },
+    "short": {
+      "en": "A system in which people could legally be traded as property.",
+      "zh-HK": "法律把人當作財產買賣的制度。",
+      "zh-CN": "法律把人当作财产买卖的制度。"
+    },
+    "definition": {
+      "en": "The format of a commercial notice exposes the seller’s treatment of human beings as merchandise. It suppresses their names and choices.",
+      "zh-HK": "商業告示格式揭示賣家把人當作商品，抹去他們的名字和選擇。",
+      "zh-CN": "商业告示格式揭示卖家把人当作商品，抹去他们的名字和选择。"
+    },
+    "example": {
+      "en": "Reproduction of a Charleston auction notice, 1769",
+      "zh-HK": "1769年查爾斯頓拍賣告示複製本",
+      "zh-CN": "1769年查尔斯顿拍卖告示复制本"
+    },
+    "pictureId": "t6-source-620"
+  },
+  {
+    "id": "object-t6-source-624",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Forced migration",
+      "zh-HK": "強迫遷徙",
+      "zh-CN": "强迫迁徙"
+    },
+    "short": {
+      "en": "Movement under threat or compulsion.",
+      "zh-HK": "在威脅或強制下遷移。",
+      "zh-CN": "在威胁或强制下迁移。"
+    },
+    "definition": {
+      "en": "Routes crossed the Atlantic, Sahara and Indian Ocean. A single triangle cannot represent the many destinations or experiences of captives.",
+      "zh-HK": "路線跨越大西洋、撒哈拉及印度洋。單一三角形無法代表俘虜的眾多目的地及經歷。",
+      "zh-CN": "路线跨越大西洋、撒哈拉及印度洋。单一三角形无法代表俘虏的众多目的地及经历。"
+    },
+    "example": {
+      "en": "Routes of forced migration from Africa",
+      "zh-HK": "非洲人口被迫遷移路線",
+      "zh-CN": "非洲人口被迫迁移路线"
+    },
+    "pictureId": "t6-source-624"
+  },
+  {
+    "id": "object-t6-source-633",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Middle Passage",
+      "zh-HK": "中途航程",
+      "zh-CN": "中途航程"
+    },
+    "short": {
+      "en": "The forced Atlantic crossing of enslaved Africans to the Americas.",
+      "zh-HK": "被奴役非洲人被迫渡過大西洋前往美洲的航程。",
+      "zh-CN": "被奴役非洲人被迫渡过大西洋前往美洲的航程。"
+    },
+    "definition": {
+      "en": "The plan divides limited space among captives. It records how traders allocated space while omitting disease, fear and resistance.",
+      "zh-HK": "圖中把有限空間分配給被囚者，記錄商人的安排，卻略去疾病、恐懼和反抗。",
+      "zh-CN": "图中把有限空间分配给被囚者，记录商人的安排，却略去疾病、恐惧和反抗。"
+    },
+    "example": {
+      "en": "Plan of the Nantes ship Séraphique Marie",
+      "zh-HK": "南特運奴船設計圖",
+      "zh-CN": "南特运奴船设计图"
+    },
+    "pictureId": "t6-source-633"
+  },
+  {
+    "id": "object-t6-source-634",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Plantation",
+      "zh-HK": "種植園",
+      "zh-CN": "种植园"
+    },
+    "short": {
+      "en": "A large agricultural estate producing crops mainly for sale.",
+      "zh-HK": "主要生產商品作物的大型農場。",
+      "zh-CN": "主要生产商品作物的大型农场。"
+    },
+    "definition": {
+      "en": "The sheds show labour after harvest. Enslaved workers processed and packed leaves for distant customers as well as growing them.",
+      "zh-HK": "工棚顯示收成後的工序。被奴役者除了種植，也加工包裝煙葉供遠方顧客購買。",
+      "zh-CN": "工棚显示收成后的工序。被奴役者除了种植，也加工包装烟叶供远方顾客购买。"
+    },
+    "example": {
+      "en": "Processing tobacco, seventeenth century",
+      "zh-HK": "十七世紀煙草加工",
+      "zh-CN": "十七世纪烟草加工"
+    },
+    "pictureId": "t6-source-634"
+  },
+  {
+    "id": "object-t6-source-636",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Irrigation canal",
+      "zh-HK": "灌溉渠",
+      "zh-CN": "灌溉渠"
+    },
+    "short": {
+      "en": "A constructed channel carrying water to farmland.",
+      "zh-HK": "把水引往農田的人工渠道。",
+      "zh-CN": "把水引往农田的人工渠道。"
+    },
+    "definition": {
+      "en": "Control of the intake could determine which farms received water. Revenue records would help establish who paid for the works.",
+      "zh-HK": "控制入水口能影響哪些農田取得用水。財政紀錄有助查明誰負擔費用。",
+      "zh-CN": "控制入水口能影响哪些农田取得用水。财政纪录有助查明谁负担费用。"
+    },
+    "example": {
+      "en": "Agra Canal works",
+      "zh-HK": "阿格拉運河工程",
+      "zh-CN": "阿格拉运河工程"
+    },
+    "pictureId": "t6-source-636"
+  },
+  {
+    "id": "object-t6-source-642",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Colonial infrastructure",
+      "zh-HK": "殖民地基建",
+      "zh-CN": "殖民地基建"
+    },
+    "short": {
+      "en": "Transport and utility systems built under colonial rule.",
+      "zh-HK": "殖民管治下建設的運輸及公用系統。",
+      "zh-CN": "殖民管治下建设的运输及公用系统。"
+    },
+    "definition": {
+      "en": "Lines linking inland regions with ports eased exports and troop movements. Indian passengers and merchants also used the network for local purposes.",
+      "zh-HK": "內陸通往海港的鐵路方便出口及調兵，印度乘客和商人亦用於本地往來。",
+      "zh-CN": "内陆通往海港的铁路方便出口及调兵，印度乘客和商人亦用于本地往来。"
+    },
+    "example": {
+      "en": "Railways of India, 1909",
+      "zh-HK": "1909年印度鐵路圖",
+      "zh-CN": "1909年印度铁路图"
+    },
+    "pictureId": "t6-source-642"
+  },
+  {
+    "id": "object-t6-source-643",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Anti-colonial resistance",
+      "zh-HK": "反殖民抵抗",
+      "zh-CN": "反殖民抵抗"
+    },
+    "short": {
+      "en": "Actions opposing foreign political control.",
+      "zh-HK": "反對外來政治控制的行動。",
+      "zh-CN": "反对外来政治控制的行动。"
+    },
+    "definition": {
+      "en": "A martial portrait preserves the memory of Jhansi’s queen as a fighter. Compare it with British accounts of the 1857 revolt.",
+      "zh-HK": "武裝肖像保留占西女王作為戰士的記憶。可與英方對1857年起義的記載比較。",
+      "zh-CN": "武装肖像保留占西女王作为战士的记忆。可与英方对1857年起义的记载比较。"
+    },
+    "example": {
+      "en": "Posthumous portrait of Lakshmibai",
+      "zh-HK": "拉克希米芭伊身後畫像",
+      "zh-CN": "拉克希米芭伊身后画像"
+    },
+    "pictureId": "t6-source-643"
+  },
+  {
+    "id": "object-t6-source-646",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Rail terminus",
+      "zh-HK": "鐵路總站",
+      "zh-CN": "铁路总站"
+    },
+    "short": {
+      "en": "The end station of a rail route.",
+      "zh-HK": "鐵路線的終點車站。",
+      "zh-CN": "铁路线的终点车站。"
+    },
+    "definition": {
+      "en": "An imposing station in a port city linked steam transport to ocean commerce. Architectural display also asserted imperial prestige.",
+      "zh-HK": "港口巨型車站連繫蒸汽運輸與海貿，建築也是帝國威望的展示。",
+      "zh-CN": "港口巨型车站连系蒸汽运输与海贸，建筑也是帝国威望的展示。"
+    },
+    "example": {
+      "en": "Victoria Terminus at Bombay",
+      "zh-HK": "孟買維多利亞車站",
+      "zh-CN": "孟买维多利亚车站"
+    },
+    "pictureId": "t6-source-646"
+  },
+  {
+    "id": "object-t6-source-649",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Territorial claim",
+      "zh-HK": "領土聲索",
+      "zh-CN": "领土声索"
+    },
+    "short": {
+      "en": "An assertion of a right to control land.",
+      "zh-HK": "聲稱擁有管治土地的權利。",
+      "zh-CN": "声称拥有管治土地的权利。"
+    },
+    "definition": {
+      "en": "Flags and labels can claim a coast on paper before the mapmaker’s government controls the interior.",
+      "zh-HK": "即使政府尚未控制內陸，旗幟和標記已可在圖上宣示擁有海岸。",
+      "zh-CN": "即使政府尚未控制内陆，旗帜和标记已可在图上宣示拥有海岸。"
+    },
+    "example": {
+      "en": "Sixteenth-century map of Brazil",
+      "zh-HK": "十六世紀巴西地圖",
+      "zh-CN": "十六世纪巴西地图"
+    },
+    "pictureId": "t6-source-649"
+  },
+  {
+    "id": "object-t6-source-657",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Pre-Columbian society",
+      "zh-HK": "哥倫布抵達前的社會",
+      "zh-CN": "哥伦布抵达前的社会"
+    },
+    "short": {
+      "en": "American communities before sustained contact with Europeans.",
+      "zh-HK": "與歐洲持續接觸前的美洲社群。",
+      "zh-CN": "与欧洲持续接触前的美洲社群。"
+    },
+    "definition": {
+      "en": "Carefully planned surface designs show local craft knowledge. Beginning the region’s story with Portuguese arrival hides such earlier achievements.",
+      "zh-HK": "細緻布局顯示本地工藝知識。由葡人抵達才說起會忽略較早成就。",
+      "zh-CN": "细致布局显示本地工艺知识。由葡人抵达才说起会忽略较早成就。"
+    },
+    "example": {
+      "en": "Marajó ceramic plate from Brazil",
+      "zh-HK": "巴西馬拉若陶盤",
+      "zh-CN": "巴西马拉若陶盘"
+    },
+    "pictureId": "t6-source-657"
+  },
+  {
+    "id": "object-t6-source-660",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Indigenous alliance",
+      "zh-HK": "原住民結盟",
+      "zh-CN": "原住民结盟"
+    },
+    "short": {
+      "en": "Cooperation negotiated by local peoples pursuing their own goals.",
+      "zh-HK": "當地族群為本身目標商議合作。",
+      "zh-CN": "当地族群为本身目标商议合作。"
+    },
+    "definition": {
+      "en": "Tlaxcalan accounts draw attention to local enemies of the Mexica who fought alongside Cortés. An account focused on Spaniards alone misses those forces.",
+      "zh-HK": "特拉斯卡拉記載提醒讀者，墨西加人的本地敵手與科爾特斯並肩作戰。只說西班牙人會漏掉這些力量。",
+      "zh-CN": "特拉斯卡拉记载提醒读者，墨西加人的本地敌手与科尔特斯并肩作战。只说西班牙人会漏掉这些力量。"
+    },
+    "example": {
+      "en": "Facsimile of a Tlaxcalan depiction",
+      "zh-HK": "特拉斯卡拉圖像摹本",
+      "zh-CN": "特拉斯卡拉图像摹本"
+    },
+    "pictureId": "t6-source-660"
+  },
+  {
+    "id": "object-t6-source-662",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Pictorial codex",
+      "zh-HK": "圖畫抄本",
+      "zh-CN": "图画抄本"
+    },
+    "short": {
+      "en": "A manuscript conveying information through arranged images and signs.",
+      "zh-HK": "用圖像和符號編排傳遞資訊的手抄本。",
+      "zh-CN": "用图像和符号编排传递资讯的手抄本。"
+    },
+    "definition": {
+      "en": "Footprints link places and guide the direction of reading. Indigenous histories could be recorded without a European alphabet.",
+      "zh-HK": "足印連繫地點及引導閱讀方向。原住民記錄歷史無須採用歐洲字母。",
+      "zh-CN": "足印连系地点及引导阅读方向。原住民记录历史无须采用欧洲字母。"
+    },
+    "example": {
+      "en": "Migration story in the Boturini Codex",
+      "zh-HK": "博圖里尼抄本中的遷徙故事",
+      "zh-CN": "博图里尼抄本中的迁徙故事"
+    },
+    "pictureId": "t6-source-662"
+  },
+  {
+    "id": "object-t6-source-667",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "noteAnchor": "policy-impact",
+    "term": {
+      "en": "Abolition",
+      "zh-HK": "廢奴",
+      "zh-CN": "废奴"
+    },
+    "short": {
+      "en": "Legal ending of slavery or the trade in enslaved people.",
+      "zh-HK": "依法終止奴隸制度或奴隸買賣。",
+      "zh-CN": "依法终止奴隶制度或奴隶买卖。"
+    },
+    "definition": {
+      "en": "A scene of labour on land helps distinguish ending overseas shipments from freeing people already held in slavery. Brazil abolished slavery in 1888.",
+      "zh-HK": "陸上勞動讓人分辨停止海外販運與解放已遭奴役者。巴西於1888年廢奴。",
+      "zh-CN": "陆上劳动让人分辨停止海外贩运与解放已遭奴役者。巴西于1888年废奴。"
+    },
+    "example": {
+      "en": "Debret’s scene of enslaved labour in Brazil",
+      "zh-HK": "德布雷描繪巴西奴役勞動",
+      "zh-CN": "德布雷描绘巴西奴役劳动"
+    },
+    "pictureId": "t6-source-667"
+  },
+  {
+    "id": "object-t7-source-673",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "Boycott",
+      "zh-HK": "杯葛",
+      "zh-CN": "杯葛"
+    },
+    "short": {
+      "en": "Organised refusal to buy or use something.",
+      "zh-HK": "有組織地拒絕購買或使用。",
+      "zh-CN": "有组织地拒绝购买或使用。"
+    },
+    "definition": {
+      "en": "Destroying tea in the harbour took protest beyond refusing to purchase it. The action challenged Parliament’s right to tax colonists.",
+      "zh-HK": "把茶倒入海港超越拒買，挑戰國會向殖民地居民徵稅的權力。",
+      "zh-CN": "把茶倒入海港超越拒买，挑战国会向殖民地居民征税的权力。"
+    },
+    "example": {
+      "en": "Boston Tea Party illustration",
+      "zh-HK": "波士頓傾茶插圖",
+      "zh-CN": "波士顿倾茶插图"
+    },
+    "pictureId": "t7-source-673"
+  },
+  {
+    "id": "object-t7-source-675",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "Continental Congress",
+      "zh-HK": "大陸會議",
+      "zh-CN": "大陆会议"
+    },
+    "short": {
+      "en": "Assembly of delegates from the American colonies.",
+      "zh-HK": "美洲殖民地代表組成的議會。",
+      "zh-CN": "美洲殖民地代表组成的议会。"
+    },
+    "definition": {
+      "en": "The committee presents a draft to delegates. The famous painting combines people who were never all present together.",
+      "zh-HK": "委員會向代表提交草稿。名畫把從未全體同場的人畫在一起。",
+      "zh-CN": "委员会向代表提交草稿。名画把从未全体同场的人画在一起。"
+    },
+    "example": {
+      "en": "Trumbull’s congressional scene",
+      "zh-HK": "特朗布爾筆下的大陸會議",
+      "zh-CN": "特朗布尔笔下的大陆会议"
+    },
+    "pictureId": "t7-source-675"
+  },
+  {
+    "id": "object-t7-source-676",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "Customs enforcement",
+      "zh-HK": "海關執法",
+      "zh-CN": "海关执法"
+    },
+    "short": {
+      "en": "Measures used to police trade and collect import charges.",
+      "zh-HK": "監管貿易及徵收進口費的措施。",
+      "zh-CN": "监管贸易及征收进口费的措施。"
+    },
+    "definition": {
+      "en": "An attack on a revenue vessel shows that disputes over enforcement could turn violent before the Declaration of Independence.",
+      "zh-HK": "稅務船受襲顯示《獨立宣言》前執法爭議已可引發暴力。",
+      "zh-CN": "税务船受袭显示《独立宣言》前执法争议已可引发暴力。"
+    },
+    "example": {
+      "en": "Destruction of the Gaspee",
+      "zh-HK": "焚毀加斯皮號",
+      "zh-CN": "焚毁加斯皮号"
+    },
+    "pictureId": "t7-source-676"
+  },
+  {
+    "id": "object-t7-source-677",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "Political pamphlet",
+      "zh-HK": "政論小冊子",
+      "zh-CN": "政论小册子"
+    },
+    "short": {
+      "en": "A short publication arguing a public issue.",
+      "zh-HK": "就公共議題提出論點的短篇刊物。",
+      "zh-CN": "就公共议题提出论点的短篇刊物。"
+    },
+    "definition": {
+      "en": "Letters circulated in newspapers and were collected in pamphlets. Readers in separate colonies could debate the same argument.",
+      "zh-HK": "書信在報章流傳再結集成冊，各殖民地讀者可討論同一論點。",
+      "zh-CN": "书信在报章流传再结集成册，各殖民地读者可讨论同一论点。"
+    },
+    "example": {
+      "en": "Dickinson’s letter in a newspaper",
+      "zh-HK": "報上刊登的狄金森書信",
+      "zh-CN": "报上刊登的狄金森书信"
+    },
+    "pictureId": "t7-source-677"
+  },
+  {
+    "id": "object-t7-source-687",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "Committee of correspondence",
+      "zh-HK": "通訊委員會",
+      "zh-CN": "通讯委员会"
+    },
+    "short": {
+      "en": "A network for sharing political news among communities.",
+      "zh-HK": "各地交流政治消息的網絡。",
+      "zh-CN": "各地交流政治消息的网络。"
+    },
+    "definition": {
+      "en": "The papers recall Adams’s organising work. Surviving letters show how local protests became coordinated actions.",
+      "zh-HK": "文件令人想起亞當斯的組織工作。保存下來的信件顯示地方抗議如何成為協同行動。",
+      "zh-CN": "文件令人想起亚当斯的组织工作。保存下来的信件显示地方抗议如何成为协同行动。"
+    },
+    "example": {
+      "en": "Samuel Adams at a desk",
+      "zh-HK": "書桌旁的塞繆爾亞當斯",
+      "zh-CN": "书桌旁的塞缪尔亚当斯"
+    },
+    "pictureId": "t7-source-687"
+  },
+  {
+    "id": "object-t7-source-689",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "Personification",
+      "zh-HK": "擬人法",
+      "zh-CN": "拟人法"
+    },
+    "short": {
+      "en": "Showing an abstract idea or place as a person.",
+      "zh-HK": "把抽象概念或地方描繪成人物。",
+      "zh-CN": "把抽象概念或地方描绘成人物。"
+    },
+    "definition": {
+      "en": "Portraying America as a restrained woman invites sympathy and frames British policy as coercion. The cartoonist chose the emotional effect.",
+      "zh-HK": "美洲化身被制伏的女性，引起同情，將英國政策描繪成強迫。這種情感效果是作者的選擇。",
+      "zh-CN": "美洲化身被制伏的女性，引起同情，将英国政策描绘成强迫。这种情感效果是作者的选择。"
+    },
+    "example": {
+      "en": "British cartoon on forcing tea on America",
+      "zh-HK": "英國強迫美洲飲茶漫畫",
+      "zh-CN": "英国强迫美洲饮茶漫画"
+    },
+    "pictureId": "t7-source-689"
+  },
+  {
+    "id": "object-t7-source-694",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "History painting",
+      "zh-HK": "歷史畫",
+      "zh-CN": "历史画"
+    },
+    "short": {
+      "en": "A composed scene representing a historical event.",
+      "zh-HK": "按歷史事件構圖的繪畫。",
+      "zh-CN": "按历史事件构图的绘画。"
+    },
+    "definition": {
+      "en": "The commander stands above the crew. Painted long after 1776, this heroic pose reveals later memory more reliably than boat safety practices.",
+      "zh-HK": "統帥站在船員之上。作品遠晚於1776年，英雄姿態更能反映後世記憶，難以證明船上安全做法。",
+      "zh-CN": "统帅站在船员之上。作品远晚于1776年，英雄姿态更能反映后世记忆，难以证明船上安全做法。"
+    },
+    "example": {
+      "en": "Washington crossing the Delaware, painted in 1851",
+      "zh-HK": "1851年繪製的華盛頓橫渡特拉華河",
+      "zh-CN": "1851年绘制的华盛顿横渡特拉华河"
+    },
+    "pictureId": "t7-source-694"
+  },
+  {
+    "id": "object-t7-source-708",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "Historic site",
+      "zh-HK": "歷史地點",
+      "zh-CN": "历史地点"
+    },
+    "short": {
+      "en": "A place associated with a significant past activity.",
+      "zh-HK": "與重要歷史活動有關的地點。",
+      "zh-CN": "与重要历史活动有关的地点。"
+    },
+    "definition": {
+      "en": "Jefferson drafted text here. Rebuilding a house can preserve a location for visitors without retaining every original brick.",
+      "zh-HK": "傑斐遜在此起草文件。重建可保留參觀地點，未必留存每塊原磚。",
+      "zh-CN": "杰斐逊在此起草文件。重建可保留参观地点，未必留存每块原砖。"
+    },
+    "example": {
+      "en": "Reconstructed Declaration House",
+      "zh-HK": "重建的宣言故居",
+      "zh-CN": "重建的宣言故居"
+    },
+    "pictureId": "t7-source-708"
+  },
+  {
+    "id": "object-t7-source-712",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "Natural rights",
+      "zh-HK": "自然權利",
+      "zh-CN": "自然权利"
+    },
+    "short": {
+      "en": "Rights held to belong to people by virtue of being human.",
+      "zh-HK": "被認為人與生俱來的權利。",
+      "zh-CN": "被认为人与生俱来的权利。"
+    },
+    "definition": {
+      "en": "Compare Locke’s arguments about consent with the Declaration. Similar language shows an intellectual connection more clearly than a portrait.",
+      "zh-HK": "比較洛克對同意的論述與宣言。相近措辭比肖像更能顯示思想關係。",
+      "zh-CN": "比较洛克对同意的论述与宣言。相近措辞比肖像更能显示思想关系。"
+    },
+    "example": {
+      "en": "Portrait of John Locke",
+      "zh-HK": "洛克肖像",
+      "zh-CN": "洛克肖像"
+    },
+    "pictureId": "t7-source-712"
+  },
+  {
+    "id": "object-t7-source-716",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "american-revolution",
+    "term": {
+      "en": "Consent of the governed",
+      "zh-HK": "被管治者同意",
+      "zh-CN": "被管治者同意"
+    },
+    "short": {
+      "en": "The principle that legitimate power comes from those subject to it.",
+      "zh-HK": "合法權力源於受管治人民的原則。",
+      "zh-CN": "合法权力源于受管治人民的原则。"
+    },
+    "definition": {
+      "en": "The text appeals to equality. Enslaved people and women remained excluded from most political decisions.",
+      "zh-HK": "文本訴諸平等，但遭奴役者和女性仍被排除於大部分政治決定之外。",
+      "zh-CN": "文本诉诸平等，但遭奴役者和女性仍被排除于大部分政治决定之外。"
+    },
+    "example": {
+      "en": "Declaration text of 1776",
+      "zh-HK": "1776年宣言文本",
+      "zh-CN": "1776年宣言文本"
+    },
+    "pictureId": "t7-source-716"
+  },
+  {
+    "id": "object-t7-source-685",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "Civil War battlefront",
+      "zh-HK": "內戰前線",
+      "zh-CN": "内战前线"
+    },
+    "short": {
+      "en": "An area of direct fighting between forces within one country.",
+      "zh-HK": "一國內敵對軍隊直接交戰的地帶。",
+      "zh-CN": "一国内敌对军队直接交战的地带。"
+    },
+    "definition": {
+      "en": "The crowded composition suggests the scale of battle. Casualty lists provide stronger evidence for actual losses.",
+      "zh-HK": "擁擠構圖表現戰事規模，傷亡名冊更能確定實際損失。",
+      "zh-CN": "拥挤构图表现战事规模，伤亡名册更能确定实际损失。"
+    },
+    "example": {
+      "en": "Gettysburg battle print",
+      "zh-HK": "葛底斯堡戰役版畫",
+      "zh-CN": "葛底斯堡战役版画"
+    },
+    "pictureId": "t7-source-685"
+  },
+  {
+    "id": "object-t7-source-691",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "Field artillery",
+      "zh-HK": "野戰炮兵",
+      "zh-CN": "野战炮兵"
+    },
+    "short": {
+      "en": "Mobile guns and crews supporting troops on land.",
+      "zh-HK": "支援陸軍的機動火炮及操作人員。",
+      "zh-CN": "支援陆军的机动火炮及操作人员。"
+    },
+    "definition": {
+      "en": "A gun depended on a team, ammunition and transport. Industrial capacity had to be matched by supply networks.",
+      "zh-HK": "火炮需要團隊、彈藥和運輸。工業產能須配合補給網絡。",
+      "zh-CN": "火炮需要团队、弹药和运输。工业产能须配合补给网络。"
+    },
+    "example": {
+      "en": "Tidball’s artillery battery",
+      "zh-HK": "蒂德博爾炮兵連",
+      "zh-CN": "蒂德博尔炮兵连"
+    },
+    "pictureId": "t7-source-691"
+  },
+  {
+    "id": "object-t7-source-697",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "Republican Party",
+      "zh-HK": "共和黨",
+      "zh-CN": "共和党"
+    },
+    "short": {
+      "en": "US party formed in the 1850s against expansion of slavery.",
+      "zh-HK": "十九世紀五十年代成立、反對奴隸制擴張的美國政黨。",
+      "zh-CN": "十九世纪五十年代成立、反对奴隶制扩张的美国政党。"
+    },
+    "definition": {
+      "en": "Lincoln won the presidency in a divided contest. Opposition to extending slavery was distinct from promising immediate abolition everywhere.",
+      "zh-HK": "林肯在選票分散的選舉中勝出。反對擴張奴隸制與承諾立即全面廢奴有別。",
+      "zh-CN": "林肯在选票分散的选举中胜出。反对扩张奴隶制与承诺立即全面废奴有别。"
+    },
+    "example": {
+      "en": "Lincoln in 1860",
+      "zh-HK": "1860年的林肯",
+      "zh-CN": "1860年的林肯"
+    },
+    "pictureId": "t7-source-697"
+  },
+  {
+    "id": "object-t7-source-699",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "Ironclad",
+      "zh-HK": "鐵甲艦",
+      "zh-CN": "铁甲舰"
+    },
+    "short": {
+      "en": "A warship protected with iron armour.",
+      "zh-HK": "以鐵甲保護的戰艦。",
+      "zh-CN": "以铁甲保护的战舰。"
+    },
+    "definition": {
+      "en": "The clash between steam-driven armoured ships showed why wooden sailing fleets faced an expensive transition.",
+      "zh-HK": "蒸汽鐵甲艦交戰，顯示木造帆船艦隊面對昂貴轉型。",
+      "zh-CN": "蒸汽铁甲舰交战，显示木造帆船舰队面对昂贵转型。"
+    },
+    "example": {
+      "en": "Battle of Hampton Roads",
+      "zh-HK": "漢普頓錨地海戰",
+      "zh-CN": "汉普顿锚地海战"
+    },
+    "pictureId": "t7-source-699"
+  },
+  {
+    "id": "object-t7-source-700",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "Secession",
+      "zh-HK": "脫離聯邦",
+      "zh-CN": "脱离联邦"
+    },
+    "short": {
+      "en": "Withdrawal of a state from a political union.",
+      "zh-HK": "成員州退出政治聯盟。",
+      "zh-CN": "成员州退出政治联盟。"
+    },
+    "definition": {
+      "en": "The fort remained under federal command after South Carolina claimed independence. A sovereignty dispute became open fighting.",
+      "zh-HK": "南卡羅來納宣布獨立後要塞仍由聯邦控制，主權爭議演變成公開戰鬥。",
+      "zh-CN": "南卡罗来纳宣布独立后要塞仍由联邦控制，主权争议演变成公开战斗。"
+    },
+    "example": {
+      "en": "Bombardment of Fort Sumter",
+      "zh-HK": "炮轟薩姆特堡",
+      "zh-CN": "炮轰萨姆特堡"
+    },
+    "pictureId": "t7-source-700"
+  },
+  {
+    "id": "object-t7-source-703",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "Confederacy",
+      "zh-HK": "南部邦聯",
+      "zh-CN": "南部邦联"
+    },
+    "short": {
+      "en": "Government formed by seceding slaveholding states.",
+      "zh-HK": "脫離聯邦的蓄奴州組成的政府。",
+      "zh-CN": "脱离联邦的蓄奴州组成的政府。"
+    },
+    "definition": {
+      "en": "Choosing a president created a rival authority. State secession declarations reveal the centrality of slavery more clearly than his appearance.",
+      "zh-HK": "選出總統形成對立政權。各州脫離宣言比肖像更能顯示奴隸制的核心地位。",
+      "zh-CN": "选出总统形成对立政权。各州脱离宣言比肖像更能显示奴隶制的核心地位。"
+    },
+    "example": {
+      "en": "Jefferson Davis portrait",
+      "zh-HK": "傑斐遜戴維斯肖像",
+      "zh-CN": "杰斐逊戴维斯肖像"
+    },
+    "pictureId": "t7-source-703"
+  },
+  {
+    "id": "object-t7-source-705",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "Suffrage",
+      "zh-HK": "選舉權",
+      "zh-CN": "选举权"
+    },
+    "short": {
+      "en": "The right to vote in political elections.",
+      "zh-HK": "在政治選舉中投票的權利。",
+      "zh-CN": "在政治选举中投票的权利。"
+    },
+    "definition": {
+      "en": "Anthony campaigned against slavery and for women’s votes. Emancipation did not automatically settle the question of voting rights.",
+      "zh-HK": "安東尼參與廢奴及爭取婦女投票運動，解放奴隸沒有自動解決選舉權問題。",
+      "zh-CN": "安东尼参与废奴及争取妇女投票运动，解放奴隶没有自动解决选举权问题。"
+    },
+    "example": {
+      "en": "Susan B Anthony, around 1855",
+      "zh-HK": "約1855年的安東尼",
+      "zh-CN": "约1855年的安东尼"
+    },
+    "pictureId": "t7-source-705"
+  },
+  {
+    "id": "object-t7-source-722",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "Reconstruction",
+      "zh-HK": "南北戰爭後重建",
+      "zh-CN": "南北战争后重建"
+    },
+    "short": {
+      "en": "Reorganising government and rights after the Civil War.",
+      "zh-HK": "內戰後重整政府及公民權的過程。",
+      "zh-CN": "内战后重整政府及公民权的过程。"
+    },
+    "definition": {
+      "en": "The president and Congress disagreed over conditions for restoring southern governments and protecting freed people.",
+      "zh-HK": "總統與國會對恢復南方政府和保護獲釋者的條件意見不一。",
+      "zh-CN": "总统与国会对恢复南方政府和保护获释者的条件意见不一。"
+    },
+    "example": {
+      "en": "Andrew Johnson",
+      "zh-HK": "安德魯約翰遜",
+      "zh-CN": "安德鲁约翰逊"
+    },
+    "pictureId": "t7-source-722"
+  },
+  {
+    "id": "object-t7-source-726",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "noteAnchor": "civil-war",
+    "term": {
+      "en": "Enfranchisement",
+      "zh-HK": "賦予選舉權",
+      "zh-CN": "赋予选举权"
+    },
+    "short": {
+      "en": "Extending the vote to previously excluded people.",
+      "zh-HK": "把投票權給予過往被排除的人。",
+      "zh-CN": "把投票权给予过往被排除的人。"
+    },
+    "definition": {
+      "en": "The engraving depicts Black men voting. One scene of participation cannot establish whether intimidation prevented others from voting.",
+      "zh-HK": "版畫描繪黑人男子投票。一次參與不能證明其他人有否因恐嚇而未能投票。",
+      "zh-CN": "版画描绘黑人男子投票。一次参与不能证明其他人有否因恐吓而未能投票。"
+    },
+    "example": {
+      "en": "Voting in New Orleans, 1867",
+      "zh-HK": "1867年新奧爾良投票情景",
+      "zh-CN": "1867年新奥尔良投票情景"
+    },
+    "pictureId": "t7-source-726"
   }
 ]

@@ -1145,5 +1145,980 @@
         "d": "M302 230 Q220 216 182 154 L150 91 102 58"
       }
     ]
+  },
+  {
+    "id": "t5-study-0",
+    "topicId": "rise-of-modern-europe",
+    "section": "renaissance",
+    "base": "renaissance-europe",
+    "era": {
+      "en": "c.1401–1501",
+      "zh-HK": "c.1401–1501",
+      "zh-CN": "c.1401–1501"
+    },
+    "label": {
+      "en": "Cities of print",
+      "zh-HK": "印刷城市",
+      "zh-CN": "印刷城市"
+    },
+    "title": {
+      "en": "Cities of print",
+      "zh-HK": "印刷城市",
+      "zh-CN": "印刷城市"
+    },
+    "reading": {
+      "en": "A guild sought designs for bronze doors.",
+      "zh-HK": "行會徵求銅門設計。",
+      "zh-CN": "行会征求铜门设计。"
+    },
+    "question": {
+      "en": "How could an idea travel beyond a patron’s court?",
+      "zh-HK": "觀念如何越出贊助者的宮廷？",
+      "zh-CN": "观念如何越出赞助者的宫廷？"
+    },
+    "answer": {
+      "en": "Books moved along trade routes between Mainz, Venice and northern markets. Printers could sell hundreds of copies of one edition.",
+      "zh-HK": "書籍沿美因茨、威尼斯和北方市場的商路流通，印刷商一版可售數百本。",
+      "zh-CN": "书籍沿美因茨、威尼斯和北方市场的商路流通，印刷商一版可售数百本。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 184.3,
+        "y": 124.0,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Mainz",
+          "zh-HK": "美因茨",
+          "zh-CN": "美因茨"
+        }
+      },
+      {
+        "type": "site",
+        "x": 221.2,
+        "y": 180.5,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Venice",
+          "zh-HK": "威尼斯",
+          "zh-CN": "威尼斯"
+        }
+      },
+      {
+        "type": "site",
+        "x": 211.4,
+        "y": 201.3,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Florence",
+          "zh-HK": "佛羅倫斯",
+          "zh-CN": "佛罗伦斯"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t5-study-1",
+    "topicId": "rise-of-modern-europe",
+    "section": "reformation",
+    "base": "renaissance-europe",
+    "era": {
+      "en": "1521–1555",
+      "zh-HK": "1521–1555",
+      "zh-CN": "1521–1555"
+    },
+    "label": {
+      "en": "Reforming the Church",
+      "zh-HK": "教會改革",
+      "zh-CN": "教会改革"
+    },
+    "title": {
+      "en": "Reforming the Church",
+      "zh-HK": "教會改革",
+      "zh-CN": "教会改革"
+    },
+    "reading": {
+      "en": "Luther refused to withdraw his arguments.",
+      "zh-HK": "路德拒絕撤回主張。",
+      "zh-CN": "路德拒绝撤回主张。"
+    },
+    "question": {
+      "en": "Why did reform develop differently across Europe?",
+      "zh-HK": "歐洲各地改革為何不同？",
+      "zh-CN": "欧洲各地改革为何不同？"
+    },
+    "answer": {
+      "en": "In German lands territorial princes made choices while England’s monarch used Parliament to change religious authority.",
+      "zh-HK": "德意志地區由諸侯作選擇，英格蘭君主則利用國會改變宗教權威。",
+      "zh-CN": "德意志地区由诸侯作选择，英格兰君主则利用国会改变宗教权威。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 224.1,
+        "y": 100.8,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Wittenberg",
+          "zh-HK": "維滕貝格",
+          "zh-CN": "维滕贝格"
+        }
+      },
+      {
+        "type": "site",
+        "x": 108.0,
+        "y": 105.3,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "London",
+          "zh-HK": "倫敦",
+          "zh-CN": "伦敦"
+        }
+      },
+      {
+        "type": "site",
+        "x": 222.7,
+        "y": 224.4,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t5-study-2",
+    "topicId": "rise-of-modern-europe",
+    "section": "science-enlightenment",
+    "base": "renaissance-europe",
+    "era": {
+      "en": "1543–1687",
+      "zh-HK": "1543–1687",
+      "zh-CN": "1543–1687"
+    },
+    "label": {
+      "en": "Testing the heavens",
+      "zh-HK": "觀測天體",
+      "zh-CN": "观测天体"
+    },
+    "title": {
+      "en": "Testing the heavens",
+      "zh-HK": "觀測天體",
+      "zh-CN": "观测天体"
+    },
+    "reading": {
+      "en": "A new model placed Earth among the planets.",
+      "zh-HK": "新模型把地球列為行星之一。",
+      "zh-CN": "新模型把地球列为行星之一。"
+    },
+    "question": {
+      "en": "Why compare records from distant cities?",
+      "zh-HK": "為何要比較各城觀測紀錄？",
+      "zh-CN": "为何要比较各城观测纪录？"
+    },
+    "answer": {
+      "en": "Independent observations in different places help identify errors in instruments and calculations.",
+      "zh-HK": "各地獨立觀測有助找出儀器和計算的誤差。",
+      "zh-CN": "各地独立观测有助找出仪器和计算的误差。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 240.2,
+        "y": 123.0,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Prague",
+          "zh-HK": "布拉格",
+          "zh-CN": "布拉格"
+        }
+      },
+      {
+        "type": "site",
+        "x": 217.1,
+        "y": 181.0,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Padua",
+          "zh-HK": "帕多瓦",
+          "zh-CN": "帕多瓦"
+        }
+      },
+      {
+        "type": "site",
+        "x": 110.2,
+        "y": 96.7,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Cambridge",
+          "zh-HK": "劍橋",
+          "zh-CN": "剑桥"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t5-study-3",
+    "topicId": "rise-of-modern-europe",
+    "section": "industrial",
+    "base": "industrial-europe",
+    "era": {
+      "en": "1712–1833",
+      "zh-HK": "1712–1833",
+      "zh-CN": "1712–1833"
+    },
+    "label": {
+      "en": "Power and production",
+      "zh-HK": "動力與生產",
+      "zh-CN": "动力与生产"
+    },
+    "title": {
+      "en": "Power and production",
+      "zh-HK": "動力與生產",
+      "zh-CN": "动力与生产"
+    },
+    "reading": {
+      "en": "Mine owners needed to remove water from deep shafts.",
+      "zh-HK": "礦主要排走深井積水。",
+      "zh-CN": "矿主要排走深井积水。"
+    },
+    "question": {
+      "en": "How did steam change the choice of factory site?",
+      "zh-HK": "蒸汽怎樣改變廠址選擇？",
+      "zh-CN": "蒸汽怎样改变厂址选择？"
+    },
+    "answer": {
+      "en": "A reliable coal supply could replace a fast stream. Proximity to a port, canal or railway then mattered for bulky fuel.",
+      "zh-HK": "穩定煤源可取代急流，因燃料笨重，鄰近港口、運河或鐵路便很重要。",
+      "zh-CN": "稳定煤源可取代急流，因燃料笨重，邻近港口、运河或铁路便很重要。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 122.0,
+        "y": 74.4,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Manchester",
+          "zh-HK": "曼徹斯特",
+          "zh-CN": "曼彻斯特"
+        }
+      },
+      {
+        "type": "site",
+        "x": 112.6,
+        "y": 75.3,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Liverpool",
+          "zh-HK": "利物浦",
+          "zh-CN": "利物浦"
+        }
+      },
+      {
+        "type": "site",
+        "x": 126.2,
+        "y": 87.9,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Birmingham",
+          "zh-HK": "伯明翰",
+          "zh-CN": "伯明翰"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t5-study-4",
+    "topicId": "rise-of-modern-europe",
+    "section": "french-revolution",
+    "base": "renaissance-europe",
+    "era": {
+      "en": "1789–1794",
+      "zh-HK": "1789–1794",
+      "zh-CN": "1789–1794"
+    },
+    "label": {
+      "en": "Revolution and war",
+      "zh-HK": "革命與戰爭",
+      "zh-CN": "革命与战争"
+    },
+    "title": {
+      "en": "Revolution and war",
+      "zh-HK": "革命與戰爭",
+      "zh-CN": "革命与战争"
+    },
+    "reading": {
+      "en": "Delegates found their meeting room closed.",
+      "zh-HK": "代表發現會議室關閉。",
+      "zh-CN": "代表发现会议室关闭。"
+    },
+    "question": {
+      "en": "Why did the fate of a royal family concern neighbouring states?",
+      "zh-HK": "王室命運為何牽動鄰國？",
+      "zh-CN": "王室命运为何牵动邻国？"
+    },
+    "answer": {
+      "en": "Rulers feared revolutionary ideas at home and saw opportunities to influence France. Warfare then deepened suspicion inside France.",
+      "zh-HK": "君主既怕革命思想傳入，又見干預法國的機會。戰爭反過來加深法國內部猜疑。",
+      "zh-CN": "君主既怕革命思想传入，又见干预法国的机会。战争反过来加深法国内部猜疑。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 130.5,
+        "y": 138.1,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        }
+      },
+      {
+        "type": "site",
+        "x": 257.9,
+        "y": 146.2,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Vienna",
+          "zh-HK": "維也納",
+          "zh-CN": "维也纳"
+        }
+      },
+      {
+        "type": "site",
+        "x": 148.6,
+        "y": 113.5,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Brussels",
+          "zh-HK": "布魯塞爾",
+          "zh-CN": "布鲁塞尔"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t6-study-0",
+    "topicId": "european-colonial-expansion",
+    "section": "reasons",
+    "base": "voyages-discovery",
+    "era": {
+      "en": "1415–1510",
+      "zh-HK": "1415–1510",
+      "zh-CN": "1415–1510"
+    },
+    "label": {
+      "en": "Rounding Africa",
+      "zh-HK": "繞過非洲",
+      "zh-CN": "绕过非洲"
+    },
+    "title": {
+      "en": "Rounding Africa",
+      "zh-HK": "繞過非洲",
+      "zh-CN": "绕过非洲"
+    },
+    "reading": {
+      "en": "Portugal seized a port facing Gibraltar.",
+      "zh-HK": "葡萄牙奪取直布羅陀對岸港口。",
+      "zh-CN": "葡萄牙夺取直布罗陀对岸港口。"
+    },
+    "question": {
+      "en": "Why were coastal bases so valuable on the route to India?",
+      "zh-HK": "前往印度途中沿岸據點為何重要？",
+      "zh-CN": "前往印度途中沿岸据点为何重要？"
+    },
+    "answer": {
+      "en": "A ship needed fresh water, repairs and local pilots. A string of bases could support sea power without controlling entire continents.",
+      "zh-HK": "船隻需要淡水、維修及當地領航員。沿岸據點可支援海權，無須管治整片大陸。",
+      "zh-CN": "船只需要淡水、维修及当地领航员。沿岸据点可支援海权，无须管治整片大陆。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 134.8,
+        "y": 70.8,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Lisbon",
+          "zh-HK": "里斯本",
+          "zh-CN": "里斯本"
+        }
+      },
+      {
+        "type": "site",
+        "x": 180.8,
+        "y": 292.9,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Cape",
+          "zh-HK": "好望角",
+          "zh-CN": "好望角"
+        }
+      },
+      {
+        "type": "site",
+        "x": 276.3,
+        "y": 154.2,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Calicut",
+          "zh-HK": "卡利卡特",
+          "zh-CN": "卡利卡特"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t6-study-1",
+    "topicId": "european-colonial-expansion",
+    "section": "policy-impact",
+    "base": "colonial-world",
+    "era": {
+      "en": "1494–1533",
+      "zh-HK": "1494–1533",
+      "zh-CN": "1494–1533"
+    },
+    "label": {
+      "en": "Conquest in the Americas",
+      "zh-HK": "征服美洲",
+      "zh-CN": "征服美洲"
+    },
+    "title": {
+      "en": "Conquest in the Americas",
+      "zh-HK": "征服美洲",
+      "zh-CN": "征服美洲"
+    },
+    "reading": {
+      "en": "Spain and Portugal agreed on a dividing line.",
+      "zh-HK": "西班牙和葡萄牙議定分界線。",
+      "zh-CN": "西班牙和葡萄牙议定分界线。"
+    },
+    "question": {
+      "en": "Why could control of a capital matter to a small invading army?",
+      "zh-HK": "奪取首都為何對小型入侵軍重要？",
+      "zh-CN": "夺取首都为何对小型入侵军重要？"
+    },
+    "answer": {
+      "en": "Capturing tribute networks gave access to food and labour. Success still depended on local allies and resistance varied by region.",
+      "zh-HK": "控制貢賦網絡可取得糧食及人力。成功仍取決於當地盟友，各區抵抗程度有別。",
+      "zh-CN": "控制贡赋网络可取得粮食及人力。成功仍取决于当地盟友，各区抵抗程度有别。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 44.1,
+        "y": 129.4,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Mexico City",
+          "zh-HK": "墨西哥城",
+          "zh-CN": "墨西哥城"
+        }
+      },
+      {
+        "type": "site",
+        "x": 82.9,
+        "y": 229.5,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Cuzco",
+          "zh-HK": "庫斯科",
+          "zh-CN": "库斯科"
+        }
+      },
+      {
+        "type": "site",
+        "x": 172.7,
+        "y": 70.8,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Lisbon",
+          "zh-HK": "里斯本",
+          "zh-CN": "里斯本"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t6-study-2",
+    "topicId": "european-colonial-expansion",
+    "section": "policy-impact",
+    "base": "colonial-world",
+    "era": {
+      "en": "1576–1888",
+      "zh-HK": "1576–1888",
+      "zh-CN": "1576–1888"
+    },
+    "label": {
+      "en": "Atlantic slavery and freedom",
+      "zh-HK": "大西洋奴役與自由",
+      "zh-CN": "大西洋奴役与自由"
+    },
+    "title": {
+      "en": "Atlantic slavery and freedom",
+      "zh-HK": "大西洋奴役與自由",
+      "zh-CN": "大西洋奴役与自由"
+    },
+    "reading": {
+      "en": "Portugal established a settlement on the Angolan coast.",
+      "zh-HK": "葡人在安哥拉沿岸建立據點。",
+      "zh-CN": "葡人在安哥拉沿岸建立据点。"
+    },
+    "question": {
+      "en": "Why would ending the slave trade leave people enslaved?",
+      "zh-HK": "為何終止奴隸貿易後仍有人被奴役？",
+      "zh-CN": "为何终止奴隶贸易后仍有人被奴役？"
+    },
+    "answer": {
+      "en": "A ban on shipping people across the ocean could leave ownership laws inside colonies unchanged. Emancipation required further action.",
+      "zh-HK": "禁止跨洋販運未必改變殖民地內的所有權法例。解放奴隸需要進一步行動。",
+      "zh-CN": "禁止跨洋贩运未必改变殖民地内的所有权法例。解放奴隶需要进一步行动。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 204.6,
+        "y": 215.3,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Luanda",
+          "zh-HK": "羅安達",
+          "zh-CN": "罗安达"
+        }
+      },
+      {
+        "type": "site",
+        "x": 130.7,
+        "y": 227.8,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Salvador",
+          "zh-HK": "薩爾瓦多",
+          "zh-CN": "萨尔瓦多"
+        }
+      },
+      {
+        "type": "site",
+        "x": 82.4,
+        "y": 130.8,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Haiti",
+          "zh-HK": "海地",
+          "zh-CN": "海地"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t6-study-3",
+    "topicId": "european-colonial-expansion",
+    "section": "east-asia",
+    "base": "voyages-discovery",
+    "era": {
+      "en": "1511–1641",
+      "zh-HK": "1511–1641",
+      "zh-CN": "1511–1641"
+    },
+    "label": {
+      "en": "Controlled exchange in Asia",
+      "zh-HK": "亞洲的受控交流",
+      "zh-CN": "亚洲的受控交流"
+    },
+    "title": {
+      "en": "Controlled exchange in Asia",
+      "zh-HK": "亞洲的受控交流",
+      "zh-CN": "亚洲的受控交流"
+    },
+    "reading": {
+      "en": "Portuguese ships seized a major strait port.",
+      "zh-HK": "葡萄牙船隊奪取海峽重要港口。",
+      "zh-CN": "葡萄牙船队夺取海峡重要港口。"
+    },
+    "question": {
+      "en": "Why did limiting entry to a few ports matter?",
+      "zh-HK": "為何限制商人只能在少數港口進出？",
+      "zh-CN": "为何限制商人只能在少数港口进出？"
+    },
+    "answer": {
+      "en": "Officials could monitor merchants and collect duties at selected ports. Traders still moved goods and ideas through those openings.",
+      "zh-HK": "官員可在指定口岸監察商人及徵稅，商人仍可經這些渠道傳播貨品及思想。",
+      "zh-CN": "官员可在指定口岸监察商人及征税，商人仍可经这些渠道传播货品及思想。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 339.2,
+        "y": 121.0,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Macao",
+          "zh-HK": "澳門",
+          "zh-CN": "澳门"
+        }
+      },
+      {
+        "type": "site",
+        "x": 366.4,
+        "y": 88.9,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Nagasaki",
+          "zh-HK": "長崎",
+          "zh-CN": "长崎"
+        }
+      },
+      {
+        "type": "site",
+        "x": 320.4,
+        "y": 181.7,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Malacca",
+          "zh-HK": "馬六甲",
+          "zh-CN": "马六甲"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t7-study-0",
+    "topicId": "united-states",
+    "section": "american-revolution",
+    "base": "thirteen-colonies",
+    "era": {
+      "en": "1765–1775",
+      "zh-HK": "1765–1775",
+      "zh-CN": "1765–1775"
+    },
+    "label": {
+      "en": "A rebellion takes shape",
+      "zh-HK": "反抗的形成",
+      "zh-CN": "反抗的形成"
+    },
+    "title": {
+      "en": "A rebellion takes shape",
+      "zh-HK": "反抗的形成",
+      "zh-CN": "反抗的形成"
+    },
+    "reading": {
+      "en": "Britain sought revenue after war with France.",
+      "zh-HK": "英國與法國作戰後尋求收入。",
+      "zh-CN": "英国与法国作战后寻求收入。"
+    },
+    "question": {
+      "en": "Why did ports become centres of protest?",
+      "zh-HK": "港口何以成為抗議中心？",
+      "zh-CN": "港口何以成为抗议中心？"
+    },
+    "answer": {
+      "en": "Taxes affected imported goods directly and ships carried news between colonies. Ports combined economic grievances with rapid communication.",
+      "zh-HK": "稅項直接影響進口貨，船隻在各殖民地間傳遞消息。港口兼具經濟不滿與快捷通訊。",
+      "zh-CN": "税项直接影响进口货，船只在各殖民地间传递消息。港口兼具经济不满与快捷通讯。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 287.6,
+        "y": 97.1,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Boston",
+          "zh-HK": "波士頓",
+          "zh-CN": "波士顿"
+        }
+      },
+      {
+        "type": "site",
+        "x": 196.4,
+        "y": 138.6,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Philadelphia",
+          "zh-HK": "費城",
+          "zh-CN": "费城"
+        }
+      },
+      {
+        "type": "site",
+        "x": 90.4,
+        "y": 262.1,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Charleston",
+          "zh-HK": "查爾斯頓",
+          "zh-CN": "查尔斯顿"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t7-study-1",
+    "topicId": "united-states",
+    "section": "american-revolution",
+    "base": "thirteen-colonies",
+    "era": {
+      "en": "1777–1783",
+      "zh-HK": "1777–1783",
+      "zh-CN": "1777–1783"
+    },
+    "label": {
+      "en": "An international war",
+      "zh-HK": "國際化的戰爭",
+      "zh-CN": "国际化的战争"
+    },
+    "title": {
+      "en": "An international war",
+      "zh-HK": "國際化的戰爭",
+      "zh-CN": "国际化的战争"
+    },
+    "reading": {
+      "en": "British forces surrendered in the Hudson valley.",
+      "zh-HK": "英軍在哈得遜河谷投降。",
+      "zh-CN": "英军在哈得逊河谷投降。"
+    },
+    "question": {
+      "en": "Why was a fleet decisive at Yorktown?",
+      "zh-HK": "為何艦隊在約克鎮起決定作用？",
+      "zh-CN": "为何舰队在约克镇起决定作用？"
+    },
+    "answer": {
+      "en": "French naval control blocked British rescue by sea while American and French forces closed the land routes.",
+      "zh-HK": "法國海軍阻止英方從海上救援，美法聯軍則封鎖陸路。",
+      "zh-CN": "法国海军阻止英方从海上救援，美法联军则封锁陆路。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 230.2,
+        "y": 84.7,
+        "dx": -10,
+        "dy": -9,
+        "label": {
+          "en": "Saratoga",
+          "zh-HK": "薩拉托加",
+          "zh-CN": "萨拉托加"
+        }
+      },
+      {
+        "type": "site",
+        "x": 166.4,
+        "y": 185.3,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "Yorktown",
+          "zh-HK": "約克鎮",
+          "zh-CN": "约克镇"
+        }
+      },
+      {
+        "type": "site",
+        "x": 222.2,
+        "y": 125.5,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "New York",
+          "zh-HK": "紐約",
+          "zh-CN": "纽约"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t7-study-2",
+    "topicId": "united-states",
+    "section": "expansion-monroe",
+    "base": "united-states",
+    "era": {
+      "en": "1804–1848",
+      "zh-HK": "1804–1848",
+      "zh-CN": "1804–1848"
+    },
+    "label": {
+      "en": "Expansion and displacement",
+      "zh-HK": "擴張與流離",
+      "zh-CN": "扩张与流离"
+    },
+    "title": {
+      "en": "Expansion and displacement",
+      "zh-HK": "擴張與流離",
+      "zh-CN": "扩张与流离"
+    },
+    "reading": {
+      "en": "A federal expedition explored the Louisiana Purchase and beyond.",
+      "zh-HK": "聯邦遠征隊探索路易斯安那購地及更遠地區。",
+      "zh-CN": "联邦远征队探索路易斯安那购地及更远地区。"
+    },
+    "question": {
+      "en": "How did an expanding frontier change who controlled land?",
+      "zh-HK": "邊疆擴展如何改變土地控制權？",
+      "zh-CN": "边疆扩展如何改变土地控制权？"
+    },
+    "answer": {
+      "en": "Federal treaties and laws opened territory for settlers while many Indigenous communities lost land and freedom of movement.",
+      "zh-HK": "聯邦條約和法例讓移民取得土地，許多原住社群卻失去土地和行動自由。",
+      "zh-CN": "联邦条约和法例让移民取得土地，许多原住社群却失去土地和行动自由。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 239.5,
+        "y": 239.1,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "New Orleans",
+          "zh-HK": "新奧爾良",
+          "zh-CN": "新奥尔良"
+        }
+      },
+      {
+        "type": "site",
+        "x": 238.7,
+        "y": 135.6,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "St Louis",
+          "zh-HK": "聖路易斯",
+          "zh-CN": "圣路易斯"
+        }
+      },
+      {
+        "type": "site",
+        "x": 23.9,
+        "y": 145.8,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "San Francisco",
+          "zh-HK": "三藩市",
+          "zh-CN": "三藩市"
+        }
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "t7-study-3",
+    "topicId": "united-states",
+    "section": "chinese-labourers",
+    "base": "united-states",
+    "era": {
+      "en": "1849–1898",
+      "zh-HK": "1849–1898",
+      "zh-CN": "1849–1898"
+    },
+    "label": {
+      "en": "Work and citizenship",
+      "zh-HK": "工作與公民權",
+      "zh-CN": "工作与公民权"
+    },
+    "title": {
+      "en": "Work and citizenship",
+      "zh-HK": "工作與公民權",
+      "zh-CN": "工作与公民权"
+    },
+    "reading": {
+      "en": "News of California gold attracted migrants across the Pacific.",
+      "zh-HK": "加州金礦消息吸引移民橫渡太平洋。",
+      "zh-CN": "加州金矿消息吸引移民横渡太平洋。"
+    },
+    "question": {
+      "en": "Why compare work sites with court records?",
+      "zh-HK": "為何要比較工地與法庭紀錄？",
+      "zh-CN": "为何要比较工地与法庭纪录？"
+    },
+    "answer": {
+      "en": "Railways reveal demand for Chinese labour. Court disputes reveal different rules governing residence, entry and citizenship.",
+      "zh-HK": "鐵路反映華工需求，訴訟揭示居留、入境和公民權受不同規則管限。",
+      "zh-CN": "铁路反映华工需求，诉讼揭示居留、入境和公民权受不同规则管限。"
+    },
+    "points": [
+      {
+        "type": "site",
+        "x": 30.1,
+        "y": 136.2,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Sacramento",
+          "zh-HK": "薩克拉門托",
+          "zh-CN": "萨克拉门托"
+        }
+      },
+      {
+        "type": "site",
+        "x": 89.7,
+        "y": 99.9,
+        "dx": 10,
+        "dy": -9,
+        "label": {
+          "en": "Promontory",
+          "zh-HK": "普羅蒙特里",
+          "zh-CN": "普罗蒙特里"
+        }
+      },
+      {
+        "type": "site",
+        "x": 23.9,
+        "y": 145.8,
+        "dx": 10,
+        "dy": 16,
+        "label": {
+          "en": "San Francisco",
+          "zh-HK": "三藩市",
+          "zh-CN": "三藩市"
+        }
+      }
+    ],
+    "paths": []
   }
 ]

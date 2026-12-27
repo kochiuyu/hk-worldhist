@@ -57,7 +57,21 @@
             "zh-HK": "人文主義",
             "zh-CN": "人文主义"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "A commission in Florence",
+              "zh-HK": "佛羅倫斯的一項委託",
+              "zh-CN": "佛罗伦斯的一项委托"
+            },
+            "text": {
+              "en": "Imagine a wool guild selecting a sculptor for a church door. A contract can fix the subject, the quality of bronze, a deadline and who bears the cost of a failed casting. Within those limits artists can compete by studying the human body, adapting ancient forms and using perspective to suggest distance. The finished door honours a religious story and displays the guild’s wealth to everyone entering the church. This helps explain how an interest in human experience grew alongside continuing religious belief.",
+              "zh-HK": "試想羊毛行會為教堂銅門挑選雕刻家。合約可規定題材、青銅質素、期限及鑄造失敗的責任。藝術家在限制中研究人體、借鑑古典形態、使用透視表現距離。成品既講述宗教故事，也向進入教堂的人展示行會財富。重視人的經驗可以和宗教信仰並存。",
+              "zh-CN": "试想羊毛行会为教堂铜门挑选雕刻家。合约可规定题材、青铜质素、期限及铸造失败的责任。艺术家在限制中研究人体、借鉴古典形态、使用透视表现距离。成品既讲述宗教故事，也向进入教堂的人展示行会财富。重视人的经验可以和宗教信仰并存。"
+            }
+          }
+        ]
       },
       {
         "id": "reformation",
@@ -208,7 +222,21 @@
             "zh-HK": "工業革命",
             "zh-CN": "工业革命"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "The bottleneck in a piece of cloth",
+              "zh-HK": "一匹布的生產瓶頸",
+              "zh-CN": "一匹布的生产瓶颈"
+            },
+            "text": {
+              "en": "A faster loom consumed more yarn than one household spinner could supply. Several spindles driven together helped meet that demand. Then a larger supply of yarn made weaving the slow stage. Changes in one workshop created a reason to invest in another. A cheaper shirt for the buyer might involve longer hours for a child tending machines. Trace raw cotton farther back and the chain could reach enslaved workers in the American South. One price cannot measure those different experiences.",
+              "zh-HK": "織機加快耗用的紗線超過一名家庭紡工的供應。多紗錠同時運作有助滿足需求。紗線增加後，織布又成較慢一環。一個工場的變化促使另一工場投資。買家較便宜的襯衣可能牽涉看管機器的童工長時間工作。追查原棉可連繫到美國南部的被奴役者。單一價格無法量度這些不同經歷。",
+              "zh-CN": "织机加快耗用的纱线超过一名家庭纺工的供应。多纱锭同时运作有助满足需求。纱线增加后，织布又成较慢一环。一个工场的变化促使另一工场投资。买家较便宜的衬衣可能牵涉看管机器的童工长时间工作。追查原棉可连系到美国南部的被奴役者。单一价格无法量度这些不同经历。"
+            }
+          }
+        ]
       },
       {
         "id": "french-revolution",
@@ -275,7 +303,32 @@
             "zh-HK": "滑鐵盧",
             "zh-CN": "滑铁卢"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "The Third Estate and the Tennis Court Oath",
+              "zh-HK": "第三等級與網球場宣誓",
+              "zh-CN": "第三等级与网球场宣誓"
+            },
+            "url": "https://commons.wikimedia.org/wiki/File:Troisordres.jpg",
+            "reading": {
+              "en": "Compare the cartoon of the three estates with David’s image of the deputies. Identify who carries weight in one image and who raises a hand in the other.",
+              "zh-HK": "比較三個等級的漫畫與大衞筆下的代表，留意誰背負重擔、誰舉手。",
+              "zh-CN": "比较三个等级的漫画与大衞笔下的代表，留意谁背负重担、谁举手。"
+            },
+            "question": {
+              "en": "Did the Third Estate speak with one voice? Test the impression given by each artist.",
+              "zh-HK": "第三等級是否只有一種聲音？檢驗兩位作者塑造的印象。",
+              "zh-CN": "第三等级是否只有一种声音？检验两位作者塑造的印象。"
+            },
+            "answer": {
+              "en": "The cartoon reduces the Third Estate to a labouring man. The oath emphasises unity among representatives, many of whom had legal training. A landlord and a tenant could both belong to the Third Estate yet disagree over rents. Local lists of grievances would help recover such differences.",
+              "zh-HK": "漫畫以勞動男子概括第三等級。宣誓圖強調代表團結，許多代表受過法律訓練。地主及佃戶可同屬第三等級，卻對租金意見相反。各地陳情書能補充這些分歧。",
+              "zh-CN": "漫画以劳动男子概括第三等级。宣誓图强调代表团结，许多代表受过法律训练。地主及佃户可同属第三等级，却对租金意见相反。各地陈情书能补充这些分歧。"
+            }
+          }
+        ]
       },
       {
         "id": "asian-empires",
@@ -327,7 +380,21 @@
             "zh-HK": "鄂圖曼帝國",
             "zh-CN": "奥斯曼帝国"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "Two ways to govern diversity",
+              "zh-HK": "治理多元人口的兩種做法",
+              "zh-CN": "治理多元人口的两种做法"
+            },
+            "text": {
+              "en": "Akbar drew Hindu Rajput elites into Mughal service through appointments and alliances. The Ottoman court recruited some Christian boys through the compulsory devshirme levy, converted and trained them for military or administrative service. Each ruler sought loyal officials across a diverse empire. For a court historian the result might look like integration. For a family forced to surrender a child the cost was personal. A comparison should identify the degree of choice and the interests served by each arrangement.",
+              "zh-HK": "阿克巴透過任命和結盟吸納印度教拉傑普特精英效力莫臥兒帝國。奧斯曼宮廷以強制徵集制度招收部分基督徒男童，讓他們改宗及接受軍政訓練。兩國統治者均在多元帝國中尋求忠心官員。宮廷史官或視為融合，家庭卻可能被迫交出孩子。比較時須辨別選擇程度和各安排服務的利益。",
+              "zh-CN": "阿克巴透过任命和结盟吸纳印度教拉杰普特精英效力莫卧儿帝国。奥斯曼宫廷以强制征集制度招收部分基督徒男童，让他们改宗及接受军政训练。两国统治者均在多元帝国中寻求忠心官员。宫廷史官或视为融合，家庭却可能被迫交出孩子。比较时须辨别选择程度和各安排服务的利益。"
+            }
+          }
+        ]
       }
     ],
     "keyPoints": [
@@ -478,7 +545,58 @@
             "zh-HK": "三角貿易",
             "zh-CN": "三角贸易"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "Charleston sale notice, 1769",
+              "zh-HK": "1769年查爾斯頓拍賣告示",
+              "zh-CN": "1769年查尔斯顿拍卖告示"
+            },
+            "url": "https://commons.wikimedia.org/wiki/File:Slave_Auction_Ad.jpg",
+            "reading": {
+              "en": "Read the sale notice beside the diagram of the Nantes ship. The first addresses potential buyers, the second arranges space on board.",
+              "zh-HK": "對照拍賣告示和南特船隻圖。前者面向買家，後者規劃船上空間。",
+              "zh-CN": "对照拍卖告示和南特船只图。前者面向买家，后者规划船上空间。"
+            },
+            "question": {
+              "en": "Which questions about the Middle Passage can these two sources answer, and whose evidence is missing?",
+              "zh-HK": "兩份史料能回答哪些中途航程問題？缺少誰的證據？",
+              "zh-CN": "两份史料能回答哪些中途航程问题？缺少谁的证据？"
+            },
+            "answer": {
+              "en": "The plan indicates how little space traders allowed captives. The notice connects transport with sale at the destination. Neither gives the captives’ own words or establishes that both refer to the same voyage. A survivor’s account such as Equiano’s adds a different perspective.",
+              "zh-HK": "船圖顯示商人給被囚者的空間有限，告示把運輸與目的地販賣連繫。兩者都沒有被囚者自己的話，也不能證明屬同一次航程。艾奎亞諾等倖存者的記述提供另一角度。",
+              "zh-CN": "船图显示商人给被囚者的空间有限，告示把运输与目的地贩卖连系。两者都没有被囚者自己的话，也不能证明属同一次航程。艾奎亚诺等幸存者的记述提供另一角度。"
+            }
+          }
+        ],
+        "episodes": [
+          {
+            "title": {
+              "en": "How a company became a government",
+              "zh-HK": "商業公司何以成為政府",
+              "zh-CN": "商业公司何以成为政府"
+            },
+            "text": {
+              "en": "A merchant normally pays for goods with money raised by selling other goods or borrowing. After victories in Bengal the English East India Company acquired the right in 1765 to collect revenue in Bengal, Bihar and Orissa. It could now use Indian taxes to buy textiles and support an army. Military power helped secure more revenue and revenue financed further campaigns. Company shareholders sought income, officials sought advancement and farmers had to find money to meet assessments. A company balance sheet tells only one of those stories.",
+              "zh-HK": "商人一般靠售貨或借款支付貨款。英國東印度公司在孟加拉獲勝後，於1765年取得孟加拉、比哈爾和奧里薩的徵稅權。公司可用印度稅款購買紡織品並供養軍隊。軍力保障稅收，稅收又資助進一步征戰。股東求收益，官員求晉升，農民則要籌款交稅。公司的收支表只能反映其中一面。",
+              "zh-CN": "商人一般靠售货或借款支付货款。英国东印度公司在孟加拉获胜后，于1765年取得孟加拉、比哈尔和奥里萨的征税权。公司可用印度税款购买纺织品并供养军队。军力保障税收，税收又资助进一步征战。股东求收益，官员求晋升，农民则要筹款交税。公司的收支表只能反映其中一面。"
+            }
+          },
+          {
+            "title": {
+              "en": "Exchange with unequal consequences",
+              "zh-HK": "後果不均的交流",
+              "zh-CN": "后果不均的交流"
+            },
+            "text": {
+              "en": "Potatoes and maize from the Americas grew in regions where older crops struggled. Horses brought from Europe transformed transport and hunting for some Indigenous societies. Smallpox crossed in the other direction from American crops and spread among communities with little prior exposure. Deaths weakened farming, defence and the transfer of knowledge between generations. Counting the number of things exchanged in each direction cannot show who made decisions, who gained or how much was lost.",
+              "zh-HK": "美洲馬鈴薯和玉米可在舊作物難以生長的地區種植。歐洲傳入的馬改變部分原住民社群的交通和狩獵。天花則向美洲傳播，在很少接觸病原的社群中蔓延。人口死亡削弱農業、防禦及世代知識傳承。單算雙方交換物的數目，無法顯示誰決策、誰得益及損失多大。",
+              "zh-CN": "美洲马铃薯和玉米可在旧作物难以生长的地区种植。欧洲传入的马改变部分原住民社群的交通和狩猎。天花则向美洲传播，在很少接触病原的社群中蔓延。人口死亡削弱农业、防御及世代知识传承。单算双方交换物的数目，无法显示谁决策、谁得益及损失多大。"
+            }
+          }
+        ]
       },
       {
         "id": "east-asia",
@@ -624,7 +742,46 @@
             "zh-HK": "制衡",
             "zh-CN": "制衡"
           }
-        }
+        },
+        "investigations": [
+          {
+            "source": {
+              "en": "Declaration of Independence, 1776",
+              "zh-HK": "1776年《獨立宣言》",
+              "zh-CN": "1776年《独立宣言》"
+            },
+            "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+            "reading": {
+              "en": "The declaration asserts that “all men are created equal” and governments derive “their just powers from the consent of the governed”. Compare these claims with the engraving of voting in 1867.",
+              "zh-HK": "宣言主張「人人生而平等」，政府的「正當權力來自被管治者同意」（摘譯）。與1867年投票版畫比較。",
+              "zh-CN": "宣言主张「人人生而平等」，政府的「正当权力来自被管治者同意」（摘译）。与1867年投票版画比较。"
+            },
+            "question": {
+              "en": "How far does a declaration of rights prove that rights were enjoyed?",
+              "zh-HK": "權利宣言在多大程度上能證明人們享有權利？",
+              "zh-CN": "权利宣言在多大程度上能证明人们享有权利？"
+            },
+            "answer": {
+              "en": "The declaration supplies a principle by which to criticise arbitrary rule. Enslavement persisted after independence. A later image shows Black men voting in one city after emancipation, decades after the declaration. Local registration records and evidence of intimidation would test the reach of that change.",
+              "zh-HK": "宣言提供批評專斷統治的原則。獨立後奴隸制仍然存在。幾十年後解放奴隸後的圖像顯示一城黑人男子投票。地方登記紀錄及恐嚇證據可檢驗改變範圍。",
+              "zh-CN": "宣言提供批评专断统治的原则。独立后奴隶制仍然存在。几十年后解放奴隶后的图像显示一城黑人男子投票。地方登记纪录及恐吓证据可检验改变范围。"
+            }
+          }
+        ],
+        "episodes": [
+          {
+            "title": {
+              "en": "Can a president make a law alone?",
+              "zh-HK": "總統可以獨自立法嗎？",
+              "zh-CN": "总统可以独自立法吗？"
+            },
+            "text": {
+              "en": "Suppose the House passes a bill but the Senate disagrees. The two chambers must accept identical wording before sending it to the president. A veto can be overridden by a two-thirds vote in each chamber. A court hearing a suitable case may then find the law unconstitutional. These are checks across branches. Federalism concerns a different division, between national and state authority. A student explaining the Constitution should give one example of each and identify whose power is limited.",
+              "zh-HK": "假設眾議院通過法案而參議院不同意，兩院須接受相同文本才能交予總統。即使總統否決，兩院各以三分之二票可推翻否決。法院審理合適案件時也可判法例違憲。這些是部門之間的制衡。聯邦制涉及中央與州政府的另一劃分。解釋憲法時應各舉一例，指出誰的權力受限制。",
+              "zh-CN": "假设众议院通过法案而参议院不同意，两院须接受相同文本才能交予总统。即使总统否决，两院各以三分之二票可推翻否决。法院审理合适案件时也可判法例违宪。这些是部门之间的制衡。联邦制涉及中央与州政府的另一划分。解释宪法时应各举一例，指出谁的权力受限制。"
+            }
+          }
+        ]
       },
       {
         "id": "expansion-monroe",
@@ -728,7 +885,21 @@
             "zh-HK": "解放宣言",
             "zh-CN": "解放宣言"
           }
-        }
+        },
+        "episodes": [
+          {
+            "title": {
+              "en": "Why the war changed its aims",
+              "zh-HK": "戰爭目標為何改變",
+              "zh-CN": "战争目标为何改变"
+            },
+            "text": {
+              "en": "Preserving the Union was Lincoln’s declared priority when fighting began. Enslaved people who escaped to Union lines forced commanders to decide whether to return them. Their labour also mattered to Confederate farms and armies. The Emancipation Proclamation applied to designated states and areas in rebellion, leaving slavery in loyal border states untouched. Black enlistment strengthened Union forces. Constitutional abolition throughout the United States required the Thirteenth Amendment in 1865. Distinguish the origins of secession, the changing goals of the Union and the eventual legal outcome.",
+              "zh-HK": "戰事初起林肯公開首要目標是維持聯邦。被奴役者逃到北軍防線，迫使將領決定是否遣返。他們的勞動亦關係南方農場及軍隊。《解放奴隸宣言》適用於指定叛亂州及地區，未觸及效忠聯邦的邊境州。黑人從軍增強北軍。全國廢奴有待1865年第十三修正案。要分清脫離聯邦的原因、北方目標的變化和最終法律結果。",
+              "zh-CN": "战事初起林肯公开首要目标是维持联邦。被奴役者逃到北军防线，迫使将领决定是否遣返。他们的劳动亦关系南方农场及军队。《解放奴隶宣言》适用于指定叛乱州及地区，未触及效忠联邦的边境州。黑人从军增强北军。全国废奴有待1865年第十三修正案。要分清脱离联邦的原因、北方目标的变化和最终法律结果。"
+            }
+          }
+        ]
       },
       {
         "id": "chinese-labourers",

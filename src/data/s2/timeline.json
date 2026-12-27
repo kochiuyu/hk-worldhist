@@ -832,5 +832,1721 @@
     "topicId": "hong-kong-late-19th",
     "noteAnchor": "colonial-rule",
     "month": 7
+  },
+  {
+    "id": "t5-florence-baptistery-competition",
+    "grade": "s2",
+    "year": 1401,
+    "yearLabel": {
+      "en": "c. 1401",
+      "zh-HK": "約1401年",
+      "zh-CN": "约1401年"
+    },
+    "title": {
+      "en": "Florence baptistery competition",
+      "zh-HK": "佛羅倫斯洗禮堂比賽",
+      "zh-CN": "佛罗伦斯洗礼堂比赛"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "renaissance",
+    "background": {
+      "en": "A guild sought designs for bronze doors.",
+      "zh-HK": "行會徵求銅門設計。",
+      "zh-CN": "行会征求铜门设计。"
+    },
+    "detail": {
+      "en": "Rival submissions let patrons compare solutions to the same artistic problem.",
+      "zh-HK": "贊助人可比較藝術家對同一難題的不同構思。",
+      "zh-CN": "赞助人可比较艺术家对同一难题的不同构思。"
+    }
+  },
+  {
+    "id": "t5-gutenberg-bible",
+    "grade": "s2",
+    "year": 1455,
+    "yearLabel": {
+      "en": "c. 1455",
+      "zh-HK": "約1455年",
+      "zh-CN": "约1455年"
+    },
+    "title": {
+      "en": "Gutenberg Bible",
+      "zh-HK": "古騰堡聖經",
+      "zh-CN": "古腾堡圣经"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "renaissance",
+    "background": {
+      "en": "Printers in Mainz used reusable metal letters.",
+      "zh-HK": "美因茨印刷商使用可重用的金屬活字。",
+      "zh-CN": "美因茨印刷商使用可重用的金属活字。"
+    },
+    "detail": {
+      "en": "Preparing type was expensive but printing more copies lowered the average cost.",
+      "zh-HK": "製字昂貴，但增加印量可降低平均成本。",
+      "zh-CN": "制字昂贵，但增加印量可降低平均成本。"
+    }
+  },
+  {
+    "id": "t5-printing-in-venice",
+    "grade": "s2",
+    "year": 1469,
+    "yearLabel": {
+      "en": "1469",
+      "zh-HK": "1469年",
+      "zh-CN": "1469年"
+    },
+    "title": {
+      "en": "Printing in Venice",
+      "zh-HK": "威尼斯印刷業",
+      "zh-CN": "威尼斯印刷业"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "renaissance",
+    "background": {
+      "en": "A printer secured a temporary privilege in the trading city.",
+      "zh-HK": "印刷商取得暫時專利。",
+      "zh-CN": "印刷商取得暂时专利。"
+    },
+    "detail": {
+      "en": "Merchants could distribute books alongside other goods.",
+      "zh-HK": "商人可把書籍與其他貨物一起運銷。",
+      "zh-CN": "商人可把书籍与其他货物一起运销。"
+    }
+  },
+  {
+    "id": "t5-portable-classics",
+    "grade": "s2",
+    "year": 1501,
+    "yearLabel": {
+      "en": "1501",
+      "zh-HK": "1501年",
+      "zh-CN": "1501年"
+    },
+    "title": {
+      "en": "Portable classics",
+      "zh-HK": "便攜古典作品",
+      "zh-CN": "便携古典作品"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "renaissance",
+    "background": {
+      "en": "Aldus Manutius printed a small edition of Virgil.",
+      "zh-HK": "馬努提烏斯印行小本維吉爾作品。",
+      "zh-CN": "马努提乌斯印行小本维吉尔作品。"
+    },
+    "detail": {
+      "en": "A text once consulted at a desk could now travel with readers.",
+      "zh-HK": "以往須在書桌閱讀的文本可隨身攜帶。",
+      "zh-CN": "以往须在书桌阅读的文本可随身携带。"
+    }
+  },
+  {
+    "id": "t5-diet-of-worms",
+    "grade": "s2",
+    "year": 1521,
+    "yearLabel": {
+      "en": "1521",
+      "zh-HK": "1521年",
+      "zh-CN": "1521年"
+    },
+    "title": {
+      "en": "Diet of Worms",
+      "zh-HK": "沃爾姆斯會議",
+      "zh-CN": "沃尔姆斯会议"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "reformation",
+    "background": {
+      "en": "Luther refused to withdraw his arguments.",
+      "zh-HK": "路德拒絕撤回主張。",
+      "zh-CN": "路德拒绝撤回主张。"
+    },
+    "detail": {
+      "en": "Protection from the elector of Saxony helped him continue writing despite an imperial ban.",
+      "zh-HK": "薩克森選侯保護他，使他在帝國禁令下仍可寫作。",
+      "zh-CN": "萨克森选侯保护他，使他在帝国禁令下仍可写作。"
+    }
+  },
+  {
+    "id": "t5-act-of-supremacy",
+    "grade": "s2",
+    "year": 1534,
+    "yearLabel": {
+      "en": "1534",
+      "zh-HK": "1534年",
+      "zh-CN": "1534年"
+    },
+    "title": {
+      "en": "Act of Supremacy",
+      "zh-HK": "至尊法案",
+      "zh-CN": "至尊法案"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "reformation",
+    "background": {
+      "en": "Parliament recognised Henry VIII as supreme head of the English Church.",
+      "zh-HK": "國會承認亨利八世為英格蘭教會最高領袖。",
+      "zh-CN": "国会承认亨利八世为英格兰教会最高领袖。"
+    },
+    "detail": {
+      "en": "Authority moved from Rome even while many older practices continued.",
+      "zh-HK": "權威脫離羅馬，許多舊習仍延續。",
+      "zh-CN": "权威脱离罗马，许多旧习仍延续。"
+    }
+  },
+  {
+    "id": "t5-council-of-trent-opens",
+    "grade": "s2",
+    "year": 1545,
+    "yearLabel": {
+      "en": "1545",
+      "zh-HK": "1545年",
+      "zh-CN": "1545年"
+    },
+    "title": {
+      "en": "Council of Trent opens",
+      "zh-HK": "特倫托會議召開",
+      "zh-CN": "特伦托会议召开"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "reformation",
+    "background": {
+      "en": "Catholic leaders responded to criticism.",
+      "zh-HK": "天主教領袖回應批評。",
+      "zh-CN": "天主教领袖回应批评。"
+    },
+    "detail": {
+      "en": "They reaffirmed doctrines and improved training and discipline among clergy.",
+      "zh-HK": "他們重申教義並改善教士訓練和紀律。",
+      "zh-CN": "他们重申教义并改善教士训练和纪律。"
+    }
+  },
+  {
+    "id": "t5-peace-of-augsburg",
+    "grade": "s2",
+    "year": 1555,
+    "yearLabel": {
+      "en": "1555",
+      "zh-HK": "1555年",
+      "zh-CN": "1555年"
+    },
+    "title": {
+      "en": "Peace of Augsburg",
+      "zh-HK": "奧格斯堡和約",
+      "zh-CN": "奥格斯堡和约"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "reformation",
+    "background": {
+      "en": "Imperial estates agreed to recognise Lutheran and Catholic territories.",
+      "zh-HK": "帝國各等級同意承認信義宗及天主教領地。",
+      "zh-CN": "帝国各等级同意承认信义宗及天主教领地。"
+    },
+    "detail": {
+      "en": "The settlement protected rulers’ choices more than individual freedom of belief.",
+      "zh-HK": "和約保障統治者選擇多於個人信仰自由。",
+      "zh-CN": "和约保障统治者选择多于个人信仰自由。"
+    }
+  },
+  {
+    "id": "t5-copernicus-publishes",
+    "grade": "s2",
+    "year": 1543,
+    "yearLabel": {
+      "en": "1543",
+      "zh-HK": "1543年",
+      "zh-CN": "1543年"
+    },
+    "title": {
+      "en": "Copernicus publishes",
+      "zh-HK": "哥白尼出版著作",
+      "zh-CN": "哥白尼出版著作"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "science-enlightenment",
+    "background": {
+      "en": "A new model placed Earth among the planets.",
+      "zh-HK": "新模型把地球列為行星之一。",
+      "zh-CN": "新模型把地球列为行星之一。"
+    },
+    "detail": {
+      "en": "The printed tables invited readers to test predictions against observations.",
+      "zh-HK": "印刷星表讓讀者用觀測檢驗預測。",
+      "zh-CN": "印刷星表让读者用观测检验预测。"
+    }
+  },
+  {
+    "id": "t5-kepler-s-new-astronomy",
+    "grade": "s2",
+    "year": 1609,
+    "yearLabel": {
+      "en": "1609",
+      "zh-HK": "1609年",
+      "zh-CN": "1609年"
+    },
+    "title": {
+      "en": "Kepler’s new astronomy",
+      "zh-HK": "開普勒新天文學",
+      "zh-CN": "开普勒新天文学"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "science-enlightenment",
+    "background": {
+      "en": "Mars observations resisted circular models.",
+      "zh-HK": "火星觀測難以符合圓軌道。",
+      "zh-CN": "火星观测难以符合圆轨道。"
+    },
+    "detail": {
+      "en": "Using an ellipse reduced discrepancies and changed an old assumption about perfect circles.",
+      "zh-HK": "橢圓減少誤差，改變完美圓形的舊假設。",
+      "zh-CN": "椭圆减少误差，改变完美圆形的旧假设。"
+    }
+  },
+  {
+    "id": "t5-starry-messenger",
+    "grade": "s2",
+    "year": 1610,
+    "yearLabel": {
+      "en": "1610",
+      "zh-HK": "1610年",
+      "zh-CN": "1610年"
+    },
+    "title": {
+      "en": "Starry Messenger",
+      "zh-HK": "星際信使",
+      "zh-CN": "星际信使"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "science-enlightenment",
+    "background": {
+      "en": "Galileo published telescopic observations.",
+      "zh-HK": "伽利略發表望遠鏡觀測。",
+      "zh-CN": "伽利略发表望远镜观测。"
+    },
+    "detail": {
+      "en": "Other observers could repeat his work but had to learn to distinguish lens defects from celestial features.",
+      "zh-HK": "別人可重複實驗，但須辨明鏡片瑕疵和天體特徵。",
+      "zh-CN": "别人可重复实验，但须辨明镜片瑕疵和天体特征。"
+    }
+  },
+  {
+    "id": "t5-principia-published",
+    "grade": "s2",
+    "year": 1687,
+    "yearLabel": {
+      "en": "1687",
+      "zh-HK": "1687年",
+      "zh-CN": "1687年"
+    },
+    "title": {
+      "en": "Principia published",
+      "zh-HK": "原理出版",
+      "zh-CN": "原理出版"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "science-enlightenment",
+    "background": {
+      "en": "Newton combined laws of motion with gravitation.",
+      "zh-HK": "牛頓結合運動定律及引力。",
+      "zh-CN": "牛顿结合运动定律及引力。"
+    },
+    "detail": {
+      "en": "One mathematical framework explained falling bodies and the motions of moons.",
+      "zh-HK": "同一數學框架解釋物體下墜及衞星運行。",
+      "zh-CN": "同一数学框架解释物体下坠及衞星运行。"
+    }
+  },
+  {
+    "id": "t5-newcomen-engine",
+    "grade": "s2",
+    "year": 1712,
+    "yearLabel": {
+      "en": "1712",
+      "zh-HK": "1712年",
+      "zh-CN": "1712年"
+    },
+    "title": {
+      "en": "Newcomen engine",
+      "zh-HK": "紐可門蒸汽機",
+      "zh-CN": "纽可门蒸汽机"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "industrial",
+    "background": {
+      "en": "Mine owners needed to remove water from deep shafts.",
+      "zh-HK": "礦主要排走深井積水。",
+      "zh-CN": "矿主要排走深井积水。"
+    },
+    "detail": {
+      "en": "An engine could burn cheap coal at the pithead to raise water.",
+      "zh-HK": "蒸汽機可在井口燃燒廉價煤炭抽水。",
+      "zh-CN": "蒸汽机可在井口燃烧廉价煤炭抽水。"
+    }
+  },
+  {
+    "id": "t5-watt-s-patent",
+    "grade": "s2",
+    "year": 1769,
+    "yearLabel": {
+      "en": "1769",
+      "zh-HK": "1769年",
+      "zh-CN": "1769年"
+    },
+    "title": {
+      "en": "Watt’s patent",
+      "zh-HK": "瓦特專利",
+      "zh-CN": "瓦特专利"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "industrial",
+    "background": {
+      "en": "A separate condenser kept the main cylinder hot.",
+      "zh-HK": "獨立冷凝器讓主汽缸保持高溫。",
+      "zh-CN": "独立冷凝器让主汽缸保持高温。"
+    },
+    "detail": {
+      "en": "Using less coal made steam economical for a wider range of customers.",
+      "zh-HK": "節煤使更多用戶能負擔蒸汽動力。",
+      "zh-CN": "节煤使更多用户能负担蒸汽动力。"
+    }
+  },
+  {
+    "id": "t5-liverpool-manchester-railway",
+    "grade": "s2",
+    "year": 1830,
+    "yearLabel": {
+      "en": "1830",
+      "zh-HK": "1830年",
+      "zh-CN": "1830年"
+    },
+    "title": {
+      "en": "Liverpool–Manchester railway",
+      "zh-HK": "利物浦至曼徹斯特鐵路",
+      "zh-CN": "利物浦至曼彻斯特铁路"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "industrial",
+    "background": {
+      "en": "A railway linked a seaport with a textile centre.",
+      "zh-HK": "鐵路連接海港和紡織中心。",
+      "zh-CN": "铁路连接海港和纺织中心。"
+    },
+    "detail": {
+      "en": "Predictable freight journeys helped firms coordinate deliveries of cotton and cloth.",
+      "zh-HK": "貨運時間較穩定，廠商方便調配棉花和布匹。",
+      "zh-CN": "货运时间较稳定，厂商方便调配棉花和布匹。"
+    }
+  },
+  {
+    "id": "t5-factory-act",
+    "grade": "s2",
+    "year": 1833,
+    "yearLabel": {
+      "en": "1833",
+      "zh-HK": "1833年",
+      "zh-CN": "1833年"
+    },
+    "title": {
+      "en": "Factory Act",
+      "zh-HK": "工廠法",
+      "zh-CN": "工厂法"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "industrial",
+    "background": {
+      "en": "Children worked long hours in textile mills.",
+      "zh-HK": "童工在紡織廠長時間工作。",
+      "zh-CN": "童工在纺织厂长时间工作。"
+    },
+    "detail": {
+      "en": "Britain restricted hours for young workers in certain mills and created inspectors to enforce rules.",
+      "zh-HK": "英國限制部分紡織廠年輕工人的工時，並設督察執法。",
+      "zh-CN": "英国限制部分纺织厂年轻工人的工时，并设督察执法。"
+    }
+  },
+  {
+    "id": "t5-tennis-court-oath",
+    "grade": "s2",
+    "year": 1789,
+    "yearLabel": {
+      "en": "1789",
+      "zh-HK": "1789年",
+      "zh-CN": "1789年"
+    },
+    "title": {
+      "en": "Tennis Court Oath",
+      "zh-HK": "網球場宣誓",
+      "zh-CN": "网球场宣誓"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "french-revolution",
+    "background": {
+      "en": "Delegates found their meeting room closed.",
+      "zh-HK": "代表發現會議室關閉。",
+      "zh-CN": "代表发现会议室关闭。"
+    },
+    "detail": {
+      "en": "They promised to remain together until France had a constitution, asserting authority beyond the king’s summons.",
+      "zh-HK": "他們誓言制憲前不解散，宣示超越國王召集權的權威。",
+      "zh-CN": "他们誓言制宪前不解散，宣示超越国王召集权的权威。"
+    }
+  },
+  {
+    "id": "t5-flight-to-varennes",
+    "grade": "s2",
+    "year": 1791,
+    "yearLabel": {
+      "en": "1791",
+      "zh-HK": "1791年",
+      "zh-CN": "1791年"
+    },
+    "title": {
+      "en": "Flight to Varennes",
+      "zh-HK": "瓦雷訥出逃",
+      "zh-CN": "瓦雷讷出逃"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "french-revolution",
+    "background": {
+      "en": "The royal family tried to leave Paris in secret.",
+      "zh-HK": "王室秘密離開巴黎。",
+      "zh-CN": "王室秘密离开巴黎。"
+    },
+    "detail": {
+      "en": "Their capture weakened public confidence that the king would accept constitutional limits.",
+      "zh-HK": "被捕削弱公眾對國王願意接受憲法限制的信心。",
+      "zh-CN": "被捕削弱公众对国王愿意接受宪法限制的信心。"
+    }
+  },
+  {
+    "id": "t5-republic-proclaimed",
+    "grade": "s2",
+    "year": 1792,
+    "yearLabel": {
+      "en": "1792",
+      "zh-HK": "1792年",
+      "zh-CN": "1792年"
+    },
+    "title": {
+      "en": "Republic proclaimed",
+      "zh-HK": "共和國成立",
+      "zh-CN": "共和国成立"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "french-revolution",
+    "background": {
+      "en": "France faced invasion and rumours of betrayal.",
+      "zh-HK": "法國面臨入侵和叛國傳聞。",
+      "zh-CN": "法国面临入侵和叛国传闻。"
+    },
+    "detail": {
+      "en": "The new Convention abolished monarchy and placed sovereignty with the nation.",
+      "zh-HK": "國民公會廢除君主制，主權歸於國民。",
+      "zh-CN": "国民公会废除君主制，主权归于国民。"
+    }
+  },
+  {
+    "id": "t5-fall-of-robespierre",
+    "grade": "s2",
+    "year": 1794,
+    "yearLabel": {
+      "en": "1794",
+      "zh-HK": "1794年",
+      "zh-CN": "1794年"
+    },
+    "title": {
+      "en": "Fall of Robespierre",
+      "zh-HK": "羅伯斯庇爾倒台",
+      "zh-CN": "罗伯斯庇尔倒台"
+    },
+    "era": {
+      "en": "The rise of modern Europe",
+      "zh-HK": "近代歐洲的興起",
+      "zh-CN": "近代欧洲的兴起"
+    },
+    "level": "supplement",
+    "topicId": "rise-of-modern-europe",
+    "noteAnchor": "french-revolution",
+    "background": {
+      "en": "Emergency tribunals had executed opponents.",
+      "zh-HK": "非常法庭處決反對者。",
+      "zh-CN": "非常法庭处决反对者。"
+    },
+    "detail": {
+      "en": "Fear among fellow revolutionaries helped bring down a leading defender of the Terror.",
+      "zh-HK": "其他革命者的恐懼促使恐怖統治主要支持者倒台。",
+      "zh-CN": "其他革命者的恐惧促使恐怖统治主要支持者倒台。"
+    }
+  },
+  {
+    "id": "t6-ceuta-taken",
+    "grade": "s2",
+    "year": 1415,
+    "yearLabel": {
+      "en": "1415",
+      "zh-HK": "1415年",
+      "zh-CN": "1415年"
+    },
+    "title": {
+      "en": "Ceuta taken",
+      "zh-HK": "攻佔休達",
+      "zh-CN": "攻占休达"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "reasons",
+    "background": {
+      "en": "Portugal seized a port facing Gibraltar.",
+      "zh-HK": "葡萄牙奪取直布羅陀對岸港口。",
+      "zh-CN": "葡萄牙夺取直布罗陀对岸港口。"
+    },
+    "detail": {
+      "en": "The conquest joined religious warfare with interest in North African trade.",
+      "zh-HK": "征服結合宗教戰爭與北非貿易利益。",
+      "zh-CN": "征服结合宗教战争与北非贸易利益。"
+    }
+  },
+  {
+    "id": "t6-dias-rounds-the-cape",
+    "grade": "s2",
+    "year": 1488,
+    "yearLabel": {
+      "en": "1488",
+      "zh-HK": "1488年",
+      "zh-CN": "1488年"
+    },
+    "title": {
+      "en": "Dias rounds the Cape",
+      "zh-HK": "迪亞士繞過好望角",
+      "zh-CN": "迪亚士绕过好望角"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "reasons",
+    "background": {
+      "en": "Portuguese sailors passed Africa’s southern tip.",
+      "zh-HK": "葡萄牙水手越過非洲南端。",
+      "zh-CN": "葡萄牙水手越过非洲南端。"
+    },
+    "detail": {
+      "en": "Winds offshore could offer a way around difficult coastal currents.",
+      "zh-HK": "外海風向有助避開難航的沿岸海流。",
+      "zh-CN": "外海风向有助避开难航的沿岸海流。"
+    }
+  },
+  {
+    "id": "t6-portuguese-viceroy",
+    "grade": "s2",
+    "year": 1505,
+    "yearLabel": {
+      "en": "1505",
+      "zh-HK": "1505年",
+      "zh-CN": "1505年"
+    },
+    "title": {
+      "en": "Portuguese viceroy",
+      "zh-HK": "葡萄牙總督",
+      "zh-CN": "葡萄牙总督"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "reasons",
+    "background": {
+      "en": "Lisbon appointed Francisco de Almeida to command its Indian Ocean network.",
+      "zh-HK": "里斯本任命阿爾梅達指揮印度洋網絡。",
+      "zh-CN": "里斯本任命阿尔梅达指挥印度洋网络。"
+    },
+    "detail": {
+      "en": "Ships could demand passes and tribute where naval force was effective.",
+      "zh-HK": "在海軍力量所及之處，船隊可要求出示通行證及繳納貢品。",
+      "zh-CN": "在海军力量所及之处，船队可要求出示通行证及缴纳贡品。"
+    }
+  },
+  {
+    "id": "t6-goa-seized",
+    "grade": "s2",
+    "year": 1510,
+    "yearLabel": {
+      "en": "1510",
+      "zh-HK": "1510年",
+      "zh-CN": "1510年"
+    },
+    "title": {
+      "en": "Goa seized",
+      "zh-HK": "攻佔果阿",
+      "zh-CN": "攻占果阿"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "reasons",
+    "background": {
+      "en": "Afonso de Albuquerque captured Goa with local help.",
+      "zh-HK": "阿爾布克爾克在當地人協助下奪得果阿。",
+      "zh-CN": "阿尔布克尔克在当地人协助下夺得果阿。"
+    },
+    "detail": {
+      "en": "The port became a centre of Portuguese government and missionary activity.",
+      "zh-HK": "港口成為葡萄牙行政及傳教中心。",
+      "zh-CN": "港口成为葡萄牙行政及传教中心。"
+    }
+  },
+  {
+    "id": "t6-treaty-of-tordesillas",
+    "grade": "s2",
+    "year": 1494,
+    "yearLabel": {
+      "en": "1494",
+      "zh-HK": "1494年",
+      "zh-CN": "1494年"
+    },
+    "title": {
+      "en": "Treaty of Tordesillas",
+      "zh-HK": "托德西利亞斯條約",
+      "zh-CN": "托德西利亚斯条约"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "policy-impact",
+    "background": {
+      "en": "Spain and Portugal agreed on a dividing line.",
+      "zh-HK": "西班牙和葡萄牙議定分界線。",
+      "zh-CN": "西班牙和葡萄牙议定分界线。"
+    },
+    "detail": {
+      "en": "Their claims ignored the rights of communities already living on the land.",
+      "zh-HK": "兩國聲索忽略當地原有社群的權利。",
+      "zh-CN": "两国声索忽略当地原有社群的权利。"
+    }
+  },
+  {
+    "id": "t6-cort-s-lands",
+    "grade": "s2",
+    "year": 1519,
+    "yearLabel": {
+      "en": "1519",
+      "zh-HK": "1519年",
+      "zh-CN": "1519年"
+    },
+    "title": {
+      "en": "Cortés lands",
+      "zh-HK": "科爾特斯登陸",
+      "zh-CN": "科尔特斯登陆"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "policy-impact",
+    "background": {
+      "en": "Spanish forces reached the Mexican coast.",
+      "zh-HK": "西班牙軍抵達墨西哥海岸。",
+      "zh-CN": "西班牙军抵达墨西哥海岸。"
+    },
+    "detail": {
+      "en": "Opponents of Mexica power offered information and military support for their own reasons.",
+      "zh-HK": "反對墨西加勢力的族群基於自身利益提供情報和軍援。",
+      "zh-CN": "反对墨西加势力的族群基于自身利益提供情报和军援。"
+    }
+  },
+  {
+    "id": "t6-tenochtitlan-falls",
+    "grade": "s2",
+    "year": 1521,
+    "yearLabel": {
+      "en": "1521",
+      "zh-HK": "1521年",
+      "zh-CN": "1521年"
+    },
+    "title": {
+      "en": "Tenochtitlan falls",
+      "zh-HK": "特諾奇蒂特蘭陷落",
+      "zh-CN": "特诺奇蒂特兰陷落"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "policy-impact",
+    "background": {
+      "en": "Siege and smallpox devastated the island city.",
+      "zh-HK": "圍城和天花重創島城。",
+      "zh-CN": "围城和天花重创岛城。"
+    },
+    "detail": {
+      "en": "Mexico City grew over the ruins and became a colonial capital.",
+      "zh-HK": "墨西哥城在廢墟上發展為殖民首都。",
+      "zh-CN": "墨西哥城在废墟上发展为殖民首都。"
+    }
+  },
+  {
+    "id": "t6-spanish-forces-enter-cuzco",
+    "grade": "s2",
+    "year": 1533,
+    "yearLabel": {
+      "en": "1533",
+      "zh-HK": "1533年",
+      "zh-CN": "1533年"
+    },
+    "title": {
+      "en": "Spanish forces enter Cuzco",
+      "zh-HK": "西班牙軍進入庫斯科",
+      "zh-CN": "西班牙军进入库斯科"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "policy-impact",
+    "background": {
+      "en": "A succession struggle had divided the Inca.",
+      "zh-HK": "繼承權之爭分裂印加。",
+      "zh-CN": "继承权之争分裂印加。"
+    },
+    "detail": {
+      "en": "Despite losing the capital, resistance continued from other centres.",
+      "zh-HK": "首都雖失，抵抗仍在其他據點持續。",
+      "zh-CN": "首都虽失，抵抗仍在其他据点持续。"
+    }
+  },
+  {
+    "id": "t6-luanda-founded",
+    "grade": "s2",
+    "year": 1576,
+    "yearLabel": {
+      "en": "1576",
+      "zh-HK": "1576年",
+      "zh-CN": "1576年"
+    },
+    "title": {
+      "en": "Luanda founded",
+      "zh-HK": "羅安達建城",
+      "zh-CN": "罗安达建城"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "policy-impact",
+    "background": {
+      "en": "Portugal established a settlement on the Angolan coast.",
+      "zh-HK": "葡人在安哥拉沿岸建立據點。",
+      "zh-CN": "葡人在安哥拉沿岸建立据点。"
+    },
+    "detail": {
+      "en": "The port became a major point of departure for forced crossings to Brazil.",
+      "zh-HK": "港口成為強迫人口渡海前往巴西的主要出發點。",
+      "zh-CN": "港口成为强迫人口渡海前往巴西的主要出发点。"
+    }
+  },
+  {
+    "id": "t6-revolt-in-saint-domingue",
+    "grade": "s2",
+    "year": 1791,
+    "yearLabel": {
+      "en": "1791",
+      "zh-HK": "1791年",
+      "zh-CN": "1791年"
+    },
+    "title": {
+      "en": "Revolt in Saint-Domingue",
+      "zh-HK": "聖多明各起義",
+      "zh-CN": "圣多明各起义"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "policy-impact",
+    "background": {
+      "en": "Enslaved workers rose against plantation rule.",
+      "zh-HK": "被奴役工人反抗種植園統治。",
+      "zh-CN": "被奴役工人反抗种植园统治。"
+    },
+    "detail": {
+      "en": "Their resistance transformed a colonial conflict into a struggle over freedom.",
+      "zh-HK": "抵抗把殖民衝突轉化為爭取自由的鬥爭。",
+      "zh-CN": "抵抗把殖民冲突转化为争取自由的斗争。"
+    }
+  },
+  {
+    "id": "t6-haiti-declares-independence",
+    "grade": "s2",
+    "year": 1804,
+    "yearLabel": {
+      "en": "1804",
+      "zh-HK": "1804年",
+      "zh-CN": "1804年"
+    },
+    "title": {
+      "en": "Haiti declares independence",
+      "zh-HK": "海地獨立",
+      "zh-CN": "海地独立"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "policy-impact",
+    "background": {
+      "en": "Revolutionary armies defeated an expedition sent by Napoleon.",
+      "zh-HK": "革命軍擊敗拿破崙遠征軍。",
+      "zh-CN": "革命军击败拿破仑远征军。"
+    },
+    "detail": {
+      "en": "A state governed by formerly enslaved people challenged Atlantic slave societies.",
+      "zh-HK": "由獲釋者治理的國家挑戰大西洋奴隸社會。",
+      "zh-CN": "由获释者治理的国家挑战大西洋奴隶社会。"
+    }
+  },
+  {
+    "id": "t6-brazil-abolishes-slavery",
+    "grade": "s2",
+    "year": 1888,
+    "yearLabel": {
+      "en": "1888",
+      "zh-HK": "1888年",
+      "zh-CN": "1888年"
+    },
+    "title": {
+      "en": "Brazil abolishes slavery",
+      "zh-HK": "巴西廢奴",
+      "zh-CN": "巴西废奴"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "policy-impact",
+    "background": {
+      "en": "Runaways and abolitionists undermined forced labour.",
+      "zh-HK": "逃亡者及廢奴者削弱強迫勞動制度。",
+      "zh-CN": "逃亡者及废奴者削弱强迫劳动制度。"
+    },
+    "detail": {
+      "en": "Legal freedom came without a general redistribution of land to freed families.",
+      "zh-HK": "法律自由未伴隨普遍向獲釋家庭分配土地。",
+      "zh-CN": "法律自由未伴随普遍向获释家庭分配土地。"
+    }
+  },
+  {
+    "id": "t6-capture-of-malacca",
+    "grade": "s2",
+    "year": 1511,
+    "yearLabel": {
+      "en": "1511",
+      "zh-HK": "1511年",
+      "zh-CN": "1511年"
+    },
+    "title": {
+      "en": "Capture of Malacca",
+      "zh-HK": "佔領馬六甲",
+      "zh-CN": "占领马六甲"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "east-asia",
+    "background": {
+      "en": "Portuguese ships seized a major strait port.",
+      "zh-HK": "葡萄牙船隊奪取海峽重要港口。",
+      "zh-CN": "葡萄牙船队夺取海峡重要港口。"
+    },
+    "detail": {
+      "en": "Competing merchants also redirected voyages through alternative harbours.",
+      "zh-HK": "競爭商人也把航線轉往其他港口。",
+      "zh-CN": "竞争商人也把航线转往其他港口。"
+    }
+  },
+  {
+    "id": "t6-portuguese-settlement-in-macao",
+    "grade": "s2",
+    "year": 1557,
+    "yearLabel": {
+      "en": "1557",
+      "zh-HK": "1557年",
+      "zh-CN": "1557年"
+    },
+    "title": {
+      "en": "Portuguese settlement in Macao",
+      "zh-HK": "葡人居澳",
+      "zh-CN": "葡人居澳"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "east-asia",
+    "background": {
+      "en": "Portuguese merchants gained a lasting base under Chinese authority.",
+      "zh-HK": "葡商在中國管轄下取得長期據點。",
+      "zh-CN": "葡商在中国管辖下取得长期据点。"
+    },
+    "detail": {
+      "en": "They linked Chinese silk with Japanese silver.",
+      "zh-HK": "他們把中國絲綢與日本白銀聯繫起來。",
+      "zh-CN": "他们把中国丝绸与日本白银联系起来。"
+    }
+  },
+  {
+    "id": "t6-portuguese-exclusion-from-japan",
+    "grade": "s2",
+    "year": 1639,
+    "yearLabel": {
+      "en": "1639",
+      "zh-HK": "1639年",
+      "zh-CN": "1639年"
+    },
+    "title": {
+      "en": "Portuguese exclusion from Japan",
+      "zh-HK": "日本禁葡船",
+      "zh-CN": "日本禁葡船"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "east-asia",
+    "background": {
+      "en": "Tokugawa officials feared missionary influence.",
+      "zh-HK": "德川官員憂慮傳教影響。",
+      "zh-CN": "德川官员忧虑传教影响。"
+    },
+    "detail": {
+      "en": "Restrictions targeted selected groups while Chinese trade continued.",
+      "zh-HK": "限制針對特定群體，對華交易仍繼續。",
+      "zh-CN": "限制针对特定群体，对华交易仍继续。"
+    }
+  },
+  {
+    "id": "t6-dutch-move-to-dejima",
+    "grade": "s2",
+    "year": 1641,
+    "yearLabel": {
+      "en": "1641",
+      "zh-HK": "1641年",
+      "zh-CN": "1641年"
+    },
+    "title": {
+      "en": "Dutch move to Dejima",
+      "zh-HK": "荷商遷出島",
+      "zh-CN": "荷商迁出岛"
+    },
+    "era": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲國家的殖民擴張",
+      "zh-CN": "欧洲国家的殖民扩张"
+    },
+    "level": "supplement",
+    "topicId": "european-colonial-expansion",
+    "noteAnchor": "east-asia",
+    "background": {
+      "en": "The Dutch factory moved from Hirado to Nagasaki.",
+      "zh-HK": "荷蘭商館從平戶移往長崎。",
+      "zh-CN": "荷兰商馆从平户移往长崎。"
+    },
+    "detail": {
+      "en": "Officials monitored exchange while books and instruments still entered Japan.",
+      "zh-HK": "官員監察交易，書籍和儀器仍傳入日本。",
+      "zh-CN": "官员监察交易，书籍和仪器仍传入日本。"
+    }
+  },
+  {
+    "id": "t7-stamp-act",
+    "grade": "s2",
+    "year": 1765,
+    "yearLabel": {
+      "en": "1765",
+      "zh-HK": "1765年",
+      "zh-CN": "1765年"
+    },
+    "title": {
+      "en": "Stamp Act",
+      "zh-HK": "印花稅法",
+      "zh-CN": "印花税法"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "american-revolution",
+    "background": {
+      "en": "Britain sought revenue after war with France.",
+      "zh-HK": "英國與法國作戰後尋求收入。",
+      "zh-CN": "英国与法国作战后寻求收入。"
+    },
+    "detail": {
+      "en": "A duty on printed materials affected lawyers and publishers as well as merchants.",
+      "zh-HK": "印刷品徵稅影響律師、出版商和商人。",
+      "zh-CN": "印刷品征税影响律师、出版商和商人。"
+    }
+  },
+  {
+    "id": "t7-tea-destroyed-in-boston",
+    "grade": "s2",
+    "year": 1773,
+    "yearLabel": {
+      "en": "1773",
+      "zh-HK": "1773年",
+      "zh-CN": "1773年"
+    },
+    "title": {
+      "en": "Tea destroyed in Boston",
+      "zh-HK": "波士頓毀茶",
+      "zh-CN": "波士顿毁茶"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "american-revolution",
+    "background": {
+      "en": "Colonists opposed a privileged tea company and Parliament’s tax.",
+      "zh-HK": "殖民地居民反對茶商特權和國會稅項。",
+      "zh-CN": "殖民地居民反对茶商特权和国会税项。"
+    },
+    "detail": {
+      "en": "Destroying cargo invited punishment of the port.",
+      "zh-HK": "毀貨引來對港口的懲罰。",
+      "zh-CN": "毁货引来对港口的惩罚。"
+    }
+  },
+  {
+    "id": "t7-first-continental-congress",
+    "grade": "s2",
+    "year": 1774,
+    "yearLabel": {
+      "en": "1774",
+      "zh-HK": "1774年",
+      "zh-CN": "1774年"
+    },
+    "title": {
+      "en": "First Continental Congress",
+      "zh-HK": "第一次大陸會議",
+      "zh-CN": "第一次大陆会议"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "american-revolution",
+    "background": {
+      "en": "Britain closed Boston harbour to most traffic.",
+      "zh-HK": "英國封鎖波士頓港大部分交通。",
+      "zh-CN": "英国封锁波士顿港大部分交通。"
+    },
+    "detail": {
+      "en": "Delegates coordinated economic pressure across colonies with different interests.",
+      "zh-HK": "代表協調利益不同的殖民地施加經濟壓力。",
+      "zh-CN": "代表协调利益不同的殖民地施加经济压力。"
+    }
+  },
+  {
+    "id": "t7-lexington-and-concord",
+    "grade": "s2",
+    "year": 1775,
+    "yearLabel": {
+      "en": "1775",
+      "zh-HK": "1775年",
+      "zh-CN": "1775年"
+    },
+    "title": {
+      "en": "Lexington and Concord",
+      "zh-HK": "萊克星頓和康科德",
+      "zh-CN": "莱克星顿和康科德"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "american-revolution",
+    "background": {
+      "en": "British troops sought colonial military stores.",
+      "zh-HK": "英軍搜尋殖民地軍需。",
+      "zh-CN": "英军搜寻殖民地军需。"
+    },
+    "detail": {
+      "en": "Fighting with local militia moved the dispute from petitions to war.",
+      "zh-HK": "與民兵交火令爭議由請願轉為戰爭。",
+      "zh-CN": "与民兵交火令争议由请愿转为战争。"
+    }
+  },
+  {
+    "id": "t7-saratoga",
+    "grade": "s2",
+    "year": 1777,
+    "yearLabel": {
+      "en": "1777",
+      "zh-HK": "1777年",
+      "zh-CN": "1777年"
+    },
+    "title": {
+      "en": "Saratoga",
+      "zh-HK": "薩拉托加戰役",
+      "zh-CN": "萨拉托加战役"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "american-revolution",
+    "background": {
+      "en": "British forces surrendered in the Hudson valley.",
+      "zh-HK": "英軍在哈得遜河谷投降。",
+      "zh-CN": "英军在哈得逊河谷投降。"
+    },
+    "detail": {
+      "en": "The result persuaded French leaders that an American alliance could weaken Britain.",
+      "zh-HK": "戰果讓法國領袖相信聯美可削弱英國。",
+      "zh-CN": "战果让法国领袖相信联美可削弱英国。"
+    }
+  },
+  {
+    "id": "t7-french-alliance",
+    "grade": "s2",
+    "year": 1778,
+    "yearLabel": {
+      "en": "1778",
+      "zh-HK": "1778年",
+      "zh-CN": "1778年"
+    },
+    "title": {
+      "en": "French alliance",
+      "zh-HK": "法美結盟",
+      "zh-CN": "法美结盟"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "american-revolution",
+    "background": {
+      "en": "France recognised the United States and concluded treaties.",
+      "zh-HK": "法國承認美國並締約。",
+      "zh-CN": "法国承认美国并缔约。"
+    },
+    "detail": {
+      "en": "Money, weapons and naval support widened the war.",
+      "zh-HK": "資金、武器及海軍支援擴大戰爭。",
+      "zh-CN": "资金、武器及海军支援扩大战争。"
+    }
+  },
+  {
+    "id": "t7-yorktown-surrender",
+    "grade": "s2",
+    "year": 1781,
+    "yearLabel": {
+      "en": "1781",
+      "zh-HK": "1781年",
+      "zh-CN": "1781年"
+    },
+    "title": {
+      "en": "Yorktown surrender",
+      "zh-HK": "約克鎮投降",
+      "zh-CN": "约克镇投降"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "american-revolution",
+    "background": {
+      "en": "Cornwallis was trapped in Virginia.",
+      "zh-HK": "康沃利斯在維珍尼亞被圍。",
+      "zh-CN": "康沃利斯在维珍尼亚被围。"
+    },
+    "detail": {
+      "en": "Defeat weakened British political support for continuing major campaigns.",
+      "zh-HK": "失敗削弱英國繼續大型戰役的政治支持。",
+      "zh-CN": "失败削弱英国继续大型战役的政治支持。"
+    }
+  },
+  {
+    "id": "t7-treaty-of-paris",
+    "grade": "s2",
+    "year": 1783,
+    "yearLabel": {
+      "en": "1783",
+      "zh-HK": "1783年",
+      "zh-CN": "1783年"
+    },
+    "title": {
+      "en": "Treaty of Paris",
+      "zh-HK": "巴黎條約",
+      "zh-CN": "巴黎条约"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "american-revolution",
+    "background": {
+      "en": "Britain recognised American independence.",
+      "zh-HK": "英國承認美國獨立。",
+      "zh-CN": "英国承认美国独立。"
+    },
+    "detail": {
+      "en": "New boundaries reached the Mississippi despite the claims of Indigenous nations.",
+      "zh-HK": "新邊界達密西西比河，忽略原住民族的聲索。",
+      "zh-CN": "新边界达密西西比河，忽略原住民族的声索。"
+    }
+  },
+  {
+    "id": "t7-lewis-and-clark-depart",
+    "grade": "s2",
+    "year": 1804,
+    "yearLabel": {
+      "en": "1804",
+      "zh-HK": "1804年",
+      "zh-CN": "1804年"
+    },
+    "title": {
+      "en": "Lewis and Clark depart",
+      "zh-HK": "路易斯與克拉克出發",
+      "zh-CN": "路易斯与克拉克出发"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "expansion-monroe",
+    "background": {
+      "en": "A federal expedition explored the Louisiana Purchase and beyond.",
+      "zh-HK": "聯邦遠征隊探索路易斯安那購地及更遠地區。",
+      "zh-CN": "联邦远征队探索路易斯安那购地及更远地区。"
+    },
+    "detail": {
+      "en": "Indigenous guides and interpreters helped travellers obtain supplies and geographical knowledge.",
+      "zh-HK": "原住民嚮導和傳譯協助取得補給及地理知識。",
+      "zh-CN": "原住民向导和传译协助取得补给及地理知识。"
+    }
+  },
+  {
+    "id": "t7-indian-removal-act",
+    "grade": "s2",
+    "year": 1830,
+    "yearLabel": {
+      "en": "1830",
+      "zh-HK": "1830年",
+      "zh-CN": "1830年"
+    },
+    "title": {
+      "en": "Indian Removal Act",
+      "zh-HK": "印第安人遷移法",
+      "zh-CN": "印第安人迁移法"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "expansion-monroe",
+    "background": {
+      "en": "Congress authorised negotiations for forced displacement westwards.",
+      "zh-HK": "國會授權談判迫使原住民西遷。",
+      "zh-CN": "国会授权谈判迫使原住民西迁。"
+    },
+    "detail": {
+      "en": "Pressure for cotton land threatened communities in the Southeast.",
+      "zh-HK": "棉田需求威脅東南部社群。",
+      "zh-CN": "棉田需求威胁东南部社群。"
+    }
+  },
+  {
+    "id": "t7-cherokee-removal",
+    "grade": "s2",
+    "year": 1838,
+    "yearLabel": {
+      "en": "1838",
+      "zh-HK": "1838年",
+      "zh-CN": "1838年"
+    },
+    "title": {
+      "en": "Cherokee removal",
+      "zh-HK": "切羅基人被遷",
+      "zh-CN": "切罗基人被迁"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "expansion-monroe",
+    "background": {
+      "en": "Federal forces expelled Cherokee families from their homelands.",
+      "zh-HK": "聯邦軍把切羅基家庭趕離故土。",
+      "zh-CN": "联邦军把切罗基家庭赶离故土。"
+    },
+    "detail": {
+      "en": "Disease, cold and shortages caused thousands of deaths along the Trail of Tears.",
+      "zh-HK": "疾病、嚴寒及物資短缺令數千人死於血淚之路。",
+      "zh-CN": "疾病、严寒及物资短缺令数千人死于血泪之路。"
+    }
+  },
+  {
+    "id": "t7-treaty-of-guadalupe-hidalgo",
+    "grade": "s2",
+    "year": 1848,
+    "yearLabel": {
+      "en": "1848",
+      "zh-HK": "1848年",
+      "zh-CN": "1848年"
+    },
+    "title": {
+      "en": "Treaty of Guadalupe Hidalgo",
+      "zh-HK": "瓜達盧佩伊達爾戈條約",
+      "zh-CN": "瓜达卢佩伊达尔戈条约"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "expansion-monroe",
+    "background": {
+      "en": "Mexico ceded extensive western territory after defeat.",
+      "zh-HK": "墨西哥戰敗割讓大片西部領土。",
+      "zh-CN": "墨西哥战败割让大片西部领土。"
+    },
+    "detail": {
+      "en": "Dispute over extending slavery into new lands deepened sectional divisions.",
+      "zh-HK": "奴隸制應否擴展至新領土的爭論加深地區分裂。",
+      "zh-CN": "奴隶制应否扩展至新领土的争论加深地区分裂。"
+    }
+  },
+  {
+    "id": "t7-gold-rush-migration",
+    "grade": "s2",
+    "year": 1849,
+    "yearLabel": {
+      "en": "1849",
+      "zh-HK": "1849年",
+      "zh-CN": "1849年"
+    },
+    "title": {
+      "en": "Gold Rush migration",
+      "zh-HK": "淘金移民",
+      "zh-CN": "淘金移民"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "chinese-labourers",
+    "background": {
+      "en": "News of California gold attracted migrants across the Pacific.",
+      "zh-HK": "加州金礦消息吸引移民橫渡太平洋。",
+      "zh-CN": "加州金矿消息吸引移民横渡太平洋。"
+    },
+    "detail": {
+      "en": "Mining camps offered opportunities alongside new taxes and racial violence.",
+      "zh-HK": "礦區既有機會，也有新稅和種族暴力。",
+      "zh-CN": "矿区既有机会，也有新税和种族暴力。"
+    }
+  },
+  {
+    "id": "t7-railroad-strike",
+    "grade": "s2",
+    "year": 1867,
+    "yearLabel": {
+      "en": "1867",
+      "zh-HK": "1867年",
+      "zh-CN": "1867年"
+    },
+    "title": {
+      "en": "Railroad strike",
+      "zh-HK": "鐵路罷工",
+      "zh-CN": "铁路罢工"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "chinese-labourers",
+    "background": {
+      "en": "Thousands of Chinese railroad workers demanded better wages and hours.",
+      "zh-HK": "數千華工爭取改善工資及工時。",
+      "zh-CN": "数千华工争取改善工资及工时。"
+    },
+    "detail": {
+      "en": "Contractors cut supplies and isolated camps made it difficult to sustain the strike.",
+      "zh-HK": "承包商截斷補給，工地偏僻令罷工難以持續。",
+      "zh-CN": "承包商截断补给，工地偏僻令罢工难以持续。"
+    }
+  },
+  {
+    "id": "t7-yick-wo-decision",
+    "grade": "s2",
+    "year": 1886,
+    "yearLabel": {
+      "en": "1886",
+      "zh-HK": "1886年",
+      "zh-CN": "1886年"
+    },
+    "title": {
+      "en": "Yick Wo decision",
+      "zh-HK": "益和案判決",
+      "zh-CN": "益和案判决"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "chinese-labourers",
+    "background": {
+      "en": "San Francisco applied laundry regulations unevenly.",
+      "zh-HK": "三藩市不平等執行洗衣店規例。",
+      "zh-CN": "三藩市不平等执行洗衣店规例。"
+    },
+    "detail": {
+      "en": "The Supreme Court held that equal protection covered persons regardless of citizenship.",
+      "zh-HK": "最高法院判定平等保護適用於所有人，不論是否公民。",
+      "zh-CN": "最高法院判定平等保护适用于所有人，不论是否公民。"
+    }
+  },
+  {
+    "id": "t7-wong-kim-ark-decision",
+    "grade": "s2",
+    "year": 1898,
+    "yearLabel": {
+      "en": "1898",
+      "zh-HK": "1898年",
+      "zh-CN": "1898年"
+    },
+    "title": {
+      "en": "Wong Kim Ark decision",
+      "zh-HK": "黃金德案判決",
+      "zh-CN": "黄金德案判决"
+    },
+    "era": {
+      "en": "The founding and development of the United States",
+      "zh-HK": "美國的成立及發展",
+      "zh-CN": "美国的成立及发展"
+    },
+    "level": "supplement",
+    "topicId": "united-states",
+    "noteAnchor": "chinese-labourers",
+    "background": {
+      "en": "Officials denied entry to a US-born man of Chinese parentage.",
+      "zh-HK": "官員拒絕美國出生的華人入境。",
+      "zh-CN": "官员拒绝美国出生的华人入境。"
+    },
+    "detail": {
+      "en": "The Supreme Court confirmed his citizenship under the Fourteenth Amendment.",
+      "zh-HK": "最高法院按第十四修正案確認其公民身分。",
+      "zh-CN": "最高法院按第十四修正案确认其公民身分。"
+    }
   }
 ]

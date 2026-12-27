@@ -504,5 +504,382 @@
         "zh-CN": "交代帐目"
       }
     }
+  },
+  {
+    "id": "t5-sequence-0",
+    "topicId": "rise-of-modern-europe",
+    "section": "renaissance",
+    "kind": "sequence",
+    "title": {
+      "en": "Cities of print",
+      "zh-HK": "印刷城市",
+      "zh-CN": "印刷城市"
+    },
+    "caption": {
+      "en": "How could an idea travel beyond a patron’s court?",
+      "zh-HK": "觀念如何越出贊助者的宮廷？",
+      "zh-CN": "观念如何越出赞助者的宫廷？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Books moved along trade routes between Mainz, Venice and northern markets. Printers could sell hundreds of copies of one edition.",
+        "zh-HK": "書籍沿美因茨、威尼斯和北方市場的商路流通，印刷商一版可售數百本。",
+        "zh-CN": "书籍沿美因茨、威尼斯和北方市场的商路流通，印刷商一版可售数百本。"
+      }
+    },
+    "events": [
+      "t5-florence-baptistery-competition",
+      "t5-gutenberg-bible",
+      "t5-printing-in-venice",
+      "t5-portable-classics"
+    ]
+  },
+  {
+    "id": "t5-sequence-1",
+    "topicId": "rise-of-modern-europe",
+    "section": "reformation",
+    "kind": "sequence",
+    "title": {
+      "en": "Reforming the Church",
+      "zh-HK": "教會改革",
+      "zh-CN": "教会改革"
+    },
+    "caption": {
+      "en": "Why did reform develop differently across Europe?",
+      "zh-HK": "歐洲各地改革為何不同？",
+      "zh-CN": "欧洲各地改革为何不同？"
+    },
+    "labels": {
+      "answer": {
+        "en": "In German lands territorial princes made choices while England’s monarch used Parliament to change religious authority.",
+        "zh-HK": "德意志地區由諸侯作選擇，英格蘭君主則利用國會改變宗教權威。",
+        "zh-CN": "德意志地区由诸侯作选择，英格兰君主则利用国会改变宗教权威。"
+      }
+    },
+    "events": [
+      "t5-diet-of-worms",
+      "t5-act-of-supremacy",
+      "t5-council-of-trent-opens",
+      "t5-peace-of-augsburg"
+    ]
+  },
+  {
+    "id": "t5-sequence-2",
+    "topicId": "rise-of-modern-europe",
+    "section": "science-enlightenment",
+    "kind": "sequence",
+    "title": {
+      "en": "Testing the heavens",
+      "zh-HK": "觀測天體",
+      "zh-CN": "观测天体"
+    },
+    "caption": {
+      "en": "Why compare records from distant cities?",
+      "zh-HK": "為何要比較各城觀測紀錄？",
+      "zh-CN": "为何要比较各城观测纪录？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Independent observations in different places help identify errors in instruments and calculations.",
+        "zh-HK": "各地獨立觀測有助找出儀器和計算的誤差。",
+        "zh-CN": "各地独立观测有助找出仪器和计算的误差。"
+      }
+    },
+    "events": [
+      "t5-copernicus-publishes",
+      "t5-kepler-s-new-astronomy",
+      "t5-starry-messenger",
+      "t5-principia-published"
+    ]
+  },
+  {
+    "id": "t5-sequence-3",
+    "topicId": "rise-of-modern-europe",
+    "section": "industrial",
+    "kind": "sequence",
+    "title": {
+      "en": "Power and production",
+      "zh-HK": "動力與生產",
+      "zh-CN": "动力与生产"
+    },
+    "caption": {
+      "en": "How did steam change the choice of factory site?",
+      "zh-HK": "蒸汽怎樣改變廠址選擇？",
+      "zh-CN": "蒸汽怎样改变厂址选择？"
+    },
+    "labels": {
+      "answer": {
+        "en": "A reliable coal supply could replace a fast stream. Proximity to a port, canal or railway then mattered for bulky fuel.",
+        "zh-HK": "穩定煤源可取代急流，因燃料笨重，鄰近港口、運河或鐵路便很重要。",
+        "zh-CN": "稳定煤源可取代急流，因燃料笨重，邻近港口、运河或铁路便很重要。"
+      }
+    },
+    "events": [
+      "t5-newcomen-engine",
+      "t5-watt-s-patent",
+      "t5-liverpool-manchester-railway",
+      "t5-factory-act"
+    ]
+  },
+  {
+    "id": "t5-sequence-4",
+    "topicId": "rise-of-modern-europe",
+    "section": "french-revolution",
+    "kind": "sequence",
+    "title": {
+      "en": "Revolution and war",
+      "zh-HK": "革命與戰爭",
+      "zh-CN": "革命与战争"
+    },
+    "caption": {
+      "en": "Why did the fate of a royal family concern neighbouring states?",
+      "zh-HK": "王室命運為何牽動鄰國？",
+      "zh-CN": "王室命运为何牵动邻国？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Rulers feared revolutionary ideas at home and saw opportunities to influence France. Warfare then deepened suspicion inside France.",
+        "zh-HK": "君主既怕革命思想傳入，又見干預法國的機會。戰爭反過來加深法國內部猜疑。",
+        "zh-CN": "君主既怕革命思想传入，又见干预法国的机会。战争反过来加深法国内部猜疑。"
+      }
+    },
+    "events": [
+      "t5-tennis-court-oath",
+      "t5-flight-to-varennes",
+      "t5-republic-proclaimed",
+      "t5-fall-of-robespierre"
+    ]
+  },
+  {
+    "id": "t6-sequence-0",
+    "topicId": "european-colonial-expansion",
+    "section": "reasons",
+    "kind": "sequence",
+    "title": {
+      "en": "Rounding Africa",
+      "zh-HK": "繞過非洲",
+      "zh-CN": "绕过非洲"
+    },
+    "caption": {
+      "en": "Why were coastal bases so valuable on the route to India?",
+      "zh-HK": "前往印度途中沿岸據點為何重要？",
+      "zh-CN": "前往印度途中沿岸据点为何重要？"
+    },
+    "labels": {
+      "answer": {
+        "en": "A ship needed fresh water, repairs and local pilots. A string of bases could support sea power without controlling entire continents.",
+        "zh-HK": "船隻需要淡水、維修及當地領航員。沿岸據點可支援海權，無須管治整片大陸。",
+        "zh-CN": "船只需要淡水、维修及当地领航员。沿岸据点可支援海权，无须管治整片大陆。"
+      }
+    },
+    "events": [
+      "t6-ceuta-taken",
+      "t6-dias-rounds-the-cape",
+      "t6-portuguese-viceroy",
+      "t6-goa-seized"
+    ]
+  },
+  {
+    "id": "t6-sequence-1",
+    "topicId": "european-colonial-expansion",
+    "section": "policy-impact",
+    "kind": "sequence",
+    "title": {
+      "en": "Conquest in the Americas",
+      "zh-HK": "征服美洲",
+      "zh-CN": "征服美洲"
+    },
+    "caption": {
+      "en": "Why could control of a capital matter to a small invading army?",
+      "zh-HK": "奪取首都為何對小型入侵軍重要？",
+      "zh-CN": "夺取首都为何对小型入侵军重要？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Capturing tribute networks gave access to food and labour. Success still depended on local allies and resistance varied by region.",
+        "zh-HK": "控制貢賦網絡可取得糧食及人力。成功仍取決於當地盟友，各區抵抗程度有別。",
+        "zh-CN": "控制贡赋网络可取得粮食及人力。成功仍取决于当地盟友，各区抵抗程度有别。"
+      }
+    },
+    "events": [
+      "t6-treaty-of-tordesillas",
+      "t6-cort-s-lands",
+      "t6-tenochtitlan-falls",
+      "t6-spanish-forces-enter-cuzco"
+    ]
+  },
+  {
+    "id": "t6-sequence-2",
+    "topicId": "european-colonial-expansion",
+    "section": "policy-impact",
+    "kind": "sequence",
+    "title": {
+      "en": "Atlantic slavery and freedom",
+      "zh-HK": "大西洋奴役與自由",
+      "zh-CN": "大西洋奴役与自由"
+    },
+    "caption": {
+      "en": "Why would ending the slave trade leave people enslaved?",
+      "zh-HK": "為何終止奴隸貿易後仍有人被奴役？",
+      "zh-CN": "为何终止奴隶贸易后仍有人被奴役？"
+    },
+    "labels": {
+      "answer": {
+        "en": "A ban on shipping people across the ocean could leave ownership laws inside colonies unchanged. Emancipation required further action.",
+        "zh-HK": "禁止跨洋販運未必改變殖民地內的所有權法例。解放奴隸需要進一步行動。",
+        "zh-CN": "禁止跨洋贩运未必改变殖民地内的所有权法例。解放奴隶需要进一步行动。"
+      }
+    },
+    "events": [
+      "t6-luanda-founded",
+      "t6-revolt-in-saint-domingue",
+      "t6-haiti-declares-independence",
+      "t6-brazil-abolishes-slavery"
+    ]
+  },
+  {
+    "id": "t6-sequence-3",
+    "topicId": "european-colonial-expansion",
+    "section": "east-asia",
+    "kind": "sequence",
+    "title": {
+      "en": "Controlled exchange in Asia",
+      "zh-HK": "亞洲的受控交流",
+      "zh-CN": "亚洲的受控交流"
+    },
+    "caption": {
+      "en": "Why did limiting entry to a few ports matter?",
+      "zh-HK": "為何限制商人只能在少數港口進出？",
+      "zh-CN": "为何限制商人只能在少数港口进出？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Officials could monitor merchants and collect duties at selected ports. Traders still moved goods and ideas through those openings.",
+        "zh-HK": "官員可在指定口岸監察商人及徵稅，商人仍可經這些渠道傳播貨品及思想。",
+        "zh-CN": "官员可在指定口岸监察商人及征税，商人仍可经这些渠道传播货品及思想。"
+      }
+    },
+    "events": [
+      "t6-capture-of-malacca",
+      "t6-portuguese-settlement-in-macao",
+      "t6-portuguese-exclusion-from-japan",
+      "t6-dutch-move-to-dejima"
+    ]
+  },
+  {
+    "id": "t7-sequence-0",
+    "topicId": "united-states",
+    "section": "american-revolution",
+    "kind": "sequence",
+    "title": {
+      "en": "A rebellion takes shape",
+      "zh-HK": "反抗的形成",
+      "zh-CN": "反抗的形成"
+    },
+    "caption": {
+      "en": "Why did ports become centres of protest?",
+      "zh-HK": "港口何以成為抗議中心？",
+      "zh-CN": "港口何以成为抗议中心？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Taxes affected imported goods directly and ships carried news between colonies. Ports combined economic grievances with rapid communication.",
+        "zh-HK": "稅項直接影響進口貨，船隻在各殖民地間傳遞消息。港口兼具經濟不滿與快捷通訊。",
+        "zh-CN": "税项直接影响进口货，船只在各殖民地间传递消息。港口兼具经济不满与快捷通讯。"
+      }
+    },
+    "events": [
+      "t7-stamp-act",
+      "t7-tea-destroyed-in-boston",
+      "t7-first-continental-congress",
+      "t7-lexington-and-concord"
+    ]
+  },
+  {
+    "id": "t7-sequence-1",
+    "topicId": "united-states",
+    "section": "american-revolution",
+    "kind": "sequence",
+    "title": {
+      "en": "An international war",
+      "zh-HK": "國際化的戰爭",
+      "zh-CN": "国际化的战争"
+    },
+    "caption": {
+      "en": "Why was a fleet decisive at Yorktown?",
+      "zh-HK": "為何艦隊在約克鎮起決定作用？",
+      "zh-CN": "为何舰队在约克镇起决定作用？"
+    },
+    "labels": {
+      "answer": {
+        "en": "French naval control blocked British rescue by sea while American and French forces closed the land routes.",
+        "zh-HK": "法國海軍阻止英方從海上救援，美法聯軍則封鎖陸路。",
+        "zh-CN": "法国海军阻止英方从海上救援，美法联军则封锁陆路。"
+      }
+    },
+    "events": [
+      "t7-saratoga",
+      "t7-french-alliance",
+      "t7-yorktown-surrender",
+      "t7-treaty-of-paris"
+    ]
+  },
+  {
+    "id": "t7-sequence-2",
+    "topicId": "united-states",
+    "section": "expansion-monroe",
+    "kind": "sequence",
+    "title": {
+      "en": "Expansion and displacement",
+      "zh-HK": "擴張與流離",
+      "zh-CN": "扩张与流离"
+    },
+    "caption": {
+      "en": "How did an expanding frontier change who controlled land?",
+      "zh-HK": "邊疆擴展如何改變土地控制權？",
+      "zh-CN": "边疆扩展如何改变土地控制权？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Federal treaties and laws opened territory for settlers while many Indigenous communities lost land and freedom of movement.",
+        "zh-HK": "聯邦條約和法例讓移民取得土地，許多原住社群卻失去土地和行動自由。",
+        "zh-CN": "联邦条约和法例让移民取得土地，许多原住社群却失去土地和行动自由。"
+      }
+    },
+    "events": [
+      "t7-lewis-and-clark-depart",
+      "t7-indian-removal-act",
+      "t7-cherokee-removal",
+      "t7-treaty-of-guadalupe-hidalgo"
+    ]
+  },
+  {
+    "id": "t7-sequence-3",
+    "topicId": "united-states",
+    "section": "chinese-labourers",
+    "kind": "sequence",
+    "title": {
+      "en": "Work and citizenship",
+      "zh-HK": "工作與公民權",
+      "zh-CN": "工作与公民权"
+    },
+    "caption": {
+      "en": "Why compare work sites with court records?",
+      "zh-HK": "為何要比較工地與法庭紀錄？",
+      "zh-CN": "为何要比较工地与法庭纪录？"
+    },
+    "labels": {
+      "answer": {
+        "en": "Railways reveal demand for Chinese labour. Court disputes reveal different rules governing residence, entry and citizenship.",
+        "zh-HK": "鐵路反映華工需求，訴訟揭示居留、入境和公民權受不同規則管限。",
+        "zh-CN": "铁路反映华工需求，诉讼揭示居留、入境和公民权受不同规则管限。"
+      }
+    },
+    "events": [
+      "t7-gold-rush-migration",
+      "t7-railroad-strike",
+      "t7-yick-wo-decision",
+      "t7-wong-kim-ark-decision"
+    ]
   }
 ]

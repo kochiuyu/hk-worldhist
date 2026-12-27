@@ -25,3 +25,9 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Expanded Topics 1–4 with 77 more images, 32 people, 64 dated events in 16 illustrated chronological sequences, 16 locator maps and four written enquiries. Added links from the new glossary entries to their source studies.
 - Updated the position and disputed dating of Wong Tei Tung near Sham Chung (see Tracey L-D Lu, *Report on the Date of the Wong Tei Tung Archaeological Assemblage*, 2007). The original one-off Python seed scripts predate this work. Edit the JSON files directly to preserve the expanded curriculum.
 - Build produced 568 pages, with 24,961 fragment links checked.
+
+## S2 Europe, revolutions and colonial expansion
+
+- Verified the S1 release 2052a72 on all three public sites.
+- Expanded Topics 5–7 with source studies, people, maps, explanatory sequences and written investigations. Coverage includes printing, industrial labour, colonial commerce, slavery and independence.
+- Checks passed for 652 pages and 29,578 fragment links. Chromium checks passed at all three test widths.

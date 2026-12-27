@@ -379,7 +379,8 @@
       "zh-HK": "好望角。",
       "zh-CN": "好望角。"
     },
-    "noteAnchor": "reasons"
+    "noteAnchor": "reasons",
+    "portrait": "t6-source-610"
   },
   {
     "id": "george-washington",
@@ -918,5 +919,685 @@
     },
     "noteAnchor": "colonial-rule",
     "portrait": "t8-source-81"
+  },
+  {
+    "id": "pico",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Pico della Mirandola",
+      "zh-HK": "皮科",
+      "zh-CN": "皮科"
+    },
+    "dates": {
+      "en": "1463–1494",
+      "zh-HK": "1463–1494",
+      "zh-CN": "1463–1494"
+    },
+    "role": {
+      "en": "Humanist scholar",
+      "zh-HK": "人文學者",
+      "zh-CN": "人文学者"
+    },
+    "significance": {
+      "en": "His proposed debate brought together ideas from several traditions. Church objections reveal limits on intellectual freedom.",
+      "zh-HK": "他提議辯論不同傳統的思想，教會反對顯示思想自由的界限。",
+      "zh-CN": "他提议辩论不同传统的思想，教会反对显示思想自由的界限。"
+    },
+    "noteAnchor": "renaissance",
+    "portrait": "t5-source-544"
+  },
+  {
+    "id": "lorenzo",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Lorenzo de’ Medici",
+      "zh-HK": "羅倫素",
+      "zh-CN": "罗伦素"
+    },
+    "dates": {
+      "en": "1449–1492",
+      "zh-HK": "1449–1492",
+      "zh-CN": "1449–1492"
+    },
+    "role": {
+      "en": "Florentine political leader",
+      "zh-HK": "佛羅倫斯政治領袖",
+      "zh-CN": "佛罗伦斯政治领袖"
+    },
+    "significance": {
+      "en": "He cultivated writers and artists while governing through family connections. Cultural prestige helped sustain political influence.",
+      "zh-HK": "他透過家族關係執政，培養作家及藝術家，以文化聲望維持政治影響力。",
+      "zh-CN": "他透过家族关系执政，培养作家及艺术家，以文化声望维持政治影响力。"
+    },
+    "noteAnchor": "renaissance",
+    "portrait": "t5-source-551"
+  },
+  {
+    "id": "gutenberg",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Johannes Gutenberg",
+      "zh-HK": "古騰堡",
+      "zh-CN": "古腾堡"
+    },
+    "dates": {
+      "en": "~1400–1468",
+      "zh-HK": "~1400–1468",
+      "zh-CN": "~1400–1468"
+    },
+    "role": {
+      "en": "Mainz printer",
+      "zh-HK": "美因茨印刷家",
+      "zh-CN": "美因茨印刷家"
+    },
+    "significance": {
+      "en": "He combined metal type, ink and a press to produce books in Europe. Movable type already had a long history in East Asia.",
+      "zh-HK": "他結合金屬活字、油墨和印刷機製書。東亞早已有悠久活字史。",
+      "zh-CN": "他结合金属活字、油墨和印刷机制书。东亚早已有悠久活字史。"
+    },
+    "noteAnchor": "reformation"
+  },
+  {
+    "id": "calvin",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "John Calvin",
+      "zh-HK": "加爾文",
+      "zh-CN": "加尔文"
+    },
+    "dates": {
+      "en": "1509–1564",
+      "zh-HK": "1509–1564",
+      "zh-CN": "1509–1564"
+    },
+    "role": {
+      "en": "Genevan reformer",
+      "zh-HK": "日內瓦改革家",
+      "zh-CN": "日内瓦改革家"
+    },
+    "significance": {
+      "en": "His teaching and church organisation influenced Protestant communities in France, Scotland and the Netherlands.",
+      "zh-HK": "他的教導及教會組織影響法國、蘇格蘭及荷蘭的新教社群。",
+      "zh-CN": "他的教导及教会组织影响法国、苏格兰及荷兰的新教社群。"
+    },
+    "noteAnchor": "reformation"
+  },
+  {
+    "id": "copernicus",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Nicolaus Copernicus",
+      "zh-HK": "哥白尼",
+      "zh-CN": "哥白尼"
+    },
+    "dates": {
+      "en": "1473–1543",
+      "zh-HK": "1473–1543",
+      "zh-CN": "1473–1543"
+    },
+    "role": {
+      "en": "Astronomer",
+      "zh-HK": "天文學家",
+      "zh-CN": "天文学家"
+    },
+    "significance": {
+      "en": "He explained the apparent backward motion of planets through Earth’s own motion. His model still assumed circular paths.",
+      "zh-HK": "他以地球運動解釋行星視逆行，模型仍假設圓軌道。",
+      "zh-CN": "他以地球运动解释行星视逆行，模型仍假设圆轨道。"
+    },
+    "noteAnchor": "science-enlightenment",
+    "portrait": "t5-source-556"
+  },
+  {
+    "id": "kepler",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Johannes Kepler",
+      "zh-HK": "開普勒",
+      "zh-CN": "开普勒"
+    },
+    "dates": {
+      "en": "1571–1630",
+      "zh-HK": "1571–1630",
+      "zh-CN": "1571–1630"
+    },
+    "role": {
+      "en": "Mathematician",
+      "zh-HK": "數學家",
+      "zh-CN": "数学家"
+    },
+    "significance": {
+      "en": "Using observations of Mars he developed laws of planetary motion that Newton subsequently explained through gravity.",
+      "zh-HK": "他用火星觀測建立行星運動定律，後來牛頓以引力解釋。",
+      "zh-CN": "他用火星观测建立行星运动定律，后来牛顿以引力解释。"
+    },
+    "noteAnchor": "science-enlightenment",
+    "portrait": "t5-source-602"
+  },
+  {
+    "id": "wollstonecraft",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Mary Wollstonecraft",
+      "zh-HK": "沃斯通克拉夫特",
+      "zh-CN": "沃斯通克拉夫特"
+    },
+    "dates": {
+      "en": "1759–1797",
+      "zh-HK": "1759–1797",
+      "zh-CN": "1759–1797"
+    },
+    "role": {
+      "en": "Writer on rights",
+      "zh-HK": "權利論作家",
+      "zh-CN": "权利论作家"
+    },
+    "significance": {
+      "en": "She argued that a society praising reason should provide girls a serious education. Her work exposed limits in contemporary claims about equality.",
+      "zh-HK": "她認為重視理性的社會應讓女孩接受認真教育，揭示當時平等主張的局限。",
+      "zh-CN": "她认为重视理性的社会应让女孩接受认真教育，揭示当时平等主张的局限。"
+    },
+    "noteAnchor": "science-enlightenment"
+  },
+  {
+    "id": "robespierre",
+    "grade": "s2",
+    "topicIds": [
+      "rise-of-modern-europe"
+    ],
+    "name": {
+      "en": "Maximilien Robespierre",
+      "zh-HK": "羅伯斯庇爾",
+      "zh-CN": "罗伯斯庇尔"
+    },
+    "dates": {
+      "en": "1758–1794",
+      "zh-HK": "1758–1794",
+      "zh-CN": "1758–1794"
+    },
+    "role": {
+      "en": "Jacobin leader",
+      "zh-HK": "雅各賓派領袖",
+      "zh-CN": "雅各宾派领袖"
+    },
+    "significance": {
+      "en": "A defender of popular sovereignty, he justified exceptional measures during the Terror and was himself executed after losing support.",
+      "zh-HK": "他擁護人民主權，在恐怖統治時為非常措施辯護，失去支持後本人也被處決。",
+      "zh-CN": "他拥护人民主权，在恐怖统治时为非常措施辩护，失去支持后本人也被处决。"
+    },
+    "noteAnchor": "french-revolution"
+  },
+  {
+    "id": "bartolomeu-dias",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "name": {
+      "en": "Bartolomeu Dias",
+      "zh-HK": "迪亞士",
+      "zh-CN": "迪亚士"
+    },
+    "dates": {
+      "en": "~1450–1500",
+      "zh-HK": "~1450–1500",
+      "zh-CN": "~1450–1500"
+    },
+    "role": {
+      "en": "Portuguese navigator",
+      "zh-HK": "葡萄牙航海家",
+      "zh-CN": "葡萄牙航海家"
+    },
+    "significance": {
+      "en": "He rounded southern Africa in 1488. His voyage showed Portuguese planners that an Atlantic approach to the Indian Ocean was feasible.",
+      "zh-HK": "他於1488年繞過非洲南端，證明葡人可由大西洋駛向印度洋。",
+      "zh-CN": "他于1488年绕过非洲南端，证明葡人可由大西洋驶向印度洋。"
+    },
+    "noteAnchor": "reasons"
+  },
+  {
+    "id": "magellan",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "name": {
+      "en": "Ferdinand Magellan",
+      "zh-HK": "麥哲倫",
+      "zh-CN": "麦哲伦"
+    },
+    "dates": {
+      "en": "~1480–1521",
+      "zh-HK": "~1480–1521",
+      "zh-CN": "~1480–1521"
+    },
+    "role": {
+      "en": "Expedition commander",
+      "zh-HK": "遠征船隊指揮",
+      "zh-CN": "远征船队指挥"
+    },
+    "significance": {
+      "en": "Sailing for Spain he crossed a strait at South America’s tip. He died at Mactan before the surviving crew completed the circumnavigation.",
+      "zh-HK": "他為西班牙航行，穿越南美洲南端海峽，在麥克坦身亡，餘部其後完成環球航行。",
+      "zh-CN": "他为西班牙航行，穿越南美洲南端海峡，在麦克坦身亡，余部其后完成环球航行。"
+    },
+    "noteAnchor": "reasons"
+  },
+  {
+    "id": "elcano",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "name": {
+      "en": "Juan Sebastián Elcano",
+      "zh-HK": "埃爾卡諾",
+      "zh-CN": "埃尔卡诺"
+    },
+    "dates": {
+      "en": "~1487–1526",
+      "zh-HK": "~1487–1526",
+      "zh-CN": "~1487–1526"
+    },
+    "role": {
+      "en": "Basque captain",
+      "zh-HK": "巴斯克船長",
+      "zh-CN": "巴斯克船长"
+    },
+    "significance": {
+      "en": "He commanded Victoria on its return to Spain in 1522. The small surviving crew reveals the human cost of the first circumnavigation.",
+      "zh-HK": "他於1522年指揮維多利亞號返西班牙，少數倖存者顯示首次環航的代價。",
+      "zh-CN": "他于1522年指挥维多利亚号返西班牙，少数幸存者显示首次环航的代价。"
+    },
+    "noteAnchor": "reasons"
+  },
+  {
+    "id": "cortes",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "name": {
+      "en": "Hernán Cortés",
+      "zh-HK": "科爾特斯",
+      "zh-CN": "科尔特斯"
+    },
+    "dates": {
+      "en": "1485–1547",
+      "zh-HK": "1485–1547",
+      "zh-CN": "1485–1547"
+    },
+    "role": {
+      "en": "Spanish commander",
+      "zh-HK": "西班牙指揮官",
+      "zh-CN": "西班牙指挥官"
+    },
+    "significance": {
+      "en": "He used Indigenous alliances and siege warfare against Tenochtitlan. Epidemic disease weakened defenders during the conquest.",
+      "zh-HK": "他聯同原住民圍攻特諾奇蒂特蘭，疫症亦削弱守軍。",
+      "zh-CN": "他联同原住民围攻特诺奇蒂特兰，疫症亦削弱守军。"
+    },
+    "noteAnchor": "policy-impact"
+  },
+  {
+    "id": "malinche",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "name": {
+      "en": "Malintzin",
+      "zh-HK": "馬林欽",
+      "zh-CN": "马林钦"
+    },
+    "dates": {
+      "en": "~1500–1529",
+      "zh-HK": "~1500–1529",
+      "zh-CN": "~1500–1529"
+    },
+    "role": {
+      "en": "Interpreter",
+      "zh-HK": "傳譯員",
+      "zh-CN": "传译员"
+    },
+    "significance": {
+      "en": "Given to the Spaniards as an enslaved woman, she interpreted negotiations across languages. Her position demonstrates both coercion and individual agency.",
+      "zh-HK": "她被當作奴隸交給西班牙人，在談判中傳譯，處境同時反映強迫和個人能動性。",
+      "zh-CN": "她被当作奴隶交给西班牙人，在谈判中传译，处境同时反映强迫和个人能动性。"
+    },
+    "noteAnchor": "policy-impact"
+  },
+  {
+    "id": "equiano",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "name": {
+      "en": "Olaudah Equiano",
+      "zh-HK": "艾奎亞諾",
+      "zh-CN": "艾奎亚诺"
+    },
+    "dates": {
+      "en": "~1745–1797",
+      "zh-HK": "~1745–1797",
+      "zh-CN": "~1745–1797"
+    },
+    "role": {
+      "en": "Abolitionist author",
+      "zh-HK": "廢奴作家",
+      "zh-CN": "废奴作家"
+    },
+    "significance": {
+      "en": "After purchasing his freedom he published an autobiography in 1789. Personal testimony became a political argument against the slave trade.",
+      "zh-HK": "他贖身後於1789年出版自傳，以個人見證反對奴隸貿易。",
+      "zh-CN": "他赎身后于1789年出版自传，以个人见证反对奴隶贸易。"
+    },
+    "noteAnchor": "policy-impact"
+  },
+  {
+    "id": "lakshmibai",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "name": {
+      "en": "Lakshmibai",
+      "zh-HK": "拉克希米芭伊",
+      "zh-CN": "拉克希米芭伊"
+    },
+    "dates": {
+      "en": "~1828–1858",
+      "zh-HK": "~1828–1858",
+      "zh-CN": "~1828–1858"
+    },
+    "role": {
+      "en": "Queen of Jhansi",
+      "zh-HK": "占西女王",
+      "zh-CN": "占西女王"
+    },
+    "significance": {
+      "en": "She contested British annexation and led armed resistance during the uprising of 1857–58. Later nationalists celebrated her courage.",
+      "zh-HK": "她反對英國吞併，在1857至1858年起義期間領導武裝抵抗，後來民族主義者歌頌其勇氣。",
+      "zh-CN": "她反对英国吞并，在1857至1858年起义期间领导武装抵抗，后来民族主义者歌颂其勇气。"
+    },
+    "noteAnchor": "policy-impact",
+    "portrait": "t6-source-643"
+  },
+  {
+    "id": "tokugawa-ieyasu",
+    "grade": "s2",
+    "topicIds": [
+      "european-colonial-expansion"
+    ],
+    "name": {
+      "en": "Tokugawa Ieyasu",
+      "zh-HK": "德川家康",
+      "zh-CN": "德川家康"
+    },
+    "dates": {
+      "en": "1543–1616",
+      "zh-HK": "1543–1616",
+      "zh-CN": "1543–1616"
+    },
+    "role": {
+      "en": "Shogun",
+      "zh-HK": "征夷大將軍",
+      "zh-CN": "征夷大将军"
+    },
+    "significance": {
+      "en": "He founded the Tokugawa shogunate in 1603 and licensed overseas trade. Later shoguns imposed tighter restrictions on travel and contact.",
+      "zh-HK": "他於1603年開創德川幕府並發牌准許海外貿易。後繼將軍收緊出海和接觸限制。",
+      "zh-CN": "他于1603年开创德川幕府并发牌准许海外贸易。后继将军收紧出海和接触限制。"
+    },
+    "noteAnchor": "east-asia"
+  },
+  {
+    "id": "john-locke",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "John Locke",
+      "zh-HK": "約翰洛克",
+      "zh-CN": "约翰洛克"
+    },
+    "dates": {
+      "en": "1632–1704",
+      "zh-HK": "1632–1704",
+      "zh-CN": "1632–1704"
+    },
+    "role": {
+      "en": "English political thinker",
+      "zh-HK": "英國政治思想家",
+      "zh-CN": "英国政治思想家"
+    },
+    "significance": {
+      "en": "He defended government by consent and a right of resistance. Colonial writers adapted these arguments to challenge Parliament.",
+      "zh-HK": "他主張政府須獲人民同意及人民有反抗權，殖民地作者借用這些論點挑戰國會。",
+      "zh-CN": "他主张政府须获人民同意及人民有反抗权，殖民地作者借用这些论点挑战国会。"
+    },
+    "noteAnchor": "american-revolution",
+    "portrait": "t7-source-712"
+  },
+  {
+    "id": "samuel-adams",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "Samuel Adams",
+      "zh-HK": "塞繆爾亞當斯",
+      "zh-CN": "塞缪尔亚当斯"
+    },
+    "dates": {
+      "en": "1722–1803",
+      "zh-HK": "1722–1803",
+      "zh-CN": "1722–1803"
+    },
+    "role": {
+      "en": "Boston organiser",
+      "zh-HK": "波士頓組織者",
+      "zh-CN": "波士顿组织者"
+    },
+    "significance": {
+      "en": "He used town meetings and correspondence to spread resistance to taxation. Mobilising local opinion helped coordinate protests.",
+      "zh-HK": "他以市鎮會議和通信推廣反稅行動，動員地方輿論協調抗議。",
+      "zh-CN": "他以市镇会议和通信推广反税行动，动员地方舆论协调抗议。"
+    },
+    "noteAnchor": "american-revolution",
+    "portrait": "t7-source-687"
+  },
+  {
+    "id": "franklin",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "Benjamin Franklin",
+      "zh-HK": "富蘭克林",
+      "zh-CN": "富兰克林"
+    },
+    "dates": {
+      "en": "1706–1790",
+      "zh-HK": "1706–1790",
+      "zh-CN": "1706–1790"
+    },
+    "role": {
+      "en": "Printer and diplomat",
+      "zh-HK": "印刷商兼外交官",
+      "zh-CN": "印刷商兼外交官"
+    },
+    "significance": {
+      "en": "He served on the declaration committee and negotiated French support. Foreign aid connected American independence with European rivalry.",
+      "zh-HK": "他參與宣言委員會及爭取法國支援。外援把美洲獨立與歐洲競爭連繫起來。",
+      "zh-CN": "他参与宣言委员会及争取法国支援。外援把美洲独立与欧洲竞争连系起来。"
+    },
+    "noteAnchor": "american-revolution"
+  },
+  {
+    "id": "madison",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "James Madison",
+      "zh-HK": "麥迪遜",
+      "zh-CN": "麦迪逊"
+    },
+    "dates": {
+      "en": "1751–1836",
+      "zh-HK": "1751–1836",
+      "zh-CN": "1751–1836"
+    },
+    "role": {
+      "en": "Constitutional delegate",
+      "zh-HK": "制憲代表",
+      "zh-CN": "制宪代表"
+    },
+    "significance": {
+      "en": "He advocated a stronger federal government and later proposed amendments protecting individual liberties.",
+      "zh-HK": "他主張加強聯邦政府，其後提出保障個人自由的修正案。",
+      "zh-CN": "他主张加强联邦政府，其后提出保障个人自由的修正案。"
+    },
+    "noteAnchor": "american-revolution"
+  },
+  {
+    "id": "douglass",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "Frederick Douglass",
+      "zh-HK": "道格拉斯",
+      "zh-CN": "道格拉斯"
+    },
+    "dates": {
+      "en": "1818–1895",
+      "zh-HK": "1818–1895",
+      "zh-CN": "1818–1895"
+    },
+    "role": {
+      "en": "Abolitionist editor",
+      "zh-HK": "廢奴報刊編輯",
+      "zh-CN": "废奴报刊编辑"
+    },
+    "significance": {
+      "en": "He escaped slavery and published his experiences. He pressed Lincoln to recruit Black soldiers and secure equal treatment.",
+      "zh-HK": "他逃離奴役後出版經歷，促請林肯招募黑人士兵並保障平等待遇。",
+      "zh-CN": "他逃离奴役后出版经历，促请林肯招募黑人士兵并保障平等待遇。"
+    },
+    "noteAnchor": "civil-war"
+  },
+  {
+    "id": "tubman",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "Harriet Tubman",
+      "zh-HK": "塔布曼",
+      "zh-CN": "塔布曼"
+    },
+    "dates": {
+      "en": "~1822–1913",
+      "zh-HK": "~1822–1913",
+      "zh-CN": "~1822–1913"
+    },
+    "role": {
+      "en": "Escape network guide",
+      "zh-HK": "逃亡網絡嚮導",
+      "zh-CN": "逃亡网络向导"
+    },
+    "significance": {
+      "en": "After escaping slavery she returned repeatedly to guide relatives and others to safety. During the war she worked for the Union.",
+      "zh-HK": "她逃離奴役後多次返回，引導親友及其他人到安全地方，戰時為北方工作。",
+      "zh-CN": "她逃离奴役后多次返回，引导亲友及其他人到安全地方，战时为北方工作。"
+    },
+    "noteAnchor": "civil-war"
+  },
+  {
+    "id": "anthony",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "Susan B Anthony",
+      "zh-HK": "蘇珊安東尼",
+      "zh-CN": "苏珊安东尼"
+    },
+    "dates": {
+      "en": "1820–1906",
+      "zh-HK": "1820–1906",
+      "zh-CN": "1820–1906"
+    },
+    "role": {
+      "en": "Suffrage activist",
+      "zh-HK": "選舉權運動者",
+      "zh-CN": "选举权运动者"
+    },
+    "significance": {
+      "en": "She challenged women’s exclusion by voting in 1872. Her prosecution drew attention to the limits of citizenship.",
+      "zh-HK": "她於1872年投票挑戰對女性的限制，被控事件引起對公民權局限的關注。",
+      "zh-CN": "她于1872年投票挑战对女性的限制，被控事件引起对公民权局限的关注。"
+    },
+    "noteAnchor": "civil-war",
+    "portrait": "t7-source-705"
+  },
+  {
+    "id": "wong-kim-ark",
+    "grade": "s2",
+    "topicIds": [
+      "united-states"
+    ],
+    "name": {
+      "en": "Wong Kim Ark",
+      "zh-HK": "黃金德",
+      "zh-CN": "黄金德"
+    },
+    "dates": {
+      "en": "~1873–1940s",
+      "zh-HK": "~1873–1940s",
+      "zh-CN": "~1873–1940s"
+    },
+    "role": {
+      "en": "Citizenship litigant",
+      "zh-HK": "公民權訴訟人",
+      "zh-CN": "公民权诉讼人"
+    },
+    "significance": {
+      "en": "Born in San Francisco to Chinese parents, he challenged denial of re-entry. His 1898 Supreme Court victory affirmed birthright citizenship in his circumstances.",
+      "zh-HK": "他生於三藩市，父母為華人，被拒再入境後提出抗辯。1898年最高法院裁決確認他按出生地取得公民權。",
+      "zh-CN": "他生于三藩市，父母为华人，被拒再入境后提出抗辩。1898年最高法院裁决确认他按出生地取得公民权。"
+    },
+    "noteAnchor": "chinese-labourers"
   }
 ]
