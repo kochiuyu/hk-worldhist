@@ -1,0 +1,702 @@
+[
+  {
+    "id": "florence-duomo",
+    "topicId": "rise-of-modern-europe",
+    "src": "history/florence-duomo.jpg",
+    "width": 960,
+    "height": 709,
+    "alt": {
+      "en": "Florence Cathedral with Brunelleschi’s red-tiled dome.",
+      "zh-HK": "佛羅倫斯主教座堂與布魯內萊斯基紅瓦圓頂。",
+      "zh-CN": "佛罗伦萨主教座堂与布鲁内莱斯基红瓦圆顶。"
+    },
+    "title": {
+      "en": "Florence Cathedral",
+      "zh-HK": "佛羅倫斯主教座堂",
+      "zh-CN": "佛罗伦萨主教座堂"
+    },
+    "caption": {
+      "en": "The dome, completed in 1436, is a landmark of Renaissance engineering in a wealthy Italian city.",
+      "zh-HK": "1436 年完成的圓頂，是富裕意大利城市文藝復興工程的地標。",
+      "zh-CN": "1436 年完成的圆顶，是富裕意大利城市文艺复兴工程的地标。"
+    },
+    "studyQuestion": {
+      "en": "What does the dome suggest about Florence in the Renaissance?",
+      "zh-HK": "圓頂對文藝復興時期的佛羅倫斯有何提示？",
+      "zh-CN": "圆顶对文艺复兴时期的佛罗伦萨有何提示？"
+    },
+    "studyAnswer": {
+      "en": "It shows wealth, civic pride and new building skill in a leading Renaissance city.",
+      "zh-HK": "它顯示領先的文藝復興城市的財富、城市自豪和新建築技術。",
+      "zh-CN": "它显示领先的文艺复兴城市的财富、城市自豪和新建筑技术。"
+    },
+    "credit": "Kevin Poh",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Florence_Cathedral_(Duomo).jpg"
+  },
+  {
+    "id": "wittenberg-castle-church",
+    "topicId": "rise-of-modern-europe",
+    "src": "history/wittenberg-castle-church.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "The Castle Church in Wittenberg with its tall tower.",
+      "zh-HK": "威登堡城堡教堂及其高塔。",
+      "zh-CN": "维滕贝格城堡教堂及其高塔。"
+    },
+    "title": {
+      "en": "Wittenberg Castle Church",
+      "zh-HK": "威登堡城堡教堂",
+      "zh-CN": "维滕贝格城堡教堂"
+    },
+    "caption": {
+      "en": "Wittenberg is linked with Luther’s 1517 protest that opened the Reformation.",
+      "zh-HK": "威登堡與路德 1517 年揭開宗教改革的抗議相關。",
+      "zh-CN": "维滕贝格与路德 1517 年揭开宗教改革的抗议相关。"
+    },
+    "studyQuestion": {
+      "en": "Why should students be careful with this modern photograph?",
+      "zh-HK": "學生為甚麼要小心使用這張現代照片？",
+      "zh-CN": "学生为什么要小心使用这张现代照片？"
+    },
+    "studyAnswer": {
+      "en": "The church’s present form is later than 1517, so the photo is evidence of place and memory, not of the original notice.",
+      "zh-HK": "教堂現存形態晚於 1517 年，因此照片是地點和記憶的證據，而不是當年原文告的證據。",
+      "zh-CN": "教堂现存形态晚于 1517 年，因此照片是地点和记忆的证据，而不是当年原文告的证据。"
+    },
+    "credit": "Horst Pomplun",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlosskirche_Wittenberg_I.jpg"
+  },
+  {
+    "id": "iron-bridge",
+    "topicId": "rise-of-modern-europe",
+    "src": "history/iron-bridge.jpg",
+    "width": 960,
+    "height": 638,
+    "alt": {
+      "en": "The Iron Bridge spanning the River Severn.",
+      "zh-HK": "橫跨塞文河的鐵橋。",
+      "zh-CN": "横跨塞文河的铁桥。"
+    },
+    "title": {
+      "en": "The Iron Bridge",
+      "zh-HK": "鐵橋",
+      "zh-CN": "铁桥"
+    },
+    "caption": {
+      "en": "Opened in 1781, the bridge shows iron used as a large structure during Britain’s Industrial Revolution.",
+      "zh-HK": "鐵橋在 1781 年啟用，顯示英國工業革命期間鐵被用作大型結構。",
+      "zh-CN": "铁桥在 1781 年启用，显示英国工业革命期间铁被用作大型结构。"
+    },
+    "studyQuestion": {
+      "en": "What industrial change does this bridge illustrate?",
+      "zh-HK": "這座橋說明哪一種工業轉變？",
+      "zh-CN": "这座桥说明哪一种工业转变？"
+    },
+    "studyAnswer": {
+      "en": "Iron moved from tools and machines into large engineering works.",
+      "zh-HK": "鐵由工具和機器擴展到大型工程。",
+      "zh-CN": "铁由工具和机器扩展到大型工程。"
+    },
+    "credit": "Matt From London",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Iron_Bridge.jpg"
+  },
+  {
+    "id": "versailles-palace",
+    "topicId": "rise-of-modern-europe",
+    "src": "history/versailles-palace.jpg",
+    "width": 960,
+    "height": 540,
+    "alt": {
+      "en": "The garden front of the Palace of Versailles.",
+      "zh-HK": "凡爾賽宮花園立面。",
+      "zh-CN": "凡尔赛宫花园立面。"
+    },
+    "title": {
+      "en": "Palace of Versailles",
+      "zh-HK": "凡爾賽宮",
+      "zh-CN": "凡尔赛宫"
+    },
+    "caption": {
+      "en": "Versailles displayed the splendour of French absolute monarchy before the Revolution.",
+      "zh-HK": "凡爾賽宮展示大革命前法國君主專制的華麗。",
+      "zh-CN": "凡尔赛宫展示大革命前法国君主专制的华丽。"
+    },
+    "studyQuestion": {
+      "en": "What can Versailles show, and what can it not show?",
+      "zh-HK": "凡爾賽宮能顯示甚麼，又不能顯示甚麼？",
+      "zh-CN": "凡尔赛宫能显示什么，又不能显示什么？"
+    },
+    "studyAnswer": {
+      "en": "It shows royal display. It does not show the tax burden of the Third Estate.",
+      "zh-HK": "它顯示王室排場。它不能顯示第三等級的稅負。",
+      "zh-CN": "它显示王室排场。它不能显示第三等级的税负。"
+    },
+    "credit": "King of Hearts",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Versailles_June_2010.jpg"
+  },
+  {
+    "id": "taj-mahal",
+    "topicId": "rise-of-modern-europe",
+    "src": "history/taj-mahal.jpg",
+    "width": 960,
+    "height": 631,
+    "alt": {
+      "en": "The Taj Mahal reflected in a pool at Agra.",
+      "zh-HK": "阿格拉泰姬陵倒映在水池中。",
+      "zh-CN": "阿格拉泰姬陵倒映在水池中。"
+    },
+    "title": {
+      "en": "Taj Mahal",
+      "zh-HK": "泰姬陵",
+      "zh-CN": "泰姬陵"
+    },
+    "caption": {
+      "en": "The 17th-century mausoleum shows Mughal wealth and craftsmanship in India.",
+      "zh-HK": "這座 17 世紀陵墓顯示印度蒙兀兒的財富與工藝。",
+      "zh-CN": "这座 17 世纪陵墓显示印度莫卧儿的财富与工艺。"
+    },
+    "studyQuestion": {
+      "en": "Why is the Taj Mahal useful in Topic 5?",
+      "zh-HK": "泰姬陵為甚麼對課題 5 有用？",
+      "zh-CN": "泰姬陵为什么对课题 5 有用？"
+    },
+    "studyAnswer": {
+      "en": "It shows that a major Asian empire still produced great architecture while Europe was changing.",
+      "zh-HK": "它顯示歐洲轉變之際，一個亞洲大國仍能建造偉大建築。",
+      "zh-CN": "它显示欧洲转变之际，一个亚洲大国仍能建造伟大建筑。"
+    },
+    "credit": "Yann",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+  },
+  {
+    "id": "el-morro",
+    "topicId": "european-colonial-expansion",
+    "src": "history/el-morro.jpg",
+    "width": 960,
+    "height": 406,
+    "alt": {
+      "en": "Castillo San Felipe del Morro above the sea at San Juan.",
+      "zh-HK": "聖胡安海邊的聖費利佩．德爾莫羅城堡。",
+      "zh-CN": "圣胡安海边的圣费利佩·德尔莫罗城堡。"
+    },
+    "title": {
+      "en": "El Morro, San Juan",
+      "zh-HK": "聖胡安埃爾莫羅",
+      "zh-CN": "圣胡安埃尔莫罗"
+    },
+    "caption": {
+      "en": "The Spanish fortress guarded a Caribbean harbour in the American colonial world.",
+      "zh-HK": "這座西班牙堡壘守衛美洲殖民世界的加勒比海港口。",
+      "zh-CN": "这座西班牙堡垒守卫美洲殖民世界的加勒比海港口。"
+    },
+    "studyQuestion": {
+      "en": "What colonial purpose did a harbour fortress serve?",
+      "zh-HK": "港口堡壘有何殖民用途？",
+      "zh-CN": "港口堡垒有何殖民用途？"
+    },
+    "studyAnswer": {
+      "en": "It defended imperial shipping, treasure and claimed territory.",
+      "zh-HK": "它防衛帝國航運、財寶和所宣稱的領土。",
+      "zh-CN": "它防卫帝国航运、财宝和所宣称的领土。"
+    },
+    "credit": "Chad Sparkes",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_San_Felipe_Del_Morro_(16869927311).jpg"
+  },
+  {
+    "id": "cape-coast-castle",
+    "topicId": "european-colonial-expansion",
+    "src": "history/cape-coast-castle.jpg",
+    "width": 960,
+    "height": 721,
+    "alt": {
+      "en": "Cape Coast Castle on the Ghana coast.",
+      "zh-HK": "加納海岸的海岸角城堡。",
+      "zh-CN": "加纳海岸的海岸角城堡。"
+    },
+    "title": {
+      "en": "Cape Coast Castle",
+      "zh-HK": "海岸角城堡",
+      "zh-CN": "海岸角城堡"
+    },
+    "caption": {
+      "en": "The castle was used to hold captives for the Atlantic slave trade.",
+      "zh-HK": "這座城堡曾用來關押準備運往大西洋奴隸貿易的俘虜。",
+      "zh-CN": "这座城堡曾用来关押准备运往大西洋奴隶贸易的俘虏。"
+    },
+    "studyQuestion": {
+      "en": "Whose suffering does this fortress record?",
+      "zh-HK": "這座堡壘記錄誰的苦難？",
+      "zh-CN": "这座堡垒记录谁的苦难？"
+    },
+    "studyAnswer": {
+      "en": "It records the imprisonment of enslaved Africans before the Middle Passage.",
+      "zh-HK": "它記錄被奴役的非洲人在中央航路前被關押。",
+      "zh-CN": "它记录被奴役的非洲人在中央航路前被关押。"
+    },
+    "credit": "Rjruiziii",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Coast_Castle,_Cape_Coast,_Ghana.JPG"
+  },
+  {
+    "id": "red-fort-delhi",
+    "topicId": "european-colonial-expansion",
+    "src": "history/red-fort-delhi.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "The red sandstone walls of the Red Fort in Delhi.",
+      "zh-HK": "德里紅堡的紅砂岩城牆。",
+      "zh-CN": "德里红堡的红砂岩城墙。"
+    },
+    "title": {
+      "en": "Red Fort, Delhi",
+      "zh-HK": "德里紅堡",
+      "zh-CN": "德里红堡"
+    },
+    "caption": {
+      "en": "The Red Fort was a Mughal palace-fortress. Later British rule in India used Delhi as an imperial centre.",
+      "zh-HK": "紅堡是蒙兀兒宮堡。後來英國統治印度時，德里成為帝國中心。",
+      "zh-CN": "红堡是莫卧儿宫堡。后来英国统治印度时，德里成为帝国中心。"
+    },
+    "studyQuestion": {
+      "en": "How can one site show both Asian empire and later colonialism?",
+      "zh-HK": "同一遺址如何同時顯示亞洲帝國與後來的殖民主義？",
+      "zh-CN": "同一遗址如何同时显示亚洲帝国与后来的殖民主义？"
+    },
+    "studyAnswer": {
+      "en": "It began as a Mughal seat of power and later stood inside British India.",
+      "zh-HK": "它起初是蒙兀兒權力中心，後來位於英屬印度之內。",
+      "zh-CN": "它起初是莫卧儿权力中心，后来位于英属印度之内。"
+    },
+    "credit": "Deepakcool.mnnit",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Fort,_Delhi.jpg"
+  },
+  {
+    "id": "ruins-st-pauls-macau",
+    "topicId": "european-colonial-expansion",
+    "src": "history/ruins-st-pauls-macau.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "The stone facade of the Ruins of St Paul’s in Macau.",
+      "zh-HK": "澳門大三巴牌坊的石造立面。",
+      "zh-CN": "澳门大三巴牌坊的石造立面。"
+    },
+    "title": {
+      "en": "Ruins of St Paul’s, Macau",
+      "zh-HK": "澳門大三巴牌坊",
+      "zh-CN": "澳门大三巴牌坊"
+    },
+    "caption": {
+      "en": "The facade remains from a church completed in the early 17th century, showing a Portuguese Catholic presence on the South China coast.",
+      "zh-HK": "立面是 17 世紀初建成教堂的遺存，顯示華南海岸的葡萄牙天主教存在。",
+      "zh-CN": "立面是 17 世纪初建成教堂的遗存，显示华南海岸的葡萄牙天主教存在。"
+    },
+    "studyQuestion": {
+      "en": "What kind of European expansion does this facade show?",
+      "zh-HK": "這座立面顯示哪一種歐洲擴張？",
+      "zh-CN": "这座立面显示哪一种欧洲扩张？"
+    },
+    "studyAnswer": {
+      "en": "It shows missionary and trading presence, not a full colonial conquest of China.",
+      "zh-HK": "它顯示傳教和貿易存在，而不是對中國的全面殖民征服。",
+      "zh-CN": "它显示传教和贸易存在，而不是对中国的全面殖民征服。"
+    },
+    "credit": "GG001213",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:大三巴牌坊.jpg"
+  },
+  {
+    "id": "dejima",
+    "topicId": "european-colonial-expansion",
+    "src": "history/dejima.jpg",
+    "width": 960,
+    "height": 438,
+    "alt": {
+      "en": "Reconstructed buildings of Dejima in Nagasaki.",
+      "zh-HK": "長崎出島的重建建築。",
+      "zh-CN": "长崎出岛的重建建筑。"
+    },
+    "title": {
+      "en": "Dejima, Nagasaki",
+      "zh-HK": "長崎出島",
+      "zh-CN": "长崎出岛"
+    },
+    "caption": {
+      "en": "Dejima was the Dutch trading island during Japan’s sakoku period. This photograph shows a modern reconstruction.",
+      "zh-HK": "出島是日本鎖國時期的荷蘭貿易島。這張照片顯示現代重建。",
+      "zh-CN": "出岛是日本锁国时期的荷兰贸易岛。这张照片显示现代重建。"
+    },
+    "studyQuestion": {
+      "en": "What policy does Dejima illustrate?",
+      "zh-HK": "出島說明哪一項政策？",
+      "zh-CN": "出岛说明哪一项政策？"
+    },
+    "studyAnswer": {
+      "en": "It illustrates sakoku: foreign trade was tightly confined.",
+      "zh-HK": "它說明鎖國：對外貿易受到嚴格限制。",
+      "zh-CN": "它说明锁国：对外贸易受到严格限制。"
+    },
+    "credit": "STA3816",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dejima.jpg"
+  },
+  {
+    "id": "independence-hall",
+    "topicId": "united-states",
+    "src": "history/independence-hall.jpg",
+    "width": 960,
+    "height": 722,
+    "alt": {
+      "en": "Independence Hall in Philadelphia.",
+      "zh-HK": "費城獨立廳。",
+      "zh-CN": "费城独立厅。"
+    },
+    "title": {
+      "en": "Independence Hall",
+      "zh-HK": "獨立廳",
+      "zh-CN": "独立厅"
+    },
+    "caption": {
+      "en": "The Continental Congress and the Constitutional Convention met here.",
+      "zh-HK": "大陸會議和制憲會議在此舉行。",
+      "zh-CN": "大陆会议和制宪会议在此举行。"
+    },
+    "studyQuestion": {
+      "en": "Why is this building linked with the founding of the United States?",
+      "zh-HK": "這座建築為甚麼與美國成立相關？",
+      "zh-CN": "这座建筑为什么与美国成立相关？"
+    },
+    "studyAnswer": {
+      "en": "Independence was declared and the Constitution was drafted in Philadelphia.",
+      "zh-HK": "獨立在費城宣布，憲法也在費城起草。",
+      "zh-CN": "独立在费城宣布，宪法也在费城起草。"
+    },
+    "credit": "Rdsmith4",
+    "licence": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Independence_Hall.jpg"
+  },
+  {
+    "id": "gettysburg-cemetery",
+    "topicId": "united-states",
+    "src": "history/gettysburg-cemetery.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "Rows of graves at Gettysburg National Cemetery.",
+      "zh-HK": "吉提斯堡國家公墓的一排排墓碑。",
+      "zh-CN": "葛底斯堡国家公墓的一排排墓碑。"
+    },
+    "title": {
+      "en": "Gettysburg National Cemetery",
+      "zh-HK": "吉提斯堡國家公墓",
+      "zh-CN": "葛底斯堡国家公墓"
+    },
+    "caption": {
+      "en": "The cemetery holds Union dead from the 1863 battle, a turning point of the Civil War.",
+      "zh-HK": "公墓安葬 1863 年戰役的聯邦陣亡者，該役是南北戰爭轉折。",
+      "zh-CN": "公墓安葬 1863 年战役的联邦阵亡者，该役是南北战争转折。"
+    },
+    "studyQuestion": {
+      "en": "What can a war cemetery prove?",
+      "zh-HK": "戰爭公墓能證明甚麼？",
+      "zh-CN": "战争公墓能证明什么？"
+    },
+    "studyAnswer": {
+      "en": "It proves the human cost of the battle. Causes of the war need other sources.",
+      "zh-HK": "它證明戰役的人命代價。戰爭原因需要其他資料。",
+      "zh-CN": "它证明战役的人命代价。战争原因需要其他资料。"
+    },
+    "credit": "Klaftera",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gettysburg_National_Cemetery.jpg"
+  },
+  {
+    "id": "golden-spike-ceremony",
+    "topicId": "united-states",
+    "src": "history/golden-spike-ceremony.jpg",
+    "width": 960,
+    "height": 731,
+    "alt": {
+      "en": "The 1869 ceremony joining the Union Pacific and Central Pacific railroads.",
+      "zh-HK": "1869 年聯合太平洋鐵路與中央太平洋鐵路接軌典禮。",
+      "zh-CN": "1869 年联合太平洋铁路与中央太平洋铁路接轨典礼。"
+    },
+    "title": {
+      "en": "Golden spike ceremony",
+      "zh-HK": "金道釘典禮",
+      "zh-CN": "金道钉典礼"
+    },
+    "caption": {
+      "en": "The photograph celebrates the transcontinental railroad and the Westward Movement.",
+      "zh-HK": "照片慶祝橫貫大陸鐵路和西進運動。",
+      "zh-CN": "照片庆祝横贯大陆铁路和西进运动。"
+    },
+    "studyQuestion": {
+      "en": "Who is largely missing from this official celebration?",
+      "zh-HK": "這場官方慶祝大致缺少誰？",
+      "zh-CN": "这场官方庆祝大致缺少谁？"
+    },
+    "studyAnswer": {
+      "en": "Chinese labourers who built much of the western line.",
+      "zh-HK": "修建西部鐵路大部分路段的華工。",
+      "zh-CN": "修建西部铁路大部分路段的华工。"
+    },
+    "credit": "Andrew J. Russell / Adam Cuerden restoration",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg"
+  },
+  {
+    "id": "chinese-railroad-workers",
+    "topicId": "united-states",
+    "src": "history/chinese-railroad-workers.jpg",
+    "width": 640,
+    "height": 628,
+    "alt": {
+      "en": "Chinese railroad workers near Summit Tunnel in the 1860s.",
+      "zh-HK": "1860 年代薩米特隧道附近的華工。",
+      "zh-CN": "1860 年代萨米特隧道附近的华工。"
+    },
+    "title": {
+      "en": "Chinese railroad workers",
+      "zh-HK": "華工鐵路工人",
+      "zh-CN": "华工铁路工人"
+    },
+    "caption": {
+      "en": "Alfred Hart photographed Chinese workers during construction of the Central Pacific Railroad.",
+      "zh-HK": "哈特拍攝中央太平洋鐵路施工期間的華工。",
+      "zh-CN": "哈特拍摄中央太平洋铁路施工期间的华工。"
+    },
+    "studyQuestion": {
+      "en": "Why is this photograph important beside the golden-spike ceremony?",
+      "zh-HK": "這張照片為甚麼要與金道釘典禮一起看？",
+      "zh-CN": "这张照片为什么要与金道钉典礼一起看？"
+    },
+    "studyAnswer": {
+      "en": "It shows the labour that official ceremony pictures often left out.",
+      "zh-HK": "它顯示官方典禮照片常常省略的勞動。",
+      "zh-CN": "它显示官方典礼照片常常省略的劳动。"
+    },
+    "credit": "Alfred A. Hart",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_railroad_workers_near_Summit_Tunnel,_California,_1865–1867.jpg"
+  },
+  {
+    "id": "statue-of-liberty",
+    "topicId": "united-states",
+    "src": "history/statue-of-liberty.jpg",
+    "width": 960,
+    "height": 1471,
+    "alt": {
+      "en": "The Statue of Liberty against the sky.",
+      "zh-HK": "自由神像矗立在天空下。",
+      "zh-CN": "自由女神像矗立在天空下。"
+    },
+    "title": {
+      "en": "Statue of Liberty",
+      "zh-HK": "自由神像",
+      "zh-CN": "自由女神像"
+    },
+    "caption": {
+      "en": "Dedicated in 1886, the statue became a symbol of immigration to the United States.",
+      "zh-HK": "自由神像在 1886 年揭幕，成為移民美國的象徵。",
+      "zh-CN": "自由女神像在 1886 年揭幕，成为移民美国的象征。"
+    },
+    "studyQuestion": {
+      "en": "Why should this symbol be read beside Chinese exclusion?",
+      "zh-HK": "為甚麼要把這個象徵與排華一起閱讀？",
+      "zh-CN": "为什么要把这个象征与排华一起阅读？"
+    },
+    "studyAnswer": {
+      "en": "Many European immigrants were welcomed while Chinese labour immigration was restricted after 1882.",
+      "zh-HK": "許多歐洲移民受到歡迎，但 1882 年後華工入境受到限制。",
+      "zh-CN": "许多欧洲移民受到欢迎，但 1882 年后华工入境受到限制。"
+    },
+    "credit": "AskALotl",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg"
+  },
+  {
+    "id": "flagstaff-house",
+    "topicId": "hong-kong-late-19th",
+    "src": "history/flagstaff-house.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Flagstaff House, a colonial military residence in Hong Kong.",
+      "zh-HK": "香港殖民地軍事住所旗桿屋。",
+      "zh-CN": "香港殖民地军事住所旗杆屋。"
+    },
+    "title": {
+      "en": "Flagstaff House",
+      "zh-HK": "旗桿屋",
+      "zh-CN": "旗杆屋"
+    },
+    "caption": {
+      "en": "Built in the 1840s, Flagstaff House is evidence of early British military presence.",
+      "zh-HK": "旗桿屋建於 1840 年代，是早期英國軍事存在的證據。",
+      "zh-CN": "旗杆屋建于 1840 年代，是早期英国军事存在的证据。"
+    },
+    "studyQuestion": {
+      "en": "What does a military residence show about early colonial rule?",
+      "zh-HK": "軍事住所顯示早期殖民統治的甚麼？",
+      "zh-CN": "军事住所显示早期殖民统治的什么？"
+    },
+    "studyAnswer": {
+      "en": "British power in Hong Kong began with occupation as well as trade.",
+      "zh-HK": "英國在香港的權力始於佔領，而不只是貿易。",
+      "zh-CN": "英国在香港的权力始于占领，而不只是贸易。"
+    },
+    "credit": "Harleythk2014",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:舊三軍司令官邸.jpg"
+  },
+  {
+    "id": "court-of-final-appeal",
+    "topicId": "hong-kong-late-19th",
+    "src": "history/court-of-final-appeal.jpg",
+    "width": 960,
+    "height": 668,
+    "alt": {
+      "en": "The Court of Final Appeal Building, formerly the colonial Supreme Court.",
+      "zh-HK": "終審法院大樓，前身為殖民地最高法院。",
+      "zh-CN": "终审法院大楼，前身为殖民地最高法院。"
+    },
+    "title": {
+      "en": "Former Supreme Court building",
+      "zh-HK": "舊最高法院大樓",
+      "zh-CN": "旧最高法院大楼"
+    },
+    "caption": {
+      "en": "The building shows the British legal order established in colonial Hong Kong.",
+      "zh-HK": "這座建築顯示殖民地香港建立的英國法律秩序。",
+      "zh-CN": "这座建筑显示殖民地香港建立的英国法律秩序。"
+    },
+    "studyQuestion": {
+      "en": "How does a court building relate to colonial government?",
+      "zh-HK": "法院建築與殖民地政府有何關係？",
+      "zh-CN": "法院建筑与殖民地政府有何关系？"
+    },
+    "studyAnswer": {
+      "en": "Colonial rule used British-style courts as well as a governor and councils.",
+      "zh-HK": "殖民統治除總督和議會外，也使用英式法院。",
+      "zh-CN": "殖民统治除总督和议会外，也使用英式法院。"
+    },
+    "credit": "THE LION ROCK",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Court_of_Final_Appeal_Building.jpg"
+  },
+  {
+    "id": "tung-wah-hospital",
+    "topicId": "hong-kong-late-19th",
+    "src": "history/tung-wah-hospital.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "Tung Wah Hospital buildings in Hong Kong.",
+      "zh-HK": "香港東華醫院建築。",
+      "zh-CN": "香港东华医院建筑。"
+    },
+    "title": {
+      "en": "Tung Wah Hospital",
+      "zh-HK": "東華醫院",
+      "zh-CN": "东华医院"
+    },
+    "caption": {
+      "en": "Tung Wah Hospital opened in 1872 and became a leading Chinese medical and charitable institution.",
+      "zh-HK": "東華醫院在 1872 年開辦，成為重要華人醫療和慈善機構。",
+      "zh-CN": "东华医院在 1872 年开办，成为重要华人医疗和慈善机构。"
+    },
+    "studyQuestion": {
+      "en": "Why did Tung Wah matter in the 19th century?",
+      "zh-HK": "東華在 19 世紀為甚麼重要？",
+      "zh-CN": "东华在 19 世纪为什么重要？"
+    },
+    "studyAnswer": {
+      "en": "It provided care and relief when colonial welfare was limited, and it gave Chinese leaders a public role.",
+      "zh-HK": "殖民地福利有限時，它提供醫療和救濟，也讓華人領袖有公共角色。",
+      "zh-CN": "殖民地福利有限时，它提供医疗和救济，也让华人领袖有公共角色。"
+    },
+    "credit": "LN9267",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tung_Wah_Hospital_01-08-2024.jpg"
+  },
+  {
+    "id": "po-leung-kuk",
+    "topicId": "hong-kong-late-19th",
+    "src": "history/po-leung-kuk.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": {
+      "en": "The Po Leung Kuk headquarters gate.",
+      "zh-HK": "保良局總部大門。",
+      "zh-CN": "保良局总部大门。"
+    },
+    "title": {
+      "en": "Po Leung Kuk",
+      "zh-HK": "保良局",
+      "zh-CN": "保良局"
+    },
+    "caption": {
+      "en": "Po Leung Kuk was founded in 1878 to protect women and children from kidnapping.",
+      "zh-HK": "保良局在 1878 年成立，保護婦孺免受拐帶。",
+      "zh-CN": "保良局在 1878 年成立，保护妇孺免受拐带。"
+    },
+    "studyQuestion": {
+      "en": "Which social problem led to Po Leung Kuk?",
+      "zh-HK": "哪一個社會問題促成保良局成立？",
+      "zh-CN": "哪一个社会问题促成保良局成立？"
+    },
+    "studyAnswer": {
+      "en": "Kidnapping and trafficking of women and children.",
+      "zh-HK": "拐帶和販運婦孺。",
+      "zh-CN": "拐带和贩运妇孺。"
+    },
+    "credit": "LN9267",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Po_Leung_Kuk_headquarters_07-04-2024(2).jpg"
+  },
+  {
+    "id": "st-johns-cathedral",
+    "topicId": "hong-kong-late-19th",
+    "src": "history/st-johns-cathedral.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": {
+      "en": "St John’s Cathedral in Central, Hong Kong.",
+      "zh-HK": "香港中環聖約翰座堂。",
+      "zh-CN": "香港中环圣约翰座堂。"
+    },
+    "title": {
+      "en": "St John’s Cathedral",
+      "zh-HK": "聖約翰座堂",
+      "zh-CN": "圣约翰座堂"
+    },
+    "caption": {
+      "en": "The Anglican cathedral is evidence of missionary and colonial Christian institutions in 19th-century Hong Kong.",
+      "zh-HK": "這座聖公會座堂是 19 世紀香港傳教和殖民地基督宗教機構的證據。",
+      "zh-CN": "这座圣公会座堂是 19 世纪香港传教和殖民地基督宗教机构的证据。"
+    },
+    "studyQuestion": {
+      "en": "What contribution did missionaries make besides preaching?",
+      "zh-HK": "傳教士除傳教外還有甚麼貢獻？",
+      "zh-CN": "传教士除传教外还有什么贡献？"
+    },
+    "studyAnswer": {
+      "en": "They founded schools and some medical work for local communities.",
+      "zh-HK": "他們為本地社群開辦學校和部分醫療工作。",
+      "zh-CN": "他们为本地社群开办学校和部分医疗工作。"
+    },
+    "credit": "Yolopertz",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_John's_Cathedral_Hong_Kong.jpg"
+  }
+]

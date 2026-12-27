@@ -1,0 +1,11 @@
+---
+import TopicPage from '../../../views/TopicPage.astro';
+import { topicsByGrade } from '../../../lib/data';
+
+export function getStaticPaths() {
+  return topicsByGrade('s2').filter((topic) => topic.status === 'available').map((topic) => ({ params: { topic: topic.id } }));
+}
+
+const { topic } = Astro.params;
+---
+<TopicPage locale="zh-HK" topicId={topic!} />

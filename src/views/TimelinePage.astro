@@ -8,13 +8,18 @@ import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
-const set = getQuizSet('s1-timeline');
+const s1Set = getQuizSet('s1-timeline');
+const s2Set = getQuizSet('s2-timeline');
 ---
 
 <Base locale={locale} current="timeline" title={`${uiText('navTimeline', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('timelineIntro', locale)}>
   <Crumbs locale={locale} items={[{ label: uiText('navTimeline', locale) }]} />
   <h1>{uiText('navTimeline', locale)}</h1>
   <p class="lede">{uiText('timelineIntro', locale)}</p>
-  <p class="no-print"><a href={localeHref(locale, `revision/${set.id}`, import.meta.env.BASE_URL)}>{uiText('timelinePractice', locale)} ({set.questionIds.length}) →</a></p>
+  <p class="no-print">
+    <a href={localeHref(locale, `revision/${s1Set.id}`, import.meta.env.BASE_URL)}>{uiText('timelinePractice', locale)} · {uiText('s1', locale)} ({s1Set.questionIds.length}) →</a>
+    {' · '}
+    <a href={localeHref(locale, `revision/${s2Set.id}`, import.meta.env.BASE_URL)}>{uiText('timelinePractice', locale)} · {uiText('s2', locale)} ({s2Set.questionIds.length}) →</a>
+  </p>
   <TimelineList locale={locale} events={allTimeline} />
 </Base>

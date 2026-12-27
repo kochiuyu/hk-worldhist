@@ -161,7 +161,7 @@ export interface StudyDiagram {
   id: string;
   topicId: string;
   section: string;
-  kind: 'flow' | 'pyramid' | 'manor' | 'pillars' | 'exchange' | 'heritage';
+  kind: 'flow' | 'pyramid' | 'manor' | 'pillars' | 'exchange' | 'heritage' | 'causes' | 'estates' | 'triangle' | 'powers' | 'colony';
   title: Localized;
   caption: Localized;
   labels: Record<string, Localized>;

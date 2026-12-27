@@ -1,0 +1,3240 @@
+{
+  "questions": [
+    {
+      "id": "t5-01",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "renaissance",
+      "stem": {
+        "en": "Which change best describes the Renaissance?",
+        "zh-HK": "哪一項轉變最能描述文藝復興？",
+        "zh-CN": "哪一项转变最能描述文艺复兴？"
+      },
+      "options": [
+        {
+          "en": "Revival of classical learning and human-centred culture",
+          "zh-HK": "古典學問和人本文化的復興",
+          "zh-CN": "古典学问和人本文化的复兴"
+        },
+        {
+          "en": "The first steam factories in Florence",
+          "zh-HK": "佛羅倫斯最早的蒸汽工廠",
+          "zh-CN": "佛罗伦萨最早的蒸汽工厂"
+        },
+        {
+          "en": "The end of all Christian worship",
+          "zh-HK": "所有基督宗教崇拜結束",
+          "zh-CN": "所有基督宗教崇拜结束"
+        },
+        {
+          "en": "The founding of the United States",
+          "zh-HK": "美國成立",
+          "zh-CN": "美国成立"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Renaissance revived classical learning and humanism, first in Italian cities.",
+        "zh-HK": "文藝復興復興古典學問和人文主義，首先出現在意大利城市。",
+        "zh-CN": "文艺复兴复兴古典学问和人文主义，首先出现在意大利城市。"
+      }
+    },
+    {
+      "id": "t5-02",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "reformation",
+      "stem": {
+        "en": "What did Luther attack in 1517?",
+        "zh-HK": "路德在 1517 年抨擊甚麼？",
+        "zh-CN": "路德在 1517 年抨击什么？"
+      },
+      "options": [
+        {
+          "en": "The sale of indulgences",
+          "zh-HK": "出售贖罪券",
+          "zh-CN": "出售赎罪券"
+        },
+        {
+          "en": "The building of the Iron Bridge",
+          "zh-HK": "興建鐵橋",
+          "zh-CN": "兴建铁桥"
+        },
+        {
+          "en": "The Monroe Doctrine",
+          "zh-HK": "門羅主義",
+          "zh-CN": "门罗主义"
+        },
+        {
+          "en": "The lease of the New Territories",
+          "zh-HK": "租借新界",
+          "zh-CN": "租借新界"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Luther’s protest against indulgences became a starting point of the Reformation.",
+        "zh-HK": "路德對贖罪券的抗議成為宗教改革的起點。",
+        "zh-CN": "路德对赎罪券的抗议成为宗教改革的起点。"
+      }
+    },
+    {
+      "id": "t5-03",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "science-enlightenment",
+      "stem": {
+        "en": "Which pair belongs to the Age of Reason?",
+        "zh-HK": "哪一對屬於理性時代？",
+        "zh-CN": "哪一对属于理性时代？"
+      },
+      "options": [
+        {
+          "en": "Scientific Revolution and Enlightenment",
+          "zh-HK": "科學革命與啟蒙運動",
+          "zh-CN": "科学革命与启蒙运动"
+        },
+        {
+          "en": "Manorial farming and crusades",
+          "zh-HK": "莊園農耕與十字軍",
+          "zh-CN": "庄园农耕与十字军"
+        },
+        {
+          "en": "Oracle bones and cuneiform",
+          "zh-HK": "甲骨與楔形文字",
+          "zh-CN": "甲骨与楔形文字"
+        },
+        {
+          "en": "Hungry Ghost Festival and Jiao Festival",
+          "zh-HK": "盂蘭勝會與太平清醮",
+          "zh-CN": "盂兰胜会与太平清醮"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The curriculum places the Scientific Revolution and the Enlightenment in the Age of Reason.",
+        "zh-HK": "課程把科學革命和啟蒙運動放在理性時代。",
+        "zh-CN": "课程把科学革命和启蒙运动放在理性时代。"
+      }
+    },
+    {
+      "id": "t5-04",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "industrial",
+      "stem": {
+        "en": "Where did the Industrial Revolution begin?",
+        "zh-HK": "工業革命在何處開始？",
+        "zh-CN": "工业革命在何处开始？"
+      },
+      "options": [
+        {
+          "en": "Britain",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        {
+          "en": "Mughal India",
+          "zh-HK": "蒙兀兒印度",
+          "zh-CN": "莫卧儿印度"
+        },
+        {
+          "en": "Tokugawa Japan",
+          "zh-HK": "德川日本",
+          "zh-CN": "德川日本"
+        },
+        {
+          "en": "Qing Beijing",
+          "zh-HK": "清朝北京",
+          "zh-CN": "清朝北京"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Industrial Revolution began in Britain in the later 18th century.",
+        "zh-HK": "工業革命於 18 世紀後期在英國開始。",
+        "zh-CN": "工业革命于 18 世纪后期在英国开始。"
+      }
+    },
+    {
+      "id": "t5-05",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "french-revolution",
+      "stem": {
+        "en": "Which event is a symbol of the start of the French Revolution?",
+        "zh-HK": "哪一事件是法國大革命開始的象徵？",
+        "zh-CN": "哪一事件是法国大革命开始的象征？"
+      },
+      "options": [
+        {
+          "en": "Storming of the Bastille",
+          "zh-HK": "攻佔巴士底監獄",
+          "zh-CN": "攻占巴士底狱"
+        },
+        {
+          "en": "Battle of Gettysburg",
+          "zh-HK": "吉提斯堡戰役",
+          "zh-CN": "葛底斯堡战役"
+        },
+        {
+          "en": "Treaty of Nanking",
+          "zh-HK": "《南京條約》",
+          "zh-CN": "《南京条约》"
+        },
+        {
+          "en": "Opening of Tung Wah Hospital",
+          "zh-HK": "東華醫院開辦",
+          "zh-CN": "东华医院开办"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Bastille was stormed on 14 July 1789.",
+        "zh-HK": "巴士底監獄在 1789 年 7 月 14 日被攻佔。",
+        "zh-CN": "巴士底狱在 1789 年 7 月 14 日被攻占。"
+      }
+    },
+    {
+      "id": "t5-06",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "french-revolution",
+      "stem": {
+        "en": "What did the Declaration of the Rights of Man proclaim?",
+        "zh-HK": "《人權及公民權利宣言》宣布甚麼？",
+        "zh-CN": "《人权及公民权利宣言》宣布什么？"
+      },
+      "options": [
+        {
+          "en": "Men are born free and equal in rights",
+          "zh-HK": "人生而自由，權利平等",
+          "zh-CN": "人生而自由，权利平等"
+        },
+        {
+          "en": "Only nobles may vote",
+          "zh-HK": "只有貴族可以投票",
+          "zh-CN": "只有贵族可以投票"
+        },
+        {
+          "en": "The Third Estate must pay no taxes",
+          "zh-HK": "第三等級不必納稅",
+          "zh-CN": "第三等级不必纳税"
+        },
+        {
+          "en": "France should restore feudal dues at once",
+          "zh-HK": "法國應立即恢復封建稅役",
+          "zh-CN": "法国应立即恢复封建税役"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Article 1 states that men are born and remain free and equal in rights.",
+        "zh-HK": "第一條指出人生而自由，權利平等。",
+        "zh-CN": "第一条指出人生而自由，权利平等。"
+      }
+    },
+    {
+      "id": "t5-07",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "asian-empires",
+      "stem": {
+        "en": "Which empire ruled much of northern India in the 16th century?",
+        "zh-HK": "16 世紀哪一個帝國統治印度北部大部分地區？",
+        "zh-CN": "16 世纪哪一个帝国统治印度北部大部分地区？"
+      },
+      "options": [
+        {
+          "en": "Mughal Empire",
+          "zh-HK": "蒙兀兒帝國",
+          "zh-CN": "莫卧儿帝国"
+        },
+        {
+          "en": "Roman Empire",
+          "zh-HK": "羅馬帝國",
+          "zh-CN": "罗马帝国"
+        },
+        {
+          "en": "Aztec Empire",
+          "zh-HK": "阿茲特克帝國",
+          "zh-CN": "阿兹特克帝国"
+        },
+        {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Mughal Empire was a major Indian power in this period.",
+        "zh-HK": "蒙兀兒帝國是這個時期印度的大國。",
+        "zh-CN": "莫卧儿帝国是这个时期印度的大国。"
+      }
+    },
+    {
+      "id": "t5-08",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "french-revolution",
+      "stem": {
+        "en": "Where was Napoleon finally defeated in 1815?",
+        "zh-HK": "拿破崙在 1815 年最終在何處戰敗？",
+        "zh-CN": "拿破仑在 1815 年最终在何处战败？"
+      },
+      "options": [
+        {
+          "en": "Waterloo",
+          "zh-HK": "滑鐵盧",
+          "zh-CN": "滑铁卢"
+        },
+        {
+          "en": "Gettysburg",
+          "zh-HK": "吉提斯堡",
+          "zh-CN": "葛底斯堡"
+        },
+        {
+          "en": "Yorktown",
+          "zh-HK": "約克鎮",
+          "zh-CN": "约克镇"
+        },
+        {
+          "en": "Nanking",
+          "zh-HK": "南京",
+          "zh-CN": "南京"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Allied armies defeated Napoleon at Waterloo.",
+        "zh-HK": "聯軍在滑鐵盧擊敗拿破崙。",
+        "zh-CN": "联军在滑铁卢击败拿破仑。"
+      }
+    },
+    {
+      "id": "t6-01",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "reasons",
+      "stem": {
+        "en": "Which pair of states led early ocean exploration?",
+        "zh-HK": "哪兩個國家帶動早期遠洋探索？",
+        "zh-CN": "哪两个国家带动早期远洋探索？"
+      },
+      "options": [
+        {
+          "en": "Portugal and Spain",
+          "zh-HK": "葡萄牙與西班牙",
+          "zh-CN": "葡萄牙与西班牙"
+        },
+        {
+          "en": "Japan and Korea",
+          "zh-HK": "日本與朝鮮",
+          "zh-CN": "日本与朝鲜"
+        },
+        {
+          "en": "The thirteen colonies only",
+          "zh-HK": "只有十三個殖民地",
+          "zh-CN": "只有十三个殖民地"
+        },
+        {
+          "en": "The Ottoman Empire and Mughal India only",
+          "zh-HK": "只有鄂圖曼帝國與蒙兀兒印度",
+          "zh-CN": "只有奥斯曼帝国与莫卧儿印度"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Portugal and Spain led the Age of Exploration.",
+        "zh-HK": "葡萄牙和西班牙帶動地理大發現。",
+        "zh-CN": "葡萄牙和西班牙带动地理大发现。"
+      }
+    },
+    {
+      "id": "t6-02",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "reasons",
+      "stem": {
+        "en": "What did mercantilism expect colonies to do?",
+        "zh-HK": "重商主義期望殖民地做甚麼？",
+        "zh-CN": "重商主义期望殖民地做什么？"
+      },
+      "options": [
+        {
+          "en": "Supply materials and buy the mother country’s goods",
+          "zh-HK": "供應原料並購買宗主國商品",
+          "zh-CN": "供应原料并购买宗主国商品"
+        },
+        {
+          "en": "Remain closed to all trade",
+          "zh-HK": "對所有貿易保持封閉",
+          "zh-CN": "对所有贸易保持封闭"
+        },
+        {
+          "en": "Elect the British Parliament",
+          "zh-HK": "選舉英國國會",
+          "zh-CN": "选举英国国会"
+        },
+        {
+          "en": "Abolish all shipping",
+          "zh-HK": "廢除所有航運",
+          "zh-CN": "废除所有航运"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Mercantilist governments treated colonies as suppliers and markets.",
+        "zh-HK": "重商主義政府把殖民地視為供應地和市場。",
+        "zh-CN": "重商主义政府把殖民地视为供应地和市场。"
+      }
+    },
+    {
+      "id": "t6-03",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "policy-impact",
+      "stem": {
+        "en": "What was the Middle Passage?",
+        "zh-HK": "中央航路是甚麼？",
+        "zh-CN": "中央航路是什么？"
+      },
+      "options": [
+        {
+          "en": "The Atlantic crossing of enslaved Africans",
+          "zh-HK": "被奴役非洲人橫渡大西洋的航程",
+          "zh-CN": "被奴役非洲人横渡大西洋的航程"
+        },
+        {
+          "en": "A railway across the United States",
+          "zh-HK": "橫越美國的鐵路",
+          "zh-CN": "横越美国的铁路"
+        },
+        {
+          "en": "A pilgrimage to Mecca",
+          "zh-HK": "前往麥加的朝聖",
+          "zh-CN": "前往麦加的朝圣"
+        },
+        {
+          "en": "The lease of the New Territories",
+          "zh-HK": "新界租借",
+          "zh-CN": "新界租借"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The slave trade carried enslaved Africans across the Atlantic.",
+        "zh-HK": "奴隸貿易把被奴役的非洲人運過大西洋。",
+        "zh-CN": "奴隶贸易把被奴役的非洲人运过大西洋。"
+      }
+    },
+    {
+      "id": "t6-04",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "policy-impact",
+      "stem": {
+        "en": "Which sequence matches triangular trade?",
+        "zh-HK": "哪個次序符合三角貿易？",
+        "zh-CN": "哪个次序符合三角贸易？"
+      },
+      "options": [
+        {
+          "en": "European goods to Africa, enslaved people to the Americas, plantation produce to Europe",
+          "zh-HK": "歐洲商品到非洲，被奴役的人到美洲，種植園產品到歐洲",
+          "zh-CN": "欧洲商品到非洲，被奴役的人到美洲，种植园产品到欧洲"
+        },
+        {
+          "en": "Silk from China to Rome only",
+          "zh-HK": "只有中國絲綢運到羅馬",
+          "zh-CN": "只有中国丝绸运到罗马"
+        },
+        {
+          "en": "Hong Kong rice to Florence only",
+          "zh-HK": "只有香港稻米運到佛羅倫斯",
+          "zh-CN": "只有香港稻米运到佛罗伦萨"
+        },
+        {
+          "en": "Steam engines from Japan to Peru only",
+          "zh-HK": "只有日本蒸汽機運到秘魯",
+          "zh-CN": "只有日本蒸汽机运到秘鲁"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Triangular trade linked Europe, Africa and the Americas.",
+        "zh-HK": "三角貿易連結歐洲、非洲和美洲。",
+        "zh-CN": "三角贸易连结欧洲、非洲和美洲。"
+      }
+    },
+    {
+      "id": "t6-05",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "policy-impact",
+      "stem": {
+        "en": "What happened to much of Africa in the late 19th century?",
+        "zh-HK": "19 世紀末非洲大部分地區發生甚麼事？",
+        "zh-CN": "19 世纪末非洲大部分地区发生什么事？"
+      },
+      "options": [
+        {
+          "en": "European states partitioned it",
+          "zh-HK": "歐洲國家加以瓜分",
+          "zh-CN": "欧洲国家加以瓜分"
+        },
+        {
+          "en": "It united as one African empire",
+          "zh-HK": "它統一成一個非洲帝國",
+          "zh-CN": "它统一成一个非洲帝国"
+        },
+        {
+          "en": "It became part of the United States",
+          "zh-HK": "它成為美國一部分",
+          "zh-CN": "它成为美国一部分"
+        },
+        {
+          "en": "It closed all coasts to trade",
+          "zh-HK": "它封閉所有海岸貿易",
+          "zh-CN": "它封闭所有海岸贸易"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The late-19th-century scramble partitioned much of Africa.",
+        "zh-HK": "19 世紀末的瓜分浪潮分割非洲大部分地區。",
+        "zh-CN": "19 世纪末的瓜分浪潮分割非洲大部分地区。"
+      }
+    },
+    {
+      "id": "t6-06",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "east-asia",
+      "stem": {
+        "en": "What was sakoku?",
+        "zh-HK": "鎖國是甚麼？",
+        "zh-CN": "锁国是什么？"
+      },
+      "options": [
+        {
+          "en": "Tokugawa Japan’s restriction of foreign contact",
+          "zh-HK": "德川日本限制對外接觸",
+          "zh-CN": "德川日本限制对外接触"
+        },
+        {
+          "en": "A French revolutionary festival",
+          "zh-HK": "法國革命節日",
+          "zh-CN": "法国革命节日"
+        },
+        {
+          "en": "A US railroad company",
+          "zh-HK": "美國鐵路公司",
+          "zh-CN": "美国铁路公司"
+        },
+        {
+          "en": "A Hong Kong hospital",
+          "zh-HK": "香港醫院",
+          "zh-CN": "香港医院"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Sakoku tightly limited Japan’s foreign contact.",
+        "zh-HK": "鎖國嚴格限制日本的對外接觸。",
+        "zh-CN": "锁国严格限制日本的对外接触。"
+      }
+    },
+    {
+      "id": "t6-07",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "east-asia",
+      "stem": {
+        "en": "What did unequal treaties force Qing China to open?",
+        "zh-HK": "不平等條約迫使清朝開放甚麼？",
+        "zh-CN": "不平等条约迫使清朝开放什么？"
+      },
+      "options": [
+        {
+          "en": "Treaty ports",
+          "zh-HK": "通商口岸",
+          "zh-CN": "通商口岸"
+        },
+        {
+          "en": "The Bastille",
+          "zh-HK": "巴士底監獄",
+          "zh-CN": "巴士底狱"
+        },
+        {
+          "en": "Independence Hall",
+          "zh-HK": "獨立廳",
+          "zh-CN": "独立厅"
+        },
+        {
+          "en": "The Iron Bridge",
+          "zh-HK": "鐵橋",
+          "zh-CN": "铁桥"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "After the Opium Wars, treaty ports were opened to foreign trade.",
+        "zh-HK": "鴉片戰爭後，通商口岸向外國貿易開放。",
+        "zh-CN": "鸦片战争后，通商口岸向外国贸易开放。"
+      }
+    },
+    {
+      "id": "t6-08",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "reasons",
+      "stem": {
+        "en": "How did 19th-century nationalism affect expansion?",
+        "zh-HK": "19 世紀民族主義如何影響擴張？",
+        "zh-CN": "19 世纪民族主义如何影响扩张？"
+      },
+      "options": [
+        {
+          "en": "States sought colonies as proof of national strength",
+          "zh-HK": "國家爭奪殖民地以證明國力",
+          "zh-CN": "国家争夺殖民地以证明国力"
+        },
+        {
+          "en": "States abandoned all overseas trade",
+          "zh-HK": "國家放棄所有海外貿易",
+          "zh-CN": "国家放弃所有海外贸易"
+        },
+        {
+          "en": "States restored the Roman Senate",
+          "zh-HK": "國家恢復羅馬元老院",
+          "zh-CN": "国家恢复罗马元老院"
+        },
+        {
+          "en": "States banned all maps",
+          "zh-HK": "國家禁止所有地圖",
+          "zh-CN": "国家禁止所有地图"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Nationalism encouraged competition for colonies.",
+        "zh-HK": "民族主義鼓勵爭奪殖民地。",
+        "zh-CN": "民族主义鼓励争夺殖民地。"
+      }
+    },
+    {
+      "id": "t7-01",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "Why did colonists protest British taxes?",
+        "zh-HK": "殖民者為甚麼抗議英國稅項？",
+        "zh-CN": "殖民者为什么抗议英国税项？"
+      },
+      "options": [
+        {
+          "en": "They had no representation in Parliament",
+          "zh-HK": "他們在國會中沒有代表",
+          "zh-CN": "他们在国会中没有代表"
+        },
+        {
+          "en": "They wanted to join the Ottoman Empire",
+          "zh-HK": "他們想加入鄂圖曼帝國",
+          "zh-CN": "他们想加入奥斯曼帝国"
+        },
+        {
+          "en": "They opposed all farming",
+          "zh-HK": "他們反對所有農耕",
+          "zh-CN": "他们反对所有农耕"
+        },
+        {
+          "en": "They had already joined the French Empire",
+          "zh-HK": "他們已經加入法蘭西帝國",
+          "zh-CN": "他们已经加入法兰西帝国"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The protest slogan was no taxation without representation.",
+        "zh-HK": "抗議口號是無代表，不納稅。",
+        "zh-CN": "抗议口号是无代表，不纳税。"
+      }
+    },
+    {
+      "id": "t7-02",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "When was the Declaration of Independence adopted?",
+        "zh-HK": "《獨立宣言》何時通過？",
+        "zh-CN": "《独立宣言》何时通过？"
+      },
+      "options": [
+        {
+          "en": "4 July 1776",
+          "zh-HK": "1776 年 7 月 4 日",
+          "zh-CN": "1776 年 7 月 4 日"
+        },
+        {
+          "en": "14 July 1789",
+          "zh-HK": "1789 年 7 月 14 日",
+          "zh-CN": "1789 年 7 月 14 日"
+        },
+        {
+          "en": "29 August 1842",
+          "zh-HK": "1842 年 8 月 29 日",
+          "zh-CN": "1842 年 8 月 29 日"
+        },
+        {
+          "en": "1 July 1898",
+          "zh-HK": "1898 年 7 月 1 日",
+          "zh-CN": "1898 年 7 月 1 日"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Congress adopted the Declaration on 4 July 1776.",
+        "zh-HK": "大陸會議在 1776 年 7 月 4 日通過宣言。",
+        "zh-CN": "大陆会议在 1776 年 7 月 4 日通过宣言。"
+      }
+    },
+    {
+      "id": "t7-03",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "What does separation of powers mean?",
+        "zh-HK": "權力分立是甚麼意思？",
+        "zh-CN": "权力分立是什么意思？"
+      },
+      "options": [
+        {
+          "en": "Legislative, executive and judicial powers are divided",
+          "zh-HK": "立法、行政和司法權力分開",
+          "zh-CN": "立法、行政和司法权力分开"
+        },
+        {
+          "en": "One king holds every office",
+          "zh-HK": "一位國王擔任所有官職",
+          "zh-CN": "一位国王担任所有官职"
+        },
+        {
+          "en": "Only the army makes laws",
+          "zh-HK": "只有軍隊立法",
+          "zh-CN": "只有军队立法"
+        },
+        {
+          "en": "Colonies have no courts",
+          "zh-HK": "殖民地沒有法院",
+          "zh-CN": "殖民地没有法院"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Constitution divided Congress, the presidency and the courts.",
+        "zh-HK": "憲法把國會、總統和法院分開。",
+        "zh-CN": "宪法把国会、总统和法院分开。"
+      }
+    },
+    {
+      "id": "t7-04",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "expansion-monroe",
+      "stem": {
+        "en": "What did the Louisiana Purchase do?",
+        "zh-HK": "路易斯安那購地做了甚麼？",
+        "zh-CN": "路易斯安那购地做了什么？"
+      },
+      "options": [
+        {
+          "en": "It doubled US territory in 1803",
+          "zh-HK": "它在 1803 年使美國領土增加一倍",
+          "zh-CN": "它在 1803 年使美国领土增加一倍"
+        },
+        {
+          "en": "It ceded Hong Kong Island",
+          "zh-HK": "它割讓香港島",
+          "zh-CN": "它割让香港岛"
+        },
+        {
+          "en": "It ended the Reformation",
+          "zh-HK": "它結束宗教改革",
+          "zh-CN": "它结束宗教改革"
+        },
+        {
+          "en": "It founded Tung Wah Hospital",
+          "zh-HK": "它創辦東華醫院",
+          "zh-CN": "它创办东华医院"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The 1803 purchase opened a vast western territory.",
+        "zh-HK": "1803 年購地打開廣大西部土地。",
+        "zh-CN": "1803 年购地打开广大西部土地。"
+      }
+    },
+    {
+      "id": "t7-05",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "expansion-monroe",
+      "stem": {
+        "en": "What did the Monroe Doctrine warn against?",
+        "zh-HK": "門羅主義警告甚麼？",
+        "zh-CN": "门罗主义警告什么？"
+      },
+      "options": [
+        {
+          "en": "New European colonisation in the Americas",
+          "zh-HK": "歐洲再在美洲殖民",
+          "zh-CN": "欧洲再在美洲殖民"
+        },
+        {
+          "en": "Steam engines in Britain",
+          "zh-HK": "英國的蒸汽機",
+          "zh-CN": "英国的蒸汽机"
+        },
+        {
+          "en": "Humanist schools in Florence",
+          "zh-HK": "佛羅倫斯的人文主義學校",
+          "zh-CN": "佛罗伦萨的人文主义学校"
+        },
+        {
+          "en": "Mission schools in Hong Kong",
+          "zh-HK": "香港的教會學校",
+          "zh-CN": "香港的教会学校"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Monroe declared the Americas closed to new European colonisation.",
+        "zh-HK": "門羅宣布美洲不再開放給歐洲新的殖民。",
+        "zh-CN": "门罗宣布美洲不再开放给欧洲新的殖民。"
+      }
+    },
+    {
+      "id": "t7-06",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "civil-war",
+      "stem": {
+        "en": "What was a central cause of the Civil War?",
+        "zh-HK": "南北戰爭的一個核心原因是甚麼？",
+        "zh-CN": "南北战争的一个核心原因是什么？"
+      },
+      "options": [
+        {
+          "en": "Conflict over slavery and the Union",
+          "zh-HK": "關於奴隸制度和聯邦的衝突",
+          "zh-CN": "关于奴隶制度和联邦的冲突"
+        },
+        {
+          "en": "The sale of indulgences",
+          "zh-HK": "出售贖罪券",
+          "zh-CN": "出售赎罪券"
+        },
+        {
+          "en": "The building of the Taj Mahal",
+          "zh-HK": "興建泰姬陵",
+          "zh-CN": "兴建泰姬陵"
+        },
+        {
+          "en": "The opening of Dejima",
+          "zh-HK": "出島開放",
+          "zh-CN": "出岛开放"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Slavery and secession divided North and South.",
+        "zh-HK": "奴隸制度和脫離聯邦使南北分裂。",
+        "zh-CN": "奴隶制度和脱离联邦使南北分裂。"
+      }
+    },
+    {
+      "id": "t7-07",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "civil-war",
+      "stem": {
+        "en": "What did the Emancipation Proclamation do in 1863?",
+        "zh-HK": "《解放宣言》在 1863 年做了甚麼？",
+        "zh-CN": "《解放宣言》在 1863 年做了什么？"
+      },
+      "options": [
+        {
+          "en": "Declared enslaved people in rebel states free",
+          "zh-HK": "宣布叛亂州的奴隸自由",
+          "zh-CN": "宣布叛乱州的奴隶自由"
+        },
+        {
+          "en": "Ceded Kowloon",
+          "zh-HK": "割讓九龍",
+          "zh-CN": "割让九龙"
+        },
+        {
+          "en": "Opened the Council of Trent",
+          "zh-HK": "召開特倫托會議",
+          "zh-CN": "召开特伦托会议"
+        },
+        {
+          "en": "Founded Po Leung Kuk",
+          "zh-HK": "成立保良局",
+          "zh-CN": "成立保良局"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Proclamation changed the war’s aims toward ending slavery.",
+        "zh-HK": "宣言把戰爭目標轉向結束奴隸制度。",
+        "zh-CN": "宣言把战争目标转向结束奴隶制度。"
+      }
+    },
+    {
+      "id": "t7-08",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "chinese-labourers",
+      "stem": {
+        "en": "What work did many Chinese labourers do in the American West?",
+        "zh-HK": "許多華工在美國西部做甚麼工作？",
+        "zh-CN": "许多华工在美国西部做什么工作？"
+      },
+      "options": [
+        {
+          "en": "They built the Central Pacific Railroad",
+          "zh-HK": "他們修建中央太平洋鐵路",
+          "zh-CN": "他们修建中央太平洋铁路"
+        },
+        {
+          "en": "They designed Florence Cathedral",
+          "zh-HK": "他們設計佛羅倫斯主教座堂",
+          "zh-CN": "他们设计佛罗伦萨主教座堂"
+        },
+        {
+          "en": "They signed the Treaty of Nanking",
+          "zh-HK": "他們簽署《南京條約》",
+          "zh-CN": "他们签署《南京条约》"
+        },
+        {
+          "en": "They led the First Crusade",
+          "zh-HK": "他們領導第一次十字軍",
+          "zh-CN": "他们领导第一次十字军"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Chinese labourers did much of the dangerous western railroad work.",
+        "zh-HK": "華工承擔西部鐵路大量危險工程。",
+        "zh-CN": "华工承担西部铁路大量危险工程。"
+      }
+    },
+    {
+      "id": "t8-01",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "colonial-rule",
+      "stem": {
+        "en": "Which treaty ceded Hong Kong Island to Britain?",
+        "zh-HK": "哪一條條約把香港島割讓給英國？",
+        "zh-CN": "哪一条条约把香港岛割让给英国？"
+      },
+      "options": [
+        {
+          "en": "Treaty of Nanking",
+          "zh-HK": "《南京條約》",
+          "zh-CN": "《南京条约》"
+        },
+        {
+          "en": "Monroe Doctrine",
+          "zh-HK": "門羅主義",
+          "zh-CN": "门罗主义"
+        },
+        {
+          "en": "Declaration of the Rights of Man",
+          "zh-HK": "《人權及公民權利宣言》",
+          "zh-CN": "《人权及公民权利宣言》"
+        },
+        {
+          "en": "Emancipation Proclamation",
+          "zh-HK": "《解放宣言》",
+          "zh-CN": "《解放宣言》"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Article 3 of the 1842 treaty ceded Hong Kong Island.",
+        "zh-HK": "1842 年條約第三條割讓香港島。",
+        "zh-CN": "1842 年条约第三条割让香港岛。"
+      }
+    },
+    {
+      "id": "t8-02",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "colonial-rule",
+      "stem": {
+        "en": "What happened in 1860?",
+        "zh-HK": "1860 年發生甚麼事？",
+        "zh-CN": "1860 年发生什么事？"
+      },
+      "options": [
+        {
+          "en": "The Kowloon Peninsula was ceded",
+          "zh-HK": "九龍半島被割讓",
+          "zh-CN": "九龙半岛被割让"
+        },
+        {
+          "en": "The New Territories lease began",
+          "zh-HK": "新界租借開始",
+          "zh-CN": "新界租借开始"
+        },
+        {
+          "en": "Tung Wah Hospital opened",
+          "zh-HK": "東華醫院開辦",
+          "zh-CN": "东华医院开办"
+        },
+        {
+          "en": "The Bastille was stormed",
+          "zh-HK": "巴士底監獄被攻佔",
+          "zh-CN": "巴士底狱被攻占"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Convention of Peking ceded Kowloon.",
+        "zh-HK": "《北京條約》割讓九龍。",
+        "zh-CN": "《北京条约》割让九龙。"
+      }
+    },
+    {
+      "id": "t8-03",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "colonial-rule",
+      "stem": {
+        "en": "How was the New Territories added in 1898?",
+        "zh-HK": "1898 年新界如何加入？",
+        "zh-CN": "1898 年新界如何加入？"
+      },
+      "options": [
+        {
+          "en": "By a 99-year lease",
+          "zh-HK": "以 99 年租借",
+          "zh-CN": "以 99 年租借"
+        },
+        {
+          "en": "By the Louisiana Purchase",
+          "zh-HK": "以路易斯安那購地",
+          "zh-CN": "以路易斯安那购地"
+        },
+        {
+          "en": "By the Congress of Vienna",
+          "zh-HK": "以維也納會議",
+          "zh-CN": "以维也纳会议"
+        },
+        {
+          "en": "By the golden spike",
+          "zh-HK": "以金道釘",
+          "zh-CN": "以金道钉"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The New Territories were leased, not ceded in perpetuity.",
+        "zh-HK": "新界是租借，而不是永久割讓。",
+        "zh-CN": "新界是租借，而不是永久割让。"
+      }
+    },
+    {
+      "id": "t8-04",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "economy-livelihood",
+      "stem": {
+        "en": "Why was free-port status important?",
+        "zh-HK": "自由港地位為甚麼重要？",
+        "zh-CN": "自由港地位为什么重要？"
+      },
+      "options": [
+        {
+          "en": "Goods could enter and leave with few or no duties",
+          "zh-HK": "貨物進出只需很少或無需關稅",
+          "zh-CN": "货物进出只需很少或无需关税"
+        },
+        {
+          "en": "All ships were banned",
+          "zh-HK": "所有船隻被禁止",
+          "zh-CN": "所有船只被禁止"
+        },
+        {
+          "en": "Only nobles could trade",
+          "zh-HK": "只有貴族可以貿易",
+          "zh-CN": "只有贵族可以贸易"
+        },
+        {
+          "en": "The harbour was closed to Chinese merchants",
+          "zh-HK": "港口對華商關閉",
+          "zh-CN": "港口对华商关闭"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Free-port rules helped Hong Kong become an entrepôt.",
+        "zh-HK": "自由港規則有助香港成為轉口港。",
+        "zh-CN": "自由港规则有助香港成为转口港。"
+      }
+    },
+    {
+      "id": "t8-05",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "local-organisations",
+      "stem": {
+        "en": "When did Tung Wah Hospital open?",
+        "zh-HK": "東華醫院何時開辦？",
+        "zh-CN": "东华医院何时开办？"
+      },
+      "options": [
+        {
+          "en": "1872",
+          "zh-HK": "1872 年",
+          "zh-CN": "1872 年"
+        },
+        {
+          "en": "1517",
+          "zh-HK": "1517 年",
+          "zh-CN": "1517 年"
+        },
+        {
+          "en": "1776",
+          "zh-HK": "1776 年",
+          "zh-CN": "1776 年"
+        },
+        {
+          "en": "1789",
+          "zh-HK": "1789 年",
+          "zh-CN": "1789 年"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Tung Wah Hospital opened in 1872.",
+        "zh-HK": "東華醫院在 1872 年開辦。",
+        "zh-CN": "东华医院在 1872 年开办。"
+      }
+    },
+    {
+      "id": "t8-06",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "local-organisations",
+      "stem": {
+        "en": "Why was Po Leung Kuk founded?",
+        "zh-HK": "保良局為甚麼成立？",
+        "zh-CN": "保良局为什么成立？"
+      },
+      "options": [
+        {
+          "en": "To protect women and children from kidnapping",
+          "zh-HK": "保護婦孺免受拐帶",
+          "zh-CN": "保护妇孺免受拐带"
+        },
+        {
+          "en": "To command the Continental Army",
+          "zh-HK": "指揮大陸軍",
+          "zh-CN": "指挥大陆军"
+        },
+        {
+          "en": "To sell indulgences",
+          "zh-HK": "出售贖罪券",
+          "zh-CN": "出售赎罪券"
+        },
+        {
+          "en": "To build the Iron Bridge",
+          "zh-HK": "興建鐵橋",
+          "zh-CN": "兴建铁桥"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Po Leung Kuk was founded in 1878 for protection of women and children.",
+        "zh-HK": "保良局在 1878 年為保護婦孺而成立。",
+        "zh-CN": "保良局在 1878 年为保护妇孺而成立。"
+      }
+    },
+    {
+      "id": "t8-07",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "colonial-rule",
+      "stem": {
+        "en": "Who headed the colonial government?",
+        "zh-HK": "誰領導殖民地政府？",
+        "zh-CN": "谁领导殖民地政府？"
+      },
+      "options": [
+        {
+          "en": "The governor",
+          "zh-HK": "總督",
+          "zh-CN": "总督"
+        },
+        {
+          "en": "The Third Estate",
+          "zh-HK": "第三等級",
+          "zh-CN": "第三等级"
+        },
+        {
+          "en": "The Continental Congress",
+          "zh-HK": "大陸會議",
+          "zh-CN": "大陆会议"
+        },
+        {
+          "en": "The Mughal emperor",
+          "zh-HK": "蒙兀兒皇帝",
+          "zh-CN": "莫卧儿皇帝"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A British-appointed governor headed Hong Kong’s colonial government.",
+        "zh-HK": "英國委任的總督領導香港殖民地政府。",
+        "zh-CN": "英国委任的总督领导香港殖民地政府。"
+      }
+    },
+    {
+      "id": "t8-08",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "minorities",
+      "stem": {
+        "en": "What did the Star Ferry provide?",
+        "zh-HK": "天星小輪提供甚麼？",
+        "zh-CN": "天星小轮提供什么？"
+      },
+      "options": [
+        {
+          "en": "A crossing between Hong Kong Island and Kowloon",
+          "zh-HK": "香港島與九龍之間的渡海服務",
+          "zh-CN": "香港岛与九龙之间的渡海服务"
+        },
+        {
+          "en": "A route from Lisbon to India",
+          "zh-HK": "由里斯本到印度的航線",
+          "zh-CN": "由里斯本到印度的航线"
+        },
+        {
+          "en": "A railroad across Utah",
+          "zh-HK": "橫越猶他州的鐵路",
+          "zh-CN": "横越犹他州的铁路"
+        },
+        {
+          "en": "A pilgrimage to Wittenberg",
+          "zh-HK": "前往威登堡的朝聖",
+          "zh-CN": "前往维滕贝格的朝圣"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Star Ferry linked the two sides of the harbour.",
+        "zh-HK": "天星小輪連接維港兩岸。",
+        "zh-CN": "天星小轮连接维港两岸。"
+      }
+    },
+    {
+      "id": "s2mp-01",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "renaissance",
+      "stem": {
+        "en": "Which marked city is in Italy on the Renaissance map?",
+        "zh-HK": "文藝復興地圖上哪一個標示城市位於意大利？",
+        "zh-CN": "文艺复兴地图上哪一个标示城市位于意大利？"
+      },
+      "options": [
+        {
+          "en": "Florence",
+          "zh-HK": "佛羅倫斯",
+          "zh-CN": "佛罗伦萨"
+        },
+        {
+          "en": "Wittenberg",
+          "zh-HK": "威登堡",
+          "zh-CN": "维滕贝格"
+        },
+        {
+          "en": "Geneva",
+          "zh-HK": "日內瓦",
+          "zh-CN": "日内瓦"
+        },
+        {
+          "en": "Waterloo",
+          "zh-HK": "滑鐵盧",
+          "zh-CN": "滑铁卢"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Florence is in central Italy.",
+        "zh-HK": "佛羅倫斯位於意大利中部。",
+        "zh-CN": "佛罗伦萨位于意大利中部。"
+      },
+      "map": "renaissance-reformation-europe"
+    },
+    {
+      "id": "s2mp-02",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "industrial",
+      "stem": {
+        "en": "Which marked place is an English industrial iron town?",
+        "zh-HK": "哪一個標示地點是英格蘭工業鐵鎮？",
+        "zh-CN": "哪一个标示地点是英格兰工业铁镇？"
+      },
+      "options": [
+        {
+          "en": "Ironbridge",
+          "zh-HK": "鐵橋",
+          "zh-CN": "铁桥"
+        },
+        {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        },
+        {
+          "en": "Waterloo",
+          "zh-HK": "滑鐵盧",
+          "zh-CN": "滑铁卢"
+        },
+        {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Ironbridge is in western England.",
+        "zh-HK": "鐵橋位於英格蘭西部。",
+        "zh-CN": "铁桥位于英格兰西部。"
+      },
+      "map": "industrial-napoleonic-europe"
+    },
+    {
+      "id": "s2mp-03",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "reasons",
+      "stem": {
+        "en": "Which marked cape did Portuguese ships pass on the way to India?",
+        "zh-HK": "葡萄牙船隻前往印度時經過哪一個標示海角？",
+        "zh-CN": "葡萄牙船只前往印度时经过哪一个标示海角？"
+      },
+      "options": [
+        {
+          "en": "Cape of Good Hope",
+          "zh-HK": "好望角",
+          "zh-CN": "好望角"
+        },
+        {
+          "en": "Caribbean",
+          "zh-HK": "加勒比海",
+          "zh-CN": "加勒比海"
+        },
+        {
+          "en": "Lisbon",
+          "zh-HK": "里斯本",
+          "zh-CN": "里斯本"
+        },
+        {
+          "en": "Calicut only as a European capital",
+          "zh-HK": "只作為歐洲首都的卡利卡特",
+          "zh-CN": "只作为欧洲首都的卡利卡特"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Cape of Good Hope is at the southern tip of Africa.",
+        "zh-HK": "好望角位於非洲南端。",
+        "zh-CN": "好望角位于非洲南端。"
+      },
+      "map": "age-of-exploration-routes"
+    },
+    {
+      "id": "s2mp-04",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "policy-impact",
+      "stem": {
+        "en": "Which marked African site is linked with the slave trade?",
+        "zh-HK": "哪一個標示的非洲地點與奴隸貿易相關？",
+        "zh-CN": "哪一个标示的非洲地点与奴隶贸易相关？"
+      },
+      "options": [
+        {
+          "en": "Cape Coast",
+          "zh-HK": "海岸角",
+          "zh-CN": "海岸角"
+        },
+        {
+          "en": "Mexico City",
+          "zh-HK": "墨西哥城",
+          "zh-CN": "墨西哥城"
+        },
+        {
+          "en": "Delhi",
+          "zh-HK": "德里",
+          "zh-CN": "德里"
+        },
+        {
+          "en": "Guangzhou",
+          "zh-HK": "廣州",
+          "zh-CN": "广州"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Cape Coast Castle held captives for the Atlantic trade.",
+        "zh-HK": "海岸角城堡關押準備運往大西洋貿易的俘虜。",
+        "zh-CN": "海岸角城堡关押准备运往大西洋贸易的俘虏。"
+      },
+      "map": "colonial-expansion-world"
+    },
+    {
+      "id": "s2mp-05",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "Which marked city hosted the Constitutional Convention?",
+        "zh-HK": "哪一個標示城市是制憲會議的所在？",
+        "zh-CN": "哪一个标示城市是制宪会议的所在？"
+      },
+      "options": [
+        {
+          "en": "Philadelphia",
+          "zh-HK": "費城",
+          "zh-CN": "费城"
+        },
+        {
+          "en": "Charleston",
+          "zh-HK": "查爾斯頓",
+          "zh-CN": "查尔斯顿"
+        },
+        {
+          "en": "Boston",
+          "zh-HK": "波士頓",
+          "zh-CN": "波士顿"
+        },
+        {
+          "en": "Jamestown",
+          "zh-HK": "詹姆斯敦",
+          "zh-CN": "詹姆斯敦"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Philadelphia hosted both the Continental Congress and the Convention.",
+        "zh-HK": "費城是大陸會議和制憲會議的所在。",
+        "zh-CN": "费城是大陆会议和制宪会议的所在。"
+      },
+      "map": "thirteen-colonies-map"
+    },
+    {
+      "id": "s2mp-06",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "expansion-monroe",
+      "stem": {
+        "en": "Which marked city is on the Pacific coast?",
+        "zh-HK": "哪一個標示城市位於太平洋海岸？",
+        "zh-CN": "哪一个标示城市位于太平洋海岸？"
+      },
+      "options": [
+        {
+          "en": "San Francisco",
+          "zh-HK": "三藩市",
+          "zh-CN": "旧金山"
+        },
+        {
+          "en": "Washington",
+          "zh-HK": "華盛頓",
+          "zh-CN": "华盛顿"
+        },
+        {
+          "en": "Gettysburg",
+          "zh-HK": "吉提斯堡",
+          "zh-CN": "葛底斯堡"
+        },
+        {
+          "en": "New Orleans",
+          "zh-HK": "新奧爾良",
+          "zh-CN": "新奥尔良"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "San Francisco faces the Pacific.",
+        "zh-HK": "三藩市面向太平洋。",
+        "zh-CN": "旧金山面向太平洋。"
+      },
+      "map": "united-states-expansion"
+    },
+    {
+      "id": "s2mp-07",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "colonial-rule",
+      "stem": {
+        "en": "Which marked area was leased in 1898?",
+        "zh-HK": "哪一個標示地區在 1898 年被租借？",
+        "zh-CN": "哪一个标示地区在 1898 年被租借？"
+      },
+      "options": [
+        {
+          "en": "New Territories",
+          "zh-HK": "新界",
+          "zh-CN": "新界"
+        },
+        {
+          "en": "Hong Kong Island only",
+          "zh-HK": "只有香港島",
+          "zh-CN": "只有香港岛"
+        },
+        {
+          "en": "Kowloon Peninsula only",
+          "zh-HK": "只有九龍半島",
+          "zh-CN": "只有九龙半岛"
+        },
+        {
+          "en": "Macau",
+          "zh-HK": "澳門",
+          "zh-CN": "澳门"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The New Territories were leased for 99 years.",
+        "zh-HK": "新界租借 99 年。",
+        "zh-CN": "新界租借 99 年。"
+      },
+      "map": "hong-kong-territory-growth"
+    },
+    {
+      "id": "s2mp-08",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "economy-livelihood",
+      "stem": {
+        "en": "Which marked waterway lies between the island and Kowloon?",
+        "zh-HK": "哪一條標示水道位於港島與九龍之間？",
+        "zh-CN": "哪一条标示水道位于港岛与九龙之间？"
+      },
+      "options": [
+        {
+          "en": "Victoria Harbour",
+          "zh-HK": "維多利亞港",
+          "zh-CN": "维多利亚港"
+        },
+        {
+          "en": "The Thames",
+          "zh-HK": "泰晤士河",
+          "zh-CN": "泰晤士河"
+        },
+        {
+          "en": "The Mississippi",
+          "zh-HK": "密西西比河",
+          "zh-CN": "密西西比河"
+        },
+        {
+          "en": "The Seine",
+          "zh-HK": "塞納河",
+          "zh-CN": "塞纳河"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Victoria Harbour separates Hong Kong Island from Kowloon.",
+        "zh-HK": "維多利亞港把香港島與九龍分開。",
+        "zh-CN": "维多利亚港把香港岛与九龙分开。"
+      },
+      "map": "hong-kong-entrepot-harbour"
+    },
+    {
+      "id": "s2sc-01",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "Read the source. What does it claim about government?",
+        "zh-HK": "閱讀史料。它對政府提出甚麼主張？",
+        "zh-CN": "阅读史料。它对政府提出什么主张？"
+      },
+      "options": [
+        {
+          "en": "Just powers come from the consent of the governed",
+          "zh-HK": "正當權力來自被治者的同意",
+          "zh-CN": "正当权力来自被治者的同意"
+        },
+        {
+          "en": "Kings need no consent",
+          "zh-HK": "國王不需要同意",
+          "zh-CN": "国王不需要同意"
+        },
+        {
+          "en": "Only nobles have rights",
+          "zh-HK": "只有貴族有權利",
+          "zh-CN": "只有贵族有权利"
+        },
+        {
+          "en": "Colonies must never change government",
+          "zh-HK": "殖民地永遠不可改變政府",
+          "zh-CN": "殖民地永远不可改变政府"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Declaration says governments derive just powers from the consent of the governed.",
+        "zh-HK": "《獨立宣言》指出政府的正當權力來自被治者的同意。",
+        "zh-CN": "《独立宣言》指出政府的正当权力来自被治者的同意。"
+      },
+      "source": {
+        "citation": {
+          "en": "Declaration of Independence, 1776",
+          "zh-HK": "《獨立宣言》，1776 年",
+          "zh-CN": "《独立宣言》，1776 年"
+        },
+        "reading": {
+          "en": "The sentence links rights with consent.",
+          "zh-HK": "這句話把權利與同意連在一起。",
+          "zh-CN": "这句话把权利与同意连在一起。"
+        },
+        "original": "That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed.",
+        "hint": {
+          "en": "Look for the words consent of the governed.",
+          "zh-HK": "找出「被治者的同意」相關字眼。",
+          "zh-CN": "找出「被治者的同意」相关字眼。"
+        }
+      }
+    },
+    {
+      "id": "s2sc-02",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "french-revolution",
+      "stem": {
+        "en": "Read Article 1. What equality does it claim?",
+        "zh-HK": "閱讀第一條。它主張哪一種平等？",
+        "zh-CN": "阅读第一条。它主张哪一种平等？"
+      },
+      "options": [
+        {
+          "en": "Men are born and remain free and equal in rights",
+          "zh-HK": "人生而自由，權利平等",
+          "zh-CN": "人生而自由，权利平等"
+        },
+        {
+          "en": "Only the First Estate is free",
+          "zh-HK": "只有第一等級自由",
+          "zh-CN": "只有第一等级自由"
+        },
+        {
+          "en": "Taxes should rise for peasants only",
+          "zh-HK": "只有農民稅項應增加",
+          "zh-CN": "只有农民税项应增加"
+        },
+        {
+          "en": "The king remains above the law",
+          "zh-HK": "國王仍然凌駕法律",
+          "zh-CN": "国王仍然凌驾法律"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Article 1 of the 1789 Declaration states this equality.",
+        "zh-HK": "1789 年宣言第一條提出這種平等。",
+        "zh-CN": "1789 年宣言第一条提出这种平等。"
+      },
+      "source": {
+        "citation": {
+          "en": "Declaration of the Rights of Man, 1789, Article 1",
+          "zh-HK": "《人權及公民權利宣言》，1789 年，第一條",
+          "zh-CN": "《人权及公民权利宣言》，1789 年，第一条"
+        },
+        "reading": {
+          "en": "The article limits social distinctions to the general good.",
+          "zh-HK": "該條把社會差別限於公益。",
+          "zh-CN": "该条把社会差别限于公益。"
+        },
+        "original": "Men are born and remain free and equal in rights. Social distinctions may be founded only upon the general good.",
+        "hint": {
+          "en": "Read the first sentence carefully.",
+          "zh-HK": "仔細閱讀第一句。",
+          "zh-CN": "仔细阅读第一句。"
+        }
+      }
+    },
+    {
+      "id": "s2sc-03",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "Read Article 16. What does a constitution need?",
+        "zh-HK": "閱讀第十六條。憲法需要甚麼？",
+        "zh-CN": "阅读第十六条。宪法需要什么？"
+      },
+      "options": [
+        {
+          "en": "Assured law and defined separation of powers",
+          "zh-HK": "確定的法律和明確的權力分立",
+          "zh-CN": "确定的法律和明确的权力分立"
+        },
+        {
+          "en": "A single estate with all power",
+          "zh-HK": "獨攬全部權力的單一等級",
+          "zh-CN": "独揽全部权力的单一等级"
+        },
+        {
+          "en": "No courts at all",
+          "zh-HK": "完全沒有法院",
+          "zh-CN": "完全没有法院"
+        },
+        {
+          "en": "A ban on written rights",
+          "zh-HK": "禁止成文權利",
+          "zh-CN": "禁止成文权利"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Article 16 says a society without assured law and separation of powers has no constitution.",
+        "zh-HK": "第十六條指出，沒有確定法律和權力分立的社會就沒有憲法。",
+        "zh-CN": "第十六条指出，没有确定法律和权力分立的社会就没有宪法。"
+      },
+      "source": {
+        "citation": {
+          "en": "Declaration of the Rights of Man, 1789, Article 16",
+          "zh-HK": "《人權及公民權利宣言》，1789 年，第十六條",
+          "zh-CN": "《人权及公民权利宣言》，1789 年，第十六条"
+        },
+        "reading": {
+          "en": "The article links constitution with law and separation of powers.",
+          "zh-HK": "該條把憲法與法律和權力分立連在一起。",
+          "zh-CN": "该条把宪法与法律和权力分立连在一起。"
+        },
+        "original": "A society in which the observance of the law is not assured, nor the separation of powers defined, has no constitution at all.",
+        "hint": {
+          "en": "Find the two conditions named in the sentence.",
+          "zh-HK": "找出句子中提出的兩個條件。",
+          "zh-CN": "找出句子中提出的两个条件。"
+        }
+      }
+    },
+    {
+      "id": "s2sc-04",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "colonial-rule",
+      "stem": {
+        "en": "Read Article 3. What did China cede?",
+        "zh-HK": "閱讀第三條。中國割讓甚麼？",
+        "zh-CN": "阅读第三条。中国割让什么？"
+      },
+      "options": [
+        {
+          "en": "The Island of Hong Kong",
+          "zh-HK": "香港島",
+          "zh-CN": "香港岛"
+        },
+        {
+          "en": "The whole of Guangdong",
+          "zh-HK": "整個廣東",
+          "zh-CN": "整个广东"
+        },
+        {
+          "en": "The New Territories lease of 1898",
+          "zh-HK": "1898 年新界租借",
+          "zh-CN": "1898 年新界租借"
+        },
+        {
+          "en": "Kowloon only, in 1842",
+          "zh-HK": "1842 年只割讓九龍",
+          "zh-CN": "1842 年只割让九龙"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Article 3 ceded Hong Kong Island in perpetuity.",
+        "zh-HK": "第三條把香港島永久割讓。",
+        "zh-CN": "第三条把香港岛永久割让。"
+      },
+      "source": {
+        "citation": {
+          "en": "Treaty of Nanking, 1842, Article 3",
+          "zh-HK": "《南京條約》，1842 年，第三條",
+          "zh-CN": "《南京条约》，1842 年，第三条"
+        },
+        "reading": {
+          "en": "The article names the island and perpetual possession.",
+          "zh-HK": "該條寫明該島和永久擁有。",
+          "zh-CN": "该条写明该岛和永久拥有。"
+        },
+        "original": "His Majesty the Emperor of China cedes to Her Majesty the Queen of Great Britain, &c., the Island of Hong-Kong, to be possessed in perpetuity by Her Britannic Majesty, Her Heirs and Successors.",
+        "hint": {
+          "en": "Look for the place-name and the word perpetuity.",
+          "zh-HK": "找出地名和「永久」相關字眼。",
+          "zh-CN": "找出地名和「永久」相关字眼。"
+        }
+      }
+    },
+    {
+      "id": "s2sc-05",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "industrial",
+      "stem": {
+        "en": "A study note says the Iron Bridge opened in 1781. What can this support?",
+        "zh-HK": "研習說明指鐵橋在 1781 年啟用。這能支持甚麼？",
+        "zh-CN": "研习说明指铁桥在 1781 年启用。这能支持什么？"
+      },
+      "options": [
+        {
+          "en": "Iron was used in large structures during British industrial change",
+          "zh-HK": "英國工業轉變期間鐵被用於大型結構",
+          "zh-CN": "英国工业转变期间铁被用于大型结构"
+        },
+        {
+          "en": "The French Revolution began in 1781",
+          "zh-HK": "法國大革命在 1781 年開始",
+          "zh-CN": "法国大革命在 1781 年开始"
+        },
+        {
+          "en": "Hong Kong became a free port in 1781",
+          "zh-HK": "香港在 1781 年成為自由港",
+          "zh-CN": "香港在 1781 年成为自由港"
+        },
+        {
+          "en": "The Civil War ended in 1781",
+          "zh-HK": "南北戰爭在 1781 年結束",
+          "zh-CN": "南北战争在 1781 年结束"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The bridge is evidence of industrial iron engineering.",
+        "zh-HK": "這座橋是工業鐵工程的證據。",
+        "zh-CN": "这座桥是工业铁工程的证据。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase: Iron Bridge opening",
+          "zh-HK": "研習轉述：鐵橋啟用",
+          "zh-CN": "研习转述：铁桥启用"
+        },
+        "reading": {
+          "en": "The note dates a surviving industrial structure.",
+          "zh-HK": "說明為現存工業結構定年。",
+          "zh-CN": "说明为现存工业结构定年。"
+        },
+        "original": "The Iron Bridge across the River Severn opened in 1781 and still stands as an iron structure.",
+        "hint": {
+          "en": "Ask what material and date the note gives.",
+          "zh-HK": "要問說明提供哪種材料和年代。",
+          "zh-CN": "要问说明提供哪种材料和年代。"
+        }
+      }
+    },
+    {
+      "id": "s2sc-06",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "east-asia",
+      "stem": {
+        "en": "A study note describes Dejima as a Dutch trading island. What policy does this support?",
+        "zh-HK": "研習說明描述出島為荷蘭貿易島。這支持哪一項政策？",
+        "zh-CN": "研习说明描述出岛为荷兰贸易岛。这支持哪一项政策？"
+      },
+      "options": [
+        {
+          "en": "Tokugawa restriction of foreign contact",
+          "zh-HK": "德川限制對外接觸",
+          "zh-CN": "德川限制对外接触"
+        },
+        {
+          "en": "The Monroe Doctrine",
+          "zh-HK": "門羅主義",
+          "zh-CN": "门罗主义"
+        },
+        {
+          "en": "The storming of the Bastille",
+          "zh-HK": "攻佔巴士底監獄",
+          "zh-CN": "攻占巴士底狱"
+        },
+        {
+          "en": "The opening of Tung Wah Hospital",
+          "zh-HK": "東華醫院開辦",
+          "zh-CN": "东华医院开办"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Dejima shows sakoku: trade was confined to a controlled site.",
+        "zh-HK": "出島顯示鎖國：貿易被限制在受管制地點。",
+        "zh-CN": "出岛显示锁国：贸易被限制在受管制地点。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase: Dejima under sakoku",
+          "zh-HK": "研習轉述：鎖國下的出島",
+          "zh-CN": "研习转述：锁国下的出岛"
+        },
+        "reading": {
+          "en": "The note links a small island with restricted Dutch trade.",
+          "zh-HK": "說明把小島與受限制的荷蘭貿易連在一起。",
+          "zh-CN": "说明把小岛与受限制的荷兰贸易连在一起。"
+        },
+        "original": "Under sakoku, Dutch merchants in Nagasaki were confined to the small island of Dejima.",
+        "hint": {
+          "en": "Ask who was confined and where.",
+          "zh-HK": "要問誰被限制，以及限制在何處。",
+          "zh-CN": "要问谁被限制，以及限制在何处。"
+        }
+      }
+    },
+    {
+      "id": "s2sc-07",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "chinese-labourers",
+      "stem": {
+        "en": "A study note contrasts a ceremony photo with a workers’ photo. What should students conclude?",
+        "zh-HK": "研習說明把典禮照片與工人照片對照。學生應得出甚麼結論？",
+        "zh-CN": "研习说明把典礼照片与工人照片对照。学生应得出什么结论？"
+      },
+      "options": [
+        {
+          "en": "Official celebration can hide the labour that made the railroad",
+          "zh-HK": "官方慶祝可以掩蓋建成鐵路的勞動",
+          "zh-CN": "官方庆祝可以掩盖建成铁路的劳动"
+        },
+        {
+          "en": "Chinese workers were absent from all railroad work",
+          "zh-HK": "華工完全沒有參與鐵路工程",
+          "zh-CN": "华工完全没有参与铁路工程"
+        },
+        {
+          "en": "The railroad was finished in 1776",
+          "zh-HK": "鐵路在 1776 年完成",
+          "zh-CN": "铁路在 1776 年完成"
+        },
+        {
+          "en": "Photographs cannot be historical sources",
+          "zh-HK": "照片不能作為歷史資料",
+          "zh-CN": "照片不能作为历史资料"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The 1860s workers’ photograph records labour missing from the ceremony image.",
+        "zh-HK": "1860 年代工人照片記錄典禮影像所缺少的勞動。",
+        "zh-CN": "1860 年代工人照片记录典礼影像所缺少的劳动。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase: two railroad photographs",
+          "zh-HK": "研習轉述：兩張鐵路照片",
+          "zh-CN": "研习转述：两张铁路照片"
+        },
+        "reading": {
+          "en": "The note asks students to compare who is shown.",
+          "zh-HK": "說明要求學生比較畫面中出現誰。",
+          "zh-CN": "说明要求学生比较画面中出现谁。"
+        },
+        "original": "The 1869 ceremony photograph shows officials. Hart’s 1860s photograph shows Chinese workers at Summit Tunnel.",
+        "hint": {
+          "en": "Ask who appears in each photograph.",
+          "zh-HK": "要問每張照片出現誰。",
+          "zh-CN": "要问每张照片出现谁。"
+        }
+      }
+    },
+    {
+      "id": "s2sc-08",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "local-organisations",
+      "stem": {
+        "en": "A study note says Tung Wah opened in 1872 and Po Leung Kuk in 1878. What can this support?",
+        "zh-HK": "研習說明指東華在 1872 年開辦、保良局在 1878 年成立。這能支持甚麼？",
+        "zh-CN": "研习说明指东华在 1872 年开办、保良局在 1878 年成立。这能支持什么？"
+      },
+      "options": [
+        {
+          "en": "Chinese organisations provided welfare in colonial Hong Kong",
+          "zh-HK": "華人組織在殖民地香港提供福利",
+          "zh-CN": "华人组织在殖民地香港提供福利"
+        },
+        {
+          "en": "The colonial government already met every social need",
+          "zh-HK": "殖民地政府已滿足所有社會需要",
+          "zh-CN": "殖民地政府已满足所有社会需要"
+        },
+        {
+          "en": "Both bodies opened before 1842",
+          "zh-HK": "兩個團體都在 1842 年前開辦",
+          "zh-CN": "两个团体都在 1842 年前开办"
+        },
+        {
+          "en": "Missionaries founded both bodies in Florence",
+          "zh-HK": "傳教士在佛羅倫斯創辦這兩個團體",
+          "zh-CN": "传教士在佛罗伦萨创办这两个团体"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The dates show local organisations filling welfare gaps after the colony was founded.",
+        "zh-HK": "這些年代顯示殖民地建立後，本地組織填補福利空缺。",
+        "zh-CN": "这些年代显示殖民地建立后，本地组织填补福利空缺。"
+      },
+      "source": {
+        "citation": {
+          "en": "Study paraphrase: Tung Wah and Po Leung Kuk dates",
+          "zh-HK": "研習轉述：東華與保良局年代",
+          "zh-CN": "研习转述：东华与保良局年代"
+        },
+        "reading": {
+          "en": "The note gives founding years of two Chinese organisations.",
+          "zh-HK": "說明提供兩個華人組織的成立年份。",
+          "zh-CN": "说明提供两个华人组织的成立年份。"
+        },
+        "original": "Tung Wah Hospital opened in 1872. Po Leung Kuk was founded in 1878.",
+        "hint": {
+          "en": "Ask what needs hospitals and protection societies meet.",
+          "zh-HK": "要問醫院和保護團體滿足哪些需要。",
+          "zh-CN": "要问医院和保护团体满足哪些需要。"
+        }
+      }
+    },
+    {
+      "id": "s2tl-01",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "reformation",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Florence dome, Luther’s protest, Bastille",
+          "zh-HK": "佛羅倫斯圓頂、路德抗議、巴士底監獄",
+          "zh-CN": "佛罗伦萨圆顶、路德抗议、巴士底狱"
+        },
+        {
+          "en": "Bastille, Florence dome, Luther’s protest",
+          "zh-HK": "巴士底監獄、佛羅倫斯圓頂、路德抗議",
+          "zh-CN": "巴士底狱、佛罗伦萨圆顶、路德抗议"
+        },
+        {
+          "en": "Luther’s protest, Bastille, Florence dome",
+          "zh-HK": "路德抗議、巴士底監獄、佛羅倫斯圓頂",
+          "zh-CN": "路德抗议、巴士底狱、佛罗伦萨圆顶"
+        },
+        {
+          "en": "Bastille, Luther’s protest, Florence dome",
+          "zh-HK": "巴士底監獄、路德抗議、佛羅倫斯圓頂",
+          "zh-CN": "巴士底狱、路德抗议、佛罗伦萨圆顶"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1436, 1517 and 1789 give that order.",
+        "zh-HK": "1436、1517 和 1789 年構成這個次序。",
+        "zh-CN": "1436、1517 和 1789 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "florence-dome",
+          "luther-1517",
+          "bastille-1789"
+        ]
+      }
+    },
+    {
+      "id": "s2tl-02",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "reasons",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Columbus, da Gama, Treaty of Nanking",
+          "zh-HK": "哥倫布、達伽馬、《南京條約》",
+          "zh-CN": "哥伦布、达伽马、《南京条约》"
+        },
+        {
+          "en": "Treaty of Nanking, Columbus, da Gama",
+          "zh-HK": "《南京條約》、哥倫布、達伽馬",
+          "zh-CN": "《南京条约》、哥伦布、达伽马"
+        },
+        {
+          "en": "da Gama, Treaty of Nanking, Columbus",
+          "zh-HK": "達伽馬、《南京條約》、哥倫布",
+          "zh-CN": "达伽马、《南京条约》、哥伦布"
+        },
+        {
+          "en": "Treaty of Nanking, da Gama, Columbus",
+          "zh-HK": "《南京條約》、達伽馬、哥倫布",
+          "zh-CN": "《南京条约》、达伽马、哥伦布"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1492, 1498 and 1842 give that order.",
+        "zh-HK": "1492、1498 和 1842 年構成這個次序。",
+        "zh-CN": "1492、1498 和 1842 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "columbus-1492",
+          "da-gama-1498",
+          "treaty-nanking-1842"
+        ]
+      }
+    },
+    {
+      "id": "s2tl-03",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Declaration, Constitution, Monroe Doctrine",
+          "zh-HK": "《獨立宣言》、憲法、門羅主義",
+          "zh-CN": "《独立宣言》、宪法、门罗主义"
+        },
+        {
+          "en": "Monroe Doctrine, Declaration, Constitution",
+          "zh-HK": "門羅主義、《獨立宣言》、憲法",
+          "zh-CN": "门罗主义、《独立宣言》、宪法"
+        },
+        {
+          "en": "Constitution, Monroe Doctrine, Declaration",
+          "zh-HK": "憲法、門羅主義、《獨立宣言》",
+          "zh-CN": "宪法、门罗主义、《独立宣言》"
+        },
+        {
+          "en": "Monroe Doctrine, Constitution, Declaration",
+          "zh-HK": "門羅主義、憲法、《獨立宣言》",
+          "zh-CN": "门罗主义、宪法、《独立宣言》"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1776, 1787 and 1823 give that order.",
+        "zh-HK": "1776、1787 和 1823 年構成這個次序。",
+        "zh-CN": "1776、1787 和 1823 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "us-independence-1776",
+          "us-constitution-1787",
+          "monroe-1823"
+        ]
+      }
+    },
+    {
+      "id": "s2tl-04",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "colonial-rule",
+      "stem": {
+        "en": "Which order is correct?",
+        "zh-HK": "哪個次序正確？",
+        "zh-CN": "哪个次序正确？"
+      },
+      "options": [
+        {
+          "en": "Hong Kong Island, Kowloon, New Territories",
+          "zh-HK": "香港島、九龍、新界",
+          "zh-CN": "香港岛、九龙、新界"
+        },
+        {
+          "en": "New Territories, Kowloon, Hong Kong Island",
+          "zh-HK": "新界、九龍、香港島",
+          "zh-CN": "新界、九龙、香港岛"
+        },
+        {
+          "en": "Kowloon, New Territories, Hong Kong Island",
+          "zh-HK": "九龍、新界、香港島",
+          "zh-CN": "九龙、新界、香港岛"
+        },
+        {
+          "en": "New Territories, Hong Kong Island, Kowloon",
+          "zh-HK": "新界、香港島、九龍",
+          "zh-CN": "新界、香港岛、九龙"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "1842, 1860 and 1898 give that order.",
+        "zh-HK": "1842、1860 和 1898 年構成這個次序。",
+        "zh-CN": "1842、1860 和 1898 年构成这个次序。"
+      },
+      "timeline": {
+        "skill": "sequence",
+        "eventIds": [
+          "treaty-nanking-1842",
+          "convention-peking-1860",
+          "new-territories-1898"
+        ]
+      }
+    },
+    {
+      "id": "s2tl-05",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "french-revolution",
+      "stem": {
+        "en": "Which event followed Napoleon becoming emperor?",
+        "zh-HK": "拿破崙稱帝之後發生哪一事件？",
+        "zh-CN": "拿破仑称帝之后发生哪一事件？"
+      },
+      "options": [
+        {
+          "en": "Battle of Waterloo",
+          "zh-HK": "滑鐵盧戰役",
+          "zh-CN": "滑铁卢战役"
+        },
+        {
+          "en": "Luther’s protest",
+          "zh-HK": "路德的抗議",
+          "zh-CN": "路德的抗议"
+        },
+        {
+          "en": "Columbus reaches the Caribbean",
+          "zh-HK": "哥倫布到達加勒比海",
+          "zh-CN": "哥伦布到达加勒比海"
+        },
+        {
+          "en": "Florence dome completed",
+          "zh-HK": "佛羅倫斯圓頂完成",
+          "zh-CN": "佛罗伦萨圆顶完成"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Napoleon became emperor in 1804 and was defeated in 1815.",
+        "zh-HK": "拿破崙在 1804 年稱帝，1815 年戰敗。",
+        "zh-CN": "拿破仑在 1804 年称帝，1815 年战败。"
+      },
+      "timeline": {
+        "skill": "connection",
+        "eventIds": [
+          "napoleon-emperor-1804",
+          "waterloo-1815"
+        ]
+      }
+    },
+    {
+      "id": "s2tl-06",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "civil-war",
+      "stem": {
+        "en": "Which event came in the same year as Gettysburg?",
+        "zh-HK": "哪一事件與吉提斯堡同年發生？",
+        "zh-CN": "哪一事件与葛底斯堡同年发生？"
+      },
+      "options": [
+        {
+          "en": "Emancipation Proclamation",
+          "zh-HK": "《解放宣言》",
+          "zh-CN": "《解放宣言》"
+        },
+        {
+          "en": "Declaration of Independence",
+          "zh-HK": "《獨立宣言》",
+          "zh-CN": "《独立宣言》"
+        },
+        {
+          "en": "Treaty of Nanking",
+          "zh-HK": "《南京條約》",
+          "zh-CN": "《南京条约》"
+        },
+        {
+          "en": "New Territories lease",
+          "zh-HK": "新界租借",
+          "zh-CN": "新界租借"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Both the Proclamation and Gettysburg belong to 1863.",
+        "zh-HK": "宣言和吉提斯堡都屬於 1863 年。",
+        "zh-CN": "宣言和葛底斯堡都属于 1863 年。"
+      },
+      "timeline": {
+        "skill": "connection",
+        "eventIds": [
+          "emancipation-1863",
+          "gettysburg-1863"
+        ]
+      }
+    },
+    {
+      "id": "s2tl-07",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "local-organisations",
+      "stem": {
+        "en": "Which organisation opened first?",
+        "zh-HK": "哪一個組織較早開辦？",
+        "zh-CN": "哪一个组织较早开办？"
+      },
+      "options": [
+        {
+          "en": "Tung Wah Hospital",
+          "zh-HK": "東華醫院",
+          "zh-CN": "东华医院"
+        },
+        {
+          "en": "Po Leung Kuk",
+          "zh-HK": "保良局",
+          "zh-CN": "保良局"
+        },
+        {
+          "en": "The New Territories lease office",
+          "zh-HK": "新界租借辦事處",
+          "zh-CN": "新界租借办事处"
+        },
+        {
+          "en": "The Chinese Exclusion Act office",
+          "zh-HK": "排華法案辦事處",
+          "zh-CN": "排华法案办事处"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Tung Wah opened in 1872; Po Leung Kuk was founded in 1878.",
+        "zh-HK": "東華在 1872 年開辦；保良局在 1878 年成立。",
+        "zh-CN": "东华在 1872 年开办；保良局在 1878 年成立。"
+      },
+      "timeline": {
+        "skill": "connection",
+        "eventIds": [
+          "tung-wah-1872",
+          "po-leung-kuk-1878"
+        ]
+      }
+    },
+    {
+      "id": "s2tl-08",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "expansion-monroe",
+      "stem": {
+        "en": "Which development followed the Louisiana Purchase?",
+        "zh-HK": "路易斯安那購地之後出現哪一項發展？",
+        "zh-CN": "路易斯安那购地之后出现哪一项发展？"
+      },
+      "options": [
+        {
+          "en": "Monroe Doctrine",
+          "zh-HK": "門羅主義",
+          "zh-CN": "门罗主义"
+        },
+        {
+          "en": "Columbus reaches the Caribbean",
+          "zh-HK": "哥倫布到達加勒比海",
+          "zh-CN": "哥伦布到达加勒比海"
+        },
+        {
+          "en": "Luther’s protest",
+          "zh-HK": "路德的抗議",
+          "zh-CN": "路德的抗议"
+        },
+        {
+          "en": "Florence dome completed",
+          "zh-HK": "佛羅倫斯圓頂完成",
+          "zh-CN": "佛罗伦萨圆顶完成"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The purchase was in 1803; the Doctrine was issued in 1823.",
+        "zh-HK": "購地在 1803 年；門羅主義在 1823 年提出。",
+        "zh-CN": "购地在 1803 年；门罗主义在 1823 年提出。"
+      },
+      "timeline": {
+        "skill": "connection",
+        "eventIds": [
+          "louisiana-1803",
+          "monroe-1823"
+        ]
+      }
+    },
+    {
+      "id": "s2ca-01",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "renaissance",
+      "stem": {
+        "en": "Why did Italian cities lead the Renaissance?",
+        "zh-HK": "意大利城市為甚麼帶動文藝復興？",
+        "zh-CN": "意大利城市为什么带动文艺复兴？"
+      },
+      "options": [
+        {
+          "en": "Trade wealth supported art, learning and civic pride",
+          "zh-HK": "貿易財富支持藝術、學問和城市自豪",
+          "zh-CN": "贸易财富支持艺术、学问和城市自豪"
+        },
+        {
+          "en": "They had already completed the Industrial Revolution",
+          "zh-HK": "它們已經完成工業革命",
+          "zh-CN": "它们已经完成工业革命"
+        },
+        {
+          "en": "They banned all classical texts",
+          "zh-HK": "它們禁止所有古典文獻",
+          "zh-CN": "它们禁止所有古典文献"
+        },
+        {
+          "en": "They were ruled from Washington",
+          "zh-HK": "它們由華盛頓統治",
+          "zh-CN": "它们由华盛顿统治"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Wealthy cities such as Florence paid for humanist culture.",
+        "zh-HK": "佛羅倫斯等富裕城市資助人文主義文化。",
+        "zh-CN": "佛罗伦萨等富裕城市资助人文主义文化。"
+      }
+    },
+    {
+      "id": "s2ca-02",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "reformation",
+      "stem": {
+        "en": "Why did the Reformation split Western Christianity?",
+        "zh-HK": "宗教改革為甚麼分裂西方基督教？",
+        "zh-CN": "宗教改革为什么分裂西方基督教？"
+      },
+      "options": [
+        {
+          "en": "Reformers rejected some papal authority and church practices",
+          "zh-HK": "改革者否定部分教宗權威和教會做法",
+          "zh-CN": "改革者否定部分教宗权威和教会做法"
+        },
+        {
+          "en": "The Mughal emperor banned the Bible",
+          "zh-HK": "蒙兀兒皇帝禁止聖經",
+          "zh-CN": "莫卧儿皇帝禁止圣经"
+        },
+        {
+          "en": "The United States closed all churches",
+          "zh-HK": "美國關閉所有教堂",
+          "zh-CN": "美国关闭所有教堂"
+        },
+        {
+          "en": "Hong Kong became a free port",
+          "zh-HK": "香港成為自由港",
+          "zh-CN": "香港成为自由港"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Protestant churches formed outside Roman authority.",
+        "zh-HK": "基督新教教會在羅馬權威之外形成。",
+        "zh-CN": "基督新教教会在罗马权威之外形成。"
+      }
+    },
+    {
+      "id": "s2ca-03",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "industrial",
+      "stem": {
+        "en": "Why did factories change workers’ lives?",
+        "zh-HK": "工廠為甚麼改變工人生活？",
+        "zh-CN": "工厂为什么改变工人生活？"
+      },
+      "options": [
+        {
+          "en": "Work moved from homes and fields into timed machine production",
+          "zh-HK": "工作由家庭和田地轉入按時間運作的機器生產",
+          "zh-CN": "工作由家庭和田地转入按时间运作的机器生产"
+        },
+        {
+          "en": "All workers became nobles",
+          "zh-HK": "所有工人都成為貴族",
+          "zh-CN": "所有工人都成为贵族"
+        },
+        {
+          "en": "Steam power ended all towns",
+          "zh-HK": "蒸汽動力結束所有城鎮",
+          "zh-CN": "蒸汽动力结束所有城镇"
+        },
+        {
+          "en": "Railways banned coal",
+          "zh-HK": "鐵路禁止用煤",
+          "zh-CN": "铁路禁止用煤"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Factory discipline, hours and housing reshaped daily life.",
+        "zh-HK": "工廠紀律、工時和住房重塑日常生活。",
+        "zh-CN": "工厂纪律、工时和住房重塑日常生活。"
+      }
+    },
+    {
+      "id": "s2ca-04",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "french-revolution",
+      "stem": {
+        "en": "Why was the Third Estate important in 1789?",
+        "zh-HK": "第三等級在 1789 年為甚麼重要？",
+        "zh-CN": "第三等级在 1789 年为什么重要？"
+      },
+      "options": [
+        {
+          "en": "It formed most of the nation and paid most taxes",
+          "zh-HK": "它構成國民大多數並繳付大部分稅項",
+          "zh-CN": "它构成国民大多数并缴付大部分税项"
+        },
+        {
+          "en": "It held all noble titles",
+          "zh-HK": "它擁有所有貴族頭銜",
+          "zh-CN": "它拥有所有贵族头衔"
+        },
+        {
+          "en": "It was only the clergy",
+          "zh-HK": "它只是教士",
+          "zh-CN": "它只是教士"
+        },
+        {
+          "en": "It lived only in Versailles",
+          "zh-HK": "它只住在凡爾賽",
+          "zh-CN": "它只住在凡尔赛"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Unequal burdens helped turn a fiscal crisis into revolution.",
+        "zh-HK": "不平等負擔促使財政危機變成革命。",
+        "zh-CN": "不平等负担促使财政危机变成革命。"
+      }
+    },
+    {
+      "id": "s2ca-05",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "policy-impact",
+      "stem": {
+        "en": "Why did plantation colonies demand enslaved labour?",
+        "zh-HK": "種植園殖民地為甚麼需要奴隸勞動？",
+        "zh-CN": "种植园殖民地为什么需要奴隶劳动？"
+      },
+      "options": [
+        {
+          "en": "Cash crops needed a large coerced workforce",
+          "zh-HK": "經濟作物需要大量被迫勞動力",
+          "zh-CN": "经济作物需要大量被迫劳动力"
+        },
+        {
+          "en": "Steam engines had replaced all farms",
+          "zh-HK": "蒸汽機已取代所有農場",
+          "zh-CN": "蒸汽机已取代所有农场"
+        },
+        {
+          "en": "The Monroe Doctrine banned sugar",
+          "zh-HK": "門羅主義禁止蔗糖",
+          "zh-CN": "门罗主义禁止蔗糖"
+        },
+        {
+          "en": "Hong Kong supplied all plantation workers",
+          "zh-HK": "香港供應所有種植園工人",
+          "zh-CN": "香港供应所有种植园工人"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The slave trade supplied labour for American plantations.",
+        "zh-HK": "奴隸貿易為美洲種植園提供勞動力。",
+        "zh-CN": "奴隶贸易为美洲种植园提供劳动力。"
+      }
+    },
+    {
+      "id": "s2ca-06",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "Why did French help matter in the American Revolution?",
+        "zh-HK": "法國援助在美國革命中為甚麼重要？",
+        "zh-CN": "法国援助在美国革命中为什么重要？"
+      },
+      "options": [
+        {
+          "en": "It added money, troops and a navy against Britain",
+          "zh-HK": "它增加對抗英國的金錢、軍隊和海軍",
+          "zh-CN": "它增加对抗英国的金钱、军队和海军"
+        },
+        {
+          "en": "It restored British taxation",
+          "zh-HK": "它恢復英國徵稅",
+          "zh-CN": "它恢复英国征税"
+        },
+        {
+          "en": "It cancelled the Declaration",
+          "zh-HK": "它取消宣言",
+          "zh-CN": "它取消宣言"
+        },
+        {
+          "en": "It founded the Mughal Empire",
+          "zh-HK": "它建立蒙兀兒帝國",
+          "zh-CN": "它建立莫卧儿帝国"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "French support helped the colonies win independence.",
+        "zh-HK": "法國支持協助殖民地贏得獨立。",
+        "zh-CN": "法国支持协助殖民地赢得独立。"
+      }
+    },
+    {
+      "id": "s2ca-07",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "civil-war",
+      "stem": {
+        "en": "Why did the Civil War change the meaning of the Union?",
+        "zh-HK": "南北戰爭為甚麼改變聯邦的意義？",
+        "zh-CN": "南北战争为什么改变联邦的意义？"
+      },
+      "options": [
+        {
+          "en": "Victory preserved one nation and ended slavery",
+          "zh-HK": "勝利保住一個國家並結束奴隸制度",
+          "zh-CN": "胜利保住一个国家并结束奴隶制度"
+        },
+        {
+          "en": "It restored the Three Estates",
+          "zh-HK": "它恢復三個等級",
+          "zh-CN": "它恢复三个等级"
+        },
+        {
+          "en": "It ceded Hong Kong",
+          "zh-HK": "它割讓香港",
+          "zh-CN": "它割让香港"
+        },
+        {
+          "en": "It began the Renaissance",
+          "zh-HK": "它開始文藝復興",
+          "zh-CN": "它开始文艺复兴"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Union survived, and the Thirteenth Amendment abolished slavery.",
+        "zh-HK": "聯邦得以保存，第十三條修正案廢除奴隸制度。",
+        "zh-CN": "联邦得以保存，第十三修正案废除奴隶制度。"
+      }
+    },
+    {
+      "id": "s2ca-08",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "economy-livelihood",
+      "stem": {
+        "en": "Why did Hong Kong grow as an entrepôt?",
+        "zh-HK": "香港為甚麼發展成轉口港？",
+        "zh-CN": "香港为什么发展成转口港？"
+      },
+      "options": [
+        {
+          "en": "A deep harbour and free-port rules attracted transit trade",
+          "zh-HK": "水深港闊和自由港規則吸引轉運貿易",
+          "zh-CN": "水深港阔和自由港规则吸引转运贸易"
+        },
+        {
+          "en": "The colony banned all shipping",
+          "zh-HK": "殖民地禁止所有航運",
+          "zh-CN": "殖民地禁止所有航运"
+        },
+        {
+          "en": "Victoria City had no harbour",
+          "zh-HK": "維多利亞城沒有港口",
+          "zh-CN": "维多利亚城没有港口"
+        },
+        {
+          "en": "The New Territories were ceded in 1842",
+          "zh-HK": "新界在 1842 年被割讓",
+          "zh-CN": "新界在 1842 年被割让"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Harbour geography and free-port policy supported re-export trade.",
+        "zh-HK": "港口地理和自由港政策支持轉口貿易。",
+        "zh-CN": "港口地理和自由港政策支持转口贸易。"
+      }
+    },
+    {
+      "id": "s2ps-01",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "renaissance",
+      "stem": {
+        "en": "What does this photograph mainly show?",
+        "zh-HK": "這張照片主要顯示甚麼？",
+        "zh-CN": "这张照片主要显示什么？"
+      },
+      "options": [
+        {
+          "en": "A Renaissance cathedral dome in Florence",
+          "zh-HK": "佛羅倫斯的文藝復興主教座堂圓頂",
+          "zh-CN": "佛罗伦萨的文艺复兴主教座堂圆顶"
+        },
+        {
+          "en": "A slave-trade fort in Ghana",
+          "zh-HK": "加納的奴隸貿易堡壘",
+          "zh-CN": "加纳的奴隶贸易堡垒"
+        },
+        {
+          "en": "A Civil War cemetery",
+          "zh-HK": "南北戰爭公墓",
+          "zh-CN": "南北战争公墓"
+        },
+        {
+          "en": "A Hong Kong hospital",
+          "zh-HK": "香港醫院",
+          "zh-CN": "香港医院"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The dome is Brunelleschi’s Renaissance landmark.",
+        "zh-HK": "圓頂是布魯內萊斯基的文藝復興地標。",
+        "zh-CN": "圆顶是布鲁内莱斯基的文艺复兴地标。"
+      },
+      "pictureId": "florence-duomo"
+    },
+    {
+      "id": "s2ps-02",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "industrial",
+      "stem": {
+        "en": "What industrial evidence does this bridge provide?",
+        "zh-HK": "這座橋提供甚麼工業證據？",
+        "zh-CN": "这座桥提供什么工业证据？"
+      },
+      "options": [
+        {
+          "en": "Iron used as a large structure",
+          "zh-HK": "鐵被用作大型結構",
+          "zh-CN": "铁被用作大型结构"
+        },
+        {
+          "en": "A wooden manor hall",
+          "zh-HK": "木造莊園大廳",
+          "zh-CN": "木造庄园大厅"
+        },
+        {
+          "en": "A Mughal marble tomb",
+          "zh-HK": "蒙兀兒大理石陵墓",
+          "zh-CN": "莫卧儿大理石陵墓"
+        },
+        {
+          "en": "A colonial governor’s house",
+          "zh-HK": "殖民地總督府",
+          "zh-CN": "殖民地总督府"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The Iron Bridge is an iron span over the Severn.",
+        "zh-HK": "鐵橋是跨越塞文河的鐵結構。",
+        "zh-CN": "铁桥是跨越塞文河的铁结构。"
+      },
+      "pictureId": "iron-bridge"
+    },
+    {
+      "id": "s2ps-03",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "policy-impact",
+      "stem": {
+        "en": "What history does Cape Coast Castle record?",
+        "zh-HK": "海岸角城堡記錄甚麼歷史？",
+        "zh-CN": "海岸角城堡记录什么历史？"
+      },
+      "options": [
+        {
+          "en": "Holding captives for the Atlantic slave trade",
+          "zh-HK": "關押準備運往大西洋奴隸貿易的俘虜",
+          "zh-CN": "关押准备运往大西洋奴隶贸易的俘虏"
+        },
+        {
+          "en": "The US Constitutional Convention",
+          "zh-HK": "美國制憲會議",
+          "zh-CN": "美国制宪会议"
+        },
+        {
+          "en": "The Council of Trent",
+          "zh-HK": "特倫托會議",
+          "zh-CN": "特伦托会议"
+        },
+        {
+          "en": "The opening of Po Leung Kuk",
+          "zh-HK": "保良局成立",
+          "zh-CN": "保良局成立"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The castle was a slave-trade fort on the Ghana coast.",
+        "zh-HK": "這座城堡是加納海岸的奴隸貿易堡壘。",
+        "zh-CN": "这座城堡是加纳海岸的奴隶贸易堡垒。"
+      },
+      "pictureId": "cape-coast-castle"
+    },
+    {
+      "id": "s2ps-04",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "east-asia",
+      "stem": {
+        "en": "What should students remember about this Dejima photograph?",
+        "zh-HK": "學生對這張出島照片應記住甚麼？",
+        "zh-CN": "学生对这张出岛照片应记住什么？"
+      },
+      "options": [
+        {
+          "en": "It shows a modern reconstruction of the Dutch trading island",
+          "zh-HK": "它顯示荷蘭貿易島的現代重建",
+          "zh-CN": "它显示荷兰贸易岛的现代重建"
+        },
+        {
+          "en": "It is a 17th-century photograph",
+          "zh-HK": "它是 17 世紀照片",
+          "zh-CN": "它是 17 世纪照片"
+        },
+        {
+          "en": "It shows Independence Hall",
+          "zh-HK": "它顯示獨立廳",
+          "zh-CN": "它显示独立厅"
+        },
+        {
+          "en": "It shows the Taj Mahal",
+          "zh-HK": "它顯示泰姬陵",
+          "zh-CN": "它显示泰姬陵"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Dejima today is reconstructed; the policy of sakoku is the historical point.",
+        "zh-HK": "今日出島是重建；歷史重點是鎖國政策。",
+        "zh-CN": "今日出岛是重建；历史重点是锁国政策。"
+      },
+      "pictureId": "dejima"
+    },
+    {
+      "id": "s2ps-05",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "Why is Independence Hall important?",
+        "zh-HK": "獨立廳為甚麼重要？",
+        "zh-CN": "独立厅为什么重要？"
+      },
+      "options": [
+        {
+          "en": "The Declaration and the Constitution are linked with this building",
+          "zh-HK": "《獨立宣言》和憲法與這座建築相關",
+          "zh-CN": "《独立宣言》和宪法与这座建筑相关"
+        },
+        {
+          "en": "It was the Bastille",
+          "zh-HK": "它是巴士底監獄",
+          "zh-CN": "它是巴士底狱"
+        },
+        {
+          "en": "It was Cape Coast Castle",
+          "zh-HK": "它是海岸角城堡",
+          "zh-CN": "它是海岸角城堡"
+        },
+        {
+          "en": "It was Flagstaff House",
+          "zh-HK": "它是旗桿屋",
+          "zh-CN": "它是旗杆屋"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Congress met in Philadelphia at Independence Hall.",
+        "zh-HK": "大陸會議在費城獨立廳舉行。",
+        "zh-CN": "大陆会议在费城独立厅举行。"
+      },
+      "pictureId": "independence-hall"
+    },
+    {
+      "id": "s2ps-06",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "chinese-labourers",
+      "stem": {
+        "en": "What does this 1860s photograph add to the railroad story?",
+        "zh-HK": "這張 1860 年代照片為鐵路故事補充甚麼？",
+        "zh-CN": "这张 1860 年代照片为铁路故事补充什么？"
+      },
+      "options": [
+        {
+          "en": "Chinese workers’ labour on the Central Pacific line",
+          "zh-HK": "華工在中央太平洋鐵路的勞動",
+          "zh-CN": "华工在中央太平洋铁路的劳动"
+        },
+        {
+          "en": "The signing of the Treaty of Nanking",
+          "zh-HK": "簽署《南京條約》",
+          "zh-CN": "签署《南京条约》"
+        },
+        {
+          "en": "Luther at Wittenberg",
+          "zh-HK": "路德在威登堡",
+          "zh-CN": "路德在维滕贝格"
+        },
+        {
+          "en": "The Taj Mahal garden",
+          "zh-HK": "泰姬陵花園",
+          "zh-CN": "泰姬陵花园"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Hart’s photograph shows Chinese railroad workers.",
+        "zh-HK": "哈特的照片顯示華工鐵路工人。",
+        "zh-CN": "哈特的照片显示华工铁路工人。"
+      },
+      "pictureId": "chinese-railroad-workers"
+    },
+    {
+      "id": "s2ps-07",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "local-organisations",
+      "stem": {
+        "en": "What contribution does Tung Wah Hospital represent?",
+        "zh-HK": "東華醫院代表甚麼貢獻？",
+        "zh-CN": "东华医院代表什么贡献？"
+      },
+      "options": [
+        {
+          "en": "Chinese medical care and community relief",
+          "zh-HK": "華人醫療與社區救濟",
+          "zh-CN": "华人医疗与社区救济"
+        },
+        {
+          "en": "The storming of the Bastille",
+          "zh-HK": "攻佔巴士底監獄",
+          "zh-CN": "攻占巴士底狱"
+        },
+        {
+          "en": "The golden spike ceremony",
+          "zh-HK": "金道釘典禮",
+          "zh-CN": "金道钉典礼"
+        },
+        {
+          "en": "The Council of Trent",
+          "zh-HK": "特倫托會議",
+          "zh-CN": "特伦托会议"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Tung Wah opened in 1872 as a Chinese hospital and charity.",
+        "zh-HK": "東華在 1872 年作為華人醫院和慈善機構開辦。",
+        "zh-CN": "东华在 1872 年作为华人医院和慈善机构开办。"
+      },
+      "pictureId": "tung-wah-hospital"
+    },
+    {
+      "id": "s2ps-08",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "colonial-rule",
+      "stem": {
+        "en": "What does Flagstaff House show about early colonial Hong Kong?",
+        "zh-HK": "旗桿屋顯示早期殖民地香港的甚麼？",
+        "zh-CN": "旗杆屋显示早期殖民地香港的什么？"
+      },
+      "options": [
+        {
+          "en": "British military presence in the 1840s",
+          "zh-HK": "1840 年代英國軍事存在",
+          "zh-CN": "1840 年代英国军事存在"
+        },
+        {
+          "en": "A Mughal palace",
+          "zh-HK": "蒙兀兒宮殿",
+          "zh-CN": "莫卧儿宫殿"
+        },
+        {
+          "en": "A French revolutionary prison",
+          "zh-HK": "法國革命監獄",
+          "zh-CN": "法国革命监狱"
+        },
+        {
+          "en": "A US railroad station",
+          "zh-HK": "美國火車站",
+          "zh-CN": "美国火车站"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Flagstaff House was a British military residence.",
+        "zh-HK": "旗桿屋是英軍住所。",
+        "zh-CN": "旗杆屋是英军住所。"
+      },
+      "pictureId": "flagstaff-house"
+    }
+  ],
+  "sets": [
+    {
+      "id": "topic-rise-of-modern-europe",
+      "kind": "topic",
+      "grade": "s2",
+      "topicId": "rise-of-modern-europe",
+      "title": {
+        "en": "Topic 5 self-check",
+        "zh-HK": "課題 5 自測",
+        "zh-CN": "课题 5 自测"
+      },
+      "questionIds": [
+        "t5-01",
+        "t5-02",
+        "t5-03",
+        "t5-04",
+        "t5-05",
+        "t5-06",
+        "t5-07",
+        "t5-08"
+      ]
+    },
+    {
+      "id": "topic-european-colonial-expansion",
+      "kind": "topic",
+      "grade": "s2",
+      "topicId": "european-colonial-expansion",
+      "title": {
+        "en": "Topic 6 self-check",
+        "zh-HK": "課題 6 自測",
+        "zh-CN": "课题 6 自测"
+      },
+      "questionIds": [
+        "t6-01",
+        "t6-02",
+        "t6-03",
+        "t6-04",
+        "t6-05",
+        "t6-06",
+        "t6-07",
+        "t6-08"
+      ]
+    },
+    {
+      "id": "topic-united-states",
+      "kind": "topic",
+      "grade": "s2",
+      "topicId": "united-states",
+      "title": {
+        "en": "Topic 7 self-check",
+        "zh-HK": "課題 7 自測",
+        "zh-CN": "课题 7 自测"
+      },
+      "questionIds": [
+        "t7-01",
+        "t7-02",
+        "t7-03",
+        "t7-04",
+        "t7-05",
+        "t7-06",
+        "t7-07",
+        "t7-08"
+      ]
+    },
+    {
+      "id": "topic-hong-kong-late-19th",
+      "kind": "topic",
+      "grade": "s2",
+      "topicId": "hong-kong-late-19th",
+      "title": {
+        "en": "Topic 8 self-check",
+        "zh-HK": "課題 8 自測",
+        "zh-CN": "课题 8 自测"
+      },
+      "questionIds": [
+        "t8-01",
+        "t8-02",
+        "t8-03",
+        "t8-04",
+        "t8-05",
+        "t8-06",
+        "t8-07",
+        "t8-08"
+      ]
+    },
+    {
+      "id": "s2-mixed",
+      "kind": "grade",
+      "grade": "s2",
+      "title": {
+        "en": "S2 mixed self-check",
+        "zh-HK": "中二綜合自測",
+        "zh-CN": "中二综合自测"
+      },
+      "questionIds": [
+        "t5-01",
+        "t5-04",
+        "t5-05",
+        "t6-03",
+        "t6-06",
+        "t7-02",
+        "t7-06",
+        "t8-01",
+        "t8-05",
+        "t8-04"
+      ]
+    },
+    {
+      "id": "s2-timeline",
+      "kind": "skill",
+      "grade": "s2",
+      "title": {
+        "en": "S2 timeline skills",
+        "zh-HK": "中二年表技能",
+        "zh-CN": "中二年表技能"
+      },
+      "questionIds": [
+        "s2tl-01",
+        "s2tl-02",
+        "s2tl-03",
+        "s2tl-04",
+        "s2tl-05",
+        "s2tl-06",
+        "s2tl-07",
+        "s2tl-08"
+      ]
+    },
+    {
+      "id": "s2-maps",
+      "kind": "skill",
+      "grade": "s2",
+      "title": {
+        "en": "S2 map reading",
+        "zh-HK": "中二讀圖",
+        "zh-CN": "中二读图"
+      },
+      "questionIds": [
+        "s2mp-01",
+        "s2mp-02",
+        "s2mp-03",
+        "s2mp-04",
+        "s2mp-05",
+        "s2mp-06",
+        "s2mp-07",
+        "s2mp-08"
+      ]
+    },
+    {
+      "id": "s2-sources",
+      "kind": "skill",
+      "grade": "s2",
+      "title": {
+        "en": "S2 source analysis",
+        "zh-HK": "中二史料分析",
+        "zh-CN": "中二史料分析"
+      },
+      "questionIds": [
+        "s2sc-01",
+        "s2sc-02",
+        "s2sc-03",
+        "s2sc-04",
+        "s2sc-05",
+        "s2sc-06",
+        "s2sc-07",
+        "s2sc-08"
+      ]
+    },
+    {
+      "id": "s2-causes",
+      "kind": "skill",
+      "grade": "s2",
+      "title": {
+        "en": "S2 cause and effect",
+        "zh-HK": "中二因果",
+        "zh-CN": "中二因果"
+      },
+      "questionIds": [
+        "s2ca-01",
+        "s2ca-02",
+        "s2ca-03",
+        "s2ca-04",
+        "s2ca-05",
+        "s2ca-06",
+        "s2ca-07",
+        "s2ca-08"
+      ]
+    },
+    {
+      "id": "s2-picture-study",
+      "kind": "skill",
+      "grade": "s2",
+      "title": {
+        "en": "S2 picture study",
+        "zh-HK": "中二圖像研習",
+        "zh-CN": "中二图像研习"
+      },
+      "questionIds": [
+        "s2ps-01",
+        "s2ps-02",
+        "s2ps-03",
+        "s2ps-04",
+        "s2ps-05",
+        "s2ps-06",
+        "s2ps-07",
+        "s2ps-08"
+      ]
+    }
+  ]
+}

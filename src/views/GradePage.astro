@@ -16,12 +16,17 @@ const base = import.meta.env.BASE_URL;
 const gradeInfo = curriculum.grades.find((item) => item.id === grade)!;
 const topics = topicsByGrade(grade);
 const available = gradeInfo.status === 'available';
-const practice = available ? [
+const practice = available ? (grade === 's2' ? [
+  { set: getQuizSet('s2-maps'), lead: 'mapQuizLead' },
+  { set: getQuizSet('s2-sources'), lead: 'sourceLead' },
+  { set: getQuizSet('s2-timeline'), lead: 'timelineQuizLead' },
+  { set: getQuizSet('s2-causes'), lead: 'causesLead' },
+] : [
   { set: getQuizSet('s1-maps'), lead: 'mapQuizLead' },
   { set: getQuizSet('s1-sources'), lead: 'sourceLead' },
   { set: getQuizSet('s1-timeline'), lead: 'timelineQuizLead' },
   { set: getQuizSet('s1-causes'), lead: 'causesLead' },
-] : [];
+]) : [];
 ---
 
 <Base

@@ -1,0 +1,293 @@
+[
+  {
+    "id": "industrial-causes-impacts",
+    "topicId": "rise-of-modern-europe",
+    "section": "industrial",
+    "kind": "causes",
+    "title": {
+      "en": "Causes, changes and impacts of the Industrial Revolution",
+      "zh-HK": "工業革命的原因、轉變與影響",
+      "zh-CN": "工业革命的原因、转变与影响"
+    },
+    "caption": {
+      "en": "Read the three causes first, then the combined impact below.",
+      "zh-HK": "先讀三項原因，再讀下方的綜合影響。",
+      "zh-CN": "先读三项原因，再读下方的综合影响。"
+    },
+    "labels": {
+      "c1": {
+        "en": "Coal, iron and steam power",
+        "zh-HK": "煤、鐵與蒸汽動力",
+        "zh-CN": "煤、铁与蒸汽动力"
+      },
+      "c2": {
+        "en": "Capital, markets and inventors",
+        "zh-HK": "資本、市場與發明者",
+        "zh-CN": "资本、市场与发明者"
+      },
+      "c3": {
+        "en": "Labour moving into towns",
+        "zh-HK": "勞動力移入城鎮",
+        "zh-CN": "劳动力移入城镇"
+      },
+      "impact": {
+        "en": "Factories, railways, urban growth and new social problems",
+        "zh-HK": "工廠、鐵路、城市擴張與新的社會問題",
+        "zh-CN": "工厂、铁路、城市扩张与新的社会问题"
+      }
+    }
+  },
+  {
+    "id": "french-estates",
+    "topicId": "rise-of-modern-europe",
+    "section": "french-revolution",
+    "kind": "estates",
+    "title": {
+      "en": "The Three Estates in 1789",
+      "zh-HK": "1789 年的三個等級",
+      "zh-CN": "1789 年的三个等级"
+    },
+    "caption": {
+      "en": "The small top layers held privilege. The wide base carried taxes and demanded rights.",
+      "zh-HK": "上面兩層人數少而享有特權。底層人數眾多，負擔稅項並要求權利。",
+      "zh-CN": "上面两层人数少而享有特权。底层人数众多，负担税项并要求权利。"
+    },
+    "labels": {
+      "first": {
+        "en": "First Estate: clergy",
+        "zh-HK": "第一等級：教士",
+        "zh-CN": "第一等级：教士"
+      },
+      "second": {
+        "en": "Second Estate: nobility",
+        "zh-HK": "第二等級：貴族",
+        "zh-CN": "第二等级：贵族"
+      },
+      "third": {
+        "en": "Third Estate: most people",
+        "zh-HK": "第三等級：大多數人",
+        "zh-CN": "第三等级：大多数人"
+      },
+      "note": {
+        "en": "Unequal estates helped cause the Revolution.",
+        "zh-HK": "不平等的等級促成大革命。",
+        "zh-CN": "不平等的等级促成大革命。"
+      }
+    }
+  },
+  {
+    "id": "enlightenment-flow",
+    "topicId": "rise-of-modern-europe",
+    "section": "science-enlightenment",
+    "kind": "flow",
+    "title": {
+      "en": "From new science to political criticism",
+      "zh-HK": "從新科學到政治批評",
+      "zh-CN": "从新科学到政治批评"
+    },
+    "caption": {
+      "en": "Follow the arrows. Each step made the next more likely, but change was uneven.",
+      "zh-HK": "順著箭咀閱讀。每一步使下一步更可能出現，但轉變並不平均。",
+      "zh-CN": "顺着箭头阅读。每一步使下一步更可能出现，但转变并不平均。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Observation and experiment",
+        "zh-HK": "觀察與實驗",
+        "zh-CN": "观察与实验"
+      },
+      "s2": {
+        "en": "Scientific Revolution",
+        "zh-HK": "科學革命",
+        "zh-CN": "科学革命"
+      },
+      "s3": {
+        "en": "Faith in reason",
+        "zh-HK": "相信理性",
+        "zh-CN": "相信理性"
+      },
+      "s4": {
+        "en": "Enlightenment criticism",
+        "zh-HK": "啟蒙批評",
+        "zh-CN": "启蒙批评"
+      },
+      "s5": {
+        "en": "Revolutionary politics",
+        "zh-HK": "革命政治",
+        "zh-CN": "革命政治"
+      }
+    }
+  },
+  {
+    "id": "triangular-trade-flow",
+    "topicId": "european-colonial-expansion",
+    "section": "policy-impact",
+    "kind": "triangle",
+    "title": {
+      "en": "Triangular trade and colonial resource flow",
+      "zh-HK": "三角貿易與殖民地資源流向",
+      "zh-CN": "三角贸易与殖民地资源流向"
+    },
+    "caption": {
+      "en": "Follow the arrows. Manufactured goods, enslaved people and plantation produce moved in a violent Atlantic circuit.",
+      "zh-HK": "順著箭咀閱讀。製成品、被奴役的人和種植園產品在暴力的大西洋循環中流動。",
+      "zh-CN": "顺着箭头阅读。制成品、被奴役的人和种植园产品在暴力的大西洋循环中流动。"
+    },
+    "labels": {
+      "europe": {
+        "en": "Europe",
+        "zh-HK": "歐洲",
+        "zh-CN": "欧洲"
+      },
+      "africa": {
+        "en": "West Africa",
+        "zh-HK": "西非",
+        "zh-CN": "西非"
+      },
+      "americas": {
+        "en": "Americas",
+        "zh-HK": "美洲",
+        "zh-CN": "美洲"
+      },
+      "goods": {
+        "en": "Guns, cloth, metal goods",
+        "zh-HK": "槍械、布匹、金屬品",
+        "zh-CN": "枪械、布匹、金属品"
+      },
+      "people": {
+        "en": "Enslaved Africans",
+        "zh-HK": "被奴役的非洲人",
+        "zh-CN": "被奴役的非洲人"
+      },
+      "produce": {
+        "en": "Sugar, tobacco, cotton",
+        "zh-HK": "蔗糖、煙草、棉花",
+        "zh-CN": "蔗糖、烟草、棉花"
+      }
+    }
+  },
+  {
+    "id": "us-separation-powers",
+    "topicId": "united-states",
+    "section": "american-revolution",
+    "kind": "powers",
+    "title": {
+      "en": "Separation of powers and checks and balances",
+      "zh-HK": "權力分立與制衡",
+      "zh-CN": "权力分立与制衡"
+    },
+    "caption": {
+      "en": "Each branch has its own work. Arrows show that each can limit the others.",
+      "zh-HK": "每個部門有自己的職能。箭咀表示各部門可以互相限制。",
+      "zh-CN": "每个部门有自己的职能。箭头表示各部门可以互相限制。"
+    },
+    "labels": {
+      "leg": {
+        "en": "Congress makes laws",
+        "zh-HK": "國會制定法律",
+        "zh-CN": "国会制定法律"
+      },
+      "exe": {
+        "en": "President carries out laws",
+        "zh-HK": "總統執行法律",
+        "zh-CN": "总统执行法律"
+      },
+      "jud": {
+        "en": "Courts interpret laws",
+        "zh-HK": "法院解釋法律",
+        "zh-CN": "法院解释法律"
+      },
+      "balance": {
+        "en": "Veto, confirmation and review keep power divided",
+        "zh-HK": "否決、確認與審查使權力保持分立",
+        "zh-CN": "否决、确认与审查使权力保持分立"
+      }
+    }
+  },
+  {
+    "id": "hk-colonial-governance",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "kind": "colony",
+    "title": {
+      "en": "19th-century Hong Kong colonial governance and entrepôt trade",
+      "zh-HK": "19 世紀香港殖民管治與轉口貿易",
+      "zh-CN": "19 世纪香港殖民管治与转口贸易"
+    },
+    "caption": {
+      "en": "The governor stood above the councils and courts. The harbour economy sat underneath daily life.",
+      "zh-HK": "總督位居議會和法院之上。港口經濟支撐日常生活。",
+      "zh-CN": "总督位居议会和法院之上。港口经济支撑日常生活。"
+    },
+    "labels": {
+      "governor": {
+        "en": "Governor appointed by Britain",
+        "zh-HK": "英國委任的總督",
+        "zh-CN": "英国委任的总督"
+      },
+      "exco": {
+        "en": "Executive Council",
+        "zh-HK": "議政局",
+        "zh-CN": "议政局"
+      },
+      "legco": {
+        "en": "Legislative Council",
+        "zh-HK": "定例局",
+        "zh-CN": "定例局"
+      },
+      "courts": {
+        "en": "Colonial courts",
+        "zh-HK": "殖民地法院",
+        "zh-CN": "殖民地法院"
+      },
+      "trade": {
+        "en": "Free port and entrepôt harbour",
+        "zh-HK": "自由港與轉口港",
+        "zh-CN": "自由港与转口港"
+      }
+    }
+  },
+  {
+    "id": "civil-war-flow",
+    "topicId": "united-states",
+    "section": "civil-war",
+    "kind": "flow",
+    "title": {
+      "en": "From sectional crisis to emancipation",
+      "zh-HK": "從南北危機到解放",
+      "zh-CN": "从南北危机到解放"
+    },
+    "caption": {
+      "en": "Follow the sequence. Union victory did not finish the struggle for equal rights.",
+      "zh-HK": "順著次序閱讀。聯邦勝利並沒有完成爭取平等權利的鬥爭。",
+      "zh-CN": "顺着次序阅读。联邦胜利并没有完成争取平等权利的斗争。"
+    },
+    "labels": {
+      "s1": {
+        "en": "Slavery dispute",
+        "zh-HK": "奴隸制度爭議",
+        "zh-CN": "奴隶制度争议"
+      },
+      "s2": {
+        "en": "Southern secession",
+        "zh-HK": "南方脫離",
+        "zh-CN": "南方脱离"
+      },
+      "s3": {
+        "en": "Civil War 1861–65",
+        "zh-HK": "南北戰爭 1861–65",
+        "zh-CN": "南北战争 1861–65"
+      },
+      "s4": {
+        "en": "Emancipation 1863",
+        "zh-HK": "1863 年解放",
+        "zh-CN": "1863 年解放"
+      },
+      "s5": {
+        "en": "Union victory",
+        "zh-HK": "聯邦勝利",
+        "zh-CN": "联邦胜利"
+      }
+    }
+  }
+]

@@ -30,7 +30,7 @@
         "zh-CN": "近代世界（15 至 19 世纪）：西方的兴起与扩张"
       },
       "lessons": 50,
-      "status": "upcoming"
+      "status": "available"
     },
     {
       "id": "s3",
@@ -140,7 +140,7 @@
       "number": 5,
       "grade": "s2",
       "periods": 22,
-      "status": "upcoming",
+      "status": "available",
       "name": { "en": "The rise of modern Europe", "zh-HK": "近代歐洲的興起", "zh-CN": "近代欧洲的兴起" },
       "enquiry": {
         "en": "How did new ideas and progress in science and technology foster significant development in the West?",
@@ -162,7 +162,7 @@
       "number": 6,
       "grade": "s2",
       "periods": 10,
-      "status": "upcoming",
+      "status": "available",
       "name": { "en": "European colonial expansion", "zh-HK": "歐洲國家的殖民擴張", "zh-CN": "欧洲国家的殖民扩张" },
       "enquiry": {
         "en": "What impact did European colonial expansion have on the peoples in the Americas, Africa and Asia?",
@@ -182,7 +182,7 @@
       "number": 7,
       "grade": "s2",
       "periods": 10,
-      "status": "upcoming",
+      "status": "available",
       "name": { "en": "The founding and development of the United States", "zh-HK": "美國的成立及發展", "zh-CN": "美国的成立及发展" },
       "enquiry": {
         "en": "How was the United States founded? What were the major internal and external developments of the country after its independence?",
@@ -203,7 +203,7 @@
       "number": 8,
       "grade": "s2",
       "periods": 8,
-      "status": "upcoming",
+      "status": "available",
       "name": { "en": "Growth and development of Hong Kong up to the late 19th century", "zh-HK": "香港直至 19 世紀末的成長與發展", "zh-CN": "香港直至 19 世纪末的成长与发展" },
       "enquiry": {
         "en": "What impact did British colonial rule and different local organisations have on the development of Hong Kong?",

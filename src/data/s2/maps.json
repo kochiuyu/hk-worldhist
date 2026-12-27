@@ -1,0 +1,856 @@
+[
+  {
+    "id": "renaissance-reformation-europe",
+    "topicId": "rise-of-modern-europe",
+    "section": "renaissance",
+    "base": "renaissance-europe",
+    "label": {
+      "en": "Renaissance and Reformation Europe",
+      "zh-HK": "文藝復興與宗教改革時期的歐洲",
+      "zh-CN": "文艺复兴与宗教改革时期的欧洲"
+    },
+    "era": {
+      "en": "15th–16th centuries",
+      "zh-HK": "15 至 16 世紀",
+      "zh-CN": "15 至 16 世纪"
+    },
+    "title": {
+      "en": "Florence, Rome, Wittenberg and Geneva",
+      "zh-HK": "佛羅倫斯、羅馬、威登堡與日內瓦",
+      "zh-CN": "佛罗伦萨、罗马、维滕贝格与日内瓦"
+    },
+    "reading": {
+      "en": "Italy lies south of the Alps. Florence and Rome were Renaissance centres. Wittenberg is in German lands; Geneva is in Switzerland.",
+      "zh-HK": "意大利位於阿爾卑斯山以南。佛羅倫斯和羅馬是文藝復興中心。威登堡在德意志地區，日內瓦在瑞士。",
+      "zh-CN": "意大利位于阿尔卑斯山以南。佛罗伦萨和罗马是文艺复兴中心。维滕贝格在德意志地区，日内瓦在瑞士。"
+    },
+    "question": {
+      "en": "Which marked city is linked with Luther’s protest in 1517?",
+      "zh-HK": "哪一個標示城市與 1517 年路德的抗議相關？",
+      "zh-CN": "哪一个标示城市与 1517 年路德的抗议相关？"
+    },
+    "answer": {
+      "en": "Wittenberg.",
+      "zh-HK": "威登堡。",
+      "zh-CN": "维滕贝格。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "capital",
+        "x": 211.4,
+        "y": 201.3,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Florence",
+          "zh-HK": "佛羅倫斯",
+          "zh-CN": "佛罗伦萨"
+        }
+      },
+      {
+        "type": "site",
+        "x": 222.7,
+        "y": 224.4,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        }
+      },
+      {
+        "type": "site",
+        "x": 224.1,
+        "y": 100.9,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Wittenberg",
+          "zh-HK": "威登堡",
+          "zh-CN": "维滕贝格"
+        }
+      },
+      {
+        "type": "site",
+        "x": 164.9,
+        "y": 171.1,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Geneva",
+          "zh-HK": "日內瓦",
+          "zh-CN": "日内瓦"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 130.5,
+        "y": 138.2,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        }
+      }
+    ]
+  },
+  {
+    "id": "industrial-napoleonic-europe",
+    "topicId": "rise-of-modern-europe",
+    "section": "industrial",
+    "base": "industrial-europe",
+    "label": {
+      "en": "Industrial and Napoleonic Europe",
+      "zh-HK": "工業與拿破崙時代的歐洲",
+      "zh-CN": "工业与拿破仑时代的欧洲"
+    },
+    "era": {
+      "en": "Later 18th to early 19th century",
+      "zh-HK": "18 世紀後期至 19 世紀初",
+      "zh-CN": "18 世纪后期至 19 世纪初"
+    },
+    "title": {
+      "en": "Britain’s industrial districts, Paris and Waterloo",
+      "zh-HK": "英國工業區、巴黎與滑鐵盧",
+      "zh-CN": "英国工业区、巴黎与滑铁卢"
+    },
+    "reading": {
+      "en": "Britain lies northwest of France. Manchester and Ironbridge mark industrial change. Waterloo is south of Brussels, where Napoleon was defeated in 1815.",
+      "zh-HK": "英國位於法國西北。曼徹斯特和鐵橋標示工業轉變。滑鐵盧在布魯塞爾以南，拿破崙於 1815 年在此戰敗。",
+      "zh-CN": "英国位于法国西北。曼彻斯特和铁桥标示工业转变。滑铁卢在布鲁塞尔以南，拿破仑于 1815 年在此战败。"
+    },
+    "question": {
+      "en": "Which marked place is an industrial iron town in western England?",
+      "zh-HK": "哪一個標示地點是英格蘭西部的工業鐵鎮？",
+      "zh-CN": "哪一个标示地点是英格兰西部的工业铁镇？"
+    },
+    "answer": {
+      "en": "Ironbridge.",
+      "zh-HK": "鐵橋。",
+      "zh-CN": "铁桥。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "capital",
+        "x": 148.4,
+        "y": 101.0,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "London",
+          "zh-HK": "倫敦",
+          "zh-CN": "伦敦"
+        }
+      },
+      {
+        "type": "site",
+        "x": 122.0,
+        "y": 74.4,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Manchester",
+          "zh-HK": "曼徹斯特",
+          "zh-CN": "曼彻斯特"
+        }
+      },
+      {
+        "type": "site",
+        "x": 118.9,
+        "y": 85.9,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Ironbridge",
+          "zh-HK": "鐵橋",
+          "zh-CN": "铁桥"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 179.4,
+        "y": 136.7,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 205.0,
+        "y": 111.7,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Waterloo",
+          "zh-HK": "滑鐵盧",
+          "zh-CN": "滑铁卢"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mughal-ottoman-empires",
+    "topicId": "rise-of-modern-europe",
+    "section": "asian-empires",
+    "base": "mughal-ottoman",
+    "label": {
+      "en": "Mughal India and the Ottoman Empire",
+      "zh-HK": "蒙兀兒印度與鄂圖曼帝國",
+      "zh-CN": "莫卧儿印度与奥斯曼帝国"
+    },
+    "era": {
+      "en": "15th–18th centuries",
+      "zh-HK": "15 至 18 世紀",
+      "zh-CN": "15 至 18 世纪"
+    },
+    "title": {
+      "en": "Istanbul, Cairo, Delhi and Agra",
+      "zh-HK": "伊斯坦堡、開羅、德里與阿格拉",
+      "zh-CN": "伊斯坦布尔、开罗、德里与阿格拉"
+    },
+    "reading": {
+      "en": "The Ottoman capital Istanbul stands between Europe and Asia. Mughal power centred on Delhi and Agra in northern India.",
+      "zh-HK": "鄂圖曼首都伊斯坦堡位於歐亞之間。蒙兀兒權力以印度北部的德里和阿格拉為中心。",
+      "zh-CN": "奥斯曼首都伊斯坦布尔位于欧亚之间。莫卧儿权力以印度北部的德里和阿格拉为中心。"
+    },
+    "question": {
+      "en": "Which marked city was the Ottoman capital after 1453?",
+      "zh-HK": "1453 年後哪一個標示城市是鄂圖曼首都？",
+      "zh-CN": "1453 年后哪一个标示城市是奥斯曼首都？"
+    },
+    "answer": {
+      "en": "Istanbul, formerly Constantinople.",
+      "zh-HK": "伊斯坦堡，舊稱君士坦丁堡。",
+      "zh-CN": "伊斯坦布尔，旧称君士坦丁堡。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "capital",
+        "x": 59.3,
+        "y": 38.7,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Istanbul",
+          "zh-HK": "伊斯坦堡",
+          "zh-CN": "伊斯坦布尔"
+        }
+      },
+      {
+        "type": "site",
+        "x": 71.5,
+        "y": 123.7,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Cairo",
+          "zh-HK": "開羅",
+          "zh-CN": "开罗"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 320.0,
+        "y": 134.7,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Delhi",
+          "zh-HK": "德里",
+          "zh-CN": "德里"
+        }
+      },
+      {
+        "type": "site",
+        "x": 324.4,
+        "y": 145.9,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Agra",
+          "zh-HK": "阿格拉",
+          "zh-CN": "阿格拉"
+        }
+      }
+    ]
+  },
+  {
+    "id": "age-of-exploration-routes",
+    "topicId": "european-colonial-expansion",
+    "section": "reasons",
+    "base": "voyages-discovery",
+    "label": {
+      "en": "Age of Exploration",
+      "zh-HK": "地理大發現",
+      "zh-CN": "地理大发现"
+    },
+    "era": {
+      "en": "15th–16th centuries",
+      "zh-HK": "15 至 16 世紀",
+      "zh-CN": "15 至 16 世纪"
+    },
+    "title": {
+      "en": "Lisbon, the Cape, Calicut and the Caribbean",
+      "zh-HK": "里斯本、好望角、卡利卡特與加勒比海",
+      "zh-CN": "里斯本、好望角、卡利卡特与加勒比海"
+    },
+    "reading": {
+      "en": "Portuguese voyages followed the African coast to the Cape of Good Hope and then to India. Columbus sailed west from Spain to the Caribbean.",
+      "zh-HK": "葡萄牙航程沿非洲海岸到達好望角，再前往印度。哥倫布從西班牙向西航行到加勒比海。",
+      "zh-CN": "葡萄牙航程沿非洲海岸到达好望角，再前往印度。哥伦布从西班牙向西航行到加勒比海。"
+    },
+    "question": {
+      "en": "Which marked landfall is linked with Columbus in 1492?",
+      "zh-HK": "哪一個標示登陸點與 1492 年哥倫布相關？",
+      "zh-CN": "哪一个标示登陆点与 1492 年哥伦布相关？"
+    },
+    "answer": {
+      "en": "The Caribbean.",
+      "zh-HK": "加勒比海。",
+      "zh-CN": "加勒比海。"
+    },
+    "paths": [
+      {
+        "type": "route",
+        "d": "M135 78 C150 140 165 220 181 285 C210 250 250 190 276 160"
+      },
+      {
+        "type": "route",
+        "d": "M120 90 C90 110 55 125 40 135"
+      }
+    ],
+    "points": [
+      {
+        "type": "capital",
+        "x": 134.8,
+        "y": 70.7,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Lisbon",
+          "zh-HK": "里斯本",
+          "zh-CN": "里斯本"
+        }
+      },
+      {
+        "type": "site",
+        "x": 180.8,
+        "y": 292.8,
+        "dx": 8,
+        "dy": -8,
+        "label": {
+          "en": "Cape of Good Hope",
+          "zh-HK": "好望角",
+          "zh-CN": "好望角"
+        }
+      },
+      {
+        "type": "site",
+        "x": 276.3,
+        "y": 154.2,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Calicut",
+          "zh-HK": "卡利卡特",
+          "zh-CN": "卡利卡特"
+        }
+      },
+      {
+        "type": "region",
+        "x": 33.3,
+        "y": 133.7,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Caribbean",
+          "zh-HK": "加勒比海",
+          "zh-CN": "加勒比海"
+        }
+      }
+    ]
+  },
+  {
+    "id": "colonial-expansion-world",
+    "topicId": "european-colonial-expansion",
+    "section": "policy-impact",
+    "base": "colonial-world",
+    "label": {
+      "en": "European colonial expansion",
+      "zh-HK": "歐洲殖民擴張",
+      "zh-CN": "欧洲殖民扩张"
+    },
+    "era": {
+      "en": "16th–19th centuries",
+      "zh-HK": "16 至 19 世紀",
+      "zh-CN": "16 至 19 世纪"
+    },
+    "title": {
+      "en": "The Americas, West Africa and Asia",
+      "zh-HK": "美洲、西非與亞洲",
+      "zh-CN": "美洲、西非与亚洲"
+    },
+    "reading": {
+      "en": "Mexico City marks Spanish America. Cape Coast marks the West African slave-trade coast. Delhi and Guangzhou mark Asian societies drawn into European trade and empire.",
+      "zh-HK": "墨西哥城標示西班牙美洲。海岸角標示西非奴隸貿易海岸。德里和廣州標示被捲入歐洲貿易與帝國的亞洲社會。",
+      "zh-CN": "墨西哥城标示西班牙美洲。海岸角标示西非奴隶贸易海岸。德里和广州标示被卷入欧洲贸易与帝国的亚洲社会。"
+    },
+    "question": {
+      "en": "Which marked African site is linked with the Atlantic slave trade?",
+      "zh-HK": "哪一個標示的非洲地點與大西洋奴隸貿易相關？",
+      "zh-CN": "哪一个标示的非洲地点与大西洋奴隶贸易相关？"
+    },
+    "answer": {
+      "en": "Cape Coast.",
+      "zh-HK": "海岸角。",
+      "zh-CN": "海岸角。"
+    },
+    "paths": [
+      {
+        "type": "trade",
+        "d": "M184 173 C140 160 110 145 86 132"
+      },
+      {
+        "type": "trade",
+        "d": "M184 173 C230 150 270 120 296 102"
+      }
+    ],
+    "points": [
+      {
+        "type": "capital",
+        "x": 44.1,
+        "y": 129.4,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Mexico City",
+          "zh-HK": "墨西哥城",
+          "zh-CN": "墨西哥城"
+        }
+      },
+      {
+        "type": "site",
+        "x": 183.9,
+        "y": 172.9,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Cape Coast",
+          "zh-HK": "海岸角",
+          "zh-CN": "海岸角"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 296.0,
+        "y": 101.5,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Delhi",
+          "zh-HK": "德里",
+          "zh-CN": "德里"
+        }
+      },
+      {
+        "type": "site",
+        "x": 347.5,
+        "y": 118.1,
+        "dx": -10,
+        "dy": 16,
+        "label": {
+          "en": "Guangzhou",
+          "zh-HK": "廣州",
+          "zh-CN": "广州"
+        }
+      },
+      {
+        "type": "region",
+        "x": 85.7,
+        "y": 132.2,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Caribbean",
+          "zh-HK": "加勒比海",
+          "zh-CN": "加勒比海"
+        }
+      }
+    ]
+  },
+  {
+    "id": "thirteen-colonies-map",
+    "topicId": "united-states",
+    "section": "american-revolution",
+    "base": "thirteen-colonies",
+    "label": {
+      "en": "The thirteen colonies",
+      "zh-HK": "十三個殖民地",
+      "zh-CN": "十三个殖民地"
+    },
+    "era": {
+      "en": "18th century",
+      "zh-HK": "18 世紀",
+      "zh-CN": "18 世纪"
+    },
+    "title": {
+      "en": "Boston, New York, Philadelphia and the southern coast",
+      "zh-HK": "波士頓、紐約、費城與南方海岸",
+      "zh-CN": "波士顿、纽约、费城与南方海岸"
+    },
+    "reading": {
+      "en": "The thirteen colonies lay along the Atlantic coast. Boston, New York and Philadelphia were major northern and middle ports. Charleston was a southern plantation port.",
+      "zh-HK": "十三個殖民地沿大西洋海岸分布。波士頓、紐約和費城是北部和中部要港。查爾斯頓是南方種植園港口。",
+      "zh-CN": "十三个殖民地沿大西洋海岸分布。波士顿、纽约和费城是北部和中部要港。查尔斯顿是南方种植园港口。"
+    },
+    "question": {
+      "en": "Which marked city hosted the Continental Congress and the Constitutional Convention?",
+      "zh-HK": "哪一個標示城市是大陸會議和制憲會議的所在？",
+      "zh-CN": "哪一个标示城市是大陆会议和制宪会议的所在？"
+    },
+    "answer": {
+      "en": "Philadelphia.",
+      "zh-HK": "費城。",
+      "zh-CN": "费城。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "x": 287.6,
+        "y": 97.1,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Boston",
+          "zh-HK": "波士頓",
+          "zh-CN": "波士顿"
+        }
+      },
+      {
+        "type": "site",
+        "x": 222.1,
+        "y": 125.5,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "New York",
+          "zh-HK": "紐約",
+          "zh-CN": "纽约"
+        }
+      },
+      {
+        "type": "capital",
+        "x": 196.3,
+        "y": 138.6,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Philadelphia",
+          "zh-HK": "費城",
+          "zh-CN": "费城"
+        }
+      },
+      {
+        "type": "site",
+        "x": 90.4,
+        "y": 262.2,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Charleston",
+          "zh-HK": "查爾斯頓",
+          "zh-CN": "查尔斯顿"
+        }
+      },
+      {
+        "type": "site",
+        "x": 160.5,
+        "y": 185.8,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "Jamestown",
+          "zh-HK": "詹姆斯敦",
+          "zh-CN": "詹姆斯敦"
+        }
+      }
+    ]
+  },
+  {
+    "id": "united-states-expansion",
+    "topicId": "united-states",
+    "section": "expansion-monroe",
+    "base": "united-states",
+    "label": {
+      "en": "United States expansion and Civil War",
+      "zh-HK": "美國擴張與南北戰爭",
+      "zh-CN": "美国扩张与南北战争"
+    },
+    "era": {
+      "en": "19th century",
+      "zh-HK": "19 世紀",
+      "zh-CN": "19 世纪"
+    },
+    "title": {
+      "en": "Washington, the Mississippi, Gettysburg and the Pacific coast",
+      "zh-HK": "華盛頓、密西西比河、吉提斯堡與太平洋海岸",
+      "zh-CN": "华盛顿、密西西比河、葛底斯堡与太平洋海岸"
+    },
+    "reading": {
+      "en": "Washington is the federal capital. The Mississippi Valley was a corridor of westward movement. Gettysburg lies north of Washington. San Francisco marks the Pacific coast reached by railroad in 1869.",
+      "zh-HK": "華盛頓是聯邦首都。密西西比河谷是西進通道。吉提斯堡位於華盛頓以北。三藩市標示 1869 年鐵路到達的太平洋海岸。",
+      "zh-CN": "华盛顿是联邦首都。密西西比河谷是西进通道。葛底斯堡位于华盛顿以北。旧金山标示 1869 年铁路到达的太平洋海岸。"
+    },
+    "question": {
+      "en": "Which marked battlefield is a major 1863 Union victory?",
+      "zh-HK": "哪一個標示戰場是 1863 年聯邦的重大勝利？",
+      "zh-CN": "哪一个标示战场是 1863 年联邦的重大胜利？"
+    },
+    "answer": {
+      "en": "Gettysburg.",
+      "zh-HK": "吉提斯堡。",
+      "zh-CN": "葛底斯堡。"
+    },
+    "paths": [
+      {
+        "type": "move",
+        "d": "M239 136 C180 140 90 145 30 148"
+      }
+    ],
+    "points": [
+      {
+        "type": "capital",
+        "x": 326.4,
+        "y": 132.3,
+        "dx": -12,
+        "dy": 16,
+        "label": {
+          "en": "Washington",
+          "zh-HK": "華盛頓",
+          "zh-CN": "华盛顿"
+        }
+      },
+      {
+        "type": "site",
+        "x": 238.7,
+        "y": 135.6,
+        "dx": -12,
+        "dy": -10,
+        "label": {
+          "en": "St Louis",
+          "zh-HK": "聖路易斯",
+          "zh-CN": "圣路易斯"
+        }
+      },
+      {
+        "type": "site",
+        "x": 239.5,
+        "y": 239.0,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "New Orleans",
+          "zh-HK": "新奧爾良",
+          "zh-CN": "新奥尔良"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 325.1,
+        "y": 121.2,
+        "dx": -12,
+        "dy": -12,
+        "label": {
+          "en": "Gettysburg",
+          "zh-HK": "吉提斯堡",
+          "zh-CN": "葛底斯堡"
+        }
+      },
+      {
+        "type": "site",
+        "x": 23.9,
+        "y": 145.8,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "San Francisco",
+          "zh-HK": "三藩市",
+          "zh-CN": "旧金山"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hong-kong-territory-growth",
+    "topicId": "hong-kong-late-19th",
+    "section": "colonial-rule",
+    "base": "hong-kong",
+    "label": {
+      "en": "Hong Kong territory, 1842–1898",
+      "zh-HK": "香港領域，1842 至 1898 年",
+      "zh-CN": "香港领域，1842 至 1898 年"
+    },
+    "era": {
+      "en": "1842–1898",
+      "zh-HK": "1842 至 1898 年",
+      "zh-CN": "1842 至 1898 年"
+    },
+    "title": {
+      "en": "Hong Kong Island, Kowloon and the New Territories",
+      "zh-HK": "香港島、九龍與新界",
+      "zh-CN": "香港岛、九龙与新界"
+    },
+    "reading": {
+      "en": "Hong Kong Island was ceded in 1842. Kowloon Peninsula was ceded in 1860. The New Territories, including land around Sha Tin, were leased in 1898.",
+      "zh-HK": "香港島在 1842 年割讓。九龍半島在 1860 年割讓。新界包括沙田一帶，在 1898 年租借。",
+      "zh-CN": "香港岛在 1842 年割让。九龙半岛在 1860 年割让。新界包括沙田一带，在 1898 年租借。"
+    },
+    "question": {
+      "en": "Which marked area was leased, not ceded, in 1898?",
+      "zh-HK": "哪一個標示地區在 1898 年是租借而非割讓？",
+      "zh-CN": "哪一个标示地区在 1898 年是租借而非割让？"
+    },
+    "answer": {
+      "en": "The New Territories, shown here by Sha Tin.",
+      "zh-HK": "新界，此地圖以沙田標示。",
+      "zh-CN": "新界，此地图以沙田标示。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "capital",
+        "x": 214.6,
+        "y": 214.8,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Hong Kong Island",
+          "zh-HK": "香港島",
+          "zh-CN": "香港岛"
+        }
+      },
+      {
+        "type": "site",
+        "x": 230.5,
+        "y": 193.2,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "Kowloon",
+          "zh-HK": "九龍",
+          "zh-CN": "九龙"
+        }
+      },
+      {
+        "type": "region",
+        "x": 238.1,
+        "y": 142.7,
+        "dx": 8,
+        "dy": -10,
+        "label": {
+          "en": "New Territories",
+          "zh-HK": "新界",
+          "zh-CN": "新界"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hong-kong-entrepot-harbour",
+    "topicId": "hong-kong-late-19th",
+    "section": "economy-livelihood",
+    "base": "hong-kong",
+    "label": {
+      "en": "Victoria City and the entrepôt harbour",
+      "zh-HK": "維多利亞城與轉口港",
+      "zh-CN": "维多利亚城与转口港"
+    },
+    "era": {
+      "en": "Later 19th century",
+      "zh-HK": "19 世紀後期",
+      "zh-CN": "19 世纪后期"
+    },
+    "title": {
+      "en": "Central, Victoria Harbour and Kowloon shore",
+      "zh-HK": "中環、維多利亞港與九龍海岸",
+      "zh-CN": "中环、维多利亚港与九龙海岸"
+    },
+    "reading": {
+      "en": "Victoria City grew at Central on the north shore of Hong Kong Island. Victoria Harbour separates the island from Kowloon. Ships used this sheltered water as an entrepôt.",
+      "zh-HK": "維多利亞城在香港島北岸中環發展。維多利亞港把港島與九龍分開。船隻利用這片屏障水域進行轉口貿易。",
+      "zh-CN": "维多利亚城在香港岛北岸中环发展。维多利亚港把港岛与九龙分开。船只利用这片屏障水域进行转口贸易。"
+    },
+    "question": {
+      "en": "Which marked waterway lies between Hong Kong Island and Kowloon?",
+      "zh-HK": "哪一條標示水道位於香港島與九龍之間？",
+      "zh-CN": "哪一条标示水道位于香港岛与九龙之间？"
+    },
+    "answer": {
+      "en": "Victoria Harbour.",
+      "zh-HK": "維多利亞港。",
+      "zh-CN": "维多利亚港。"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "capital",
+        "x": 214.6,
+        "y": 214.8,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Central",
+          "zh-HK": "中環",
+          "zh-CN": "中环"
+        }
+      },
+      {
+        "type": "water",
+        "x": 225.4,
+        "y": 206.9,
+        "dx": 8,
+        "dy": -8,
+        "label": {
+          "en": "Victoria Harbour",
+          "zh-HK": "維多利亞港",
+          "zh-CN": "维多利亚港"
+        }
+      },
+      {
+        "type": "site",
+        "x": 223.5,
+        "y": 203.3,
+        "dx": 8,
+        "dy": 12,
+        "label": {
+          "en": "Tsim Sha Tsui",
+          "zh-HK": "尖沙咀",
+          "zh-CN": "尖沙咀"
+        }
+      },
+      {
+        "type": "site",
+        "x": 212.7,
+        "y": 239.3,
+        "dx": -12,
+        "dy": 12,
+        "label": {
+          "en": "Aberdeen",
+          "zh-HK": "香港仔",
+          "zh-CN": "香港仔"
+        }
+      }
+    ]
+  }
+]
