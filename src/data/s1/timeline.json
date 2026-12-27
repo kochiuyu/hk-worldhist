@@ -1,0 +1,1421 @@
+[
+  {
+    "id": "neolithic-farming",
+    "grade": "s1",
+    "year": -10000,
+    "yearLabel": {
+      "en": "c. 10000 BCE",
+      "zh-HK": "約公元前 10000 年",
+      "zh-CN": "约公元前 10000 年"
+    },
+    "era": {
+      "en": "Early civilisations",
+      "zh-HK": "早期文明",
+      "zh-CN": "早期文明"
+    },
+    "level": "core",
+    "background": {
+      "en": "The New Stone Age brought polished tools, pottery and food production.",
+      "zh-HK": "新石器時代出現磨製石器、陶器和食物生產。",
+      "zh-CN": "新石器时代出现磨制石器、陶器和食物生产。"
+    },
+    "title": {
+      "en": "Farming begins in the Fertile Crescent",
+      "zh-HK": "新月沃土開始農耕",
+      "zh-CN": "新月沃土开始农耕"
+    },
+    "detail": {
+      "en": "Some communities in Southwest Asia began to cultivate cereals and herd animals. Settled villages replaced a fully mobile life for these groups.",
+      "zh-HK": "西南亞一些社群開始種植穀物和畜牧。對這些群體來說，定居村落取代了完全流動的生活。",
+      "zh-CN": "西南亚一些社群开始种植谷物和畜牧。对这些群体来说，定居村落取代了完全流动的生活。"
+    },
+    "topicId": "human-needs",
+    "noteAnchor": "stone-age"
+  },
+  {
+    "id": "hk-neolithic",
+    "grade": "s1",
+    "year": -3000,
+    "yearLabel": {
+      "en": "c. 3000 BCE",
+      "zh-HK": "約公元前 3000 年",
+      "zh-CN": "约公元前 3000 年"
+    },
+    "era": {
+      "en": "Early civilisations",
+      "zh-HK": "早期文明",
+      "zh-CN": "早期文明"
+    },
+    "level": "core",
+    "background": {
+      "en": "Hong Kong archaeology is part of the Guide’s Stone Age examples.",
+      "zh-HK": "香港考古是課程指引石器時代例子的一部分。",
+      "zh-CN": "香港考古是课程指引石器时代例子的一部分。"
+    },
+    "title": {
+      "en": "New Stone Age life in the Hong Kong region",
+      "zh-HK": "香港地區的新石器時代生活",
+      "zh-CN": "香港地区的新石器时代生活"
+    },
+    "detail": {
+      "en": "Sites such as Sham Wan, Tai Wan, Ma Wan and Wong Tei Tung show pottery, tools and coastal settlement in prehistoric Hong Kong.",
+      "zh-HK": "深灣、大灣、馬灣和黃地峒等遺址顯示史前香港的陶器、工具和沿海聚落。",
+      "zh-CN": "深湾、大湾、马湾和黄地峒等遗址显示史前香港的陶器、工具和沿海聚落。"
+    },
+    "topicId": "human-needs",
+    "noteAnchor": "stone-age"
+  },
+  {
+    "id": "sumer-cities",
+    "grade": "s1",
+    "year": -3500,
+    "yearLabel": {
+      "en": "c. 3500 BCE",
+      "zh-HK": "約公元前 3500 年",
+      "zh-CN": "约公元前 3500 年"
+    },
+    "era": {
+      "en": "Early civilisations",
+      "zh-HK": "早期文明",
+      "zh-CN": "早期文明"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Fertile Crescent is one of the four official case studies.",
+      "zh-HK": "新月沃土是四個官方個案之一。",
+      "zh-CN": "新月沃土是四个官方个案之一。"
+    },
+    "title": {
+      "en": "Sumerian cities rise in Mesopotamia",
+      "zh-HK": "美索不達米亞興起蘇美爾城市",
+      "zh-CN": "美索不达米亚兴起苏美尔城市"
+    },
+    "detail": {
+      "en": "City-states such as Uruk grew with irrigation, temples and specialised crafts. Cuneiform developed as a recording tool.",
+      "zh-HK": "烏魯克等城邦隨灌溉、神廟和專門工藝成長。楔形文字發展成為紀錄工具。",
+      "zh-CN": "乌鲁克等城邦随灌溉、神庙和专门工艺成长。楔形文字发展成为纪录工具。"
+    },
+    "topicId": "human-needs",
+    "noteAnchor": "fertile-crescent"
+  },
+  {
+    "id": "egypt-unify",
+    "grade": "s1",
+    "year": -3100,
+    "yearLabel": {
+      "en": "c. 3100 BCE",
+      "zh-HK": "約公元前 3100 年",
+      "zh-CN": "约公元前 3100 年"
+    },
+    "era": {
+      "en": "Early civilisations",
+      "zh-HK": "早期文明",
+      "zh-CN": "早期文明"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Nile floods supported dense farming.",
+      "zh-HK": "尼羅河氾濫支持密集農耕。",
+      "zh-CN": "尼罗河泛滥支持密集农耕。"
+    },
+    "title": {
+      "en": "Upper and Lower Egypt are united",
+      "zh-HK": "上下埃及統一",
+      "zh-CN": "上下埃及统一"
+    },
+    "detail": {
+      "en": "Traditional accounts place the unification of the Nile Valley around this time. Royal government and hieroglyphic writing developed along the river.",
+      "zh-HK": "傳統說法把尼羅河流域的統一放在這個時期前後。王室政府和象形文字沿河發展。",
+      "zh-CN": "传统说法把尼罗河流域的统一放在这个时期前后。王室政府和象形文字沿河发展。"
+    },
+    "topicId": "human-needs",
+    "noteAnchor": "nile"
+  },
+  {
+    "id": "indus-mature",
+    "grade": "s1",
+    "year": -2600,
+    "yearLabel": {
+      "en": "c. 2600 BCE",
+      "zh-HK": "約公元前 2600 年",
+      "zh-CN": "约公元前 2600 年"
+    },
+    "era": {
+      "en": "Early civilisations",
+      "zh-HK": "早期文明",
+      "zh-CN": "早期文明"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Indus script remains undeciphered.",
+      "zh-HK": "印度河文字仍未解讀。",
+      "zh-CN": "印度河文字仍未解读。"
+    },
+    "title": {
+      "en": "Mature Indus cities at Harappa and Mohenjo-daro",
+      "zh-HK": "哈拉巴和模漢祖達盧的成熟印度河城市",
+      "zh-CN": "哈拉巴和摩亨佐-达罗的成熟印度河城市"
+    },
+    "detail": {
+      "en": "Planned streets, fired bricks and covered drains marked the mature phase of the Indus Valley civilisation.",
+      "zh-HK": "規劃街道、燒磚和有蓋排水道標誌印度河流域文明的成熟階段。",
+      "zh-CN": "规划街道、烧砖和有盖排水道标志印度河流域文明的成熟阶段。"
+    },
+    "topicId": "human-needs",
+    "noteAnchor": "indus"
+  },
+  {
+    "id": "hammurabi",
+    "grade": "s1",
+    "year": -1750,
+    "yearLabel": {
+      "en": "c. 1750 BCE",
+      "zh-HK": "約公元前 1750 年",
+      "zh-CN": "约公元前 1750 年"
+    },
+    "era": {
+      "en": "Early civilisations",
+      "zh-HK": "早期文明",
+      "zh-CN": "早期文明"
+    },
+    "level": "core",
+    "background": {
+      "en": "Written law made royal justice more visible.",
+      "zh-HK": "成文法律使王室司法更公開可見。",
+      "zh-CN": "成文法律使王室司法更公开可见。"
+    },
+    "title": {
+      "en": "Hammurabi’s laws in Babylon",
+      "zh-HK": "巴比倫的漢模拉比法律",
+      "zh-CN": "巴比伦的汉谟拉比法律"
+    },
+    "detail": {
+      "en": "Hammurabi of Babylon issued a famous written collection of laws, later known as the Code of Hammurabi.",
+      "zh-HK": "巴比倫的漢模拉比頒布著名的成文法律匯編，後世稱為《漢模拉比法典》。",
+      "zh-CN": "巴比伦的汉谟拉比颁布著名的成文法律汇编，后世称为《汉谟拉比法典》。"
+    },
+    "topicId": "human-needs",
+    "noteAnchor": "fertile-crescent"
+  },
+  {
+    "id": "shang-oracle",
+    "grade": "s1",
+    "year": -1200,
+    "yearLabel": {
+      "en": "c. 1200 BCE",
+      "zh-HK": "約公元前 1200 年",
+      "zh-CN": "约公元前 1200 年"
+    },
+    "era": {
+      "en": "Early civilisations",
+      "zh-HK": "早期文明",
+      "zh-CN": "早期文明"
+    },
+    "level": "core",
+    "background": {
+      "en": "Writing marks the start of historic times in the Huanghe Valley.",
+      "zh-HK": "文字標誌黃河流域進入信史時期。",
+      "zh-CN": "文字标志黄河流域进入信史时期。"
+    },
+    "title": {
+      "en": "Shang writing on oracle bones",
+      "zh-HK": "商代甲骨文字",
+      "zh-CN": "商代甲骨文字"
+    },
+    "detail": {
+      "en": "Late Shang kings at Anyang used oracle bones for divination. Inscribed questions are among the earliest surviving Chinese writing.",
+      "zh-HK": "安陽的晚商國王用甲骨占卜。刻辭是現存最早的漢字之一。",
+      "zh-CN": "安阳的晚商国王用甲骨占卜。刻辞是现存最早的汉字之一。"
+    },
+    "topicId": "human-needs",
+    "noteAnchor": "huanghe"
+  },
+  {
+    "id": "olympics",
+    "grade": "s1",
+    "year": -776,
+    "yearLabel": {
+      "en": "776 BCE",
+      "zh-HK": "公元前 776 年",
+      "zh-CN": "公元前 776 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Games were a shared religious and cultural event.",
+      "zh-HK": "這是共同的宗教和文化盛事。",
+      "zh-CN": "这是共同的宗教和文化盛事。"
+    },
+    "title": {
+      "en": "Traditional date of the first Olympic Games",
+      "zh-HK": "首屆奧林匹克運動會的傳統年代",
+      "zh-CN": "首届奥林匹克运动会的传统年代"
+    },
+    "detail": {
+      "en": "Greek tradition dated the first Olympic Games to 776 BCE. Athletes from different city-states competed in honour of Zeus.",
+      "zh-HK": "希臘傳統把首屆奧林匹克運動會定於公元前 776 年。不同城邦的運動員為尊崇宙斯而競賽。",
+      "zh-CN": "希腊传统把首届奥林匹克运动会定于公元前 776 年。不同城邦的运动员为尊崇宙斯而竞赛。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "rome-founded",
+    "grade": "s1",
+    "year": -753,
+    "yearLabel": {
+      "en": "753 BCE",
+      "zh-HK": "公元前 753 年",
+      "zh-CN": "公元前 753 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Rome later became the centre of a Mediterranean empire.",
+      "zh-HK": "羅馬後來成為地中海帝國的中心。",
+      "zh-CN": "罗马后来成为地中海帝国的中心。"
+    },
+    "title": {
+      "en": "Traditional founding of Rome",
+      "zh-HK": "羅馬建城的傳統年代",
+      "zh-CN": "罗马建城的传统年代"
+    },
+    "detail": {
+      "en": "Roman tradition dated the founding of the city to 753 BCE. Archaeology shows a settlement on the site earlier than the legend.",
+      "zh-HK": "羅馬傳統把建城定於公元前 753 年。考古顯示該地的聚落早於傳說。",
+      "zh-CN": "罗马传统把建城定于公元前 753 年。考古显示该地的聚落早于传说。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "roman-republic",
+    "grade": "s1",
+    "year": -509,
+    "yearLabel": {
+      "en": "509 BCE",
+      "zh-HK": "公元前 509 年",
+      "zh-CN": "公元前 509 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "core",
+    "background": {
+      "en": "Magistrates, the Senate and assemblies shared power.",
+      "zh-HK": "長官、元老院和公民大會分享權力。",
+      "zh-CN": "长官、元老院和公民大会分享权力。"
+    },
+    "title": {
+      "en": "Traditional start of the Roman Republic",
+      "zh-HK": "羅馬共和國開始的傳統年代",
+      "zh-CN": "罗马共和国开始的传统年代"
+    },
+    "detail": {
+      "en": "Roman tradition placed the expulsion of the last king and the start of the Republic in 509 BCE.",
+      "zh-HK": "羅馬傳統把末代國王被逐和共和國開始定於公元前 509 年。",
+      "zh-CN": "罗马传统把末代国王被逐和共和国开始定于公元前 509 年。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "cleisthenes",
+    "grade": "s1",
+    "year": -508,
+    "yearLabel": {
+      "en": "508 BCE",
+      "zh-HK": "公元前 508 年",
+      "zh-CN": "公元前 508 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "core",
+    "background": {
+      "en": "Adult male citizens gained a larger role in public decisions.",
+      "zh-HK": "成年男性公民在公共決策中角色更大。",
+      "zh-CN": "成年男性公民在公共决策中角色更大。"
+    },
+    "title": {
+      "en": "Cleisthenes’ reforms in Athens",
+      "zh-HK": "克里斯提尼在雅典的改革",
+      "zh-CN": "克里斯提尼在雅典的改革"
+    },
+    "detail": {
+      "en": "Cleisthenes reorganised Athenian tribes and is traditionally linked with the development of Athenian democracy.",
+      "zh-HK": "克里斯提尼重組雅典部族，傳統上與雅典民主政治的發展相連。",
+      "zh-CN": "克里斯提尼重组雅典部族，传统上与雅典民主政治的发展相连。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "twelve-tables",
+    "grade": "s1",
+    "year": -451,
+    "yearLabel": {
+      "en": "c. 451–450 BCE",
+      "zh-HK": "約公元前 451–450 年",
+      "zh-CN": "约公元前 451–450 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "core",
+    "background": {
+      "en": "Written law limited purely oral custom.",
+      "zh-HK": "成文法律限制了純粹口耳相傳的習慣。",
+      "zh-CN": "成文法律限制了纯粹口耳相传的习惯。"
+    },
+    "title": {
+      "en": "The Twelve Tables are published",
+      "zh-HK": "《十二銅表法》公布",
+      "zh-CN": "《十二铜表法》公布"
+    },
+    "detail": {
+      "en": "Rome published an early written code, the Twelve Tables, after conflict between patricians and plebeians.",
+      "zh-HK": "貴族與平民衝突之後，羅馬公布早期成文法《十二銅表法》。",
+      "zh-CN": "贵族与平民冲突之后，罗马公布早期成文法《十二铜表法》。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "peloponnesian",
+    "grade": "s1",
+    "year": -431,
+    "yearLabel": {
+      "en": "431 BCE",
+      "zh-HK": "公元前 431 年",
+      "zh-CN": "公元前 431 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "The war exposed the limits of city-state rivalry.",
+      "zh-HK": "戰爭暴露城邦爭霸的局限。",
+      "zh-CN": "战争暴露城邦争霸的局限。"
+    },
+    "title": {
+      "en": "The Peloponnesian War begins",
+      "zh-HK": "伯羅奔尼撒戰爭開始",
+      "zh-CN": "伯罗奔尼撒战争开始"
+    },
+    "detail": {
+      "en": "Athens and Sparta led rival alliances into a long war that weakened the Greek city-states.",
+      "zh-HK": "雅典和斯巴達領導敵對同盟，投入一場削弱希臘城邦的長期戰爭。",
+      "zh-CN": "雅典和斯巴达领导敌对同盟，投入一场削弱希腊城邦的长期战争。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "alexander",
+    "grade": "s1",
+    "year": -336,
+    "yearLabel": {
+      "en": "336 BCE",
+      "zh-HK": "公元前 336 年",
+      "zh-CN": "公元前 336 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "extension",
+    "background": {
+      "en": "This is part of the Extended Part on pre-medieval Eurasian contact.",
+      "zh-HK": "這屬於中古以前歐亞接觸的延伸部分。",
+      "zh-CN": "这属于中古以前欧亚接触的延伸部分。"
+    },
+    "title": {
+      "en": "Alexander the Great becomes king of Macedon",
+      "zh-HK": "亞歷山大大帝成為馬其頓國王",
+      "zh-CN": "亚历山大大帝成为马其顿国王"
+    },
+    "detail": {
+      "en": "Alexander succeeded Philip II, then conquered the Persian Empire and spread Greek cities into western Asia and Egypt.",
+      "zh-HK": "亞歷山大繼承腓力二世，其後征服波斯帝國，把希臘城市擴展到西亞和埃及。",
+      "zh-CN": "亚历山大继承腓力二世，其后征服波斯帝国，把希腊城市扩展到西亚和埃及。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "pre-medieval"
+  },
+  {
+    "id": "han-silk",
+    "grade": "s1",
+    "year": -130,
+    "yearLabel": {
+      "en": "c. 130 BCE",
+      "zh-HK": "約公元前 130 年",
+      "zh-CN": "约公元前 130 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "extension",
+    "background": {
+      "en": "Goods and ideas later travelled these routes for centuries.",
+      "zh-HK": "此後數百年，貨物和觀念沿這些路線流動。",
+      "zh-CN": "此后数百年，货物和观念沿这些路线流动。"
+    },
+    "title": {
+      "en": "Han expansion opens the early Silk Road",
+      "zh-HK": "漢朝開拓早期絲綢之路",
+      "zh-CN": "汉朝开拓早期丝绸之路"
+    },
+    "detail": {
+      "en": "Under Emperor Wu of Han, Chinese missions and routes into Central Asia supported the early Silk Road.",
+      "zh-HK": "漢武帝時期，中國使節和通往中亞的路線支持早期絲綢之路。",
+      "zh-CN": "汉武帝时期，中国使节和通往中亚的路线支持早期丝绸之路。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "pre-medieval"
+  },
+  {
+    "id": "augustus",
+    "grade": "s1",
+    "year": -27,
+    "yearLabel": {
+      "en": "27 BCE",
+      "zh-HK": "公元前 27 年",
+      "zh-CN": "公元前 27 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "core",
+    "background": {
+      "en": "One-man rule replaced the Republic after decades of civil war.",
+      "zh-HK": "數十年內戰之後，一人統治取代共和國。",
+      "zh-CN": "数十年内战之后，一人统治取代共和国。"
+    },
+    "title": {
+      "en": "Augustus becomes the first Roman emperor",
+      "zh-HK": "奧古斯都成為第一位羅馬皇帝",
+      "zh-CN": "奥古斯都成为第一位罗马皇帝"
+    },
+    "detail": {
+      "en": "The Senate granted Octavian the title Augustus. Historians treat this as the start of the Roman Empire.",
+      "zh-HK": "元老院授予屋大維「奧古斯都」稱號。歷史學家以此作為羅馬帝國的開始。",
+      "zh-CN": "元老院授予屋大维「奥古斯都」称号。历史学家以此作为罗马帝国的开始。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "julian-calendar",
+    "grade": "s1",
+    "year": -45,
+    "yearLabel": {
+      "en": "45 BCE",
+      "zh-HK": "公元前 45 年",
+      "zh-CN": "公元前 45 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Calendar reform is part of Rome’s scientific and administrative legacy.",
+      "zh-HK": "曆法改革是羅馬科學與行政遺產的一部分。",
+      "zh-CN": "历法改革是罗马科学与行政遗产的一部分。"
+    },
+    "title": {
+      "en": "The Julian calendar is introduced",
+      "zh-HK": "儒略曆頒行",
+      "zh-CN": "儒略历颁行"
+    },
+    "detail": {
+      "en": "Julius Caesar introduced a solar calendar of 365 days with a leap year. Later Europe inherited this system until the Gregorian reform.",
+      "zh-HK": "凱撒頒行 365 日並設閏年的太陽曆。後來歐洲承繼此制，直至格里曆改革。",
+      "zh-CN": "凯撒颁行 365 日并设闰年的太阳历。后来欧洲承继此制，直至格里历改革。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "milan",
+    "grade": "s1",
+    "year": 313,
+    "yearLabel": {
+      "en": "313",
+      "zh-HK": "313 年",
+      "zh-CN": "313 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "This prepared the later Christian order of medieval Europe.",
+      "zh-HK": "這為後來中古歐洲的基督宗教秩序作了準備。",
+      "zh-CN": "这为后来中古欧洲的基督宗教秩序作了准备。"
+    },
+    "title": {
+      "en": "The Edict of Milan",
+      "zh-HK": "《米蘭敕令》",
+      "zh-CN": "《米兰敕令》"
+    },
+    "detail": {
+      "en": "Constantine and Licinius granted toleration to Christians. Christianity later became the official religion of the Roman Empire.",
+      "zh-HK": "君士坦丁和李錫尼給予基督徒寬容。基督宗教後來成為羅馬帝國的官方宗教。",
+      "zh-CN": "君士坦丁和李锡尼给予基督徒宽容。基督宗教后来成为罗马帝国的官方宗教。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "church"
+  },
+  {
+    "id": "west-rome-falls",
+    "grade": "s1",
+    "year": 476,
+    "yearLabel": {
+      "en": "476",
+      "zh-HK": "476 年",
+      "zh-CN": "476 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "core",
+    "background": {
+      "en": "Western Europe entered a more fragmented medieval order.",
+      "zh-HK": "西歐進入較分裂的中古秩序。",
+      "zh-CN": "西欧进入较分裂的中古秩序。"
+    },
+    "title": {
+      "en": "The last western Roman emperor is deposed",
+      "zh-HK": "最後一位西羅馬皇帝被廢",
+      "zh-CN": "最后一位西罗马皇帝被废"
+    },
+    "detail": {
+      "en": "In 476 the western emperor Romulus Augustulus was deposed. The eastern empire continued as Byzantium.",
+      "zh-HK": "476 年西羅馬皇帝羅慕路斯被廢。東帝國以拜占庭形式延續。",
+      "zh-CN": "476 年西罗马皇帝罗慕路斯被废。东帝国以拜占庭形式延续。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "classical-overview"
+  },
+  {
+    "id": "muhammad-born",
+    "grade": "s1",
+    "year": 570,
+    "yearLabel": {
+      "en": "c. 570",
+      "zh-HK": "約 570 年",
+      "zh-CN": "约 570 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "Mecca was a trading and pilgrimage centre in Arabia.",
+      "zh-HK": "麥加是阿拉伯的貿易和朝聖中心。",
+      "zh-CN": "麦加是阿拉伯的贸易和朝圣中心。"
+    },
+    "title": {
+      "en": "Muhammad is born in Mecca",
+      "zh-HK": "穆罕默德在麥加出生",
+      "zh-CN": "穆罕默德在麦加出生"
+    },
+    "detail": {
+      "en": "Islamic tradition places Muhammad’s birth in Mecca around 570.",
+      "zh-HK": "伊斯蘭傳統把穆罕默德的出生放在約 570 年的麥加。",
+      "zh-CN": "伊斯兰传统把穆罕默德的出生放在约 570 年的麦加。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "hijra",
+    "grade": "s1",
+    "year": 622,
+    "yearLabel": {
+      "en": "622",
+      "zh-HK": "622 年",
+      "zh-CN": "622 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "In Medina, religious leadership and community organisation joined together.",
+      "zh-HK": "在麥地那，宗教領導與社群組織結合起來。",
+      "zh-CN": "在麦地那，宗教领导与社群组织结合起来。"
+    },
+    "title": {
+      "en": "The Hijra to Medina",
+      "zh-HK": "遷往麥地那的希吉拉",
+      "zh-CN": "迁往麦地那的希吉拉"
+    },
+    "detail": {
+      "en": "Muhammad and his followers moved from Mecca to Medina. The Islamic calendar begins from this year.",
+      "zh-HK": "穆罕默德和追隨者從麥加遷往麥地那。伊斯蘭曆由此年開始。",
+      "zh-CN": "穆罕默德和追随者从麦加迁往麦地那。伊斯兰历由此年开始。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "muhammad-dies",
+    "grade": "s1",
+    "year": 632,
+    "yearLabel": {
+      "en": "632",
+      "zh-HK": "632 年",
+      "zh-CN": "632 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "Islam soon spread beyond Arabia.",
+      "zh-HK": "伊斯蘭教不久便傳出阿拉伯。",
+      "zh-CN": "伊斯兰教不久便传出阿拉伯。"
+    },
+    "title": {
+      "en": "Muhammad dies",
+      "zh-HK": "穆罕默德去世",
+      "zh-CN": "穆罕默德去世"
+    },
+    "detail": {
+      "en": "After Muhammad’s death, the first caliphs led a rapidly expanding Muslim community.",
+      "zh-HK": "穆罕默德去世後，首幾任哈里發領導迅速擴張的穆斯林社群。",
+      "zh-CN": "穆罕默德去世后，首几任哈里发领导迅速扩张的穆斯林社群。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "umayyad",
+    "grade": "s1",
+    "year": 661,
+    "yearLabel": {
+      "en": "661",
+      "zh-HK": "661 年",
+      "zh-CN": "661 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Islamic expansion became a major Europe–Asia contact.",
+      "zh-HK": "伊斯蘭擴張成為重要的歐亞接觸。",
+      "zh-CN": "伊斯兰扩张成为重要的欧亚接触。"
+    },
+    "title": {
+      "en": "The Umayyad caliphate begins",
+      "zh-HK": "伍麥葉王朝開始",
+      "zh-CN": "伍麦叶王朝开始"
+    },
+    "detail": {
+      "en": "The Umayyads ruled from Damascus. Under them, Muslim rule reached Spain in the early 8th century.",
+      "zh-HK": "伍麥葉王朝以大馬士革為都。在其統治下，穆斯林勢力於 8 世紀初到達西班牙。",
+      "zh-CN": "伍麦叶王朝以大马士革为都。在其统治下，穆斯林势力于 8 世纪初到达西班牙。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "abbasid",
+    "grade": "s1",
+    "year": 750,
+    "yearLabel": {
+      "en": "750",
+      "zh-HK": "750 年",
+      "zh-CN": "750 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "Baghdad became a centre of translation and learning.",
+      "zh-HK": "巴格達成為翻譯和學術中心。",
+      "zh-CN": "巴格达成为翻译和学术中心。"
+    },
+    "title": {
+      "en": "The Abbasid caliphate begins",
+      "zh-HK": "阿拔斯王朝開始",
+      "zh-CN": "阿拔斯王朝开始"
+    },
+    "detail": {
+      "en": "The Abbasids replaced the Umayyads and later made Baghdad their capital.",
+      "zh-HK": "阿拔斯王朝取代伍麥葉王朝，後來以巴格達為都。",
+      "zh-CN": "阿拔斯王朝取代伍麦叶王朝，后来以巴格达为都。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "baghdad",
+    "grade": "s1",
+    "year": 762,
+    "yearLabel": {
+      "en": "762",
+      "zh-HK": "762 年",
+      "zh-CN": "762 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "Scholars translated and studied Greek, Persian and Indian works.",
+      "zh-HK": "學者翻譯和研究希臘、波斯和印度著作。",
+      "zh-CN": "学者翻译和研究希腊、波斯和印度著作。"
+    },
+    "title": {
+      "en": "Baghdad is founded",
+      "zh-HK": "巴格達建城",
+      "zh-CN": "巴格达建城"
+    },
+    "detail": {
+      "en": "The Abbasid caliph al-Mansur founded Baghdad. The city later housed the House of Wisdom.",
+      "zh-HK": "阿拔斯哈里發曼蘇爾建立巴格達。這座城市後來設有智慧宮。",
+      "zh-CN": "阿拔斯哈里发曼苏尔建立巴格达。这座城市后来设有智慧宫。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "charlemagne",
+    "grade": "s1",
+    "year": 800,
+    "yearLabel": {
+      "en": "800",
+      "zh-HK": "800 年",
+      "zh-CN": "800 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "core",
+    "background": {
+      "en": "The coronation linked Frankish kingship with the Church.",
+      "zh-HK": "加冕把法蘭克王權與教會連在一起。",
+      "zh-CN": "加冕把法兰克王权与教会连在一起。"
+    },
+    "title": {
+      "en": "Charlemagne is crowned emperor",
+      "zh-HK": "查理曼加冕為皇帝",
+      "zh-CN": "查理曼加冕为皇帝"
+    },
+    "detail": {
+      "en": "On Christmas Day 800, Pope Leo III crowned Charlemagne emperor in Rome.",
+      "zh-HK": "800 年聖誕日，教宗利奧三世在羅馬為查理曼加冕為皇帝。",
+      "zh-CN": "800 年圣诞日，教宗利奥三世在罗马为查理曼加冕为皇帝。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "feudal"
+  },
+  {
+    "id": "song-founded",
+    "grade": "s1",
+    "year": 960,
+    "yearLabel": {
+      "en": "960",
+      "zh-HK": "960 年",
+      "zh-CN": "960 年"
+    },
+    "era": {
+      "en": "Early Hong Kong",
+      "zh-HK": "早期香港",
+      "zh-CN": "早期香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Five Great Clans are a core Topic 4 theme.",
+      "zh-HK": "五大姓族是課題 4 的核心主題。",
+      "zh-CN": "五大姓族是课题 4 的核心主题。"
+    },
+    "title": {
+      "en": "The Song dynasty is founded",
+      "zh-HK": "宋朝建立",
+      "zh-CN": "宋朝建立"
+    },
+    "detail": {
+      "en": "The Song period saw more mainland clans move south. Clan settlement in the Hong Kong region is closely tied to Song–Yuan times.",
+      "zh-HK": "宋代有更多內地姓族南遷。香港地區的姓族定居與宋元時期關係密切。",
+      "zh-CN": "宋代有更多内地姓族南迁。香港地区的姓族定居与宋元时期关系密切。"
+    },
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "first-crusade",
+    "grade": "s1",
+    "year": 1095,
+    "yearLabel": {
+      "en": "1095",
+      "zh-HK": "1095 年",
+      "zh-CN": "1095 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Crusades were a major form of medieval Europe–Asia contact through war.",
+      "zh-HK": "十字軍東征是中古歐亞透過戰爭接觸的主要形式。",
+      "zh-CN": "十字军东征是中古欧亚透过战争接触的主要形式。"
+    },
+    "title": {
+      "en": "Pope Urban II calls the First Crusade",
+      "zh-HK": "教宗烏爾班二世號召第一次十字軍",
+      "zh-CN": "教宗乌尔班二世号召第一次十字军"
+    },
+    "detail": {
+      "en": "At Clermont in 1095, Urban II preached a campaign to recover Jerusalem. The First Crusade followed.",
+      "zh-HK": "1095 年烏爾班二世在克萊蒙呼籲收復耶路撒冷。第一次十字軍東征隨之展開。",
+      "zh-CN": "1095 年乌尔班二世在克莱蒙呼吁收复耶路撒冷。第一次十字军东征随之展开。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact"
+  },
+  {
+    "id": "jerusalem-1099",
+    "grade": "s1",
+    "year": 1099,
+    "yearLabel": {
+      "en": "1099",
+      "zh-HK": "1099 年",
+      "zh-CN": "1099 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "The conquest caused great violence and lasting hostility.",
+      "zh-HK": "這次征服造成巨大暴力和持久敵意。",
+      "zh-CN": "这次征服造成巨大暴力和持久敌意。"
+    },
+    "title": {
+      "en": "Crusaders capture Jerusalem",
+      "zh-HK": "十字軍攻佔耶路撒冷",
+      "zh-CN": "十字军攻占耶路撒冷"
+    },
+    "detail": {
+      "en": "In 1099 the First Crusade captured Jerusalem and set up crusader states in the eastern Mediterranean.",
+      "zh-HK": "1099 年第一次十字軍攻佔耶路撒冷，並在東地中海建立十字軍國家。",
+      "zh-CN": "1099 年第一次十字军攻占耶路撒冷，并在东地中海建立十字军国家。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact"
+  },
+  {
+    "id": "bologna",
+    "grade": "s1",
+    "year": 1088,
+    "yearLabel": {
+      "en": "1088",
+      "zh-HK": "1088 年",
+      "zh-CN": "1088 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Medieval universities trained clergy, lawyers and teachers.",
+      "zh-HK": "中古大學培訓教士、律師和教師。",
+      "zh-CN": "中古大学培训教士、律师和教师。"
+    },
+    "title": {
+      "en": "The University of Bologna is traditionally founded",
+      "zh-HK": "博洛尼亞大學的傳統創立年代",
+      "zh-CN": "博洛尼亚大学的传统创立年代"
+    },
+    "detail": {
+      "en": "Bologna is traditionally dated to 1088 and is often called the oldest university in Europe.",
+      "zh-HK": "博洛尼亞的傳統年代是 1088 年，常被稱為歐洲最古老的大學。",
+      "zh-CN": "博洛尼亚的传统年代是 1088 年，常被称为欧洲最古老的大学。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "feudal"
+  },
+  {
+    "id": "saladin",
+    "grade": "s1",
+    "year": 1187,
+    "yearLabel": {
+      "en": "1187",
+      "zh-HK": "1187 年",
+      "zh-CN": "1187 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Third Crusade followed, but Jerusalem remained under Muslim rule.",
+      "zh-HK": "第三次十字軍隨之而來，但耶路撒冷仍在穆斯林統治下。",
+      "zh-CN": "第三次十字军随之而来，但耶路撒冷仍在穆斯林统治下。"
+    },
+    "title": {
+      "en": "Saladin recovers Jerusalem",
+      "zh-HK": "薩拉丁收復耶路撒冷",
+      "zh-CN": "萨拉丁收复耶路撒冷"
+    },
+    "detail": {
+      "en": "In 1187 Saladin defeated a crusader army at Hattin and recovered Jerusalem.",
+      "zh-HK": "1187 年薩拉丁在哈丁擊敗十字軍，並收復耶路撒冷。",
+      "zh-CN": "1187 年萨拉丁在哈丁击败十字军，并收复耶路撒冷。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "eurasia-contact"
+  },
+  {
+    "id": "baghdad-1258",
+    "grade": "s1",
+    "year": 1258,
+    "yearLabel": {
+      "en": "1258",
+      "zh-HK": "1258 年",
+      "zh-CN": "1258 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "The fall of Baghdad closed a major chapter of Abbasid learning.",
+      "zh-HK": "巴格達陷落結束了阿拔斯學術的重要一章。",
+      "zh-CN": "巴格达陷落结束了阿拔斯学术的重要一章。"
+    },
+    "title": {
+      "en": "Mongol forces take Baghdad",
+      "zh-HK": "蒙古軍隊攻取巴格達",
+      "zh-CN": "蒙古军队攻取巴格达"
+    },
+    "detail": {
+      "en": "In 1258 Mongol armies captured Baghdad and ended Abbasid rule there.",
+      "zh-HK": "1258 年蒙古軍隊攻佔巴格達，結束當地的阿拔斯統治。",
+      "zh-CN": "1258 年蒙古军队攻占巴格达，结束当地的阿拔斯统治。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "yuan",
+    "grade": "s1",
+    "year": 1279,
+    "yearLabel": {
+      "en": "1279",
+      "zh-HK": "1279 年",
+      "zh-CN": "1279 年"
+    },
+    "era": {
+      "en": "Early Hong Kong",
+      "zh-HK": "早期香港",
+      "zh-CN": "早期香港"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Topic 4 follows groups from Song–Yuan onward.",
+      "zh-HK": "課題 4 追溯宋元以來的群體。",
+      "zh-CN": "课题 4 追溯宋元以来的群体。"
+    },
+    "title": {
+      "en": "The Yuan dynasty unifies China",
+      "zh-HK": "元朝統一中國",
+      "zh-CN": "元朝统一中国"
+    },
+    "detail": {
+      "en": "After the Song fell, Yuan rule continued. Southern migration and coastal communities remained part of the Hong Kong region’s story.",
+      "zh-HK": "宋亡之後元朝統治延續。南遷和沿海社群仍是香港地區故事的一部分。",
+      "zh-CN": "宋亡之后元朝统治延续。南迁和沿海社群仍是香港地区故事的一部分。"
+    },
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups"
+  },
+  {
+    "id": "tai-hang-1880",
+    "grade": "s1",
+    "year": 1880,
+    "yearLabel": {
+      "en": "1880",
+      "zh-HK": "1880 年",
+      "zh-CN": "1880 年"
+    },
+    "era": {
+      "en": "Early Hong Kong",
+      "zh-HK": "早期香港",
+      "zh-CN": "早期香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Tai Hang Fire Dragon Dance is one of the four official heritage cases.",
+      "zh-HK": "大坑舞火龍是四個官方保育個案之一。",
+      "zh-CN": "大坑舞火龙是四个官方保育个案之一。"
+    },
+    "title": {
+      "en": "Tai Hang tradition links the fire dragon to a plague",
+      "zh-HK": "大坑傳統把舞火龍與瘟疫相連",
+      "zh-CN": "大坑传统把舞火龙与瘟疫相连"
+    },
+    "detail": {
+      "en": "Local tradition says a plague struck Tai Hang in 1880. Villagers made a dragon of incense sticks to drive off the disease. The Mid-Autumn dance continues.",
+      "zh-HK": "本地傳統說 1880 年大坑發生瘟疫。村民製作插滿香枝的火龍驅疫。中秋舞火龍延續至今。",
+      "zh-CN": "本地传统说 1880 年大坑发生瘟疫。村民制作插满香枝的火龙驱疫。中秋舞火龙延续至今。"
+    },
+    "topicId": "early-hong-kong",
+    "noteAnchor": "heritage"
+  },
+  {
+    "id": "ich-2011",
+    "grade": "s1",
+    "year": 2011,
+    "yearLabel": {
+      "en": "2011",
+      "zh-HK": "2011 年",
+      "zh-CN": "2011 年"
+    },
+    "era": {
+      "en": "Early Hong Kong",
+      "zh-HK": "早期香港",
+      "zh-CN": "早期香港"
+    },
+    "level": "core",
+    "background": {
+      "en": "National inscription recognised living local practice.",
+      "zh-HK": "國家級列入確認了活態的本地實踐。",
+      "zh-CN": "国家级列入确认了活态的本地实践。"
+    },
+    "title": {
+      "en": "Four Hong Kong festivals enter the national ICH list",
+      "zh-HK": "四項香港節慶列入國家級非遺名錄",
+      "zh-CN": "四项香港节庆列入国家级非遗名录"
+    },
+    "detail": {
+      "en": "In 2011 the Cheung Chau Jiao Festival, Tai O dragon boat water parade, Tai Hang fire dragon dance and Yu Lan Festival of the Hong Kong Chiu Chow community were inscribed on China’s third national list of intangible cultural heritage.",
+      "zh-HK": "2011 年，長洲太平清醮、大澳端午龍舟遊涌、大坑舞火龍和香港潮人盂蘭勝會列入中國第三批國家級非物質文化遺產名錄。",
+      "zh-CN": "2011 年，长洲太平清醮、大澳端午龙舟游涌、大坑舞火龙和香港潮人盂兰胜会列入中国第三批国家级非物质文化遗产名录。"
+    },
+    "topicId": "early-hong-kong",
+    "noteAnchor": "heritage"
+  },
+  {
+    "id": "khufu",
+    "grade": "s1",
+    "year": -2560,
+    "yearLabel": {
+      "en": "c. 2560 BCE",
+      "zh-HK": "約公元前 2560 年",
+      "zh-CN": "约公元前 2560 年"
+    },
+    "era": {
+      "en": "Early civilisations",
+      "zh-HK": "早期文明",
+      "zh-CN": "早期文明"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Pyramid building required surveying, labour and royal command.",
+      "zh-HK": "興建金字塔需要測量、勞力和王室指揮。",
+      "zh-CN": "兴建金字塔需要测量、劳力和王室指挥。"
+    },
+    "title": {
+      "en": "The Great Pyramid of Khufu is built",
+      "zh-HK": "胡夫大金字塔建成",
+      "zh-CN": "胡夫大金字塔建成"
+    },
+    "detail": {
+      "en": "The Great Pyramid at Giza was built for Khufu in the Old Kingdom. It remains a landmark of Egyptian organisation and architecture.",
+      "zh-HK": "吉薩大金字塔在古王國時期為胡夫而建。它仍是埃及組織能力和建築的地標。",
+      "zh-CN": "吉萨大金字塔在古王国时期为胡夫而建。它仍是埃及组织能力和建筑的地标。"
+    },
+    "topicId": "human-needs",
+    "noteAnchor": "nile"
+  },
+  {
+    "id": "justinian",
+    "grade": "s1",
+    "year": 527,
+    "yearLabel": {
+      "en": "527",
+      "zh-HK": "527 年",
+      "zh-CN": "527 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "extension",
+    "background": {
+      "en": "Roman law is a classical legacy named in this topic.",
+      "zh-HK": "羅馬法是本課題點名的古典遺產。",
+      "zh-CN": "罗马法是本课题点名的古典遗产。"
+    },
+    "title": {
+      "en": "Justinian becomes eastern Roman emperor",
+      "zh-HK": "查士丁尼成為東羅馬皇帝",
+      "zh-CN": "查士丁尼成为东罗马皇帝"
+    },
+    "detail": {
+      "en": "Justinian later ordered a collection of Roman law, the Corpus Juris Civilis, which preserved Roman legal ideas for later Europe.",
+      "zh-HK": "查士丁尼後來下令編纂羅馬法《民法大全》，為後來歐洲保存羅馬法律觀念。",
+      "zh-CN": "查士丁尼后来下令编纂罗马法《民法大全》，为后来欧洲保存罗马法律观念。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "harun",
+    "grade": "s1",
+    "year": 786,
+    "yearLabel": {
+      "en": "786",
+      "zh-HK": "786 年",
+      "zh-CN": "786 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Abbasid patronage supported translation and science.",
+      "zh-HK": "阿拔斯贊助支持翻譯和科學。",
+      "zh-CN": "阿拔斯赞助支持翻译和科学。"
+    },
+    "title": {
+      "en": "Harun al-Rashid becomes Abbasid caliph",
+      "zh-HK": "哈倫·拉希德成為阿拔斯哈里發",
+      "zh-CN": "哈伦·拉希德成为阿拔斯哈里发"
+    },
+    "detail": {
+      "en": "Harun al-Rashid’s reign is associated with the flourishing of Baghdad and later stories of the House of Wisdom.",
+      "zh-HK": "哈倫·拉希德在位期間與巴格達的繁榮及後來智慧宮的故事相連。",
+      "zh-CN": "哈伦·拉希德在位期间与巴格达的繁荣及后来智慧宫的故事相连。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "khwarizmi",
+    "grade": "s1",
+    "year": 820,
+    "yearLabel": {
+      "en": "c. 820",
+      "zh-HK": "約 820 年",
+      "zh-CN": "约 820 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "His name also lies behind the word algorithm.",
+      "zh-HK": "「算法」一詞也與他的名字有關。",
+      "zh-CN": "「算法」一词也与他的名字有关。"
+    },
+    "title": {
+      "en": "Al-Khwarizmi writes on algebra",
+      "zh-HK": "花拉子米撰寫代數著作",
+      "zh-CN": "花拉子米撰写代数著作"
+    },
+    "detail": {
+      "en": "In the early 9th century Al-Khwarizmi wrote a treatise on calculation by completion and balancing, later known in Europe as algebra.",
+      "zh-HK": "9 世紀初花拉子米撰寫關於還原與對消的計算著作，後來在歐洲稱為代數。",
+      "zh-CN": "9 世纪初花拉子米撰写关于还原与对消的计算著作，后来在欧洲称为代数。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "avicenna-canon",
+    "grade": "s1",
+    "year": 1025,
+    "yearLabel": {
+      "en": "c. 1025",
+      "zh-HK": "約 1025 年",
+      "zh-CN": "约 1025 年"
+    },
+    "era": {
+      "en": "Islam and Eurasia",
+      "zh-HK": "伊斯蘭與歐亞",
+      "zh-CN": "伊斯兰与欧亚"
+    },
+    "level": "core",
+    "background": {
+      "en": "The Canon shows the cultural impact of Islamic learning.",
+      "zh-HK": "《醫典》顯示伊斯蘭學問的文化影響。",
+      "zh-CN": "《医典》显示伊斯兰学问的文化影响。"
+    },
+    "title": {
+      "en": "Ibn Sina completes the Canon of Medicine",
+      "zh-HK": "伊本西那完成《醫典》",
+      "zh-CN": "伊本西那完成《医典》"
+    },
+    "detail": {
+      "en": "Ibn Sina’s Canon gathered Greek and Islamic medical knowledge. The Guide notes its long use in Europe until the 17th century.",
+      "zh-HK": "伊本西那的《醫典》匯集希臘和伊斯蘭醫學知識。課程指引指出它直至 17 世紀仍在歐洲使用。",
+      "zh-CN": "伊本西那的《医典》汇集希腊和伊斯兰医学知识。课程指引指出它直至 17 世纪仍在欧洲使用。"
+    },
+    "topicId": "islamic-civilisation-eurasia",
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "gothic-rise",
+    "grade": "s1",
+    "year": 1144,
+    "yearLabel": {
+      "en": "1144",
+      "zh-HK": "1144 年",
+      "zh-CN": "1144 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Gothic architecture later spread across medieval Europe.",
+      "zh-HK": "哥德式建築後來傳遍中古歐洲。",
+      "zh-CN": "哥特式建筑后来传遍中古欧洲。"
+    },
+    "title": {
+      "en": "The choir of Saint-Denis is consecrated",
+      "zh-HK": "聖德尼修道院教堂唱詩席祝聖",
+      "zh-CN": "圣德尼修道院教堂唱诗席祝圣"
+    },
+    "detail": {
+      "en": "The rebuilt choir of Saint-Denis near Paris is widely treated as an early Gothic work, with pointed arches and more light.",
+      "zh-HK": "巴黎附近重建的聖德尼唱詩席被廣泛視為早期哥德式作品，採用尖拱並引入更多光線。",
+      "zh-CN": "巴黎附近重建的圣德尼唱诗席被广泛视为早期哥特式作品，采用尖拱并引入更多光线。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "church"
+  },
+  {
+    "id": "parthenon",
+    "grade": "s1",
+    "year": -432,
+    "yearLabel": {
+      "en": "432 BCE",
+      "zh-HK": "公元前 432 年",
+      "zh-CN": "公元前 432 年"
+    },
+    "era": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "Greek proportion and sculpture influenced later Europe.",
+      "zh-HK": "希臘的比例和雕塑影響後來的歐洲。",
+      "zh-CN": "希腊的比例和雕塑影响后来的欧洲。"
+    },
+    "title": {
+      "en": "The Parthenon is completed",
+      "zh-HK": "帕特農神廟建成",
+      "zh-CN": "帕特农神庙建成"
+    },
+    "detail": {
+      "en": "The Parthenon on the Athenian Acropolis was completed in 432 BCE. It remains a landmark of classical architecture.",
+      "zh-HK": "雅典衛城的帕特農神廟於公元前 432 年建成。它仍是古典建築的地標。",
+      "zh-CN": "雅典卫城的帕特农神庙于公元前 432 年建成。它仍是古典建筑的地标。"
+    },
+    "topicId": "european-civilisation",
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "tang-kam-tin",
+    "grade": "s1",
+    "year": 973,
+    "yearLabel": {
+      "en": "c. 973",
+      "zh-HK": "約 973 年",
+      "zh-CN": "约 973 年"
+    },
+    "era": {
+      "en": "Early Hong Kong",
+      "zh-HK": "早期香港",
+      "zh-CN": "早期香港"
+    },
+    "level": "supplement",
+    "background": {
+      "en": "The Tangs are one of the Five Great Clans.",
+      "zh-HK": "鄧族是五大姓族之一。",
+      "zh-CN": "邓族是五大姓族之一。"
+    },
+    "title": {
+      "en": "Tang clan tradition of settlement at Kam Tin",
+      "zh-HK": "鄧族定居錦田的傳統說法",
+      "zh-CN": "邓族定居锦田的传统说法"
+    },
+    "detail": {
+      "en": "Tang clan tradition associates settlement at Kam Tin with the Northern Song. Clan halls and genealogies remain key sources for this history.",
+      "zh-HK": "鄧族傳統把定居錦田與北宋相連。祠堂和族譜仍是這段歷史的重要資料。",
+      "zh-CN": "邓族传统把定居锦田与北宋相连。祠堂和族谱仍是这段历史的重要资料。"
+    },
+    "topicId": "early-hong-kong",
+    "noteAnchor": "early-groups"
+  }
+]

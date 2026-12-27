@@ -1,0 +1,688 @@
+[
+  {
+    "id": "hammurabi",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Hammurabi",
+      "zh-HK": "漢模拉比",
+      "zh-CN": "汉谟拉比"
+    },
+    "dates": {
+      "en": "King of Babylon, 18th century BCE",
+      "zh-HK": "公元前 18 世紀巴比倫國王",
+      "zh-CN": "公元前 18 世纪巴比伦国王"
+    },
+    "role": {
+      "en": "Babylonian king and lawgiver",
+      "zh-HK": "巴比倫國王與立法者",
+      "zh-CN": "巴比伦国王与立法者"
+    },
+    "significance": {
+      "en": "Hammurabi united much of Mesopotamia and issued a written collection of laws. The stele made royal justice visible, even though the laws treated social ranks unequally.",
+      "zh-HK": "漢模拉比統一美索不達米亞大部分地區，並頒布成文法律。石碑使王室司法公開可見，儘管法律對不同社會等級並不平等。",
+      "zh-CN": "汉谟拉比统一美索不达米亚大部分地区，并颁布成文法律。石碑使王室司法公开可见，尽管法律对不同社会等级并不平等。"
+    },
+    "question": {
+      "en": "Why would a king display laws in public?",
+      "zh-HK": "國王為甚麼要公開展示法律？",
+      "zh-CN": "国王为什么要公开展示法律？"
+    },
+    "answer": {
+      "en": "A public stele showed that rules existed and that the king claimed to uphold justice.",
+      "zh-HK": "公開石碑顯示規則存在，也顯示國王宣稱維護公正。",
+      "zh-CN": "公开石碑显示规则存在，也显示国王宣称维护公正。"
+    },
+    "noteAnchor": "fertile-crescent"
+  },
+  {
+    "id": "khufu",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Khufu",
+      "zh-HK": "胡夫",
+      "zh-CN": "胡夫"
+    },
+    "dates": {
+      "en": "Old Kingdom pharaoh, 26th century BCE",
+      "zh-HK": "公元前 26 世紀古王國法老",
+      "zh-CN": "公元前 26 世纪古王国法老"
+    },
+    "role": {
+      "en": "Egyptian pharaoh",
+      "zh-HK": "埃及法老",
+      "zh-CN": "埃及法老"
+    },
+    "significance": {
+      "en": "Khufu is the pharaoh for whom the Great Pyramid at Giza was built. The monument shows royal power, religious belief and the organised labour of the Nile state.",
+      "zh-HK": "胡夫是吉薩大金字塔的主人。這座紀念建築顯示王權、宗教信仰和尼羅河國家的有組織勞力。",
+      "zh-CN": "胡夫是吉萨大金字塔的主人。这座纪念建筑显示王权、宗教信仰和尼罗河国家的有组织劳力。"
+    },
+    "question": {
+      "en": "What can a pyramid tell us besides burial custom?",
+      "zh-HK": "除了埋葬習俗，金字塔還能告訴我們甚麼？",
+      "zh-CN": "除了埋葬习俗，金字塔还能告诉我们什么？"
+    },
+    "answer": {
+      "en": "It shows the state’s ability to plan, quarry stone and feed a large workforce.",
+      "zh-HK": "它顯示國家規劃、開採石材和供養大量勞動力的能力。",
+      "zh-CN": "它显示国家规划、开采石材和供养大量劳动力的能力。"
+    },
+    "noteAnchor": "nile"
+  },
+  {
+    "id": "yu-the-great",
+    "grade": "s1",
+    "topicIds": [
+      "human-needs"
+    ],
+    "name": {
+      "en": "Yu the Great",
+      "zh-HK": "大禹",
+      "zh-CN": "大禹"
+    },
+    "dates": {
+      "en": "Traditional founder of Xia",
+      "zh-HK": "相傳的夏朝建立者",
+      "zh-CN": "相传的夏朝建立者"
+    },
+    "role": {
+      "en": "Legendary flood-controller",
+      "zh-HK": "傳說中的治水者",
+      "zh-CN": "传说中的治水者"
+    },
+    "significance": {
+      "en": "Chinese tradition credits Yu the Great with controlling floods and founding the Xia. Whether or not every detail is historical, the story links early kingship in the Huanghe world with water control.",
+      "zh-HK": "中國傳統把治水和建立夏朝歸於大禹。無論細節是否全部可信，這個故事把黃河世界的早期王權與治水連在一起。",
+      "zh-CN": "中国传统把治水和建立夏朝归于大禹。无论细节是否全部可信，这个故事把黄河世界的早期王权与治水连在一起。"
+    },
+    "question": {
+      "en": "Why do river civilisations remember flood stories?",
+      "zh-HK": "河谷文明為甚麼記住洪水故事？",
+      "zh-CN": "河谷文明为什么记住洪水故事？"
+    },
+    "answer": {
+      "en": "Floods could destroy harvests. Controlling water was a basic need and a test of leadership.",
+      "zh-HK": "洪水可以摧毀收成。控制水利是基本需要，也是對領導的考驗。",
+      "zh-CN": "洪水可以摧毁收成。控制水利是基本需要，也是对领导的考验。"
+    },
+    "noteAnchor": "huanghe"
+  },
+  {
+    "id": "pericles",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Pericles",
+      "zh-HK": "伯里克利",
+      "zh-CN": "伯里克利"
+    },
+    "dates": {
+      "en": "c. 495–429 BCE",
+      "zh-HK": "約公元前 495–429 年",
+      "zh-CN": "约公元前 495–429 年"
+    },
+    "role": {
+      "en": "Athenian statesman",
+      "zh-HK": "雅典政治家",
+      "zh-CN": "雅典政治家"
+    },
+    "significance": {
+      "en": "Pericles led Athens at the height of its democracy and building programme, including work on the Acropolis. His funeral speech, as reported by Thucydides, praised Athenian citizenship.",
+      "zh-HK": "伯里克利在雅典民主和建設高峰時期領導雅典，包括衛城工程。修昔底德記載的葬禮演說讚揚雅典公民身份。",
+      "zh-CN": "伯里克利在雅典民主和建设高峰时期领导雅典，包括卫城工程。修昔底德记载的葬礼演说赞扬雅典公民身份。"
+    },
+    "question": {
+      "en": "Did Athenian democracy include everyone?",
+      "zh-HK": "雅典民主是否包括所有人？",
+      "zh-CN": "雅典民主是否包括所有人？"
+    },
+    "answer": {
+      "en": "No. Women, slaves and foreigners were excluded from citizenship.",
+      "zh-HK": "不是。婦女、奴隸和外邦人被排除在公民身份之外。",
+      "zh-CN": "不是。妇女、奴隶和外邦人被排除在公民身份之外。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "socrates",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Socrates",
+      "zh-HK": "蘇格拉底",
+      "zh-CN": "苏格拉底"
+    },
+    "dates": {
+      "en": "c. 470–399 BCE",
+      "zh-HK": "約公元前 470–399 年",
+      "zh-CN": "约公元前 470–399 年"
+    },
+    "role": {
+      "en": "Athenian philosopher",
+      "zh-HK": "雅典哲學家",
+      "zh-CN": "雅典哲学家"
+    },
+    "significance": {
+      "en": "Socrates questioned Athenians about virtue and knowledge. He left no writings of his own. In 399 BCE an Athenian jury condemned him to death.",
+      "zh-HK": "蘇格拉底向雅典人追問德性和知識。他沒有留下自己的著作。公元前 399 年雅典陪審團判他死刑。",
+      "zh-CN": "苏格拉底向雅典人追问德性和知识。他没有留下自己的著作。公元前 399 年雅典陪审团判他死刑。"
+    },
+    "question": {
+      "en": "How do we know Socrates’ ideas?",
+      "zh-HK": "我們怎樣知道蘇格拉底的思想？",
+      "zh-CN": "我们怎样知道苏格拉底的思想？"
+    },
+    "answer": {
+      "en": "Mainly through later writers such as Plato and Xenophon, so those texts are secondary for Socrates’ own words.",
+      "zh-HK": "主要透過柏拉圖和色諾芬等後世作者，因此那些文本對蘇格拉底本人的話來說是二手資料。",
+      "zh-CN": "主要通过柏拉图和色诺芬等后世作者，因此那些文本对苏格拉底本人的话来说是二手资料。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "cleisthenes",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Cleisthenes",
+      "zh-HK": "克里斯提尼",
+      "zh-CN": "克里斯提尼"
+    },
+    "dates": {
+      "en": "Late 6th century BCE",
+      "zh-HK": "公元前 6 世紀末",
+      "zh-CN": "公元前 6 世纪末"
+    },
+    "role": {
+      "en": "Athenian reformer",
+      "zh-HK": "雅典改革者",
+      "zh-CN": "雅典改革者"
+    },
+    "significance": {
+      "en": "Cleisthenes reorganised the citizen body into new tribes and is traditionally called a founder of Athenian democracy.",
+      "zh-HK": "克里斯提尼把公民重組為新的部族，傳統上被稱為雅典民主政治的奠基者。",
+      "zh-CN": "克里斯提尼把公民重组为新的部族，传统上被称为雅典民主政治的奠基者。"
+    },
+    "question": {
+      "en": "Why reorganise tribes?",
+      "zh-HK": "為甚麼要重組部族？",
+      "zh-CN": "为什么要重组部族？"
+    },
+    "answer": {
+      "en": "The reform weakened old clan blocs and gave more citizens a stake in public decisions.",
+      "zh-HK": "改革削弱舊有氏族集團，讓更多公民參與公共決策。",
+      "zh-CN": "改革削弱旧有氏族集团，让更多公民参与公共决策。"
+    },
+    "noteAnchor": "greece"
+  },
+  {
+    "id": "julius-caesar",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Julius Caesar",
+      "zh-HK": "凱撒",
+      "zh-CN": "凯撒"
+    },
+    "dates": {
+      "en": "100–44 BCE",
+      "zh-HK": "公元前 100–44 年",
+      "zh-CN": "公元前 100–44 年"
+    },
+    "role": {
+      "en": "Roman general and dictator",
+      "zh-HK": "羅馬將領與獨裁官",
+      "zh-CN": "罗马将领与独裁官"
+    },
+    "significance": {
+      "en": "Caesar conquered Gaul, defeated rivals in civil war and held supreme power. He introduced the Julian calendar. His assassination in 44 BCE did not restore the Republic.",
+      "zh-HK": "凱撒征服高盧，在內戰中擊敗對手並掌握最高權力。他頒行儒略曆。公元前 44 年遇刺並沒有恢復共和國。",
+      "zh-CN": "凯撒征服高卢，在内战中击败对手并掌握最高权力。他颁行儒略历。公元前 44 年遇刺并没有恢复共和国。"
+    },
+    "question": {
+      "en": "Why does a calendar count as a historical legacy?",
+      "zh-HK": "為甚麼曆法算是歷史遺產？",
+      "zh-CN": "为什么历法算是历史遗产？"
+    },
+    "answer": {
+      "en": "It organised farming, tax and festivals for centuries after Rome.",
+      "zh-HK": "它在羅馬之後數百年仍組織農耕、稅收和節日。",
+      "zh-CN": "它在罗马之后数百年仍组织农耕、税收和节日。"
+    },
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "augustus",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Augustus",
+      "zh-HK": "奧古斯都",
+      "zh-CN": "奥古斯都"
+    },
+    "dates": {
+      "en": "63 BCE–14 CE",
+      "zh-HK": "公元前 63 年–公元 14 年",
+      "zh-CN": "公元前 63 年–公元 14 年"
+    },
+    "role": {
+      "en": "First Roman emperor",
+      "zh-HK": "第一位羅馬皇帝",
+      "zh-CN": "第一位罗马皇帝"
+    },
+    "significance": {
+      "en": "Augustus, formerly Octavian, ended the civil wars and became the first emperor in 27 BCE. He kept republican titles while holding real power.",
+      "zh-HK": "奧古斯都原名屋大維，結束內戰，並於公元前 27 年成為第一位皇帝。他保留共和頭銜，同時掌握實權。",
+      "zh-CN": "奥古斯都原名屋大维，结束内战，并于公元前 27 年成为第一位皇帝。他保留共和头衔，同时掌握实权。"
+    },
+    "question": {
+      "en": "Why do historians date the Empire from 27 BCE?",
+      "zh-HK": "歷史學家為甚麼把帝國從公元前 27 年算起？",
+      "zh-CN": "历史学家为什么把帝国从公元前 27 年算起？"
+    },
+    "answer": {
+      "en": "That year the Senate granted Octavian the title Augustus and a new settlement of power.",
+      "zh-HK": "那一年元老院授予屋大維「奧古斯都」稱號，並確立新的權力安排。",
+      "zh-CN": "那一年元老院授予屋大维「奥古斯都」称号，并确立新的权力安排。"
+    },
+    "noteAnchor": "rome"
+  },
+  {
+    "id": "justinian",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Justinian",
+      "zh-HK": "查士丁尼",
+      "zh-CN": "查士丁尼"
+    },
+    "dates": {
+      "en": "482–565",
+      "zh-HK": "482–565 年",
+      "zh-CN": "482–565 年"
+    },
+    "role": {
+      "en": "Eastern Roman emperor",
+      "zh-HK": "東羅馬皇帝",
+      "zh-CN": "东罗马皇帝"
+    },
+    "significance": {
+      "en": "Justinian ruled from Constantinople and ordered the collection of Roman law later called the Corpus Juris Civilis. That collection carried Roman legal ideas into medieval and modern Europe.",
+      "zh-HK": "查士丁尼在君士坦丁堡統治，並下令匯編後來稱為《民法大全》的羅馬法。這部匯編把羅馬法律觀念帶入中古和現代歐洲。",
+      "zh-CN": "查士丁尼在君士坦丁堡统治，并下令汇编后来称为《民法大全》的罗马法。这部汇编把罗马法律观念带入中古和现代欧洲。"
+    },
+    "question": {
+      "en": "Why is Justinian studied with Roman legacy?",
+      "zh-HK": "為甚麼把查士丁尼與羅馬遺產一起研習？",
+      "zh-CN": "为什么把查士丁尼与罗马遗产一起研习？"
+    },
+    "answer": {
+      "en": "He preserved and organised Roman law after the western empire had fallen.",
+      "zh-HK": "西帝國滅亡後，他保存並整理羅馬法。",
+      "zh-CN": "西帝国灭亡后，他保存并整理罗马法。"
+    },
+    "noteAnchor": "rome",
+    "extended": true
+  },
+  {
+    "id": "charlemagne",
+    "grade": "s1",
+    "topicIds": [
+      "european-civilisation"
+    ],
+    "name": {
+      "en": "Charlemagne",
+      "zh-HK": "查理曼",
+      "zh-CN": "查理曼"
+    },
+    "dates": {
+      "en": "c. 742–814",
+      "zh-HK": "約 742–814 年",
+      "zh-CN": "约 742–814 年"
+    },
+    "role": {
+      "en": "Frankish king and emperor",
+      "zh-HK": "法蘭克國王與皇帝",
+      "zh-CN": "法兰克国王与皇帝"
+    },
+    "significance": {
+      "en": "Charlemagne united much of western Europe and was crowned emperor in 800. His reign supported Church reform and a revival of Latin learning.",
+      "zh-HK": "查理曼統一西歐大部分地區，並於 800 年加冕為皇帝。他在位期間支持教會改革和拉丁學問的復興。",
+      "zh-CN": "查理曼统一西欧大部分地区，并于 800 年加冕为皇帝。他在位期间支持教会改革和拉丁学问的复兴。"
+    },
+    "question": {
+      "en": "What did the 800 coronation show?",
+      "zh-HK": "800 年的加冕顯示甚麼？",
+      "zh-CN": "800 年的加冕显示什么？"
+    },
+    "answer": {
+      "en": "It showed that medieval kingship and the Christian Church were closely linked.",
+      "zh-HK": "它顯示中古王權與基督宗教教會緊密相連。",
+      "zh-CN": "它显示中古王权与基督宗教教会紧密相连。"
+    },
+    "noteAnchor": "feudal"
+  },
+  {
+    "id": "muhammad",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Muhammad",
+      "zh-HK": "穆罕默德",
+      "zh-CN": "穆罕默德"
+    },
+    "dates": {
+      "en": "c. 570–632",
+      "zh-HK": "約 570–632 年",
+      "zh-CN": "约 570–632 年"
+    },
+    "role": {
+      "en": "Prophet of Islam",
+      "zh-HK": "伊斯蘭教先知",
+      "zh-CN": "伊斯兰教先知"
+    },
+    "significance": {
+      "en": "Muslims believe Muhammad received the Quran from God. After the Hijra in 622 he led the community in Medina. Islam spread rapidly after his death in 632.",
+      "zh-HK": "穆斯林相信穆罕默德從真主領受《古蘭經》。622 年希吉拉之後，他在麥地那領導社群。632 年他去世後，伊斯蘭教迅速傳播。",
+      "zh-CN": "穆斯林相信穆罕默德从真主领受《古兰经》。622 年希吉拉之后，他在麦地那领导社群。632 年他去世后，伊斯兰教迅速传播。"
+    },
+    "question": {
+      "en": "Why is 622 a turning point?",
+      "zh-HK": "為甚麼 622 年是轉捩點？",
+      "zh-CN": "为什么 622 年是转折点？"
+    },
+    "answer": {
+      "en": "The Hijra created a new community base in Medina and begins the Islamic calendar.",
+      "zh-HK": "希吉拉在麥地那建立新的社群基地，並開始伊斯蘭曆。",
+      "zh-CN": "希吉拉在麦地那建立新的社群基地，并开始伊斯兰历。"
+    },
+    "noteAnchor": "islam-founding"
+  },
+  {
+    "id": "harun-al-rashid",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Harun al-Rashid",
+      "zh-HK": "哈倫·拉希德",
+      "zh-CN": "哈伦·拉希德"
+    },
+    "dates": {
+      "en": "c. 763–809",
+      "zh-HK": "約 763–809 年",
+      "zh-CN": "约 763–809 年"
+    },
+    "role": {
+      "en": "Abbasid caliph",
+      "zh-HK": "阿拔斯哈里發",
+      "zh-CN": "阿拔斯哈里发"
+    },
+    "significance": {
+      "en": "Harun al-Rashid ruled at the height of Abbasid Baghdad. Later tradition links his court with patronage of learning.",
+      "zh-HK": "哈倫·拉希德在阿拔斯巴格達的高峰時期統治。後世傳統把他的宮廷與贊助學問相連。",
+      "zh-CN": "哈伦·拉希德在阿拔斯巴格达的高峰时期统治。后世传统把他的宫廷与赞助学问相连。"
+    },
+    "question": {
+      "en": "Why does Baghdad matter in Topic 3?",
+      "zh-HK": "巴格達在課題 3 為甚麼重要？",
+      "zh-CN": "巴格达在课题 3 为什么重要？"
+    },
+    "answer": {
+      "en": "It was a capital of Islamic government, trade and the translation movement.",
+      "zh-HK": "它是伊斯蘭政府、貿易和翻譯運動的都城。",
+      "zh-CN": "它是伊斯兰政府、贸易和翻译运动的都城。"
+    },
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "al-khwarizmi",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Al-Khwarizmi",
+      "zh-HK": "花拉子米",
+      "zh-CN": "花拉子米"
+    },
+    "dates": {
+      "en": "c. 780–850",
+      "zh-HK": "約 780–850 年",
+      "zh-CN": "约 780–850 年"
+    },
+    "role": {
+      "en": "Scholar of mathematics and astronomy",
+      "zh-HK": "數學與天文學者",
+      "zh-CN": "数学与天文学者"
+    },
+    "significance": {
+      "en": "Al-Khwarizmi worked in Abbasid Baghdad. His treatise on calculation gave later Europe the word algebra, and his name lies behind the word algorithm.",
+      "zh-HK": "花拉子米在阿拔斯巴格達工作。他的計算著作後來給歐洲「代數」一詞，他的名字也與「算法」一詞有關。",
+      "zh-CN": "花拉子米在阿拔斯巴格达工作。他的计算著作后来给欧洲「代数」一词，他的名字也与「算法」一词有关。"
+    },
+    "question": {
+      "en": "How did Islamic mathematics reach Europe?",
+      "zh-HK": "伊斯蘭數學怎樣傳到歐洲？",
+      "zh-CN": "伊斯兰数学怎样传到欧洲？"
+    },
+    "answer": {
+      "en": "Latin translations of Arabic works carried methods and numerals westward.",
+      "zh-HK": "阿拉伯著作的拉丁譯本把方法和數字向西傳播。",
+      "zh-CN": "阿拉伯著作的拉丁译本把方法和数字向西传播。"
+    },
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "ibn-sina",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Ibn Sina",
+      "zh-HK": "伊本西那",
+      "zh-CN": "伊本西那"
+    },
+    "dates": {
+      "en": "980–1037",
+      "zh-HK": "980–1037 年",
+      "zh-CN": "980–1037 年"
+    },
+    "role": {
+      "en": "Physician and philosopher",
+      "zh-HK": "醫學家與哲學家",
+      "zh-CN": "医学家与哲学家"
+    },
+    "significance": {
+      "en": "Ibn Sina, known in Europe as Avicenna, wrote the Canon of Medicine. The Guide notes that it remained a major European textbook until the 17th century.",
+      "zh-HK": "伊本西那在歐洲被稱為阿維森納，撰寫《醫典》。課程指引指出它直至 17 世紀仍是歐洲的主要教科書。",
+      "zh-CN": "伊本西那在欧洲被称为阿维森纳，撰写《医典》。课程指引指出它直至 17 世纪仍是欧洲的主要教科书。"
+    },
+    "question": {
+      "en": "What does the Canon’s long use show?",
+      "zh-HK": "《醫典》長期使用顯示甚麼？",
+      "zh-CN": "《医典》长期使用显示什么？"
+    },
+    "answer": {
+      "en": "It shows that Islamic learning influenced European medicine for centuries.",
+      "zh-HK": "它顯示伊斯蘭學問在數百年間影響歐洲醫學。",
+      "zh-CN": "它显示伊斯兰学问在数百年间影响欧洲医学。"
+    },
+    "noteAnchor": "achievements"
+  },
+  {
+    "id": "saladin",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Saladin",
+      "zh-HK": "薩拉丁",
+      "zh-CN": "萨拉丁"
+    },
+    "dates": {
+      "en": "c. 1137–1193",
+      "zh-HK": "約 1137–1193 年",
+      "zh-CN": "约 1137–1193 年"
+    },
+    "role": {
+      "en": "Muslim sultan",
+      "zh-HK": "穆斯林蘇丹",
+      "zh-CN": "穆斯林苏丹"
+    },
+    "significance": {
+      "en": "Saladin united Egypt and Syria, defeated crusaders at Hattin in 1187 and recovered Jerusalem. He became a central figure of the Crusades.",
+      "zh-HK": "薩拉丁統一埃及和敘利亞，1187 年在哈丁擊敗十字軍並收復耶路撒冷。他成為十字軍東征的核心人物。",
+      "zh-CN": "萨拉丁统一埃及和叙利亚，1187 年在哈丁击败十字军并收复耶路撒冷。他成为十字军东征的核心人物。"
+    },
+    "question": {
+      "en": "Why study Saladin with the Crusades?",
+      "zh-HK": "為甚麼把薩拉丁與十字軍一起研習？",
+      "zh-CN": "为什么把萨拉丁与十字军一起研习？"
+    },
+    "answer": {
+      "en": "His recovery of Jerusalem changed the balance of power and led to the Third Crusade.",
+      "zh-HK": "他收復耶路撒冷改變了力量對比，並引出第三次十字軍。",
+      "zh-CN": "他收复耶路撒冷改变了力量对比，并引出第三次十字军。"
+    },
+    "noteAnchor": "eurasia-contact"
+  },
+  {
+    "id": "alexander",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Alexander the Great",
+      "zh-HK": "亞歷山大大帝",
+      "zh-CN": "亚历山大大帝"
+    },
+    "dates": {
+      "en": "356–323 BCE",
+      "zh-HK": "公元前 356–323 年",
+      "zh-CN": "公元前 356–323 年"
+    },
+    "role": {
+      "en": "Macedonian king and conqueror",
+      "zh-HK": "馬其頓國王與征服者",
+      "zh-CN": "马其顿国王与征服者"
+    },
+    "significance": {
+      "en": "Alexander conquered the Persian Empire and spread Greek cities into western Asia and Egypt. His campaigns belong to the Extended Part on pre-medieval Eurasian contact.",
+      "zh-HK": "亞歷山大征服波斯帝國，把希臘城市擴展到西亞和埃及。他的征戰屬於中古以前歐亞接觸的延伸部分。",
+      "zh-CN": "亚历山大征服波斯帝国，把希腊城市扩展到西亚和埃及。他的征战属于中古以前欧亚接触的延伸部分。"
+    },
+    "question": {
+      "en": "Was Alexander’s empire only a military story?",
+      "zh-HK": "亞歷山大帝國是否只是軍事故事？",
+      "zh-CN": "亚历山大帝国是否只是军事故事？"
+    },
+    "answer": {
+      "en": "No. Greek cities, language and art mixed with local traditions in the Hellenistic world.",
+      "zh-HK": "不是。希臘城市、語言和藝術在希臘化世界與本地傳統混合。",
+      "zh-CN": "不是。希腊城市、语言和艺术在希腊化世界与本地传统混合。"
+    },
+    "noteAnchor": "pre-medieval",
+    "extended": true
+  },
+  {
+    "id": "urban-ii",
+    "grade": "s1",
+    "topicIds": [
+      "islamic-civilisation-eurasia"
+    ],
+    "name": {
+      "en": "Urban II",
+      "zh-HK": "烏爾班二世",
+      "zh-CN": "乌尔班二世"
+    },
+    "dates": {
+      "en": "Pope 1088–1099",
+      "zh-HK": "1088–1099 年任教宗",
+      "zh-CN": "1088–1099 年任教宗"
+    },
+    "role": {
+      "en": "Pope who called the First Crusade",
+      "zh-HK": "號召第一次十字軍的教宗",
+      "zh-CN": "号召第一次十字军的教宗"
+    },
+    "significance": {
+      "en": "At Clermont in 1095, Urban II preached a crusade to recover Jerusalem. The appeal joined religious zeal with military expansion.",
+      "zh-HK": "1095 年烏爾班二世在克萊蒙呼籲收復耶路撒冷。這次號召把宗教熱忱與軍事擴張結合起來。",
+      "zh-CN": "1095 年乌尔班二世在克莱蒙呼吁收复耶路撒冷。这次号召把宗教热忱与军事扩张结合起来。"
+    },
+    "question": {
+      "en": "Why did the Crusades increase Europe–Asia contact?",
+      "zh-HK": "十字軍為甚麼增加歐亞接觸？",
+      "zh-CN": "十字军为什么增加欧亚接触？"
+    },
+    "answer": {
+      "en": "Armies, pilgrims and later traders moved between western Europe and the eastern Mediterranean.",
+      "zh-HK": "軍隊、朝聖者和後來的商人往來西歐與東地中海。",
+      "zh-CN": "军队、朝圣者和后来的商人往来西欧与东地中海。"
+    },
+    "noteAnchor": "eurasia-contact"
+  },
+  {
+    "id": "tang-fu-hip",
+    "grade": "s1",
+    "topicIds": [
+      "early-hong-kong"
+    ],
+    "name": {
+      "en": "Tang Fu-hip",
+      "zh-HK": "鄧符協",
+      "zh-CN": "邓符协"
+    },
+    "dates": {
+      "en": "Northern Song, traditional dates",
+      "zh-HK": "北宋，傳統年代",
+      "zh-CN": "北宋，传统年代"
+    },
+    "role": {
+      "en": "Ancestor associated with the Tang clan of Kam Tin",
+      "zh-HK": "與錦田鄧族相關的先祖",
+      "zh-CN": "与锦田邓族相关的先祖"
+    },
+    "significance": {
+      "en": "Tang clan tradition honours Tang Fu-hip in connection with settlement at Kam Tin in the Northern Song. Genealogies and clan halls are the main sources; students should treat traditional dates with care.",
+      "zh-HK": "鄧族傳統尊崇鄧符協，並把他與北宋定居錦田相連。族譜和祠堂是主要資料；學生應審慎看待傳統年代。",
+      "zh-CN": "邓族传统尊崇邓符协，并把他与北宋定居锦田相连。族谱和祠堂是主要资料；学生应审慎看待传统年代。"
+    },
+    "question": {
+      "en": "Why use clan records carefully?",
+      "zh-HK": "為甚麼要審慎使用族譜？",
+      "zh-CN": "为什么要审慎使用族谱？"
+    },
+    "answer": {
+      "en": "Genealogies preserve memory, but they were often compiled later and may mix history with family tradition.",
+      "zh-HK": "族譜保存記憶，但往往較晚編成，可能把歷史與家族傳統混在一起。",
+      "zh-CN": "族谱保存记忆，但往往较晚编成，可能把历史与家族传统混在一起。"
+    },
+    "noteAnchor": "early-groups"
+  }
+]

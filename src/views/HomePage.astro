@@ -1,0 +1,91 @@
+---
+import ResumeLesson from '../components/ResumeLesson.astro';
+import Base from '../layouts/Base.astro';
+import { localeHref } from '../lib/i18n';
+import { curriculum, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<Base locale={locale} title={`${uiText('homeTitle', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('homeLede', locale)}>
+  <div class="intro">
+    <div>
+      <p class="kicker">{uiText('levels', locale)} · {uiText('homeKicker', locale)}</p>
+      <h1>{uiText('subject', locale)}</h1>
+      <p class="lede">{uiText('homeLede', locale)}</p>
+      <div class="page-actions">
+        <a class="button" href={localeHref(locale, 's1', base)}>{uiText('startS1', locale)} →</a>
+        <a class="button secondary" href={localeHref(locale, 's2', base)}>{uiText('startS2', locale)}</a>
+        <a class="button secondary" href={localeHref(locale, 's3', base)}>{uiText('startS3', locale)}</a>
+        <a class="button secondary" href={localeHref(locale, 'revision', base)}>{uiText('navRevision', locale)}</a>
+      </div>
+    </div>
+    <img src={`${base}globe.svg`} alt="" width="720" height="400" fetchpriority="high" />
+  </div>
+
+  <ResumeLesson locale={locale} />
+
+  <section id="curriculum">
+    <p class="kicker">{uiText('homeKicker', locale)}</p>
+    <h2>{uiText('twelveTopics', locale)}</h2>
+    <p class="note">{uiText('yearAllocation', locale)}</p>
+  </section>
+
+  {curriculum.grades.map((grade) => (
+    <section>
+      <h3>
+        <a href={localeHref(locale, grade.id, base)}>{grade.name[locale]}</a>
+        {' '}
+        <span class={grade.status === 'upcoming' ? 'badge soon' : 'badge'}>
+          {grade.status === 'upcoming' ? uiText('comingSoon', locale) : uiText('available', locale)}
+        </span>
+      </h3>
+      <p class="note">{grade.theme[locale]} · {uiText('suggestedLessons', locale)} {grade.lessons} {uiText('lessons', locale)}</p>
+      <ul class="grid">
+        {curriculum.topics.filter((topic) => topic.grade === grade.id).map((topic) => (
+          <li>
+            {topic.status === 'available' ? (
+              <a class="card" href={localeHref(locale, `${grade.id}/${topic.id}`, base)}>
+                <h3>{topic.number}. {topic.name[locale]}</h3>
+                <p>{topic.enquiry[locale]}</p>
+                <p>{topic.periods} {uiText('lessons', locale)}</p>
+              </a>
+            ) : (
+              <div class="card">
+                <h3>{topic.number}. {topic.name[locale]}</h3>
+                <p>{topic.enquiry[locale]}</p>
+                <p>{topic.periods} {uiText('lessons', locale)}</p>
+                <span class="badge soon">{uiText('comingSoon', locale)}</span>
+              </div>
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>
+
+<style>
+  .intro {
+    display: grid;
+    grid-template-columns: 46% 54%;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+  }
+  .intro > div { position: relative; z-index: 1; padding: 1.6rem 0 2rem; }
+  .intro img { display: block; width: 110%; height: auto; margin-left: -10%; align-self: end; }
+  h1 { font-size: clamp(2.35rem, 4.8vw, 3.75rem); color: var(--teal-deep); }
+  .intro .lede { margin: 1rem 0 1.35rem; max-width: 42ch; }
+  #curriculum { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 2rem; }
+  #curriculum h2 { margin-top: 0; }
+  @media (max-width: 48rem) {
+    .intro { grid-template-columns: 1fr; }
+    .intro > div { padding: 0.65rem 0 0; }
+    .intro img { width: min(100%, 27rem); margin-left: auto; }
+    .intro .lede { margin: 0.6rem 0 1rem; }
+  }
+  @media print { .intro img { display: none; } .intro { display: block; } }
+</style>

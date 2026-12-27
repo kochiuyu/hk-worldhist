@@ -1,0 +1,104 @@
+---
+import ResumeLesson from '../components/ResumeLesson.astro';
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { localeHref } from '../lib/i18n';
+import { curriculum, getQuizSet, topicsByGrade, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  grade: 's1' | 's2' | 's3';
+}
+
+const { locale, grade } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const gradeInfo = curriculum.grades.find((item) => item.id === grade)!;
+const topics = topicsByGrade(grade);
+const available = gradeInfo.status === 'available';
+const practice = available ? [
+  { set: getQuizSet('s1-maps'), lead: 'mapQuizLead' },
+  { set: getQuizSet('s1-sources'), lead: 'sourceLead' },
+  { set: getQuizSet('s1-timeline'), lead: 'timelineQuizLead' },
+  { set: getQuizSet('s1-causes'), lead: 'causesLead' },
+] : [];
+---
+
+<Base
+  locale={locale}
+  current={grade}
+  title={`${gradeInfo.name[locale]} · ${uiText('siteTitle', locale)}`}
+  description={available ? uiText(`${grade}Intro`, locale) : uiText('upcomingIntro', locale)}
+>
+  <Crumbs locale={locale} items={[{ label: gradeInfo.name[locale] }]} />
+  <p class="kicker">{uiText('homeKicker', locale)}</p>
+  <h1>{gradeInfo.name[locale]}</h1>
+  {!available && <p><span class="badge soon">{uiText('comingSoon', locale)}</span></p>}
+  <p class="lede">{available ? uiText(`${grade}Intro`, locale) : uiText('upcomingIntro', locale)}</p>
+  {available && <ResumeLesson locale={locale} />}
+  <p class="note">{gradeInfo.theme[locale]} · {uiText('suggestedLessons', locale)} {gradeInfo.lessons} {uiText('lessons', locale)}</p>
+
+  {available && (
+    <aside class="practice no-print" aria-label={uiText('quizGroups', locale)}>
+      {practice.map(({ set, lead }) => (
+        <a href={localeHref(locale, `revision/${set.id}`, base)}>
+          <h2>{set.title[locale]}</h2>
+          <p>{uiText(lead, locale)}</p>
+          <strong>{uiText('studySources', locale)} ({set.questionIds.length}) →</strong>
+        </a>
+      ))}
+    </aside>
+  )}
+
+  <ul class="grid lessons">
+    {topics.map((topic) => (
+      <li class="card" id={topic.id}>
+        <h2>
+          {topic.status === 'available'
+            ? <a href={localeHref(locale, `${grade}/${topic.id}`, base)}>{topic.number}. {topic.name[locale]}</a>
+            : `${topic.number}. ${topic.name[locale]}`}
+        </h2>
+        <p>{topic.enquiry[locale]}</p>
+        <p>{uiText('suggestedLessons', locale)} {topic.periods} {uiText('lessons', locale)}</p>
+        {topic.status !== 'available' && <p><span class="badge soon">{uiText('comingSoon', locale)}</span></p>}
+        {topic.extended && <p><span class="badge ext">{uiText('extended', locale)}</span></p>}
+        <details open={topic.status !== 'available'} data-print-expand>
+          <summary>{uiText('outline', locale)}</summary>
+          <p>{uiText('expected', locale)}</p>
+          <ul>
+            {topic.expected.map((item) => <li>{item[locale]}</li>)}
+          </ul>
+          {topic.extended && (
+            <div class="extended">
+              <strong>{uiText('extended', locale)}</strong>
+              <p class="note">{uiText('extendedNote', locale)}</p>
+              <ul>{topic.extended.map((item) => <li>{item[locale]}</li>)}</ul>
+            </div>
+          )}
+        </details>
+      </li>
+    ))}
+  </ul>
+</Base>
+
+<style>
+  summary { cursor: pointer; min-height: 44px; padding: 0.55rem 0; font-weight: 600; color: var(--teal); }
+  details { border-top: 1px solid var(--line); margin-top: 0.35rem; }
+  .lessons { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); align-items: start; }
+  .lessons .card { height: auto; }
+  .lessons h2 { font-size: 1.25rem; }
+  .practice { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1rem; margin: 1.25rem 0 2rem; }
+  .practice a {
+    display: flex;
+    flex-direction: column;
+    background: var(--sheet);
+    padding: 1.15rem 1.35rem;
+    border: 1px solid var(--line);
+    border-inline-start: 4px solid var(--brick);
+    text-decoration: none;
+    color: inherit;
+  }
+  .practice h2 { margin: 0; color: var(--brick); font-size: 1.35rem; }
+  .practice p { margin: 0.4rem 0 0.75rem; }
+  .practice strong { color: var(--teal); text-decoration: underline; margin-top: auto; }
+</style>

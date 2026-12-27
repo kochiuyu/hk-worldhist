@@ -1,0 +1,451 @@
+[
+  {
+    "id": "four-civilisations",
+    "topicId": "human-needs",
+    "section": "comparison",
+    "title": {
+      "en": "Four ancient civilisations",
+      "zh-HK": "四大文明比較",
+      "zh-CN": "四大文明比较"
+    },
+    "headers": [
+      {
+        "en": "Feature",
+        "zh-HK": "項目",
+        "zh-CN": "项目"
+      },
+      {
+        "en": "Fertile Crescent",
+        "zh-HK": "新月沃土",
+        "zh-CN": "新月沃土"
+      },
+      {
+        "en": "Nile Valley",
+        "zh-HK": "尼羅河流域",
+        "zh-CN": "尼罗河流域"
+      },
+      {
+        "en": "Indus Valley",
+        "zh-HK": "印度河流域",
+        "zh-CN": "印度河流域"
+      },
+      {
+        "en": "Huanghe Valley",
+        "zh-HK": "黃河流域",
+        "zh-CN": "黄河流域"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Writing",
+          "zh-HK": "文字",
+          "zh-CN": "文字"
+        },
+        {
+          "en": "Cuneiform",
+          "zh-HK": "楔形文字",
+          "zh-CN": "楔形文字"
+        },
+        {
+          "en": "Hieroglyphs",
+          "zh-HK": "象形文字",
+          "zh-CN": "象形文字"
+        },
+        {
+          "en": "Undeciphered script",
+          "zh-HK": "尚未解讀的文字",
+          "zh-CN": "尚未解读的文字"
+        },
+        {
+          "en": "Oracle-bone script",
+          "zh-HK": "甲骨文",
+          "zh-CN": "甲骨文"
+        }
+      ],
+      [
+        {
+          "en": "Rule",
+          "zh-HK": "管治",
+          "zh-CN": "管治"
+        },
+        {
+          "en": "City-states and kings",
+          "zh-HK": "城邦與國王",
+          "zh-CN": "城邦与国王"
+        },
+        {
+          "en": "Pharaoh and officials",
+          "zh-HK": "法老與官員",
+          "zh-CN": "法老与官员"
+        },
+        {
+          "en": "Unclear; inferred from cities",
+          "zh-HK": "不清楚；由城市推斷",
+          "zh-CN": "不清楚；由城市推断"
+        },
+        {
+          "en": "Shang kings and diviners",
+          "zh-HK": "商王與占卜者",
+          "zh-CN": "商王与占卜者"
+        }
+      ],
+      [
+        {
+          "en": "Cities",
+          "zh-HK": "城市",
+          "zh-CN": "城市"
+        },
+        {
+          "en": "Uruk and other cities",
+          "zh-HK": "烏魯克等城市",
+          "zh-CN": "乌鲁克等城市"
+        },
+        {
+          "en": "River towns and royal centres",
+          "zh-HK": "沿河城鎮與王都",
+          "zh-CN": "沿河城镇与王都"
+        },
+        {
+          "en": "Harappa, Mohenjo-daro",
+          "zh-HK": "哈拉巴、模漢祖達盧",
+          "zh-CN": "哈拉巴、摩亨佐-达罗"
+        },
+        {
+          "en": "Shang centres such as Anyang",
+          "zh-HK": "安陽等商代中心",
+          "zh-CN": "安阳等商代中心"
+        }
+      ],
+      [
+        {
+          "en": "Landmark",
+          "zh-HK": "標誌",
+          "zh-CN": "标志"
+        },
+        {
+          "en": "Ziggurat; law stele",
+          "zh-HK": "塔廟；法律石碑",
+          "zh-CN": "塔庙；法律石碑"
+        },
+        {
+          "en": "Pyramids",
+          "zh-HK": "金字塔",
+          "zh-CN": "金字塔"
+        },
+        {
+          "en": "Drains and planning",
+          "zh-HK": "排水與規劃",
+          "zh-CN": "排水与规划"
+        },
+        {
+          "en": "Bronze ritual vessels",
+          "zh-HK": "青銅禮器",
+          "zh-CN": "青铜礼器"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "Use this table for the Extended comparison. Shared river farming did not produce identical civilisations.",
+      "zh-HK": "用此表進行延伸比較。共同的河谷農耕並沒有造成完全相同的文明。",
+      "zh-CN": "用此表进行延伸比较。共同的河谷农耕并没有造成完全相同的文明。"
+    }
+  },
+  {
+    "id": "athens-sparta",
+    "topicId": "european-civilisation",
+    "section": "greece",
+    "title": {
+      "en": "Athens and Sparta",
+      "zh-HK": "雅典與斯巴達",
+      "zh-CN": "雅典与斯巴达"
+    },
+    "headers": [
+      {
+        "en": "Feature",
+        "zh-HK": "項目",
+        "zh-CN": "项目"
+      },
+      {
+        "en": "Athens",
+        "zh-HK": "雅典",
+        "zh-CN": "雅典"
+      },
+      {
+        "en": "Sparta",
+        "zh-HK": "斯巴達",
+        "zh-CN": "斯巴达"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Government",
+          "zh-HK": "政體",
+          "zh-CN": "政体"
+        },
+        {
+          "en": "Democracy of adult male citizens",
+          "zh-HK": "成年男性公民的民主政治",
+          "zh-CN": "成年男性公民的民主政治"
+        },
+        {
+          "en": "Two kings, elders and a narrow citizen body",
+          "zh-HK": "兩位國王、長老和少數公民",
+          "zh-CN": "两位国王、长老和少数公民"
+        }
+      ],
+      [
+        {
+          "en": "Education",
+          "zh-HK": "教育",
+          "zh-CN": "教育"
+        },
+        {
+          "en": "Literacy, music and civic life for citizen boys",
+          "zh-HK": "公民男孩學習文字、音樂和公民生活",
+          "zh-CN": "公民男孩学习文字、音乐和公民生活"
+        },
+        {
+          "en": "Harsh military training from childhood",
+          "zh-HK": "自幼接受嚴格軍事訓練",
+          "zh-CN": "自幼接受严格军事训练"
+        }
+      ],
+      [
+        {
+          "en": "Society",
+          "zh-HK": "社會",
+          "zh-CN": "社会"
+        },
+        {
+          "en": "Trade, navy and public debate",
+          "zh-HK": "貿易、海軍和公共辯論",
+          "zh-CN": "贸易、海军和公共辩论"
+        },
+        {
+          "en": "Land, army and helot labour",
+          "zh-HK": "土地、軍隊和希洛人勞動",
+          "zh-CN": "土地、军队和希洛人劳动"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "The contrast is a Foundation comparison in Topic 2.",
+      "zh-HK": "這個對比是課題 2 基礎部分的比較。",
+      "zh-CN": "这个对比是课题 2 基础部分的比较。"
+    }
+  },
+  {
+    "id": "classical-medieval",
+    "topicId": "european-civilisation",
+    "section": "classical-overview",
+    "title": {
+      "en": "Classical and medieval Europe",
+      "zh-HK": "古典與中古歐洲",
+      "zh-CN": "古典与中古欧洲"
+    },
+    "headers": [
+      {
+        "en": "Feature",
+        "zh-HK": "項目",
+        "zh-CN": "项目"
+      },
+      {
+        "en": "Classical Greece and Rome",
+        "zh-HK": "古典希臘與羅馬",
+        "zh-CN": "古典希腊与罗马"
+      },
+      {
+        "en": "Medieval western Europe",
+        "zh-HK": "中古西歐",
+        "zh-CN": "中古西欧"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Power",
+          "zh-HK": "權力",
+          "zh-CN": "权力"
+        },
+        {
+          "en": "City-states, Republic, then Empire",
+          "zh-HK": "城邦、共和國，其後帝國",
+          "zh-CN": "城邦、共和国，其后帝国"
+        },
+        {
+          "en": "Kings, lords and the Church",
+          "zh-HK": "國王、領主與教會",
+          "zh-CN": "国王、领主与教会"
+        }
+      ],
+      [
+        {
+          "en": "Economy",
+          "zh-HK": "經濟",
+          "zh-CN": "经济"
+        },
+        {
+          "en": "Cities, trade and slave labour",
+          "zh-HK": "城市、貿易與奴隸勞動",
+          "zh-CN": "城市、贸易与奴隶劳动"
+        },
+        {
+          "en": "Manors, peasant labour, later towns",
+          "zh-HK": "莊園、農民勞動，後來市鎮",
+          "zh-CN": "庄园、农民劳动，后来市镇"
+        }
+      ],
+      [
+        {
+          "en": "Learning",
+          "zh-HK": "學問",
+          "zh-CN": "学问"
+        },
+        {
+          "en": "Philosophy, rhetoric and Roman law",
+          "zh-HK": "哲學、修辭與羅馬法",
+          "zh-CN": "哲学、修辞与罗马法"
+        },
+        {
+          "en": "Monasteries and later universities",
+          "zh-HK": "修道院與後來的大學",
+          "zh-CN": "修道院与后来的大学"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "Use the table to see continuity and change after Rome.",
+      "zh-HK": "用此表看見羅馬之後的延續與轉變。",
+      "zh-CN": "用此表看见罗马之后的延续与转变。"
+    }
+  },
+  {
+    "id": "hk-festivals",
+    "topicId": "early-hong-kong",
+    "section": "heritage-compare",
+    "title": {
+      "en": "Four Hong Kong heritage festivals",
+      "zh-HK": "四項香港保育節慶",
+      "zh-CN": "四项香港保育节庆"
+    },
+    "headers": [
+      {
+        "en": "Festival",
+        "zh-HK": "節慶",
+        "zh-CN": "节庆"
+      },
+      {
+        "en": "Place",
+        "zh-HK": "地點",
+        "zh-CN": "地点"
+      },
+      {
+        "en": "Calendar",
+        "zh-HK": "節期",
+        "zh-CN": "节期"
+      },
+      {
+        "en": "Central practice",
+        "zh-HK": "核心活動",
+        "zh-CN": "核心活动"
+      }
+    ],
+    "rows": [
+      [
+        {
+          "en": "Chiu Chow Hungry Ghost Festival",
+          "zh-HK": "潮人盂蘭勝會",
+          "zh-CN": "潮人盂兰胜会"
+        },
+        {
+          "en": "Chiu Chow communities",
+          "zh-HK": "潮人社群",
+          "zh-CN": "潮人社群"
+        },
+        {
+          "en": "Seventh lunar month",
+          "zh-HK": "農曆七月",
+          "zh-CN": "农历七月"
+        },
+        {
+          "en": "Offerings, opera and communal meals",
+          "zh-HK": "祭祀、戲曲與社群宴席",
+          "zh-CN": "祭祀、戏曲与社群宴席"
+        }
+      ],
+      [
+        {
+          "en": "Cheung Chau Jiao Festival",
+          "zh-HK": "長洲太平清醮",
+          "zh-CN": "长洲太平清醮"
+        },
+        {
+          "en": "Cheung Chau",
+          "zh-HK": "長洲",
+          "zh-CN": "长洲"
+        },
+        {
+          "en": "Fourth lunar month",
+          "zh-HK": "農曆四月",
+          "zh-CN": "农历四月"
+        },
+        {
+          "en": "Pak Tai rites, bun mountains, Piu Sik",
+          "zh-HK": "北帝儀式、包山、飄色",
+          "zh-CN": "北帝仪式、包山、飘色"
+        }
+      ],
+      [
+        {
+          "en": "Tai Hang Fire Dragon Dance",
+          "zh-HK": "大坑舞火龍",
+          "zh-CN": "大坑舞火龙"
+        },
+        {
+          "en": "Tai Hang",
+          "zh-HK": "大坑",
+          "zh-CN": "大坑"
+        },
+        {
+          "en": "Mid-Autumn",
+          "zh-HK": "中秋",
+          "zh-CN": "中秋"
+        },
+        {
+          "en": "Incense-stick dragon parade",
+          "zh-HK": "香枝火龍巡遊",
+          "zh-CN": "香枝火龙巡游"
+        }
+      ],
+      [
+        {
+          "en": "Tai O Dragon Boat Parade",
+          "zh-HK": "大澳端午龍舟遊涌",
+          "zh-CN": "大澳端午龙舟游涌"
+        },
+        {
+          "en": "Tai O",
+          "zh-HK": "大澳",
+          "zh-CN": "大澳"
+        },
+        {
+          "en": "Dragon Boat Festival",
+          "zh-HK": "端午",
+          "zh-CN": "端午"
+        },
+        {
+          "en": "Deity boats on the water",
+          "zh-HK": "水上神像船",
+          "zh-CN": "水上神像船"
+        }
+      ]
+    ],
+    "detail": {
+      "en": "The Extended Part asks students to compare more than one heritage case.",
+      "zh-HK": "延伸部分要求學生比較多於一個保育個案。",
+      "zh-CN": "延伸部分要求学生比较多于一个保育个案。"
+    }
+  }
+]

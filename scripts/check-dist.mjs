@@ -1,0 +1,118 @@
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+
+const BASE = '/hk-worldhist';
+const DIST = 'dist';
+const errors = [];
+
+function fail(message) {
+  errors.push(message);
+}
+
+function walk(dir, acc = []) {
+  for (const name of readdirSync(dir)) {
+    const path = join(dir, name);
+    if (statSync(path).isDirectory()) walk(path, acc);
+    else acc.push(path);
+  }
+  return acc;
+}
+
+if (!existsSync(DIST)) {
+  console.error('dist/ is missing. Run npm run build first.');
+  process.exit(1);
+}
+
+const curriculum = JSON.parse(readFileSync('src/data/curriculum.json', 'utf8'));
+const figures = JSON.parse(readFileSync('src/data/s1/figures.json', 'utf8'));
+const quizzes = JSON.parse(readFileSync('src/data/s1/quizzes.json', 'utf8'));
+const s1Topics = curriculum.topics.filter((topic) => topic.grade === 's1' && topic.status === 'available');
+
+const localePrefixes = ['', 'zh-hk/', 'zh-cn/'];
+const expected = [];
+for (const prefix of localePrefixes) {
+  expected.push(`${prefix}`);
+  expected.push(`${prefix}s1/`);
+  expected.push(`${prefix}s2/`);
+  expected.push(`${prefix}s3/`);
+  expected.push(`${prefix}timeline/`);
+  expected.push(`${prefix}figures/`);
+  expected.push(`${prefix}glossary/`);
+  expected.push(`${prefix}revision/`);
+  expected.push(`${prefix}revision/missed/`);
+  for (const topic of s1Topics) expected.push(`${prefix}s1/${topic.id}/`);
+  for (const figure of figures) expected.push(`${prefix}figures/${figure.id}/`);
+  for (const set of quizzes.sets) expected.push(`${prefix}revision/${set.id}/`);
+}
+
+for (const route of expected) {
+  const file = join(DIST, route, 'index.html');
+  if (!existsSync(file)) fail(`missing route ${BASE}/${route}`);
+}
+
+for (const topic of curriculum.topics.filter((item) => item.status === 'upcoming')) {
+  for (const prefix of localePrefixes) {
+    const file = join(DIST, `${prefix}${topic.grade}/${topic.id}/index.html`);
+    if (existsSync(file)) fail(`upcoming topic should not have a lesson page: ${BASE}/${prefix}${topic.grade}/${topic.id}/`);
+  }
+}
+
+const htmlFiles = walk(DIST).filter((path) => path.endsWith('.html'));
+const hrefs = [];
+const anchors = new Map();
+for (const file of htmlFiles) {
+  const html = readFileSync(file, 'utf8');
+  const ids = new Set();
+  for (const [, id] of html.matchAll(/\sid="([^"]+)"/g)) {
+    if (ids.has(id)) fail(`${file} duplicate id: ${id}`);
+    ids.add(id);
+  }
+  for (const [, attribute, refs] of html.matchAll(/\s(aria-controls|aria-labelledby|aria-describedby|for)="([^"]+)"/g)) {
+    for (const id of refs.trim().split(/\s+/)) {
+      if (!ids.has(id)) fail(`${file} ${attribute} points to missing id: ${id}`);
+    }
+  }
+  if ((html.match(/<h1\b/g) ?? []).length !== 1) fail(`${file} must have one main heading`);
+  const relative = file.slice(DIST.length + 1).replaceAll('\\', '/');
+  const language = relative.startsWith('zh-hk/') ? 'zh-HK' : relative.startsWith('zh-cn/') ? 'zh-CN' : 'en';
+  if (!html.includes(`<html lang="${language}"`)) fail(`${file} expected document language ${language}`);
+  if (!html.includes('<main') || !html.includes('<header') || !html.includes('<footer') || !html.includes('<nav')) {
+    fail(`${file} missing accessible landmarks`);
+  }
+  anchors.set(file, ids);
+  for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
+    hrefs.push({ file, href: match[1] });
+  }
+}
+
+const origin = 'https://example.org';
+let fragments = 0;
+for (const { file, href } of hrefs) {
+  const page = `${origin}${BASE}/${file.slice(DIST.length + 1).replaceAll('\\', '/')}`;
+  const url = new URL(href, page);
+  if (url.origin !== origin) continue;
+  if (!url.pathname.startsWith(`${BASE}/`) && url.pathname !== BASE) {
+    fail(`${file} has root link outside base: ${href}`);
+    continue;
+  }
+  const relative = decodeURIComponent(url.pathname.slice(BASE.length + 1));
+  const target = join(DIST, relative, relative.endsWith('/') || !relative ? 'index.html' : '');
+  const asset = join(DIST, relative);
+  const resolved = existsSync(target) && statSync(target).isFile() ? target : (existsSync(asset) && statSync(asset).isFile() ? asset : null);
+  if (!resolved) {
+    fail(`${file} broken internal link: ${href}`);
+  } else if (url.hash && anchors.has(resolved)) {
+    fragments++;
+    if (!anchors.get(resolved).has(decodeURIComponent(url.hash.slice(1)))) fail(`${file} missing anchor: ${href}`);
+  }
+}
+
+if (!existsSync(join(DIST, '.nojekyll')) && !existsSync('public/.nojekyll')) fail('missing .nojekyll');
+
+if (errors.length) {
+  console.error(`check:dist failed with ${errors.length} error(s):`);
+  for (const error of errors) console.error(`- ${error}`);
+  process.exit(1);
+}
+
+console.log(`check:dist: ${expected.length} locale routes present; ${htmlFiles.length} HTML files scanned; ${fragments} fragment links checked.`);

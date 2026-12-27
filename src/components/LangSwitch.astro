@@ -1,0 +1,32 @@
+---
+import { LOCALE_LABEL, localeHref, stripLocalePrefix } from '../lib/i18n';
+import type { Locale } from '../lib/types';
+import { LOCALES } from '../lib/types';
+import { uiText } from '../lib/data';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const stripped = stripLocalePrefix(Astro.url.pathname, base);
+const rest = stripped === '404' || stripped === '404.html' ? '' : stripped;
+---
+
+<nav class="lang-switch" aria-label={uiText('language', locale)}>
+  {LOCALES.map((item, index) => (
+    <>
+      {index > 0 && <span aria-hidden="true">|</span>}
+      <a
+        href={localeHref(item, rest, base)}
+        hreflang={item}
+        lang={item}
+        data-locale={item}
+        aria-current={item === locale ? 'true' : undefined}
+      >
+        {LOCALE_LABEL[item]}
+      </a>
+    </>
+  ))}
+</nav>

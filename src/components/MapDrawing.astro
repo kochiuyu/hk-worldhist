@@ -1,0 +1,89 @@
+---
+import { uiText } from '../lib/data';
+import type { Locale, StudyMap } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  map: StudyMap;
+  id: string;
+  recall?: boolean;
+}
+const { locale, map, id, recall = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const keys = new Set([...map.points, ...map.paths].map((item) => String(item.type)));
+const places = map.points.filter((point) => ['site', 'capital', 'battle'].includes(point.type));
+const legend: Record<string, string> = {
+  capital: 'atlasCapital', site: 'atlasPlace', battle: 'atlasBattle',
+  trade: 'atlasTrade', move: 'atlasMove', river: 'atlasRiver', route: 'atlasRoute', ties: 'atlasTies',
+};
+---
+<svg viewBox="0 0 400 310" role="img" aria-labelledby={`${id}-title`} aria-describedby={`${id}-description`}>
+  <desc id={`${id}-description`}>{map.points.map((point) => point.label[locale]).join(' · ')} {map.reading[locale]}</desc>
+  <defs>
+    <marker id={`${id}-move`} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10L2 5Z" fill="#a23827" />
+    </marker>
+  </defs>
+  <image href={`${base}maps/${map.base}.svg`} width="400" height="310" />
+  <g transform="translate(376 33)" fill="var(--teal-deep)">
+    <text class="north" text-anchor="middle" y="-11">{uiText('atlasNorth', locale)}</text>
+    <path d="M0 -7L-7 15L0 10L7 15Z" />
+  </g>
+  {map.paths.map((path) => (
+    <path d={path.d} class={path.type} fill="none"
+      marker-end={path.type === 'move' ? `url(#${id}-move)` : undefined} />
+  ))}
+  {map.points.map((point) => (
+    <g class={point.type} transform={`translate(${point.x} ${point.y})`}>
+      {point.type === 'site' && <circle r="5" />}
+      {point.type === 'capital' && <rect x="-6" y="-6" width="12" height="12" />}
+      {point.type === 'battle' && <path d="M-6 -6L6 6M-6 6L6 -6" />}
+      <text x={point.dx} y={point.dy} text-anchor={point.dx < 0 ? 'end' : point.dx > 0 ? 'start' : 'middle'}>
+        <tspan>{point.label[locale]}</tspan>
+        {recall && places.includes(point) && <tspan class="pin">{places.indexOf(point) + 1}</tspan>}
+      </text>
+    </g>
+  ))}
+</svg>
+<ul class="legend">
+  {Object.entries(legend).filter(([key]) => keys.has(key)).map(([key, label]) => (
+    <li><i class={key} aria-hidden="true"></i>{uiText(label, locale)}</li>
+  ))}
+</ul>
+
+<style>
+  svg { display: block; width: 100%; height: auto; background: #f6efdb; }
+  svg text { font: 600 15px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--sheet); stroke-width: 3.2px; stroke-linejoin: round; }
+  svg .north { font-size: 15px; }
+  .capital text { fill: var(--brick); }
+  .region text { font: 600 15px var(--serif); fill: #664923; }
+  .water text { font: italic 600 15px var(--serif); fill: #125169; }
+  .site circle, .capital rect { stroke: white; stroke-width: 2px; fill: var(--teal); }
+  .capital rect { fill: #a23827; }
+  svg .battle path { stroke: #a23827; stroke-width: 4px; }
+  svg .river { stroke: #5d939f; stroke-width: 2.4px; }
+  svg .trade, svg .route { stroke: #a23827; stroke-width: 3px; stroke-dasharray: 8 4; }
+  svg .move { stroke: #a23827; stroke-width: 3.2px; }
+  svg .ties { stroke: var(--brick); stroke-width: 2px; stroke-dasharray: 3 4; }
+  .legend { list-style: none; margin: 0.7rem 0 0; padding: 0; display: flex; gap: 0.35rem 1rem; flex-wrap: wrap; font-size: 0.9rem; }
+  .legend li { display: flex; align-items: center; gap: 0.35rem; }
+  i { display: inline-block; width: 1.4rem; }
+  i.site, i.capital { width: 0.7rem; height: 0.7rem; background: #a23827; }
+  i.site { background: var(--teal); border-radius: 50%; }
+  i.move, i.battle { color: #a23827; font: bold 1.3rem/1 var(--sans); }
+  i.move::before { content: '→'; }
+  i.battle { width: auto; }
+  i.battle::before { content: '×'; }
+  i.trade, i.route { border-top: 3px dashed #a23827; }
+  i.river { border-top: 3px solid #5d939f; }
+  i.ties { border-top: 2px dotted var(--brick); }
+  .pin { display: none; }
+  @media screen {
+    .masked tspan:first-child { display: none; }
+    .masked .pin { display: inline; }
+  }
+  @media print {
+    .legend { font-size: 8.5pt; }
+    i.capital, i.site { print-color-adjust: exact; border: 1px solid currentColor; }
+  }
+</style>

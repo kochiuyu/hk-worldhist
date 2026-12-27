@@ -1,0 +1,45 @@
+---
+import StudyFilters from '../components/StudyFilters.astro';
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { localeHref } from '../lib/i18n';
+import { getCurriculumTopic, allFigures, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<Base locale={locale} current="figures" title={`${uiText('navFigures', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('figuresIntro', locale)}>
+  <Crumbs locale={locale} items={[{ label: uiText('navFigures', locale) }]} />
+  <h1>{uiText('navFigures', locale)}</h1>
+  <p class="lede">{uiText('figuresIntro', locale)}</p>
+  <div data-filter-root>
+    <StudyFilters locale={locale} kind="figure" count={allFigures.length} />
+    <ul class="grid directory">
+      {allFigures.map((figure) => (
+        <li class="card" id={`person-${figure.id}`} data-item data-grade={figure.grade} data-topic={figure.topicIds[0]}
+          data-search={[figure.name, figure.role, figure.significance, figure.dates].flatMap((field) => Object.values(field)).join(' ')}>
+          <p class="kicker">{getCurriculumTopic(figure.topicIds[0]).name[locale]}</p>
+          <div data-memory id={`name-${figure.id}`}>
+            <h2>
+              {figure.name[locale]}
+              <small lang={locale === 'en' ? 'zh-HK' : 'en'}>{figure.name[locale === 'en' ? 'zh-HK' : 'en']}</small>
+            </h2>
+          </div>
+          <p class="date">{figure.dates[locale]}</p>
+          <p id={`role-${figure.id}`}>{figure.role[locale]}</p>
+          <p>{figure.significance[locale]}</p>
+          {figure.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
+          <a class="more no-print" aria-describedby={`role-${figure.id}`} href={localeHref(locale, `figures/${figure.id}`, base)}>{uiText('profile', locale)} →</a>
+        </li>
+      ))}
+    </ul>
+    <p data-empty hidden>{uiText('noResults', locale)}</p>
+  </div>
+</Base>
+
+<style>
+  .date { font-weight: 600; color: var(--brick); }
+</style>

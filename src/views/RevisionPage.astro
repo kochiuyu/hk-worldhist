@@ -1,0 +1,83 @@
+---
+import StudyFilters from '../components/StudyFilters.astro';
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import QuizProgress from '../components/QuizProgress.astro';
+import { localeHref } from '../lib/i18n';
+import { getCurriculumTopic, allQuestions, allQuizSets, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const groups = [
+  { kind: 'skill', title: 'quizGroups' },
+  { kind: 'topic', title: 'quizTopics' },
+];
+---
+
+<Base locale={locale} current="revision" title={`${uiText('navRevision', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('revisionIntro', locale)}>
+  <Crumbs locale={locale} items={[{ label: uiText('navRevision', locale) }]} />
+  <div class="overview">
+    <div>
+      <h1>{uiText('navRevision', locale)}</h1>
+      <p class="lede">{uiText('revisionIntro', locale)}</p>
+    </div>
+    <section class="progress-box no-print" data-dashboard>
+      <h2>{uiText('progressSummary', locale)}</h2>
+      <QuizProgress locale={locale} ids={allQuestions.map((q) => q.id)} />
+      <p class="note">{uiText('progressNote', locale)}</p>
+      <div class="page-actions">
+        <a class="button" href={localeHref(locale, 'revision/missed', base)} data-review-link hidden>{uiText('allMissed', locale)} →</a>
+        <button type="button" data-clear-progress hidden>{uiText('clearProgress', locale)}</button>
+      </div>
+      <div data-confirm hidden>
+        <p>{uiText('clearPrompt', locale)}</p>
+        <div class="page-actions">
+          <button type="button" class="secondary" data-cancel>{uiText('cancel', locale)}</button>
+          <button type="button" data-erase>{uiText('clearYes', locale)}</button>
+        </div>
+      </div>
+      <p data-cleared role="status" tabindex="-1" hidden>{uiText('cleared', locale)}</p>
+    </section>
+  </div>
+  <div data-filter-root>
+    <StudyFilters locale={locale} kind="revision" count={allQuizSets.length} />
+    {groups.map(({ kind, title }) => (
+      <section data-set-group id={`quiz-${kind}`}>
+        <h2>{uiText(title, locale)}</h2>
+        <ul class="grid">
+          {allQuizSets.filter((set) => set.kind === kind || (kind === 'skill' && set.kind === 'grade')).map((set) => (
+            <li data-item data-grade={set.grade ?? 's1'} data-topic={set.topicId ?? 'all'}>
+              <a class="card" href={localeHref(locale, `revision/${set.id}`, base)} data-set={set.questionIds.join(' ')}>
+                {set.topicId && <p class="kicker">{getCurriculumTopic(set.topicId).name[locale]}</p>}
+                <h3>{set.title[locale]}</h3>
+                <div class="total">
+                  <span>{set.questionIds.length} {uiText('questions', locale)}</span>
+                  <span aria-hidden="true">→</span>
+                </div>
+                <p data-set-progress hidden>
+                  {uiText('correctCount', locale)} <b data-right></b> / {set.questionIds.length}
+                  <span data-missed-count> · {uiText('missed', locale)} <b></b></span>
+                </p>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <p data-empty hidden>{uiText('noResults', locale)}</p>
+  </div>
+</Base>
+
+<style>
+  .overview { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+  .progress-box { margin: 0; border-top: 3px solid var(--brick); padding: 1rem 1.25rem; }
+  .progress-box h2 { margin-top: 0; font-size: 1.35rem; }
+  [data-clear-progress] { border: none; font-size: 0.95rem; background: transparent; color: var(--brick); padding-inline: 0; text-decoration: underline; }
+  [data-erase] { background: var(--brick); border-color: var(--brick); }
+  [data-missed-count] { color: var(--brick); }
+  .total { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; margin-top: auto; color: var(--teal); }
+  .card [data-set-progress] { border-top: 1px solid var(--line); padding-top: 0.45rem; font-size: 0.95rem; }
+  @media (max-width: 54rem) { .overview { grid-template-columns: 1fr; gap: 1rem; } }
+</style>

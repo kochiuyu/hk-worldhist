@@ -1,0 +1,119 @@
+---
+import { localeHref } from '../lib/i18n';
+import {
+  allFigures, allGlossary, getCurriculumTopic, lessonLabel, mapsByTopic, timelineLevels, topicPath, uiText,
+} from '../lib/data';
+import type { Locale, TimelineEvent } from '../lib/types';
+import StudyFilters from './StudyFilters.astro';
+
+interface Props {
+  locale: Locale;
+  events: TimelineEvent[];
+}
+
+const { locale, events } = Astro.props;
+const href = (path: string) => localeHref(locale, path, import.meta.env.BASE_URL);
+
+function resources(event: TimelineEvent) {
+  const lesson = href(topicPath(event.topicId));
+  const maps = mapsByTopic.get(event.topicId) ?? [];
+  const map = maps.find((m) => m.section === event.noteAnchor) ?? maps[0];
+  const text = [event.title, event.background, event.detail].map((s) => s.en + s['zh-HK']).join(' ');
+  const figures = allFigures.filter((f) => f.topicIds.includes(event.topicId) &&
+    [f.name.en, f.name['zh-HK']].some((name) => text.includes(name)));
+  const terms = allGlossary.filter((t) => t.topicIds.includes(event.topicId) &&
+    [t.term.en, t.term['zh-HK']].some((term) => text.includes(term)));
+  return { lesson, map, figures, terms };
+}
+---
+
+<div data-filter-root>
+  <p class="note no-print">{uiText('timelineGuide', locale)}</p>
+  <StudyFilters locale={locale} kind="timeline" count={events.length} />
+  <ol class="timeline">
+    {events.map((event) => {
+      const { lesson, map, figures, terms } = resources(event);
+      const topic = getCurriculumTopic(event.topicId);
+      return (
+        <li id={`event-${event.id}`} data-item data-grade={event.grade} data-topic={event.topicId}
+          data-level={event.level}
+          data-search={[event.yearLabel, event.era, event.title, event.background, event.detail]
+            .flatMap((field) => Object.values(field)).join(' ')}>
+          <div class="year">
+            <span data-memory id={`date-${event.id}`}>{event.yearLabel[locale]}</span>
+            <span class="era">{event.era[locale]}</span>
+          </div>
+          <details data-print-expand>
+            <summary>
+              <span class="meta">
+                <span class={event.level}>{uiText(timelineLevels[event.level], locale)}</span>
+                <span>{topic.number}. {topic.name[locale]}</span>
+              </span>
+              <strong>{event.title[locale]}</strong>
+            </summary>
+            <div class="explanation">
+              <p><b>{uiText('timelineBackground', locale)}</b>{event.background[locale]}</p>
+              <p><b>{uiText('timelineOutcome', locale)}</b>{event.detail[locale]}</p>
+              {(terms.length > 0 || figures.length > 0) &&
+                <div class="related no-print">
+                  <b>{uiText('timelineConnections', locale)}</b>
+                  {terms.map((t) => <a href={`${href('glossary')}#term-${t.id}`}>{t.term[locale]}</a>)}
+                  {figures.map((f) => <a href={href(`figures/${f.id}`)}>{f.name[locale]}</a>)}
+                </div>}
+              <div class="related study no-print">
+                <a href={`${lesson}#${event.noteAnchor}`}>{lessonLabel(event.topicId, locale)} →</a>
+                {map && <a href={`${lesson}#map-${map.id}`} title={map.title[locale]}>{uiText('lessonMap', locale)}</a>}
+                <a href={`${lesson}#self-check`}>{uiText('topicQuiz', locale)}</a>
+              </div>
+            </div>
+          </details>
+        </li>
+      );
+    })}
+  </ol>
+  <p data-empty hidden>{uiText('noResults', locale)}</p>
+</div>
+
+<style>
+  .timeline { margin: 1.25rem 0; padding: 0; list-style: none; }
+  li { position: relative; display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 1.5rem; padding-bottom: 0.8rem; scroll-margin-top: 1rem; }
+  li::before { content: ''; position: absolute; inset: 0 auto 0 13rem; width: 2px; background: var(--line); }
+  li::after { content: ''; position: absolute; top: 1.38rem; left: calc(13rem - 5px); width: 12px; height: 12px; background: var(--brick); box-shadow: 0 0 0 4px var(--paper); transform: rotate(45deg); }
+  .year { padding: 0.8rem 2.5rem 0 0; text-align: right; color: var(--brick); font-weight: 650; }
+  .era { display: block; color: var(--muted); font-weight: 500; font-size: 0.92rem; }
+  details { border: 1px solid var(--line); background: var(--sheet); }
+  details[open], li:target details { border-color: var(--teal); }
+  summary { display: block; position: relative; cursor: pointer; padding: 0.7rem 3rem 0.8rem 1.1rem; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ''; position: absolute; top: 1.25rem; right: 1.3rem; width: 0.55rem; height: 0.55rem; border: solid var(--teal); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  details[open] summary::after { transform: rotate(225deg); }
+  .meta, .related { display: flex; align-items: center; gap: 0.2rem 0.9rem; flex-wrap: wrap; font-size: 0.9rem; color: var(--muted); }
+  .core { color: var(--brick); font-weight: 650; }
+  strong { display: block; font: 600 1.27rem/1.4 var(--serif); color: var(--teal); margin-top: 0.25rem; }
+  summary:hover strong { text-decoration: underline; text-underline-offset: 0.18em; }
+  .explanation { margin: 0 1.1rem 0.65rem; border-top: 1px solid var(--line); }
+  p { margin: 0.6rem 0; max-width: var(--measure); }
+  b { color: var(--brick); font-size: 0.93rem; }
+  p b { margin-right: 0.8rem; }
+  .related a { padding-block: 0.4rem; font-size: 0.96rem; font-weight: 600; }
+  .study { border-top: 1px solid var(--line); margin-top: 0.4rem; padding-top: 0.35rem; }
+  @media (max-width: 48rem) {
+    li { display: block; padding-left: 1.4rem; }
+    li::before { left: 0.5rem; }
+    li::after { left: calc(0.5rem - 5px); top: 0.8rem; }
+    .year { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.75rem; padding: 0.35rem 0 0.5rem; text-align: left; }
+    summary { padding: 0.75rem 2.25rem 0.75rem 0.8rem; }
+    summary::after { right: 0.95rem; }
+    .explanation { margin-inline: 0.8rem; }
+  }
+  @media print {
+    li { break-inside: avoid; display: block; padding: 0.6rem 0; border-bottom: 1px solid #ccc; }
+    li::before, li::after, summary::after { display: none; }
+    .year { padding: 0; text-align: left; }
+    .era { display: inline; margin-left: 1rem; }
+    .timeline details { display: block; border: none; }
+    .meta { display: none; }
+    .explanation { margin: 0; border: none; }
+    strong { font-size: 11pt; }
+  }
+</style>
