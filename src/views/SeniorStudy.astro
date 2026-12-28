@@ -1,5 +1,6 @@
 ---
 import ChapterStudies from '../components/ChapterStudies.astro';
+import { synthesis } from '../lib/synthesis';
 import { lessons } from '../lib/textbook';
 import InvestigationLesson from '../components/InvestigationLesson.astro';
 import Base from '../layouts/Base.astro';
@@ -18,7 +19,7 @@ const href = (path:string) => localeHref(locale,path,base);
 const unit = getStudy(id);
 const expanded = lessons.some(l=>l.unit===id);
 const paper = papers.find(p=>p.id===id);
-const writing = essays.filter(e=>e.units.includes(id));
+const writing = [...essays,...synthesis].filter(e=>e.units.includes(id));
 const junior = papers.filter(p=>p.further===id).map(p=>p.id);
 const next = studies[studies.indexOf(unit)+1];
 const map = studyMap(unit.map);
@@ -74,7 +75,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
         <a href={href('dbq/'+id)}>{paper.title[locale]} →</a>
       </>}
       <h2>{t('essayTitle')}</h2>
-      <ul>{writing.map(e=><li><a href={href('essays/'+e.id)}>{e.id.toUpperCase()} · {e.id.startsWith('d') && <strong>{t('longModels')} · </strong>}{e.question[locale]} →</a></li>)}</ul>
+      <ul>{writing.map(e=><li><a href={href('essays/'+e.id)}>{e.id.toUpperCase()} · {/^[ds]/.test(e.id) && <strong>{t('longModels')} · </strong>}{e.question[locale]} →</a></li>)}</ul>
     </section>}
     <nav class="page-actions no-print">
       <a href={href('senior')+'#'+unit.grade}>← {t('seniorTitle')}</a>

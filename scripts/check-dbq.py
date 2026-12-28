@@ -7,6 +7,7 @@ from playwright.sync_api import sync_playwright
 base = environ.get('SITE_ROOT', 'http://localhost:4321/hk-worldhist/').rstrip('/') + '/'
 papers = json.loads(Path('src/data/dbq.json').read_text())
 essays = json.loads(Path("src/data/essays.json").read_text())
+guided = json.loads(Path('src/data/synthesis.json').read_text())
 units = json.loads(Path('src/data/senior.json').read_text())
 
 
@@ -88,15 +89,23 @@ with sync_playwright() as playwright:
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), page.url
         page.goto(base + prefix + 'essays/')
         assert page.locator('section ol li').count() == len(essays)
-        for essay in essays:
+        assert page.locator('#s li:visible').count() == len(guided)
+        page.locator('#chapter-filter').select_option('japan')
+        assert page.locator('#s li:visible').count() == sum(
+            any(ref.startswith('japan-') for ref in item['refs']) for item in guided)
+        for essay in essays + guided:
             page.goto(base + prefix + 'essays/' + essay['id'] + '/')
             assert page.locator('h1').inner_text() == essay['question'][lang]
             assert not page.locator('details[open]').count()
-            if essay['id'] in ('a1', 'd1'):
+            if essay['id'] in ('a1', 'd1', 's20'):
                 check_print(page, 1)
             else:
                 page.locator('summary').click()
-            assert page.locator('.scheme > p:not(.note)').count() == len(essay['model'])
+            if 'refs' in essay:
+                assert page.locator('.fact').count() == len(essay['refs'])
+                assert essay['conclusion'][lang] in page.locator('.scheme').inner_text()
+            else:
+                assert page.locator('.scheme > p:not(.note)').count() == len(essay['model'])
             assert page.locator('select:visible').count() == 4
             page.locator('select').evaluate_all('''sels=>sels.forEach(s=>{
                 s.selectedIndex = s.length-1;

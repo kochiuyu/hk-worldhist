@@ -779,6 +779,28 @@ for (const {id} of studies) {
       lesson.sections.length !== 3 || !lesson.sections.every(s=>isLocalized(s.heading) && isLocalized(s.body)) ||
       lesson.criteria.length !== 4 || !lesson.criteria.every(isLocalized)) fail('Incomplete investigation '+id);
 }
+const synthesis = readJson('src/data/synthesis.json');
+walkLocalized(synthesis,'synthesis');
+const essayQuestions = new Set(essays.map(e=>e.question.en));
+const selections = new Set();
+for (const [i,m] of synthesis.entries()) {
+  const lessons = m.refs.map(ref=>textbook.find(l=>l.id===ref));
+  const key = [...m.refs].sort().join('/');
+  if (m.id!=='s'+String(i+1).padStart(2,'0') || ![5,6].includes(m.refs.length) ||
+      lessons.some(l=>!l) || new Set(m.refs).size!==m.refs.length || selections.has(key) ||
+      essayQuestions.has(m.question.en) || ![m.question,m.opening,m.transition,m.conclusion].every(isLocalized)) {
+    fail('Invalid guided essay '+m.id);
+    continue;
+  }
+  essayQuestions.add(m.question.en);
+  selections.add(key);
+  const body=[m.opening, ...lessons.flatMap(l=>[...l.notes,l.judgement]),m.transition,m.conclusion];
+  if (body.map(p=>p.en).join(' ').split(/\s+/).length<500 ||
+      ['zh-HK','zh-CN'].some(lang=>body.map(p=>p[lang]).join('').length<800)) {
+    fail('Incomplete guided response '+m.id);
+  }
+}
+console.log(synthesis.length,'guided essay questions with annotated responses');
 walkLocalized(essays,'essays');
 for (const set of ['a','b','c','d']) {
   for (let n=1; n<=7; n++) {

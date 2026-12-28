@@ -1,0 +1,2246 @@
+[
+  {
+    "id": "s01",
+    "refs": [
+      "civic-1",
+      "civic-2",
+      "civic-3",
+      "civic-4",
+      "civic-5"
+    ],
+    "question": {
+      "en": "“Consultation made colonial rule more secure even when it widened participation.” Discuss Hong Kong to 1997.",
+      "zh-HK": "「諮詢即使擴大參與，也使殖民管治更穩固。」就1997年以前香港討論。",
+      "zh-CN": "「咨询即使扩大参与，也使殖民管治更稳固。」就1997年以前香港讨论。"
+    },
+    "opening": {
+      "en": "A government could learn more about its residents without surrendering the right to make decisions. In Hong Kong that distinction explains why officials repeatedly widened access to representatives while retaining control of the executive.",
+      "zh-HK": "政府毋須交出決策權也可更了解居民。香港官員屢次增加接觸代表的途徑，卻保留行政主導，關鍵在此。",
+      "zh-CN": "政府毋须交出决策权也可更了解居民。香港官员屡次增加接触代表的途径，却保留行政主导，关键在此。"
+    },
+    "transition": {
+      "en": "After the war the test became whether better information could restore confidence after a crisis. Two quite different crises show how officials understood that task.",
+      "zh-HK": "戰後的考驗是危機後較多資訊能否恢復信任。兩種危機反映官員怎樣理解任務。",
+      "zh-CN": "战后的考验是危机后较多资讯能否恢复信任。两种危机反映官员怎样理解任务。"
+    },
+    "conclusion": {
+      "en": "The strongest qualification comes from elections. A representative with voters could press demands independently of the official who once appointed him. That mattered even though constitutional responsibility remained limited. Participation became a source of independent pressure long before it supplied a means of choosing the government.",
+      "zh-HK": "選舉是最大保留。靠選票的代表可獨立於以往委任他的官員提出要求，即使憲政責任有限仍有意義。參與早在能選政府前已成獨立壓力。",
+      "zh-CN": "选举是最大保留。靠选票的代表可独立于以往委任他的官员提出要求，即使宪政责任有限仍有意义。参与早在能选政府前已成独立压力。"
+    }
+  },
+  {
+    "id": "s02",
+    "refs": [
+      "housing-1",
+      "housing-2",
+      "housing-3",
+      "housing-4",
+      "housing-5"
+    ],
+    "question": {
+      "en": "How did Hong Kong sustain its international role as its economy changed during the twentieth century?",
+      "zh-HK": "二十世紀香港如何在經濟轉型中維持國際角色？",
+      "zh-CN": "二十世纪香港如何在经济转型中维持国际角色？"
+    },
+    "opening": {
+      "en": "Hong Kong repeatedly found new uses for connections acquired in an earlier phase of development. Commercial knowledge survived the decline of individual trades. Its value depended on a population able to live and work in a rapidly growing city.",
+      "zh-HK": "香港屢次為早期發展建立的聯繫找到新用途。個別行業衰退後商貿知識仍存，其價值取決於人口能否在急速發展的城市生活工作。",
+      "zh-CN": "香港屡次为早期发展建立的联系找到新用途。个别行业衰退后商贸知识仍存，其价值取决于人口能否在急速发展的城市生活工作。"
+    },
+    "transition": {
+      "en": "One might explain these changes entirely through foreign demand. That leaves unexplained how the city accommodated the workforce needed to fulfil orders.",
+      "zh-HK": "有人全以外需解釋這些改變，卻未說明城市如何容納完成訂單所需的勞動人口。",
+      "zh-CN": "有人全以外需解释这些改变，却未说明城市如何容纳完成订单所需的劳动人口。"
+    },
+    "conclusion": {
+      "en": "The city’s international position rested first on its ability to reorganise production and exchange. Housing and transport made that response sustainable. Film and music then gave residents an international presence of their own, reaching people who had never bought a product through a Hong Kong trading house.",
+      "zh-HK": "國際地位首靠重組生產交換的能力，房屋及交通使回應可持續。電影和音樂再給居民自身國際影響，接觸從未經港商購物的人。",
+      "zh-CN": "国际地位首靠重组生产交换的能力，房屋及交通使回应可持续。电影和音乐再给居民自身国际影响，接触从未经港商购物的人。"
+    }
+  },
+  {
+    "id": "s03",
+    "refs": [
+      "republic-1",
+      "republic-2",
+      "republic-3",
+      "republic-4",
+      "republic-5"
+    ],
+    "question": {
+      "en": "“The central problem of Chinese modernisation before 1949 was building a state that could command obedience.” Assess this view.",
+      "zh-HK": "「1949年前中國現代化的中心問題是建立能使人服從的國家。」評價此說。",
+      "zh-CN": "「1949年前中国现代化的中心问题是建立能使人服从的国家。」评价此说。"
+    },
+    "opening": {
+      "en": "China acquired new schools, armies, currencies and forms of government with remarkable speed. Making these institutions serve one government proved much harder. I give the problem of authority greatest weight, provided that obedience includes cooperation freely given by communities.",
+      "zh-HK": "中國迅速取得新學校、軍隊、貨幣及政體。讓這些機構服務同一政府困難得多。若服從包括社群自願合作，我最重視權威問題。",
+      "zh-CN": "中国迅速取得新学校、军队、货币及政体。让这些机构服务同一政府困难得多。若服从包括社群自愿合作，我最重视权威问题。"
+    },
+    "transition": {
+      "en": "This experience might suggest that whoever commanded the largest army would prevail. Urban protest revealed another source of authority that even an armed government had to respect.",
+      "zh-HK": "這似乎意味軍隊最大者得勝。然而城市抗議顯示武裝政府也須重視另一種權威。",
+      "zh-CN": "这似乎意味军队最大者得胜。然而城市抗议显示武装政府也须重视另一种权威。"
+    },
+    "conclusion": {
+      "en": "The eventual victors connected military organisation to supplies and support in the countryside. Strong central claims mattered less than the ability to make those connections work repeatedly. Political modernisation therefore depended as much on the relationship between rulers and society as on the design of a constitution.",
+      "zh-HK": "勝方把軍事組織連到農村補給和支持。中央主張不及持續維繫這種聯繫重要。政治現代化既靠憲制設計，也靠統治者與社會的關係。",
+      "zh-CN": "胜方把军事组织连到农村补给和支持。中央主张不及持续维系这种联系重要。政治现代化既靠宪制设计，也靠统治者与社会的关系。"
+    }
+  },
+  {
+    "id": "s04",
+    "refs": [
+      "mao-1",
+      "mao-2",
+      "mao-3",
+      "mao-4",
+      "mao-5"
+    ],
+    "question": {
+      "en": "Was the ability to mobilise resources the greatest strength of China’s government in 1949–76?",
+      "zh-HK": "1949至76年調動資源的能力是否中國政府最大優勢？",
+      "zh-CN": "1949至76年调动资源的能力是否中国政府最大优势？"
+    },
+    "opening": {
+      "en": "Mobilisation brought the greatest gains where leaders could identify a task and obtain reliable evidence of progress. Where disagreement became politically dangerous, the same capacity allowed mistakes to reach almost every village. The distinction is visible across industry, farming and education.",
+      "zh-HK": "領導能確定任務並掌握進度時，動員收益最大。異議變危險時，同一能力使錯誤波及幾乎每條村。工農業及教育均見此分別。",
+      "zh-CN": "领导能确定任务并掌握进度时，动员收益最大。异议变危险时，同一能力使错误波及几乎每条村。工农业及教育均见此分别。"
+    },
+    "transition": {
+      "en": "The success of particular construction projects encouraged the belief that greater effort could always overcome scarcity. This ignored how leaders learned what resources were actually available.",
+      "zh-HK": "個別建設成功使人相信增加努力總可克服短缺，忽略領導如何得知可用資源。",
+      "zh-CN": "个别建设成功使人相信增加努力总可克服短缺，忽略领导如何得知可用资源。"
+    },
+    "conclusion": {
+      "en": "The ability to concentrate investment was a real achievement. An equally necessary strength would have been the capacity to change course on hearing bad news. Readjustment demonstrated the value of that second capacity, while the later disruption of education showed how insecure it remained.",
+      "zh-HK": "集中投資確是成就。收到壞消息後改變方向同樣必要。調整顯示後一能力的價值，後來教育受阻則顯示其脆弱。當地方官員要以超額完成任務表忠，中央尤其難以察覺糧食短缺。",
+      "zh-CN": "集中投资确是成就。收到坏消息后改变方向同样必要。调整显示后一能力的价值，后来教育受阻则显示其脆弱。当地方官员要以超额完成任务表忠，中央尤其难以察觉粮食短缺。"
+    }
+  },
+  {
+    "id": "s05",
+    "refs": [
+      "reform-1",
+      "reform-2",
+      "reform-3",
+      "reform-4",
+      "reform-5"
+    ],
+    "question": {
+      "en": "To what extent did local choices shape China’s opening between 1976 and 2000?",
+      "zh-HK": "地方選擇在多大程度上塑造1976至2000年中國開放？",
+      "zh-CN": "地方选择在多大程度上塑造1976至2000年中国开放？"
+    },
+    "opening": {
+      "en": "National decisions determined whether experiments survived political scrutiny. Local choices often determined what there was to approve. The relative weight of each can be judged by comparing rural contracting, coastal investment and the restructuring of state enterprises.",
+      "zh-HK": "全國決策決定試驗能否通過政治考驗。地方選擇往往決定有哪些方案可供批准。可比較農村承包、沿海投資與國企重組。",
+      "zh-CN": "全国决策决定试验能否通过政治考验。地方选择往往决定有哪些方案可供批准。可比较农村承包、沿海投资与国企重组。"
+    },
+    "transition": {
+      "en": "Success in farming did not prescribe a model for attracting an overseas manufacturer. Location and existing trading relationships now mattered alongside the freedom to experiment.",
+      "zh-HK": "農業成功沒有指定吸引海外廠商的模式。除試驗自由，位置及既有貿易關係也重要。",
+      "zh-CN": "农业成功没有指定吸引海外厂商的模式。除试验自由，位置及既有贸易关系也重要。"
+    },
+    "conclusion": {
+      "en": "Local initiative best explains variation between provinces and the discovery of practical solutions. Central authority mattered more for the direction of national policy and for agreements beyond China’s borders. A comparison that treats either level as independent misses why the earliest successes could be extended elsewhere.",
+      "zh-HK": "地方主動最能解釋省際差異及發現可行辦法。全國方針及境外協議以中央較重要。把兩層視為獨立，會忽視早期成功如何推廣。",
+      "zh-CN": "地方主动最能解释省际差异及发现可行办法。全国方针及境外协议以中央较重要。把两层视为独立，会忽视早期成功如何推广。"
+    }
+  },
+  {
+    "id": "s06",
+    "refs": [
+      "japan-1",
+      "japan-2",
+      "japan-3",
+      "japan-4",
+      "japan-5"
+    ],
+    "question": {
+      "en": "Why did civilian politicians lose control of Japan’s foreign policy between 1918 and 1941?",
+      "zh-HK": "1918至41年間日本文官為何失去外交政策控制權？",
+      "zh-CN": "1918至41年间日本文官为何失去外交政策控制权？"
+    },
+    "opening": {
+      "en": "Military autonomy under the constitution was the most important enabling condition. It had existed during years of party influence, so it cannot explain the timing alone. Economic shocks damaged civilian credibility and military successes raised the cost of opposing independent action abroad.",
+      "zh-HK": "憲制上的軍事自主是最重要條件。但政黨有影響時它已存在，故未能獨自解釋時間。經濟衝擊損害文官威信，軍事勝利提高反對海外擅自行動的代價。",
+      "zh-CN": "宪制上的军事自主是最重要条件。但政党有影响时它已存在，故未能独自解释时间。经济冲击损害文官威信，军事胜利提高反对海外擅自行动的代价。"
+    },
+    "transition": {
+      "en": "Disillusionment with civilian competence could have brought another party into office. To explain the end of party cabinets we must consider who could intimidate ministers and control appointments.",
+      "zh-HK": "對文官能力失望本可換來另一黨上台。解釋政黨內閣終結須看誰可威嚇大臣及控制任命。",
+      "zh-CN": "对文官能力失望本可换来另一党上台。解释政党内阁终结须看谁可威吓大臣及控制任命。"
+    },
+    "conclusion": {
+      "en": "By 1941 civilian ministers faced commitments in China whose costs helped generate demands for further expansion. They retained choices, including withdrawal. Earlier decisions had made restraint appear a repudiation of sacrifices already made. Institutional autonomy mattered most because it repeatedly allowed officers to create those commitments before ministers could refuse them.",
+      "zh-HK": "至1941年侵華負擔反而產生再擴張要求。文官仍可選撤退，但克制似否定以往犧牲。制度自主最重要，因軍人一再能在大臣拒絕前造成既成事實。",
+      "zh-CN": "至1941年侵华负担反而产生再扩张要求。文官仍可选撤退，但克制似否定以往牺牲。制度自主最重要，因军人一再能在大臣拒绝前造成既成事实。"
+    }
+  },
+  {
+    "id": "s07",
+    "refs": [
+      "growth-1",
+      "growth-2",
+      "growth-3",
+      "growth-4",
+      "growth-5"
+    ],
+    "question": {
+      "en": "“By the end of the twentieth century Japan had overcome the consequences of defeat.” How far do you agree?",
+      "zh-HK": "「二十世紀末日本已克服戰敗後果。」你多大程度同意？",
+      "zh-CN": "「二十世纪末日本已克服战败后果。」你多大程度同意？"
+    },
+    "opening": {
+      "en": "Japan recovered industrial strength and built an electoral order that survived the end of foreign occupation. Yet the arrangements that helped recovery also tied security to the United States. Relations with Asian neighbours supply a further test that output figures alone cannot answer.",
+      "zh-HK": "日本恢復工業實力並建立延續至佔領後的選舉制度。但協助復興的安排也把安全繫於美國。亞洲鄰國關係提供產量數字難以回答的考驗。",
+      "zh-CN": "日本恢复工业实力并建立延续至占领后的选举制度。但协助复兴的安排也把安全系于美国。亚洲邻国关系提供产量数字难以回答的考验。"
+    },
+    "transition": {
+      "en": "Dependence in security might seem a straightforward loss. Its economic effects were more complex because an American presence also helped restore demand.",
+      "zh-HK": "安全依賴似是單純損失，經濟效果卻較複雜，因美國的存在也協助恢復需求。",
+      "zh-CN": "安全依赖似是单纯损失，经济效果却较复杂，因美国的存在也协助恢复需求。"
+    },
+    "conclusion": {
+      "en": "Recovery was most complete in productive capacity. Political reconstruction changed the meaning of national power, while memories of occupation elsewhere in Asia outlasted the factories rebuilt in Japan. A verdict based on commerce alone would mistake willingness to trade for agreement about the past.",
+      "zh-HK": "生產力復元最完整。政治重建改變國力意義，亞洲各地對佔領的記憶比日本重建工廠更持久。只看商貿會把貿易意願誤當歷史共識。",
+      "zh-CN": "生产力复元最完整。政治重建改变国力意义，亚洲各地对占领的记忆比日本重建工厂更持久。只看商贸会把贸易意愿误当历史共识。"
+    }
+  },
+  {
+    "id": "s08",
+    "refs": [
+      "asean-1",
+      "asean-2",
+      "asean-3",
+      "asean-4",
+      "asean-5"
+    ],
+    "question": {
+      "en": "Did independence solve the main political problems left by colonial rule in Southeast Asia?",
+      "zh-HK": "獨立有否解決殖民統治遺留給東南亞的主要政治問題？",
+      "zh-CN": "独立有否解决殖民统治遗留给东南亚的主要政治问题？"
+    },
+    "opening": {
+      "en": "Foreign rule determined who had the last word in government. Independence answered that question formally. It left unresolved which communities belonged together, how losers in a domestic contest would be protected and how governments could coexist with their neighbours.",
+      "zh-HK": "殖民統治決定誰有最終決定權。獨立在形式上回答此題，未解決哪些社群應共處、國內競爭落敗者如何受保護及政府如何與鄰國相處。",
+      "zh-CN": "殖民统治决定谁有最终决定权。独立在形式上回答此题，未解决哪些社群应共处、国内竞争落败者如何受保护及政府如何与邻国相处。"
+    },
+    "transition": {
+      "en": "Violent struggles might appear particularly likely to leave divisions. A comparison with territories where negotiation played a larger part shows that armed struggle was only one source of difficulty.",
+      "zh-HK": "暴力鬥爭似特別容易遺留分裂。與談判作用較大的地區比較，可見武裝鬥爭只是困難來源之一。",
+      "zh-CN": "暴力斗争似特别容易遗留分裂。与谈判作用较大的地区比较，可见武装斗争只是困难来源之一。"
+    },
+    "conclusion": {
+      "en": "Regional cooperation supplied a practical answer to the problem of coexistence. Its respect for domestic autonomy also limited its ability to protect opposition inside a member state. The achievement of independent government was therefore more consistent across the region than the achievement of representative government.",
+      "zh-HK": "區域合作為共處提供實際辦法。尊重內政自主也限制保護會員國內部反對者的能力。因此區內獨立政府的成就較代議政府普遍。",
+      "zh-CN": "区域合作为共处提供实际办法。尊重内政自主也限制保护会员国内部反对者的能力。因此区内独立政府的成就较代议政府普遍。"
+    }
+  },
+  {
+    "id": "s09",
+    "refs": [
+      "july-1",
+      "july-2",
+      "july-3",
+      "july-4",
+      "july-5"
+    ],
+    "question": {
+      "en": "How did measures intended to improve national security help cause the outbreak of war in Europe in 1914?",
+      "zh-HK": "旨在提高國家安全的措施如何促成1914年歐戰？",
+      "zh-CN": "旨在提高国家安全的措施如何促成1914年欧战？"
+    },
+    "opening": {
+      "en": "Measures taken by one government changed the dangers perceived by another. This explains why alliances and armaments could contribute to war even when their authors wanted to avoid a fight on unfavourable terms. The final crisis still required decisions by identifiable leaders.",
+      "zh-HK": "一國措施改變他國感受的危險。這解釋為何決策者雖希望避免不利戰爭，結盟及軍備仍促成戰爭。最後危機仍須由具體領袖決策。",
+      "zh-CN": "一国措施改变他国感受的危险。这解释为何决策者虽希望避免不利战争，结盟及军备仍促成战争。最后危机仍须由具体领袖决策。"
+    },
+    "transition": {
+      "en": "An arms budget reveals what a government feared. Diplomatic crises reveal whether its attempts at reassurance or intimidation actually changed another government’s behaviour.",
+      "zh-HK": "軍費顯示政府怕甚麼。外交危機揭示安撫或威嚇有否真正改變別國行為。",
+      "zh-CN": "军费显示政府怕甚么。外交危机揭示安抚或威吓有否真正改变别国行为。"
+    },
+    "conclusion": {
+      "en": "The security problem became acute when governments believed waiting would leave them weaker. Previous confrontations had ended short of war. What distinguished 1914 was the willingness to back an attack on Serbia and then to solve the dangers created by mobilisation through an offensive in the west.",
+      "zh-HK": "政府相信等待會更弱時安全問題最急切。以往對峙未致戰爭。1914年特別之處在於支持攻塞，再以西線攻勢解決動員造成的危險。",
+      "zh-CN": "政府相信等待会更弱时安全问题最急切。以往对峙未致战争。1914年特别之处在于支持攻塞，再以西线攻势解决动员造成的危险。"
+    }
+  },
+  {
+    "id": "s10",
+    "refs": [
+      "versailles-1",
+      "versailles-2",
+      "versailles-3",
+      "versailles-4",
+      "versailles-5"
+    ],
+    "question": {
+      "en": "Was the failure of peace in Europe before 1939 primarily a failure of enforcement?",
+      "zh-HK": "1939年前歐洲和平失敗是否主要由於執行不力？",
+      "zh-CN": "1939年前欧洲和平失败是否主要由于执行不力？"
+    },
+    "opening": {
+      "en": "Peace required both a settlement governments could accept and credible consequences for breaking it. The pattern of the interwar years suggests that enforcing every disputed provision rigidly could make acceptance harder. The more serious failure was inconsistency over which commitments must be defended.",
+      "zh-HK": "和平需要各國能接受的安排及違約後果可信。戰間期經驗顯示硬性執行所有爭議條文可能更難令人接受。較嚴重的失敗是對哪些承諾須維護沒有一致標準。",
+      "zh-CN": "和平需要各国能接受的安排及违约后果可信。战间期经验显示硬性执行所有争议条文可能更难令人接受。较严重的失败是对哪些承诺须维护没有一致标准。"
+    },
+    "transition": {
+      "en": "The contrast between coercion and financial assistance makes a negotiated alternative worth examining. Could mutual guarantees protect a revised order?",
+      "zh-HK": "強制與財援的對照使協商方案值得考慮。互相保證可否維護修訂後的秩序？",
+      "zh-CN": "强制与财援的对照使协商方案值得考虑。互相保证可否维护修订后的秩序？"
+    },
+    "conclusion": {
+      "en": "Economic collapse increased the strength of those prepared to challenge the settlement. What made their challenge dangerous was the experience of seeing some frontiers guaranteed, others negotiable and aggression rewarded with further concessions. A clearer distinction between voluntary revision and forced transfer would have made resistance more credible.",
+      "zh-HK": "經濟崩潰壯大挑戰者。危險在於部分邊界獲保證，其他可談判，侵略甚至換得更多讓步。若更清楚區別自願修訂與強制移交，抵抗會更可信。",
+      "zh-CN": "经济崩溃壮大挑战者。危险在于部分边界获保证，其他可谈判，侵略甚至换得更多让步。若更清楚区别自愿修订与强制移交，抵抗会更可信。"
+    }
+  },
+  {
+    "id": "s11",
+    "refs": [
+      "wars-1",
+      "wars-2",
+      "wars-3",
+      "wars-4",
+      "wars-5"
+    ],
+    "question": {
+      "en": "In what ways did the world wars change the relationship between armed forces and civilian populations?",
+      "zh-HK": "兩次世界大戰如何改變武裝力量與平民關係？",
+      "zh-CN": "两次世界大战如何改变武装力量与平民关系？"
+    },
+    "opening": {
+      "en": "Industrial war made civilian labour, transport and political loyalty part of military strength. It also placed civilians at greater risk. Across the two wars the most disturbing development was the deliberate use of state power against populations defined as enemies by ancestry or location.",
+      "zh-HK": "工業戰使民間勞動、運輸與政治忠誠成為軍力一部分，也提高平民風險。兩戰間最令人不安的發展是國家刻意對付因血統或所在地而被視為敵人的人口。",
+      "zh-CN": "工业战使民间劳动、运输与政治忠诚成为军力一部分，也提高平民风险。两战间最令人不安的发展是国家刻意对付因血统或所在地而被视为敌人的人口。"
+    },
+    "transition": {
+      "en": "The loss of civilian loyalty could destroy a government from within. The next war showed how mobilisation could also preserve a government facing overwhelming attack.",
+      "zh-HK": "失去民眾忠誠可從內部摧毀政府。下一場戰爭則顯示動員也能保住面臨猛烈攻擊的政府。",
+      "zh-CN": "失去民众忠诚可从内部摧毁政府。下一场战争则显示动员也能保住面临猛烈攻击的政府。"
+    },
+    "conclusion": {
+      "en": "Victory extended military authority into occupation and the design of post-war government. In both wars armies depended on societies behind them. By 1945 armies also decided where displaced people could live and under whose administration. The consequences reached far beyond the duration of combat.",
+      "zh-HK": "勝利把軍權伸展至佔領及戰後政制。兩戰軍隊都依靠後方社會。到1945年軍隊也決定流離者住處及由誰管治，後果遠超作戰時期。",
+      "zh-CN": "胜利把军权伸展至占领及战后政制。两战军队都依靠后方社会。到1945年军队也决定流离者住处及由谁管治，后果远超作战时期。"
+    }
+  },
+  {
+    "id": "s12",
+    "refs": [
+      "cuba-1",
+      "cuba-2",
+      "cuba-3",
+      "cuba-4",
+      "cuba-5"
+    ],
+    "question": {
+      "en": "“The Cold War ended when the superpowers learned to recognise limits.” Discuss the period 1945–91.",
+      "zh-HK": "「超級大國學會承認限制時，冷戰便告結束。」就1945至91年討論。",
+      "zh-CN": "「超级大国学会承认限制时，冷战便告结束。」就1945至91年讨论。"
+    },
+    "opening": {
+      "en": "Recognising how far an adversary could be pushed helped the superpowers survive the Cold War. It could even stabilise rivalry for decades. Ending the conflict required a different concession, acceptance that governments allied to a great power might choose a different political system.",
+      "zh-HK": "了解對手能承受多少壓力有助兩強度過冷戰，甚至穩定對立數十年。結束衝突還需接受盟國可選不同政治制度。",
+      "zh-CN": "了解对手能承受多少压力有助两强度过冷战，甚至稳定对立数十年。结束冲突还需接受盟国可选不同政治制度。"
+    },
+    "transition": {
+      "en": "Regional wars show how limited the interest in restraint could be. Direct threats to each superpower’s own forces produced a more urgent search for limits.",
+      "zh-HK": "地區戰爭顯示克制意願有限。直接威脅超級大國軍隊才令尋求限制更迫切。",
+      "zh-CN": "地区战争显示克制意愿有限。直接威胁超级大国军队才令寻求限制更迫切。"
+    },
+    "conclusion": {
+      "en": "The crucial shift came when Moscow accepted outcomes that earlier leaders would have reversed by force. Economic problems encouraged that decision, while reformers and voters in eastern Europe determined its consequences. Earlier crisis management made this transition safer without making it inevitable.",
+      "zh-HK": "關鍵是莫斯科接受從前領袖會用武力逆轉的結果。經濟難題促成決定，東歐改革者及選民決定後果。早期危機管理令過渡較安全，卻未使之必然發生。",
+      "zh-CN": "关键是莫斯科接受从前领袖会用武力逆转的结果。经济难题促成决定，东欧改革者及选民决定后果。早期危机管理令过渡较安全，却未使之必然发生。"
+    }
+  },
+  {
+    "id": "s13",
+    "refs": [
+      "middle-1",
+      "middle-2",
+      "middle-3",
+      "middle-4",
+      "middle-5"
+    ],
+    "question": {
+      "en": "Why did agreements between Israel and its neighbours leave the Palestinian question unresolved by 2000?",
+      "zh-HK": "為何到2000年以色列與鄰國的協議仍未解決巴勒斯坦問題？",
+      "zh-CN": "为何到2000年以色列与邻国的协议仍未解决巴勒斯坦问题？"
+    },
+    "opening": {
+      "en": "Agreements worked best where governments could exchange territory for specific security commitments. The Palestinian question also concerned political representation, refugees and the competing claims of communities to the same places. These issues repeatedly outlasted agreements ending particular wars.",
+      "zh-HK": "政府能以領土換取具體安全承諾時協議最有效。巴勒斯坦問題還涉及政治代表、難民及不同社群對同一地方的訴求，屢次延續至個別戰爭協議之後。",
+      "zh-CN": "政府能以领土换取具体安全承诺时协议最有效。巴勒斯坦问题还涉及政治代表、难民及不同社群对同一地方的诉求，屡次延续至个别战争协议之后。"
+    },
+    "transition": {
+      "en": "A further military victory might have appeared to offer a solution through territorial control. The wars of 1967 and 1973 instead changed the incentives for bargaining.",
+      "zh-HK": "再一次軍事勝利似可用領土控制解決問題。1967及1973年的戰爭卻改變談判誘因。",
+      "zh-CN": "再一次军事胜利似可用领土控制解决问题。1967及1973年的战争却改变谈判诱因。"
+    },
+    "conclusion": {
+      "en": "The breakthrough with Egypt and the difficulties after Oslo show what mattered most. Negotiators could defer disagreement to obtain recognition, yet each delay left people living with the disputed conditions. Without a trusted process for settling those conditions, recognition alone could not bring lasting peace.",
+      "zh-HK": "埃及突破與奧斯陸後困局說明關鍵。談判者可延後分歧取得承認，但每次延後人民仍活在爭議狀態。沒有可信解決程序，承認難帶來持久和平。",
+      "zh-CN": "埃及突破与奥斯陆后困局说明关键。谈判者可延后分歧取得承认，但每次延后人民仍活在争议状态。没有可信解决程序，承认难带来持久和平。"
+    }
+  },
+  {
+    "id": "s14",
+    "refs": [
+      "balkans-1",
+      "balkans-2",
+      "balkans-3",
+      "balkans-4",
+      "balkans-5"
+    ],
+    "question": {
+      "en": "Why did the human costs of Yugoslav disintegration differ so sharply across the region?",
+      "zh-HK": "南斯拉夫解體為何在各地造成如此不同的人命及民生損失？",
+      "zh-CN": "南斯拉夫解体为何在各地造成如此不同的人命及民生损失？"
+    },
+    "opening": {
+      "en": "The weakening of federal institutions exposed several republics to uncertainty at once. The scale of civilian loss depended more directly on whether rival authorities claimed the same settlements, whether they possessed armed support and whether outside intervention changed their calculations in time.",
+      "zh-HK": "聯邦機構削弱令多個共和國同時面對不確定。平民損失程度更直接取決於敵對當局是否爭奪相同聚居地、有否武裝支持及外力能否及時改變其盤算。",
+      "zh-CN": "联邦机构削弱令多个共和国同时面对不确定。平民损失程度更直接取决于敌对当局是否争夺相同聚居地、有否武装支持及外力能否及时改变其盘算。"
+    },
+    "transition": {
+      "en": "The contrast becomes sharper when the issue is control of a neighbourhood. In Bosnia the civilian population itself could become an obstacle to a territorial objective.",
+      "zh-HK": "把焦點放到街區控制，差別更鮮明。在波斯尼亞，平民本身可變成實現領土目標的障礙。",
+      "zh-CN": "把焦点放到街区控制，差别更鲜明。在波斯尼亚，平民本身可变成实现领土目标的障碍。"
+    },
+    "conclusion": {
+      "en": "A common federal collapse therefore produced different wars. The greatest danger arose where armed leaders could gain territory by changing who lived there and potential rescuers lacked the means or agreement to prevent it. Kosovo showed how political disagreement persisted even when outsiders used much greater force.",
+      "zh-HK": "同一聯邦瓦解產生不同戰爭。武裝領袖可改變居民組成奪地，救援者又欠能力或共識時最危險。科索沃顯示外力大增仍有政治分歧。",
+      "zh-CN": "同一联邦瓦解产生不同战争。武装领袖可改变居民组成夺地，救援者又欠能力或共识时最危险。科索沃显示外力大增仍有政治分歧。"
+    }
+  },
+  {
+    "id": "s15",
+    "refs": [
+      "africa-1",
+      "africa-2",
+      "africa-3",
+      "africa-4",
+      "africa-5"
+    ],
+    "question": {
+      "en": "How far did opponents of apartheid change the methods by which South Africa was governed between 1948 and 2000?",
+      "zh-HK": "1948至2000年間反種族隔離人士在多大程度上改變南非管治方式？",
+      "zh-CN": "1948至2000年间反种族隔离人士在多大程度上改变南非管治方式？"
+    },
+    "opening": {
+      "en": "The greatest change was the replacement of government based on racial classification with authority derived from a common electorate. Resistance helped produce that result through a prolonged struggle over the enforceability of laws. Before success it also provoked periods of more coercive government.",
+      "zh-HK": "最大改變是由種族分類管治轉為由共同選民授權。反抗長期挑戰法律能否執行，促成結果。成功前也曾引起更強制的統治。",
+      "zh-CN": "最大改变是由种族分类管治转为由共同选民授权。反抗长期挑战法律能否执行，促成结果。成功前也曾引起更强制的统治。"
+    },
+    "transition": {
+      "en": "Judged at the moment of the bans, protest might appear to have failed. The changing identity of those who sustained opposition explains why that judgement would be premature.",
+      "zh-HK": "以查禁當刻衡量，抗議似乎失敗。持續反對者身份改變說明此判斷言之過早。",
+      "zh-CN": "以查禁当刻衡量，抗议似乎失败。持续反对者身份改变说明此判断言之过早。"
+    },
+    "conclusion": {
+      "en": "Opponents changed the practical cost of ruling first and the legal basis of power later. Negotiated safeguards made change acceptable to parts of the governing minority. Survival of economic inequality qualifies the social achievement without reducing the significance of a common vote.",
+      "zh-HK": "反對者先改變管治實際成本，後改變權力法律基礎。談判保障令部分統治少數接受轉變。經濟不平等持續限制社會成就，無損共同投票意義。",
+      "zh-CN": "反对者先改变管治实际成本，后改变权力法律基础。谈判保障令部分统治少数接受转变。经济不平等持续限制社会成就，无损共同投票意义。"
+    }
+  },
+  {
+    "id": "s16",
+    "refs": [
+      "peacekeeping-1",
+      "peacekeeping-2",
+      "peacekeeping-3",
+      "peacekeeping-4",
+      "peacekeeping-5"
+    ],
+    "question": {
+      "en": "When was the United Nations most effective at limiting conflict in the second half of the twentieth century?",
+      "zh-HK": "二十世紀下半葉聯合國在甚麼條件下最能限制衝突？",
+      "zh-CN": "二十世纪下半叶联合国在甚么条件下最能限制冲突？"
+    },
+    "opening": {
+      "en": "UN action worked best when the task was precise, governments agreed about the immediate objective and personnel were available to carry it out. A mandate could change quickly in New York while conditions facing soldiers and civilians remained much harder to change.",
+      "zh-HK": "任務清晰、各國同意眼前目標而有人手執行時聯合國最有效。紐約可迅速改變授權，軍民面對的實況卻較難改變。",
+      "zh-CN": "任务清晰、各国同意眼前目标而有人手执行时联合国最有效。纽约可迅速改变授权，军民面对的实况却较难改变。"
+    },
+    "transition": {
+      "en": "Consent is a powerful explanation of success in separating armies. Civil conflicts raise a prior difficulty because the identity of the government entitled to consent may itself be disputed.",
+      "zh-HK": "同意能有力解釋分隔軍隊的成功。內戰有更根本困難，因有權同意的政府身份本身可能受爭議。",
+      "zh-CN": "同意能有力解释分隔军队的成功。内战有更根本困难，因有权同意的政府身份本身可能受争议。"
+    },
+    "conclusion": {
+      "en": "The organisation proved better at managing the military consequences of an agreement than creating the political will for one. Protection during a rapidly developing emergency was its gravest weakness. Later trials supplied an important record of responsibility but could not undo the cost of delay.",
+      "zh-HK": "組織較擅長管理協議的軍事後果，較難創造協議的政治意願。急變危機中的保護最弱。後來審訊留下責任紀錄，無法挽回延誤代價。",
+      "zh-CN": "组织较擅长管理协议的军事后果，较难创造协议的政治意愿。急变危机中的保护最弱。后来审讯留下责任纪录，无法挽回延误代价。"
+    }
+  },
+  {
+    "id": "s17",
+    "refs": [
+      "europe-1",
+      "europe-2",
+      "europe-3",
+      "europe-4",
+      "europe-5"
+    ],
+    "question": {
+      "en": "Did economic cooperation make European states less sovereign between 1945 and 2000?",
+      "zh-HK": "1945至2000年間經濟合作有否削弱歐洲國家主權？",
+      "zh-CN": "1945至2000年间经济合作有否削弱欧洲国家主权？"
+    },
+    "opening": {
+      "en": "European governments surrendered discretion in selected fields to secure results they could not obtain acting alone. National autonomy declined most clearly over external tariffs and monetary policy. The ability to choose which institutions to join remained an important exercise of sovereignty.",
+      "zh-HK": "歐洲政府在部分領域讓出自主以取得獨力難成的結果。對外關稅及貨幣政策最明顯失去自主，選擇加入哪些機構仍是重要主權行使。",
+      "zh-CN": "欧洲政府在部分领域让出自主以取得独力难成的结果。对外关税及货币政策最明显失去自主，选择加入哪些机构仍是重要主权行使。"
+    },
+    "transition": {
+      "en": "The resulting constraints were a matter of political choice. The existence of a competing association demonstrates how governments could prefer a narrower exchange of commitments.",
+      "zh-HK": "限制源於政治選擇。另一組織的存在顯示政府可偏好範圍較窄的承諾交換。",
+      "zh-CN": "限制源于政治选择。另一组织的存在显示政府可偏好范围较窄的承诺交换。"
+    },
+    "conclusion": {
+      "en": "Sovereignty was divided by function. A government could retain control of taxes and military decisions while gaining influence over trade rules that now applied to its neighbours. The euro carried this exchange furthest for participating states, whose central banks could no longer set independent national rates.",
+      "zh-HK": "主權按職能分配。政府可保留稅務軍事決定並影響適用鄰國的貿易規則。歐元參與國交換最深，央行不能再獨訂利率。",
+      "zh-CN": "主权按职能分配。政府可保留税务军事决定并影响适用邻国的贸易规则。欧元参与国交换最深，央行不能再独订利率。"
+    }
+  },
+  {
+    "id": "s18",
+    "refs": [
+      "planet-1",
+      "planet-2",
+      "planet-3",
+      "planet-4",
+      "planet-5"
+    ],
+    "question": {
+      "en": "Why were the costs of development so difficult to share internationally after 1945?",
+      "zh-HK": "1945年後發展代價為何如此難以在國際間分擔？",
+      "zh-CN": "1945年后发展代价为何如此难以在国际间分担？"
+    },
+    "opening": {
+      "en": "Governments faced different immediate needs and inherited different shares of past resource consumption. A policy that appeared modest to an industrial state might absorb money another state needed for food or electricity. The cases where cooperation advanced reveal how those differences could be managed.",
+      "zh-HK": "各國眼前需要及過往消耗份額不同。工業國眼中的小政策可能耗盡另一國糧電所需資金。合作成功的事例顯示可如何處理差異。",
+      "zh-CN": "各国眼前需要及过往消耗份额不同。工业国眼中的小政策可能耗尽另一国粮电所需资金。合作成功的事例显示可如何处理差异。"
+    },
+    "transition": {
+      "en": "Conferences gave poorer states a chance to question who should pay. Their influence is best tested by comparing the arrangements actually made for two atmospheric problems.",
+      "zh-HK": "會議給窮國機會追問誰付費。比較兩項大氣問題的實際安排最能驗證其影響。",
+      "zh-CN": "会议给穷国机会追问谁付费。比较两项大气问题的实际安排最能验证其影响。"
+    },
+    "conclusion": {
+      "en": "The strongest agreements made it possible to identify the extra expense, the firms affected and the sources of assistance. Climate policy touched almost every sector. Its distributional problems were therefore harder to settle even after governments agreed on the seriousness of the issue.",
+      "zh-HK": "最有力協議能確定額外開支、受影響企業和援助來源。氣候政策幾乎觸及所有部門，即使各國認同嚴重性，分配仍較難解決。",
+      "zh-CN": "最有力协议能确定额外开支、受影响企业和援助来源。气候政策几乎触及所有部门，即使各国认同严重性，分配仍较难解决。"
+    }
+  },
+  {
+    "id": "s19",
+    "refs": [
+      "health-1",
+      "health-2",
+      "health-3",
+      "health-4",
+      "health-5"
+    ],
+    "question": {
+      "en": "Was sharing the cost of research the main reason for international cooperation in health and science up to 2000?",
+      "zh-HK": "分擔研究費用是否截至2000年國際醫療及科研合作主因？",
+      "zh-CN": "分担研究费用是否截至2000年国际医疗及科研合作主因？"
+    },
+    "opening": {
+      "en": "Sharing expense mattered most when a project required a facility beyond an ordinary national budget. In public health the inability to secure a lasting benefit inside a single border was often more persuasive. Political prestige could encourage governments to compete and cooperate in succession.",
+      "zh-HK": "項目需超出一般國家預算的設施時分擔開支最重要。公共衞生方面，一國境內難以取得持久利益往往較有說服力。政治聲望可使各國先競爭後合作。",
+      "zh-CN": "项目需超出一般国家预算的设施时分担开支最重要。公共衞生方面，一国境内难以取得持久利益往往较有说服力。政治声望可使各国先竞争后合作。"
+    },
+    "transition": {
+      "en": "A common health objective allowed governments with different political systems to cooperate. The limits of this logic emerge when technical expertise also confers strategic status.",
+      "zh-HK": "共同衞生目標令不同政體合作。技術知識也帶來戰略地位時，這邏輯便見限制。",
+      "zh-CN": "共同衞生目标令不同政体合作。技术知识也带来战略地位时，这逻辑便见限制。"
+    },
+    "conclusion": {
+      "en": "Cost sharing explains the scale and continuity of joint facilities. The decision to make their benefits widely available required a further judgement about common interests. The contrast between open access to Web software and disputed nuclear status is especially revealing on that point.",
+      "zh-HK": "分擔成本解釋共同設施的規模及延續。廣泛分享成果還需判斷共同利益。網絡軟件開放與核地位爭議的對照尤其能說明此點。",
+      "zh-CN": "分担成本解释共同设施的规模及延续。广泛分享成果还需判断共同利益。网络软件开放与核地位争议的对照尤其能说明此点。"
+    }
+  },
+  {
+    "id": "s20",
+    "refs": [
+      "civic-1",
+      "civic-4",
+      "civic-5",
+      "republic-1",
+      "republic-2",
+      "republic-4"
+    ],
+    "question": {
+      "en": "Compare the obstacles to representative government in colonial Hong Kong and republican China.",
+      "zh-HK": "比較代議政制在殖民地香港和民國時期中國面對的障礙。",
+      "zh-CN": "比较代议政制在殖民地香港和民国时期中国面对的障碍。"
+    },
+    "opening": {
+      "en": "A voter needs someone to answer to the assembly. Hong Kong acquired a widening electorate while executive authority remained elsewhere. In China even the survival of a national assembly was in doubt.",
+      "zh-HK": "選民須有人向議會負責。香港選民增加，行政權仍另有所屬。中國連全國議會能否存續也成疑。",
+      "zh-CN": "选民须有人向议会负责。香港选民增加，行政权仍另有所属。中国连全国议会能否存续也成疑。"
+    },
+    "transition": {
+      "en": "The Chinese comparison shifts attention from the design of seats to the command of armed men. A constitutional promise could be reversed remarkably quickly.",
+      "zh-HK": "中國的比較把焦點從議席設計轉向軍權。憲政承諾可以很快推翻。",
+      "zh-CN": "中国的比较把焦点从议席设计转向军权。宪政承诺可以很快推翻。"
+    },
+    "conclusion": {
+      "en": "Stable executive power limited representation in Hong Kong. Rival centres of coercion made it precarious in China. The same remedy of more elected seats would have left both obstacles largely intact.",
+      "zh-HK": "香港穩定的行政權限制代議政治，中國多股武力令其脆弱。兩者單靠增加民選議席都難以解決。",
+      "zh-CN": "香港稳定的行政权限制代议政治，中国多股武力令其脆弱。两者单靠增加民选议席都难以解决。"
+    }
+  },
+  {
+    "id": "s21",
+    "refs": [
+      "civic-3",
+      "civic-4",
+      "civic-5",
+      "reform-1",
+      "reform-3",
+      "reform-5"
+    ],
+    "question": {
+      "en": "“Political change around the Pearl River depended on decisions made far from it.” Assess this view for 1967–99.",
+      "zh-HK": "「珠江一帶的政治轉變取決於遠方的決策。」就1967至99年評價。",
+      "zh-CN": "「珠江一带的政治转变取决于远方的决策。」就1967至99年评价。"
+    },
+    "opening": {
+      "en": "London and Beijing could settle questions of jurisdiction that residents could never decide by themselves. Yet the authorities had to respond to pressures which were intensely local.",
+      "zh-HK": "倫敦和北京能決定居民無法自行處理的管轄權問題，但政府要回應強烈的地方壓力。",
+      "zh-CN": "伦敦和北京能决定居民无法自行处理的管辖权问题，但政府要回应强烈的地方压力。"
+    },
+    "transition": {
+      "en": "On the mainland, central leaders also decided how much scope particular localities would have to experiment. Geography mattered because it made some experiments particularly rewarding.",
+      "zh-HK": "內地中央領導亦決定各地試驗空間。地理環境能使某些試驗特別有利。",
+      "zh-CN": "内地中央领导亦决定各地试验空间。地理环境能使某些试验特别有利。"
+    },
+    "conclusion": {
+      "en": "The proposition works best for the dates of constitutional transfers. It explains much less about the day-to-day exercise of power, where popular confidence and cross-border opportunities shaped official priorities.",
+      "zh-HK": "此說最能解釋政權交接日期。至於日常施政，民眾信心和跨境機遇更能解釋政府取向。",
+      "zh-CN": "此说最能解释政权交接日期。至于日常施政，民众信心和跨境机遇更能解释政府取向。"
+    }
+  },
+  {
+    "id": "s22",
+    "refs": [
+      "civic-1",
+      "civic-2",
+      "civic-4",
+      "growth-1",
+      "growth-2",
+      "growth-5"
+    ],
+    "question": {
+      "en": "Compare the impact of the Pacific War on political authority in Hong Kong and Japan.",
+      "zh-HK": "比較太平洋戰爭對香港和日本政治權力的影響。",
+      "zh-CN": "比较太平洋战争对香港和日本政治权力的影响。"
+    },
+    "opening": {
+      "en": "Occupation was temporary in both places. Its institutional consequences proved remarkably different because the returning British administration wanted restoration while the Allied occupation in Japan sought to prevent a revival of militarism.",
+      "zh-HK": "兩地佔領均屬短暫。英國重返香港要恢復管治，盟軍佔領日本要防止軍國主義復興，制度影響遂迥異。",
+      "zh-CN": "两地占领均属短暂。英国重返香港要恢复管治，盟军占领日本要防止军国主义复兴，制度影响遂迥异。"
+    },
+    "transition": {
+      "en": "Japan offers a stronger case for a decisive break. We should separate the authority Japanese citizens gained at home from their government’s room for manoeuvre abroad.",
+      "zh-HK": "日本的轉變較徹底。須分辨國民在國內所得權力與政府對外活動空間。",
+      "zh-CN": "日本的转变较彻底。须分辨国民在国内所得权力与政府对外活动空间。"
+    },
+    "conclusion": {
+      "en": "Japan’s electorate gained constitutional standing much earlier. In Hong Kong the long delay before wider elections makes it hard to credit the war directly for reforms introduced under very different conditions.",
+      "zh-HK": "日本選民較早取得憲政地位。香港多年後才擴大選舉，屆時形勢已變，難直接歸功於戰爭。",
+      "zh-CN": "日本选民较早取得宪政地位。香港多年后才扩大选举，届时形势已变，难直接归功于战争。"
+    }
+  },
+  {
+    "id": "s23",
+    "refs": [
+      "civic-3",
+      "civic-4",
+      "civic-5",
+      "africa-2",
+      "africa-4",
+      "africa-5"
+    ],
+    "question": {
+      "en": "Compare the part played by public pressure in changing two systems of limited political participation, Hong Kong and South Africa.",
+      "zh-HK": "比較公眾壓力如何改變香港及南非兩種參政受限的制度。",
+      "zh-CN": "比较公众压力如何改变香港及南非两种参政受限的制度。"
+    },
+    "opening": {
+      "en": "The cases differ fundamentally in the legal position of race. A useful comparison concerns the means by which excluded people raised the costs of governing without their consent.",
+      "zh-HK": "兩地種族法律地位根本不同。可比較被排除者如何提高政府在未獲他們同意下施政的代價。",
+      "zh-CN": "两地种族法律地位根本不同。可比较被排除者如何提高政府在未获他们同意下施政的代价。"
+    },
+    "transition": {
+      "en": "South African opposition secured much stronger leverage over the terms of political transition. Its representatives eventually sat opposite the government in negotiations.",
+      "zh-HK": "南非反對力量對政治過渡條件的影響較大，代表最終能直接與政府談判。",
+      "zh-CN": "南非反对力量对政治过渡条件的影响较大，代表最终能直接与政府谈判。"
+    },
+    "conclusion": {
+      "en": "Public pressure was crucial to accountability in both cases. Its distinctive achievement in South Africa was to bring the franchise itself to the centre of the settlement. Sovereignty negotiations in Hong Kong remained bilateral.",
+      "zh-HK": "公眾壓力在兩地都推動問責。南非的特點是選舉權成為協議核心，香港主權談判則仍由兩國進行。",
+      "zh-CN": "公众压力在两地都推动问责。南非的特点是选举权成为协议核心，香港主权谈判则仍由两国进行。"
+    }
+  },
+  {
+    "id": "s24",
+    "refs": [
+      "housing-1",
+      "housing-2",
+      "housing-3",
+      "reform-2",
+      "reform-3",
+      "reform-4"
+    ],
+    "question": {
+      "en": "How far did changes in the location of manufacturing in southern China depend on government action during the twentieth century?",
+      "zh-HK": "二十世紀華南製造業的選址轉變多大程度取決於政府行動？",
+      "zh-CN": "二十世纪华南制造业的选址转变多大程度取决于政府行动？"
+    },
+    "opening": {
+      "en": "Factories needed buyers, workers and somewhere to house them. Governments changed access to each, sometimes through measures designed to achieve quite different purposes.",
+      "zh-HK": "工廠需要買家、工人和住所。政府有時出於其他目的採取措施，卻改變三者的供應。",
+      "zh-CN": "工厂需要买家、工人和住所。政府有时出于其他目的采取措施，却改变三者的供应。"
+    },
+    "transition": {
+      "en": "The opening of the mainland changed the calculation again. Rural incentives helped release resources, but industrial investment remained concentrated in favoured areas.",
+      "zh-HK": "內地開放又改變了計算。農村誘因有助釋放資源，工業投資仍集中在享有優勢的地區。",
+      "zh-CN": "内地开放又改变了计算。农村诱因有助释放资源，工业投资仍集中在享有优势的地区。"
+    },
+    "conclusion": {
+      "en": "Policy explains the timing of large shifts especially well. The enduring attraction of the delta also reflected networks that allowed firms to move production while keeping finance, design and sales close at hand.",
+      "zh-HK": "政策尤其能解釋大轉移的時間。珠三角長期吸引之處還在企業轉移生產後仍就近取得金融、設計和銷售服務。",
+      "zh-CN": "政策尤其能解释大转移的时间。珠三角长期吸引之处还在企业转移生产后仍就近取得金融、设计和销售服务。"
+    }
+  },
+  {
+    "id": "s25",
+    "refs": [
+      "housing-1",
+      "housing-2",
+      "housing-4",
+      "japan-2",
+      "japan-3",
+      "japan-5"
+    ],
+    "question": {
+      "en": "“Exposure to world markets made East Asian societies vulnerable.” Test this claim against Hong Kong and Japan in the twentieth century.",
+      "zh-HK": "「接觸世界市場使東亞社會容易受衝擊。」就二十世紀香港和日本驗證此說。",
+      "zh-CN": "「接触世界市场使东亚社会容易受冲击。」就二十世纪香港和日本验证此说。"
+    },
+    "opening": {
+      "en": "Trade created points at which outsiders could exert pressure. In Hong Kong a strike or a restriction on exports could disrupt livelihoods far beyond the waterfront.",
+      "zh-HK": "貿易帶來外界可施壓的環節。香港的罷工或出口限制能影響遠離海旁的居民。",
+      "zh-CN": "贸易带来外界可施压的环节。香港的罢工或出口限制能影响远离海旁的居民。"
+    },
+    "transition": {
+      "en": "Japan’s leaders possessed military options unavailable to a colonial entrepôt. Their use of force could turn a manageable dependence into an acute supply crisis.",
+      "zh-HK": "日本領袖擁有殖民地轉口港所無的軍事選擇。動武可把尚能應付的依賴變成嚴重供應危機。",
+      "zh-CN": "日本领袖拥有殖民地转口港所无的军事选择。动武可把尚能应付的依赖变成严重供应危机。"
+    },
+    "conclusion": {
+      "en": "Access to alternative suppliers and markets was the best insurance. Commercial adaptation preserved that option in Hong Kong, while Japanese expansion progressively closed it before the Pacific War.",
+      "zh-HK": "能轉換供應者和市場是最佳保障。香港商業調適保留這種選擇，日本擴張則在太平洋戰前逐步堵塞出路。",
+      "zh-CN": "能转换供应者和市场是最佳保障。香港商业调适保留这种选择，日本扩张则在太平洋战前逐步堵塞出路。"
+    }
+  },
+  {
+    "id": "s26",
+    "refs": [
+      "housing-2",
+      "housing-3",
+      "housing-4",
+      "growth-1",
+      "growth-3",
+      "growth-4"
+    ],
+    "question": {
+      "en": "Compare the contributions of public policy and overseas demand to post-war prosperity in Hong Kong and Japan.",
+      "zh-HK": "比較公共政策及海外需求對戰後香港和日本繁榮的貢獻。",
+      "zh-CN": "比较公共政策及海外需求对战后香港和日本繁荣的贡献。"
+    },
+    "opening": {
+      "en": "An export order could employ workers immediately. Keeping factories competitive over decades required urban services, investment and institutions capable of absorbing shocks.",
+      "zh-HK": "出口訂單可即時提供工作。要保持數十年競爭力，工廠還需要城市服務、投資和能應付衝擊的制度。",
+      "zh-CN": "出口订单可即时提供工作。要保持数十年竞争力，工厂还需要城市服务、投资和能应付冲击的制度。"
+    },
+    "transition": {
+      "en": "Japan provides a clearer instance of a sudden boost from overseas procurement. Its later difficulties expose the danger of measuring prosperity simply by orders or investment.",
+      "zh-HK": "海外採購突然推動日本經濟的例子更明顯。其後困難顯示單看訂單或投資衡量繁榮的危險。",
+      "zh-CN": "海外采购突然推动日本经济的例子更明显。其后困难显示单看订单或投资衡量繁荣的危险。"
+    },
+    "conclusion": {
+      "en": "Demand did more to accelerate take-off. Policy had the greater influence on how long growth lasted and how widely its benefits reached households facing congestion, pollution or rising rents.",
+      "zh-HK": "需求最能加快起飛。政策則更能影響增長多久及面對擠塞、污染或租金上升的家庭能否受惠。",
+      "zh-CN": "需求最能加快起飞。政策则更能影响增长多久及面对挤塞、污染或租金上升的家庭能否受惠。"
+    }
+  },
+  {
+    "id": "s27",
+    "refs": [
+      "housing-1",
+      "housing-2",
+      "housing-5",
+      "asean-1",
+      "asean-3",
+      "asean-5"
+    ],
+    "question": {
+      "en": "How did inherited trading connections affect the development of Hong Kong and Southeast Asia after colonial rule began to retreat in Asia?",
+      "zh-HK": "亞洲殖民統治開始退潮後，昔日貿易聯繫如何影響香港與東南亞的發展？",
+      "zh-CN": "亚洲殖民统治开始退潮后，昔日贸易联系如何影响香港与东南亚的发展？"
+    },
+    "opening": {
+      "en": "Ports could keep their customers even as political boundaries changed. Hong Kong shows how knowledge of distant markets helped producers find new uses for older connections.",
+      "zh-HK": "即使政治邊界改變，港口也可保留客戶。香港說明熟悉遠方市場如何幫助生產者善用舊聯繫。",
+      "zh-CN": "即使政治边界改变，港口也可保留客户。香港说明熟悉远方市场如何帮助生产者善用旧联系。"
+    },
+    "transition": {
+      "en": "In Southeast Asia the same connections complicated the search for a viable national economy. Governments disagreed over who should control revenue and access to markets.",
+      "zh-HK": "東南亞舊聯繫卻令建立可行國民經濟更複雜，各政府對誰控制收入和市場准入意見分歧。",
+      "zh-CN": "东南亚旧联系却令建立可行国民经济更复杂，各政府对谁控制收入和市场准入意见分歧。"
+    },
+    "conclusion": {
+      "en": "Connections survived most easily when firms could use them on several sides of a frontier. Building a common political framework around them proved harder, as Singapore’s experience illustrates.",
+      "zh-HK": "企業能跨境運用聯繫時最易延續。新加坡經驗說明在這些聯繫上建立共同政治架構較困難。",
+      "zh-CN": "企业能跨境运用联系时最易延续。新加坡经验说明在这些联系上建立共同政治架构较困难。"
+    }
+  },
+  {
+    "id": "s28",
+    "refs": [
+      "housing-1",
+      "housing-2",
+      "housing-4",
+      "europe-1",
+      "europe-2",
+      "europe-3"
+    ],
+    "question": {
+      "en": "Compare the importance of borders to economic recovery in post-war Hong Kong and western Europe.",
+      "zh-HK": "比較邊界對戰後香港與西歐經濟復甦的重要性。",
+      "zh-CN": "比较边界对战后香港与西欧经济复苏的重要性。"
+    },
+    "opening": {
+      "en": "A border could protect a distinct trading regime or shut producers out of their best market. Hong Kong experienced both effects in close succession.",
+      "zh-HK": "邊界可保護獨特貿易制度，也可使生產者失去最佳市場。香港接連經歷兩種影響。",
+      "zh-CN": "边界可保护独特贸易制度，也可使生产者失去最佳市场。香港接连经历两种影响。"
+    },
+    "transition": {
+      "en": "Western European governments had more power to redesign their boundaries as economic barriers. Their choices reveal how much depended on the commodity crossing them.",
+      "zh-HK": "西歐政府較能改變邊界的經濟阻隔作用。其選擇顯示過境商品種類非常重要。",
+      "zh-CN": "西欧政府较能改变边界的经济阻隔作用。其选择显示过境商品种类非常重要。"
+    },
+    "conclusion": {
+      "en": "European recovery increasingly relied on negotiated access. Hong Kong relied more on the ability to change products and customers under rules that its businesses had little power to negotiate.",
+      "zh-HK": "歐洲復甦日益依靠協商開放市場。香港企業難以左右規則，較依靠轉換產品和顧客的能力。",
+      "zh-CN": "欧洲复苏日益依靠协商开放市场。香港企业难以左右规则，较依靠转换产品和顾客的能力。"
+    }
+  },
+  {
+    "id": "s29",
+    "refs": [
+      "housing-2",
+      "housing-3",
+      "housing-4",
+      "planet-1",
+      "planet-2",
+      "planet-3"
+    ],
+    "question": {
+      "en": "“Rapid development created problems that markets alone could not solve.” Discuss Hong Kong and wider international experience after 1945.",
+      "zh-HK": "「急速發展帶來市場獨力無法解決的問題。」就1945年後香港及國際經驗討論。",
+      "zh-CN": "「急速发展带来市场独力无法解决的问题。」就1945年后香港及国际经验讨论。"
+    },
+    "opening": {
+      "en": "A manufacturer moving to cheaper premises could cut costs without providing a single home for displaced workers. This gap between private and social costs became a recurring political problem.",
+      "zh-HK": "廠商遷往較廉處所可減成本，卻未必為受影響工人提供住屋。私人與社會成本的差距屢成政治問題。",
+      "zh-CN": "厂商迁往较廉处所可减成本，却未必为受影响工人提供住屋。私人与社会成本的差距屡成政治问题。"
+    },
+    "transition": {
+      "en": "At the international level even identifying who should bear the costs was controversial. A price rise that encouraged conservation in one country could threaten food security elsewhere.",
+      "zh-HK": "國際上連誰負擔也有爭議。價格上升能鼓勵一國節約，卻可威脅別國糧食安全。",
+      "zh-CN": "国际上连谁负担也有争议。价格上升能鼓励一国节约，却可威胁别国粮食安全。"
+    },
+    "conclusion": {
+      "en": "Prices helped ration scarce resources. They gave little weight to families unable to bid for them or to effects across borders. Public decisions about distribution therefore remained indispensable.",
+      "zh-HK": "價格有助分配稀缺資源，卻少顧及無力競投的家庭或跨境影響。因此仍須公共分配決策。",
+      "zh-CN": "价格有助分配稀缺资源，却少顾及无力竞投的家庭或跨境影响。因此仍须公共分配决策。"
+    }
+  },
+  {
+    "id": "s30",
+    "refs": [
+      "republic-1",
+      "republic-2",
+      "republic-4",
+      "mao-1",
+      "mao-2",
+      "mao-3"
+    ],
+    "question": {
+      "en": "Did the establishment of the People’s Republic resolve the problems of central authority faced by earlier reformers?",
+      "zh-HK": "中華人民共和國成立有否解決早期改革者面對的中央權力問題？",
+      "zh-CN": "中华人民共和国成立有否解决早期改革者面对的中央权力问题？"
+    },
+    "opening": {
+      "en": "Earlier reformers struggled to enforce orders outside the capital. Their successors built a national chain of command but faced a different problem in discovering when orders had gone wrong.",
+      "zh-HK": "早期改革者難以在首都以外執行命令。繼任者建立全國指揮體系，卻難及時發現命令有誤。",
+      "zh-CN": "早期改革者难以在首都以外执行命令。继任者建立全国指挥体系，却难及时发现命令有误。"
+    },
+    "transition": {
+      "en": "The contrast becomes clearest when one follows resources from villages into industry and information back towards the centre.",
+      "zh-HK": "追蹤農村資源如何流入工業、消息如何傳回中央，對比最鮮明。",
+      "zh-CN": "追踪农村资源如何流入工业、消息如何传回中央，对比最鲜明。"
+    },
+    "conclusion": {
+      "en": "National coordination improved greatly. Yet the penalties for unwelcome criticism meant that success in securing obedience could itself obstruct effective administration.",
+      "zh-HK": "全國協調大有進步，但批評者受罰，成功使人服從反能妨礙有效施政。",
+      "zh-CN": "全国协调大有进步，但批评者受罚，成功使人服从反能妨碍有效施政。"
+    }
+  },
+  {
+    "id": "s31",
+    "refs": [
+      "republic-1",
+      "republic-3",
+      "republic-4",
+      "reform-1",
+      "reform-3",
+      "reform-4"
+    ],
+    "question": {
+      "en": "Compare the political conditions for economic reform in China before 1937 and after 1978.",
+      "zh-HK": "比較1937年前與1978年後中國經濟改革的政治條件。",
+      "zh-CN": "比较1937年前与1978年后中国经济改革的政治条件。"
+    },
+    "opening": {
+      "en": "Both generations sought foreign knowledge while seeking to strengthen national independence. The decisive difference lay in the ability to contain the political consequences of experimentation.",
+      "zh-HK": "兩代都希望借鑑外國知識以鞏固國家獨立。關鍵差異在於能否控制試驗的政治後果。",
+      "zh-CN": "两代都希望借鉴外国知识以巩固国家独立。关键差异在于能否控制试验的政治后果。"
+    },
+    "transition": {
+      "en": "After Mao the leadership could choose where an experiment began and how far to extend it. Earlier reformers often struggled to keep control of the institutions they founded.",
+      "zh-HK": "毛澤東逝世後領導層能選擇試點及推廣範圍。早期改革者常難控制自己創立的機構。",
+      "zh-CN": "毛泽东逝世后领导层能选择试点及推广范围。早期改革者常难控制自己创立的机构。"
+    },
+    "conclusion": {
+      "en": "Central capacity therefore mattered more than enthusiasm for innovation. It allowed uneven reform to survive opposition and gave the leadership time to alter course.",
+      "zh-HK": "中央能力因而比革新熱情重要，能使不均衡的改革抵受反對，領導層亦有時間調整方向。",
+      "zh-CN": "中央能力因而比革新热情重要，能使不均衡的改革抵受反对，领导层亦有时间调整方向。"
+    }
+  },
+  {
+    "id": "s32",
+    "refs": [
+      "republic-1",
+      "republic-2",
+      "republic-4",
+      "japan-1",
+      "japan-3",
+      "japan-4"
+    ],
+    "question": {
+      "en": "Why did constitutional government prove fragile in China and Japan before the Pacific War?",
+      "zh-HK": "太平洋戰爭前中日兩國的憲政為何脆弱？",
+      "zh-CN": "太平洋战争前中日两国的宪政为何脆弱？"
+    },
+    "opening": {
+      "en": "In both countries officers could claim a duty higher than obedience to elected politicians. The sources of their independence differed sharply.",
+      "zh-HK": "兩國軍官都能以更高責任為由拒絕服從民選政客，但獨立行動的根源差別很大。",
+      "zh-CN": "两国军官都能以更高责任为由拒绝服从民选政客，但独立行动的根源差别很大。"
+    },
+    "transition": {
+      "en": "Japanese officers operated inside a comparatively strong national state. Their influence grew partly through access to institutions at its very centre.",
+      "zh-HK": "日本軍官身處較強的國家體系，部分影響力正來自接觸中央核心機構。",
+      "zh-CN": "日本军官身处较强的国家体系，部分影响力正来自接触中央核心机构。"
+    },
+    "conclusion": {
+      "en": "Fragmented military allegiance weakened constitutional rule in China. Japan shows that military unity under an imperial institution could also threaten parliamentary control when civilian oversight was weak.",
+      "zh-HK": "軍隊效忠分散削弱中國憲政。日本則顯示文官監督不足時，軍隊統屬天皇體制也會威脅議會控制。",
+      "zh-CN": "军队效忠分散削弱中国宪政。日本则显示文官监督不足时，军队统属天皇体制也会威胁议会控制。"
+    }
+  },
+  {
+    "id": "s33",
+    "refs": [
+      "republic-3",
+      "republic-4",
+      "republic-5",
+      "asean-1",
+      "asean-2",
+      "asean-3"
+    ],
+    "question": {
+      "en": "Compare the political uses of nationalism in China and Southeast Asia up to the 1960s.",
+      "zh-HK": "比較截至1960年代民族主義在中國與東南亞的政治用途。",
+      "zh-CN": "比较截至1960年代民族主义在中国与东南亚的政治用途。"
+    },
+    "opening": {
+      "en": "Nationalism could unite a boycott, justify a military campaign or claim a seat at negotiations. Its usefulness often declined when leaders had to define the nation’s boundaries.",
+      "zh-HK": "民族主義能團結抵制運動、支持軍事行動或爭取談判席位。到領袖須界定國界時作用往往下降。",
+      "zh-CN": "民族主义能团结抵制运动、支持军事行动或争取谈判席位。到领袖须界定国界时作用往往下降。"
+    },
+    "transition": {
+      "en": "In Southeast Asia inherited colonial boundaries supplied a possible answer. Independence movements nevertheless had to persuade diverse communities to accept it.",
+      "zh-HK": "東南亞可沿用殖民邊界，獨立運動仍須說服不同社群接受。",
+      "zh-CN": "东南亚可沿用殖民边界，独立运动仍须说服不同社群接受。"
+    },
+    "conclusion": {
+      "en": "National appeals proved strongest in delegitimising foreign interference. Rival claims to represent the same people explain why victory over an external opponent so rarely ended political conflict.",
+      "zh-HK": "民族訴求最能否定外國干預的正當性。各方爭相代表同一人民，所以戰勝外敵後政治衝突仍常延續。",
+      "zh-CN": "民族诉求最能否定外国干预的正当性。各方争相代表同一人民，所以战胜外敌后政治冲突仍常延续。"
+    }
+  },
+  {
+    "id": "s34",
+    "refs": [
+      "republic-1",
+      "republic-2",
+      "republic-3",
+      "july-4",
+      "wars-1",
+      "wars-2"
+    ],
+    "question": {
+      "en": "Compare the forces undermining dynastic government in China and continental Europe in the early twentieth century.",
+      "zh-HK": "比較二十世紀初削弱中國及歐洲大陸王朝統治的力量。",
+      "zh-CN": "比较二十世纪初削弱中国及欧洲大陆王朝统治的力量。"
+    },
+    "opening": {
+      "en": "A dynasty became vulnerable when soldiers and provincial elites doubted its ability to protect the country. China shows that institutional reform itself could disrupt established loyalties.",
+      "zh-HK": "當軍人及地方精英懷疑王朝保國能力，統治便受威脅。中國顯示制度改革本身也能動搖效忠關係。",
+      "zh-CN": "当军人及地方精英怀疑王朝保国能力，统治便受威胁。中国显示制度改革本身也能动摇效忠关系。"
+    },
+    "transition": {
+      "en": "In Europe the pressure accumulated through international confrontation and the demands of industrial war. The order in which crises occurred matters here.",
+      "zh-HK": "歐洲壓力由國際對抗和工業戰爭所需逐步累積，危機先後值得注意。",
+      "zh-CN": "欧洲压力由国际对抗和工业战争所需逐步累积，危机先后值得注意。"
+    },
+    "conclusion": {
+      "en": "The Qing fell before the European war began. Military disaffection links the cases, while prolonged mobilisation explains the particular speed with which several European regimes collapsed together.",
+      "zh-HK": "清廷在歐戰前已亡。軍心不穩是共同點，長期動員則解釋為何多個歐洲政權接連迅速瓦解。",
+      "zh-CN": "清廷在欧战前已亡。军心不稳是共同点，长期动员则解释为何多个欧洲政权接连迅速瓦解。"
+    }
+  },
+  {
+    "id": "s35",
+    "refs": [
+      "mao-2",
+      "mao-3",
+      "mao-4",
+      "reform-1",
+      "reform-2",
+      "reform-4"
+    ],
+    "question": {
+      "en": "“China’s economic reforms after 1978 were a response to the failures of the 1950s.” How convincing is this explanation?",
+      "zh-HK": "「1978年後中國經濟改革是對1950年代失誤的回應。」此解釋有多大說服力？",
+      "zh-CN": "「1978年后中国经济改革是对1950年代失误的回应。」此解释有多大说服力？"
+    },
+    "opening": {
+      "en": "The clearest link lies in agriculture. Households gained a direct interest in additional output, addressing a weakness made particularly visible during the Great Leap.",
+      "zh-HK": "農業聯繫最明顯。農戶直接受惠於增產，回應大躍進期間尤為明顯的弱點。",
+      "zh-CN": "农业联系最明显。农户直接受惠于增产，回应大跃进期间尤为明显的弱点。"
+    },
+    "transition": {
+      "en": "Experience could indicate a problem without deciding a remedy. A change in leadership and local initiative were needed before alternatives could spread.",
+      "zh-HK": "經驗可揭示問題，未能決定對策。替代辦法須待領導層轉變和地方倡議方可推廣。",
+      "zh-CN": "经验可揭示问题，未能决定对策。替代办法须待领导层转变和地方倡议方可推广。"
+    },
+    "conclusion": {
+      "en": "Past failure explains why leaders valued incentives. It explains less about timing or the design of urban restructuring, where pressures created by reform itself became increasingly important.",
+      "zh-HK": "過去失誤解釋領導人重視誘因，較難解釋時機或城市重組設計，後者愈受改革本身產生的壓力影響。",
+      "zh-CN": "过去失误解释领导人重视诱因，较难解释时机或城市重组设计，后者愈受改革本身产生的压力影响。"
+    }
+  },
+  {
+    "id": "s36",
+    "refs": [
+      "mao-1",
+      "mao-3",
+      "mao-5",
+      "japan-1",
+      "japan-3",
+      "japan-4"
+    ],
+    "question": {
+      "en": "Compare the effects of appeals to a higher political authority on institutions in Mao’s China and pre-war Japan.",
+      "zh-HK": "比較毛澤東時代中國與戰前日本訴諸最高政治權威對制度的影響。",
+      "zh-CN": "比较毛泽东时代中国与战前日本诉诸最高政治权威对制度的影响。"
+    },
+    "opening": {
+      "en": "A claim to defend the highest authority could license attacks on officials immediately above the protester. This apparent paradox helps explain institutional disorder in both societies.",
+      "zh-HK": "聲稱捍衞最高權威，可讓抗議者攻擊直屬上級。這看似矛盾的現象有助解釋兩地制度失序。",
+      "zh-CN": "声称捍衞最高权威，可让抗议者攻击直属上级。这看似矛盾的现象有助解释两地制度失序。"
+    },
+    "transition": {
+      "en": "Japanese officers likewise invoked loyalty, although an officer claiming to serve the emperor could discover that the emperor condemned his actions.",
+      "zh-HK": "日本軍官亦強調效忠，但聲稱為天皇效命的軍官可能發現天皇譴責其行動。",
+      "zh-CN": "日本军官亦强调效忠，但声称为天皇效命的军官可能发现天皇谴责其行动。"
+    },
+    "conclusion": {
+      "en": "The relationship between leader and activists was therefore decisive. Direct encouragement from Mao gave mobilisation against established bodies a reach that rebellious junior officers in Japan never secured.",
+      "zh-HK": "領袖與行動者關係因而關鍵。毛澤東直接鼓勵，令衝擊既有機構的動員遠超日本叛亂少壯軍官所能及。",
+      "zh-CN": "领袖与行动者关系因而关键。毛泽东直接鼓励，令冲击既有机构的动员远超日本叛乱少壮军官所能及。"
+    }
+  },
+  {
+    "id": "s37",
+    "refs": [
+      "mao-1",
+      "mao-2",
+      "mao-4",
+      "growth-1",
+      "growth-2",
+      "growth-3"
+    ],
+    "question": {
+      "en": "Why did land reform contribute to different economic paths in post-war China and Japan?",
+      "zh-HK": "為何土地改革促成戰後中日不同的經濟道路？",
+      "zh-CN": "为何土地改革促成战后中日不同的经济道路？"
+    },
+    "opening": {
+      "en": "Both settlements attacked landlord power. Their economic implications diverged as governments decided who would control future production and how industrial investment would be financed.",
+      "zh-HK": "兩地均打擊地主權力。政府決定誰控制日後生產及如何籌集工業資金，經濟影響遂分歧。",
+      "zh-CN": "两地均打击地主权力。政府决定谁控制日后生产及如何筹集工业资金，经济影响遂分歧。"
+    },
+    "transition": {
+      "en": "Owner cultivation endured in Japan. Access to American markets and security arrangements also reduced the pressure to generate every resource for recovery internally.",
+      "zh-HK": "日本自耕制度得以延續。美國市場及安全安排亦減輕完全靠內部籌集復甦資源的壓力。",
+      "zh-CN": "日本自耕制度得以延续。美国市场及安全安排亦减轻完全靠内部筹集复苏资源的压力。"
+    },
+    "conclusion": {
+      "en": "Initial redistribution alone predicts little. Subsequent decisions about rural surpluses and trading partners determined whether cultivators retained control over the returns from their work.",
+      "zh-HK": "單憑初期再分配很難預測結果。日後對農村剩餘和貿易夥伴的選擇決定耕作者能否掌握勞動成果。",
+      "zh-CN": "单凭初期再分配很难预测结果。日后对农村剩余和贸易伙伴的选择决定耕作者能否掌握劳动成果。"
+    }
+  },
+  {
+    "id": "s38",
+    "refs": [
+      "mao-3",
+      "mao-4",
+      "mao-5",
+      "africa-2",
+      "africa-3",
+      "africa-4"
+    ],
+    "question": {
+      "en": "Compare the political consequences of suppressing criticism in China under Mao and South Africa under apartheid.",
+      "zh-HK": "比較毛澤東時代中國與種族隔離下南非壓制批評的政治後果。",
+      "zh-CN": "比较毛泽东时代中国与种族隔离下南非压制批评的政治后果。"
+    },
+    "opening": {
+      "en": "Authorities in both societies could silence named opponents more readily than they could remove the causes of dissent. The effects depended on what channels survived.",
+      "zh-HK": "兩地政府使個別反對者噤聲較消除異議根源容易。後果取決於尚存的表達渠道。",
+      "zh-CN": "两地政府使个别反对者噤声较消除异议根源容易。后果取决于尚存的表达渠道。"
+    },
+    "transition": {
+      "en": "South African activists could draw on churches, labour organisations and an international audience. Repression sometimes increased their access to these allies.",
+      "zh-HK": "南非行動者可借助教會、工會和國際輿論。鎮壓有時反促使這些盟友支持。",
+      "zh-CN": "南非行动者可借助教会、工会和国际舆论。镇压有时反促使这些盟友支持。"
+    },
+    "conclusion": {
+      "en": "In China impaired information magnified policy failures. In South Africa the ability to organise outside official channels also turned the state’s response into a source of diplomatic isolation.",
+      "zh-HK": "中國消息受阻放大政策失誤。南非異見者能在官方渠道以外組織，令國家回應亦成為外交孤立的根源。",
+      "zh-CN": "中国消息受阻放大政策失误。南非异见者能在官方渠道以外组织，令国家回应亦成为外交孤立的根源。"
+    }
+  },
+  {
+    "id": "s39",
+    "refs": [
+      "mao-2",
+      "mao-4",
+      "reform-2",
+      "planet-1",
+      "planet-2",
+      "planet-3"
+    ],
+    "question": {
+      "en": "How far can food insecurity in the second half of the twentieth century be attributed to population pressure? Refer to China and international experience.",
+      "zh-HK": "二十世紀下半葉糧食不安全多大程度可歸因於人口壓力？參考中國及國際經驗。",
+      "zh-CN": "二十世纪下半叶粮食不安全多大程度可归因于人口压力？参考中国及国际经验。"
+    },
+    "opening": {
+      "en": "Population shaped demand, but a sudden deterioration in access to food requires an explanation capable of accounting for its timing. Chinese agricultural policy supplies such a test.",
+      "zh-HK": "人口影響需求，但糧食供應突然惡化須解釋發生時間。中國農業政策正可用作檢驗。",
+      "zh-CN": "人口影响需求，但粮食供应突然恶化须解释发生时间。中国农业政策正可用作检验。"
+    },
+    "transition": {
+      "en": "International comparisons add two complications. Family decisions respond to economic security, and the productivity of land changes with technology and fuel costs.",
+      "zh-HK": "國際比較另添兩個因素。家庭決定受經濟保障影響，土地生產力則隨技術及燃料成本改變。",
+      "zh-CN": "国际比较另添两个因素。家庭决定受经济保障影响，土地生产力则随技术及燃料成本改变。"
+    },
+    "conclusion": {
+      "en": "Population pressure mattered most where households had few alternatives. Procurement decisions and the cost of inputs explain more convincingly why similar pressures produced sharply different outcomes.",
+      "zh-HK": "人口壓力在家庭缺乏選擇時最重要。收購決策和投入成本更能解釋相似壓力何以帶來迥異結果。",
+      "zh-CN": "人口压力在家庭缺乏选择时最重要。收购决策和投入成本更能解释相似压力何以带来迥异结果。"
+    }
+  },
+  {
+    "id": "s40",
+    "refs": [
+      "reform-2",
+      "reform-3",
+      "reform-4",
+      "growth-1",
+      "growth-3",
+      "growth-4"
+    ],
+    "question": {
+      "en": "Compare the role of the state in China’s reform era and Japan’s post-war economic growth to 2000.",
+      "zh-HK": "比較截至2000年國家在中國改革時期及日本戰後經濟增長中的作用。",
+      "zh-CN": "比较截至2000年国家在中国改革时期及日本战后经济增长中的作用。"
+    },
+    "opening": {
+      "en": "Both governments altered incentives for households and firms. China’s leaders had the additional task of building markets within an existing planned economy.",
+      "zh-HK": "兩國政府都改變家庭和企業面對的誘因。中國領導人還要在原有計劃經濟內建立市場。",
+      "zh-CN": "两国政府都改变家庭和企业面对的诱因。中国领导人还要在原有计划经济内建立市场。"
+    },
+    "transition": {
+      "en": "In Japan occupation reform supplied a distinctive starting point. Subsequent growth shows the importance of opportunities that no domestic ministry could create on its own.",
+      "zh-HK": "在日本，佔領改革提供獨特起點。其後增長顯示有些機會非國內部門獨力所能創造。",
+      "zh-CN": "在日本，占领改革提供独特起点。其后增长显示有些机会非国内部门独力所能创造。"
+    },
+    "conclusion": {
+      "en": "State decisions did most to define who could participate in growth. Their capacity to guarantee its quality was weaker, especially when jobs, asset values or public health came under pressure.",
+      "zh-HK": "國家決策最能界定誰可參與增長，保障增長質素的能力則較弱，就業、資產價值或公共健康受壓時尤其如此。",
+      "zh-CN": "国家决策最能界定谁可参与增长，保障增长质素的能力则较弱，就业、资产价值或公共健康受压时尤其如此。"
+    }
+  },
+  {
+    "id": "s41",
+    "refs": [
+      "reform-1",
+      "reform-3",
+      "reform-5",
+      "asean-3",
+      "asean-4",
+      "asean-5"
+    ],
+    "question": {
+      "en": "Was political stability a precondition for closer economic links in East and Southeast Asia from the 1960s to 2000?",
+      "zh-HK": "1960年代至2000年政治穩定是否東亞及東南亞經濟聯繫加深的先決條件？",
+      "zh-CN": "1960年代至2000年政治稳定是否东亚及东南亚经济联系加深的先决条件？"
+    },
+    "opening": {
+      "en": "Investors needed some confidence in official commitments. Governments could provide this in selected places while leaving larger political disagreements unsettled.",
+      "zh-HK": "投資者要對官方承諾有一定信心。即使較大政治分歧尚存，政府也可在指定地區提供保障。",
+      "zh-CN": "投资者要对官方承诺有一定信心。即使较大政治分歧尚存，政府也可在指定地区提供保障。"
+    },
+    "transition": {
+      "en": "Southeast Asian governments faced the additional task of stabilising relations between newly independent neighbours. Their choices expose the limits of equating stability with strong personal rule.",
+      "zh-HK": "東南亞政府還須穩定新獨立鄰國的關係。其選擇揭示把穩定等同強人統治的局限。",
+      "zh-CN": "东南亚政府还须稳定新独立邻国的关系。其选择揭示把稳定等同强人统治的局限。"
+    },
+    "conclusion": {
+      "en": "Predictable dealings across frontiers proved more important than agreement on domestic institutions. Cooperation could itself produce some of the stability that investors wanted.",
+      "zh-HK": "可預測的跨境交往比國內制度一致重要。合作本身亦可帶來投資者期望的部分穩定。",
+      "zh-CN": "可预测的跨境交往比国内制度一致重要。合作本身亦可带来投资者期望的部分稳定。"
+    }
+  },
+  {
+    "id": "s42",
+    "refs": [
+      "reform-2",
+      "reform-3",
+      "reform-4",
+      "europe-2",
+      "europe-3",
+      "europe-5"
+    ],
+    "question": {
+      "en": "Compare the distribution of the gains from market reform in China and economic integration in Europe.",
+      "zh-HK": "比較中國市場改革與歐洲經濟一體化所得利益的分配。",
+      "zh-CN": "比较中国市场改革与欧洲经济一体化所得利益的分配。"
+    },
+    "opening": {
+      "en": "Removing a barrier rewards those already positioned to cross it. Regions with ports, skilled workers or financial connections often gained opportunities first.",
+      "zh-HK": "消除障礙有利於已有能力跨越者。具備港口、技術工人或金融聯繫的地區常先得機會。",
+      "zh-CN": "消除障碍有利于已有能力跨越者。具备港口、技术工人或金融联系的地区常先得机会。"
+    },
+    "transition": {
+      "en": "Europe illustrates how governments bargained to protect sectors that might otherwise have opposed a larger market. Each bargain redistributed costs as well as benefits.",
+      "zh-HK": "歐洲政府透過談判保障本來可能反對擴大市場的行業。每項協議都重新分配成本與利益。",
+      "zh-CN": "欧洲政府透过谈判保障本来可能反对扩大市场的行业。每项协议都重新分配成本与利益。"
+    },
+    "conclusion": {
+      "en": "China could designate areas for preferential treatment centrally. European governments negotiated concessions among themselves. In both cases political choices shaped the geography of market gains.",
+      "zh-HK": "中國可由中央指定優惠地區，歐洲各國則互相協商讓步。兩者均由政治選擇塑造市場收益的地域分佈。",
+      "zh-CN": "中国可由中央指定优惠地区，欧洲各国则互相协商让步。两者均由政治选择塑造市场收益的地域分布。"
+    }
+  },
+  {
+    "id": "s43",
+    "refs": [
+      "japan-1",
+      "japan-3",
+      "japan-5",
+      "growth-1",
+      "growth-2",
+      "growth-5"
+    ],
+    "question": {
+      "en": "How far did 1945 mark a turning point in the relationship between Japan’s domestic politics and foreign affairs?",
+      "zh-HK": "1945年在多大程度上標誌日本內政與外交關係的轉捩點？",
+      "zh-CN": "1945年在多大程度上标志日本内政与外交关系的转捩点？"
+    },
+    "opening": {
+      "en": "Before defeat, foreign disputes gave opponents of party government powerful weapons. After defeat, international agreements helped sustain a new civilian order.",
+      "zh-HK": "戰敗前，外交爭端成為反對政黨政治的武器。戰敗後，國際協議有助維持新的文官秩序。",
+      "zh-CN": "战败前，外交争端成为反对政党政治的武器。战败后，国际协议有助维持新的文官秩序。"
+    },
+    "transition": {
+      "en": "The break was especially sharp in the constitutional position of the armed forces. Dependence on foreign cooperation, however, survived in a different form.",
+      "zh-HK": "軍隊的憲政地位變化尤其明顯，但依靠對外合作的需要仍以另一形式存在。",
+      "zh-CN": "军队的宪政地位变化尤其明显，但依靠对外合作的需要仍以另一形式存在。"
+    },
+    "conclusion": {
+      "en": "The turning point was fundamental in determining who could commit Japan to war. It did much less to end domestic controversies about foreign pressure and national dignity.",
+      "zh-HK": "轉捩點根本改變誰能決定日本參戰，卻難以平息國內對外國壓力與國家尊嚴的爭論。",
+      "zh-CN": "转捩点根本改变谁能决定日本参战，却难以平息国内对外国压力与国家尊严的争论。"
+    }
+  },
+  {
+    "id": "s44",
+    "refs": [
+      "japan-3",
+      "japan-4",
+      "japan-5",
+      "july-1",
+      "july-2",
+      "july-5"
+    ],
+    "question": {
+      "en": "Compare the influence of military planning on the outbreak of war in Europe in 1914 and the Pacific in 1941.",
+      "zh-HK": "比較軍事計劃對1914年歐戰及1941年太平洋戰爭爆發的影響。",
+      "zh-CN": "比较军事计划对1914年欧战及1941年太平洋战争爆发的影响。"
+    },
+    "opening": {
+      "en": "Japanese expansion tied planners to an increasingly expensive land war. Their timetable for a wider conflict came to depend on how long fuel reserves would last.",
+      "zh-HK": "日本擴張令軍方陷入代價日增的陸戰。擴大戰爭的時間愈來愈取決於燃料儲備。",
+      "zh-CN": "日本扩张令军方陷入代价日增的陆战。扩大战争的时间愈来愈取决于燃料储备。"
+    },
+    "transition": {
+      "en": "European planners feared a different deadline. A rival might mobilise first, leaving the slower power exposed even if its intentions were defensive.",
+      "zh-HK": "歐洲軍方面對另一時限。對方可能率先動員，令較慢一方即使旨在防守也暴露弱點。",
+      "zh-CN": "欧洲军方面对另一时限。对方可能率先动员，令较慢一方即使旨在防守也暴露弱点。"
+    },
+    "conclusion": {
+      "en": "Plans narrowed choices in both crises. European escalation depended particularly on the interaction of several timetables. Japanese leaders had spent years accumulating commitments that made retreat politically costly.",
+      "zh-HK": "計劃均收窄選擇。歐洲升級尤其涉及多國時間表互動。日本領袖多年累積承諾，令撤退的政治代價甚高。",
+      "zh-CN": "计划均收窄选择。欧洲升级尤其涉及多国时间表互动。日本领袖多年累积承诺，令撤退的政治代价甚高。"
+    }
+  },
+  {
+    "id": "s45",
+    "refs": [
+      "japan-2",
+      "japan-3",
+      "japan-4",
+      "versailles-2",
+      "versailles-4",
+      "versailles-5"
+    ],
+    "question": {
+      "en": "“Economic insecurity destroyed the prospects for peaceful diplomacy in the 1930s.” Compare Japan and Europe.",
+      "zh-HK": "「經濟不安摧毀1930年代和平外交的前景。」比較日本及歐洲。",
+      "zh-CN": "「经济不安摧毁1930年代和平外交的前景。」比较日本及欧洲。"
+    },
+    "opening": {
+      "en": "Economic shocks weakened politicians associated with international compromise. Their opponents still needed access to power before they could turn public discontent into foreign expansion.",
+      "zh-HK": "經濟衝擊削弱主張國際妥協的政客。反對者仍須取得權力，才可把不滿轉化為對外擴張。",
+      "zh-CN": "经济冲击削弱主张国际妥协的政客。反对者仍须取得权力，才可把不满转化为对外扩张。"
+    },
+    "transition": {
+      "en": "Europe provides an earlier example of economic stabilisation aiding conciliation. The reversal after 1929 tests how dependent that achievement had been on credit.",
+      "zh-HK": "歐洲早有經濟穩定促進和解的例子。1929年後逆轉正可檢驗其對信貸的依賴。",
+      "zh-CN": "欧洲早有经济稳定促进和解的例子。1929年后逆转正可检验其对信贷的依赖。"
+    },
+    "conclusion": {
+      "en": "The economic explanation works best for the loss of confidence. The machinery of appointment in Germany and military autonomy in Japan better explain who benefited from that loss.",
+      "zh-HK": "經濟解釋最適用於信心喪失。德國任命機制與日本軍方自主更能解釋誰從中得益。",
+      "zh-CN": "经济解释最适用于信心丧失。德国任命机制与日本军方自主更能解释谁从中得益。"
+    }
+  },
+  {
+    "id": "s46",
+    "refs": [
+      "japan-3",
+      "japan-4",
+      "japan-5",
+      "wars-1",
+      "wars-3",
+      "wars-4"
+    ],
+    "question": {
+      "en": "“Industrial warfare rewarded endurance more than initiative.” Discuss with reference to Japan and Europe in the world wars.",
+      "zh-HK": "「工業戰爭較有利於持久作戰而非搶佔先機。」就兩次世界大戰中的日本和歐洲討論。",
+      "zh-CN": "「工业战争较有利于持久作战而非抢占先机。」就两次世界大战中的日本和欧洲讨论。"
+    },
+    "opening": {
+      "en": "Initiative could win ground quickly. It became dangerous when leaders treated early gains as proof that they could sustain an expanding war.",
+      "zh-HK": "搶佔先機可迅速奪地。領袖若以早期戰果證明能維持不斷擴大的戰爭，便有危險。",
+      "zh-CN": "抢占先机可迅速夺地。领袖若以早期战果证明能维持不断扩大的战争，便有危险。"
+    },
+    "transition": {
+      "en": "The European fronts offer a test from the defender’s side. Even there, resources had to be organised effectively before endurance could turn into victory.",
+      "zh-HK": "歐洲戰線可從防守方檢驗此說。即使資源充足，也須有效組織才能轉守為勝。",
+      "zh-CN": "欧洲战线可从防守方检验此说。即使资源充足，也须有效组织才能转守为胜。"
+    },
+    "conclusion": {
+      "en": "Endurance imposed the stronger constraint on strategy. Initiative remained essential at the point when an exhausted opponent could be forced to retreat, as the Soviet counterattack demonstrated.",
+      "zh-HK": "持久力對戰略限制較大。蘇軍反攻顯示，在能迫使疲憊敵人撤退的關頭，主動出擊仍不可少。",
+      "zh-CN": "持久力对战略限制较大。苏军反攻显示，在能迫使疲惫敌人撤退的关头，主动出击仍不可少。"
+    }
+  },
+  {
+    "id": "s47",
+    "refs": [
+      "growth-1",
+      "growth-2",
+      "growth-5",
+      "asean-1",
+      "asean-2",
+      "asean-3"
+    ],
+    "question": {
+      "en": "Compare the routes by which Japan and Southeast Asian countries secured political independence after 1945.",
+      "zh-HK": "比較1945年後日本與東南亞各國取得政治獨立的途徑。",
+      "zh-CN": "比较1945年后日本与东南亚各国取得政治独立的途径。"
+    },
+    "opening": {
+      "en": "Japan recovered sovereignty as a defeated imperial power. Southeast Asian nationalists challenged the right of European empires to return. Both had to negotiate the future of foreign forces.",
+      "zh-HK": "日本以戰敗帝國身分恢復主權。東南亞民族主義者挑戰歐洲帝國重返的權利。雙方均須處理外軍去留。",
+      "zh-CN": "日本以战败帝国身分恢复主权。东南亚民族主义者挑战欧洲帝国重返的权利。双方均须处理外军去留。"
+    },
+    "transition": {
+      "en": "Decolonisation involved a further dispute over the territory and population that each successor government could claim to represent.",
+      "zh-HK": "非殖民化還牽涉各繼承政府可代表哪些領土和人民的爭議。",
+      "zh-CN": "非殖民化还牵涉各继承政府可代表哪些领土和人民的争议。"
+    },
+    "conclusion": {
+      "en": "Treaties fixed legal status in many cases. The need to fight for recognition and settle boundaries made the Southeast Asian routes considerably more varied than Japan’s negotiated recovery.",
+      "zh-HK": "條約常確立法律地位。爭取承認及確定邊界的需要令東南亞途徑較日本協商恢復主權更多樣。",
+      "zh-CN": "条约常确立法律地位。争取承认及确定边界的需要令东南亚途径较日本协商恢复主权更多样。"
+    }
+  },
+  {
+    "id": "s48",
+    "refs": [
+      "growth-1",
+      "growth-2",
+      "growth-3",
+      "cuba-1",
+      "cuba-2",
+      "cuba-3"
+    ],
+    "question": {
+      "en": "How far did American policy in the Cold War promote the recovery of its allies in Asia and Europe?",
+      "zh-HK": "冷戰期間美國政策在多大程度上推動亞洲及歐洲盟友復甦？",
+      "zh-CN": "冷战期间美国政策在多大程度上推动亚洲及欧洲盟友复苏？"
+    },
+    "opening": {
+      "en": "American support offered markets, finance and protection. Japan benefited particularly because it supplied a nearby war while escaping its direct destruction.",
+      "zh-HK": "美國提供市場、資金及保護。日本向鄰近戰爭供貨卻免受直接破壞，受惠尤其大。",
+      "zh-CN": "美国提供市场、资金及保护。日本向邻近战争供货却免受直接破坏，受惠尤其大。"
+    },
+    "transition": {
+      "en": "The experience of divided territories makes a less comfortable comparison. Protection could preserve a government at considerable cost to the population it governed.",
+      "zh-HK": "分裂地區的經驗則更複雜。保住政府可能令其管治下的人民付出重大代價。",
+      "zh-CN": "分裂地区的经验则更复杂。保住政府可能令其管治下的人民付出重大代价。"
+    },
+    "conclusion": {
+      "en": "The greatest gains came where security guarantees lowered risk for investment. Where containment required prolonged fighting, the defence of an ally and the recovery of its economy could pull apart.",
+      "zh-HK": "安全保證能降低投資風險時獲益最大。圍堵須長期作戰時，保衞盟友與恢復其經濟可能背道而馳。",
+      "zh-CN": "安全保证能降低投资风险时获益最大。围堵须长期作战时，保衞盟友与恢复其经济可能背道而驰。"
+    }
+  },
+  {
+    "id": "s49",
+    "refs": [
+      "growth-1",
+      "growth-2",
+      "growth-3",
+      "europe-1",
+      "europe-2",
+      "europe-3"
+    ],
+    "question": {
+      "en": "Compare the contribution of international institutions to reconstruction in Japan and western Europe after 1945.",
+      "zh-HK": "比較國際制度對1945年後日本與西歐重建的貢獻。",
+      "zh-CN": "比较国际制度对1945年后日本与西欧重建的贡献。"
+    },
+    "opening": {
+      "en": "The victors needed productive former enemies without a revival of independent military threats. Different arrangements for achieving that balance shaped the two recoveries.",
+      "zh-HK": "戰勝國需要前敵國恢復生產又不重成獨立軍事威脅。兩地平衡方法不同，復甦道路各異。",
+      "zh-CN": "战胜国需要前敌国恢复生产又不重成独立军事威胁。两地平衡方法不同，复苏道路各异。"
+    },
+    "transition": {
+      "en": "Western Europe developed common institutions to supervise strategic industries. This gave former enemies a continuing role in each other’s economic decisions.",
+      "zh-HK": "西歐建立共同機構監督戰略工業，使昔日敵國持續參與彼此經濟決策。",
+      "zh-CN": "西欧建立共同机构监督战略工业，使昔日敌国持续参与彼此经济决策。"
+    },
+    "conclusion": {
+      "en": "Japan’s security relationship concentrated responsibility in a bilateral alliance. Europe’s distinctive achievement was to make regional institutions themselves a means of restoring confidence between neighbours.",
+      "zh-HK": "日本安全關係以雙邊同盟集中承擔責任。歐洲的特色是以區域機構本身重建鄰國互信。",
+      "zh-CN": "日本安全关系以双边同盟集中承担责任。欧洲的特色是以区域机构本身重建邻国互信。"
+    }
+  },
+  {
+    "id": "s50",
+    "refs": [
+      "growth-1",
+      "growth-3",
+      "growth-4",
+      "planet-2",
+      "planet-3",
+      "planet-4"
+    ],
+    "question": {
+      "en": "Did the experience of rapid growth make environmental cooperation easier? Refer to Japan and international developments.",
+      "zh-HK": "高速增長的經驗有否令環境合作更容易？參考日本及國際發展。",
+      "zh-CN": "高速增长的经验有否令环境合作更容易？参考日本及国际发展。"
+    },
+    "opening": {
+      "en": "Growth supplied money for cleaner production. It also created industries and consumers with strong reasons to resist restrictions until the costs of pollution became visible.",
+      "zh-HK": "增長為清潔生產提供資金，卻亦造就有強烈理由反對限制的工業與消費者，直至污染代價浮現。",
+      "zh-CN": "增长为清洁生产提供资金，却亦造就有强烈理由反对限制的工业与消费者，直至污染代价浮现。"
+    },
+    "transition": {
+      "en": "International negotiation raised the additional question of whether late industrialisers should pay for damage accumulated during earlier growth elsewhere.",
+      "zh-HK": "國際談判更涉及後來工業化的國家是否應為別國早年增長累積的損害付費。",
+      "zh-CN": "国际谈判更涉及后来工业化的国家是否应为别国早年增长累积的损害付费。"
+    },
+    "conclusion": {
+      "en": "Experience helped identify harm. Cooperation advanced furthest when wealthier states used their gains to reduce the costs of adjustment for others and when workable substitutes were available.",
+      "zh-HK": "經驗有助辨識損害。富國利用收益減輕別國調整負擔且有可行替代品時，合作進展最大。",
+      "zh-CN": "经验有助辨识损害。富国利用收益减轻别国调整负担且有可行替代品时，合作进展最大。"
+    }
+  },
+  {
+    "id": "s51",
+    "refs": [
+      "asean-2",
+      "asean-3",
+      "asean-5",
+      "cuba-1",
+      "cuba-2",
+      "cuba-4"
+    ],
+    "question": {
+      "en": "Was the Cold War the principal force shaping state boundaries in Southeast Asia after 1945?",
+      "zh-HK": "冷戰是否1945年後塑造東南亞國界的主要力量？",
+      "zh-CN": "冷战是否1945年后塑造东南亚国界的主要力量？"
+    },
+    "opening": {
+      "en": "The timing of decolonisation exposed independence movements to superpower competition. Yet different borders emerged even among neighbours facing a similar international balance.",
+      "zh-HK": "非殖民化的時間使獨立運動受超級大國競爭影響。但國際形勢相似的鄰國仍形成不同邊界。",
+      "zh-CN": "非殖民化的时间使独立运动受超级大国竞争影响。但国际形势相似的邻国仍形成不同边界。"
+    },
+    "transition": {
+      "en": "Comparison with divided Europe and Korea helps identify what superpower intervention could achieve. Vietnam is particularly revealing because the eventual outcome differed.",
+      "zh-HK": "與分裂的歐洲及朝鮮半島比較可見超級大國干預的作用。越南最後結局不同，尤其值得研究。",
+      "zh-CN": "与分裂的欧洲及朝鲜半岛比较可见超级大国干预的作用。越南最后结局不同，尤其值得研究。"
+    },
+    "conclusion": {
+      "en": "The Cold War prolonged some divisions by supplying outside military support. Bargains over federation and the strength of local movements better explain which boundaries endured.",
+      "zh-HK": "冷戰以外來軍援延長一些分裂。哪些邊界持久則較取決於聯邦安排的協商及地方運動力量。",
+      "zh-CN": "冷战以外来军援延长一些分裂。哪些边界持久则较取决于联邦安排的协商及地方运动力量。"
+    }
+  },
+  {
+    "id": "s52",
+    "refs": [
+      "asean-1",
+      "asean-2",
+      "asean-3",
+      "africa-1",
+      "africa-4",
+      "africa-5"
+    ],
+    "question": {
+      "en": "Compare the problems of transferring power to a wider electorate in Southeast Asia and South Africa.",
+      "zh-HK": "比較東南亞與南非把權力移交更廣大選民時面對的問題。",
+      "zh-CN": "比较东南亚与南非把权力移交更广大选民时面对的问题。"
+    },
+    "opening": {
+      "en": "The outgoing authorities wanted guarantees for interests that a new majority might overturn. The identity of that majority was itself contested where borders remained open to negotiation.",
+      "zh-HK": "原掌權者要保障新多數可能推翻的利益。邊界尚可協商時，誰屬多數也有爭議。",
+      "zh-CN": "原掌权者要保障新多数可能推翻的利益。边界尚可协商时，谁属多数也有争议。"
+    },
+    "transition": {
+      "en": "In South Africa control of movement and residence had helped construct political exclusion inside a single economy. A settlement had to dismantle those barriers.",
+      "zh-HK": "在南非，政府控制遷徙與居住，在同一經濟內排除部分人的政治權利。協議須拆除這些障礙。",
+      "zh-CN": "在南非，政府控制迁徙与居住，在同一经济内排除部分人的政治权利。协议须拆除这些障碍。"
+    },
+    "conclusion": {
+      "en": "Southeast Asian settlements sometimes divided territories to accommodate incompatible claims. South Africa’s breakthrough was agreement on a common electorate, leaving economic inequalities to a later generation.",
+      "zh-HK": "東南亞有時分割領土以容納不相容訴求。南非突破在同意共同選民制度，經濟不平等則留待後人處理。",
+      "zh-CN": "东南亚有时分割领土以容纳不相容诉求。南非突破在同意共同选民制度，经济不平等则留待后人处理。"
+    }
+  },
+  {
+    "id": "s53",
+    "refs": [
+      "asean-1",
+      "asean-3",
+      "asean-5",
+      "europe-1",
+      "europe-2",
+      "europe-4"
+    ],
+    "question": {
+      "en": "Why did ASEAN and western European organisations choose different degrees of integration by 2000?",
+      "zh-HK": "為何到2000年東盟與西歐組織選擇不同程度的一體化？",
+      "zh-CN": "为何到2000年东盟与西欧组织选择不同程度的一体化？"
+    },
+    "opening": {
+      "en": "Recently independent governments attached great value to discretion over internal affairs. A regional body that protected this discretion could attract neighbours who still distrusted one another.",
+      "zh-HK": "新獨立政府珍視內政自主。能保障自主的地區組織可吸引仍互不信任的鄰國。",
+      "zh-CN": "新独立政府珍视内政自主。能保障自主的地区组织可吸引仍互不信任的邻国。"
+    },
+    "transition": {
+      "en": "Western European experience suggested a different route to security. Giving neighbours a formal voice in strategic production could make future aggression harder to prepare.",
+      "zh-HK": "西歐經驗顯示另一安全途徑。讓鄰國正式參與戰略生產決策可增加籌備侵略的難度。",
+      "zh-CN": "西欧经验显示另一安全途径。让邻国正式参与战略生产决策可增加筹备侵略的难度。"
+    },
+    "conclusion": {
+      "en": "Security mattered in both regions. Which powers governments would share depended on whether they chiefly feared interference in newly won independence or another war between industrial neighbours.",
+      "zh-HK": "兩地均重安全。分享哪些權力取決於政府較怕新獲獨立受干預，還是工業鄰國再戰。",
+      "zh-CN": "两地均重安全。分享哪些权力取决于政府较怕新获独立受干预，还是工业邻国再战。"
+    }
+  },
+  {
+    "id": "s54",
+    "refs": [
+      "july-1",
+      "july-3",
+      "july-5",
+      "versailles-1",
+      "versailles-3",
+      "versailles-5"
+    ],
+    "question": {
+      "en": "Did European diplomacy become more effective at containing local crises after the First World War? Discuss to 1939.",
+      "zh-HK": "一戰後歐洲外交處理局部危機是否更有效？討論至1939年。",
+      "zh-CN": "一战后欧洲外交处理局部危机是否更有效？讨论至1939年。"
+    },
+    "opening": {
+      "en": "A useful test is whether a settlement left governments confident enough to negotiate again. Several pre-war crises ended peacefully while making subsequent bargaining harder.",
+      "zh-HK": "可檢視協議能否令政府有信心再次談判。戰前數次危機雖和平結束，卻令其後談判更難。",
+      "zh-CN": "可检视协议能否令政府有信心再次谈判。战前数次危机虽和平结束，却令其后谈判更难。"
+    },
+    "transition": {
+      "en": "After 1919 governments could appeal to written guarantees and a permanent organisation. The value of these devices depended on where a challenge occurred.",
+      "zh-HK": "1919年後政府可訴諸書面保證及常設組織。實際價值取決於挑戰發生地點。",
+      "zh-CN": "1919年后政府可诉诸书面保证及常设组织。实际价值取决于挑战发生地点。"
+    },
+    "conclusion": {
+      "en": "Diplomats acquired better machinery for consultation. The continued willingness to sacrifice the security of outsiders for immediate agreement meant that the improvement was geographically narrow and reversible.",
+      "zh-HK": "外交磋商機制改善，但各國仍願犧牲局外者安全換取即時協議，故改善範圍有限且可逆轉。",
+      "zh-CN": "外交磋商机制改善，但各国仍愿牺牲局外者安全换取即时协议，故改善范围有限且可逆转。"
+    }
+  },
+  {
+    "id": "s55",
+    "refs": [
+      "july-1",
+      "july-2",
+      "july-5",
+      "wars-1",
+      "wars-2",
+      "wars-5"
+    ],
+    "question": {
+      "en": "How successfully did European powers anticipate the consequences of a general war in 1914?",
+      "zh-HK": "歐洲列強在1914年多大程度準確預見全面戰爭的後果？",
+      "zh-CN": "欧洲列强在1914年多大程度准确预见全面战争的后果？"
+    },
+    "opening": {
+      "en": "Governments anticipated the danger of isolation and prepared extensively for mobilisation. Their calculations were weaker when they moved beyond the opening campaign.",
+      "zh-HK": "各國預計孤立的危險並大力準備動員。對首輪戰事以後的發展則計算較差。",
+      "zh-CN": "各国预计孤立的危险并大力准备动员。对首轮战事以后的发展则计算较差。"
+    },
+    "transition": {
+      "en": "The strain of fighting reveals what these calculations missed. A later comparison with 1945 helps distinguish preparing to defeat an enemy from planning a durable settlement.",
+      "zh-HK": "戰時壓力揭示計算遺漏。再與1945年比較可區分準備擊敗敵人和規劃持久和約。",
+      "zh-CN": "战时压力揭示计算遗漏。再与1945年比较可区分准备击败敌人和规划持久和约。"
+    },
+    "conclusion": {
+      "en": "Predictions were strongest concerning who might enter and weakest concerning how states would survive mobilisation. The collapse of partners and enemies alike transformed the peace that victory could deliver.",
+      "zh-HK": "對參戰者的預測較準，對國家如何熬過動員則最弱。敵友政權同告瓦解，改變勝利可帶來的和平。",
+      "zh-CN": "对参战者的预测较准，对国家如何熬过动员则最弱。敌友政权同告瓦解，改变胜利可带来的和平。"
+    }
+  },
+  {
+    "id": "s56",
+    "refs": [
+      "july-1",
+      "july-2",
+      "july-5",
+      "cuba-1",
+      "cuba-3",
+      "cuba-4"
+    ],
+    "question": {
+      "en": "Why did armed rivalry produce general war in 1914 while the superpowers avoided direct general war during the Cold War?",
+      "zh-HK": "為何軍備競爭在1914年引發全面戰爭，冷戰時超級大國卻避免直接全面交戰？",
+      "zh-CN": "为何军备竞争在1914年引发全面战争，冷战时超级大国却避免直接全面交战？"
+    },
+    "opening": {
+      "en": "The crucial difference lay in the expected cost of waiting. In 1914 governments feared that delay would give an opponent the military advantage.",
+      "zh-HK": "關鍵差別是等待的預期代價。1914年各國擔心延誤讓對手取得軍事優勢。",
+      "zh-CN": "关键差别是等待的预期代价。1914年各国担心延误让对手取得军事优势。"
+    },
+    "transition": {
+      "en": "Under nuclear rivalry a rushed decision could destroy both contestants. Leaders still had to build ways of retreating without abandoning essential commitments.",
+      "zh-HK": "核競爭下倉促決策可令雙方同歸於盡。領袖仍要找出能退讓又保留重要承諾的方法。",
+      "zh-CN": "核竞争下仓促决策可令双方同归于尽。领袖仍要找出能退让又保留重要承诺的方法。"
+    },
+    "conclusion": {
+      "en": "Deterrence rewarded caution. Its success depended on practical compromises over access, weapons and recognition that allowed governments to choose delay even under intense domestic pressure.",
+      "zh-HK": "威懾鼓勵謹慎。成功有賴通行、武器及承認方面的實際妥協，使政府即使面對強大內部壓力仍可選擇等待。",
+      "zh-CN": "威慑鼓励谨慎。成功有赖通行、武器及承认方面的实际妥协，使政府即使面对强大内部压力仍可选择等待。"
+    }
+  },
+  {
+    "id": "s57",
+    "refs": [
+      "july-1",
+      "july-4",
+      "july-5",
+      "balkans-1",
+      "balkans-2",
+      "balkans-3"
+    ],
+    "question": {
+      "en": "Compare the role of nationalism in Balkan conflict before 1914 and in the 1990s.",
+      "zh-HK": "比較民族主義在1914年前及1990年代巴爾幹衝突中的作用。",
+      "zh-CN": "比较民族主义在1914年前及1990年代巴尔干冲突中的作用。"
+    },
+    "opening": {
+      "en": "In both periods rival national movements claimed overlapping territory. The political structures coming under challenge determined how far the struggle spread.",
+      "zh-HK": "兩段時期對立民族運動均要求重疊領土。受挑戰的政治架構決定鬥爭擴散程度。",
+      "zh-CN": "两段时期对立民族运动均要求重叠领土。受挑战的政治架构决定斗争扩散程度。"
+    },
+    "transition": {
+      "en": "In the 1990s a federal system was breaking apart. The boundaries of its republics became candidates for international frontiers, giving control of mixed districts particular urgency.",
+      "zh-HK": "1990年代聯邦瓦解，共和國邊界可能變成國界，控制雜居區因而特別迫切。",
+      "zh-CN": "1990年代联邦瓦解，共和国边界可能变成国界，控制杂居区因而特别迫切。"
+    },
+    "conclusion": {
+      "en": "Nationalism explains why places acquired such symbolic importance. Great-power commitments widened the earlier crisis, whereas the geography of settlement shaped the intensity of the later wars within former Yugoslavia.",
+      "zh-HK": "民族主義解釋地方的象徵意義。列強承諾擴大前一次危機，聚居分佈則影響後來前南斯拉夫境內的戰爭烈度。",
+      "zh-CN": "民族主义解释地方的象征意义。列强承诺扩大前一次危机，聚居分布则影响后来前南斯拉夫境内的战争烈度。"
+    }
+  },
+  {
+    "id": "s58",
+    "refs": [
+      "july-1",
+      "july-3",
+      "july-5",
+      "peacekeeping-1",
+      "peacekeeping-2",
+      "peacekeeping-4"
+    ],
+    "question": {
+      "en": "Did the United Nations overcome the weaknesses of great-power diplomacy visible before 1914?",
+      "zh-HK": "聯合國有否克服1914年前列強外交顯露的弱點？",
+      "zh-CN": "联合国有否克服1914年前列强外交显露的弱点？"
+    },
+    "opening": {
+      "en": "Pre-war diplomacy lacked a permanent means of separating forces while talks continued. Its dependence on governments willing to risk prestige for compromise proved dangerous.",
+      "zh-HK": "戰前外交缺乏在談判期間隔離軍隊的常設途徑，依靠政府冒損害威望之險作妥協亦有危險。",
+      "zh-CN": "战前外交缺乏在谈判期间隔离军队的常设途径，依靠政府冒损害威望之险作妥协亦有危险。"
+    },
+    "transition": {
+      "en": "The United Nations offered procedures for doing both. It also inscribed the privileged position of the strongest powers into its constitution.",
+      "zh-HK": "聯合國為兩者提供程序，卻也把最強國家的特權寫入憲章。",
+      "zh-CN": "联合国为两者提供程序，却也把最强国家的特权写入宪章。"
+    },
+    "conclusion": {
+      "en": "The clearest advance was an ability to maintain a pause between combatants. On issues that directly divided the great powers, the organisation inherited much of the old dependence on consent.",
+      "zh-HK": "最大進步是能維持交戰雙方暫停戰鬥。直接分裂列強的問題仍很依賴各國同意。",
+      "zh-CN": "最大进步是能维持交战双方暂停战斗。直接分裂列强的问题仍很依赖各国同意。"
+    }
+  },
+  {
+    "id": "s59",
+    "refs": [
+      "versailles-1",
+      "versailles-4",
+      "versailles-5",
+      "wars-3",
+      "wars-4",
+      "wars-5"
+    ],
+    "question": {
+      "en": "How far did the way the Second World War was fought determine the peace in Europe compared with the legacy of 1919?",
+      "zh-HK": "相比1919年遺緒，二戰作戰方式在多大程度上決定戰後歐洲和平安排？",
+      "zh-CN": "相比1919年遗绪，二战作战方式在多大程度上决定战后欧洲和平安排？"
+    },
+    "opening": {
+      "en": "Memories of an unenforced settlement encouraged the victors to insist on occupation and disarmament. The war itself decided who would have the means to impose these terms.",
+      "zh-HK": "和約缺乏執行的記憶促使戰勝國堅持佔領和解除武裝。戰爭本身決定誰有能力實施條款。",
+      "zh-CN": "和约缺乏执行的记忆促使战胜国坚持占领和解除武装。战争本身决定谁有能力实施条款。"
+    },
+    "transition": {
+      "en": "The battlefield distribution of power by 1945 sharply constrained choices. The destruction of civilian communities also gave punishment a new urgency.",
+      "zh-HK": "1945年的戰場力量分佈大大限制選擇。平民社群遭摧毀亦使懲罰問題更加迫切。",
+      "zh-CN": "1945年的战场力量分布大大限制选择。平民社群遭摧毁亦使惩罚问题更加迫切。"
+    },
+    "conclusion": {
+      "en": "The earlier settlement shaped priorities. The advance of particular armies supplied the more immediate explanation for the geography of occupation and the limits of Allied cooperation.",
+      "zh-HK": "前次和約影響優先次序。各軍推進方向更直接解釋佔領範圍及盟國合作局限。",
+      "zh-CN": "前次和约影响优先次序。各军推进方向更直接解释占领范围及盟国合作局限。"
+    }
+  },
+  {
+    "id": "s60",
+    "refs": [
+      "versailles-1",
+      "versailles-2",
+      "versailles-3",
+      "cuba-1",
+      "cuba-3",
+      "cuba-5"
+    ],
+    "question": {
+      "en": "Compare the place of Germany in European security arrangements after each world war.",
+      "zh-HK": "比較德國在兩次世界大戰後歐洲安全安排中的地位。",
+      "zh-CN": "比较德国在两次世界大战后欧洲安全安排中的地位。"
+    },
+    "opening": {
+      "en": "After 1918 Germany remained a single state whose cooperation France needed but distrusted. After 1945 control of German territory became a central instrument of superpower competition.",
+      "zh-HK": "1918年後德國仍統一，法國需要其合作又不信任它。1945年後控制德國領土成為超級大國競爭的主要手段。",
+      "zh-CN": "1918年后德国仍统一，法国需要其合作又不信任它。1945年后控制德国领土成为超级大国竞争的主要手段。"
+    },
+    "transition": {
+      "en": "Berlin provides the clearest illustration of the change. Access to one city became a test of commitments stretching far beyond Germany.",
+      "zh-HK": "柏林最能說明轉變。通往一座城市的權利成為考驗遠超德國範圍的承諾。",
+      "zh-CN": "柏林最能说明转变。通往一座城市的权利成为考验远超德国范围的承诺。"
+    },
+    "conclusion": {
+      "en": "The German question persisted because economic recovery and military security remained inseparable. Division temporarily contained it, while a change in Soviet policy made a negotiated reunification possible.",
+      "zh-HK": "經濟復甦與軍事安全密不可分，德國問題因而持續。分裂暫時控制問題，蘇聯政策轉變讓協商統一成為可能。",
+      "zh-CN": "经济复苏与军事安全密不可分，德国问题因而持续。分裂暂时控制问题，苏联政策转变让协商统一成为可能。"
+    }
+  },
+  {
+    "id": "s61",
+    "refs": [
+      "versailles-1",
+      "versailles-3",
+      "versailles-5",
+      "peacekeeping-1",
+      "peacekeeping-2",
+      "peacekeeping-5"
+    ],
+    "question": {
+      "en": "Compare the ability of the League of Nations and the United Nations to protect smaller states and vulnerable populations.",
+      "zh-HK": "比較國際聯盟及聯合國保障弱國與弱勢人口的能力。",
+      "zh-CN": "比较国际联盟及联合国保障弱国与弱势人口的能力。"
+    },
+    "opening": {
+      "en": "Both organisations promised rules that could restrain stronger members. A meaningful comparison must separate preventing aggression from limiting its effects and punishing violations afterwards.",
+      "zh-HK": "兩組織均承諾以規則約束強國。比較須分開預防侵略、限制後果與事後懲罰。",
+      "zh-CN": "两组织均承诺以规则约束强国。比较须分开预防侵略、限制后果与事后惩罚。"
+    },
+    "transition": {
+      "en": "The UN could deploy personnel and support criminal proceedings. Neither instrument guaranteed prompt action while an attack was still unfolding.",
+      "zh-HK": "聯合國可派員及支持刑事審判。兩種手段均不能保證襲擊進行時迅速行動。",
+      "zh-CN": "联合国可派员及支持刑事审判。两种手段均不能保证袭击进行时迅速行动。"
+    },
+    "conclusion": {
+      "en": "The UN achieved more in supervision and accountability. Its advantage in prevention was smaller because effective protection still required governments to risk resources on behalf of strangers.",
+      "zh-HK": "聯合國在監督問責成就較大。預防優勢較小，因有效保護仍須政府為素不相識的人冒險投入資源。",
+      "zh-CN": "联合国在监督问责成就较大。预防优势较小，因有效保护仍须政府为素不相识的人冒险投入资源。"
+    }
+  },
+  {
+    "id": "s62",
+    "refs": [
+      "versailles-1",
+      "versailles-2",
+      "versailles-3",
+      "europe-1",
+      "europe-2",
+      "europe-3"
+    ],
+    "question": {
+      "en": "Was economic cooperation a more durable means of maintaining peace after 1945 than after 1918?",
+      "zh-HK": "相比1918年後，1945年後經濟合作是否更持久的維和手段？",
+      "zh-CN": "相比1918年后，1945年后经济合作是否更持久的维和手段？"
+    },
+    "opening": {
+      "en": "Both generations recognised that a functioning German economy could help its neighbours. Their solutions differed in how securely they tied future production to continuing cooperation.",
+      "zh-HK": "兩代都明白德國經濟運作正常可惠及鄰國。差異在把未來生產與持續合作連結得多牢固。",
+      "zh-CN": "两代都明白德国经济运作正常可惠及邻国。差异在把未来生产与持续合作连结得多牢固。"
+    },
+    "transition": {
+      "en": "After 1945 western governments gained repeated opportunities to negotiate the rules for entire sectors. Withdrawing would now disturb everyday commercial arrangements.",
+      "zh-HK": "1945年後西方政府屢有機會協商整個行業規則。退出將干擾日常商業安排。",
+      "zh-CN": "1945年后西方政府屡有机会协商整个行业规则。退出将干扰日常商业安排。"
+    },
+    "conclusion": {
+      "en": "The post-war institutions survived changes of government and disputes over particular policies. That makes the claim convincing for western Europe, although the continent’s division sharply limits its wider application.",
+      "zh-HK": "戰後機構經歷政府更替與政策爭議仍屹立。此說對西歐可信，但歐洲分裂大大限制其普遍性。",
+      "zh-CN": "战后机构经历政府更替与政策争议仍屹立。此说对西欧可信，但欧洲分裂大大限制其普遍性。"
+    }
+  },
+  {
+    "id": "s63",
+    "refs": [
+      "wars-2",
+      "wars-3",
+      "wars-5",
+      "cuba-1",
+      "cuba-3",
+      "cuba-5"
+    ],
+    "question": {
+      "en": "How far did wartime events determine the division of Europe during the Cold War?",
+      "zh-HK": "戰時事件在多大程度上決定冷戰時期歐洲的分裂？",
+      "zh-CN": "战时事件在多大程度上决定冷战时期欧洲的分裂？"
+    },
+    "opening": {
+      "en": "The world wars destroyed empires and placed armies far beyond their original frontiers. These changes made a struggle over the political future of central Europe likely.",
+      "zh-HK": "兩次世界大戰摧毀帝國，軍隊遠越原有國界，令中歐政治前途很可能引起爭奪。",
+      "zh-CN": "两次世界大战摧毁帝国，军队远越原有国界，令中欧政治前途很可能引起争夺。"
+    },
+    "transition": {
+      "en": "The later history of Berlin tests the limits of a wartime explanation. Occupation arrangements could be hardened, modified or abandoned by subsequent political choices.",
+      "zh-HK": "柏林其後歷史可檢驗戰時解釋的局限。佔領安排可隨日後政治選擇而強化、修改或取消。",
+      "zh-CN": "柏林其后历史可检验战时解释的局限。占领安排可随日后政治选择而强化、修改或取消。"
+    },
+    "conclusion": {
+      "en": "Military occupation best explains where the division ran. The policies of governments on both sides explain more about how firmly it was enforced and why it finally disappeared.",
+      "zh-HK": "軍事佔領最能解釋分界所在。雙方政府政策更能解釋界線執行多嚴和最終消失的原因。",
+      "zh-CN": "军事占领最能解释分界所在。双方政府政策更能解释界线执行多严和最终消失的原因。"
+    }
+  },
+  {
+    "id": "s64",
+    "refs": [
+      "middle-1",
+      "middle-2",
+      "middle-3",
+      "cuba-1",
+      "cuba-3",
+      "cuba-4"
+    ],
+    "question": {
+      "en": "Compare the influence of great powers on the course of conflict in the Middle East and Europe after 1945.",
+      "zh-HK": "比較1945年後大國對中東和歐洲衝突進程的影響。",
+      "zh-CN": "比较1945年后大国对中东和欧洲冲突进程的影响。"
+    },
+    "opening": {
+      "en": "In both regions great powers could deny a belligerent the diplomatic fruits of victory. Their control over the initial decision to fight was much less uniform.",
+      "zh-HK": "兩地大國均能使交戰方無法取得勝利的外交成果，但對最初開戰決定的控制程度各異。",
+      "zh-CN": "两地大国均能使交战方无法取得胜利的外交成果，但对最初开战决定的控制程度各异。"
+    },
+    "transition": {
+      "en": "In Europe the superpowers themselves commanded forces on opposite sides of the main dividing line. The dangers of escalation therefore entered their calculations directly.",
+      "zh-HK": "在歐洲，超級大國直接指揮主要分界兩側的軍隊，須直接考慮衝突升級危險。",
+      "zh-CN": "在欧洲，超级大国直接指挥主要分界两侧的军队，须直接考虑冲突升级危险。"
+    },
+    "conclusion": {
+      "en": "Great-power restraint had more predictable effects in Europe. Middle Eastern governments could still use limited war to alter bargaining conditions before patrons pressed for a ceasefire.",
+      "zh-HK": "大國克制在歐洲的效果較可預期。中東政府仍可在靠山要求停火前以有限戰爭改變談判條件。",
+      "zh-CN": "大国克制在欧洲的效果较可预期。中东政府仍可在靠山要求停火前以有限战争改变谈判条件。"
+    }
+  },
+  {
+    "id": "s65",
+    "refs": [
+      "middle-3",
+      "middle-4",
+      "middle-5",
+      "balkans-2",
+      "balkans-3",
+      "balkans-4"
+    ],
+    "question": {
+      "en": "Compare the obstacles to converting ceasefires into lasting political settlements in the Middle East and former Yugoslavia.",
+      "zh-HK": "比較中東與前南斯拉夫把停火轉化為持久政治協議的障礙。",
+      "zh-CN": "比较中东与前南斯拉夫把停火转化为持久政治协议的障碍。"
+    },
+    "opening": {
+      "en": "An army can withdraw behind a line that civilians must cross daily. Settlements were particularly fragile wherever residence and political rights remained uncertain after fighting stopped.",
+      "zh-HK": "軍隊可退到界線後，平民卻可能每天要越界。停戰後居住和政治權利未明之處，協議尤其脆弱。",
+      "zh-CN": "军队可退到界线后，平民却可能每天要越界。停战后居住和政治权利未明之处，协议尤其脆弱。"
+    },
+    "transition": {
+      "en": "Bosnia illustrates a further difficulty. An agreement recognising territorial control after forced displacement risked preserving the results of violence.",
+      "zh-HK": "波斯尼亞另有困難。強迫遷徙後承認領土控制的協議可能保留暴力成果。",
+      "zh-CN": "波斯尼亚另有困难。强迫迁徙后承认领土控制的协议可能保留暴力成果。"
+    },
+    "conclusion": {
+      "en": "Outside enforcement helped maintain a pause. Durable political consent required answers about return, representation and security that even a carefully monitored boundary could never supply alone.",
+      "zh-HK": "外力執行有助維持停火。持久政治認受須處理回歸、代表權與安全問題，即使嚴密監察邊界亦難單獨解決。",
+      "zh-CN": "外力执行有助维持停火。持久政治认受须处理回归、代表权与安全问题，即使严密监察边界亦难单独解决。"
+    }
+  },
+  {
+    "id": "s66",
+    "refs": [
+      "middle-3",
+      "middle-4",
+      "middle-5",
+      "africa-2",
+      "africa-4",
+      "africa-5"
+    ],
+    "question": {
+      "en": "Why had negotiations transformed political rights more extensively in South Africa than in the Palestinian territories by 2000?",
+      "zh-HK": "為何至2000年談判在南非較在巴勒斯坦地區更徹底改變政治權利？",
+      "zh-CN": "为何至2000年谈判在南非较在巴勒斯坦地区更彻底改变政治权利？"
+    },
+    "opening": {
+      "en": "The negotiations addressed different final objectives. In the Middle East leaders could agree to interim administration while postponing the territorial issues essential to sovereignty.",
+      "zh-HK": "談判的最終目標各異。中東領袖可同意過渡管理，同時押後主權所需的領土問題。",
+      "zh-CN": "谈判的最终目标各异。中东领袖可同意过渡管理，同时押后主权所需的领土问题。"
+    },
+    "transition": {
+      "en": "South African negotiators confronted intense violence too. They nevertheless agreed on the principle that a common election would decide who governed the country.",
+      "zh-HK": "南非談判者也面對激烈暴力，卻同意透過共同選舉決定誰管治國家。",
+      "zh-CN": "南非谈判者也面对激烈暴力，却同意透过共同选举决定谁管治国家。"
+    },
+    "conclusion": {
+      "en": "A binding route to the franchise distinguished the South African settlement. Its limits in repairing past injustice also warn against equating a political breakthrough with complete reconciliation.",
+      "zh-HK": "確立取得選舉權的途徑是南非協議的特色。修補舊不公的局限亦提醒人政治突破未必帶來完全和解。",
+      "zh-CN": "确立取得选举权的途径是南非协议的特色。修补旧不公的局限亦提醒人政治突破未必带来完全和解。"
+    }
+  },
+  {
+    "id": "s67",
+    "refs": [
+      "balkans-2",
+      "balkans-3",
+      "balkans-4",
+      "africa-1",
+      "africa-4",
+      "africa-5"
+    ],
+    "question": {
+      "en": "Compare the effects of territorial separation on political settlements in Bosnia and South Africa during the 1990s.",
+      "zh-HK": "比較地域分隔對1990年代波斯尼亞與南非政治協議的影響。",
+      "zh-CN": "比较地域分隔对1990年代波斯尼亚与南非政治协议的影响。"
+    },
+    "opening": {
+      "en": "Separation acquired opposite meanings in the two settlements. In Bosnia territorial guarantees helped secure a ceasefire. In South Africa territorial classification had sustained unequal citizenship.",
+      "zh-HK": "分隔在兩項協議中意義相反。波斯尼亞領土保證有助停火，南非地域分類卻維持公民權不平等。",
+      "zh-CN": "分隔在两项协议中意义相反。波斯尼亚领土保证有助停火，南非地域分类却维持公民权不平等。"
+    },
+    "transition": {
+      "en": "The South African transition therefore required the removal of barriers that had assigned political membership according to a person’s supposed homeland.",
+      "zh-HK": "南非過渡因此須消除按個人所謂家園劃定政治身分的障礙。",
+      "zh-CN": "南非过渡因此须消除按个人所谓家园划定政治身分的障碍。"
+    },
+    "conclusion": {
+      "en": "Where armed groups controlled territory, negotiators accepted a divided internal structure to stop fighting. Where exclusion operated through territorial law, a common electorate became the essential sign of change.",
+      "zh-HK": "武裝控制地區時，談判者接受內部分治來止戰。地域法律排斥人民時，共同選民制度便成為改變的重要標誌。",
+      "zh-CN": "武装控制地区时，谈判者接受内部分治来止战。地域法律排斥人民时，共同选民制度便成为改变的重要标志。"
+    }
+  },
+  {
+    "id": "s68",
+    "refs": [
+      "balkans-3",
+      "balkans-4",
+      "balkans-5",
+      "peacekeeping-2",
+      "peacekeeping-4",
+      "peacekeeping-5"
+    ],
+    "question": {
+      "en": "Was willingness to use force the decisive condition for protecting civilians in international interventions after 1945?",
+      "zh-HK": "1945年後國際干預能否保護平民，使用武力的意願是否決定性條件？",
+      "zh-CN": "1945年后国际干预能否保护平民，使用武力的意愿是否决定性条件？"
+    },
+    "opening": {
+      "en": "A declared safe area created expectations that could prove fatal if no force could defend it. Bosnia makes a powerful case for matching promises with military capacity.",
+      "zh-HK": "宣佈安全區使人抱有期望，無力保衞時可招致致命後果。波斯尼亞有力說明承諾須有相應軍力。",
+      "zh-CN": "宣布安全区使人抱有期望，无力保衞时可招致致命后果。波斯尼亚有力说明承诺须有相应军力。"
+    },
+    "transition": {
+      "en": "Other missions operated through consent. Their records suggest a distinction between supervising parties willing to stop and confronting forces determined to attack.",
+      "zh-HK": "其他任務依靠同意運作。其紀錄顯示監督願意停戰者與對付決心進攻者須分開考慮。",
+      "zh-CN": "其他任务依靠同意运作。其纪录显示监督愿意停战者与对付决心进攻者须分开考虑。"
+    },
+    "conclusion": {
+      "en": "Force mattered most under active assault. Before and after that moment, access, intelligence and agreement about the mission could protect people whom a stronger military mandate alone would never reach.",
+      "zh-HK": "遭受攻擊時武力最重要。此前此後，通行、情報與任務共識能保護單靠更強軍事授權無法接觸的人。",
+      "zh-CN": "遭受攻击时武力最重要。此前此后，通行、情报与任务共识能保护单靠更强军事授权无法接触的人。"
+    }
+  },
+  {
+    "id": "s69",
+    "refs": [
+      "africa-1",
+      "africa-4",
+      "africa-5",
+      "peacekeeping-3",
+      "peacekeeping-4",
+      "peacekeeping-5"
+    ],
+    "question": {
+      "en": "“International action achieved more in securing accountability than in preventing injustice.” Assess this claim with examples from Africa and UN operations.",
+      "zh-HK": "「國際行動在追究責任方面比預防不公更有成效。」以非洲和聯合國行動為例評價。",
+      "zh-CN": "「国际行动在追究责任方面比预防不公更有成效。」以非洲和联合国行动为例评价。"
+    },
+    "opening": {
+      "en": "International condemnation often came after victims had already organised resistance. Its value depended on whether it altered the incentives of those still exercising power.",
+      "zh-HK": "國際譴責常在受害者已組織反抗後才出現。價值在於能否改變仍掌權者的利害考慮。",
+      "zh-CN": "国际谴责常在受害者已组织反抗后才出现。价值在于能否改变仍掌权者的利害考虑。"
+    },
+    "transition": {
+      "en": "The record of field operations raises a harder comparison. Separation of forces could prevent another clash without establishing responsibility for the last one.",
+      "zh-HK": "實地任務提出較難的比較。隔開軍隊可防止下次衝突，卻未必追究上次責任。",
+      "zh-CN": "实地任务提出较难的比较。隔开军队可防止下次冲突，却未必追究上次责任。"
+    },
+    "conclusion": {
+      "en": "The claim fits delayed criminal proceedings especially well. It understates the preventive effect of sustained pressure and monitoring where local actors had a practical alternative to renewed violence.",
+      "zh-HK": "此說尤其適用於遲來的刑事審判。當地方各方有可行出路時，持續施壓和監察預防暴力重燃的作用則被低估。",
+      "zh-CN": "此说尤其适用于迟来的刑事审判。当地方各方有可行出路时，持续施压和监察预防暴力重燃的作用则被低估。"
+    }
+  },
+  {
+    "id": "s70",
+    "refs": [
+      "cuba-1",
+      "cuba-2",
+      "cuba-5",
+      "peacekeeping-1",
+      "peacekeeping-2",
+      "peacekeeping-3"
+    ],
+    "question": {
+      "en": "How far did the Cold War determine the scope for UN action between 1945 and 1991?",
+      "zh-HK": "1945至91年冷戰在多大程度上決定聯合國行動空間？",
+      "zh-CN": "1945至91年冷战在多大程度上决定联合国行动空间？"
+    },
+    "opening": {
+      "en": "Superpower competition shaped which crises reached the Security Council with a prospect of agreement. It also gave local leaders alternative sources of military assistance.",
+      "zh-HK": "超級大國競爭決定哪些危機提交安理會時有望達成共識，亦為地方領袖提供其他軍援來源。",
+      "zh-CN": "超级大国竞争决定哪些危机提交安理会时有望达成共识，亦为地方领袖提供其他军援来源。"
+    },
+    "transition": {
+      "en": "The operational record complicates this picture. A temporary absence, a host government’s consent or disagreement over lawful authority could each change the result.",
+      "zh-HK": "實際行動使情況更複雜。暫時缺席、東道國同意或合法權威爭議都能改變結果。",
+      "zh-CN": "实际行动使情况更复杂。暂时缺席、东道国同意或合法权威争议都能改变结果。"
+    },
+    "conclusion": {
+      "en": "The Cold War set the broad diplomatic limits. Procedure and local consent explain why the UN sometimes acted energetically even during periods of severe rivalry.",
+      "zh-HK": "冷戰定下外交大限。程序和地方同意則解釋為何即使競爭激烈，聯合國有時仍能積極行動。",
+      "zh-CN": "冷战定下外交大限。程序和地方同意则解释为何即使竞争激烈，联合国有时仍能积极行动。"
+    }
+  },
+  {
+    "id": "s71",
+    "refs": [
+      "cuba-1",
+      "cuba-3",
+      "cuba-5",
+      "europe-1",
+      "europe-4",
+      "europe-5"
+    ],
+    "question": {
+      "en": "Did the end of the Cold War create European unity? Assess developments up to 2000.",
+      "zh-HK": "冷戰結束有否創造歐洲統一？評價至2000年的發展。",
+      "zh-CN": "冷战结束有否创造欧洲统一？评价至2000年的发展。"
+    },
+    "opening": {
+      "en": "The disappearance of the military confrontation removed a formidable barrier to movement. The institutions capable of turning movement into shared rights had a much longer history.",
+      "zh-HK": "軍事對抗消失掃除往來的一大障礙。能把往來變成共同權利的機構歷史則更長。",
+      "zh-CN": "军事对抗消失扫除往来的一大障碍。能把往来变成共同权利的机构历史则更长。"
+    },
+    "transition": {
+      "en": "Economic arrangements reveal another dividing line. Europeans could live outside the former Soviet sphere without joining every western European project.",
+      "zh-HK": "經濟安排揭示另一分界。歐洲人可在前蘇聯勢力範圍以外生活而不參加所有西歐計劃。",
+      "zh-CN": "经济安排揭示另一分界。欧洲人可在前苏联势力范围以外生活而不参加所有西欧计划。"
+    },
+    "conclusion": {
+      "en": "The end of confrontation made wider unity conceivable. Its actual extent by 2000 depended on earlier institutions and continuing national choices over borders, money and political obligations.",
+      "zh-HK": "對抗結束使更廣泛統一成為可能。至2000年的實際程度取決於原有機構及各國對邊界、貨幣和政治義務的選擇。",
+      "zh-CN": "对抗结束使更广泛统一成为可能。至2000年的实际程度取决于原有机构及各国对边界、货币和政治义务的选择。"
+    }
+  },
+  {
+    "id": "s72",
+    "refs": [
+      "europe-2",
+      "europe-3",
+      "europe-5",
+      "planet-3",
+      "planet-4",
+      "planet-5"
+    ],
+    "question": {
+      "en": "Why could European governments accept stronger common economic rules than states negotiating global environmental agreements?",
+      "zh-HK": "為何歐洲各國能接受較全球環境協議更強的共同經濟規則？",
+      "zh-CN": "为何欧洲各国能接受较全球环境协议更强的共同经济规则？"
+    },
+    "opening": {
+      "en": "European governments could offer a package of benefits across several sectors. Repeated negotiations gave a state losing on one issue opportunities for compensation on another.",
+      "zh-HK": "歐洲各國可在多個行業提供一攬子利益。持續協商讓在一事上吃虧的國家能從另一事得到補償。",
+      "zh-CN": "欧洲各国可在多个行业提供一揽子利益。持续协商让在一事上吃亏的国家能从另一事得到补偿。"
+    },
+    "transition": {
+      "en": "Global environmental bargaining involved much greater differences in wealth and responsibility. The ozone agreement is an important qualification because it built compensation into implementation.",
+      "zh-HK": "全球環境談判涉及更大貧富和責任差距。臭氧協議把補償納入執行安排，是重要例外。",
+      "zh-CN": "全球环境谈判涉及更大贫富和责任差距。臭氧协议把补偿纳入执行安排，是重要例外。"
+    },
+    "conclusion": {
+      "en": "Geographical proximity helped, but arrangements for sharing costs explain more. Where finance and substitutes made compliance affordable, even a global agreement could sustain demanding commitments.",
+      "zh-HK": "地域鄰近有助合作，分擔成本安排解釋力更大。有資金與替代品降低遵約成本時，全球協議亦能維持嚴格承諾。",
+      "zh-CN": "地域邻近有助合作，分担成本安排解释力更大。有资金与替代品降低遵约成本时，全球协议亦能维持严格承诺。"
+    }
+  },
+  {
+    "id": "s73",
+    "refs": [
+      "planet-3",
+      "planet-4",
+      "planet-5",
+      "health-1",
+      "health-2",
+      "health-4"
+    ],
+    "question": {
+      "en": "Compare the contribution of scientific knowledge and political agreement to solving international problems after 1945.",
+      "zh-HK": "比較科學知識及政治協議對1945年後解決國際問題的貢獻。",
+      "zh-CN": "比较科学知识及政治协议对1945年后解决国际问题的贡献。"
+    },
+    "opening": {
+      "en": "Scientific work could identify a common danger and indicate a remedy. Agreement on who should pay and which institution would act was often the slower achievement.",
+      "zh-HK": "科學工作可找出共同危險和對策。誰出錢、哪個機構行動則常較遲達成共識。",
+      "zh-CN": "科学工作可找出共同危险和对策。谁出钱、哪个机构行动则常较迟达成共识。"
+    },
+    "transition": {
+      "en": "Health campaigns and shared research facilities add an important qualification. Institutions could create the knowledge that later made wider international agreement possible.",
+      "zh-HK": "衞生運動與共用科研設施補充重要一點。機構本身可創造日後促成更廣泛國際共識的知識。",
+      "zh-CN": "衞生运动与共用科研设施补充重要一点。机构本身可创造日后促成更广泛国际共识的知识。"
+    },
+    "conclusion": {
+      "en": "Scientific knowledge narrowed the range of credible choices. Political agreement had the greater influence on implementation, especially where resources had to reach places with the weakest public services.",
+      "zh-HK": "科學知識收窄可信選擇範圍。政治共識更影響落實，尤其當資源須送到公共服務最薄弱之處。",
+      "zh-CN": "科学知识收窄可信选择范围。政治共识更影响落实，尤其当资源须送到公共服务最薄弱之处。"
+    }
+  }
+]

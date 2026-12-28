@@ -3,7 +3,8 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
-import { essays, sets, framework } from '../lib/studies';
+import { synthesis } from '../lib/synthesis';
+import { essays, sets, framework, studies } from '../lib/studies';
 import type { Locale } from '../lib/types';
 interface Props { locale: Locale }
 const {locale} = Astro.props;
@@ -16,6 +17,7 @@ const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
   <p class="lede">{t('essayIntro')}</p>
   <nav class="page-actions no-print">
     {sets.map(set=><a class="button" href={'#'+set}>{t('essaySet')} {set.toUpperCase()}{set==='d' && ' · '+t('longModels')}</a>)}
+    <a class="button" href="#s">{t('synthBank')} · {synthesis.length}</a>
     <button type="button" class="secondary" data-print>{t('essayPrint')}</button>
   </nav>
   {sets.map(set=><section id={set}>
@@ -26,11 +28,36 @@ const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
       </li>)}
     </ol>
   </section>)}
+  <section id="s">
+    <h2>{t('synthBank')} <small> · {t('longModels')}</small></h2>
+    <p>{t('synthIntro')}</p>
+    <label class="no-print" hidden>{t('synthFilter')}
+      <select id="chapter-filter">
+        <option value="">{t('synthAll')}</option>
+        {studies.filter(u=>synthesis.some(s=>s.units.includes(u.id))).map(u=>
+          <option value={u.id}>{u.grade.toUpperCase()} · {u.title[locale]}</option>)}
+      </select>
+    </label>
+    {['synthSingle','synthCross'].map((key,i)=><>
+      <h3>{t(key)}</h3>
+      <ul>
+        {synthesis.filter(s=>i ? s.units.length>1 : s.units.length===1).map(s=>
+          <li data-units={s.units.join(' ')}>
+            <a href={href('essays/'+s.id)}><small>{s.id.toUpperCase()} · {s.units.map(id=>studies.find(u=>u.id===id)!.title[locale]).join(' / ')}</small>{s.question[locale]} →</a>
+          </li>)}
+      </ul>
+      <p role="status">{t('synthNoResults')}</p>
+    </>)}
+  </section>
   <p class="no-print"><a href={framework}>{t('framework')} ↗</a></p>
 </Base>
 <style>
 section {margin:2rem 0;scroll-margin:1rem}
 h2 small {font:1rem var(--sans);color:var(--muted)}
+ul {list-style:none;padding:0 .65rem;background:var(--sheet);border-top:3px solid var(--teal)}
+ul:has(li:not([hidden]))+p {display:none}
+li small {display:block;color:var(--brick);font:600 .95rem/1.4 var(--sans);margin-bottom:.3rem}
+select {display:block;max-width:100%;padding:.55rem;font:inherit;background:var(--sheet);color:inherit}
 ol {background:var(--sheet);padding:0 1.3rem 0 3rem;border-top:3px solid var(--brick)}
 li::marker {font:bold 1.2rem var(--serif);color:var(--brick)}
 li+li {border-top:1px solid var(--line)}
@@ -38,3 +65,15 @@ li a {display:block;padding:1rem .65rem;font:600 1.2rem/1.5 var(--serif);text-de
 li a:hover {text-decoration:underline}
 @media print {section+section {break-before:page}li a {font-size:12pt;padding-block:.75rem}}
 </style>
+
+<script>
+  const filter=document.querySelector<HTMLSelectElement>('#chapter-filter')!;
+  filter.closest('label')!.hidden=false;
+  function update() {
+    for (const row of document.querySelectorAll<HTMLElement>('[data-units]')) {
+      row.hidden=!!filter.value && !row.dataset.units!.split(' ').includes(filter.value);
+    }
+  }
+  filter.addEventListener('change',update);
+  window.addEventListener('pageshow',update);
+</script>
