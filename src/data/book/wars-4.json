@@ -1,65 +1,64 @@
 [
   {
     "en": {
-      "title": "The Holocaust",
+      "title": "The Holocaust and the Wannsee Conference",
       "link": "https://en.wikipedia.org/wiki/The_Holocaust",
       "revision": "1392333695",
       "paragraphs": [
         {
-          "text": "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs.",
+          "text": "After Germany invaded the Soviet Union in June 1941, mobile killing units, police and local collaborators shot entire Jewish communities. Killing operations at Chełmno began in December. Mass murder was already under way when senior officials met at Wannsee in January 1942 to coordinate the deportation and murder of European Jews.",
           "breakBefore": false
         },
         {
-          "text": "The Nazis developed their ideology based on racism and pursuit of \"living space\", and seized power in early 1933. Meant to force all German Jews to emigrate, regardless of means, the regime passed anti-Jewish laws, encouraged violence, and orchestrated a nationwide pogrom known as Kristallnacht in November 1938. After Germany's invasion of Poland in September 1939, occupation authorities began to establish ghettos to segregate Jews. Following the June 1941 invasion of the Soviet Union, 1.5 to 2 million Jews were murdered by German forces and local collaborators. The Nazis first targeted Jewish Red Army POWs and male civilians, but quickly escalated to murdering Jewish women and children.",
-          "breakBefore": false
-        },
-        {
-          "text": "By early 1942, following the Wannsee Conference presided over by Reinhard Heydrich, the Nazis' Final Solution was implemented to murder all Jews in Europe. Some historians note that Adolf Hitler frequently communicated major policy decisions verbally to Heinrich Himmler rather than through written directives. Victims were deported to extermination camps where those who had survived the trip were gassed, while others were sent to forced labor camps where many died from starvation, abuse, exhaustion, or being used as test subjects in experiments. Property belonging to murdered Jews was redistributed to the German occupiers and other non-Jews. The murder rate was most intense during Operation Reinhard from March 1942 to November 1943. Although the majority of Holocaust victims died in 1942, the mass murders continued until the end of the war in 1945.",
-          "breakBefore": false
-        },
-        {
-          "text": "Many Jewish survivors emigrated from Europe after the war. Relatively few Holocaust perpetrators faced criminal trials. Billions of dollars in reparations have been paid, although falling short of the losses suffered by the European Jews. The Holocaust has also been commemorated in museums, memorials, and culture. It is considered to be the single deadliest genocide in human history, and has become central to Western historical consciousness as a symbol of the ultimate human evil.",
+          "text": "Civil servants identified victims through records, rail authorities organised transports and guards prevented escape. Nazi Germany and its allies and collaborators murdered about six million Jews. Victims resisted through flight, hiding, clandestine documentation and armed uprisings.",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true,
+      "document": {
+        "link": "https://encyclopedia.ushmm.org/content/en/article/the-holocaust-and-world-war-ii-key-dates",
+        "label": "US Holocaust Memorial Museum chronology"
+      }
     },
     "zh-HK": {
-      "title": "納粹大屠殺",
+      "title": "猶太人大屠殺與萬湖會議",
       "link": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%A4%A7%E5%B1%A0%E6%AE%BA",
       "revision": "96200513",
       "paragraphs": [
         {
-          "text": "納粹大屠殺又稱猶太人大屠殺，指的是納粹德國及其協作國對近600萬猶太人進行的種族滅絕行動。當時全世界有1500萬猶太人，而歐洲總共有近900萬猶太人，其中近三分之二被害，包括近150萬兒童。一些學者稱大屠殺亦當涵蓋近500萬非猶太遇難者，由此總受害人數將達到近1,100萬人。屠殺發生於納粹德國、德佔歐洲地區及德國盟國所控區域。",
+          "text": "1941年六月德軍入侵蘇聯後，流動屠殺隊、警察和當地合作者槍殺整個社區的猶太人。海烏姆諾滅絕營於十二月開始殺人。1942年一月高級官員在萬湖會議上協調驅逐和殺害歐洲猶太人的工作時，大規模屠殺早已展開。",
           "breakBefore": false
         },
         {
-          "text": "1941年至1945年，納粹對歐洲諸種族及政治羣體展開迫害，猶太人遭到廣泛系統性屠殺，其規模為史上最大。在納粹黨領導及黨衞隊協調之下，德國所有政府部門、商業公司、民間團體均參與了大屠殺的相關事宜。其他受害的非猶太羣體包括波蘭人、其他斯拉夫人、蘇聯平民及蘇聯戰俘、羅姆人、共產黨人、同性戀者、共濟會成員、耶和華見證人及身心障礙者。德國與德國佔領區有近42,500個設施用於集中關押受害者，將其作為奴隸勞工使用，對其進行屠殺或其他反人權活動。參與執行大屠殺的總人數估計超過200,000人。",
-          "breakBefore": false
-        },
-        {
-          "text": "迫害與屠殺分階段進行，最終發展為「猶太人問題的最終解決方案」，對歐洲猶太人進行集體滅絕。最初德國政府通過法案（如《1935年紐倫堡法案》）以將猶太人自社會中排除出去。1933年起納粹開始建立一系列集中營，而在1939年第二次世界大戰爆發後開始建立猶太區。1941年，德國佔領蘇聯在東歐的大片領土，開始廣泛獲取新領土，別動隊在這些區域屠殺了近兩百萬猶太人、游擊隊員及其他羣體，手段普遍為大規模射殺。至1942年年末，受害者普遍乘火車前往滅絕營，若能在旅途中倖存，則將於毒氣室中遭系統性殺害。這一狀況一直持續至1945年4月至5月歐洲戰場尾聲階段。",
+          "text": "公務員查閱檔案識別受害者，鐵路部門調度列車，守衞阻止逃走。納粹德國及其盟友和合作者共殺害約六百萬猶太人。受迫害者以逃亡、藏匿、秘密保存記錄和武裝起義等方式反抗。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true,
+      "document": {
+        "link": "https://encyclopedia.ushmm.org/content/en/article/the-holocaust-and-world-war-ii-key-dates",
+        "label": "美國大屠殺紀念博物館大事年表"
+      }
     },
     "zh-CN": {
-      "title": "纳粹大屠杀",
+      "title": "犹太人大屠杀与万湖会议",
       "link": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%A4%A7%E5%B1%A0%E6%AE%BA",
       "revision": "96200513",
       "paragraphs": [
         {
-          "text": "纳粹大屠杀又称犹太人大屠杀，指的是纳粹德国及其协作国对近600万犹太人进行的种族灭绝行动。当时全世界有1500万犹太人，而欧洲总共有近900万犹太人，其中近三分之二被害，包括近150万儿童。一些学者称大屠杀亦当涵盖近500万非犹太遇难者，由此总受害人数将达到近1,100万人。屠杀发生于纳粹德国、德占欧洲地区及德国盟国所控区域。",
+          "text": "1941年六月德军入侵苏联后，流动屠杀队、警察和当地合作者枪杀整个社区的犹太人。海乌姆诺灭绝营于十二月开始杀人。1942年一月高级官员在万湖会议上协调驱逐和杀害欧洲犹太人的工作时，大规模屠杀早已展开。",
           "breakBefore": false
         },
         {
-          "text": "1941年至1945年，纳粹对欧洲诸种族及政治群体展开迫害，犹太人遭到广泛系统性屠杀，其规模为史上最大。在纳粹党领导及党衞队协调之下，德国所有政府部门、商业公司、民间团体均参与了大屠杀的相关事宜。其他受害的非犹太群体包括波兰人、其他斯拉夫人、苏联平民及苏联战俘、罗姆人、共产党人、同性恋者、共济会成员、耶和华见证人及身心障碍者。德国与德国占领区有近42,500个设施用于集中关押受害者，将其作为奴隶劳工使用，对其进行屠杀或其他反人权活动。参与执行大屠杀的总人数估计超过200,000人。",
-          "breakBefore": false
-        },
-        {
-          "text": "迫害与屠杀分阶段进行，最终发展为「犹太人问题的最终解决方案」，对欧洲犹太人进行集体灭绝。最初德国政府通过法案（如《1935年纽伦堡法案》）以将犹太人自社会中排除出去。1933年起纳粹开始建立一系列集中营，而在1939年第二次世界大战爆发后开始建立犹太区。1941年，德国占领苏联在东欧的大片领土，开始广泛获取新领土，别动队在这些区域屠杀了近两百万犹太人、游击队员及其他群体，手段普遍为大规模射杀。至1942年年末，受害者普遍乘火车前往灭绝营，若能在旅途中幸存，则将于毒气室中遭系统性杀害。这一状况一直持续至1945年4月至5月欧洲战场尾声阶段。",
+          "text": "公务员查阅档案识别受害者，铁路部门调度列车，守卫阻止逃走。纳粹德国及其盟友和合作者共杀害约六百万犹太人。受迫害者以逃亡、藏匿、秘密保存记录和武装起义等方式反抗。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true,
+      "document": {
+        "link": "https://encyclopedia.ushmm.org/content/en/article/the-holocaust-and-world-war-ii-key-dates",
+        "label": "美国大屠杀纪念博物馆大事年表"
+      }
     }
   },
   {
@@ -69,18 +68,15 @@
       "revision": "1391477594",
       "paragraphs": [
         {
-          "text": "On 6 and 9 August 1945, the United States detonated two atomic bombs over the Japanese cities of Hiroshima and Nagasaki, respectively, during the final days of World War II. The aerial bombings killed 150,000 to 246,000 people, most of whom were civilians, and remain the first and only uses of nuclear weapons in an armed conflict.",
+          "text": "By summer 1945 blockade and incendiary raids had devastated Japanese cities. The United States dropped atomic bombs on Hiroshima on 6 August and Nagasaki on 9 August. Blast, heat and radiation killed civilians on a vast scale. Survivors faced illness and discrimination long after the war.",
           "breakBefore": false
         },
         {
-          "text": "In the final year of World War II, the Allies prepared for a costly invasion of the Japanese mainland. This undertaking was preceded by a conventional bombing and firebombing campaign that devastated 64 Japanese cities, including an operation on Tokyo. The war in Europe concluded when Germany surrendered on 8 May 1945, and the Allies turned their full attention to the Pacific War. By July 1945, the Allies' Manhattan Project had produced two types of atomic bombs: \"Little Boy\", an enriched uranium gun-type fission weapon, and \"Fat Man\", a plutonium implosion-type nuclear weapon. The 509th Composite Group of the U.S. Army Air Forces was trained and equipped with the specialized Silverplate version of the Boeing B-29 Superfortress, and deployed to Tinian in the Mariana Islands. The Allies called for the unconditional surrender of the Imperial Japanese Armed Forces in the Potsdam Declaration on 26 July 1945, the alternative being \"prompt and utter destruction\". The Japanese government ignored the ultimatum. Japan announced its surrender to the Allies on 15 August, six days after the bombing of Nagasaki and the Soviet Union's declaration of war against Japan and invasion of Manchuria. The Japanese government signed an instrument of surrender on 2 September, ending the war.",
-          "breakBefore": false
-        },
-        {
-          "text": "The consent of the United Kingdom was obtained for the bombing, as was required by the Quebec Agreement, and orders were issued on 25 July by General Thomas T. Handy, the acting chief of staff of the U.S. Army, for atomic bombs to be used on Hiroshima, Kokura, Niigata, and Nagasaki. These targets were chosen because they were large urban areas that also held significant military facilities. On 6 August, a Little Boy was dropped on Hiroshima. Three days later, a Fat Man was dropped on Nagasaki. Over the next two to four months, the effects of the atomic bombings killed 90,000 to 166,000 people in Hiroshima and 60,000 to 80,000 people in Nagasaki; roughly half the deaths occurred on the first day. For months afterward, many people continued to die from the effects of burns, radiation sickness, and other injuries, compounded by illness and malnutrition. Despite Hiroshima's sizable military garrison, estimated at 24,000 troops, some 90% of the dead were civilians.",
+          "text": "Between the bombings the Soviet Union declared war on Japan and then attacked Japanese forces in Manchuria. Japanese hopes of Soviet mediation collapsed. The emperor announced surrender on 15 August. The proximity of these shocks complicates attempts to isolate the effect of either bomb.",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     },
     "zh-HK": {
       "title": "廣島與長崎原子彈爆炸",
@@ -88,22 +84,15 @@
       "revision": "95424621",
       "paragraphs": [
         {
-          "text": "廣島與長崎原子彈爆炸發生在第二次世界大戰末期，美軍在1945年8月6日與8月9日，分別在日本的廣島市和長崎市各投下一枚原子彈，造成數十萬日本平民死亡。這是人類有史以來至今唯二在戰爭中使用核武器的轟炸行動，並促使日本投降及第二次世界大戰全面結束。",
+          "text": "至1945年夏，封鎖和燃燒彈空襲已重創日本城市。美國於八月六日和九日分別向廣島和長崎投下原子彈。衝擊波、高溫和輻射奪去大批平民性命，倖存者戰後長期面對疾病和歧視。",
           "breakBefore": false
         },
         {
-          "text": "盟軍在空襲日本多個月後，準備進行沒落行動以進攻日本本土。雖然二戰歐洲戰場於1945年5月8日德國投降後結束，但作為二戰亞洲戰場的太平洋戰爭仍在進行。1945年7月26日，中、美、英三國發表《波茨坦公告》要求日本無條件投降，但日本政府對此並未表明態度。美國考慮到倘若強行登陸日本，可能會導致巨大的人員傷亡，以及蘇聯對日本宣戰後可能會從日本北部登陸而導致日本分裂，於是計劃採用曼哈頓計劃中成功製造的核武器，並分別於8月6日及9日在廣島與長崎投下原子彈。廣島約有90,000人－166,000人因核爆而死亡，長崎則有60,000人－80,000人死亡。有中國大陸、台灣、東南亞、美國、德國、俄羅斯等地僑民在原子彈爆炸事件中傷亡。",
+          "text": "兩次轟炸之間，蘇聯對日宣戰，隨即進攻中國東北的日軍。日本寄望蘇聯居中調停的打算落空。八月十五日天皇廣播宣布投降。多項打擊接踵而來，難以單獨衡量每枚原子彈對投降決定的影響。",
           "breakBefore": false
-        },
-        {
-          "text": "長崎遭受核彈轟炸後6天，也就是1945年8月15日，日本宣佈無條件投降，並於1945年9月2日簽署《降伏文書》，象徵着第二次世界大戰正式結束。影響所及導致日本政府於1967年宣佈非核三原則，聲明其不擁有、不生產、不引進核武器。",
-          "breakBefore": false
-        },
-        {
-          "text": "同日，聯合戰爭委員會遞交給參謀長聯席會議的研究報告亦指出，奧林匹克作戰將造成13萬至22萬美軍傷亡，死亡人數約25,000至46,000人之間。 美國陸軍參謀長喬治·馬歇爾與五星上將道格拉斯·麥克阿瑟之後亦在相關文件上簽署，承認並同意這項傷亡估算。",
-          "breakBefore": true
         }
-      ]
+      ],
+      "original": true
     },
     "zh-CN": {
       "title": "广岛与长崎原子弹爆炸",
@@ -111,22 +100,15 @@
       "revision": "95424621",
       "paragraphs": [
         {
-          "text": "广岛与长崎原子弹爆炸发生在第二次世界大战末期，美军在1945年8月6日与8月9日，分别在日本的广岛市和长崎市各投下一枚原子弹，造成数十万日本平民死亡。这是人类有史以来至今唯二在战争中使用核武器的轰炸行动，并促使日本投降及第二次世界大战全面结束。",
+          "text": "至1945年夏，封锁和燃烧弹空袭已重创日本城市。美国于八月六日和九日分别向广岛和长崎投下原子弹。冲击波、高温和辐射夺去大批平民性命，幸存者战后长期面对疾病和歧视。",
           "breakBefore": false
         },
         {
-          "text": "盟军在空袭日本多个月后，准备进行没落行动以进攻日本本土。虽然二战欧洲战场于1945年5月8日德国投降后结束，但作为二战亚洲战场的太平洋战争仍在进行。1945年7月26日，中、美、英三国发表《波茨坦公告》要求日本无条件投降，但日本政府对此并未表明态度。美国考虑到倘若强行登陆日本，可能会导致巨大的人员伤亡，以及苏联对日本宣战后可能会从日本北部登陆而导致日本分裂，于是计划采用曼哈顿计划中成功制造的核武器，并分别于8月6日及9日在广岛与长崎投下原子弹。广岛约有90,000人－166,000人因核爆而死亡，长崎则有60,000人－80,000人死亡。有中国大陆、台湾、东南亚、美国、德国、俄罗斯等地侨民在原子弹爆炸事件中伤亡。",
+          "text": "两次轰炸之间，苏联对日宣战，随即进攻中国东北的日军。日本寄望苏联居中调停的打算落空。八月十五日天皇广播宣布投降。多项打击接踵而来，难以单独衡量每枚原子弹对投降决定的影响。",
           "breakBefore": false
-        },
-        {
-          "text": "长崎遭受核弹轰炸后6天，也就是1945年8月15日，日本宣布无条件投降，并于1945年9月2日签署《降伏文书》，象征着第二次世界大战正式结束。影响所及导致日本政府于1967年宣布非核三原则，声明其不拥有、不生产、不引进核武器。",
-          "breakBefore": false
-        },
-        {
-          "text": "同日，联合战争委员会递交给参谋长联席会议的研究报告亦指出，奥林匹克作战将造成13万至22万美军伤亡，死亡人数约25,000至46,000人之间。 美国陆军参谋长乔治·马歇尔与五星上将道格拉斯·麦克阿瑟之后亦在相关文件上签署，承认并同意这项伤亡估算。",
-          "breakBefore": true
         }
-      ]
+      ],
+      "original": true
     }
   }
 ]
