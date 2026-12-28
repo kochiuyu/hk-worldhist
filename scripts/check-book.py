@@ -26,6 +26,38 @@ def compare(rows, item):
     assert len(actual) == 2 and all(abs(a-b) < .00051 for a, b in zip(actual, expected)), item['id']
 
 
+def check_tools(page, row, lang):
+    page.locator('#interpretation summary').click()
+    assert row['interpretation']['answer'][lang] in page.locator('#interpretation').inner_text()
+    draft = 'Student draft <1>'
+    page.locator('textarea').first.fill(draft)
+    for i, target in enumerate(('table', 'figure', 'figure')):
+        button = page.locator('[data-review]').nth(i)
+        button.click()
+        viewer = page.locator('dialog')
+        assert viewer.is_visible() and viewer.locator(target).count() == (1 if i == 0 else 2)
+        assert viewer.evaluate('dialog => dialog.scrollWidth <= dialog.clientWidth'), page.url
+        assert not viewer.locator('[id]').count()
+        if i == 1:
+            page.keyboard.press('Escape')
+        else:
+            viewer.locator('button').click()
+        assert button.evaluate('b => b === document.activeElement')
+    assert page.locator('textarea').first.input_value() == draft
+    page.evaluate('window.print=()=>{}')
+    for mode in ('paper', 'key', 'responses'):
+        page.locator('[data-output=' + mode + ']').click()
+        page.emulate_media(media='print')
+        assert page.locator('#interpretation:visible,#readings:visible').count() == 0
+        assert page.locator('.scheme').is_visible() == (mode == 'key')
+        assert page.locator('.writing:visible').count() == (3 if mode == 'paper' else 0)
+        assert (draft in page.locator('body').inner_text()) == (mode == 'responses')
+        page.evaluate('window.dispatchEvent(new Event("afterprint"))')
+        page.emulate_media(media='screen')
+        assert not page.locator('#exercise details[open]').count()
+        assert page.locator('textarea').first.input_value() == draft
+
+
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(executable_path=environ.get('CHROMIUM_PATH'))
     page = browser.new_page()
@@ -63,13 +95,17 @@ with sync_playwright() as playwright:
             assert page.locator('tbody tr').count() == len(row['years'])
             assert page.locator('.reading').count() == 2
             assert page.locator('details[open]').count() == 0
+            assert row['interpretation']['question'][lang] in page.locator('#weigh').inner_text()
+            if row['id'] in ['origins-1', 'civic-4', 'japan-4', 'health-5']:
+                check_tools(page, row, lang)
             page.locator('.chart summary').click()
             assert page.locator('.bar:visible').count() == len(row['years']) * len(row['places'])
             assert row['visual']['question'][lang] in page.locator('#exercise').inner_text()
             page.locator('#exercise summary').click()
             compare(page.locator('#exercise details > p').all_text_contents(), row)
             assert row['visual']['answer'][lang] in page.locator('#exercise details').inner_text()
-            page.locator('select:visible').last.wait_for()
+            assert row['interpretation']['answer'][lang] in page.locator('#exercise details').inner_text()
+            assert page.locator('#exercise select:visible').count() == 6
             page.locator('#exercise select').evaluate_all('''els=>els.forEach(s=>{
                 s.selectedIndex=s.length-1;
                 s.dispatchEvent(new Event('change'));

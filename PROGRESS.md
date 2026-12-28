@@ -89,3 +89,9 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Added 73 annotated essays in 723e74a, using dated lesson evidence and new framing. Expanded each of the 20 chapter investigations to a 15-mark set in a0730d3. Added three further short arguments per chapter with associated questions in 9be1237. Publication checks compared the English, Traditional Chinese and Simplified Chinese public pages with the corresponding local builds.
 - Added a chapter finder, 100 individual visual interpretation tasks and 100 charts. The data exercises compare signed percentages, signed differences, absolute gaps, ratios and ranges. The separate causation prompt asks students to identify the limits of a numerical inference.
 - The browser checks in scripts/check-book.py cover chapter navigation, study search, chart disclosure, visual questions, answer keys, self-marking and narrow layouts. The checks in scripts/check-dbq.py cover chapter investigations and essay filters, scoring and sample print modes.
+
+## Comparing evidence and evaluating interpretations
+
+- Revised the study questions for use outside their chapter context. The 100 studies now pair the dated accounts before the extended readings. Each adds a question testing an interpretation and a worked explanation in English, Traditional Chinese and Simplified Chinese.
+- Added source review from the answer area, previous and next links within a chapter, an eight-mark question with four separate criteria and printable papers, marking keys and student responses.
+- Updated the content checks for distinct interpretation questions and explanations. Extended the Chromium checks to exercise the source viewer, focus restoration, retained drafts, answer disclosure and print modes.

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
+import PaperTools from '../components/PaperTools.astro';
 import SourceCredit from '../components/SourceCredit.astro';
 import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
@@ -16,7 +17,9 @@ const href=(path:string)=>localeHref(locale,path,base);
 const unit=getStudy(item.unit);
 const back=href('senior/'+item.unit)+'#chapters';
 const readings=await getReadings(item.id,locale);
-const next=lessons[lessons.findIndex(x=>x.id===item.id)+1];
+const index=lessons.findIndex(x=>x.id===item.id);
+const previous=lessons[index-1];
+const next=lessons[index+1];
 const years=item.years;
 const [dataset,credit]=measures[item.measure];
 const comparison=compareSeries(item,locale);
@@ -25,45 +28,75 @@ const maxIndex=Math.max(...indexed.flat());
 const plans=paragraphs.filter(p=>p.refs.includes(item.id));
 const format=(v:number)=>v.toLocaleString(locale,{maximumFractionDigits:1});
 const letters=locale==='en'?['A','B','C']:['甲','乙','丙'];
-const questions=[t(comparison.question),t('bookImageHint')+' '+item.visual.question[locale],item.question[locale]+' '+t('bookEvidence')];
+const questions=[
+  t(comparison.question),
+  t('bookImageHint')+(locale==='en'?' ':'')+item.visual.question[locale],
+  item.question[locale]
+];
 const marks=[3,4,8];
+const rubric=[
+  {part:1,key:'bookRubric1',max:3},
+  {part:2,key:'bookImageMark',max:4},
+  ...['bookFirstMark','bookSecondMark','bookLinkMark','bookVerdictMark'].map(key=>({part:3,key,max:2}))
+];
+const check=item.interpretation;
 ---
 <Base {locale} current="senior" title={item.question[locale]} description={item.notes[0][locale]}>
-  <Crumbs {locale} items={[{href:href('senior'),label:t('seniorTitle')},{href:back,label:unit.title[locale]},{label:item.dates.join(' / ')}]}/>
+  <Crumbs {locale} items={[{href:href('senior'),label:t('seniorTitle')},{href:back,label:unit.title[locale]},{label:[...new Set(item.dates)].join(' / ')}]}/>
   <article>
     <div class="kicker">{unit.grade.toUpperCase()} · {t(scope(unit))} · {t('bookTitle')} {item.id.split('-')[1]} / 5</div>
     <h1>{item.question[locale]}</h1>
-    <nav class="no-print jump">
-      <a href="#source-0">{t('bookRead')}</a>
+    <nav class="no-print jump" aria-label={t('bookTitle')}>
+      <a href="#comparison">{t('bookDocuments')}</a>
+      <a href="#interpretation">{t('bookTest')}</a>
+      <a href="#readings">{t('bookMore')}</a>
       <a href="#data">{t('bookData')}</a>
       <a href="#exercise">{t('bookExercise')} ↓</a>
     </nav>
-    <p class="note">{t('bookGuide')}</p>
-    {readings.map((r,i)=>{
-      const pic=item.images[i];
-      return <section id={'source-'+i}>
-        <div class="feature">
-          <div>
-            <div class="kicker">{letters[i]} · {item.dates[i]}</div>
-            <h2>{r.title}</h2>
-            <p>{item.notes[i][locale]}</p>
-          </div>
+    <div class="pair" id="comparison">
+      {readings.map((r,i)=>{
+        const pic=item.images[i];
+        return <section id={'source-'+i} class="source">
+          <div class="kicker">{letters[i]} · {item.dates[i]}</div>
+          <h2>{r.title}</h2>
+          <p>{item.notes[i][locale]}</p>
           <figure>
             <a href={base+pic.src} target="_blank" rel="noopener"><img src={base+pic.src} width={pic.width} height={pic.height} alt={pic.title[locale]}/></a>
             <figcaption>{pic.title[locale]}<br/><small><SourceCredit picture={pic} {locale}/></small></figcaption>
           </figure>
-        </div>
-        <div class="reading">
-          <p class="kicker">{t('bookMore')} · {r.title}</p>
+          <a class="read-link no-print" href={'#reading-'+i}>{t('bookMore')} · {letters[i]} ↓</a>
+        </section>
+      })}
+    </div>
+    <aside id="interpretation">
+      <div class="kicker">{t('bookTest')}</div>
+      <h2>{check.question[locale]}</h2>
+      <p class="note">{t('bookRecall')}</p>
+      <details>
+        <summary>{t('bookExplain')}</summary>
+        <p>{check.answer[locale]}</p>
+        <a class="no-print" href="#exercise">{t('bookExercise')} ↓</a>
+      </details>
+    </aside>
+    <section id="readings">
+      <h2>{t('bookMore')}</h2>
+      <p class="note">{t('bookViews')}</p>
+      {readings.map((r,i)=>
+        <div class="reading" id={'reading-'+i}>
+          <h3>{letters[i]} · {r.title}</h3>
           <p class="credit">{r.revision?<>
             {t('bookEdition')} <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ·
             <a href={r.link}>{t('bookRevision')}</a> · <a href={r.link+'?oldid='+r.revision}>{t('bookOriginal')} #{r.revision}</a>
           </>:<a href={r.link}>{t('bookWho')} ↗</a>}</p>
           {r.paragraphs.map(p=><p>{p.breakBefore && <span class="ellipsis">[…] </span>}{p.text}</p>)}
+          <nav class="jump no-print">
+            <a href="#comparison">↑ {t('bookBack')}</a>
+            <a href="#exercise">{t('bookExercise')} ↓</a>
+          </nav>
         </div>
-      </section>
-    })}
-    <section id="data">
+      )}
+    </section>
+    <section id="data" class="data-panel">
       <p class="kicker">{letters[2]} · {t('bookData')} · {years[0]}–{years.at(-1)}</p>
       <h2>{t('book'+item.measure)}</h2>
       <div class="feature">
@@ -102,14 +135,22 @@ const marks=[3,4,8];
       </details>
       <p class="credit">{t('bookMap')} <a href={'https://ourworldindata.org/grapher/'+dataset}>{credit} ↗</a></p>
     </section>
-    <section id="exercise">
+    <section id="exercise" data-paper>
       <div class="kicker">{t('dbqNotice')} · 15 {t('dbqMark')} · 30 {t('dbqTime')}</div>
       <h2>{t('bookExercise')}</h2>
       <p class="note no-print">{t('dbqPrivacy')}</p>
-      {questions.map((q,i)=><label>{i+1}. {q} ({marks[i]})
-        <textarea rows={marks[i]} autocomplete="off" class="no-print" placeholder={t('dbqDraft')}></textarea><span class="copy"></span>
-      </label>)}
-      <details>
+      <PaperTools {locale}/>
+      {questions.map((q,i)=><div class="part">
+        <h3 id={'question-'+i}>{i+1}. {q} ({marks[i]})</h3>
+        {i===2 && <div id="weigh"><p>{t('bookMethod')}</p><p><strong>{check.question[locale]}</strong></p></div>}
+        <button type="button" class="review secondary no-print" data-review={i===0?'data':'comparison'} hidden>
+          {t('bookCheckSource')} · {i===0?letters[2]:letters.slice(0,2).join(' / ')}
+        </button>
+        <textarea rows={marks[i]} class="no-print" aria-labelledby={'question-'+i} aria-describedby={i===2?'weigh':undefined} autocomplete="off" placeholder={t('dbqDraft')}></textarea>
+        <div class="writing" aria-hidden="true">{Array.from({length:marks[i]*2},()=><div></div>)}</div>
+        <p class="response-copy"></p>
+      </div>)}
+      <details class="scheme">
         <summary>{t('bookReveal')}</summary>
         <h3>1 · {t('bookInterpret')}</h3>
         {comparison.equations.map(eq=><p>{eq}</p>)}
@@ -118,46 +159,91 @@ const marks=[3,4,8];
         <p>{item.visual.answer[locale]}</p>
         <h3>3 · {t('bookPoint')}</h3>
         {item.notes.map((n,i)=><p><b>{item.dates[i]} · </b>{n[locale]}</p>)}
+        <h4>{t('bookWeigh')}</h4>
+        <p>{check.answer[locale]}</p>
+        <h4>{t('bookDecision')}</h4>
         <p>{item.judgement[locale]}</p>
         <h3>{t('dbqScheme')}</h3>
-        {marks.map((m,i)=><label class="score"><span>({m}) {t(i===1?'bookImageMark':'bookRubric'+(i+1))}</span><select hidden class="no-print">{Array.from({length:m+1},(_,v)=><option value={v}>{v} / {m}</option>)}</select></label>)}
+        <p>{t('bookTip')}</p>
+        {rubric.map(c=><label class="score">
+          <span><strong>{c.part}. </strong>{t(c.key)} ({c.max})</span>
+          <select hidden class="no-print">{Array.from({length:c.max+1},(_,v)=><option value={v}>{v} / {c.max}</option>)}</select>
+        </label>)}
         <output hidden class="no-print">{t('dbqScore')} <b>0</b> / 15</output>
         <h3>{t('bookExtension')}</h3>
         <p>{t('bookTrust')}</p>
         <p>{t('bookLimit'+item.measure)} {t('bookBench'+item.measure)}</p>
       </details>
     </section>
+    <dialog class="no-print" aria-label={t('bookCheckSource')}>
+      <form method="dialog"><button type="submit" autofocus>← {t('bookReturn')}</button></form>
+      <div class="reference"></div>
+    </dialog>
     {plans.length>0 && <section class="no-print">
       <h2>{t('bookMatch')}</h2>
       {plans.map(p=><p><a href={href('essays/'+p.id)}>{p.id.toUpperCase()} · {p.question[locale]} →</a></p>)}
     </section>}
     <nav class="page-actions no-print">
       <a href={back}>← {unit.title[locale]}</a>
-      {next?.unit===item.unit && <a href={href(pathFor(next))}>{next.question[locale]} →</a>}
+      {previous?.unit===item.unit && <a href={href(pathFor(previous))}>← {t('bookPrevious')} · {previous.question[locale]}</a>}
+      {next?.unit===item.unit && <a href={href(pathFor(next))}>{t('bookNext')} · {next.question[locale]} →</a>}
       <a href={href('senior/'+item.unit)+'#investigation'}>{t('investigation')} →</a>
       <button type="button" data-print>{t('print')}</button>
     </nav>
   </article>
 </Base>
 <script>
-window.addEventListener("beforeprint",()=>{
-  document.querySelectorAll<HTMLTextAreaElement>("#exercise textarea").forEach(el=>{el.nextElementSibling!.textContent=el.value;});
-});
-const score=document.querySelector<HTMLOutputElement>('#exercise output')!;
-const inputs=[...document.querySelectorAll<HTMLSelectElement>('#exercise select')];
-const update=()=>score.querySelector('b')!.textContent=String(inputs.reduce((n,el)=>n+Number(el.value),0));
-score.hidden=false;
-for(const el of inputs){el.hidden=false;el.addEventListener('change',update)}
-window.addEventListener('pageshow',update);
+  const viewer=document.querySelector<HTMLDialogElement>('article dialog')!;
+  const reference=viewer.querySelector<HTMLElement>('.reference')!;
+  if (typeof viewer.showModal==='function') {
+    document.querySelectorAll<HTMLButtonElement>('[data-review]').forEach(button=>{
+      button.hidden=false;
+      button.addEventListener('click',()=>{
+        const copy=document.getElementById(button.dataset.review!)!.cloneNode(true) as HTMLElement;
+        copy.removeAttribute('id');
+        copy.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
+        copy.querySelectorAll('.read-link').forEach(el=>el.remove());
+        reference.replaceChildren(copy);
+        viewer.showModal();
+        viewer.scrollTop=0;
+      });
+    });
+    viewer.addEventListener('close',()=>reference.replaceChildren());
+  }
 </script>
 <style>
 article{max-width:62rem;margin:auto}
-h1{font-size:clamp(1.9rem,4vw,3rem)}
+h1{font-size:clamp(1.8rem,4vw,2.8rem);text-wrap:balance}
+h3{font-size:1.34rem;line-height:1.35}
+h4{color:var(--brick);margin-bottom:.45rem}
+h4+p{margin-top:0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.2rem 0;scroll-margin:1rem}
+.source{display:flex;flex-direction:column;overflow-wrap:anywhere;padding-bottom:.25rem}
+.source p{margin-top:0}
+.source figure{margin-top:auto}
+.source img{height:clamp(12rem,24vw,17rem)}
+.read-link{font-weight:bold;margin-top:.65rem}
+#interpretation{background:var(--sheet);border-left:4px solid var(--brick);padding:1.25rem;margin:1.3rem auto 2rem;scroll-margin:1rem}
+#interpretation details{padding:0;border:0}
+#interpretation p{max-width:72ch;margin:.75rem 0}
+#readings{max-width:48rem;margin:auto;padding-bottom:0}
+.reading{scroll-margin:1.5rem}
+dialog{width:min(64rem,calc(100% - 1rem));max-width:100%;max-height:85dvh;background:var(--paper);color:inherit;border:0;padding:0 1rem 1rem;overscroll-behavior:contain}
+dialog::backdrop{background:rgb(10 30 34 / .62)}
+dialog form{background:var(--paper);position:sticky;top:0;padding:.6rem 0;z-index:1;border-bottom:1px solid var(--line)}
+dialog .pair{margin:0}
+.review{font-size:.95rem}
+.part{padding:1rem 0}
+.part+.part{border-top:1px solid var(--line)}
+.part h3{margin:0 0 .8rem}
+#weigh{border-left:3px solid var(--brick);padding-left:1rem}
+#weigh p{margin:.45rem 0}
+.writing,.response-copy{display:none}
 h2{font-size:1.6rem;margin:.5rem 0 1rem}
 .jump{display:flex;gap:.5rem 1.3rem;flex-wrap:wrap;font-weight:bold}
 section{border-top:3px solid var(--teal);padding:1.4rem 0;scroll-margin:1rem}
-.feature{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1.4rem;align-items:center}
-#data .feature{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.feature{display:grid;gap:1.4rem;align-items:center}
+.data-panel .feature{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
 p{line-height:1.8}
 figure{margin:0;background:var(--sheet);border:1px solid var(--line)}
 img,svg{display:block;width:100%;height:auto}
@@ -184,7 +270,35 @@ summary{cursor:pointer;color:var(--teal);font-weight:bold}
 .score{display:flex;align-items:center;justify-content:space-between;gap:.8rem;font-weight:400}
 select{padding:.35rem;font:inherit}
 output{font-weight:bold;color:var(--brick)}
-@media(max-width:48rem){.feature,#data .feature{grid-template-columns:minmax(0,1fr)}}
-.copy{display:none}
-@media print{.copy{display:block;white-space:pre-wrap;overflow-wrap:anywhere;font-weight:400}.feature,#data .feature{grid-template-columns:1fr 1fr;break-inside:avoid}p{line-height:1.45}img{max-height:6cm}.reading{margin:1rem auto}details:not([open]){display:none}}
+@media(max-width:48rem){
+  .pair,.data-panel .feature{grid-template-columns:minmax(0,1fr)}
+  dialog{padding-inline:.65rem}
+  dialog table{font-size:.74rem}
+  dialog th,dialog td{padding-inline:.1rem}
+}
+@media print{
+  h1{font-size:17pt;margin:.5rem 0}
+  .data-panel .feature,.pair{grid-template-columns:1fr 1fr;gap:.9rem;break-inside:avoid}
+  .pair,section,#exercise{margin:.4rem auto;padding:.4rem 0}
+  .source{padding:.45rem 0}
+  .source img{height:4.2cm}
+  .data-panel svg{max-height:4.6cm}
+  table,td,th,figcaption,.credit,.note{font-size:9pt;padding:.2rem}
+  h2,h3{font-size:13pt;margin:.3rem 0}
+  p,.source p{line-height:1.45;margin:.35rem 0}
+  .reading{margin:1rem auto}
+  #exercise:not([data-mode="key"]) .scheme, .scheme summary, article:has([data-mode]) :is(#readings,#interpretation,.chart){display:none!important}
+  .scheme{border:0;padding:0}
+  .score,.part h3,h4{break-inside:avoid}
+  .score{margin:.55rem 0}
+  .part{padding:.65rem 0}
+  [data-mode="responses"] .response-copy{display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+  [data-mode="paper"] .writing{display:block}
+  .writing div{height:.95cm;border-bottom:1px solid #999;break-inside:avoid}
+  [data-mode="paper"] .part{break-inside:avoid}
+  thead{background:white;color:black;border-top:2px solid black}
+  th,td{border-bottom:1px solid #666}
+  .scheme h4{break-after:avoid}
+  #exercise[data-mode]{break-before:page}
+}
 </style>

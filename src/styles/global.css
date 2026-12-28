@@ -281,6 +281,8 @@ input[type="checkbox"] {
   accent-color: var(--teal);
 }
 
+/* A mark selector sits next to its criterion, including on narrow screens. */
+.scheme select { width: 5.6rem; flex: 0 0 auto; }
 [hidden] { display: none !important; }
 
 .filters {

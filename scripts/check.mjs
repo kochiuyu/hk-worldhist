@@ -743,6 +743,7 @@ for (const m of seniorMaps) {
 const textbook = readJson('src/data/textbook.json');
 const bookPhotos = new Set();
 const imageQuestions = new Set();
+const interpretations = new Set();
 walkLocalized(textbook, 'textbook');
 for (const row of textbook) {
   const id = row.id;
@@ -754,6 +755,17 @@ for (const row of textbook) {
       !['percent','delta','gap','ratio','range'].includes(row.comparison) ||
       imageQuestions.has(row.visual.question.en)) fail('Invalid visual exercise '+id);
   imageQuestions.add(row.visual.question.en);
+  const probe = row.interpretation;
+  if (!probe || !isLocalized(probe.question) || !isLocalized(probe.answer) ||
+      LOCALES.some(l=>probe.question[l]===row.question[l] || probe.answer[l]===row.judgement[l] ||
+        interpretations.has(probe.question[l]) || interpretations.has(probe.answer[l]))) {
+    fail('Check interpretation question and explanation '+id);
+  } else {
+    for (const l of LOCALES) {
+      interpretations.add(probe.question[l]);
+      interpretations.add(probe.answer[l]);
+    }
+  }
   const readings = readJson('src/data/book/'+id+'.json');
   if (readings.length!==2) fail('Missing paired readings in '+id);
   for (const [n,reading] of readings.entries()) for (const lang of LOCALES) {

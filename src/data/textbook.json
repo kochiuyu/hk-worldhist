@@ -3,9 +3,9 @@
     "id": "origins-1",
     "unit": "origins",
     "question": {
-      "en": "Who gained from linking the Atlantic economies?",
-      "zh-HK": "誰從大西洋經濟聯繫中得益？",
-      "zh-CN": "谁从大西洋经济联系中得益？"
+      "en": "Who gained most from the growth of Atlantic trade after 1492?",
+      "zh-HK": "1492年後大西洋貿易發展，哪些群體獲益最多？",
+      "zh-CN": "1492年后大西洋贸易发展，哪些群体获益最多？"
     },
     "dates": [
       "1492",
@@ -134,15 +134,27 @@
         "zh-CN": "重建船身说明远洋载货的可能，图表列出运送物。两者均未说航班频率及谁控制货物，可查港口货单。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Could new markets also benefit Indigenous producers?",
+        "zh-HK": "新市場也能令原住民生產者受惠嗎？",
+        "zh-CN": "新市场也能令原住民生产者受惠吗？"
+      },
+      "answer": {
+        "en": "Potosí needed maize, cloth and llamas. Some Indigenous traders earned income supplying the mining town. From the 1570s the colonial mita also obliged designated communities to send workers there. A family selling food and a family losing a worker for months could experience the same silver boom very differently.",
+        "zh-HK": "波托西需要玉米、布匹和駱馬。部分原住民商人靠供應礦城賺錢。可是從1570年代起，殖民政府的輪役制也強制指定社群派人到礦區。出售糧食的家庭與失去勞動力數月的家庭，對同一場白銀熱潮可以有截然不同的經歷。",
+        "zh-CN": "波托西需要玉米、布匹和骆马。部分原住民商人靠供应矿城赚钱。可是从1570年代起，殖民政府的轮役制也强制指定社群派人到矿区。出售粮食的家庭与失去劳动力数月的家庭，对同一场白银热潮可以有截然不同的经历。"
+      }
+    }
   },
   {
     "id": "origins-2",
     "unit": "origins",
     "question": {
-      "en": "Did declarations of rights transfer power to ordinary people?",
-      "zh-HK": "權利宣言有否把權力交給平民？",
-      "zh-CN": "权利宣言有否把权力交给平民？"
+      "en": "How far did the American and French revolutions give ordinary people a political voice?",
+      "zh-HK": "美國革命與法國大革命在多大程度上擴大了平民的參政權？",
+      "zh-CN": "美国革命与法国大革命在多大程度上扩大了平民的参政权？"
     },
     "dates": [
       "1776",
@@ -275,15 +287,27 @@
         "zh-CN": "告示向须遵守者传达税务措施。画家选择如何描绘群众及堡垒。须先对照目击记录才可据图断定个别行动。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Could people excluded from elections still use declarations of rights to gain power?",
+        "zh-HK": "被排除於選舉之外的人能否利用權利宣言爭取權力？",
+        "zh-CN": "被排除于选举之外的人能否利用权利宣言争取权力？"
+      },
+      "answer": {
+        "en": "In 1791 Olympe de Gouges recast the French declaration to claim political equality for women. The existing language of universal rights gave her a public standard against which to challenge exclusion. Women gained a stronger argument for citizenship even as the franchise remained male.",
+        "zh-HK": "1791年，德古熱仿照法國《人權宣言》撰寫《婦女和女性公民權利宣言》，爭取男女政治平等。普遍權利成為她公開質疑排斥婦女的準則。即使選舉權仍限於男性，婦女爭取公民權已有更有力的理據。",
+        "zh-CN": "1791年，德古热仿照法国《人权宣言》撰写《妇女和女性公民权利宣言》，争取男女政治平等。普遍权利成为她公开质疑排斥妇女的准则。即使选举权仍限于男性，妇女争取公民权已有更有力的理据。"
+      }
+    }
   },
   {
     "id": "origins-3",
     "unit": "origins",
     "question": {
-      "en": "Why did industrialisation change the geography of work?",
-      "zh-HK": "工業化為何改變工作地點的分布？",
-      "zh-CN": "工业化为何改变工作地点的分布？"
+      "en": "Why did industrialisation change where people worked in Britain?",
+      "zh-HK": "工業化為何改變了英國人的工作地點？",
+      "zh-CN": "工业化为何改变了英国人的工作地点？"
     },
     "dates": [
       "1769",
@@ -416,15 +440,27 @@
         "zh-CN": "手织机版画呈现技工工作，铁路显示运输机械化。两者功能不同。可比较历年织布工资册查手织就业何时下降。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Did factories have to grow in large cities?",
+        "zh-HK": "工廠是否必須在大城市發展？",
+        "zh-CN": "工厂是否必须在大城市发展？"
+      },
+      "answer": {
+        "en": "Arkwright opened his mill at Cromford in 1771 to exploit reliable water power. Workers moved to a village where the mill owner provided housing. As steam spread, manufacturers could give more weight to coal supplies, transport and urban labour markets. The source of power changed the advantages of particular sites.",
+        "zh-HK": "1771年，阿克萊特利用穩定水力在克羅姆福德設廠。工人遷入廠主提供住屋的村莊。蒸汽動力普及後，廠商選址時更可重視煤炭供應、交通和城市勞動力。動力來源改變了各地的選址優勢。",
+        "zh-CN": "1771年，阿克莱特利用稳定水力在克罗姆福德设厂。工人迁入厂主提供住屋的村庄。蒸汽动力普及后，厂商选址时更可重视煤炭供应、交通和城市劳动力。动力来源改变了各地的选址优势。"
+      }
+    }
   },
   {
     "id": "origins-4",
     "unit": "origins",
     "question": {
-      "en": "Why did foreign pressure produce different reform paths in East Asia?",
-      "zh-HK": "外力為何在東亞引發不同改革道路？",
-      "zh-CN": "外力为何在东亚引发不同改革道路？"
+      "en": "Why did Qing China and Meiji Japan respond differently to foreign pressure?",
+      "zh-HK": "面對外來壓力，清朝與明治時期的日本為何採取不同的改革路線？",
+      "zh-CN": "面对外来压力，清朝与明治时期的日本为何采取不同的改革路线？"
     },
     "dates": [
       "1842",
@@ -541,15 +577,27 @@
         "zh-CN": "英方胜利图选取中国损失，正式肖像则把日本君主与指挥相连。两者不量度战备，可查舰队检阅纪录了解装备和训练。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Was Japan simply more willing than China to adopt Western technology?",
+        "zh-HK": "日本只是比中國更願意採用西方技術嗎？",
+        "zh-CN": "日本只是比中国更愿意采用西方技术吗？"
+      },
+      "answer": {
+        "en": "The Jiangnan Arsenal opened in Shanghai in 1865 and translated foreign scientific works. Its existence challenges a cultural explanation based on Chinese reluctance. The Japanese land tax reform of 1873 gave Tokyo a more predictable cash income with which to sustain projects across the country. Adopting a technique and financing its spread required different capacities.",
+        "zh-HK": "江南製造總局於1865年在上海成立，並翻譯外國科技著作。這個例子使「中國人抗拒西學」的文化解釋難以成立。日本1873年地稅改革讓中央有較穩定的現金收入，可在全國持續推動計劃。引進技術與出資推廣需要不同能力。",
+        "zh-CN": "江南制造总局于1865年在上海成立，并翻译外国科技著作。这个例子使「中国人抗拒西学」的文化解释难以成立。日本1873年地税改革让中央有较稳定的现金收入，可在全国持续推动计划。引进技术与出资推广需要不同能力。"
+      }
+    }
   },
   {
     "id": "origins-5",
     "unit": "origins",
     "question": {
-      "en": "Whose security did great-power conferences protect?",
-      "zh-HK": "列強會議保障誰的安全？",
-      "zh-CN": "列强会议保障谁的安全？"
+      "en": "Whose security did the Vienna and Berlin conferences protect?",
+      "zh-HK": "維也納會議與柏林會議保障了誰的安全？",
+      "zh-CN": "维也纳会议与柏林会议保障了谁的安全？"
     },
     "dates": [
       "1815",
@@ -682,15 +730,27 @@
         "zh-CN": "印行文件突出外交起草人，传教图突出欧洲讲者。非洲统治者和听众可谈判或抗拒。当地书信可追查其选择。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did drawing rules for competition also prevent violence?",
+        "zh-HK": "訂立競爭規則也能防止暴力嗎？",
+        "zh-CN": "订立竞争规则也能防止暴力吗？"
+      },
+      "answer": {
+        "en": "The 1885 Berlin Act dealt with notification and effective authority on parts of the African coast. An inland ruler had no equivalent seat at the conference. The later conquest of Benin by Britain in 1897 shows how European agreement over procedure left room for armed expansion against African states.",
+        "zh-HK": "1885年《柏林總議定書》規定在非洲部分沿岸佔地須通報並實施有效管治，內陸統治者卻無同等議席。1897年英國征服貝寧王國，顯示歐洲國家即使就程序達成共識，仍可武力擴張，侵佔非洲國家。",
+        "zh-CN": "1885年《柏林总议定书》规定在非洲部分沿岸占地须通报并实施有效管治，内陆统治者却无同等议席。1897年英国征服贝宁王国，显示欧洲国家即使就程序达成共识，仍可武力扩张，侵占非洲国家。"
+      }
+    }
   },
   {
     "id": "civic-1",
     "unit": "civic",
     "question": {
-      "en": "How representative was government before the Japanese occupation?",
-      "zh-HK": "日佔前政府有多少代表性？",
-      "zh-CN": "日占前政府有多少代表性？"
+      "en": "How representative was Hong Kong’s government before the Japanese occupation?",
+      "zh-HK": "日佔前的香港政府在多大程度上能代表市民？",
+      "zh-CN": "日占前的香港政府在多大程度上能代表市民？"
     },
     "dates": [
       "1880",
@@ -711,19 +771,19 @@
     "notes": [
       {
         "en": "Ng Choy’s appointment opened the Legislative Council to a Chinese unofficial. Later appointments gave selected merchants influence while the governor retained appointment powers.",
-        "zh-HK": "伍才早年獲委為首名華人立法局非官守議員。其後委任更多華人代表，部分商人可施加影響，委任權仍在港督手上。",
-        "zh-CN": "伍才早年获委为首名华人立法局非官守议员。其后委任更多华人代表，部分商人可施加影响，委任权仍在港督手上。"
+        "zh-HK": "伍才（後改名伍廷芳）獲委任為立法局首位華人非官守議員。其後更多華人代表獲委任，部分商人得以影響政策，但委任權仍在港督手上。",
+        "zh-CN": "伍才（后改名伍廷芳）获委任为立法局首位华人非官守议员。其后更多华人代表获委任，部分商人得以影响政策，但委任权仍在港督手上。"
       },
       {
         "en": "The Urban Council succeeded the Sanitary Board. A small electorate could choose some members dealing with markets and hygiene. Property and other qualifications excluded many tenants whose health depended on those services.",
-        "zh-HK": "市政局取代潔淨局。少數選民可選出部分管理街市及衞生的議員。物業等資格排除不少依靠這些服務的租戶。",
-        "zh-CN": "市政局取代洁净局。少数选民可选出部分管理街市及衞生的议员。物业等资格排除不少依靠这些服务的租户。"
+        "zh-HK": "市政局取代潔淨局。少數選民可選出部分負責街市及環境衞生事務的議員。由於選民須符合物業等資格，不少依賴這些服務的租戶無權投票。",
+        "zh-CN": "市政局取代洁净局。少数选民可选出部分负责街市及环境卫生事务的议员。由于选民须符合物业等资格，不少依赖这些服务的租户无权投票。"
       }
     ],
     "judgement": {
       "en": "Consultation and election existed together at different levels. A resident seeking a cleaner market had a clearer route to an elected representative than one challenging the colony’s budget.",
       "zh-HK": "不同層級並存諮詢與選舉。要求改善街市衞生的居民，比質疑殖民地預算者更有途徑接觸民選代表。",
-      "zh-CN": "不同层级并存咨询与选举。要求改善街市衞生的居民，比质疑殖民地预算者更有途径接触民选代表。"
+      "zh-CN": "不同层级并存咨询与选举。要求改善街市卫生的居民，比质疑殖民地预算者更有途径接触民选代表。"
     },
     "images": [
       {
@@ -807,15 +867,27 @@
         "zh-CN": "图中立法用途始于数十年后。大会堂反映市政服务，非选民也可受惠。须查战前选民册和资格规则。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Could a small electorate still influence everyday government?",
+        "zh-HK": "少數選民仍能影響日常管治嗎？",
+        "zh-CN": "少数选民仍能影响日常管治吗？"
+      },
+      "answer": {
+        "en": "From 1888 a limited electorate could choose two members of the Sanitary Board. Decisions about drains and markets affected many more residents than those entitled to vote. A tenant could benefit from a cleaner street while having no means of dismissing the representative responsible for it.",
+        "zh-HK": "自1888年起，少數合資格選民可選出潔淨局兩名議員。排水與街市決策卻影響遠多於選民人數的居民。租戶可受惠於較清潔的街道，卻未必有權透過選舉撤換負責的議員。",
+        "zh-CN": "自1888年起，少数合资格选民可选出洁净局两名议员。排水与街市决策却影响远多于选民人数的居民。租户可受惠于较清洁的街道，却未必有权透过选举撤换负责的议员。"
+      }
+    }
   },
   {
     "id": "civic-2",
     "unit": "civic",
     "question": {
-      "en": "Did occupation make constitutional reform inevitable?",
-      "zh-HK": "日佔有否使政制改革無可避免？",
-      "zh-CN": "日占有否使政制改革无可避免？"
+      "en": "Did the Japanese occupation make constitutional reform in Hong Kong inevitable?",
+      "zh-HK": "日佔的經歷是否令香港戰後的政制改革無可避免？",
+      "zh-CN": "日占的经历是否令香港战后的政制改革无可避免？"
     },
     "dates": [
       "1941",
@@ -926,15 +998,27 @@
         "zh-CN": "拘留图聚焦欧洲银行家，重光图强调公开场合。未见华人家庭如何应付短缺。配给纪录与家庭日记可补充。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Did restored elections in 1952 fulfil Young’s proposal?",
+        "zh-HK": "1952年恢復選舉是否實現了楊慕琦的構想？",
+        "zh-CN": "1952年恢复选举是否实现了杨慕琦的构想？"
+      },
+      "answer": {
+        "en": "Young envisaged a new municipal council with an elected majority. The two elected seats restored in 1952 belonged to the existing Urban Council alongside appointed and official members. An election returned, but the proposed transfer of control over municipal decisions to an elected majority never took place.",
+        "zh-HK": "楊慕琦構想的新市議會由民選議員佔多數。1952年恢復的兩個民選議席則屬原有市政局，局內仍有委任及官守議員。選舉雖恢復，市政決策權卻沒有按構想交給民選多數。",
+        "zh-CN": "杨慕琦构想的新市议会由民选议员占多数。1952年恢复的两个民选议席则属原有市政局，局内仍有委任及官守议员。选举虽恢复，市政决策权却没有按构想交给民选多数。"
+      }
+    }
   },
   {
     "id": "civic-3",
     "unit": "civic",
     "question": {
-      "en": "Did unrest or scandal do more to make government accountable?",
-      "zh-HK": "騷動還是醜聞更能促進政府問責？",
-      "zh-CN": "骚动还是丑闻更能促进政府问责？"
+      "en": "Which did more to improve accountability in Hong Kong, the 1967 disturbances or the Godber scandal?",
+      "zh-HK": "六七暴動與葛柏案，何者更能促使香港政府向市民問責？",
+      "zh-CN": "六七暴动与葛柏案，何者更能促使香港政府向市民问责？"
     },
     "dates": [
       "1967",
@@ -955,8 +1039,8 @@
     "notes": [
       {
         "en": "After street clashes and bomb attacks, officials needed reliable information about neighbourhood grievances. City District Offices opened channels for complaints in 1968, while decisions remained with appointed officials.",
-        "zh-HK": "街頭衝突與炸彈襲擊後，官員需要可靠掌握民怨。1968年設民政處受理投訴，決策仍由委任官員掌握。",
-        "zh-CN": "街头冲突与炸弹袭击后，官员需要可靠掌握民怨。1968年设民政处受理投诉，决策仍由委任官员掌握。"
+        "zh-HK": "街頭衝突與炸彈襲擊後，政府需要更可靠的渠道了解民怨。1968年起，民政主任開始受理居民投訴，決策權仍在委任官員手中。",
+        "zh-CN": "街头冲突与炸弹袭击后，政府需要更可靠的渠道了解民怨。1968年起，民政主任开始受理居民投诉，决策权仍在委任官员手中。"
       },
       {
         "en": "Godber’s escape in 1973 exposed the weakness of police investigating colleagues. The ICAC combined investigation with prevention and public education, allowing complaints outside the force and changes to vulnerable procedures.",
@@ -1051,15 +1135,27 @@
         "zh-CN": "场面记录骚动中有警察，建筑显示后来有机构。须查改革者是否把两者联系，例如1973年警队贪污辩论。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Would better communication with residents have been enough to tackle police corruption?",
+        "zh-HK": "加強官民溝通就足以處理警隊貪污嗎？",
+        "zh-CN": "加强官民沟通就足以处理警队贪污吗？"
+      },
+      "answer": {
+        "en": "City District Officers could pass complaints to departments from 1968. When senior police officer Peter Godber fled in 1973, complainants had reason to doubt whether the police could investigate their own ranks. The ICAC changed who could pursue a case, giving a complaint a different route after it was heard.",
+        "zh-HK": "1968年起，民政主任可把投訴轉交部門。1973年警隊高層葛柏潛逃後，投訴人有理由懷疑警隊能否自行調查同僚。廉署改變了由誰跟進案件，讓市民的申訴在獲聆聽後有另一條追查途徑。",
+        "zh-CN": "1968年起，民政主任可把投诉转交部门。1973年警队高层葛柏潜逃后，投诉人有理由怀疑警队能否自行调查同僚。廉署改变了由谁跟进案件，让市民的申诉在获聆听后有另一条追查途径。"
+      }
+    }
   },
   {
     "id": "civic-4",
     "unit": "civic",
     "question": {
-      "en": "How far did direct elections shift power from the executive?",
-      "zh-HK": "直選在多大程度上使權力離開行政機關？",
-      "zh-CN": "直选在多大程度上使权力离开行政机关？"
+      "en": "How far did direct elections shift power away from Hong Kong’s executive by 1991?",
+      "zh-HK": "截至1991年，直選在多大程度上改變了香港由行政機關主導政局的情況？",
+      "zh-CN": "截至1991年，直选在多大程度上改变了香港由行政机关主导政局的情况？"
     },
     "dates": [
       "1982",
@@ -1080,13 +1176,13 @@
     "notes": [
       {
         "en": "District Board elections encouraged residents to organise around transport and amenities. A successful candidate acquired a constituency and publicity, yet recommendations depended on departments with authority to spend.",
-        "zh-HK": "區議會選舉鼓勵居民就交通及設施組織起來。當選者取得選民基礎及曝光，建議仍靠有撥款權的部門執行。",
-        "zh-CN": "区议会选举鼓励居民就交通及设施组织起来。当选者取得选民基础及曝光，建议仍靠有拨款权的部门执行。"
+        "zh-HK": "區議會選舉鼓勵居民就交通與社區設施等議題組織起來。當選者可憑選民支持公開爭取改善服務，建議能否落實仍取決於掌握資源的政府部門。",
+        "zh-CN": "区议会选举鼓励居民就交通与社区设施等议题组织起来。当选者可凭选民支持公开争取改善服务，建议能否落实仍取决于掌握资源的政府部门。"
       },
       {
         "en": "Eighteen geographical seats brought direct election into the Legislative Council. Campaigns could now connect a local concern to lawmaking. Functional constituencies and appointed members limited the reach of the popular vote.",
-        "zh-HK": "十八個地區議席把直選帶入立法局。競選可聯繫地方問題與立法。功能組別及委任議員限制普選票影響。",
-        "zh-CN": "十八个地区议席把直选带入立法局。竞选可联系地方问题与立法。功能组别及委任议员限制普选票影响。"
+        "zh-HK": "立法局首次引入地區直選，設十八個直選議席。候選人可把地區問題帶進立法辯論。功能組別與委任議席仍佔相當比重，限制了地區選民的影響力。",
+        "zh-CN": "立法局首次引入地区直选，设十八个直选议席。候选人可把地区问题带进立法辩论。功能组别与委任议席仍占相当比重，限制了地区选民的影响力。"
       }
     ],
     "judgement": {
@@ -1176,15 +1272,27 @@
         "zh-CN": "宣传品属另一机构且来自2015年。后来照片可辨认当选者，却未交代1991年选民。应查选区结果及当年传单。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Did the 1991 election give voters control over legislation?",
+        "zh-HK": "1991年選舉是否讓選民掌握立法權？",
+        "zh-CN": "1991年选举是否让选民掌握立法权？"
+      },
+      "answer": {
+        "en": "Eighteen of the sixty Legislative Council seats were directly elected in 1991. Even if all eighteen members voted together, they needed allies to secure a majority in a full council. Voters could reward a legislator who challenged policy without being able to ensure that the challenge succeeded.",
+        "zh-HK": "1991年立法局六十席中有十八席由地區直選產生。即使十八名議員一致投票，在全體議員表決時仍須爭取盟友才有多數。選民可以支持挑戰政策的議員，卻無法保證挑戰成功。",
+        "zh-CN": "1991年立法局六十席中有十八席由地区直选产生。即使十八名议员一致投票，在全体议员表决时仍须争取盟友才有多数。选民可以支持挑战政策的议员，却无法保证挑战成功。"
+      }
+    }
   },
   {
     "id": "civic-5",
     "unit": "civic",
     "question": {
-      "en": "How could a change of sovereignty coexist with institutional continuity?",
-      "zh-HK": "主權更替如何與制度延續並存？",
-      "zh-CN": "主权更替如何与制度延续并存？"
+      "en": "How did Hong Kong retain much of its legal system through the 1997 handover?",
+      "zh-HK": "香港在1997年主權移交時如何保留大部分原有法律制度？",
+      "zh-CN": "香港在1997年主权移交时如何保留大部分原有法律制度？"
     },
     "dates": [
       "1984",
@@ -1301,15 +1409,27 @@
         "zh-CN": "1900年会面在1898年协议后，仅记录租借后交往。北京会场属另一次谈判。须查原约年期及范围。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did keeping the common law mean that the courts stayed the same?",
+        "zh-HK": "保留普通法是否代表法院制度維持原狀？",
+        "zh-CN": "保留普通法是否代表法院制度维持原状？"
+      },
+      "answer": {
+        "en": "Article 8 of the Basic Law maintained earlier laws subject to specified exceptions. Article 82 vested final adjudication in Hong Kong’s Court of Final Appeal. A contract could still be interpreted using familiar principles after 1997, while a final appeal would now end in Hong Kong instead of London.",
+        "zh-HK": "《基本法》第八條在若干例外下保留原有法律，第八十二條把終審權賦予香港終審法院。1997年後合約仍可按熟悉的原則解釋，但最終上訴改在香港審結，以往則由倫敦處理。",
+        "zh-CN": "《基本法》第八条在若干例外下保留原有法律，第八十二条把终审权赋予香港终审法院。1997年后合约仍可按熟悉的原则解释，但最终上诉改在香港审结，以往则由伦敦处理。"
+      }
+    }
   },
   {
     "id": "housing-1",
     "unit": "housing",
     "question": {
-      "en": "Did Hong Kong prosper because it was politically separate from China?",
-      "zh-HK": "香港繁榮是否源於與中國政治分治？",
-      "zh-CN": "香港繁荣是否源于与中国政治分治？"
+      "en": "How important was Hong Kong’s separate administration to its prosperity before 1941?",
+      "zh-HK": "1941年前，香港與內地分屬不同政府管治，對香港的繁榮有多重要？",
+      "zh-CN": "1941年前，香港与内地分属不同政府管治，对香港的繁荣有多重要？"
     },
     "dates": [
       "1894",
@@ -1426,15 +1546,27 @@
         "zh-CN": "罢工者直接反映集体行动。工厂大厦显示后来工场集中。评估罢工支持度前须查工会会员与救济帐目。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Could an open port prosper without the cooperation of workers across the border?",
+        "zh-HK": "自由港缺少跨境工人合作仍能繁榮嗎？",
+        "zh-CN": "自由港缺少跨境工人合作仍能繁荣吗？"
+      },
+      "answer": {
+        "en": "During the 1925–26 strike a committee in Guangzhou organised relief for workers who had left Hong Kong. Food and accommodation helped strikers remain away from their jobs. The effectiveness of the boycott depended partly on the ability to support families outside the jurisdiction of the colonial government.",
+        "zh-HK": "1925至26年省港大罷工期間，廣州的罷工委員會救濟離港工人。提供膳食和住宿使工人能長期離開崗位。抵制能否持續，部分取決於能否在殖民政府管轄範圍外供養工人家庭。",
+        "zh-CN": "1925至26年省港大罢工期间，广州的罢工委员会救济离港工人。提供膳食和住宿使工人能长期离开岗位。抵制能否持续，部分取决于能否在殖民政府管辖范围外供养工人家庭。"
+      }
+    }
   },
   {
     "id": "housing-2",
     "unit": "housing",
     "question": {
-      "en": "Why did manufacturers first move into Hong Kong and then move production out?",
-      "zh-HK": "廠商為何先來港設廠，後把生產外移？",
-      "zh-CN": "厂商为何先来港设厂，后把生产外移？"
+      "en": "Why did manufacturers first move to Hong Kong and later relocate production to the mainland?",
+      "zh-HK": "廠商為何先來港設廠，其後又把生產線遷往內地？",
+      "zh-CN": "厂商为何先来港设厂，其后又把生产线迁往内地？"
     },
     "dates": [
       "1951",
@@ -1551,15 +1683,27 @@
         "zh-CN": "海港图选取迁厂多年后的昂贵海旁。观塘显示另一地区和用途。比较历年分区工业楼面及就业可辨迁移或消失。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "If production left Hong Kong, did manufacturers lose control of their business?",
+        "zh-HK": "生產線遷離香港，是否意味廠商失去業務控制權？",
+        "zh-CN": "生产线迁离香港，是否意味厂商失去业务控制权？"
+      },
+      "answer": {
+        "en": "Under outward processing a Hong Kong firm could send components to a Guangdong factory for assembly and take back the finished goods for export. The exporter still negotiated prices and delivery with overseas customers. Falling local factory employment could therefore coincide with growing demand for merchandising and freight services.",
+        "zh-HK": "在外發加工安排下，香港企業可把零件送到廣東工廠裝配，再收回製成品出口。出口商仍與海外客戶商議價格及交貨期。本地工廠職位減少時，跟單與貨運服務需求反而可以增加。",
+        "zh-CN": "在外发加工安排下，香港企业可把零件送到广东工厂装配，再收回制成品出口。出口商仍与海外客户商议价格及交货期。本地工厂职位减少时，跟单与货运服务需求反而可以增加。"
+      }
+    }
   },
   {
     "id": "housing-3",
     "unit": "housing",
     "question": {
-      "en": "Was public housing chiefly an emergency measure?",
-      "zh-HK": "公共房屋主要是救急措施嗎？",
-      "zh-CN": "公共房屋主要是救急措施吗？"
+      "en": "Was Hong Kong’s public housing programme chiefly an emergency measure?",
+      "zh-HK": "香港發展公共房屋是否主要為了應付突發危機？",
+      "zh-CN": "香港发展公共房屋是否主要为了应付突发危机？"
     },
     "dates": [
       "1953",
@@ -1676,15 +1820,27 @@
         "zh-CN": "火灾记录即时损失，屋邨显示另一地方的供应形式。两者未追踪家庭。安置名册与平面图可查受惠者及人均空间。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Did government involvement in low-cost housing begin with the Shek Kip Mei fire?",
+        "zh-HK": "政府是否在石硤尾大火後才開始參與廉價房屋發展？",
+        "zh-CN": "政府是否在石硖尾大火后才开始参与廉价房屋发展？"
+      },
+      "answer": {
+        "en": "The Housing Society opened Sheung Li Uk in 1952 with government assistance. This small rental scheme preceded the fire. The scale of displacement in December 1953 then forced officials to organise mass resettlement directly. An earlier precedent weakens the claim about origins while sharpening the case for a turning point in scale.",
+        "zh-HK": "房屋協會在政府協助下於1952年落成上李屋，這項小規模出租房屋計劃早於大火。1953年十二月大量居民失去家園，才迫使政府直接組織大規模徙置。早期先例削弱大火為起點的說法，卻突顯它是規模上的轉捩點。",
+        "zh-CN": "房屋协会在政府协助下于1952年落成上李屋，这项小规模出租房屋计划早于大火。1953年十二月大量居民失去家园，才迫使政府直接组织大规模徙置。早期先例削弱大火为起点的说法，却突显它是规模上的转捩点。"
+      }
+    }
   },
   {
     "id": "housing-4",
     "unit": "housing",
     "question": {
-      "en": "How far did transport determine where Hong Kong people could live?",
-      "zh-HK": "交通在多大程度上決定港人可住哪裏？",
-      "zh-CN": "交通在多大程度上决定港人可住哪里？"
+      "en": "How far did transport determine where Hong Kong families could live?",
+      "zh-HK": "交通條件在多大程度上影響香港家庭選擇居所？",
+      "zh-CN": "交通条件在多大程度上影响香港家庭选择居所？"
     },
     "dates": [
       "1966",
@@ -1801,15 +1957,27 @@
         "zh-CN": "仍存码头未见兴衰趋势。机场快线服务较早期市区铁路更后的市场。可比较竞争路线历年渡轮与铁路客量。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Did the MTR immediately replace cross-harbour ferries in 1979?",
+        "zh-HK": "1979年地鐵通車後是否立即取代過海渡輪？",
+        "zh-CN": "1979年地铁通车后是否立即取代过海渡轮？"
+      },
+      "answer": {
+        "en": "The first service in October 1979 ran between Shek Kip Mei and Kwun Tong, both in Kowloon. Trains reached Central across the harbour in February 1980. A study of ferry competition needs the opening date of a competing route and the fares paid by commuters on that route.",
+        "zh-HK": "1979年十月首段地鐵往來石硤尾與觀塘，兩站同在九龍。列車到1980年二月才過海抵達中環。研究渡輪面對的競爭，須查明可替代航線的鐵路何時通車和乘客實付的車費。",
+        "zh-CN": "1979年十月首段地铁往来石硖尾与观塘，两站同在九龙。列车到1980年二月才过海抵达中环。研究渡轮面对的竞争，须查明可替代航线的铁路何时通车和乘客实付的车费。"
+      }
+    }
   },
   {
     "id": "housing-5",
     "unit": "housing",
     "question": {
-      "en": "Was a stronger local identity compatible with international influence?",
-      "zh-HK": "本土認同增強能否與國際影響並存？",
-      "zh-CN": "本土认同增强能否与国际影响并存？"
+      "en": "Could a stronger Hong Kong identity coexist with foreign influences on film and music?",
+      "zh-HK": "香港電影和流行音樂在吸收外來元素的同時，能否加強本土認同？",
+      "zh-CN": "香港电影和流行音乐在吸收外来元素的同时，能否加强本土认同？"
     },
     "dates": [
       "1972",
@@ -1926,15 +2094,27 @@
         "zh-CN": "肖像识别制片者，演唱会记录2007年歌手，均未量度早期观众选择。可按语言查票房及唱片销量。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did a Cantonese soundtrack limit a film to a Hong Kong audience?",
+        "zh-HK": "粵語對白是否把電影觀眾局限於香港？",
+        "zh-CN": "粤语对白是否把电影观众局限于香港？"
+      },
+      "answer": {
+        "en": "Distributors could add subtitles or commission a dubbed version while keeping recognisable Hong Kong locations, physical comedy and action sequences. A distributor’s decision to translate a film is itself evidence of expected demand abroad. Actual demand needs a second check against ticket sales in the importing market.",
+        "zh-HK": "發行商可加字幕或另配音，同時保留容易辨認的香港街景、肢體喜劇和動作場面。發行商願意付費翻譯，已反映他們預期海外有需求。實際需求仍須用輸入地的票房紀錄核實。",
+        "zh-CN": "发行商可加字幕或另配音，同时保留容易辨认的香港街景、肢体喜剧和动作场面。发行商愿意付费翻译，已反映他们预期海外有需求。实际需求仍须用输入地的票房纪录核实。"
+      }
+    }
   },
   {
     "id": "republic-1",
     "unit": "republic",
     "question": {
-      "en": "Did the late Qing reforms undermine the dynasty they were meant to save?",
-      "zh-HK": "清末新政是否削弱了本欲挽救的王朝？",
-      "zh-CN": "清末新政是否削弱了本欲挽救的王朝？"
+      "en": "Did the late Qing reforms weaken the dynasty they were meant to save?",
+      "zh-HK": "清末新政是否反而削弱了清廷的統治？",
+      "zh-CN": "清末新政是否反而削弱了清廷的统治？"
     },
     "dates": [
       "1905",
@@ -2051,15 +2231,27 @@
         "zh-CN": "议会显示有人参与清朝制度，革命图呈现挑战。以议员名单对照各省独立宣言署名，可追查转向。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Were provincial reformers already committed to overthrowing the Qing in 1909?",
+        "zh-HK": "1909年地方改革派是否已決心推翻清廷？",
+        "zh-CN": "1909年地方改革派是否已决心推翻清廷？"
+      },
+      "answer": {
+        "en": "Provincial assemblies opened in 1909 under a programme of constitutional preparation. Members who petitioned for an earlier national parliament were still seeking an emperor under constitutional rules. The appointment of a cabinet dominated by imperial clansmen in 1911 weakened the credibility of that option and made defection more attractive.",
+        "zh-HK": "1909年各省諮議局在預備立憲下成立。請願要求早開國會的議員仍爭取在憲法下保留君主。1911年以皇族為主的內閣成立，令這條路的可信性下降，部分立憲派遂更願轉投革命。",
+        "zh-CN": "1909年各省咨议局在预备立宪下成立。请愿要求早开国会的议员仍争取在宪法下保留君主。1911年以皇族为主的内阁成立，令这条路的可信性下降，部分立宪派遂更愿转投革命。"
+      }
+    }
   },
   {
     "id": "republic-2",
     "unit": "republic",
     "question": {
-      "en": "Was Yuan Shikai personally responsible for the failure of parliamentary rule?",
-      "zh-HK": "議會政治失敗是否袁世凱個人責任？",
-      "zh-CN": "议会政治失败是否袁世凯个人责任？"
+      "en": "How far was Yuan Shikai responsible for the failure of parliamentary rule in China?",
+      "zh-HK": "袁世凱在多大程度上須為中國議會政治的失敗負責？",
+      "zh-CN": "袁世凯在多大程度上须为中国议会政治的失败负责？"
     },
     "dates": [
       "1913",
@@ -2176,15 +2368,27 @@
         "zh-CN": "总统服装强调正式地位，操练显示纪律。有序形象掩盖争议时士兵听命于谁。军官书信可揭示效忠分歧。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Would preserving an elected parliament have prevented military rule?",
+        "zh-HK": "保留民選國會能否阻止軍人統治？",
+        "zh-CN": "保留民选国会能否阻止军人统治？"
+      },
+      "answer": {
+        "en": "In 1913 Yuan secured the Reorganisation Loan from foreign banks despite parliamentary opposition. Access to credit reduced his need to bargain with elected representatives over revenue. Even a sitting parliament faced a practical difficulty if the executive could finance the forces that carried out its decisions independently.",
+        "zh-HK": "1913年袁世凱不顧國會反對，向外國銀行取得善後大借款。能直接借款使他較少需要與民選代表協商財政。即使國會繼續開會，行政首長若能自行籌款養兵，議會監督也難以奏效。",
+        "zh-CN": "1913年袁世凯不顾国会反对，向外国银行取得善后大借款。能直接借款使他较少需要与民选代表协商财政。即使国会继续开会，行政首长若能自行筹款养兵，议会监督也难以奏效。"
+      }
+    }
   },
   {
     "id": "republic-3",
     "unit": "republic",
     "question": {
-      "en": "Why did a cultural movement turn into political action?",
-      "zh-HK": "文化運動如何轉化為政治行動？",
-      "zh-CN": "文化运动如何转化为政治行动？"
+      "en": "Why did the New Culture Movement lead to political action in 1919?",
+      "zh-HK": "新文化運動為何在1919年演變為政治行動？",
+      "zh-CN": "新文化运动为何在1919年演变为政治行动？"
     },
     "dates": [
       "1915",
@@ -2301,15 +2505,27 @@
         "zh-CN": "封面指出思想渠道，拘留显示抗议代价。学生日记或社团会议纪录可把指定读物与示威决定连结。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Was the May Fourth Movement chiefly a student achievement?",
+        "zh-HK": "五四運動的成果是否主要歸功於學生？",
+        "zh-CN": "五四运动的成果是否主要归功于学生？"
+      },
+      "answer": {
+        "en": "Students in Beijing made the Shandong settlement a public issue on 4 May. In June, strikes and shop closures in Shanghai raised the financial cost of ignoring those demands. The sequence helps distinguish who set the agenda from who could impose continuing pressure on the government.",
+        "zh-HK": "北京學生在五月四日把山東問題帶到公眾面前。六月上海工人罷工、商人罷市，令漠視訴求的經濟代價上升。按先後次序分析，便可分辨誰提出議題，誰能持續向政府施壓。",
+        "zh-CN": "北京学生在五月四日把山东问题带到公众面前。六月上海工人罢工、商人罢市，令漠视诉求的经济代价上升。按先后次序分析，便可分辨谁提出议题，谁能持续向政府施压。"
+      }
+    }
   },
   {
     "id": "republic-4",
     "unit": "republic",
     "question": {
-      "en": "How much state power did Nationalist unification create?",
-      "zh-HK": "國民政府統一建立了多大國家能力？",
-      "zh-CN": "国民政府统一建立了多大国家能力？"
+      "en": "How much control did the Nationalist government gain by unifying China in 1928?",
+      "zh-HK": "1928年中國統一後，國民政府實際掌握了多少管治權？",
+      "zh-CN": "1928年中国统一后，国民政府实际掌握了多少管治权？"
     },
     "dates": [
       "1928",
@@ -2426,15 +2642,27 @@
         "zh-CN": "商业大街反映特殊城市投资，北伐肖像显示军事领导。两者未能证明农村管治。省级税收可检验政府征收能力。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Did a common currency prove that provincial power had been broken?",
+        "zh-HK": "統一貨幣能否證明地方勢力已被瓦解？",
+        "zh-CN": "统一货币能否证明地方势力已被瓦解？"
+      },
+      "answer": {
+        "en": "The 1935 currency reform made notes issued by designated banks legal tender and required silver to be surrendered. A trader using the same notes in two provinces had evidence of central financial reach. The continued command of provincial troops by regional leaders set a separate limit on Nanjing’s authority.",
+        "zh-HK": "1935年幣制改革規定指定銀行發行的紙幣為法幣，白銀須交兌。商人在兩省使用相同鈔票，足見中央財政政策的影響力。但地方領袖仍指揮省軍，顯示南京政府權力另有局限。",
+        "zh-CN": "1935年币制改革规定指定银行发行的纸币为法币，白银须交兑。商人在两省使用相同钞票，足见中央财政政策的影响力。但地方领袖仍指挥省军，显示南京政府权力另有局限。"
+      }
+    }
   },
   {
     "id": "republic-5",
     "unit": "republic",
     "question": {
-      "en": "Why could a retreating communist movement later win a national war?",
-      "zh-HK": "撤退的共產運動為何後來能贏得全國戰爭？",
-      "zh-CN": "撤退的共产运动为何后来能赢得全国战争？"
+      "en": "How did the Chinese Communist Party recover from the Long March to win the civil war?",
+      "zh-HK": "中國共產黨如何在長征後恢復實力，最終在國共內戰中取勝？",
+      "zh-CN": "中国共产党如何在长征后恢复实力，最终在国共内战中取胜？"
     },
     "dates": [
       "1935",
@@ -2551,15 +2779,27 @@
         "zh-CN": "从1949年胜利回望，容易视早年四平战斗为必然一步。当时指挥官面对补给不定及挫折。可比较双方战报。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Can the Long March alone explain the Communist victory in 1949?",
+        "zh-HK": "單憑長征能否解釋共產黨在1949年獲勝？",
+        "zh-CN": "单凭长征能否解释共产党在1949年获胜？"
+      },
+      "answer": {
+        "en": "The Long March preserved a core of experienced organisers at enormous cost. More than a decade later, the Huaihai campaign depended on civilians moving grain, ammunition and wounded soldiers over difficult roads. Survival explains how a movement could rebuild. The scale of later rural mobilisation explains how it could sustain a major offensive.",
+        "zh-HK": "長征以巨大代價保存一批有經驗的組織者。十多年後的淮海戰役則靠民眾在崎嶇道路上運糧、送彈藥和接走傷兵。保存骨幹解釋組織何以能重建，後來農村動員的規模則解釋其何以能維持大規模攻勢。",
+        "zh-CN": "长征以巨大代价保存一批有经验的组织者。十多年后的淮海战役则靠民众在崎岖道路上运粮、送弹药和接走伤兵。保存骨干解释组织何以能重建，后来农村动员的规模则解释其何以能维持大规模攻势。"
+      }
+    }
   },
   {
     "id": "mao-1",
     "unit": "mao",
     "question": {
-      "en": "How far did a written constitution change the distribution of power?",
-      "zh-HK": "成文憲法多大程度改變權力分配？",
-      "zh-CN": "成文宪法多大程度改变权力分配？"
+      "en": "How far did China’s 1954 Constitution change the distribution of political power?",
+      "zh-HK": "1954年憲法在多大程度上改變了中國的政治權力分配？",
+      "zh-CN": "1954年宪法在多大程度上改变了中国的政治权力分配？"
     },
     "dates": [
       "1949",
@@ -2676,15 +2916,27 @@
         "zh-CN": "全体会议与公开讨论显示有组织咨询，未见谁能改动条款。比较历次草稿和修订建议，可辨谁的意见获采纳。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Did the first National People’s Congress simply replace the political consultative conference?",
+        "zh-HK": "第一屆全國人大是否只是取代了政協？",
+        "zh-CN": "第一届全国人大是否只是取代了政协？"
+      },
+      "answer": {
+        "en": "The first National People’s Congress adopted the constitution in September 1954. The CPPCC continued to meet in a consultative capacity after losing its provisional legislative role. Following the same institution across the change reveals a real redistribution of formal duties while leaving open who determined the agenda inside each body.",
+        "zh-HK": "1954年九月第一屆全國人大通過憲法。政協不再代行全國人大職權，卻繼續以諮詢機構身分開會。追蹤同一機構前後的職能，可見正式分工確有改變。至於誰在各機構內決定議程，仍須另查。",
+        "zh-CN": "1954年九月第一届全国人大通过宪法。政协不再代行全国人大职权，却继续以咨询机构身分开会。追踪同一机构前后的职能，可见正式分工确有改变。至于谁在各机构内决定议程，仍须另查。"
+      }
+    }
   },
   {
     "id": "mao-2",
     "unit": "mao",
     "question": {
-      "en": "Who financed the industrial ambitions of the First Five-Year Plan?",
-      "zh-HK": "誰為第一個五年計劃的工業雄心付費？",
-      "zh-CN": "谁为第一个五年计划的工业雄心付费？"
+      "en": "Who bore the cost of industrialisation under China’s First Five-Year Plan?",
+      "zh-HK": "中國第一個五年計劃的工業化成本主要由誰承擔？",
+      "zh-CN": "中国第一个五年计划的工业化成本主要由谁承担？"
     },
     "dates": [
       "1950",
@@ -2801,15 +3053,27 @@
         "zh-CN": "鞍钢早于计划，反映原有工业基础。读法令不能量化投资。可比较计划前产能与期间新投产高炉。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "If Soviet experts supplied the designs, did the Soviet Union also bear most of the cost?",
+        "zh-HK": "蘇聯專家提供設計，是否代表蘇聯承擔大部分成本？",
+        "zh-CN": "苏联专家提供设计，是否代表苏联承担大部分成本？"
+      },
+      "answer": {
+        "en": "Soviet assistance included credit that China had to repay. A new steel plant also required construction workers, food, railway connections and housing supplied inside China. The origin of a machine identifies the source of technology. The terms of its purchase and the cost of complementary work identify who paid.",
+        "zh-HK": "蘇聯援助包括中國須償還的貸款。新鋼廠還需要由國內供應的建築工人、糧食、鐵路接駁和住房。機器產地能說明技術來源，購買條件及配套工程的開支才可說明誰承擔成本。",
+        "zh-CN": "苏联援助包括中国须偿还的贷款。新钢厂还需要由国内供应的建筑工人、粮食、铁路接驳和住房。机器产地能说明技术来源，购买条件及配套工程的开支才可说明谁承担成本。"
+      }
+    }
   },
   {
     "id": "mao-3",
     "unit": "mao",
     "question": {
-      "en": "Why did an invitation to criticise damage the flow of information?",
-      "zh-HK": "邀請批評為何反而損害資訊流通？",
-      "zh-CN": "邀请批评为何反而损害资讯流通？"
+      "en": "Why did the Hundred Flowers Campaign ultimately discourage frank criticism in China?",
+      "zh-HK": "「雙百方針」鼓勵提出意見，為何後來人們反而不敢直言？",
+      "zh-CN": "「双百方针」鼓励提出意见，为何后来人们反而不敢直言？"
     },
     "dates": [
       "1956",
@@ -2926,15 +3190,27 @@
         "zh-CN": "演讲图显示号召时间，营地说明强制。后果本身不能证明早有意图。内部指示日期可显示领导何时决定惩罚批评者。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Would silencing a few prominent critics affect reports from ordinary officials?",
+        "zh-HK": "少數知名批評者被迫噤聲，會影響一般幹部的匯報嗎？",
+        "zh-CN": "少数知名批评者被迫噤声，会影响一般干部的汇报吗？"
+      },
+      "answer": {
+        "en": "In 1957 some speakers who had responded to official invitations found their remarks cited against them. Other employees could learn from these cases without receiving a direct order to stay silent. If reporting a missed target might be treated as political hostility, an impressive set of reports could indicate fear as well as success.",
+        "zh-HK": "1957年部分應邀發言者的言論反被用來批判他們。其他人即使未接到禁言命令，也會引以為戒。若匯報未達指標可能被視為政治敵意，一批亮麗報告既可能反映成績，也可能反映恐懼。",
+        "zh-CN": "1957年部分应邀发言者的言论反被用来批判他们。其他人即使未接到禁言命令，也会引以为戒。若汇报未达指标可能被视为政治敌意，一批亮丽报告既可能反映成绩，也可能反映恐惧。"
+      }
+    }
   },
   {
     "id": "mao-4",
     "unit": "mao",
     "question": {
-      "en": "Why did ambitious production targets lead to scarcity?",
-      "zh-HK": "進取的生產目標為何導致短缺？",
-      "zh-CN": "进取的生产目标为何导致短缺？"
+      "en": "Why did high production targets during the Great Leap Forward contribute to food shortages?",
+      "zh-HK": "大躍進期間的高生產指標為何加劇糧食短缺？",
+      "zh-CN": "大跃进期间的高生产指标为何加剧粮食短缺？"
     },
     "dates": [
       "1958",
@@ -3051,15 +3327,27 @@
         "zh-CN": "干部1957年出发早于主要运动。食堂呈现一刻的集体供应。须比较多季家庭口粮和交粮量才可判断是否足够。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Would a poor harvest alone have produced the same scale of hunger?",
+        "zh-HK": "單是歉收會造成同等規模的飢餓嗎？",
+        "zh-CN": "单是歉收会造成同等规模的饥饿吗？"
+      },
+      "answer": {
+        "en": "When a local official overstated output, a procurement quota based on that report could take a much larger share of the actual harvest than planners realised. The remaining grain had to feed the village until the next harvest. The retreat from excessive procurement during readjustment helps explain how policy could change access to food.",
+        "zh-HK": "地方幹部若誇大產量，按報告制定的徵購額便可能佔實際收成很大部分，超出計劃者所料。村民還須靠剩餘糧食維持至下次收成。調整期間減輕過重徵購負擔，有助解釋政策如何影響居民取得糧食。",
+        "zh-CN": "地方干部若夸大产量，按报告制定的征购额便可能占实际收成很大部分，超出计划者所料。村民还须靠剩余粮食维持至下次收成。调整期间减轻过重征购负担，有助解释政策如何影响居民取得粮食。"
+      }
+    }
   },
   {
     "id": "mao-5",
     "unit": "mao",
     "question": {
-      "en": "Did the Cultural Revolution widen opportunities for young people?",
-      "zh-HK": "文化大革命有否擴大青年機會？",
-      "zh-CN": "文化大革命有否扩大青年机会？"
+      "en": "Did the Cultural Revolution widen opportunities for young people in China?",
+      "zh-HK": "文化大革命有否為中國青年提供更多升學、就業和參政機會？",
+      "zh-CN": "文化大革命有否为中国青年提供更多升学、就业和参政机会？"
     },
     "dates": [
       "1966",
@@ -3081,7 +3369,7 @@
       {
         "en": "Red Guards could challenge teachers and senior officials. Access to activism varied by family background. School closures deprived students without private means of a route into skilled work.",
         "zh-HK": "紅衞兵能挑戰教師及高幹。參與機會因家庭出身而異。停課令缺乏私人資源者失去投身專業工作的途徑。",
-        "zh-CN": "红衞兵能挑战教师及高干。参与机会因家庭出身而异。停课令缺乏私人资源者失去投身专业工作的途径。"
+        "zh-CN": "红卫兵能挑战教师及高干。参与机会因家庭出身而异。停课令缺乏私人资源者失去投身专业工作的途径。"
       },
       {
         "en": "Sending educated urban youth to villages was justified as learning from peasants. It dispersed rival groups and eased urban job pressure while shifting support costs to rural communities.",
@@ -3176,15 +3464,27 @@
         "zh-CN": "刊登赋予指示全国权威，证书把参与化为获承认的服务。两者均可鼓励服从。知青家书可检验公开表扬与个人热诚是否一致。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did replacing examinations make entry to university fairer?",
+        "zh-HK": "取消考試是否令升讀大學更公平？",
+        "zh-CN": "取消考试是否令升读大学更公平？"
+      },
+      "answer": {
+        "en": "Universities began admitting worker-peasant-soldier students by recommendation in 1970. Work experience could help an applicant whose schooling had been interrupted. Yet access to a favourable recommendation depended heavily on local relationships and political assessments. Restoring the national entrance examination in 1977 changed whose judgement counted in selection.",
+        "zh-HK": "1970年起，大學透過推薦招收工農兵學員。工作經驗可幫助學業中斷的人，但能否得到有利推薦很受地方人際關係及政治評價影響。1977年恢復高考，改變了誰在甄選中有決定權。",
+        "zh-CN": "1970年起，大学透过推荐招收工农兵学员。工作经验可帮助学业中断的人，但能否得到有利推荐很受地方人际关系及政治评价影响。1977年恢复高考，改变了谁在甄选中有决定权。"
+      }
+    }
   },
   {
     "id": "reform-1",
     "unit": "reform",
     "question": {
-      "en": "Why did the political succession take two years to produce a policy shift?",
-      "zh-HK": "政治接班為何相隔兩年才出現政策轉向？",
-      "zh-CN": "政治接班为何相隔两年才出现政策转向？"
+      "en": "Why did China’s policy priorities change in 1978, two years after Mao’s death?",
+      "zh-HK": "毛澤東逝世兩年後，中國的政策重點為何到1978年才出現轉變？",
+      "zh-CN": "毛泽东逝世两年后，中国的政策重点为何到1978年才出现转变？"
     },
     "dates": [
       "1976",
@@ -3301,15 +3601,27 @@
         "zh-CN": "华国锋年轻照片与邓小平出访照年龄和场合不同，权威感可能来自选图。应比较同期任命与会议纪录。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Did economic reform have to wait until Hua Guofeng lost all his offices?",
+        "zh-HK": "經濟改革是否須等華國鋒卸下所有職務才能開始？",
+        "zh-CN": "经济改革是否须等华国锋卸下所有职务才能开始？"
+      },
+      "answer": {
+        "en": "Hua remained premier until 1980 and party chairman until 1981. The Third Plenum had already endorsed a shift in priorities in December 1978. Placing the dates side by side shows that a coalition could change the direction of policy well before every formal appointment reflected the new balance of power.",
+        "zh-HK": "華國鋒到1980年才卸任總理，1981年才卸任黨主席。十一屆三中全會早在1978年十二月已確立工作重點轉移。比較年份可見，政治聯盟能在正式職位完全反映新權力分佈前改變政策方向。",
+        "zh-CN": "华国锋到1980年才卸任总理，1981年才卸任党主席。十一届三中全会早在1978年十二月已确立工作重点转移。比较年份可见，政治联盟能在正式职位完全反映新权力分布前改变政策方向。"
+      }
+    }
   },
   {
     "id": "reform-2",
     "unit": "reform",
     "question": {
-      "en": "Was decollectivisation simply a return to private ownership?",
-      "zh-HK": "去集體化是否只是恢復私有制？",
-      "zh-CN": "去集体化是否只是恢复私有制？"
+      "en": "Did China’s rural reforms restore private ownership of farmland?",
+      "zh-HK": "中國農村改革是否恢復了農地私有制？",
+      "zh-CN": "中国农村改革是否恢复了农地私有制？"
     },
     "dates": [
       "1978",
@@ -3426,15 +3738,27 @@
         "zh-CN": "深圳纪念突出国家领导，小岗遗址使人注意村民。两者均反映后来记忆。比较农户合约及省级批准日期可定先后。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Could a household benefit from land it had no right to sell?",
+        "zh-HK": "農戶能否從無權出售的土地獲益？",
+        "zh-CN": "农户能否从无权出售的土地获益？"
+      },
+      "answer": {
+        "en": "A household contract set obligations for deliveries and gave the family a claim on additional produce. If extra work raised output after those obligations were met, more of the benefit stayed with the cultivators. That incentive could change behaviour even while the village collective retained title to the land.",
+        "zh-HK": "承包合約規定交售責任，完成後增產所得可由農戶保留。多付勞力若能提高產量，耕作者便可享有較多好處。即使土地所有權仍歸村集體，這種誘因已能改變生產行為。",
+        "zh-CN": "承包合约规定交售责任，完成后增产所得可由农户保留。多付劳力若能提高产量，耕作者便可享有较多好处。即使土地所有权仍归村集体，这种诱因已能改变生产行为。"
+      }
+    }
   },
   {
     "id": "reform-3",
     "unit": "reform",
     "question": {
-      "en": "Why did opening favour some coastal regions over others?",
-      "zh-HK": "開放為何令部分沿海地區特別得益？",
-      "zh-CN": "开放为何令部分沿海地区特别得益？"
+      "en": "Why did some coastal areas benefit sooner than others from China’s opening?",
+      "zh-HK": "中國改革開放後，為何部分沿海地區較早受惠？",
+      "zh-CN": "中国改革开放后，为何部分沿海地区较早受惠？"
     },
     "dates": [
       "1980",
@@ -3551,15 +3875,27 @@
         "zh-CN": "两图均选已开发沿海地区，未见内陆县或重建迁走的家庭。可比较沿海及内陆各省城乡家庭收入。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Did every coastal city receive the same opportunities at the same time?",
+        "zh-HK": "沿海城市是否同時獲得相同機會？",
+        "zh-CN": "沿海城市是否同时获得相同机会？"
+      },
+      "answer": {
+        "en": "The four early special economic zones were followed by the opening of fourteen coastal cities in 1984. Pudong received its own development initiative in 1990. A comparison of their skylines decades later compresses this sequence. Earlier access to investment gave some localities time to train managers and establish suppliers before competitors entered.",
+        "zh-HK": "首四個經濟特區成立後，1984年再開放十四個沿海城市，浦東則在1990年獲專項開發。若只比較數十年後的天際線，便容易忽略先後次序。較早引入投資的地區有時間培訓管理人員和建立供應網絡。",
+        "zh-CN": "首四个经济特区成立后，1984年再开放十四个沿海城市，浦东则在1990年获专项开发。若只比较数十年后的天际线，便容易忽略先后次序。较早引入投资的地区有时间培训管理人员和建立供应网络。"
+      }
+    }
   },
   {
     "id": "reform-4",
     "unit": "reform",
     "question": {
-      "en": "Did market reform imply the withdrawal of the state?",
-      "zh-HK": "市場改革是否意味着國家退出？",
-      "zh-CN": "市场改革是否意味着国家退出？"
+      "en": "How far did market reform reduce the Chinese government’s role in the economy?",
+      "zh-HK": "市場改革在多大程度上減少了中國政府對經濟的干預？",
+      "zh-CN": "市场改革在多大程度上减少了中国政府对经济的干预？"
     },
     "dates": [
       "1992",
@@ -3676,15 +4012,27 @@
         "zh-CN": "雕像表达公开归功，夜景记录后来建设。直接相连忽略投资者与外来劳工。工厂业权和移民调查可检验其贡献。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Did the closure of state factories mean that the government abandoned ownership?",
+        "zh-HK": "國營工廠關閉是否意味政府放棄企業擁有權？",
+        "zh-CN": "国营工厂关闭是否意味政府放弃企业拥有权？"
+      },
+      "answer": {
+        "en": "The late 1990s approach often described as retaining the large and releasing the small allowed local governments to restructure smaller firms while concentrating state resources in major enterprises. A count of firms leaving public ownership could rise even where the state retained control over a large share of industrial assets.",
+        "zh-HK": "1990年代後期「抓大放小」的做法，容許地方政府重組較小企業，同時把國家資源集中於大型企業。即使退出公有制的企業數目增加，國家仍可控制很大部分工業資產。",
+        "zh-CN": "1990年代后期「抓大放小」的做法，容许地方政府重组较小企业，同时把国家资源集中于大型企业。即使退出公有制的企业数目增加，国家仍可控制很大部分工业资产。"
+      }
+    }
   },
   {
     "id": "reform-5",
     "unit": "reform",
     "question": {
-      "en": "Did closer economic relations settle political disputes in East Asia?",
-      "zh-HK": "經濟關係加深有否解決東亞政治爭議？",
-      "zh-CN": "经济关系加深有否解决东亚政治争议？"
+      "en": "Did closer economic ties help China settle political disputes with Japan and Portugal?",
+      "zh-HK": "經濟聯繫加深有否幫助中國解決與日本及葡萄牙的政治爭議？",
+      "zh-CN": "经济联系加深有否帮助中国解决与日本及葡萄牙的政治争议？"
     },
     "dates": [
       "1972",
@@ -3801,15 +4149,27 @@
         "zh-CN": "天津版画描绘1900年战斗。澳门进驻伴随近百年后协议交接。先比较两次部署的外交安排，才可判断驻军是否等于战争。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did commercial exchange itself determine when Macau would change hands?",
+        "zh-HK": "商業往來本身能否決定澳門何時移交？",
+        "zh-CN": "商业往来本身能否决定澳门何时移交？"
+      },
+      "answer": {
+        "en": "China and Portugal established diplomatic relations in 1979. They agreed on a transfer date in the Joint Declaration of 1987, twelve years before the handover. Commercial links existed across all three stages. Only the negotiated timetable explains why the change of administration occurred specifically on 20 December 1999.",
+        "zh-HK": "中國與葡萄牙1979年建交，1987年簽署聯合聲明，距交接還有十二年。三個階段均存在商業聯繫。要解釋管治權為何在1999年十二月二十日移交，須查兩國協商訂立的時間表。",
+        "zh-CN": "中国与葡萄牙1979年建交，1987年签署联合声明，距交接还有十二年。三个阶段均存在商业联系。要解释管治权为何在1999年十二月二十日移交，须查两国协商订立的时间表。"
+      }
+    }
   },
   {
     "id": "japan-1",
     "unit": "japan",
     "question": {
-      "en": "How democratic was Japan at the height of party government?",
-      "zh-HK": "政黨政治全盛時期日本有多民主？",
-      "zh-CN": "政党政治全盛时期日本有多民主？"
+      "en": "How democratic was Japan at the height of party government in the 1920s?",
+      "zh-HK": "1920年代政黨政治全盛時期，日本的民主發展達到甚麼程度？",
+      "zh-CN": "1920年代政党政治全盛时期，日本的民主发展达到甚么程度？"
     },
     "dates": [
       "1889",
@@ -3926,15 +4286,27 @@
         "zh-CN": "典礼把宪法权威连系天皇颁布，开会显示议员议事。应查国务大臣及统帅权条文，辨别哪些决定超越议会表决。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Did victory in a general election give a party the right to form a cabinet?",
+        "zh-HK": "大選勝利能否保證政黨有權組閣？",
+        "zh-CN": "大选胜利能否保证政党有权组阁？"
+      },
+      "answer": {
+        "en": "The Meiji Constitution made ministers responsible to the emperor. In the 1920s a convention grew that a leading party politician should form the cabinet. Because that convention lacked a constitutional guarantee, the appointment of an admiral as premier after Inukai’s assassination in 1932 required no constitutional amendment.",
+        "zh-HK": "《明治憲法》規定大臣向天皇負責。1920年代逐漸形成由主要政黨領袖組閣的慣例。由於慣例沒有憲法保障，1932年犬養毅遇刺後改由海軍將領任首相，毋須修憲。",
+        "zh-CN": "《明治宪法》规定大臣向天皇负责。1920年代逐渐形成由主要政党领袖组阁的惯例。由于惯例没有宪法保障，1932年犬养毅遇刺后改由海军将领任首相，毋须修宪。"
+      }
+    }
   },
   {
     "id": "japan-2",
     "unit": "japan",
     "question": {
-      "en": "Did natural disaster or financial policy do more to discredit civilian rule?",
-      "zh-HK": "天災還是金融政策更削弱文官統治的威信？",
-      "zh-CN": "天灾还是金融政策更削弱文官统治的威信？"
+      "en": "Which did more to undermine confidence in Japan’s civilian government, the earthquake of 1923 or its handling of the banking crisis?",
+      "zh-HK": "1923年大地震與其後處理銀行危機的手法，何者對日本文官政府的威信打擊較大？",
+      "zh-CN": "1923年大地震与其后处理银行危机的手法，何者对日本文官政府的威信打击较大？"
     },
     "dates": [
       "1923",
@@ -4051,15 +4423,27 @@
         "zh-CN": "震灾使欠款难收。紧急融资未解决，后来损害信心，促使提款。银行资产负债表的震灾票据承担可检验关系。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Why did a disaster in 1923 still matter to depositors in 1927?",
+        "zh-HK": "1923年的災難為何到1927年仍影響存戶？",
+        "zh-CN": "1923年的灾难为何到1927年仍影响存户？"
+      },
+      "answer": {
+        "en": "Emergency arrangements let banks postpone recognising losses on bills affected by the earthquake. Debate over how to settle those bills exposed financial weakness years later. A minister’s premature announcement about a bank in March 1927 then helped trigger withdrawals. The accumulated risk and the immediate spark had different dates.",
+        "zh-HK": "緊急措施讓銀行延後確認地震相關票據的損失。數年後討論如何處理這些票據時，金融弱點浮現。1927年三月大臣過早公布一家銀行的消息，觸發提款。累積風險和即時導火線出現於不同年份。",
+        "zh-CN": "紧急措施让银行延后确认地震相关票据的损失。数年后讨论如何处理这些票据时，金融弱点浮现。1927年三月大臣过早公布一家银行的消息，触发提款。累积风险和即时导火线出现于不同年份。"
+      }
+    }
   },
   {
     "id": "japan-3",
     "unit": "japan",
     "question": {
-      "en": "Why did a treaty bargain become a weapon against party rule?",
-      "zh-HK": "條約妥協為何變成打擊政黨統治的武器？",
-      "zh-CN": "条约妥协为何变成打击政党统治的武器？"
+      "en": "How did naval treaties become a political weapon against Japan’s party cabinets?",
+      "zh-HK": "海軍條約為何成為攻擊日本政黨內閣的政治工具？",
+      "zh-CN": "海军条约为何成为攻击日本政党内阁的政治工具？"
     },
     "dates": [
       "1922",
@@ -4176,15 +4560,27 @@
         "zh-CN": "原拟战列巡洋舰可按条约改作航母。改装把工业力量转向海军航空。应比较航母限额及服役时间才评估战力转变。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Would a higher battleship quota have protected party government?",
+        "zh-HK": "較高的戰艦配額能否保住政黨政治？",
+        "zh-CN": "较高的战舰配额能否保住政党政治？"
+      },
+      "answer": {
+        "en": "During the 1930 London naval treaty dispute, opponents charged that ministers had infringed the emperor’s supreme command by accepting limits despite naval objections. The dispute now concerned who could negotiate on Japan’s behalf. Adjusting the numbers alone would have left that constitutional argument available to opponents of the cabinet.",
+        "zh-HK": "1930年倫敦海軍條約爭議中，反對者指大臣不顧海軍異議接受限制，干犯天皇統帥權。爭論已牽涉誰有權代表日本談判。即使修改配額，反對內閣者仍可運用這項憲政論據。",
+        "zh-CN": "1930年伦敦海军条约争议中，反对者指大臣不顾海军异议接受限制，干犯天皇统帅权。争论已牵涉谁有权代表日本谈判。即使修改配额，反对内阁者仍可运用这项宪政论据。"
+      }
+    }
   },
   {
     "id": "japan-4",
     "unit": "japan",
     "question": {
-      "en": "Did military disobedience strengthen the authority of senior officers?",
-      "zh-HK": "軍人抗命有否加強軍方高層權威？",
-      "zh-CN": "军人抗命有否加强军方高层权威？"
+      "en": "Did military disobedience strengthen the authority of Japan’s senior officers in the 1930s?",
+      "zh-HK": "1930年代的軍人抗命事件有否加強日本軍方高層的權力？",
+      "zh-CN": "1930年代的军人抗命事件有否加强日本军方高层的权力？"
     },
     "dates": [
       "1931",
@@ -4301,15 +4697,27 @@
         "zh-CN": "一图定位争议事件，另一图辨认派系人物。两者未记录指令往来。归因于协调前应比较军方通讯及其后审讯证词。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Did suppressing the February 26 uprising restore civilian control?",
+        "zh-HK": "鎮壓二二六事件是否恢復了文官控制？",
+        "zh-CN": "镇压二二六事件是否恢复了文官控制？"
+      },
+      "answer": {
+        "en": "In 1937 General Ugaki Kazushige failed to form a cabinet because the army withheld a serving officer for the army ministry. The example shows who gained influence after the rebels lost. Senior officers could now frustrate an appointment through the rules even after junior officers had been punished for using force.",
+        "zh-HK": "1937年，陸軍拒絕提供現役軍官出任陸相，宇垣一成因而組閣失敗。這個例子顯示叛軍失敗後誰的影響力增加。少壯軍官因動武受懲罰，高級軍官卻可循制度阻撓任命。",
+        "zh-CN": "1937年，陆军拒绝提供现役军官出任陆相，宇垣一成因而组阁失败。这个例子显示叛军失败后谁的影响力增加。少壮军官因动武受惩罚，高级军官却可循制度阻挠任命。"
+      }
+    }
   },
   {
     "id": "japan-5",
     "unit": "japan",
     "question": {
-      "en": "Why did expansion fail to secure Japan’s access to resources?",
-      "zh-HK": "擴張為何未能保障日本取得資源？",
-      "zh-CN": "扩张为何未能保障日本取得资源？"
+      "en": "Why did military expansion fail to secure Japan’s access to oil?",
+      "zh-HK": "軍事擴張為何未能保障日本的石油供應？",
+      "zh-CN": "军事扩张为何未能保障日本的石油供应？"
     },
     "dates": [
       "1937",
@@ -4442,15 +4850,27 @@
         "zh-CN": "日军在华登陆与1945年美军取得日本附近据点形成对照。两图略去海上逆转。海军损失纪录有助解释。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Would possession of the Dutch East Indies have solved Japan’s oil problem?",
+        "zh-HK": "佔領荷屬東印度能否解決日本的石油問題？",
+        "zh-CN": "占领荷属东印度能否解决日本的石油问题？"
+      },
+      "answer": {
+        "en": "Capturing oilfields in 1942 gave Japan access to production sites. Tankers still had to cross long stretches of sea, competing for protection with vessels carrying troops and food. Allied attacks on shipping made delivery increasingly uncertain. The amount of oil reaching Japanese ports is therefore a better test of security than territory captured.",
+        "zh-HK": "1942年攻佔油田讓日本取得生產據點。油輪仍須遠航，並與運兵和運糧船隻爭取護航。盟軍攻擊航運令交付日益不穩。衡量能源安全時，運抵日本港口的石油量比佔領面積更有用。",
+        "zh-CN": "1942年攻占油田让日本取得生产据点。油轮仍须远航，并与运兵和运粮船只争取护航。盟军攻击航运令交付日益不稳。衡量能源安全时，运抵日本港口的石油量比占领面积更有用。"
+      }
+    }
   },
   {
     "id": "growth-1",
     "unit": "growth",
     "question": {
-      "en": "How far did occupation change who exercised power in Japan?",
-      "zh-HK": "佔領在多大程度上改變日本權力分配？",
-      "zh-CN": "占领在多大程度上改变日本权力分配？"
+      "en": "How far did the Allied occupation change who held power in Japan?",
+      "zh-HK": "盟軍佔領在多大程度上改變了日本的權力分配？",
+      "zh-CN": "盟军占领在多大程度上改变了日本的权力分配？"
     },
     "dates": [
       "1946",
@@ -4567,15 +4987,27 @@
         "zh-CN": "其存在反映英联邦参与，未量度制宪决策权。比较指挥安排和起草纪录可区分部署与政治主导。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Was the new constitution the starting point for women’s political participation?",
+        "zh-HK": "新憲法是否婦女參與政治的起點？",
+        "zh-CN": "新宪法是否妇女参与政治的起点？"
+      },
+      "answer": {
+        "en": "A revision of the election law in December 1945 enabled women to vote in the April 1946 general election, when thirty-nine women won seats. The new constitution came into effect in May 1947. Constitutional guarantees reinforced a change already visible in the composition of the lower house.",
+        "zh-HK": "1945年十二月修訂選舉法，婦女得以參加1946年四月大選，當中三十九名女性當選議員。新憲法於1947年五月生效。眾議院組成已反映參政變化，其後憲法再加以保障。",
+        "zh-CN": "1945年十二月修订选举法，妇女得以参加1946年四月大选，当中三十九名女性当选议员。新宪法于1947年五月生效。众议院组成已反映参政变化，其后宪法再加以保障。"
+      }
+    }
   },
   {
     "id": "growth-2",
     "unit": "growth",
     "question": {
-      "en": "How independent was Japan after the peace settlement?",
-      "zh-HK": "和約後日本有多獨立？",
-      "zh-CN": "和约后日本有多独立？"
+      "en": "How much independence did Japan regain after the San Francisco peace settlement?",
+      "zh-HK": "《舊金山和約》生效後，日本恢復了多大程度的自主權？",
+      "zh-CN": "《旧金山和约》生效后，日本恢复了多大程度的自主权？"
     },
     "dates": [
       "1951",
@@ -4602,7 +5034,7 @@
       {
         "en": "Revision brought an American obligation to defend territories under Japanese administration. Opposition to Kishi’s handling of ratification brought mass protests, yet the treaty survived his resignation.",
         "zh-HK": "修約使美國負有保衞日本管轄領土的責任。岸信介處理批准程序引起大規模示威，辭職後條約仍延續。",
-        "zh-CN": "修约使美国负有保衞日本管辖领土的责任。岸信介处理批准程序引起大规模示威，辞职后条约仍延续。"
+        "zh-CN": "修约使美国负有保卫日本管辖领土的责任。岸信介处理批准程序引起大规模示威，辞职后条约仍延续。"
       }
     ],
     "judgement": {
@@ -4692,15 +5124,27 @@
         "zh-CN": "签和约指向恢复法律地位。安保条约另提出国防自主问题。查外军基地条款可评估实际自主。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Did the 1960 security treaty have popular consent because it took effect?",
+        "zh-HK": "1960年安保條約生效是否證明獲民眾認同？",
+        "zh-CN": "1960年安保条约生效是否证明获民众认同？"
+      },
+      "answer": {
+        "en": "Mass demonstrations accompanied ratification and Prime Minister Kishi announced his resignation after the treaty came into force. Protesters failed to prevent the agreement, yet they raised the political cost of the way it passed. The fate of the treaty and the fate of the cabinet give different measures of public influence.",
+        "zh-HK": "批准條約期間爆發大規模示威，條約生效後岸信介首相宣布辭職。示威者未能阻止協議，卻提高了政府推動通過條約的政治代價。條約和內閣的不同結局，反映衡量民意影響的兩種方法。",
+        "zh-CN": "批准条约期间爆发大规模示威，条约生效后岸信介首相宣布辞职。示威者未能阻止协议，却提高了政府推动通过条约的政治代价。条约和内阁的不同结局，反映衡量民意影响的两种方法。"
+      }
+    }
   },
   {
     "id": "growth-3",
     "unit": "growth",
     "question": {
-      "en": "Did external demand matter more than domestic investment to high growth?",
-      "zh-HK": "外需是否比國內投資更能解釋高速增長？",
-      "zh-CN": "外需是否比国内投资更能解释高速增长？"
+      "en": "Did overseas demand contribute more than domestic investment to Japan’s rapid economic growth?",
+      "zh-HK": "海外需求與國內投資，何者對日本戰後經濟高速增長的貢獻較大？",
+      "zh-CN": "海外需求与国内投资，何者对日本战后经济高速增长的贡献较大？"
     },
     "dates": [
       "1950",
@@ -4817,15 +5261,27 @@
         "zh-CN": "油站说明另一市场受国际冲击。日本电视机展示消费，未量度负担能力。可查1973年前后日本能源价格及家庭开支。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Can wartime orders explain why Japanese growth continued into the 1960s?",
+        "zh-HK": "戰時訂單能否解釋日本經濟增長為何持續至1960年代？",
+        "zh-CN": "战时订单能否解释日本经济增长为何持续至1960年代？"
+      },
+      "answer": {
+        "en": "The Korean armistice came in 1953. Japan’s Income Doubling Plan followed in 1960 and the first Shinkansen opened in 1964. Investment in faster links between Tokyo and Osaka lowered travel times across the industrial corridor. A temporary source of orders helped start recovery, while domestic investment continued to raise productive capacity.",
+        "zh-HK": "朝鮮停戰在1953年。日本1960年推行國民收入倍增計劃，1964年首條新幹線通車。投資高速交通縮短東京與大阪工業帶的往來時間。短期訂單有助啟動復甦，國內投資則持續提升生產能力。",
+        "zh-CN": "朝鲜停战在1953年。日本1960年推行国民收入倍增计划，1964年首条新干线通车。投资高速交通缩短东京与大阪工业带的往来时间。短期订单有助启动复苏，国内投资则持续提升生产能力。"
+      }
+    }
   },
   {
     "id": "growth-4",
     "unit": "growth",
     "question": {
-      "en": "Can national prosperity be judged from asset prices and output?",
-      "zh-HK": "資產價格與產出足以衡量國家繁榮嗎？",
-      "zh-CN": "资产价格与产出足以衡量国家繁荣吗？"
+      "en": "How reliable were asset prices and output as measures of prosperity in post-war Japan?",
+      "zh-HK": "以資產價格和產出衡量戰後日本的繁榮，可靠程度有多高？",
+      "zh-CN": "以资产价格和产出衡量战后日本的繁荣，可靠程度有多高？"
     },
     "dates": [
       "1956",
@@ -4942,15 +5398,27 @@
         "zh-CN": "购画显示一家保险公司购买力。位置图识别受影响社群，未量度损失。须比较赔偿、健康成本及家庭收入才可评估福祉。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "When should the costs of industrial pollution enter an assessment of growth?",
+        "zh-HK": "評估經濟增長時應從何時起計入工業污染代價？",
+        "zh-CN": "评估经济增长时应从何时起计入工业污染代价？"
+      },
+      "answer": {
+        "en": "Families at Minamata faced illness and lost fishing income long before a court awarded damages against Chisso in 1973. Counting only the year in which compensation was paid would move costs into a later period. The timing of harm explains why output during the high-growth years could mislead a historian.",
+        "zh-HK": "1973年法院判決智索公司須賠償前，水俁家庭早已承受疾病及漁業收入損失。若只按支付賠償的年份計算，便把代價推到較後時期。損害實際發生的時間解釋了高速增長期產值為何可能誤導歷史研究者。",
+        "zh-CN": "1973年法院判决智索公司须赔偿前，水俣家庭早已承受疾病及渔业收入损失。若只按支付赔偿的年份计算，便把代价推到较后时期。损害实际发生的时间解释了高速增长期产值为何可能误导历史研究者。"
+      }
+    }
   },
   {
     "id": "growth-5",
     "unit": "growth",
     "question": {
-      "en": "Why did cooperation with South Korea advance while disputes about the past persisted?",
-      "zh-HK": "日本與南韓合作加深，為何歷史爭議仍在？",
-      "zh-CN": "日本与南韩合作加深，为何历史争议仍在？"
+      "en": "Why did disputes about wartime history persist as Japan and South Korea grew closer?",
+      "zh-HK": "日本與南韓的合作日益密切，為何戰時歷史爭議仍然持續？",
+      "zh-CN": "日本与韩国的合作日益密切，为何战时历史争议仍然持续？"
     },
     "dates": [
       "1965",
@@ -5067,15 +5535,27 @@
         "zh-CN": "后来会面与使馆外抗议显示往后外交和异议并存。两者未记录原协议。比较1965年文本及同期抗议资料可检验延续性。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Could a government statement end a dispute over wartime memory?",
+        "zh-HK": "政府聲明能否結束戰時記憶爭議？",
+        "zh-CN": "政府声明能否结束战时记忆争议？"
+      },
+      "answer": {
+        "en": "The 1993 Kono Statement acknowledged military involvement in the comfort station system and expressed apologies and remorse. Survivors could still seek individual redress and question how textbooks described their experience. Recognition by an official, compensation to an individual and transmission of memory in classrooms are three distinct outcomes.",
+        "zh-HK": "1993年《河野談話》承認軍方參與慰安所制度，表達道歉及反省。倖存者仍可要求個人賠償，質疑教科書如何記述其經歷。官方承認、個人獲償及課堂傳承記憶是三種不同結果。",
+        "zh-CN": "1993年《河野谈话》承认军方参与慰安所制度，表达道歉及反省。幸存者仍可要求个人赔偿，质疑教科书如何记述其经历。官方承认、个人获偿及课堂传承记忆是三种不同结果。"
+      }
+    }
   },
   {
     "id": "asean-1",
     "unit": "asean",
     "question": {
-      "en": "How did colonial rule help nationalists organise against it?",
-      "zh-HK": "殖民統治如何幫助民族主義者組織反抗？",
-      "zh-CN": "殖民统治如何帮助民族主义者组织反抗？"
+      "en": "How did colonial rule help Southeast Asian nationalists organise resistance?",
+      "zh-HK": "殖民統治如何為東南亞民族主義者組織反抗提供條件？",
+      "zh-CN": "殖民统治如何为东南亚民族主义者组织反抗提供条件？"
     },
     "dates": [
       "1887",
@@ -5192,15 +5672,27 @@
         "zh-CN": "宫殿反映行政权集中。水运反映货物人员流动依靠地方路线。航运和税务纪录可检验首都以外管治范围。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Did common colonial borders automatically create a common national identity?",
+        "zh-HK": "共同殖民疆界會自動產生共同國民身分嗎？",
+        "zh-CN": "共同殖民疆界会自动产生共同国民身分吗？"
+      },
+      "answer": {
+        "en": "Participants in the Indonesian Youth Congress of 1928 pledged allegiance to one homeland, one nation and a unifying language. Choosing Indonesian as that language helped organisers reach beyond the most populous island, Java. French Indochina, by contrast, eventually gave way to several independent states. A single administration could produce very different loyalties.",
+        "zh-HK": "1928年印尼青年大會參與者宣誓認同一個祖國、一個民族和一種團結各方的語言。選擇印尼語，讓組織者能接觸人口最多的爪哇島以外居民。法屬印度支那後來則出現幾個獨立國家。單一行政體系可產生不同歸屬感。",
+        "zh-CN": "1928年印尼青年大会参与者宣誓认同一个祖国、一个民族和一种团结各方的语言。选择印尼语，让组织者能接触人口最多的爪哇岛以外居民。法属印度支那后来则出现几个独立国家。单一行政体系可产生不同归属感。"
+      }
+    }
   },
   {
     "id": "asean-2",
     "unit": "asean",
     "question": {
-      "en": "Why did Dutch and French colonial withdrawal follow different military paths?",
-      "zh-HK": "荷法撤離殖民地的軍事過程為何不同？",
-      "zh-CN": "荷法撤离殖民地的军事过程为何不同？"
+      "en": "Why did the Dutch withdrawal from Indonesia differ from the French withdrawal from Indochina?",
+      "zh-HK": "荷蘭撤出印尼與法國撤出印度支那的過程為何不同？",
+      "zh-CN": "荷兰撤出印尼与法国撤出印度支那的过程为何不同？"
     },
     "dates": [
       "1945",
@@ -5317,15 +5809,27 @@
         "zh-CN": "地形图可辨阻碍行军补给的地势。印尼部队反映另一地区武装动员。法军运输日志可显示地形实际造成的延误。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Did Indonesia need a decisive battlefield victory to secure Dutch withdrawal?",
+        "zh-HK": "印尼是否必須在戰場取得決定性勝利才能迫使荷蘭撤走？",
+        "zh-CN": "印尼是否必须在战场取得决定性胜利才能迫使荷兰撤走？"
+      },
+      "answer": {
+        "en": "Dutch forces took Yogyakarta and detained republican leaders in December 1948. Guerrilla resistance continued, while international pressure increased the diplomatic cost of holding the city. The transfer of sovereignty followed negotiations in 1949. Compare this with the immediate leverage the Viet Minh gained at Geneva after Dien Bien Phu fell in May 1954.",
+        "zh-HK": "1948年十二月荷軍佔領日惹，扣押共和國領袖。游擊抵抗仍在持續，國際壓力則提高佔領的外交代價。1949年雙方談判後移交主權。相較之下，1954年五月奠邊府失守讓越盟在日內瓦談判時即時取得優勢。",
+        "zh-CN": "1948年十二月荷军占领日惹，扣押共和国领袖。游击抵抗仍在持续，国际压力则提高占领的外交代价。1949年双方谈判后移交主权。相较之下，1954年五月奠边府失守让越盟在日内瓦谈判时即时取得优势。"
+      }
+    }
   },
   {
     "id": "asean-3",
     "unit": "asean",
     "question": {
-      "en": "Why did British withdrawal leave two states on the Malay Peninsula?",
-      "zh-HK": "英國撤離為何在馬來半島留下兩個國家？",
-      "zh-CN": "英国撤离为何在马来半岛留下两个国家？"
+      "en": "Why did Malaysia and Singapore become separate states after British withdrawal?",
+      "zh-HK": "英國逐步撤出後，馬來西亞與新加坡為何最終成為兩個國家？",
+      "zh-CN": "英国逐步撤出后，马来西亚与新加坡为何最终成为两个国家？"
     },
     "dates": [
       "1948",
@@ -5442,15 +5946,27 @@
         "zh-CN": "澳洲军机显示外国参与马来亚安全事务。头条记录政治分离，未指出外来压力。判定外国对1965年决定的责任前须查内阁讨论。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Was Singapore’s separation inevitable once Britain began to withdraw?",
+        "zh-HK": "英國開始撤退後，新加坡分離是否已成定局？",
+        "zh-CN": "英国开始撤退后，新加坡分离是否已成定局？"
+      },
+      "answer": {
+        "en": "In 1963 leaders in Singapore and Kuala Lumpur agreed to federation despite different political constituencies. Their expectations included a larger common market and greater security. Disputes over revenue and political competition then weakened the bargain. The two years of membership are important evidence that separation emerged from the experience of federation itself.",
+        "zh-HK": "1963年新加坡與吉隆坡的領袖雖有不同選民基礎，仍同意組成聯邦，期望擴大共同市場和改善安全。其後稅收分歧及政治競爭削弱協議基礎。兩年共處聯邦的經歷反映分離也源於聯邦實際運作。",
+        "zh-CN": "1963年新加坡与吉隆坡的领袖虽有不同选民基础，仍同意组成联邦，期望扩大共同市场和改善安全。其后税收分歧及政治竞争削弱协议基础。两年共处联邦的经历反映分离也源于联邦实际运作。"
+      }
+    }
   },
   {
     "id": "asean-4",
     "unit": "asean",
     "question": {
-      "en": "Why did electoral politics give way to personal rule in two independent states?",
-      "zh-HK": "為何兩個獨立國家的選舉政治讓位於個人統治？",
-      "zh-CN": "为何两个独立国家的选举政治让位于个人统治？"
+      "en": "Why did elected institutions lose power to Sukarno and Marcos in Indonesia and the Philippines?",
+      "zh-HK": "印尼的蘇加諾與菲律賓的馬可斯為何能削弱民選機構，實行個人統治？",
+      "zh-CN": "印尼的苏加诺与菲律宾的马科斯为何能削弱民选机构，实行个人统治？"
     },
     "dates": [
       "1959",
@@ -5477,13 +5993,13 @@
       {
         "en": "Marcos invoked disorder and insurgency to impose martial law. Arrests and media restrictions disabled opponents. Concentrated patronage benefited allies, making return to open competition costly for the governing circle.",
         "zh-HK": "馬可斯以動亂及叛亂為由實施戒嚴。拘捕及限制傳媒令對手失勢。集中恩庇惠及盟友，令管治集團恢復公開競爭的代價高昂。",
-        "zh-CN": "马可斯以动乱及叛乱为由实施戒严。拘捕及限制传媒令对手失势。集中恩庇惠及盟友，令管治集团恢复公开竞争的代价高昂。"
+        "zh-CN": "马科斯以动乱及叛乱为由实施戒严。拘捕及限制传媒令对手失势。集中恩庇惠及盟友，令管治集团恢复公开竞争的代价高昂。"
       }
     ],
     "judgement": {
       "en": "Crisis arguments justified wider executive discretion. Sukarno depended on balancing organised rivals, whereas Marcos used security powers to exclude rivals and prolong an existing presidency.",
       "zh-HK": "危機論證為擴大行政權辯護。蘇卡諾依靠平衡組織勢力，馬可斯則以保安權力排除對手及延長總統任期。",
-      "zh-CN": "危机论证为扩大行政权辩护。苏卡诺依靠平衡组织势力，马可斯则以保安权力排除对手及延长总统任期。"
+      "zh-CN": "危机论证为扩大行政权辩护。苏卡诺依靠平衡组织势力，马科斯则以保安权力排除对手及延长总统任期。"
     },
     "images": [
       {
@@ -5567,15 +6083,27 @@
         "zh-CN": "肖像把总统与支持联盟分开，官方肖像尤其重塑造形象。军方任命及紧急法令有助辨识各人依赖的机构。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Did both presidents strengthen their position by the same constitutional means?",
+        "zh-HK": "兩位總統是否運用同一種憲政手段鞏固地位？",
+        "zh-CN": "两位总统是否运用同一种宪政手段巩固地位？"
+      },
+      "answer": {
+        "en": "Sukarno’s decree of July 1959 restored Indonesia’s 1945 Constitution, giving the presidency a stronger position against parliament. Marcos declared martial law in September 1972 as the end of his second term approached. One leader revived an earlier constitutional framework. The other used emergency powers to change the conditions under which succession would occur.",
+        "zh-HK": "蘇加諾1959年七月頒令恢復印尼《1945年憲法》，加強總統相對國會的地位。馬可斯在第二屆任期將屆滿時，於1972年九月宣布戒嚴。前者恢復昔日憲制，後者利用緊急權力改變權力交接的條件。",
+        "zh-CN": "苏加诺1959年七月颁令恢复印尼《1945年宪法》，加强总统相对国会的地位。马科斯在第二届任期将届满时，于1972年九月宣布戒严。前者恢复昔日宪制，后者利用紧急权力改变权力交接的条件。"
+      }
+    }
   },
   {
     "id": "asean-5",
     "unit": "asean",
     "question": {
-      "en": "Did ASEAN grow from economic ambition or political insecurity?",
-      "zh-HK": "東盟源於經濟抱負還是政治不安？",
-      "zh-CN": "东盟源于经济抱负还是政治不安？"
+      "en": "Did security concerns or economic ambitions matter more in the founding of ASEAN?",
+      "zh-HK": "東盟成立時，安全考慮與經濟目標何者較為重要？",
+      "zh-CN": "东盟成立时，安全考虑与经济目标何者较为重要？"
     },
     "dates": [
       "1966",
@@ -5708,15 +6236,27 @@
         "zh-CN": "直升机行动显示早期武装争端，会议显示制度接触。查自由贸易协议及安全讨论可辨经济合作是否补充原有安全目标。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Does the founding declaration settle which motive mattered most?",
+        "zh-HK": "創立宣言能否確定哪項動機最重要？",
+        "zh-CN": "创立宣言能否确定哪项动机最重要？"
+      },
+      "answer": {
+        "en": "The 1967 Bangkok Declaration lists economic growth alongside peace and stability. Its wording tells us what five governments could publicly endorse together. The end of Indonesian confrontation with Malaysia just a year earlier helps explain why those governments could finally cooperate. The later free-trade initiative of 1992 answers a different question about changing priorities.",
+        "zh-HK": "1967年《曼谷宣言》並列經濟增長與和平穩定，顯示五國政府可共同公開支持的目標。印尼與馬來西亞的對抗剛於前一年結束，有助解釋各國何以終可合作。1992年自由貿易倡議則有助研究優先次序的變化。",
+        "zh-CN": "1967年《曼谷宣言》并列经济增长与和平稳定，显示五国政府可共同公开支持的目标。印尼与马来西亚的对抗刚于前一年结束，有助解释各国何以终可合作。1992年自由贸易倡议则有助研究优先次序的变化。"
+      }
+    }
   },
   {
     "id": "july-1",
     "unit": "july",
     "question": {
-      "en": "Did two rival blocs make a European war unavoidable?",
-      "zh-HK": "兩大陣營是否令歐戰無法避免？",
-      "zh-CN": "两大阵营是否令欧战无法避免？"
+      "en": "Did the rival alliances make a European war inevitable in 1914?",
+      "zh-HK": "兩大軍事陣營的形成是否令1914年的歐戰無可避免？",
+      "zh-CN": "两大军事阵营的形成是否令1914年的欧战无可避免？"
     },
     "dates": [
       "1882",
@@ -5737,8 +6277,8 @@
     "notes": [
       {
         "en": "The Triple Alliance offered Italy support against France and protection to Germany and Austria-Hungary under specified conditions. Italy’s rivalry with Austria over Italian-speaking lands limited confidence in automatic support.",
-        "zh-HK": "三國同盟在指定情況下支持意大利對法及保障德奧。意奧爭奪意語區，令人難相信援助必然到來。",
-        "zh-CN": "三国同盟在指定情况下支持意大利对法及保障德奥。意奥争夺意语区，令人难相信援助必然到来。"
+        "zh-HK": "三國同盟規定，意大利若在沒有挑釁的情況下遭法國攻擊，德奧須提供援助。意大利與奧匈卻因意語人口聚居地的歸屬而有矛盾，令人質疑兩國在危機中會否互相支持。",
+        "zh-CN": "三国同盟规定，意大利若在没有挑衅的情况下遭法国攻击，德奥须提供援助。意大利与奥匈却因意语人口聚居地的归属而有矛盾，令人质疑两国在危机中会否互相支持。"
       },
       {
         "en": "The Anglo-Russian Convention settled disputes over Persia, Afghanistan and Tibet. Together with the Anglo-French Entente and Franco-Russian alliance it narrowed German options. Britain still retained discretion over fighting in Europe.",
@@ -5849,15 +6389,27 @@
         "zh-CN": "俄国战时海报在需要支持时颂扬团结。德国讽刺画可能为幽默夸张矛盾。两者均未列条约义务，须查援助条件。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Would weaker alliance ties always have reduced the risk of war?",
+        "zh-HK": "削弱同盟聯繫是否必然減低戰爭風險？",
+        "zh-CN": "削弱同盟联系是否必然减低战争风险？"
+      },
+      "answer": {
+        "en": "In the first Balkan War of 1912–13, powers on different sides of the alliance divide worked together in London to contain the dispute over Albania. Their ties gave them influence over regional partners. In July 1914 the same influence could encourage risk when governments promised support before securing restraint from an ally.",
+        "zh-HK": "1912至13年第一次巴爾幹戰爭期間，敵對陣營的列強在倫敦合作，控制阿爾巴尼亞爭議。結盟令列強有能力影響區內夥伴。到1914年七月，政府若未先要求盟友克制便承諾支持，同一影響力也可鼓勵冒險。",
+        "zh-CN": "1912至13年第一次巴尔干战争期间，敌对阵营的列强在伦敦合作，控制阿尔巴尼亚争议。结盟令列强有能力影响区内伙伴。到1914年七月，政府若未先要求盟友克制便承诺支持，同一影响力也可鼓励冒险。"
+      }
+    }
   },
   {
     "id": "july-2",
     "unit": "july",
     "question": {
-      "en": "Why did a German policy intended to deter Britain draw British forces closer?",
-      "zh-HK": "德國威懾英國的政策為何反令英軍靠近？",
-      "zh-CN": "德国威慑英国的政策为何反令英军靠近？"
+      "en": "Why did German naval expansion draw more British warships into the North Sea?",
+      "zh-HK": "德國擴充海軍本為威懾英國，為何反而令更多英艦集中北海？",
+      "zh-CN": "德国扩充海军本为威慑英国，为何反而令更多英舰集中北海？"
     },
     "dates": [
       "1900",
@@ -5974,15 +6526,27 @@
         "zh-CN": "一图识别德国倡导者，另一图显示英国技术革新时间。竞赛须证明双方互相加速，可比较历年造舰授权及理由。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Did Britain have to build a new ship for every German ship to improve its position?",
+        "zh-HK": "英國是否須按德國造艦數目逐艘增建，才能改善海軍處境？",
+        "zh-CN": "英国是否须按德国造舰数目逐艘增建，才能改善海军处境？"
+      },
+      "answer": {
+        "en": "The 1902 Anglo-Japanese Alliance reduced the need to face possible threats in East Asia alone. Closer relations with France also allowed more British ships to concentrate near home waters. Britain could change the local balance by moving vessels between theatres, even before newly ordered battleships entered service.",
+        "zh-HK": "1902年英日同盟減少了英國獨力應付東亞威脅的需要。英法關係改善亦讓更多英艦集中本土附近。即使新訂戰艦尚未服役，英國已可調動不同海域的艦艇，改變局部力量對比。",
+        "zh-CN": "1902年英日同盟减少了英国独力应付东亚威胁的需要。英法关系改善亦让更多英舰集中本土附近。即使新订战舰尚未服役，英国已可调动不同海域的舰艇，改变局部力量对比。"
+      }
+    }
   },
   {
     "id": "july-3",
     "unit": "july",
     "question": {
-      "en": "How far did the Moroccan crises achieve Germany’s aims?",
-      "zh-HK": "摩洛哥危機多大程度達成德國目標？",
-      "zh-CN": "摩洛哥危机多大程度达成德国目标？"
+      "en": "How far did Germany achieve its aims in the two Moroccan crises?",
+      "zh-HK": "德國在兩次摩洛哥危機中達成了多少外交目標？",
+      "zh-CN": "德国在两次摩洛哥危机中达成了多少外交目标？"
     },
     "dates": [
       "1905",
@@ -6115,15 +6679,27 @@
         "zh-CN": "到访显示国家元首公开现身争议地区。海岸只见军舰可停靠之处。豹号所接命令才可揭示派遣用意。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Should territorial compensation count as a German victory?",
+        "zh-HK": "取得領土補償能否算作德國勝利？",
+        "zh-CN": "取得领土补偿能否算作德国胜利？"
+      },
+      "answer": {
+        "en": "In 1911 France ceded territory in equatorial Africa to German Kamerun. In return Germany accepted French predominance in Morocco, where a French protectorate followed in 1912. The exchange looks favourable if judged by additions to a colonial map. It looks far less successful against the earlier ambition to check French influence in Morocco.",
+        "zh-HK": "1911年法國把赤道非洲部分土地割予德屬喀麥隆，換取德國接受法國在摩洛哥的優勢。摩洛哥於1912年成為法國保護國。若以殖民地版圖擴大衡量，交易有利。若按早先抑制法國在摩洛哥勢力的目標衡量，成效便有限。",
+        "zh-CN": "1911年法国把赤道非洲部分土地割予德属喀麦隆，换取德国接受法国在摩洛哥的优势。摩洛哥于1912年成为法国保护国。若以殖民地版图扩大衡量，交易有利。若按早先抑制法国在摩洛哥势力的目标衡量，成效便有限。"
+      }
+    }
   },
   {
     "id": "july-4",
     "unit": "july",
     "question": {
-      "en": "Why was a further Balkan confrontation more dangerous after 1913?",
-      "zh-HK": "為何1913年後巴爾幹再起衝突更危險？",
-      "zh-CN": "为何1913年后巴尔干再起冲突更危险？"
+      "en": "Why was a Balkan confrontation more dangerous after the wars of 1912–13?",
+      "zh-HK": "1912至13年巴爾幹戰爭後，為何區內一旦再起衝突，危險會更大？",
+      "zh-CN": "1912至13年巴尔干战争后，为何区内一旦再起冲突，危险会更大？"
     },
     "dates": [
       "1908",
@@ -6256,15 +6832,27 @@
         "zh-CN": "法国编辑为读者选外交危机，明信片把战役当纪念事件。两者重戏剧性。地方行政报告可查较平静时段及平民经验。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Did the creation of Albania settle the rivalry between Austria-Hungary and Serbia?",
+        "zh-HK": "阿爾巴尼亞建國是否解決奧塞競爭？",
+        "zh-CN": "阿尔巴尼亚建国是否解决奥塞竞争？"
+      },
+      "answer": {
+        "en": "An independent Albania blocked Serbia’s ambition for a territorial outlet on the Adriatic. Vienna thus achieved an immediate objective through great-power diplomacy. Serbia nevertheless emerged from the Balkan Wars with more land and people. A settlement that checked one Serbian ambition left Austria-Hungary facing a stronger neighbour on its southern frontier.",
+        "zh-HK": "阿爾巴尼亞獨立阻礙塞爾維亞取得亞得里亞海出海口，維也納透過列強外交達到即時目標。然而塞爾維亞經巴爾幹戰爭後領土和人口增加。這項安排雖限制塞國一項野心，奧匈南疆仍面對更強鄰國。",
+        "zh-CN": "阿尔巴尼亚独立阻碍塞尔维亚取得亚得里亚海出海口，维也纳透过列强外交达到即时目标。然而塞尔维亚经巴尔干战争后领土和人口增加。这项安排虽限制塞国一项野心，奥匈南疆仍面对更强邻国。"
+      }
+    }
   },
   {
     "id": "july-5",
     "unit": "july",
     "question": {
-      "en": "Which decision most widened the war in July and August 1914?",
-      "zh-HK": "1914年七八月哪項決定最令戰爭擴大？",
-      "zh-CN": "1914年七八月哪项决定最令战争扩大？"
+      "en": "Which decision did most to widen the war in July and August 1914?",
+      "zh-HK": "1914年七月至八月，哪項決定最能解釋戰爭範圍的擴大？",
+      "zh-CN": "1914年七月至八月，哪项决定最能解释战争范围的扩大？"
     },
     "dates": [
       "1914",
@@ -6397,15 +6985,27 @@
         "zh-CN": "萨拉热窝图显示导火线事件前的受害者。蒂萨及康拉德代表维也纳政治与军事意见。两者立场有别，可查会议纪录辨谁主张立即行动。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Could war have remained local after Austria-Hungary declared war on Serbia?",
+        "zh-HK": "奧匈向塞爾維亞宣戰後，戰爭還有可能局限於兩國嗎？",
+        "zh-CN": "奥匈向塞尔维亚宣战后，战争还有可能局限于两国吗？"
+      },
+      "answer": {
+        "en": "On 28 July the declaration concerned two states. Russian general mobilisation on 30 July increased the danger of a continental war. Germany declared war on Russia on 1 August and France on 3 August. Entry into Belgium on 4 August gave Britain an additional reason to intervene. Each step enlarged the circle of governments facing an immediate choice.",
+        "zh-HK": "七月二十八日宣戰只涉及兩國。三十日俄國總動員增加大陸戰爭風險。德國八月一日向俄國、三日向法國宣戰，四日進入比利時，給英國增加干預理由。每一步都令更多政府須立即作出選擇。",
+        "zh-CN": "七月二十八日宣战只涉及两国。三十日俄国总动员增加大陆战争风险。德国八月一日向俄国、三日向法国宣战，四日进入比利时，给英国增加干预理由。每一步都令更多政府须立即作出选择。"
+      }
+    }
   },
   {
     "id": "versailles-1",
     "unit": "versailles",
     "question": {
-      "en": "Could the peace settlement combine self-determination and French security?",
-      "zh-HK": "和約能否兼顧民族自決及法國安全？",
-      "zh-CN": "和约能否兼顾民族自决及法国安全？"
+      "en": "Could the Paris peace settlement reconcile self-determination with French security?",
+      "zh-HK": "巴黎和會的安排能否兼顧民族自決與法國的安全？",
+      "zh-CN": "巴黎和会的安排能否兼顾民族自决与法国的安全？"
     },
     "dates": [
       "1919",
@@ -6538,15 +7138,27 @@
         "zh-CN": "镜厅令人想起1871年德意志帝国在此宣告成立。在同一地方签战败和约或象征刻意羞辱。可查德国报章反应看此理解多普遍。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Did the victors always give disputed territory directly to the state that wanted it?",
+        "zh-HK": "戰勝國是否一律把爭議土地交給提出要求的國家？",
+        "zh-CN": "战胜国是否一律把争议土地交给提出要求的国家？"
+      },
+      "answer": {
+        "en": "The Saar came under League administration for fifteen years while France received ownership of its coal mines. In 1935 residents voted overwhelmingly to return to Germany. Separating economic rights, temporary administration and a later vote offered one way to postpone a conflict between compensation and local preference.",
+        "zh-HK": "薩爾由國聯管理十五年，法國則取得煤礦所有權。1935年居民以壓倒性多數選擇重歸德國。把經濟權益、暫時管治與日後公投分開處理，可暫緩賠償要求與居民意願之間的衝突。",
+        "zh-CN": "萨尔由国联管理十五年，法国则取得煤矿所有权。1935年居民以压倒性多数选择重归德国。把经济权益、暂时管治与日后公投分开处理，可暂缓赔偿要求与居民意愿之间的冲突。"
+      }
+    }
   },
   {
     "id": "versailles-2",
     "unit": "versailles",
     "question": {
-      "en": "Why did loans obtain cooperation where occupation had failed?",
-      "zh-HK": "為何貸款能取得佔領未能換來的合作？",
-      "zh-CN": "为何贷款能取得占领未能换来的合作？"
+      "en": "Why did loans under the Dawes Plan secure more German cooperation than the Ruhr occupation?",
+      "zh-HK": "道威斯計劃的貸款為何比佔領魯爾區更能令德國合作？",
+      "zh-CN": "道威斯计划的贷款为何比占领鲁尔区更能令德国合作？"
     },
     "dates": [
       "1923",
@@ -6663,15 +7275,27 @@
         "zh-CN": "军人显示强制能力，道威斯代表金融办法。两者未见净收入。可比较付款与占领成本，并考虑其后支持支付的海外贷款。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Did the Dawes Plan remove the burden of reparations?",
+        "zh-HK": "道威斯計劃是否消除了賠款負擔？",
+        "zh-CN": "道威斯计划是否消除了赔款负担？"
+      },
+      "answer": {
+        "en": "The 1924 plan adjusted annual instalments and supported a foreign loan. It left the ultimate total unsettled. Germany could pay more readily as foreign credit returned, while France and Britain could use receipts to service debts to the United States. The arrangement tied several governments to the continued willingness of private lenders to supply funds.",
+        "zh-HK": "1924年的計劃調整每年付款額並安排外債，未決定最終總額。外資回流令德國較易付款，英法則可用所收款項償還美債。幾國政府的安排遂依賴私人債權人願意持續借貸。",
+        "zh-CN": "1924年的计划调整每年付款额并安排外债，未决定最终总额。外资回流令德国较易付款，英法则可用所收款项偿还美债。几国政府的安排遂依赖私人债权人愿意持续借贷。"
+      }
+    }
   },
   {
     "id": "versailles-3",
     "unit": "versailles",
     "question": {
-      "en": "Were guarantees in the 1920s equally credible in eastern and western Europe?",
-      "zh-HK": "二十年代東西歐的安全保證是否同樣可靠？",
-      "zh-CN": "二十年代东西欧的安全保证是否同样可靠？"
+      "en": "Were security guarantees equally credible in eastern and western Europe in the 1920s?",
+      "zh-HK": "1920年代，東歐與西歐獲得的安全保證是否同樣可靠？",
+      "zh-CN": "1920年代，东欧与西欧获得的安全保证是否同样可靠？"
     },
     "dates": [
       "1920",
@@ -6698,7 +7322,7 @@
       {
         "en": "At Locarno Germany accepted its western frontiers with Britain and Italy as guarantors. Arbitration agreements with Poland and Czechoslovakia contained no equivalent external guarantee of their borders.",
         "zh-HK": "羅加諾會議德國接受西界，由英意擔保。與波蘭及捷克斯洛伐克的仲裁協定卻沒有同等外部邊界保障。",
-        "zh-CN": "罗加诺会议德国接受西界，由英意担保。与波兰及捷克斯洛伐克的仲裁协定却没有同等外部边界保障。"
+        "zh-CN": "洛迦诺会议德国接受西界，由英意担保。与波兰及捷克斯洛伐克的仲裁协定却没有同等外部边界保障。"
       }
     ],
     "judgement": {
@@ -6804,15 +7428,27 @@
         "zh-CN": "两者记录同一外交场合。不同角度可互证出席，却受同一时限限制。可查日后违约时的回应检验持久性。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Did eastern Europe receive no protection at Locarno?",
+        "zh-HK": "東歐在羅加諾是否完全得不到保障？",
+        "zh-CN": "东欧在洛迦诺是否完全得不到保障？"
+      },
+      "answer": {
+        "en": "France signed separate treaties of mutual assistance with Poland and Czechoslovakia in 1925. Those connections mattered to both eastern states. What they lacked was the same British and Italian commitment that backed the western settlement. A precise comparison asks which powers would act and under what conditions.",
+        "zh-HK": "1925年法國分別與波蘭及捷克斯洛伐克簽訂互助條約，兩個東歐國家均重視這些聯繫。它們欠缺的是英意兩國對西部安排提供的同等承諾。準確比較須指明哪些國家會在何種情況下行動。",
+        "zh-CN": "1925年法国分别与波兰及捷克斯洛伐克签订互助条约，两个东欧国家均重视这些联系。它们欠缺的是英意两国对西部安排提供的同等承诺。准确比较须指明哪些国家会在何种情况下行动。"
+      }
+    }
   },
   {
     "id": "versailles-4",
     "unit": "versailles",
     "question": {
-      "en": "Why did economic collapse help Hitler enter office without giving him a majority?",
-      "zh-HK": "經濟崩潰為何助希特拉上台，卻未給他過半支持？",
-      "zh-CN": "经济崩溃为何助希特拉上台，却未给他过半支持？"
+      "en": "How did the Depression help Hitler take office without an electoral majority?",
+      "zh-HK": "大蕭條如何幫助希特拉在未獲過半選票的情況下上台？",
+      "zh-CN": "大萧条如何帮助希特勒在未获过半选票的情况下上台？"
     },
     "dates": [
       "1929",
@@ -6839,7 +7475,7 @@
       {
         "en": "Nazi support fell between July and November 1932. Conservative politicians nevertheless thought they could control Hitler in a coalition. Hindenburg appointed him chancellor on 30 January 1933.",
         "zh-HK": "納粹支持在1932年7月至11月間下降。保守派政客仍以為能在聯合政府控制希特拉。興登堡1933年1月30日任命他為總理。",
-        "zh-CN": "纳粹支持在1932年7月至11月间下降。保守派政客仍以为能在联合政府控制希特拉。兴登堡1933年1月30日任命他为总理。"
+        "zh-CN": "纳粹支持在1932年7月至11月间下降。保守派政客仍以为能在联合政府控制希特勒。兴登堡1933年1月30日任命他为总理。"
       }
     ],
     "judgement": {
@@ -6921,7 +7557,7 @@
       "question": {
         "en": "Explain why this pairing risks reversing chronology when accounting for Hitler’s popularity.",
         "zh-HK": "解釋以兩圖說明希特拉受歡迎為何有顛倒時序的危險。",
-        "zh-CN": "解释以两图说明希特拉受欢迎为何有颠倒时序的危险。"
+        "zh-CN": "解释以两图说明希特勒受欢迎为何有颠倒时序的危险。"
       },
       "answer": {
         "en": "The portrait predates mass unemployment during the Depression. It establishes an earlier political career. Compare subsequent unemployment with election returns by district before attributing additional votes to job losses.",
@@ -6929,15 +7565,27 @@
         "zh-CN": "肖像早于大萧条大规模失业，显示较早政治生涯。须比较其后分区失业与选举结果才可把新增选票归因于失业。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Did Hitler become chancellor at the peak of Nazi electoral support?",
+        "zh-HK": "希特拉是否在納粹黨選票支持達到高峰時出任總理？",
+        "zh-CN": "希特勒是否在纳粹党选票支持达到高峰时出任总理？"
+      },
+      "answer": {
+        "en": "In the last two Reichstag elections before his appointment, the Nazi vote fell from about 37 per cent in July 1932 to 33 per cent in November. Hitler took office on 30 January 1933. His party remained the largest, yet the sequence directs attention to Hindenburg’s decision and Papen’s negotiations after votes had already been lost.",
+        "zh-HK": "在他獲任命前兩次國會選舉，納粹黨得票率由1932年七月約百分之三十七跌至十一月約百分之三十三。希特拉於1933年一月三十日就任。納粹黨仍為最大黨，但時序說明須研究失票後興登堡的決定與巴本的斡旋。",
+        "zh-CN": "在他获任命前两次国会选举，纳粹党得票率由1932年七月约百分之三十七跌至十一月约百分之三十三。希特勒于1933年一月三十日就任。纳粹党仍为最大党，但时序说明须研究失票后兴登堡的决定与巴本的斡旋。"
+      }
+    }
   },
   {
     "id": "versailles-5",
     "unit": "versailles",
     "question": {
-      "en": "Did appeasement undermine collective security or follow its breakdown?",
-      "zh-HK": "綏靖削弱集體安全還是源於其瓦解？",
-      "zh-CN": "绥靖削弱集体安全还是源于其瓦解？"
+      "en": "Did appeasement undermine collective security or result from its breakdown in the 1930s?",
+      "zh-HK": "1930年代的綏靖政策削弱了集體安全，還是集體安全瓦解才促成綏靖政策？",
+      "zh-CN": "1930年代的绥靖政策削弱了集体安全，还是集体安全瓦解才促成绥靖政策？"
     },
     "dates": [
       "1935",
@@ -6959,7 +7607,7 @@
       {
         "en": "When Italy invaded Ethiopia the League imposed selective sanctions. Britain and France feared driving Mussolini towards Hitler. Leaving oil outside sanctions weakened the threat of sustained economic pressure.",
         "zh-HK": "意大利侵埃後國聯選擇性制裁。英法怕把墨索里尼推向希特拉。石油不受制裁削弱持續經濟施壓的威脅。",
-        "zh-CN": "意大利侵埃后国联选择性制裁。英法怕把墨索里尼推向希特拉。石油不受制裁削弱持续经济施压的威胁。"
+        "zh-CN": "意大利侵埃后国联选择性制裁。英法怕把墨索里尼推向希特勒。石油不受制裁削弱持续经济施压的威胁。"
       },
       {
         "en": "Munich transferred defended borderlands without a Czech voice in the decisive bargaining. Supporters valued time for British rearmament. Germany also acquired stronger positions for its next advance.",
@@ -7070,15 +7718,27 @@
         "zh-CN": "意军显示公开外来入侵，亨莱因指向动员别国境内少数族群。政党与柏林通讯可确定外来指挥程度。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did the League’s sanctions against Italy show that collective security was working?",
+        "zh-HK": "國聯制裁意大利是否證明集體安全運作有效？",
+        "zh-CN": "国联制裁意大利是否证明集体安全运作有效？"
+      },
+      "answer": {
+        "en": "Governments coordinated sanctions after the invasion of Ethiopia, yet oil remained outside the embargo and the Suez Canal remained open to Italian shipping. Italy could continue supplying its forces. Counting the number of governments voting for action would overstate the pressure on the particular supply lines the invasion required.",
+        "zh-HK": "意大利入侵埃塞俄比亞後，各國協調制裁，但禁運未包括石油，蘇伊士運河仍讓意大利船隻通過。意大利可以繼續補給軍隊。只計算投票支持行動的國家數目，會高估制裁對侵略所需補給線的壓力。",
+        "zh-CN": "意大利入侵埃塞俄比亚后，各国协调制裁，但禁运未包括石油，苏伊士运河仍让意大利船只通过。意大利可以继续补给军队。只计算投票支持行动的国家数目，会高估制裁对侵略所需补给线的压力。"
+      }
+    }
   },
   {
     "id": "wars-1",
     "unit": "wars",
     "question": {
-      "en": "Why did industrial power fail to produce a quick decision on the Western Front?",
-      "zh-HK": "工業實力為何未能令西線速戰速決？",
-      "zh-CN": "工业实力为何未能令西线速战速决？"
+      "en": "Why did industrial power fail to bring quick victory on the Western Front in the First World War?",
+      "zh-HK": "一戰期間，工業實力為何未能讓交戰國在西線速戰速決？",
+      "zh-CN": "一战期间，工业实力为何未能让交战国在西线速战速决？"
     },
     "dates": [
       "1914",
@@ -7211,15 +7871,27 @@
         "zh-CN": "战壕掩护士兵免受直接射击，越过胸墙后到达敌阵前失去掩护。部队伤亡报告及防线图可检验暴露时间。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Would a longer bombardment necessarily have opened the way for infantry?",
+        "zh-HK": "延長炮轟時間是否必能為步兵開路？",
+        "zh-CN": "延长炮轰时间是否必能为步兵开路？"
+      },
+      "answer": {
+        "en": "Before the Somme offensive of July 1916, a prolonged bombardment aimed to destroy wire and German positions. Deep shelters protected many defenders, who emerged as the barrage lifted. Craters also slowed the attackers. The time between the last shell and the arrival of infantry could matter as much as the number of shells fired.",
+        "zh-HK": "1916年七月索姆河攻勢前，長時間炮轟旨在摧毀鐵絲網與德軍陣地。深層掩體保護了許多守軍，炮火轉移後他們便出來作戰。彈坑又拖慢攻方。最後一發炮彈與步兵抵達之間的時間，可能與發炮數量同樣重要。",
+        "zh-CN": "1916年七月索姆河攻势前，长时间炮轰旨在摧毁铁丝网与德军阵地。深层掩体保护了许多守军，炮火转移后他们便出来作战。弹坑又拖慢攻方。最后一发炮弹与步兵抵达之间的时间，可能与发炮数量同样重要。"
+      }
+    }
   },
   {
     "id": "wars-2",
     "unit": "wars",
     "question": {
-      "en": "Why did war destroy two imperial governments with different national structures?",
-      "zh-HK": "戰爭何以摧毀民族結構不同的兩個帝國政府？",
-      "zh-CN": "战争何以摧毁民族结构不同的两个帝国政府？"
+      "en": "Why did the First World War bring down both the Russian and Austro-Hungarian empires?",
+      "zh-HK": "俄羅斯和奧匈兩個帝國的民族結構不同，為何同樣因一戰而瓦解？",
+      "zh-CN": "俄罗斯和奥匈两个帝国的民族结构不同，为何同样因一战而瓦解？"
     },
     "dates": [
       "1917",
@@ -7352,15 +8024,27 @@
         "zh-CN": "示威者参与国内革命，澳洲代表则在其后和谈代表另一政治社群。可对照抗议标语和工人决议查当时诉求。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Was military defeat sufficient to determine what replaced an empire?",
+        "zh-HK": "軍事失敗能否決定帝國瓦解後由誰接掌權力？",
+        "zh-CN": "军事失败能否决定帝国瓦解后由谁接掌权力？"
+      },
+      "answer": {
+        "en": "In Russia a provisional government and the Petrograd Soviet competed for authority after the tsar abdicated. In the Habsburg lands national councils could claim to speak for particular peoples in 1918. A defeated army weakened each ruler, while the organisations available to claim power shaped the kind of government that followed.",
+        "zh-HK": "俄國沙皇退位後，臨時政府與彼得格勒蘇維埃爭奪權威。1918年哈布斯堡領地內的民族委員會則聲稱代表個別民族。戰敗削弱兩地統治者，能夠接掌權力的組織則影響繼任政權的形式。",
+        "zh-CN": "俄国沙皇退位后，临时政府与彼得格勒苏维埃争夺权威。1918年哈布斯堡领地内的民族委员会则声称代表个别民族。战败削弱两地统治者，能够接掌权力的组织则影响继任政权的形式。"
+      }
+    }
   },
   {
     "id": "wars-3",
     "unit": "wars",
     "question": {
-      "en": "Did defence defeat Germany more effectively than counterattack?",
-      "zh-HK": "防禦是否比反攻更有效挫敗德國？",
-      "zh-CN": "防御是否比反攻更有效挫败德国？"
+      "en": "Was defence more effective than counterattack against Germany in Britain and at Stalingrad?",
+      "zh-HK": "比較不列顛戰役與史太林格勒戰役，防守是否比反攻更能挫敗德軍？",
+      "zh-CN": "比较不列颠战役与斯大林格勒战役，防守是否比反攻更能挫败德军？"
     },
     "dates": [
       "1940",
@@ -7386,8 +8070,8 @@
       },
       {
         "en": "At Stalingrad Soviet forces resisted inside the city while building strength outside. Attacks on weaker Axis flanks in November 1942 encircled the German Sixth Army, which surrendered in early 1943.",
-        "zh-HK": "史達林格勒蘇軍市內抵抗，市外集結。1942年11月攻擊較弱軸心側翼包圍德國第六軍團，翌年初該軍投降。",
-        "zh-CN": "史达林格勒苏军市内抵抗，市外集结。1942年11月攻击较弱轴心侧翼包围德国第六军团，翌年初该军投降。"
+        "zh-HK": "史太林格勒戰役中，蘇軍在市內抵抗，同時在城外集結。1942年十一月蘇軍攻擊軸心國防守較弱的兩翼，包圍德國第六軍團。該軍於翌年初投降。",
+        "zh-CN": "斯大林格勒战役中，苏军在市内抵抗，同时在城外集结。1942年十一月苏军攻击轴心国防守较弱的两翼，包围德国第六军团。该军于翌年初投降。"
       }
     ],
     "judgement": {
@@ -7477,15 +8161,27 @@
         "zh-CN": "军机靠预警、燃料及维修，炮兵靠弹药运送。出勤及补给纪录可显示可见武器能否长期运作。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Did winter alone defeat the German army at Stalingrad?",
+        "zh-HK": "嚴冬能否單獨解釋德軍在史太林格勒戰敗？",
+        "zh-CN": "严冬能否单独解释德军在斯大林格勒战败？"
+      },
+      "answer": {
+        "en": "Operation Uranus began in November 1942 with Soviet attacks on the flanks held largely by Romanian forces. The pincers joined west of Stalingrad and cut the main land supply routes. Cold worsened conditions inside the pocket. The direction of the attacks explains why an entire army became vulnerable to those conditions.",
+        "zh-HK": "1942年十一月蘇軍發動天王星行動，攻擊主要由羅馬尼亞軍防守的兩翼。兩路部隊在史太林格勒以西會師，切斷陸上補給主線。寒冷令包圍圈內情況惡化，攻擊方向則解釋為何整支軍隊陷入這種處境。",
+        "zh-CN": "1942年十一月苏军发动天王星行动，攻击主要由罗马尼亚军防守的两翼。两路部队在斯大林格勒以西会师，切断陆上补给主线。寒冷令包围圈内情况恶化，攻击方向则解释为何整支军队陷入这种处境。"
+      }
+    }
   },
   {
     "id": "wars-4",
     "unit": "wars",
     "question": {
-      "en": "How did states extend violence against civilians during the Second World War?",
-      "zh-HK": "二戰期間國家如何擴大針對平民的暴力？",
-      "zh-CN": "二战期间国家如何扩大针对平民的暴力？"
+      "en": "How did governments extend the reach of violence against civilians during the Second World War?",
+      "zh-HK": "二戰期間，各國政府如何擴大對平民施加暴力的規模與範圍？",
+      "zh-CN": "二战期间，各国政府如何扩大对平民施加暴力的规模与范围？"
     },
     "dates": [
       "1942",
@@ -7602,15 +8298,27 @@
         "zh-CN": "抵达屠杀中心与轰炸破坏记录不同过程。单靠图像均不能确立决策者意图。须查驱逐指令与选定目标的讨论以区分政策目的。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Does a similar scale of civilian suffering establish a common purpose?",
+        "zh-HK": "平民遭遇相若規模的苦難，是否足以證明施襲目的相同？",
+        "zh-CN": "平民遭遇相若规模的苦难，是否足以证明施袭目的相同？"
+      },
+      "answer": {
+        "en": "The deportation of Jews from Hungary to Auschwitz in 1944 targeted people by identity, including children and the elderly. In August 1945 American leaders argued that atomic bombing would hasten Japanese surrender. Comparing the criteria for selecting victims and targets keeps evidence of intent distinct from the historian’s judgement about civilian suffering.",
+        "zh-HK": "1944年匈牙利猶太人遭押往奧斯威辛，當局按身分選定受害者，兒童與長者也包括在內。1945年八月美國領袖則稱投下原子彈可加快日本投降。比較選定受害者和目標的準則，有助分辨意圖的證據與歷史研究者對平民苦難的評價。",
+        "zh-CN": "1944年匈牙利犹太人遭押往奥斯威辛，当局按身分选定受害者，儿童与长者也包括在内。1945年八月美国领袖则称投下原子弹可加快日本投降。比较选定受害者和目标的准则，有助分辨意图的证据与历史研究者对平民苦难的评价。"
+      }
+    }
   },
   {
     "id": "wars-5",
     "unit": "wars",
     "question": {
-      "en": "Did the victors agree more readily on defeating Germany than governing Europe?",
-      "zh-HK": "戰勝國是否較易就打敗德國而非管治歐洲取得共識？",
-      "zh-CN": "战胜国是否较易就打败德国而非管治欧洲取得共识？"
+      "en": "Why did the Allies agree more easily on defeating Germany than on governing post-war Europe?",
+      "zh-HK": "盟國為何較容易就擊敗德國達成共識，卻難以議定戰後歐洲的管治安排？",
+      "zh-CN": "盟国为何较容易就击败德国达成共识，却难以议定战后欧洲的管治安排？"
     },
     "dates": [
       "1945",
@@ -7727,15 +8435,27 @@
         "zh-CN": "罗斯福出席雅尔塔。波茨坦前杜鲁门继任，英国亦在会议期间换首相。须查训令及议定书才可把相似座次当成政策延续。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did agreements on Poland mean that the Allies shared a definition of democracy?",
+        "zh-HK": "盟國就波蘭達成協議，是否表示它們對民主有共同理解？",
+        "zh-CN": "盟国就波兰达成协议，是否表示它们对民主有共同理解？"
+      },
+      "answer": {
+        "en": "At Yalta the Allies called for a reorganised Polish government and free elections. Disputes continued over which parties could compete and who controlled the security services. The intimidation of opponents before the Polish election of 1947 reveals how a government could fulfil the promise to hold a vote while frustrating competitive choice.",
+        "zh-HK": "雅爾塔會議上盟國要求改組波蘭政府並舉行自由選舉，但哪些政黨能參選及誰掌握保安機關仍有爭議。1947年波蘭大選前反對派遭恐嚇，顯示政府可以履行舉行投票的承諾，同時妨礙真正競爭。",
+        "zh-CN": "雅尔塔会议上盟国要求改组波兰政府并举行自由选举，但哪些政党能参选及谁掌握保安机关仍有争议。1947年波兰大选前反对派遭恐吓，显示政府可以履行举行投票的承诺，同时妨碍真正竞争。"
+      }
+    }
   },
   {
     "id": "cuba-1",
     "unit": "cuba",
     "question": {
-      "en": "How far did economic weakness after war cause the division of Europe?",
-      "zh-HK": "戰後經濟困境在多大程度上造成歐洲分裂？",
-      "zh-CN": "战后经济困境在多大程度上造成欧洲分裂？"
+      "en": "How far did post-war economic hardship contribute to the division of Europe?",
+      "zh-HK": "戰後經濟困境在多大程度上導致歐洲分裂？",
+      "zh-CN": "战后经济困境在多大程度上导致欧洲分裂？"
     },
     "dates": [
       "1947",
@@ -7852,15 +8572,27 @@
         "zh-CN": "滕珀尔霍夫军机显示空中通道。杜鲁门办公照则关乎朝鲜。货运纪录可检验空运是否足以维持城市。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Did the Berlin Blockade create the division of Germany?",
+        "zh-HK": "柏林封鎖是否造成德國分裂？",
+        "zh-CN": "柏林封锁是否造成德国分裂？"
+      },
+      "answer": {
+        "en": "The US and British zones had combined economically as Bizonia in January 1947. Western currency reform in June 1948 preceded the full blockade. These steps show economic division already taking shape. The confrontation then strengthened arguments for establishing separate states, which emerged on the two sides in 1949.",
+        "zh-HK": "美英兩區於1947年一月合併為雙佔區，實行經濟聯合。1948年六月西方貨幣改革亦早於全面封鎖。經濟分裂已初具規模，柏林對抗再加強分別建國的主張，兩個德國在1949年相繼成立。",
+        "zh-CN": "美英两区于1947年一月合并为双占区，实行经济联合。1948年六月西方货币改革亦早于全面封锁。经济分裂已初具规模，柏林对抗再加强分别建国的主张，两个德国在1949年相继成立。"
+      }
+    }
   },
   {
     "id": "cuba-2",
     "unit": "cuba",
     "question": {
-      "en": "Why did American intervention preserve one divided state but fail in another?",
-      "zh-HK": "美國干預為何在一地維持分治，在另一地失敗？",
-      "zh-CN": "美国干预为何在一地维持分治，在另一地失败？"
+      "en": "Why did US intervention help South Korea survive while South Vietnam eventually fell?",
+      "zh-HK": "美國同樣出兵干預，為何南韓得以存續，南越卻最終覆亡？",
+      "zh-CN": "美国同样出兵干预，为何韩国得以存续，南越却最终覆亡？"
     },
     "dates": [
       "1950",
@@ -7881,8 +8613,8 @@
     "notes": [
       {
         "en": "North Korean invasion brought UN intervention during the Soviet boycott of the Security Council. Chinese entry frustrated unification under Seoul. The 1953 armistice left a defensible line and two rival governments.",
-        "zh-HK": "北韓入侵時蘇聯杯葛安理會，聯合國得以介入。中國參戰阻止首爾統一。1953年停戰留下可守分界及兩個敵對政府。",
-        "zh-CN": "北韩入侵时苏联杯葛安理会，联合国得以介入。中国参战阻止首尔统一。1953年停战留下可守分界及两个敌对政府。"
+        "zh-HK": "北韓入侵南韓時，蘇聯正杯葛安理會，聯合國得以介入。中國參戰令南韓未能統一朝鮮半島。1953年停戰後，雙方各自防守分界線，兩個敵對政權繼續並存。",
+        "zh-CN": "朝鲜入侵韩国时，苏联正杯葛安理会，联合国得以介入。中国参战令韩国未能统一朝鲜半岛。1953年停战后，双方各自防守分界线，两个敌对政权继续并存。"
       },
       {
         "en": "American combat forces expanded in Vietnam. Southern insurgents and northern supply networks complicated territorial control. The Tet Offensive in 1968 undermined assurances of progress, raising the political cost of continued commitment.",
@@ -7977,15 +8709,27 @@
         "zh-CN": "元山显示轰炸，越南图则显示地面作战。不同时地可掩盖联合作战。应比较两战场的空中及地面部署。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Can the result of each conflict be judged on the day American combat forces stopped fighting?",
+        "zh-HK": "能否以美軍停止作戰當日的形勢判斷兩場戰爭的結果？",
+        "zh-CN": "能否以美军停止作战当日的形势判断两场战争的结果？"
+      },
+      "answer": {
+        "en": "The 1953 Korean armistice left a defended line and was followed by a US–South Korean defence treaty. The 1973 Paris agreement allowed US troops to withdraw while substantial North Vietnamese forces remained in the South. Comparing the following two years exposes differences in the security arrangements that outlasted direct American combat.",
+        "zh-HK": "1953年朝鮮停戰後有受防守的分界線，美韓其後簽署共同防禦條約。1973年巴黎協定容許美軍撤出，大量北越軍隊仍留在南方。比較各自往後兩年，可見美軍停止直接作戰後，兩地留下的安全安排有何分別。",
+        "zh-CN": "1953年朝鲜停战后有受防守的分界线，美韩其后签署共同防御条约。1973年巴黎协定容许美军撤出，大量北越军队仍留在南方。比较各自往后两年，可见美军停止直接作战后，两地留下的安全安排有何分别。"
+      }
+    }
   },
   {
     "id": "cuba-3",
     "unit": "cuba",
     "question": {
-      "en": "When did accepting a political loss reduce the risk of war?",
-      "zh-HK": "何時接受政治損失反可減低戰爭風險？",
-      "zh-CN": "何时接受政治损失反可减低战争风险？"
+      "en": "How did political concessions reduce the risk of war in Berlin and Cuba?",
+      "zh-HK": "在柏林及古巴危機中，政治讓步如何降低戰爭風險？",
+      "zh-CN": "在柏林及古巴危机中，政治让步如何降低战争风险？"
     },
     "dates": [
       "1961",
@@ -8102,15 +8846,27 @@
         "zh-CN": "围墙记录欧洲边界，阅兵显示两年后莫斯科导弹。危机期间古巴有日期的侦察照片更能证明位置。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Did the United States make no concessions in Cuba?",
+        "zh-HK": "美國在古巴危機中是否毫無讓步？",
+        "zh-CN": "美国在古巴危机中是否毫无让步？"
+      },
+      "answer": {
+        "en": "The public settlement included an American assurance against invading Cuba. A private exchange also covered the later removal of American Jupiter missiles from Turkey. Reading public announcements alone makes Washington’s success appear more one-sided. A historian needs the private record to assess what each government accepted to avoid a clash.",
+        "zh-HK": "公開安排包括美國保證不入侵古巴。私下交涉還涉及美國其後從土耳其撤走朱庇特導彈。只讀公開聲明，容易把結果看成華府單方面勝利。要評估雙方為避免衝突接受了甚麼條件，還須查閱私下交涉紀錄。",
+        "zh-CN": "公开安排包括美国保证不入侵古巴。私下交涉还涉及美国其后从土耳其撤走朱庇特导弹。只读公开声明，容易把结果看成华府单方面胜利。要评估双方为避免冲突接受了甚么条件，还须查阅私下交涉纪录。"
+      }
+    }
   },
   {
     "id": "cuba-4",
     "unit": "cuba",
     "question": {
-      "en": "Why did détente fail to prevent renewed confrontation?",
-      "zh-HK": "緩和為何未能阻止對抗重現？",
-      "zh-CN": "缓和为何未能阻止对抗重现？"
+      "en": "Why did détente fail to prevent renewed US–Soviet confrontation in the late 1970s?",
+      "zh-HK": "緩和政策為何未能阻止美蘇在1970年代末再度對抗？",
+      "zh-CN": "缓和政策为何未能阻止美苏在1970年代末再度对抗？"
     },
     "dates": [
       "1972",
@@ -8227,15 +8983,27 @@
         "zh-CN": "公开接见太空人颂扬和平接触。阿富汗战斗显示别处对抗未解。应核对日期及条约范围，科学交流未必保证各地克制。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Did the invasion of Afghanistan end every achievement of détente?",
+        "zh-HK": "入侵阿富汗是否令緩和政策的所有成果消失？",
+        "zh-CN": "入侵阿富汗是否令缓和政策的所有成果消失？"
+      },
+      "answer": {
+        "en": "After the Soviet intervention in December 1979, President Carter asked the Senate to defer consideration of SALT II. The earlier Anti-Ballistic Missile Treaty remained in force. Comparing these two agreements distinguishes a loss of political support for new commitments from the continued value both sides placed on existing restrictions.",
+        "zh-HK": "1979年十二月蘇聯干預後，卡特總統要求參議院暫緩審議《第二階段限制戰略武器條約》。較早的《限制反彈道導彈條約》仍然生效。比較兩者可見，新承諾失去政治支持之際，雙方仍重視既有限制。",
+        "zh-CN": "1979年十二月苏联干预后，卡特总统要求参议院暂缓审议《第二阶段限制战略武器条约》。较早的《限制反弹道导弹条约》仍然生效。比较两者可见，新承诺失去政治支持之际，双方仍重视既有限制。"
+      }
+    }
   },
   {
     "id": "cuba-5",
     "unit": "cuba",
     "question": {
-      "en": "Did economic failure alone bring down the Soviet bloc?",
-      "zh-HK": "單靠經濟失敗能否解釋蘇聯集團瓦解？",
-      "zh-CN": "单靠经济失败能否解释苏联集团瓦解？"
+      "en": "Can economic problems alone explain the collapse of the Soviet bloc?",
+      "zh-HK": "單憑經濟困境能否解釋蘇聯集團瓦解？",
+      "zh-CN": "单凭经济困境能否解释苏联集团瓦解？"
     },
     "dates": [
       "1989",
@@ -8268,7 +9036,7 @@
     "judgement": {
       "en": "Economic strain limited the resources available for coercion. Non-intervention explains the fall of satellite governments. Competition for authority inside the union explains the later collapse of the USSR itself.",
       "zh-HK": "經濟壓力限制強制資源。不干預解釋衞星國政權倒台，聯盟內爭奪權力解釋其後蘇聯本身解體。",
-      "zh-CN": "经济压力限制强制资源。不干预解释衞星国政权倒台，联盟内争夺权力解释其后苏联本身解体。"
+      "zh-CN": "经济压力限制强制资源。不干预解释卫星国政权倒台，联盟内争夺权力解释其后苏联本身解体。"
     },
     "images": [
       {
@@ -8352,15 +9120,27 @@
         "zh-CN": "团结工会宣传显示有组织号召波兰公民。领袖肖像未见运动规模。会员和选举纪录可衡量地方自主动员。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did the fall of the Berlin Wall make Soviet dissolution inevitable?",
+        "zh-HK": "柏林圍牆倒下是否令蘇聯解體成為必然？",
+        "zh-CN": "柏林围墙倒下是否令苏联解体成为必然？"
+      },
+      "answer": {
+        "en": "In March 1991 a majority of voters in the participating Soviet republics supported preserving a renewed union, although six republics boycotted the referendum at the official level. The failed August coup then weakened central authority further. The result captures a moment when several constitutional futures remained possible even after eastern European regimes had fallen.",
+        "zh-HK": "1991年三月，在參與公投的蘇聯加盟共和國，多數投票者支持保留經改組的聯盟，另有六個共和國政府抵制公投。八月政變失敗再削弱中央權威。即使東歐政權已倒台，蘇聯當時仍有多種可能的憲政前途。",
+        "zh-CN": "1991年三月，在参与公投的苏联加盟共和国，多数投票者支持保留经改组的联盟，另有六个共和国政府抵制公投。八月政变失败再削弱中央权威。即使东欧政权已倒台，苏联当时仍有多种可能的宪政前途。"
+      }
+    }
   },
   {
     "id": "middle-1",
     "unit": "middle",
     "question": {
-      "en": "Why did international promises fail to settle competing national claims?",
-      "zh-HK": "國際承諾為何未能解決民族訴求衝突？",
-      "zh-CN": "国际承诺为何未能解决民族诉求冲突？"
+      "en": "Why did international proposals fail to reconcile competing national claims in Palestine?",
+      "zh-HK": "國際社會提出的方案為何未能調和巴勒斯坦地區互相衝突的民族訴求？",
+      "zh-CN": "国际社会提出的方案为何未能调和巴勒斯坦地区互相冲突的民族诉求？"
     },
     "dates": [
       "1917",
@@ -8477,15 +9257,27 @@
         "zh-CN": "信件表达政治承诺而未划界，地图把地方分配予拟建国家。人口图可检验界线能否分开相关社群。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Would more precise boundaries have solved the problem of Jerusalem?",
+        "zh-HK": "把界線劃得更精確，能否解決耶路撒冷問題？",
+        "zh-CN": "把界线划得更精确，能否解决耶路撒冷问题？"
+      },
+      "answer": {
+        "en": "The 1947 UN plan proposed an international regime for Jerusalem rather than assigning the whole city to either state. The special arrangement acknowledged the interests of several religious communities. Its implementation required an authority able to govern the area and secure acceptance from rival movements. A detailed boundary supplied neither condition.",
+        "zh-HK": "1947年聯合國方案建議耶路撒冷由國際共管，避免把全城劃歸其中一國。特別安排顧及多個宗教社群的利益，執行時卻需要能管治當地、又獲對立運動接受的機構。單靠精確界線無法具備這些條件。",
+        "zh-CN": "1947年联合国方案建议耶路撒冷由国际共管，避免把全城划归其中一国。特别安排顾及多个宗教社群的利益，执行时却需要能管治当地、又获对立运动接受的机构。单靠精确界线无法具备这些条件。"
+      }
+    }
   },
   {
     "id": "middle-2",
     "unit": "middle",
     "question": {
-      "en": "Did military victory secure Israel’s borders?",
-      "zh-HK": "軍事勝利能否保障以色列邊界？",
-      "zh-CN": "军事胜利能否保障以色列边界？"
+      "en": "Did military victory secure Israel’s borders in 1948 and 1956?",
+      "zh-HK": "1948年與1956年的軍事勝利能否保障以色列的邊境安全？",
+      "zh-CN": "1948年与1956年的军事胜利能否保障以色列的边境安全？"
     },
     "dates": [
       "1948",
@@ -8599,18 +9391,30 @@
       "answer": {
         "en": "The later satellite view locates the canal entrance. The street scene records conditions at ground level in another war. Contemporary maps would check how much port geography had changed.",
         "zh-HK": "後來衞星圖定位運河入口。街景則記錄另一場戰爭的地面情況。可對照當年地圖查港口地理變化。",
-        "zh-CN": "后来衞星图定位运河入口。街景则记录另一场战争的地面情况。可对照当年地图查港口地理变化。"
+        "zh-CN": "后来卫星图定位运河入口。街景则记录另一场战争的地面情况。可对照当年地图查港口地理变化。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Was withdrawal from Sinai after the Suez War proof that Israel gained nothing?",
+        "zh-HK": "蘇伊士戰爭後撤出西奈，是否證明以色列毫無所得？",
+        "zh-CN": "苏伊士战争后撤出西奈，是否证明以色列毫无所得？"
+      },
+      "answer": {
+        "en": "After withdrawal in 1957, UN forces deployed on the Egyptian side and Israeli shipping gained passage through the Straits of Tiran. Egypt’s closure of the straits in May 1967 exposed the vulnerability of that gain. Evaluating security over ten years gives a different answer from comparing territory on two maps.",
+        "zh-HK": "1957年撤軍後，聯合國部隊在埃及一側部署，以色列船隻得以通過蒂朗海峽。1967年五月埃及封鎖海峽，顯示這項利益十分脆弱。考察十年間的安全狀況，所得結論與只比較兩張領土地圖有別。",
+        "zh-CN": "1957年撤军后，联合国部队在埃及一侧部署，以色列船只得以通过蒂朗海峡。1967年五月埃及封锁海峡，显示这项利益十分脆弱。考察十年间的安全状况，所得结论与只比较两张领土地图有别。"
+      }
+    }
   },
   {
     "id": "middle-3",
     "unit": "middle",
     "question": {
-      "en": "How did battlefield outcomes change the bargaining value of territory?",
-      "zh-HK": "戰果如何改變土地作為談判籌碼的價值？",
-      "zh-CN": "战果如何改变土地作为谈判筹码的价值？"
+      "en": "How did the wars of 1967 and 1973 change the value of territory in Arab–Israeli negotiations?",
+      "zh-HK": "1967年和1973年的戰爭如何改變領土在阿以談判中的籌碼價值？",
+      "zh-CN": "1967年和1973年的战争如何改变领土在阿以谈判中的筹码价值？"
     },
     "dates": [
       "1967",
@@ -8727,15 +9531,27 @@
         "zh-CN": "坦克显示一时军事存在，萨达特肖像辨别日后谈判者。两图未定主权。须查议定撤军条款及获承认边界。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Why would Egypt negotiate after failing to regain all of Sinai by force?",
+        "zh-HK": "埃及未能以武力收復整個西奈，為何仍願意談判？",
+        "zh-CN": "埃及未能以武力收复整个西奈，为何仍愿意谈判？"
+      },
+      "answer": {
+        "en": "The Egyptian crossing in October 1973 demonstrated that holding Sinai imposed continuing military costs on Israel. Egypt could point to that success when defending negotiations at home. The 1974 disengagement agreement began moving forces apart, converting a limited battlefield achievement into a change on the ground through diplomacy.",
+        "zh-HK": "1973年十月埃軍成功渡河，顯示以色列佔領西奈須持續付出軍事代價。埃及也可用這項戰果向國民解釋為何有條件談判。1974年脫離接觸協議開始分隔兩軍，透過外交把有限戰果轉化為實地改變。",
+        "zh-CN": "1973年十月埃军成功渡河，显示以色列占领西奈须持续付出军事代价。埃及也可用这项战果向国民解释为何有条件谈判。1974年脱离接触协议开始分隔两军，透过外交把有限战果转化为实地改变。"
+      }
+    }
   },
   {
     "id": "middle-4",
     "unit": "middle",
     "question": {
       "en": "Why did Egyptian–Israeli peace advance faster than Palestinian autonomy?",
-      "zh-HK": "埃以和平為何比巴勒斯坦自治進展快？",
-      "zh-CN": "埃以和平为何比巴勒斯坦自治进展快？"
+      "zh-HK": "埃及與以色列的和平談判為何比巴勒斯坦自治談判進展更快？",
+      "zh-CN": "埃及与以色列的和平谈判为何比巴勒斯坦自治谈判进展更快？"
     },
     "dates": [
       "1978",
@@ -8757,7 +9573,7 @@
       {
         "en": "At Camp David Carter helped negotiate separate frameworks. Sadat and Begin could make commitments for their own governments. No equivalent Palestinian delegation could bind people living under occupation.",
         "zh-HK": "大衞營會談卡特協助分開議定框架。薩達特及比金可代表各自政府承諾，卻沒有相應巴勒斯坦代表團可約束佔領下居民。",
-        "zh-CN": "大衞营会谈卡特协助分开议定框架。萨达特及比金可代表各自政府承诺，却没有相应巴勒斯坦代表团可约束占领下居民。"
+        "zh-CN": "大卫营会谈卡特协助分开议定框架。萨达特及比金可代表各自政府承诺，却没有相应巴勒斯坦代表团可约束占领下居民。"
       },
       {
         "en": "The peace treaty linked recognition to phased Israeli withdrawal from Sinai, completed in 1982. Monitoring arrangements helped verify compliance. Palestinian sovereignty, settlements and Jerusalem lacked a comparable timetable for resolution.",
@@ -8852,15 +9668,27 @@
         "zh-CN": "典礼呈现直接协议。贝京接触美方官员则显示第三方介入。可比较谈判草案查哪些让步源自美方建议。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "How could negotiators tell whether the peace agreement was being honoured?",
+        "zh-HK": "談判者如何判斷和約是否獲履行？",
+        "zh-CN": "谈判者如何判断和约是否获履行？"
+      },
+      "answer": {
+        "en": "Egypt and Israel could check successive troop withdrawals against maps and dates. Israel completed its main withdrawal from Sinai in April 1982, while the separate Taba boundary dispute took longer to settle. Measuring Palestinian autonomy required agreement on the powers of local representatives, a question that troop counts could scarcely resolve.",
+        "zh-HK": "埃以可按地圖與日期核對分階段撤軍。以色列於1982年四月完成西奈主要撤軍，塔巴邊界爭議則較遲才解決。衡量巴勒斯坦自治須先議定地方代表享有甚麼權力，單憑軍隊數字難以解答。",
+        "zh-CN": "埃以可按地图与日期核对分阶段撤军。以色列于1982年四月完成西奈主要撤军，塔巴边界争议则较迟才解决。衡量巴勒斯坦自治须先议定地方代表享有甚么权力，单凭军队数字难以解答。"
+      }
+    }
   },
   {
     "id": "middle-5",
     "unit": "middle",
     "question": {
-      "en": "Why did mutual recognition fail to produce a final settlement by 2000?",
-      "zh-HK": "互相承認為何到2000年仍未帶來最終解決？",
-      "zh-CN": "互相承认为何到2000年仍未带来最终解决？"
+      "en": "Why had mutual recognition between Israel and the PLO failed to bring a final settlement by 2000?",
+      "zh-HK": "以色列與巴解組織已互相承認，為何到2000年仍未能達成最終協議？",
+      "zh-CN": "以色列与巴解组织已互相承认，为何到2000年仍未能达成最终协议？"
     },
     "dates": [
       "1987",
@@ -8977,15 +9805,27 @@
         "zh-CN": "官员代表有组织谈判方，加沙参与者早年行动且可有不同意见。可查签署后巴人同期民调与反对声明。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did electing a Palestinian administration settle the question of sovereignty?",
+        "zh-HK": "選出巴勒斯坦自治政府是否解決了主權問題？",
+        "zh-CN": "选出巴勒斯坦自治政府是否解决了主权问题？"
+      },
+      "answer": {
+        "en": "Palestinian elections in 1996 provided an elected leadership for institutions created under the interim arrangements. The agreements still deferred issues including borders, refugees and Jerusalem. A voter could choose officials responsible for services while lacking any ballot that determined the final jurisdiction of those officials.",
+        "zh-HK": "1996年巴勒斯坦選舉為過渡安排下的機構選出領導層。協議仍押後處理邊界、難民及耶路撒冷等問題。選民可以選擇負責公共服務的人員，卻不能透過該次投票決定這些人員最終管轄的範圍。",
+        "zh-CN": "1996年巴勒斯坦选举为过渡安排下的机构选出领导层。协议仍押后处理边界、难民及耶路撒冷等问题。选民可以选择负责公共服务的人员，却不能透过该次投票决定这些人员最终管辖的范围。"
+      }
+    }
   },
   {
     "id": "balkans-1",
     "unit": "balkans",
     "question": {
-      "en": "Why did federal autonomy fail to preserve Yugoslav unity?",
-      "zh-HK": "聯邦自治為何未能維繫南斯拉夫統一？",
-      "zh-CN": "联邦自治为何未能维系南斯拉夫统一？"
+      "en": "Why did greater autonomy for Yugoslavia’s republics fail to preserve the federation?",
+      "zh-HK": "南斯拉夫各共和國獲得更大自治權，為何仍未能維持聯邦統一？",
+      "zh-CN": "南斯拉夫各共和国获得更大自治权，为何仍未能维持联邦统一？"
     },
     "dates": [
       "1974",
@@ -9102,15 +9942,27 @@
         "zh-CN": "旅游宣传鼓励展示共同地域内可到达的景点。后来总统肖像反映独立国家领导。联邦预算辩论可揭旅游指南略去的争议。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Would a stronger federal centre necessarily have preserved Yugoslavia?",
+        "zh-HK": "加強聯邦中央權力是否一定能維持南斯拉夫統一？",
+        "zh-CN": "加强联邦中央权力是否一定能维持南斯拉夫统一？"
+      },
+      "answer": {
+        "en": "In 1989 Serbia curtailed the autonomy of Kosovo and Vojvodina. Leaders in other republics feared that centralisation might increase Serbian influence over federal decisions. A change presented as restoring effective authority could therefore persuade other governments that their own protection lay in demanding greater independence.",
+        "zh-HK": "1989年塞爾維亞削減科索沃和伏伊伏丁那的自治權。其他共和國領袖擔心集權會加強塞爾維亞對聯邦決策的影響。號稱恢復有效管治的措施，反而可能使其他政府認為爭取更大獨立性才能自保。",
+        "zh-CN": "1989年塞尔维亚削减科索沃和伏伊伏丁那的自治权。其他共和国领袖担心集权会加强塞尔维亚对联邦决策的影响。号称恢复有效管治的措施，反而可能使其他政府认为争取更大独立性才能自保。"
+      }
+    }
   },
   {
     "id": "balkans-2",
     "unit": "balkans",
     "question": {
-      "en": "Why did two declarations of independence bring wars of different duration?",
-      "zh-HK": "兩份獨立宣言為何帶來長短不同的戰爭？",
-      "zh-CN": "两份独立宣言为何带来长短不同的战争？"
+      "en": "Why did war last longer in Croatia than in Slovenia after their declarations of independence?",
+      "zh-HK": "克羅地亞和斯洛文尼亞同時宣告獨立，為何前者的戰事持續較久？",
+      "zh-CN": "克罗地亚和斯洛文尼亚同时宣告独立，为何前者的战事持续较久？"
     },
     "dates": [
       "1991",
@@ -9227,15 +10079,27 @@
         "zh-CN": "短战也可出现激烈场面。杜布罗夫尼克一街只记录广大战役一刻。有日期停火协议和其后违反报告可确定时长。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Did simultaneous declarations in June 1991 mean the two republics faced the same military problem?",
+        "zh-HK": "1991年六月同時宣告獨立，是否表示兩個共和國面對同一軍事難題？",
+        "zh-CN": "1991年六月同时宣告独立，是否表示两个共和国面对同一军事难题？"
+      },
+      "answer": {
+        "en": "Federal forces initially tried to control Slovenia’s external border crossings. In Croatia, Serb forces disputed who would govern districts within the republic itself. A decision to withdraw federal troops from Slovenia could end most fighting there. It left unanswered who would control settlements and roads within Croatia.",
+        "zh-HK": "聯邦軍起初試圖控制斯洛文尼亞的對外邊境關卡。在克羅地亞，塞族武裝則爭奪共和國境內個別地區的管治權。聯邦軍撤離斯洛文尼亞可結束當地大部分戰鬥，卻未能解決誰控制克羅地亞境內聚落和道路的問題。",
+        "zh-CN": "联邦军起初试图控制斯洛文尼亚的对外边境关卡。在克罗地亚，塞族武装则争夺共和国境内个别地区的管治权。联邦军撤离斯洛文尼亚可结束当地大部分战斗，却未能解决谁控制克罗地亚境内聚落和道路的问题。"
+      }
+    }
   },
   {
     "id": "balkans-3",
     "unit": "balkans",
     "question": {
-      "en": "Why did the struggle for territory place civilians at the centre of the Bosnian war?",
-      "zh-HK": "爭奪領土為何令平民成為波斯尼亞戰爭核心？",
-      "zh-CN": "争夺领土为何令平民成为波斯尼亚战争核心？"
+      "en": "Why did the struggle for territory make civilians a target in the Bosnian War?",
+      "zh-HK": "波斯尼亞戰爭期間，爭奪領土為何令平民成為攻擊目標？",
+      "zh-CN": "波斯尼亚战争期间，争夺领土为何令平民成为攻击目标？"
     },
     "dates": [
       "1992",
@@ -9352,15 +10216,27 @@
         "zh-CN": "两地不同，一图来自战争初期。以一致分类比较战前战后的调查可对照各社区损害，避免只选瞩目废墟。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Were attacks on homes simply a by-product of fighting between armies?",
+        "zh-HK": "民居遭襲是否只是軍隊交戰的附帶後果？",
+        "zh-CN": "民居遭袭是否只是军队交战的附带后果？"
+      },
+      "answer": {
+        "en": "In parts of Bosnia, expulsions were followed by destruction of property and places of worship. The sequence matters because destroying a home after its occupants had fled could prevent their return. Compare the timing of departures and destruction before accepting an explanation confined to battlefield accidents.",
+        "zh-HK": "在波斯尼亞部分地區，居民遭驅逐後，財產及宗教場所再被摧毀。先後次序十分重要，因為居民逃離後毀壞房屋可阻礙他們回鄉。應比較離開和破壞的時間，才判斷能否單以戰場意外解釋。",
+        "zh-CN": "在波斯尼亚部分地区，居民遭驱逐后，财产及宗教场所再被摧毁。先后次序十分重要，因为居民逃离后毁坏房屋可阻碍他们回乡。应比较离开和破坏的时间，才判断能否单以战场意外解释。"
+      }
+    }
   },
   {
     "id": "balkans-4",
     "unit": "balkans",
     "question": {
-      "en": "Why did outside powers enforce a settlement after failing to protect a safe area?",
-      "zh-HK": "外力未能保護安全區後，為何能執行和平協議？",
-      "zh-CN": "外力未能保护安全区后，为何能执行和平协议？"
+      "en": "Why could outside powers enforce the Dayton settlement after failing to protect Srebrenica?",
+      "zh-HK": "外國勢力未能保護斯雷布雷尼察安全區，其後為何能執行代頓協議？",
+      "zh-CN": "外国势力未能保护斯雷布雷尼察安全区，其后为何能执行代顿协议？"
     },
     "dates": [
       "1995",
@@ -9393,7 +10269,7 @@
     "judgement": {
       "en": "Consent and military capacity changed together. Enforcing agreed lines was easier than protecting isolated enclaves against active attack. The settlement still institutionalised ethnic divisions.",
       "zh-HK": "同意及軍力同時改變。執行協定分界比保衞受襲孤立飛地容易，協議仍把族群分隔制度化。",
-      "zh-CN": "同意及军力同时改变。执行协定分界比保衞受袭孤立飞地容易，协议仍把族群分隔制度化。"
+      "zh-CN": "同意及军力同时改变。执行协定分界比保卫受袭孤立飞地容易，协议仍把族群分隔制度化。"
     },
     "images": [
       {
@@ -9477,15 +10353,27 @@
         "zh-CN": "它记录其后攻势及谈判前的军事控制。典礼证实达成协议但未划界。须比较边界附件查谈判移交的地区。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Did a stronger mandate alone account for the difference between Srebrenica and Dayton?",
+        "zh-HK": "單靠加強授權能否解釋斯雷布雷尼察與代頓之別？",
+        "zh-CN": "单靠加强授权能否解释斯雷布雷尼察与代顿之别？"
+      },
+      "answer": {
+        "en": "The UN had designated Srebrenica a safe area in 1993. After Dayton, a NATO-led implementation force of about 60,000 deployed across Bosnia under agreed military provisions. Its numbers, freedom of movement and access to heavy equipment mattered. So did the existence of lines that the parties had formally accepted.",
+        "zh-HK": "聯合國在1993年已把斯雷布雷尼察指定為安全區。代頓協議後，北約領導約六萬人的執行部隊依議定軍事條款在波斯尼亞部署。兵力、行動自由、重型裝備都重要，各方正式接受分界線也是關鍵。",
+        "zh-CN": "联合国在1993年已把斯雷布雷尼察指定为安全区。代顿协议后，北约领导约六万人的执行部队依议定军事条款在波斯尼亚部署。兵力、行动自由、重型装备都重要，各方正式接受分界线也是关键。"
+      }
+    }
   },
   {
     "id": "balkans-5",
     "unit": "balkans",
     "question": {
-      "en": "Was NATO intervention in Kosovo a success for collective security?",
-      "zh-HK": "北約干預科索沃是否集體安全的成功？",
-      "zh-CN": "北约干预科索沃是否集体安全的成功？"
+      "en": "How successful was NATO’s intervention in Kosovo as an exercise in collective security?",
+      "zh-HK": "從集體安全的角度看，北約干預科索沃有多成功？",
+      "zh-CN": "从集体安全的角度看，北约干预科索沃有多成功？"
     },
     "dates": [
       "1998",
@@ -9602,15 +10490,27 @@
         "zh-CN": "烟雾记录别处轰炸后果，武装人员不能代表全体平民。按日期查难民离开和返回更能检验所称保护作用。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did the Security Council authorise every phase of the Kosovo intervention?",
+        "zh-HK": "安理會是否授權科索沃干預的每一階段？",
+        "zh-CN": "安理会是否授权科索沃干预的每一阶段？"
+      },
+      "answer": {
+        "en": "NATO began bombing in March 1999 without an explicit Security Council authorisation for that action. Resolution 1244 in June authorised international civil and security presences in Kosovo. Citing the June resolution as proof of prior approval for the March campaign reverses the order and changes the scope of the decision.",
+        "zh-HK": "北約於1999年三月開始轟炸，當時安理會未明確授權這次行動。六月第1244號決議授權在科索沃設國際民政及安全力量。若以六月決議證明三月行動事先獲批，既顛倒時序，也改變決議適用範圍。",
+        "zh-CN": "北约于1999年三月开始轰炸，当时安理会未明确授权这次行动。六月第1244号决议授权在科索沃设国际民政及安全力量。若以六月决议证明三月行动事先获批，既颠倒时序，也改变决议适用范围。"
+      }
+    }
   },
   {
     "id": "africa-1",
     "unit": "africa",
     "question": {
-      "en": "Was apartheid chiefly about social separation or the distribution of power?",
-      "zh-HK": "種族隔離主要為分隔社會還是分配權力？",
-      "zh-CN": "种族隔离主要为分隔社会还是分配权力？"
+      "en": "Was apartheid in South Africa chiefly about social separation or the distribution of power?",
+      "zh-HK": "南非種族隔離政策的主要目的，是分隔不同族群的生活，還是控制權力分配？",
+      "zh-CN": "南非种族隔离政策的主要目的，是分隔不同族群的生活，还是控制权力分配？"
     },
     "dates": [
       "1950",
@@ -9727,15 +10627,27 @@
         "zh-CN": "单独标示西斯凯可暗示自治。地图掩盖依靠境外工作和收入。劳工迁移及预算数字可检验经济独立。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Did the creation of homelands give Black South Africans greater political power?",
+        "zh-HK": "設立「家園」是否增加南非黑人的政治權力？",
+        "zh-CN": "设立「家园」是否增加南非黑人的政治权力？"
+      },
+      "answer": {
+        "en": "Transkei received nominal independence in 1976. South Africa used homeland citizenship to deny national political membership to people whose work and family lives often remained tied to South African cities. The useful test is whether a worker could influence the government that regulated employment and residence in the place where the worker actually lived.",
+        "zh-HK": "特蘭斯凱於1976年名義上獨立。南非利用家園公民身分，剝奪不少仍在南非城市工作生活的人的全國政治權利。可檢驗工人能否影響在其實際居住地規管就業與居留的政府。",
+        "zh-CN": "特兰斯凯于1976年名义上独立。南非利用家园公民身分，剥夺不少仍在南非城市工作生活的人的全国政治权利。可检验工人能否影响在其实际居住地规管就业与居留的政府。"
+      }
+    }
   },
   {
     "id": "africa-2",
     "unit": "africa",
     "question": {
-      "en": "Why did non-violent protest encounter increasing repression?",
-      "zh-HK": "非暴力抗議為何遭遇加劇的鎮壓？",
-      "zh-CN": "非暴力抗议为何遭遇加剧的镇压？"
+      "en": "Why did South Africa’s government respond to non-violent protest with increasing repression?",
+      "zh-HK": "南非政府為何日益加強鎮壓非暴力抗議？",
+      "zh-CN": "南非政府为何日益加强镇压非暴力抗议？"
     },
     "dates": [
       "1952",
@@ -9852,15 +10764,27 @@
         "zh-CN": "公开丢弃通行证挑战日常管制工具。早期领袖肖像记录组织。可查运动指引，看组织者如何有系统鼓励行动。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Did state repression simply end the anti-pass campaign?",
+        "zh-HK": "政府鎮壓是否就此終結反通行證運動？",
+        "zh-CN": "政府镇压是否就此终结反通行证运动？"
+      },
+      "answer": {
+        "en": "After Sharpeville in March 1960, the government banned the ANC and PAC. Public organising became more dangerous. The ANC’s armed wing began sabotage in 1961, while campaigners abroad built support for international pressure. Closing one channel of opposition changed how and where resistance developed.",
+        "zh-HK": "1960年三月沙佩維爾事件後，政府查禁非國大和泛非大會。公開組織活動更加危險。1961年非國大武裝組織開始破壞行動，海外人士則爭取國際施壓。封閉一條反對渠道，改變了抵抗發展的方式和地點。",
+        "zh-CN": "1960年三月沙佩维尔事件后，政府查禁非国大和泛非大会。公开组织活动更加危险。1961年非国大武装组织开始破坏行动，海外人士则争取国际施压。封闭一条反对渠道，改变了抵抗发展的方式和地点。"
+      }
+    }
   },
   {
     "id": "africa-3",
     "unit": "africa",
     "question": {
-      "en": "Did imprisoning opposition leaders secure lasting control?",
-      "zh-HK": "監禁反對領袖能否維持長久控制？",
-      "zh-CN": "监禁反对领袖能否维持长久控制？"
+      "en": "Did imprisoning opposition leaders give South Africa’s government lasting control?",
+      "zh-HK": "南非政府監禁反對派領袖，能否藉此長期控制政局？",
+      "zh-CN": "南非政府监禁反对派领袖，能否借此长期控制政局？"
     },
     "dates": [
       "1964",
@@ -9977,15 +10901,27 @@
         "zh-CN": "1937年肖像早于其政治活动。住所连结索韦托，起义时他却在囚。学生委员会纪录可辨当时在场组织者。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Did the Soweto students need orders from the imprisoned ANC leadership to act?",
+        "zh-HK": "索韋托學生是否須等被囚的非國大領袖下令才能行動？",
+        "zh-CN": "索韦托学生是否须等被囚的非国大领袖下令才能行动？"
+      },
+      "answer": {
+        "en": "Young organisers drew on student networks and Black Consciousness ideas to mobilise against the use of Afrikaans in teaching. The issue affected lessons that pupils attended every day. The movement could therefore attract participants through a shared school experience even where older political organisations had been forced underground.",
+        "zh-HK": "青年組織者借助學生網絡和黑人意識思想，動員同學反對以南非荷蘭語授課。這個問題每天都影響課堂。即使原有政治組織被迫轉入地下，學生仍可憑共同的學校經歷吸引參與者。",
+        "zh-CN": "青年组织者借助学生网络和黑人意识思想，动员同学反对以南非荷兰语授课。这个问题每天都影响课堂。即使原有政治组织被迫转入地下，学生仍可凭共同的学校经历吸引参与者。"
+      }
+    }
   },
   {
     "id": "africa-4",
     "unit": "africa",
     "question": {
-      "en": "How did domestic resistance turn international condemnation into negotiating pressure?",
-      "zh-HK": "國內抵抗怎樣把國際譴責轉為談判壓力？",
-      "zh-CN": "国内抵抗怎样把国际谴责转为谈判压力？"
+      "en": "How did resistance inside South Africa turn international criticism into pressure to negotiate?",
+      "zh-HK": "南非國內的抵抗運動如何使國際譴責轉化為迫使政府談判的壓力？",
+      "zh-CN": "南非国内的抵抗运动如何使国际谴责转化为迫使政府谈判的压力？"
     },
     "dates": [
       "1984",
@@ -10102,15 +11038,27 @@
         "zh-CN": "屠图代表道德压力，握手象征公开谈判。两者未显工场行动或制裁。罢工纪录与外国贷款变化可查期间经济压力。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Would foreign sanctions have had the same effect without domestic unrest?",
+        "zh-HK": "若無國內動盪，外國制裁會有同樣效果嗎？",
+        "zh-CN": "若无国内动荡，外国制裁会有同样效果吗？"
+      },
+      "answer": {
+        "en": "In 1985 overseas banks became reluctant to renew short-term loans amid escalating unrest. A debt standstill followed. This credit crisis preceded the US Comprehensive Anti-Apartheid Act of 1986. Political risk had already affected private lending before the later statutory restrictions added further pressure.",
+        "zh-HK": "1985年南非動盪加劇，海外銀行不願續借短期貸款，隨後出現暫停償還部分外債的安排。信貸危機早於美國1986年《全面反種族隔離法》。政治風險已先影響私人借貸，其後法定限制再加壓力。",
+        "zh-CN": "1985年南非动荡加剧，海外银行不愿续借短期贷款，随后出现暂停偿还部分外债的安排。信贷危机早于美国1986年《全面反种族隔离法》。政治风险已先影响私人借贷，其后法定限制再加压力。"
+      }
+    }
   },
   {
     "id": "africa-5",
     "unit": "africa",
     "question": {
-      "en": "Did majority rule achieve reconciliation by 2000?",
-      "zh-HK": "多數統治到2000年是否實現和解？",
-      "zh-CN": "多数统治到2000年是否实现和解？"
+      "en": "How far had majority rule brought reconciliation to South Africa by 2000?",
+      "zh-HK": "截至2000年，多數統治在多大程度上促進了南非社會和解？",
+      "zh-CN": "截至2000年，多数统治在多大程度上促进了南非社会和解？"
     },
     "dates": [
       "1994",
@@ -10227,15 +11175,27 @@
         "zh-CN": "选票记录正式提供的选择。对手肖像只能辨认身分。分区结果及观察报告可检验选民能否自由选择。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did the Truth and Reconciliation Commission promise forgiveness for every offence?",
+        "zh-HK": "真相與和解委員會是否承諾寬免所有罪行？",
+        "zh-CN": "真相与和解委员会是否承诺宽免所有罪行？"
+      },
+      "answer": {
+        "en": "Applicants seeking amnesty had to disclose the relevant facts fully and show that the act was associated with a political objective. Some victims gained information about relatives through the process. A hearing could establish what happened while leaving families dissatisfied with the absence of punishment. Disclosure and reconciliation therefore require separate evidence.",
+        "zh-HK": "申請特赦者須充分披露有關事實，並證明行為涉及政治目的。部分受害人藉程序得知親人下落。聽證可揭示事件經過，家屬仍可能不滿無人受懲罰。衡量真相披露與和解須用不同證據。",
+        "zh-CN": "申请特赦者须充分披露有关事实，并证明行为涉及政治目的。部分受害人藉程序得知亲人下落。听证可揭示事件经过，家属仍可能不满无人受惩罚。衡量真相披露与和解须用不同证据。"
+      }
+    }
   },
   {
     "id": "peacekeeping-1",
     "unit": "peacekeeping",
     "question": {
-      "en": "Did the veto make the United Nations stronger or weaker?",
-      "zh-HK": "否決權使聯合國更強還是更弱？",
-      "zh-CN": "否决权使联合国更强还是更弱？"
+      "en": "Did the Security Council veto strengthen or weaken the United Nations?",
+      "zh-HK": "安理會常任理事國的否決權令聯合國更強還是更弱？",
+      "zh-CN": "安理会常任理事国的否决权令联合国更强还是更弱？"
     },
     "dates": [
       "1945",
@@ -10352,15 +11312,27 @@
         "zh-CN": "1943年战时联盟已使用该名称，会议厅显示后来机构。宪章于1945年十月生效，较准确确定组织成立时间。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Did the Korean case prove that the permanent members agreed on the use of force?",
+        "zh-HK": "朝鮮事例是否證明常任理事國同意動武？",
+        "zh-CN": "朝鲜事例是否证明常任理事国同意动武？"
+      },
+      "answer": {
+        "en": "The Soviet representative was boycotting the Security Council over China’s representation when the June 1950 resolutions passed. Absence prevented a Soviet veto. Once the representative returned in August, the political disagreement became visible again. The record of attendance therefore changes what can be inferred from the recorded vote.",
+        "zh-HK": "1950年六月安理會通過決議時，蘇聯代表正因中國代表權問題抵制會議。缺席使蘇聯未能行使否決權。八月代表復會，政治分歧再度浮現。查閱出席紀錄會改變從表決結果所得的推論。",
+        "zh-CN": "1950年六月安理会通过决议时，苏联代表正因中国代表权问题抵制会议。缺席使苏联未能行使否决权。八月代表复会，政治分歧再度浮现。查阅出席纪录会改变从表决结果所得的推论。"
+      }
+    }
   },
   {
     "id": "peacekeeping-2",
     "unit": "peacekeeping",
     "question": {
-      "en": "Why was host-state consent both an asset and a weakness for peacekeepers?",
-      "zh-HK": "駐在國同意為何既有利亦有礙維和？",
-      "zh-CN": "驻在国同意为何既有利亦有碍维和？"
+      "en": "Why did dependence on host-state consent both help and hinder UN peacekeeping at Suez?",
+      "zh-HK": "在蘇伊士運河地區，維和行動須獲駐在國同意，這項規定有何利弊？",
+      "zh-CN": "在苏伊士运河地区，维和行动须获驻在国同意，这项规定有何利弊？"
     },
     "dates": [
       "1956",
@@ -10477,15 +11449,27 @@
         "zh-CN": "头盔辨识共同标志下服务，秘书长肖像辨识政治领导。两者未订可用武力。须查1976年适用的任务授权及规则。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Did the departure of the UN force in 1967 cancel the value of the preceding decade?",
+        "zh-HK": "聯合國部隊1967年撤離是否抹煞此前十年的價值？",
+        "zh-CN": "联合国部队1967年撤离是否抹煞此前十年的价值？"
+      },
+      "answer": {
+        "en": "Egypt accepted a force on its territory after Suez, while Israel declined to host it on the Israeli side. The mission could patrol and report while that arrangement lasted. When Egypt withdrew consent in May 1967 there was no agreed alternative position across the line. The original compromise explains both the useful interval and the abrupt ending.",
+        "zh-HK": "蘇伊士危機後埃及同意部隊駐境，以色列則拒絕部隊在以方駐紮。安排持續期間，部隊可巡邏和匯報。1967年五月埃及撤回同意，分界線另一邊沒有議定的替代駐地。原有妥協既使部隊能發揮作用，也解釋任務何以突然終止。",
+        "zh-CN": "苏伊士危机后埃及同意部队驻境，以色列则拒绝部队在以方驻扎。安排持续期间，部队可巡逻和汇报。1967年五月埃及撤回同意，分界线另一边没有议定的替代驻地。原有妥协既使部队能发挥作用，也解释任务何以突然终止。"
+      }
+    }
   },
   {
     "id": "peacekeeping-3",
     "unit": "peacekeeping",
     "question": {
-      "en": "Whose authority should the UN have defended in the Congo?",
-      "zh-HK": "聯合國在剛果應保護誰的權威？",
-      "zh-CN": "联合国在刚果应保护谁的权威？"
+      "en": "Whose authority should the UN have defended during the Congo Crisis?",
+      "zh-HK": "剛果危機期間，聯合國應維護哪一方的管治權？",
+      "zh-CN": "刚果危机期间，联合国应维护哪一方的管治权？"
     },
     "dates": [
       "1960",
@@ -10602,15 +11586,27 @@
         "zh-CN": "瑞典人员证明跨国部署。肖像未能证明指挥权。应比较卢蒙巴要求与联合国训令及对分离行动的回应。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Was restoring territorial unity the same as protecting the elected government?",
+        "zh-HK": "恢復領土統一是否等於保護民選政府？",
+        "zh-CN": "恢复领土统一是否等于保护民选政府？"
+      },
+      "answer": {
+        "en": "Prime Minister Lumumba was killed in January 1961. Katanga’s secession ended in January 1963 after further UN military action. The second outcome preserved the state’s geographical extent, yet it came two years too late to secure the first premier’s safety. The choice of an end date changes whose experience counts as success.",
+        "zh-HK": "總理盧蒙巴於1961年一月被殺。聯合國再採取軍事行動後，加丹加分離於1963年一月結束。後者保住國家領土完整，卻遲了兩年，無法保障首任總理安全。選擇哪個時間點總結，會影響以誰的經歷判斷成敗。",
+        "zh-CN": "总理卢蒙巴于1961年一月被杀。联合国再采取军事行动后，加丹加分离于1963年一月结束。后者保住国家领土完整，却迟了两年，无法保障首任总理安全。选择哪个时间点总结，会影响以谁的经历判断成败。"
+      }
+    }
   },
   {
     "id": "peacekeeping-4",
     "unit": "peacekeeping",
     "question": {
-      "en": "Did the Cyprus mission preserve peace or manage division?",
-      "zh-HK": "塞浦路斯任務維持和平還是管理分裂？",
-      "zh-CN": "塞浦路斯任务维持和平还是管理分裂？"
+      "en": "Did UN peacekeeping in Cyprus preserve peace or help prolong division?",
+      "zh-HK": "聯合國在塞浦路斯的維和行動維護了和平，還是令分治延續？",
+      "zh-CN": "联合国在塞浦路斯的维和行动维护了和平，还是令分治延续？"
     },
     "dates": [
       "1964",
@@ -10743,15 +11739,27 @@
         "zh-CN": "口号反映接近该墙者的主张。实体屏障记录当局施加或维持的分隔。两社群调查可检验支持度。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Could an effective buffer zone also make a final settlement harder?",
+        "zh-HK": "有效的緩衝區會否也令最終和解更難？",
+        "zh-CN": "有效的缓冲区会否也令最终和解更难？"
+      },
+      "answer": {
+        "en": "After 1974 the ceasefire lines ran across farms, neighbourhoods and the capital, Nicosia. Patrols could limit armed contact along those lines. As displaced families established new lives elsewhere, claims about ownership, return and compensation accumulated. A falling number of armed incidents could coexist with increasingly complex property disputes.",
+        "zh-HK": "1974年後停火線穿過農田、社區和首府尼科西亞。巡邏可減少沿線武裝接觸。流離失所的家庭在別處重建生活，業權、回歸與賠償要求日積月累。武裝事件減少之際，產權糾紛可能愈趨複雜。",
+        "zh-CN": "1974年后停火线穿过农田、社区和首府尼科西亚。巡逻可减少沿线武装接触。流离失所的家庭在别处重建生活，业权、回归与赔偿要求日积月累。武装事件减少之际，产权纠纷可能愈趋复杂。"
+      }
+    }
   },
   {
     "id": "peacekeeping-5",
     "unit": "peacekeeping",
     "question": {
-      "en": "Can punishment after atrocities compensate for failures of prevention?",
-      "zh-HK": "暴行後的懲罰能否彌補預防失敗？",
-      "zh-CN": "暴行后的惩罚能否弥补预防失败？"
+      "en": "Could international trials make up for the failure to prevent atrocities in Rwanda and former Yugoslavia?",
+      "zh-HK": "國際審判能否彌補未能阻止盧旺達與前南斯拉夫暴行的過失？",
+      "zh-CN": "国际审判能否弥补未能阻止卢旺达与前南斯拉夫暴行的过失？"
     },
     "dates": [
       "1993",
@@ -10868,15 +11876,27 @@
         "zh-CN": "大楼属前南斯拉夫法庭。卢旺达总统于1994年离世，早于另设卢旺达法庭。法庭规约及案件表可查司法范围和被告。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did the existence of a tribunal deter atrocities elsewhere?",
+        "zh-HK": "已有國際法庭是否足以阻嚇別處的暴行？",
+        "zh-CN": "已有国际法庭是否足以阻吓别处的暴行？"
+      },
+      "answer": {
+        "en": "The Security Council created the tribunal for the former Yugoslavia in May 1993. Genocide in Rwanda began in April 1994, and a separate tribunal followed in November. This sequence challenges any claim of automatic deterrence. A potential offender also had to believe that arrest and prosecution were likely in that particular conflict.",
+        "zh-HK": "安理會於1993年五月成立前南斯拉夫問題國際刑事法庭。盧旺達種族滅絕於1994年四月開始，另設的法庭到十一月才成立。時序顯示阻嚇並非自動生效。潛在施暴者還須相信在該場衝突中自己很可能被捕和受審。",
+        "zh-CN": "安理会于1993年五月成立前南斯拉夫问题国际刑事法庭。卢旺达种族灭绝于1994年四月开始，另设的法庭到十一月才成立。时序显示阻吓并非自动生效。潜在施暴者还须相信在该场冲突中自己很可能被捕和受审。"
+      }
+    }
   },
   {
     "id": "europe-1",
     "unit": "europe",
     "question": {
-      "en": "Did reconstruction deepen the division of Europe?",
-      "zh-HK": "重建有否加深歐洲分裂？",
-      "zh-CN": "重建有否加深欧洲分裂？"
+      "en": "Did economic reconstruction after 1945 deepen the division of Europe?",
+      "zh-HK": "1945年後的經濟重建有否加深歐洲分裂？",
+      "zh-CN": "1945年后的经济重建有否加深欧洲分裂？"
     },
     "dates": [
       "1947",
@@ -10993,15 +12013,27 @@
         "zh-CN": "马歇尔肖像辨认倡议者，后来总部景观反映机构留下建筑。须比较拨款及工业复苏，并考虑原已进行的重建。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Were the two economic blocs already fixed when Marshall spoke in 1947?",
+        "zh-HK": "馬歇爾在1947年演說時，兩大經濟陣營是否已經定型？",
+        "zh-CN": "马歇尔在1947年演说时，两大经济阵营是否已经定型？"
+      },
+      "answer": {
+        "en": "Czechoslovakia initially accepted an offer to join the Paris talks on European recovery and then withdrew after pressure from Moscow. The reversal shows that governments could see economic advantages across the emerging divide. Political pressure helped turn a possible pattern of exchange into a much more rigid alignment.",
+        "zh-HK": "捷克斯洛伐克起初同意參加巴黎的歐洲復興會談，其後受莫斯科壓力而退出。立場轉變顯示政府看得見跨越新分界的經濟利益。政治壓力使原有多種可能的經濟往來逐漸變成固定陣營。",
+        "zh-CN": "捷克斯洛伐克起初同意参加巴黎的欧洲复兴会谈，其后受莫斯科压力而退出。立场转变显示政府看得见跨越新分界的经济利益。政治压力使原有多种可能的经济往来逐渐变成固定阵营。"
+      }
+    }
   },
   {
     "id": "europe-2",
     "unit": "europe",
     "question": {
-      "en": "Why begin European integration with coal and steel?",
-      "zh-HK": "歐洲一體化何以從煤鋼開始？",
-      "zh-CN": "欧洲一体化何以从煤钢开始？"
+      "en": "Why did western European governments begin integration with coal and steel?",
+      "zh-HK": "西歐各國為何選擇從煤鋼工業開始推動一體化？",
+      "zh-CN": "西欧各国为何选择从煤钢工业开始推动一体化？"
     },
     "dates": [
       "1951",
@@ -11134,15 +12166,27 @@
         "zh-CN": "创立条约列明特定工业，罗马签署标志新协议。跨行业共同市场条款才能确认典礼本身未显示的扩阔范围。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Was further integration inevitable once the coal and steel community began?",
+        "zh-HK": "煤鋼共同體成立後，進一步統合是否無可避免？",
+        "zh-CN": "煤钢共同体成立后，进一步统合是否无可避免？"
+      },
+      "answer": {
+        "en": "In 1954 the French National Assembly blocked the proposed European Defence Community. Its members proved less willing to pool control of armed forces than of industrial production. The subsequent negotiations leading to Rome in 1957 show how advocates of integration redirected their efforts towards fields in which governments could still reach agreement.",
+        "zh-HK": "1954年法國國民議會否決歐洲防務共同體計劃。相比共同管理工業生產，議員較不願分享軍隊控制權。其後促成1957年羅馬條約的談判顯示，統合倡議者轉向各國政府仍能達成共識的領域。",
+        "zh-CN": "1954年法国国民议会否决欧洲防务共同体计划。相比共同管理工业生产，议员较不愿分享军队控制权。其后促成1957年罗马条约的谈判显示，统合倡议者转向各国政府仍能达成共识的领域。"
+      }
+    }
   },
   {
     "id": "europe-3",
     "unit": "europe",
     "question": {
       "en": "Why did free trade alone fail to satisfy all western European governments?",
-      "zh-HK": "為何單靠自由貿易未能滿足所有西歐政府？",
-      "zh-CN": "为何单靠自由贸易未能满足所有西欧政府？"
+      "zh-HK": "為何單靠自由貿易無法滿足所有西歐政府的要求？",
+      "zh-CN": "为何单靠自由贸易无法满足所有西欧政府的要求？"
     },
     "dates": [
       "1960",
@@ -11259,15 +12303,27 @@
         "zh-CN": "建筑显示后来在同一城市设址。哈尔斯坦则任另一委员会职位。对照成立公约及成员可区分机构间合作与法律隶属。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Would removing internal tariffs give farmers and industrial exporters similar benefits?",
+        "zh-HK": "取消內部關稅會讓農民與工業出口商獲得相若利益嗎？",
+        "zh-CN": "取消内部关税会让农民与工业出口商获得相若利益吗？"
+      },
+      "answer": {
+        "en": "An exporter of machinery could gain from access to more customers. A farmer facing lower-priced imports might instead demand a guaranteed outlet. The Common Agricultural Policy introduced in 1962 offered price support and common arrangements for agricultural markets. It made participation attractive to constituencies that could lose from unrestricted price competition.",
+        "zh-HK": "機械出口商可因接觸更多顧客而受惠。面對較廉進口貨的農民卻可能要求銷路保證。1962年推行的共同農業政策提供價格支持和共同農產品市場安排，令可能在自由競價中受損的群體也有理由支持參與。",
+        "zh-CN": "机械出口商可因接触更多顾客而受惠。面对较廉进口货的农民却可能要求销路保证。1962年推行的共同农业政策提供价格支持和共同农产品市场安排，令可能在自由竞价中受损的群体也有理由支持参与。"
+      }
+    }
   },
   {
     "id": "europe-4",
     "unit": "europe",
     "question": {
-      "en": "How far had Europeans gained a common citizenship by the 1990s?",
-      "zh-HK": "九十年代歐洲人取得共同公民身份到甚麼程度？",
-      "zh-CN": "九十年代欧洲人取得共同公民身份到甚么程度？"
+      "en": "How far did Europeans share the same citizenship rights by the 1990s?",
+      "zh-HK": "到1990年代，歐洲人在多大程度上享有共同的公民權利？",
+      "zh-CN": "到1990年代，欧洲人在多大程度上享有共同的公民权利？"
     },
     "dates": [
       "1985",
@@ -11384,15 +12440,27 @@
         "zh-CN": "申根于1985年签署，首批国家至1995年才实际撤查。马城纪念物未提供实施时间。须查各国边境指令。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Could a person be an EU citizen yet still face a passport check between member states?",
+        "zh-HK": "歐盟公民在成員國之間往來時仍可能須查驗護照嗎？",
+        "zh-CN": "欧盟公民在成员国之间往来时仍可能须查验护照吗？"
+      },
+      "answer": {
+        "en": "In the late 1990s an Irish citizen travelling to France held Union citizenship. Ireland remained outside Schengen’s system of open internal borders, so the traveller could still encounter identity checks. Citizenship arose from membership of the Union. The removal of routine checks depended on a second set of commitments.",
+        "zh-HK": "1990年代末，前往法國的愛爾蘭公民具有歐盟公民身分。愛爾蘭仍在申根開放內部邊界制度以外，旅客仍可能遇到身分檢查。公民身分源於歐盟成員資格，取消例行檢查則取決於另一套承諾。",
+        "zh-CN": "1990年代末，前往法国的爱尔兰公民具有欧盟公民身分。爱尔兰仍在申根开放内部边界制度以外，旅客仍可能遇到身分检查。公民身分源于欧盟成员资格，取消例行检查则取决于另一套承诺。"
+      }
+    }
   },
   {
     "id": "europe-5",
     "unit": "europe",
     "question": {
-      "en": "Did monetary union require political union?",
-      "zh-HK": "貨幣聯盟是否需要政治統一？",
-      "zh-CN": "货币联盟是否需要政治统一？"
+      "en": "Did Europe need political union to introduce a common currency?",
+      "zh-HK": "歐洲是否必須先達成政治統一，才能推行共同貨幣？",
+      "zh-CN": "欧洲是否必须先达成政治统一，才能推行共同货币？"
     },
     "dates": [
       "1993",
@@ -11525,15 +12593,27 @@
         "zh-CN": "德洛尔倡导联盟，申根关乎边境管制。两者未定货币联盟参与。1998年列明合资格国家的决定可区分早期参与者与其他欧盟成员。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did the adoption of the euro leave national governments without economic powers?",
+        "zh-HK": "採用歐元後各國政府是否失去所有經濟決策權？",
+        "zh-CN": "采用欧元后各国政府是否失去所有经济决策权？"
+      },
+      "answer": {
+        "en": "The eleven initial participants shared a monetary policy from January 1999. Decisions about interest rates moved to the European level. National parliaments still adopted budgets, subject to common constraints on deficits. A government facing unemployment could change spending priorities even though it could no longer choose a separate national interest rate.",
+        "zh-HK": "首批十一國由1999年一月起實行共同貨幣政策，利率決策移至歐洲層面。各國議會仍通過本國預算，赤字則受共同規則限制。政府面對失業仍可改變開支先後次序，卻無法自行決定本國利率。",
+        "zh-CN": "首批十一国由1999年一月起实行共同货币政策，利率决策移至欧洲层面。各国议会仍通过本国预算，赤字则受共同规则限制。政府面对失业仍可改变开支先后次序，却无法自行决定本国利率。"
+      }
+    }
   },
   {
     "id": "planet-1",
     "unit": "planet",
     "question": {
-      "en": "How far can family size be explained by government policy?",
-      "zh-HK": "政府政策在多大程度上解釋家庭規模？",
-      "zh-CN": "政府政策在多大程度上解释家庭规模？"
+      "en": "How far can government policy explain changes in family size?",
+      "zh-HK": "政府政策在多大程度上能解釋家庭子女人數的變化？",
+      "zh-CN": "政府政策在多大程度上能解释家庭子女人数的变化？"
     },
     "dates": [
       "1974",
@@ -11650,15 +12730,27 @@
         "zh-CN": "一图显示提供服务，另一图显示公开宣传，涉及不同人口。应比较各地措施前后生育纪录，并考虑教育及城市化。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Did the one-child policy start the decline in China’s fertility?",
+        "zh-HK": "一孩政策是否中國生育率下降的起點？",
+        "zh-CN": "一孩政策是否中国生育率下降的起点？"
+      },
+      "answer": {
+        "en": "During the 1970s the earlier campaign encouraging later marriage, longer intervals between births and fewer children had already influenced family decisions. A comparison beginning in 1979 misses much of this fall. To assess the later policy, compare the pace of change on both sides of its introduction and allow for regional exceptions.",
+        "zh-HK": "1970年代較早推行的「晚、稀、少」運動已鼓勵晚婚、延長生育間隔及少生育，影響家庭決定。若從1979年才開始比較，會漏去此前不少降幅。評估後來政策須比較推行前後變化速度，並考慮地區例外。",
+        "zh-CN": "1970年代较早推行的「晚、稀、少」运动已鼓励晚婚、延长生育间隔及少生育，影响家庭决定。若从1979年才开始比较，会漏去此前不少降幅。评估后来政策须比较推行前后变化速度，并考虑地区例外。"
+      }
+    }
   },
   {
     "id": "planet-2",
     "unit": "planet",
     "question": {
-      "en": "Why could an increase in food production deepen dependence on energy supplies?",
-      "zh-HK": "糧產增加何以加深對能源供應的依賴？",
-      "zh-CN": "粮产增加何以加深对能源供应的依赖？"
+      "en": "Why did the Green Revolution increase some farmers’ dependence on energy supplies?",
+      "zh-HK": "綠色革命為何令部分農民更依賴能源供應？",
+      "zh-CN": "绿色革命为何令部分农民更依赖能源供应？"
     },
     "dates": [
       "1966",
@@ -11775,15 +12867,27 @@
         "zh-CN": "增产常靠抽水、肥料及运输。燃料成本可削减所得，美国短缺却未能证明外地影响。农场帐目可查当地投入成本。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Did all farmers suffer equally when fuel prices rose?",
+        "zh-HK": "燃料價格上升是否同樣打擊所有農民？",
+        "zh-CN": "燃料价格上升是否同样打击所有农民？"
+      },
+      "answer": {
+        "en": "A farm using a diesel pump faced a direct increase in the cost of irrigation. A farm with access to a gravity-fed canal faced a smaller immediate rise, although transport and fertiliser could still become dearer. Differences in local infrastructure changed how an international price shock reached the family budget.",
+        "zh-HK": "用柴油泵抽水的農場直接面對灌溉成本上升。靠重力引水的灌渠灌溉，短期成本升幅則較小，運輸與肥料仍可能漲價。地方基建差異令國際價格衝擊以不同方式影響家庭收支。",
+        "zh-CN": "用柴油泵抽水的农场直接面对灌溉成本上升。靠重力引水的灌渠灌溉，短期成本升幅则较小，运输与肥料仍可能涨价。地方基建差异令国际价格冲击以不同方式影响家庭收支。"
+      }
+    }
   },
   {
     "id": "planet-3",
     "unit": "planet",
     "question": {
-      "en": "How did developing countries influence the global environmental agenda?",
-      "zh-HK": "發展中國家如何影響全球環境議程？",
-      "zh-CN": "发展中国家如何影响全球环境议程？"
+      "en": "How did developing countries shape the global environmental agenda from Stockholm to Rio?",
+      "zh-HK": "從斯德哥爾摩會議到里約會議，發展中國家如何影響全球環境議程？",
+      "zh-CN": "从斯德哥尔摩会议到里约会议，发展中国家如何影响全球环境议程？"
     },
     "dates": [
       "1972",
@@ -11900,15 +13004,27 @@
         "zh-CN": "会议记录有组织讨论，办事处反映峰会以外行政能力。两者未量度环境改善。可比较监测报告及承诺。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Did the Rio conference create a legal duty to carry out every proposal in Agenda 21?",
+        "zh-HK": "里約會議是否令《二十一世紀議程》每項建議都具有法律約束力？",
+        "zh-CN": "里约会议是否令《二十一世纪议程》每项建议都具有法律约束力？"
+      },
+      "answer": {
+        "en": "Agenda 21 set out a programme of action. The climate convention opened for signature at Rio in 1992 and entered into force in 1994 for its parties. A government could endorse the action programme while facing separate legal obligations under a treaty. The distinction matters when deciding whether slow progress constituted a breach.",
+        "zh-HK": "《二十一世紀議程》列出行動計劃。氣候變化框架公約則於1992年里約會議開放簽署，1994年對締約方生效。政府可支持行動計劃，同時另負條約義務。要判斷進度緩慢是否違約，須先分清文件性質。",
+        "zh-CN": "《二十一世纪议程》列出行动计划。气候变化框架公约则于1992年里约会议开放签署，1994年对缔约方生效。政府可支持行动计划，同时另负条约义务。要判断进度缓慢是否违约，须先分清文件性质。"
+      }
+    }
   },
   {
     "id": "planet-4",
     "unit": "planet",
     "question": {
-      "en": "Why did governments accept restrictions on ozone-depleting substances?",
-      "zh-HK": "政府何以接受限制消耗臭氧層物質？",
-      "zh-CN": "政府何以接受限制消耗臭氧层物质？"
+      "en": "Why did governments agree to restrict substances that damage the ozone layer?",
+      "zh-HK": "各國政府為何同意限制使用破壞臭氧層的物質？",
+      "zh-CN": "各国政府为何同意限制使用破坏臭氧层的物质？"
     },
     "dates": [
       "1985",
@@ -12025,15 +13141,27 @@
         "zh-CN": "2016年会议显示持续协商，时间晚于早年臭氧最低值变动。可对照早期生产限制和历年大气监测检验关系。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Would the same restrictions have won agreement without financial assistance?",
+        "zh-HK": "若無財政援助，同樣的限制能否爭取各國同意？",
+        "zh-CN": "若无财政援助，同样的限制能否争取各国同意？"
+      },
+      "answer": {
+        "en": "The 1987 Montreal Protocol preceded the decision to create a Multilateral Fund in 1990. Finance therefore cannot explain the initial signature on its own. It helped developing countries meet the extra costs of changing equipment and materials, making wider participation and tighter later commitments more feasible.",
+        "zh-HK": "1987年《蒙特利爾議定書》早於1990年設立多邊基金的決定。單靠資助便無法解釋最初簽署。基金協助發展中國家負擔更換設備與物料的額外費用，讓更多國家參與和日後收緊承諾更可行。",
+        "zh-CN": "1987年《蒙特利尔议定书》早于1990年设立多边基金的决定。单靠资助便无法解释最初签署。基金协助发展中国家负担更换设备与物料的额外费用，让更多国家参与和日后收紧承诺更可行。"
+      }
+    }
   },
   {
     "id": "planet-5",
     "unit": "planet",
     "question": {
-      "en": "Was Kyoto a diplomatic success by the end of the century?",
-      "zh-HK": "到世紀末京都會議是否外交成功？",
-      "zh-CN": "到世纪末京都会议是否外交成功？"
+      "en": "How far could the Kyoto Protocol be judged a diplomatic success by 2000?",
+      "zh-HK": "截至2000年，《京都議定書》在多大程度上可視為外交成就？",
+      "zh-CN": "截至2000年，《京都议定书》在多大程度上可视为外交成就？"
     },
     "dates": [
       "1992",
@@ -12166,15 +13294,27 @@
         "zh-CN": "工业排放源显示当时生产，掩盖累积排放与人口差异。后来菲律宾参与反映更多声音。历年人均排放可检验各方主张。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Could a historian writing in 2000 already declare the Kyoto targets achieved?",
+        "zh-HK": "在2000年撰寫歷史的人能否已斷言京都目標達成？",
+        "zh-CN": "在2000年撰写历史的人能否已断言京都目标达成？"
+      },
+      "answer": {
+        "en": "The 1997 agreement specified a first commitment period of 2008–12. By 2000 a historian could compare the negotiated percentages and check signatures and ratifications. The emissions accounts needed to establish performance over those five years lay in the future. A precise judgement must specify which achievement was observable by the closing date.",
+        "zh-HK": "1997年協議把首個承諾期定在2008至12年。到2000年，歷史研究者可比較議定百分比並查核簽署及批准情況。要判斷五年間有否履約，所需排放紀錄當時尚未出現。判斷須指明截至限期能觀察到哪項成果。",
+        "zh-CN": "1997年协议把首个承诺期定在2008至12年。到2000年，历史研究者可比较议定百分比并查核签署及批准情况。要判断五年间有否履约，所需排放纪录当时尚未出现。判断须指明截至限期能观察到哪项成果。"
+      }
+    }
   },
   {
     "id": "health-1",
     "unit": "health",
     "question": {
-      "en": "Why did international health work require different kinds of organisation?",
-      "zh-HK": "國際衞生工作何以需要不同組織？",
-      "zh-CN": "国际衞生工作何以需要不同组织？"
+      "en": "Why did post-war international health work need both UNICEF and WHO?",
+      "zh-HK": "戰後國際衞生工作為何同時需要聯合國兒童基金會和世界衞生組織？",
+      "zh-CN": "战后国际卫生工作为何同时需要联合国儿童基金会和世界卫生组织？"
     },
     "dates": [
       "1946",
@@ -12201,7 +13341,7 @@
       {
         "en": "The WHO constitution took effect with a broad understanding of health. Governments could agree on common reporting and professional standards. The 1978 Alma-Ata declaration with UNICEF emphasised access to primary care.",
         "zh-HK": "世衞憲章生效，採廣義健康觀。各國可協定共同報告及專業標準。1978年與兒童基金會的阿拉木圖宣言重視基層醫療的可及性。",
-        "zh-CN": "世衞宪章生效，采广义健康观。各国可协定共同报告及专业标准。1978年与儿童基金会的阿拉木图宣言重视基层医疗的可及性。"
+        "zh-CN": "世卫宪章生效，采广义健康观。各国可协定共同报告及专业标准。1978年与儿童基金会的阿拉木图宣言重视基层医疗的可及性。"
       }
     ],
     "judgement": {
@@ -12291,15 +13431,27 @@
         "zh-CN": "现场帐篷暗示直接紧急援助，总部暗示持续行政协调。可比较开支报告确定两机构各投放多少资源。"
       }
     },
-    "comparison": "percent"
+    "comparison": "percent",
+    "interpretation": {
+      "question": {
+        "en": "Did the end of post-war relief make UNICEF redundant?",
+        "zh-HK": "戰後緊急救濟結束是否令聯合國兒童基金會失去作用？",
+        "zh-CN": "战后紧急救济结束是否令联合国儿童基金会失去作用？"
+      },
+      "answer": {
+        "en": "UNICEF became a permanent part of the UN system in 1953. Its continued concern with children’s welfare extended to education, nutrition and family services. These priorities overlapped with WHO’s health work, yet schools and community organisations provided routes to families that a ministry of health might find difficult to reach alone.",
+        "zh-HK": "聯合國兒童基金會在1953年成為聯合國常設機構。關注兒童福利的工作延伸至教育、營養及家庭服務。這些範疇與世衞的工作重疊，但學校和社區組織提供的渠道，可接觸衞生部門單獨難以接觸的家庭。",
+        "zh-CN": "联合国儿童基金会在1953年成为联合国常设机构。关注儿童福利的工作延伸至教育、营养及家庭服务。这些范畴与世卫的工作重叠，但学校和社区组织提供的渠道，可接触卫生部门单独难以接触的家庭。"
+      }
+    }
   },
   {
     "id": "health-2",
     "unit": "health",
     "question": {
-      "en": "Could success in one global health campaign be repeated on a timetable?",
-      "zh-HK": "全球衞生運動的一次成功能否按時間表複製？",
-      "zh-CN": "全球衞生运动的一次成功能否按时间表复制？"
+      "en": "Could the global campaign against polio repeat the success of the smallpox campaign by 2000?",
+      "zh-HK": "全球消滅脊髓灰質炎運動能否在2000年前取得與消滅天花運動相若的成果？",
+      "zh-CN": "全球消灭脊髓灰质炎运动能否在2000年前取得与消灭天花运动相若的成果？"
     },
     "dates": [
       "1980",
@@ -12321,12 +13473,12 @@
       {
         "en": "The World Health Assembly endorsed the eradication of smallpox after an international commission reviewed evidence from many countries. Former Cold War opponents shared credit. Years separated the final natural case from formal recognition.",
         "zh-HK": "國際委員會審查多國證據後，世界衞生大會確認消滅天花。冷戰對手共享成就。最後自然個案與正式承認相隔多年。",
-        "zh-CN": "国际委员会审查多国证据后，世界衞生大会确认消灭天花。冷战对手共享成就。最后自然个案与正式承认相隔多年。"
+        "zh-CN": "国际委员会审查多国证据后，世界卫生大会确认消灭天花。冷战对手共享成就。最后自然个案与正式承认相隔多年。"
       },
       {
         "en": "The global polio effort brought together governments, Rotary, WHO and UNICEF with an aim of eradication by 2000. Certification in the Americas in 1994 was a regional achievement. Worldwide eradication remained unfinished at the deadline.",
         "zh-HK": "全球消滅小兒麻痺運動集合各國、扶輪社、世衞及兒童基金會，目標在2000年前完成。1994年美洲獲確認是區域成就，限期屆滿全球仍未完成。",
-        "zh-CN": "全球消灭小儿麻痺运动集合各国、扶轮社、世衞及儿童基金会，目标在2000年前完成。1994年美洲获确认是区域成就，限期届满全球仍未完成。"
+        "zh-CN": "全球消灭小儿麻痺运动集合各国、扶轮社、世卫及儿童基金会，目标在2000年前完成。1994年美洲获确认是区域成就，限期届满全球仍未完成。"
       }
     ],
     "judgement": {
@@ -12416,15 +13568,27 @@
         "zh-CN": "历史图片记录宗教传统，公共运动显示向社群组织宣传。家庭可同时参与两者。地方访谈有助区分公开参与及私人信仰。"
       }
     },
-    "comparison": "delta"
+    "comparison": "delta",
+    "interpretation": {
+      "question": {
+        "en": "Is missing a deadline evidence that international cooperation achieved little?",
+        "zh-HK": "未能如期完成是否足以證明國際合作成效甚微？",
+        "zh-CN": "未能如期完成是否足以证明国际合作成效甚微？"
+      },
+      "answer": {
+        "en": "The World Health Assembly set a worldwide polio goal for 2000 in 1988. The Americas received regional certification in 1994 and the Western Pacific in 2000. These achievements support a claim of substantial regional progress. A claim about the world as a whole required evidence covering the remaining regions as well.",
+        "zh-HK": "1988年世界衞生大會訂下2000年全球消滅脊髓灰質炎的目標。美洲區於1994年、西太平洋區於2000年獲地區認證。這些成果支持地區進展顯著的說法，若要對全球下結論，還須有其餘地區的證據。",
+        "zh-CN": "1988年世界卫生大会订下2000年全球消灭脊髓灰质炎的目标。美洲区于1994年、西太平洋区于2000年获地区认证。这些成果支持地区进展显著的说法，若要对全球下结论，还须有其余地区的证据。"
+      }
+    }
   },
   {
     "id": "health-3",
     "unit": "health",
     "question": {
-      "en": "Why did international scientific cooperation create disputes about equality?",
-      "zh-HK": "國際科學合作為何引起平等爭議？",
-      "zh-CN": "国际科学合作为何引起平等争议？"
+      "en": "Why did international nuclear cooperation lead to disputes over the equal treatment of states?",
+      "zh-HK": "國際核能合作為何引起各國能否獲平等待遇的爭議？",
+      "zh-CN": "国际核能合作为何引起各国能否获平等待遇的争议？"
     },
     "dates": [
       "1957",
@@ -12541,15 +13705,27 @@
         "zh-CN": "条约文本可列明承诺，办公楼显示行政存在。仍须各国批准纪录及官方报告才可评估参与及履约。"
       }
     },
-    "comparison": "gap"
+    "comparison": "gap",
+    "interpretation": {
+      "question": {
+        "en": "Did the Non-Proliferation Treaty impose obligations only on states without nuclear weapons?",
+        "zh-HK": "《不擴散核武器條約》是否只向無核武國家施加義務？",
+        "zh-CN": "《不扩散核武器条约》是否只向无核武国家施加义务？"
+      },
+      "answer": {
+        "en": "Article VI committed parties to pursue negotiations in good faith on disarmament. Article IV recognised a right to peaceful use under the treaty. Critics could therefore assess progress on disarmament alongside compliance with non-proliferation obligations. The political dispute concerned how to compare commitments with different degrees of specificity.",
+        "zh-HK": "第六條要求締約方真誠進行裁軍談判。第四條承認在條約規定下和平使用核能的權利。批評者因而可同時檢視裁軍進度與履行防擴散義務的情況。政治爭議在於如何比較具體程度不同的承諾。",
+        "zh-CN": "第六条要求缔约方真诚进行裁军谈判。第四条承认在条约规定下和平使用核能的权利。批评者因而可同时检视裁军进度与履行防扩散义务的情况。政治争议在于如何比较具体程度不同的承诺。"
+      }
+    }
   },
   {
     "id": "health-4",
     "unit": "health",
     "question": {
-      "en": "Did the success of European research depend on public institutions or individual initiative?",
-      "zh-HK": "歐洲科研成功依賴公共機構還是個人主動？",
-      "zh-CN": "欧洲科研成功依赖公共机构还是个人主动？"
+      "en": "Did European research at CERN owe more to public institutions or individual initiative?",
+      "zh-HK": "歐洲核子研究組織的科研成就，主要歸功於公共機構還是個人創意？",
+      "zh-CN": "欧洲核子研究组织的科研成就，主要归功于公共机构还是个人创意？"
     },
     "dates": [
       "1954",
@@ -12666,15 +13842,27 @@
         "zh-CN": "鸟瞰突出机构投资，走廊聚焦小工作地点。计划书及书信可显示个人选择如何运用大型组织提供的资源。"
       }
     },
-    "comparison": "ratio"
+    "comparison": "ratio",
+    "interpretation": {
+      "question": {
+        "en": "Would the original Web proposal have produced widespread adoption on its own?",
+        "zh-HK": "最初的萬維網建議書本身足以促成廣泛使用嗎？",
+        "zh-CN": "最初的万维网建议书本身足以促成广泛使用吗？"
+      },
+      "answer": {
+        "en": "The proposal identified a difficulty in sharing information among researchers. On 30 April 1993 CERN placed its Web software in the public domain. This institutional decision removed a potential licensing expense for people wishing to adopt it. Explaining the invention needs an inventor’s insight. Explaining its spread also needs a history of access.",
+        "zh-HK": "建議書指出研究員分享資訊的困難。1993年四月三十日，歐洲核子研究組織把萬維網軟件置於公有領域，讓有意採用者免去潛在授權費。發明過程涉及發明者的洞見，解釋普及過程則也須追溯使用條件的變化。",
+        "zh-CN": "建议书指出研究员分享资讯的困难。1993年四月三十日，欧洲核子研究组织把万维网软件置于公有领域，让有意采用者免去潜在授权费。发明过程涉及发明者的洞见，解释普及过程则也须追溯使用条件的变化。"
+      }
+    }
   },
   {
     "id": "health-5",
     "unit": "health",
     "question": {
-      "en": "Did space exploration leave Cold War rivalry behind?",
-      "zh-HK": "太空探索有否擺脱冷戰競爭？",
-      "zh-CN": "太空探索有否摆脱冷战竞争？"
+      "en": "How far did space exploration move beyond Cold War rivalry by the late 1990s?",
+      "zh-HK": "到1990年代末，太空探索在多大程度上擺脫了冷戰時期的競爭？",
+      "zh-CN": "到1990年代末，太空探索在多大程度上摆脱了冷战时期的竞争？"
     },
     "dates": [
       "1957",
@@ -12696,12 +13884,12 @@
       {
         "en": "Sputnik demonstrated Soviet scientific achievement to a worldwide audience. The American response included investment in schools and a civilian space agency. The 1969 Moon landing offered a competing demonstration of national capability.",
         "zh-HK": "人造衞星一號向全球展示蘇聯科學成就。美國回應包括投資學校及民用太空機構。1969年登月成為競相展示國力的成果。",
-        "zh-CN": "人造衞星一号向全球展示苏联科学成就。美国回应包括投资学校及民用太空机构。1969年登月成为竞相展示国力的成果。"
+        "zh-CN": "人造卫星一号向全球展示苏联科学成就。美国回应包括投资学校及民用太空机构。1969年登月成为竞相展示国力的成果。"
       },
       {
         "en": "The first modules of the International Space Station were joined. Partners supplied different components and shared operating costs. Cooperation built on the 1975 Apollo–Soyuz meeting, which had taken place before the Soviet collapse.",
         "zh-HK": "國際太空站首批艙段連接。伙伴供應不同部件並分擔運作成本。合作建基於蘇聯解體前1975年的阿波羅與聯盟號會合。",
-        "zh-CN": "国际太空站首批舱段连接。伙伴供应不同部件并分担运作成本。合作建基于苏联解体前1975年的阿波罗与联盟号会合。"
+        "zh-CN": "国际空间站首批舱段连接。伙伴供应不同部件并分担运作成本。合作建基于苏联解体前1975年的阿波罗与联盟号会合。"
       }
     ],
     "judgement": {
@@ -12788,9 +13976,21 @@
       "answer": {
         "en": "Sputnik is represented by a museum model. The station appears after later expansion. Different scales and dates distort the comparison. Launch records and assembly schedules would establish the configurations at comparable stages.",
         "zh-HK": "史普尼克由博物館模型代表，太空站則在後來擴建後展示。比例和日期不同扭曲比較。發射紀錄及組裝時間表可確定相近階段的構造。",
-        "zh-CN": "史普尼克由博物馆模型代表，太空站则在后来扩建后展示。比例和日期不同扭曲比较。发射纪录及组装时间表可确定相近阶段的构造。"
+        "zh-CN": "史普尼克由博物馆模型代表，空间站则在后来扩建后展示。比例和日期不同扭曲比较。发射纪录及组装时间表可确定相近阶段的构造。"
       }
     },
-    "comparison": "range"
+    "comparison": "range",
+    "interpretation": {
+      "question": {
+        "en": "Did joint space projects begin only after the Soviet Union collapsed?",
+        "zh-HK": "聯合太空計劃是否到蘇聯解體後才出現？",
+        "zh-CN": "联合太空计划是否到苏联解体后才出现？"
+      },
+      "answer": {
+        "en": "In July 1975 Soviet and American crews met in orbit during the Apollo–Soyuz mission. This temporary encounter required technical agreement even while the two governments remained rivals. The International Space Station added a longer commitment to shared facilities, maintenance and funding. The duration of dependence on partners changed substantially after the Cold War.",
+        "zh-HK": "1975年七月蘇美太空人在阿波羅與聯盟號任務中於軌道會合。兩國政府仍在競爭，短暫會合也須取得技術共識。國際太空站則帶來長期共用設施、維修及出資的承諾。冷戰後，對夥伴的依賴在持續時間上有明顯變化。",
+        "zh-CN": "1975年七月苏美太空人在阿波罗与联盟号任务中于轨道会合。两国政府仍在竞争，短暂会合也须取得技术共识。国际空间站则带来长期共用设施、维修及出资的承诺。冷战后，对伙伴的依赖在持续时间上有明显变化。"
+      }
+    }
   }
 ]
