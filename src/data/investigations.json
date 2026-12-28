@@ -91,7 +91,33 @@
       "en": "Follow the five ports from Guangzhou north to Shanghai. Nanjing, inland on the Yangtze, marks the signing of the treaty. It had a different status from the other five cities.",
       "zh-HK": "從廣州向北追蹤五口至上海。長江沿岸內陸的南京是簽約地，與其餘五城地位有別。",
       "zh-CN": "从广州向北追踪五口至上海。长江沿岸内陆的南京是签约地，与其余五城地位有别。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "From B, infer one commercial advantage of adding Shanghai to the treaty ports. Explain why counting ports misses it.",
+          "zh-HK": "據B推論增設上海為通商口岸的一項商業利益，解釋只數口岸為何會忽略此點。",
+          "zh-CN": "据B推论增设上海为通商口岸的一项商业利益，解释只数口岸为何会忽略此点。"
+        },
+        "answer": {
+          "en": "Shanghai was close to the mouth of the Yangtze. Merchants could connect coastal shipping with inland distribution. A port count gives a gateway to a large river system the same weight as every other outlet.",
+          "zh-HK": "上海近長江口。商人可把沿海航運與內陸分銷連接。只數口岸把大河流域的門戶與其他出口等量齊觀。",
+          "zh-CN": "上海近长江口。商人可把沿海航运与内陆分销连接。只数口岸把大河流域的门户与其他出口等量齐观。"
+        }
+      },
+      {
+        "question": {
+          "en": "Identify two different forms of British access in C. Did each transfer the right to govern territory?",
+          "zh-HK": "指出C中英國取得的兩種不同權利。兩者是否都轉移地方管治權？",
+          "zh-CN": "指出C中英国取得的两种不同权利。两者是否都转移地方管治权？"
+        },
+        "answer": {
+          "en": "Residence and consular representation gave foreigners a permanent presence in the five cities, which remained under Qing rule. Cession of Hong Kong Island transferred territorial authority to Britain, enabling a British colonial administration.",
+          "zh-HK": "居留與設領事使外國人常駐五城，五城仍由清廷統治。割讓香港島則把領土管治權轉交英國，可建立殖民政府。",
+          "zh-CN": "居留与设领事使外国人常驻五城，五城仍由清廷统治。割让香港岛则把领土管治权转交英国，可建立殖民政府。"
+        }
+      }
+    ]
   },
   {
     "id": "civic",
@@ -185,7 +211,33 @@
       "en": "San Po Kong was an industrial district. Central housed the colonial government. Sha Tau Kok was a border flashpoint in July 1967. The line connects a dispute with a centre of decision-making.",
       "zh-HK": "新蒲崗是工業區，中環是殖民政府所在地，沙頭角在1967年7月發生邊境衝突。虛線聯繫糾紛與決策中心。",
       "zh-CN": "新蒲岗是工业区，中环是殖民政府所在地，沙头角在1967年7月发生边境冲突。虚线联系纠纷与决策中心。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Using A and B, explain why describing the 1967 disturbances simply as a border incident is misleading.",
+          "zh-HK": "運用A及B解釋為何把1967年騷動簡稱為邊境事件會誤導。",
+          "zh-CN": "运用A及B解释为何把1967年骚动简称为边境事件会误导。"
+        },
+        "answer": {
+          "en": "A places damage to ordinary transport in Kowloon in May. B identifies a July confrontation at Sha Tau Kok. Urban disruption preceded the border clash and affected a different population.",
+          "zh-HK": "A顯示五月九龍日常交通受破壞。B指出七月沙頭角衝突。市區騷動早於邊境衝突，影響的群體亦不同。",
+          "zh-CN": "A显示五月九龙日常交通受破坏。B指出七月沙头角冲突。市区骚动早于边境冲突，影响的群体亦不同。"
+        }
+      },
+      {
+        "question": {
+          "en": "What does the governor’s choice of words in C suggest about the police? How could you check his claim about public opinion?",
+          "zh-HK": "C中港督用詞暗示警隊面對甚麼問題？如何核實他對民意的說法？",
+          "zh-CN": "C中港督用词暗示警队面对甚么问题？如何核实他对民意的说法？"
+        },
+        "answer": {
+          "en": "Singling out the police suggests that investigation by colleagues would arouse particular suspicion. The speech seeks support for reform. Compare contemporary complaints and public submissions on police corruption before accepting his account of confidence.",
+          "zh-HK": "特別點名警隊暗示同僚互查尤其惹人猜疑。演說旨在爭取改革支持。應對照當時警察貪污投訴及市民意見書才接納其民心判斷。",
+          "zh-CN": "特别点名警队暗示同僚互查尤其惹人猜疑。演说旨在争取改革支持。应对照当时警察贪污投诉及市民意见书才接纳其民心判断。"
+        }
+      }
+    ]
   },
   {
     "id": "housing",
@@ -279,7 +331,33 @@
       "en": "Manila, Singapore and Taipei illustrate regional connections. The lines give no information about the direction, volume or commercial value of movement. What would an audience survey add?",
       "zh-HK": "馬尼拉、新加坡和台北說明區域聯繫。線條沒有表示流動方向、數量或商業價值。觀眾調查可補充甚麼？",
       "zh-CN": "马尼拉、新加坡和台北说明区域联系。线条没有表示流动方向、数量或商业价值。观众调查可补充甚么？"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Can C establish the size of Hong Kong’s Filipino community? Explain using its categories.",
+          "zh-HK": "C能否確定香港菲律賓人社群規模？據其分類解釋。",
+          "zh-CN": "C能否确定香港菲律宾人社群规模？据其分类解释。"
+        },
+        "answer": {
+          "en": "The figure of roughly 18,400 combines people from three countries. It sets an approximate upper bound for one subgroup, but the shares of the Thai and Indonesian communities are unknown.",
+          "zh-HK": "約一萬八千四百人合計三國人士。這可定出單一群體的大概上限，卻未知泰國及印尼人士各佔多少。",
+          "zh-CN": "约一万八千四百人合计三国人士。这可定出单一群体的大概上限，却未知泰国及印尼人士各占多少。"
+        }
+      },
+      {
+        "question": {
+          "en": "Suggest one directional arrow to add to B and one that the evidence cannot yet justify.",
+          "zh-HK": "建議在B補上一個有理據的方向箭嘴，並舉出一個證據尚不足的箭嘴。",
+          "zh-CN": "建议在B补上一个有理据的方向箭嘴，并举出一个证据尚不足的箭嘴。"
+        },
+        "answer": {
+          "en": "Draw Manila towards Hong Kong for a Filipino song adapted locally, using the cities to represent markets. A reverse arrow for Hong Kong film sales would require Philippine distribution or box-office records. A later tourist attraction cannot establish those sales.",
+          "zh-HK": "以城市代表市場，可從馬尼拉指向香港，表示菲律賓歌曲在港改編。反向表示港片銷售則須菲律賓發行或票房紀錄，後來景點不能證明銷量。",
+          "zh-CN": "以城市代表市场，可从马尼拉指向香港，表示菲律宾歌曲在港改编。反向表示港片销售则须菲律宾发行或票房纪录，后来景点不能证明销量。"
+        }
+      }
+    ]
   },
   {
     "id": "republic",
@@ -373,7 +451,33 @@
       "en": "Read the arrows as a sequence of objectives taken by different columns. Wuchang and Nanjing both gave access to the Yangtze. The expedition did not follow a single road.",
       "zh-HK": "箭頭按時序顯示不同部隊取得的目標。武昌和南京均可通往長江，北伐軍並非只沿一條路進軍。",
       "zh-CN": "箭头按时序显示不同部队取得的目标。武昌和南京均可通往长江，北伐军并非只沿一条路进军。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Why might Wuchang have been worth attacking in 1926? Use the setting in B and the timing of A.",
+          "zh-HK": "為何1926年武昌值得進攻？運用B的位置及A的時間。",
+          "zh-CN": "为何1926年武昌值得进攻？运用B的位置及A的时间。"
+        },
+        "answer": {
+          "en": "Wuchang gave access to the Yangtze during the northward advance. Taking a river crossing could help move supplies and interrupt enemy communications before further operations downriver.",
+          "zh-HK": "北伐時武昌通達長江。奪取渡口可便利補給，亦可在向下游進軍前截斷敵方交通。",
+          "zh-CN": "北伐时武昌通达长江。夺取渡口可便利补给，亦可在向下游进军前截断敌方交通。"
+        }
+      },
+      {
+        "question": {
+          "en": "Does C establish tariff autonomy in practice throughout China? Give one diplomatic and one administrative reason.",
+          "zh-HK": "C能否證明關稅自主在全國落實？各舉一項外交及行政理由。",
+          "zh-CN": "C能否证明关税自主在全国落实？各举一项外交及行政理由。"
+        },
+        "answer": {
+          "en": "The agreement bound the two parties. Other powers had separate treaty rights to negotiate. Even American recognition did not supply customs officials or force regional authorities to remit duties to Nanjing.",
+          "zh-HK": "協議約束締約雙方。列強各有條約權利，仍須另議。即使美國承認，也不能提供海關人員或迫使地方把關稅上繳南京。",
+          "zh-CN": "协议约束缔约双方。列强各有条约权利，仍须另议。即使美国承认，也不能提供海关人员或迫使地方把关税上缴南京。"
+        }
+      }
+    ]
   },
   {
     "id": "mao",
@@ -467,7 +571,33 @@
       "en": "The lines connect the national leadership in Beijing to two cities on the Yangtze. Compare who controlled local armed forces in each city before inferring how a central instruction was received.",
       "zh-HK": "虛線連接北京中央領導與長江兩市。推斷地方如何回應中央指示前，先比較兩市武裝力量由誰控制。",
       "zh-CN": "虚线连接北京中央领导与长江两市。推断地方如何回应中央指示前，先比较两市武装力量由谁控制。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What form of participation did the authors of C encourage? Identify a matching detail in A and a limit to the match.",
+          "zh-HK": "C作者鼓勵哪種參與？指出A中一項吻合細節及局限。",
+          "zh-CN": "C作者鼓励哪种参与？指出A中一项吻合细节及局限。"
+        },
+        "answer": {
+          "en": "C promotes public written criticism. Campus posters in A are consistent with the method. A display alone cannot reveal whether the writers chose their targets freely.",
+          "zh-HK": "C鼓勵公開書面批評。A校園張貼大字報符合方法。單看展示無法得知作者能否自由選擇批判對象。",
+          "zh-CN": "C鼓励公开书面批评。A校园张贴大字报符合方法。单看展示无法得知作者能否自由选择批判对象。"
+        }
+      },
+      {
+        "question": {
+          "en": "Would two similar photographs from the Yangtze cities prove that central orders were obeyed equally? Explain two checks.",
+          "zh-HK": "兩座長江城市的相似照片能否證明中央命令獲同等服從？解釋兩項核查。",
+          "zh-CN": "两座长江城市的相似照片能否证明中央命令获同等服从？解释两项核查。"
+        },
+        "answer": {
+          "en": "Date each photograph against the relevant directive to exclude posters already displayed beforehand. Then compare local military orders and factional records. Identical slogans could accompany protection of different groups.",
+          "zh-HK": "先比較照片日期與相關指示，排除事前已貼的標語。再對照地方軍令及派別紀錄。相同口號可能伴隨對不同組織的保護。",
+          "zh-CN": "先比较照片日期与相关指示，排除事前已贴的标语。再对照地方军令及派别纪录。相同口号可能伴随对不同组织的保护。"
+        }
+      }
+    ]
   },
   {
     "id": "reform",
@@ -561,7 +691,33 @@
       "en": "The four zones were Shenzhen, Zhuhai, Shantou and Xiamen. Hong Kong and Macau are shown for proximity. Hainan became a separate provincial-scale experiment in 1988.",
       "zh-HK": "四區是深圳、珠海、汕頭及廈門。香港及澳門顯示鄰近關係。海南在1988年另作全省規模試驗。",
       "zh-CN": "四区是深圳、珠海、汕头及厦门。香港及澳门显示邻近关系。海南在1988年另作全省规模试验。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Infer a reason for the location of two early zones from B. What would Hainan add to the explanation?",
+          "zh-HK": "據B推論兩個早期特區的選址原因。海南例子會補充甚麼？",
+          "zh-CN": "据B推论两个早期特区的选址原因。海南例子会补充甚么？"
+        },
+        "answer": {
+          "en": "Shenzhen and Zhuhai faced Hong Kong and Macau, offering access to nearby capital. The island experiment in Hainan broadened the policy beyond sites immediately beside those two cities.",
+          "zh-HK": "深圳及珠海分別鄰近香港及澳門，便於引入鄰區資金。海南海島試驗把政策擴至非緊鄰兩城的地區。",
+          "zh-CN": "深圳及珠海分别邻近香港及澳门，便于引入邻区资金。海南海岛试验把政策扩至非紧邻两城的地区。"
+        }
+      },
+      {
+        "question": {
+          "en": "Distinguish the dates of A and C. Which would you use to reconstruct customs arrangements on 1 July 1997 and why?",
+          "zh-HK": "分辨A及C的年代。重構1997年7月1日關稅安排應用哪項，為甚麼？",
+          "zh-CN": "分辨A及C的年代。重构1997年7月1日关税安排应用哪项，为甚么？"
+        },
+        "answer": {
+          "en": "C was promulgated in 1990 and took effect on the date in question, giving direct evidence of legal status. A records a connection in 2013. A bridge can carry traffic under several customs systems and cannot date a change of law.",
+          "zh-HK": "C於1990年公布，在題述日期生效，直接顯示法律地位。A記錄2013年交通聯繫。橋樑可在多種關稅制度下運作，不能確定改法日期。",
+          "zh-CN": "C于1990年公布，在题述日期生效，直接显示法律地位。A记录2013年交通联系。桥梁可在多种关税制度下运作，不能确定改法日期。"
+        }
+      }
+    ]
   },
   {
     "id": "japan",
@@ -655,7 +811,33 @@
       "en": "Hong Kong, Guam, the Philippines and Taiwan fell under restrictions on strengthening bases. Yokosuka on the main island of Honshu provides a comparison outside those restrictions.",
       "zh-HK": "香港、關島、菲律賓和台灣受加強基地限制。本州的橫須賀不受同樣限制，可供比較。",
       "zh-CN": "香港、关岛、菲律宾和台湾受加强基地限制。本州的横须贺不受同样限制，可供比较。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Use C to express Japan’s capital-ship allowance as a percentage of Britain’s. Name one naval capability omitted from the comparison.",
+          "zh-HK": "據C把日本主力艦限額化為英國的百分比，並指出比較遺漏的一種海軍能力。",
+          "zh-CN": "据C把日本主力舰限额化为英国的百分比，并指出比较遗漏的一种海军能力。"
+        },
+        "answer": {
+          "en": "315,000 divided by 525,000 gives 60 per cent. This counts permitted replacement tonnage. It tells us little about the ability to repair and supply a fleet far from home.",
+          "zh-HK": "315000除以525000得百分之六十。這計算准許替換噸位，無法充分反映遠洋艦隊維修補給能力。",
+          "zh-CN": "315000除以525000得百分之六十。这计算准许替换吨位，无法充分反映远洋舰队维修补给能力。"
+        }
+      },
+      {
+        "question": {
+          "en": "Explain how B qualifies a British claim to naval superiority. Give one reason why Japan still faced a disadvantage.",
+          "zh-HK": "解釋B如何限制英國海軍佔優的說法，另舉日本仍有劣勢的原因。",
+          "zh-CN": "解释B如何限制英国海军占优的说法，另举日本仍有劣势的原因。"
+        },
+        "answer": {
+          "en": "Restrictions limited improvements to Hong Kong while Yokosuka lay outside the specified restrictions, favouring operations near Japan. Britain nevertheless had a larger capital-ship allowance and could concentrate some of those ships if other commitments permitted.",
+          "zh-HK": "香港擴建基地受限，橫須賀則在指定限制之外，有利日本近海行動。但英國主力艦限額較高，其他任務許可時可集中部分艦隻。",
+          "zh-CN": "香港扩建基地受限，横须贺则在指定限制之外，有利日本近海行动。但英国主力舰限额较高，其他任务许可时可集中部分舰只。"
+        }
+      }
+    ]
   },
   {
     "id": "growth",
@@ -749,7 +931,33 @@
       "en": "Minamata lies on the coast of Kyushu. The Niigata case involved a river basin on Honshu. Tokyo marks the national government, a third location with a different role.",
       "zh-HK": "水俁位處九州沿海，新潟事件涉及本州河流流域。東京是中央政府所在地，角色有別。",
       "zh-CN": "水俣位处九州沿海，新潟事件涉及本州河流流域。东京是中央政府所在地，角色有别。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Calculate two intervals ending in 1968 from C. Why would using the shorter one alone affect a reader’s judgement?",
+          "zh-HK": "據C計算截至1968年的兩段間隔。為何只用較短一段影響讀者判斷？",
+          "zh-CN": "据C计算截至1968年的两段间隔。为何只用较短一段影响读者判断？"
+        },
+        "answer": {
+          "en": "The intervals are twelve years from Minamata and three from Niigata. Starting with the second report removes nine years of earlier uncertainty from an assessment of official speed.",
+          "zh-HK": "水俁相隔十二年，新潟相隔三年。從第二次報告起計，評估官方速度便刪去早先九年疑問未解的時期。",
+          "zh-CN": "水俣相隔十二年，新潟相隔三年。从第二次报告起计，评估官方速度便删去早先九年疑问未解的时期。"
+        }
+      },
+      {
+        "question": {
+          "en": "Use B to challenge a purely local explanation. What evidence would be needed to identify responsibility in each place?",
+          "zh-HK": "用B質疑純屬一地的解釋。確定各地責任須甚麼證據？",
+          "zh-CN": "用B质疑纯属一地的解释。确定各地责任须甚么证据？"
+        },
+        "answer": {
+          "en": "The Kyushu coast and a Honshu river basin were separate settings, making one local coastal event inadequate. Records of factories, complaints and official investigations in each district would connect particular decisions to harm there.",
+          "zh-HK": "九州沿岸及本州河流流域分屬兩地，一宗地方沿海事件難以解釋。各區工廠紀錄、投訴及官方調查可把具體決定與當地傷害聯繫起來。",
+          "zh-CN": "九州沿岸及本州河流流域分属两地，一宗地方沿海事件难以解释。各区工厂纪录、投诉及官方调查可把具体决定与当地伤害联系起来。"
+        }
+      }
+    ]
   },
   {
     "id": "asean",
@@ -843,7 +1051,33 @@
       "en": "Jakarta was the site of proclamation, Yogyakarta a wartime capital and Surabaya a major battlefield. Java represents only part of the archipelago over which sovereignty was claimed.",
       "zh-HK": "耶加達是宣布獨立地，日惹是戰時首都，泗水是主要戰場。爪哇只佔聲稱擁有主權的群島一部分。",
       "zh-CN": "耶加达是宣布独立地，日惹是战时首都，泗水是主要战场。爪哇只占声称拥有主权的群岛一部分。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What can A establish about the place and timing of a claim to authority? State one geographic limitation.",
+          "zh-HK": "A能確立提出權力主張的甚麼時間和地點？指出一項地域局限。",
+          "zh-CN": "A能确立提出权力主张的甚么时间和地点？指出一项地域局限。"
+        },
+        "answer": {
+          "en": "The photograph documents a public event in Jakarta on 17 August 1945 associated with proclamation. It samples one city on Java. It cannot demonstrate that officials across the outer islands obeyed the new government.",
+          "zh-HK": "照片記錄1945年8月17日雅加達與宣告獨立有關的公開活動。只涉及爪哇一城，不能證明外島官員服從新政府。",
+          "zh-CN": "照片记录1945年8月17日雅加达与宣告独立有关的公开活动。只涉及爪哇一城，不能证明外岛官员服从新政府。"
+        }
+      },
+      {
+        "question": {
+          "en": "Why would a US diplomatic record and an Indonesian nationalist commemorate different dates? Relate each date to its author’s purpose.",
+          "zh-HK": "美國外交紀錄與印尼民族主義者為何紀念不同日期？把日期與各自目的聯繫。",
+          "zh-CN": "美国外交纪录与印尼民族主义者为何纪念不同日期？把日期与各自目的联系。"
+        },
+        "answer": {
+          "en": "The diplomatic record fixes when the United States formally recognised a state and accredited representation in 1949. A nationalist could choose the 1945 declaration to emphasise Indonesian initiative before any foreign government granted recognition.",
+          "zh-HK": "外交紀錄確定美國於1949年正式承認國家並建立外交代表關係。民族主義者可選1945年宣言，強調外國承認前印尼已主動行事。",
+          "zh-CN": "外交纪录确定美国于1949年正式承认国家并建立外交代表关系。民族主义者可选1945年宣言，强调外国承认前印尼已主动行事。"
+        }
+      }
+    ]
   },
   {
     "id": "july",
@@ -937,7 +1171,33 @@
       "en": "Compare Portsmouth on the Channel with Scapa Flow off northern Scotland. A fleet based in the north could watch the Atlantic exit from the North Sea. Kiel linked German planning to the Baltic as well.",
       "zh-HK": "比較海峽沿岸的樸茨茅夫及蘇格蘭北方的斯卡帕灣。北方艦隊可監視北海通大西洋的出口。基爾也把德國部署連到波羅的海。",
       "zh-CN": "比较海峡沿岸的朴茨茅夫及苏格兰北方的斯卡帕湾。北方舰队可监视北海通大西洋的出口。基尔也把德国部署连到波罗的海。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What does the card game in A suggest about each side’s decisions? Identify a feature of diplomacy that the metaphor obscures.",
+          "zh-HK": "A的紙牌遊戲暗示雙方如何決策？指出此比喻掩蓋的外交特點。",
+          "zh-CN": "A的纸牌游戏暗示双方如何决策？指出此比喻掩盖的外交特点。"
+        },
+        "answer": {
+          "en": "A player calculates a move in anticipation of a rival’s reply. This suggests reciprocal pressure to match building programmes. Unlike a fixed game, diplomacy could change the rules through agreement.",
+          "zh-HK": "玩家預計對手回應才出牌，暗示雙方受壓追趕對方造艦計劃。外交有別於規則固定的遊戲，可經協議改變規則。",
+          "zh-CN": "玩家预计对手回应才出牌，暗示双方受压追赶对方造舰计划。外交有别于规则固定的游戏，可经协议改变规则。"
+        }
+      },
+      {
+        "question": {
+          "en": "Use B and C to suggest why Britain might still fear Germany after the spending shift in 1910. What record could test this?",
+          "zh-HK": "運用B及C解釋1910年開支轉移後英國為何仍可能忌憚德國。何種紀錄可核實？",
+          "zh-CN": "运用B及C解释1910年开支转移后英国为何仍可能忌惮德国。何种纪录可核实？"
+        },
+        "answer": {
+          "en": "Shifting new spending to the army left existing ships near the North Sea. Britain still had to watch the northern exit. Admiralty deployment orders after 1910 could establish whether planners continued to assign ships against this threat.",
+          "zh-HK": "新開支轉向陸軍，原有戰艦仍近北海。英國仍須監視北面出口。1910年後海軍部部署命令可核實是否繼續派艦應付威脅。",
+          "zh-CN": "新开支转向陆军，原有战舰仍近北海。英国仍须监视北面出口。1910年后海军部部署命令可核实是否继续派舰应付威胁。"
+        }
+      }
+    ]
   },
   {
     "id": "versailles",
@@ -1031,7 +1291,33 @@
       "en": "The lines link foreign signatories’ capitals to the meeting in Germany. Berlin marks the host government. Prague, seat of the government surrendering territory, is shown separately.",
       "zh-HK": "虛線連接外國簽署方首都與德國會址。柏林代表東道國政府。移交領土的政府所在地布拉格另列。",
       "zh-CN": "虚线连接外国签署方首都与德国会址。柏林代表东道国政府。移交领土的政府所在地布拉格另列。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "From C, infer the negotiators’ priority from the timetable and the instruction about installations.",
+          "zh-HK": "從C的時間表及設施指示推論談判者優先考慮甚麼。",
+          "zh-CN": "从C的时间表及设施指示推论谈判者优先考虑甚么。"
+        },
+        "answer": {
+          "en": "Evacuation began within days of signature and installations had to remain intact. The parties sought a rapid transfer that would leave the incoming power able to use the territory immediately.",
+          "zh-HK": "簽署後數天便要撤離，設施須保持完整。各方追求迅速移交，讓接管者能即時使用該地。",
+          "zh-CN": "签署后数天便要撤离，设施须保持完整。各方追求迅速移交，让接管者能即时使用该地。"
+        }
+      },
+      {
+        "question": {
+          "en": "Explain why a line from Prague to Munich on B would need a different key depending on whether it represented signature or implementation.",
+          "zh-HK": "解釋B中布拉格至慕尼黑的線條為何須按簽署或執行兩種意思另設圖例。",
+          "zh-CN": "解释B中布拉格至慕尼黑的线条为何须按签署或执行两种意思另设图例。"
+        },
+        "answer": {
+          "en": "Czechoslovakia was absent from the four-power decision, so drawing the same line as for London would falsely imply equal participation. It gained a place on the commission dealing with evacuation, so a different line could represent a narrower administrative role.",
+          "zh-HK": "捷克斯洛伐克未參與四國決定，若與倫敦畫同類線會誤示平等參與。它在處理撤離的委員會有席位，可用另一線表示較窄的行政角色。",
+          "zh-CN": "捷克斯洛伐克未参与四国决定，若与伦敦画同类线会误示平等参与。它在处理撤离的委员会有席位，可用另一线表示较窄的行政角色。"
+        }
+      }
+    ]
   },
   {
     "id": "wars",
@@ -1125,7 +1411,33 @@
       "en": "The arrows indicate transfers discussed at Potsdam. They cannot show how many people fled before the agreement, how far a family travelled or which occupation zone received it.",
       "zh-HK": "箭頭表示波茨坦討論的遷移，不能顯示協議前逃亡人數、家庭行程或接收的佔領區。",
       "zh-CN": "箭头表示波茨坦讨论的迁移，不能显示协议前逃亡人数、家庭行程或接收的占领区。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What does the request for a pause in C imply about the sequence of expulsions and decisions?",
+          "zh-HK": "C要求暫停遷移，反映驅逐與決策先後有何關係？",
+          "zh-CN": "C要求暂停迁移，反映驱逐与决策先后有何关系？"
+        },
+        "answer": {
+          "en": "The request presupposed that movements were already occurring. The powers were attempting to regulate a process under way. Dating every expulsion from the protocol would therefore put some decisions too late.",
+          "zh-HK": "要求暫停意指遷移已在進行。列強正嘗試規管既有過程。若全按議定書日期計算，部分驅逐決定便被推遲。",
+          "zh-CN": "要求暂停意指迁移已在进行。列强正尝试规管既有过程。若全按议定书日期计算，部分驱逐决定便被推迟。"
+        }
+      },
+      {
+        "question": {
+          "en": "What would you add to A and B to investigate whether the transfers were humane? Explain the value of two records.",
+          "zh-HK": "為調查遷移是否人道，你會為A及B補充甚麼？解釋兩項紀錄的價值。",
+          "zh-CN": "为调查迁移是否人道，你会为A及B补充甚么？解释两项纪录的价值。"
+        },
+        "answer": {
+          "en": "Transport registers could compare numbers leaving each town with arrivals in the occupation zones. Family testimony could explain losses, separation or treatment during the journey that aggregate totals and portraits of leaders conceal.",
+          "zh-HK": "運輸登記可比較各城鎮出發與抵達佔領區的人數。家庭證言則可解釋總數與領袖合照未能顯示的損失、離散或途中待遇。",
+          "zh-CN": "运输登记可比较各城镇出发与抵达占领区的人数。家庭证言则可解释总数与领袖合照未能显示的损失、离散或途中待遇。"
+        }
+      }
+    ]
   },
   {
     "id": "cuba",
@@ -1219,7 +1531,33 @@
       "en": "Sopron lay close to neutral Austria. The arrows illustrate one direction of escape towards Vienna. Other refugees crossed into Yugoslavia. Moscow marks the Soviet decision centre.",
       "zh-HK": "肖普朗鄰近中立奧地利。箭頭示意向維也納逃亡的方向，另有難民逃往南斯拉夫。莫斯科是蘇聯決策中心。",
       "zh-CN": "肖普朗邻近中立奥地利。箭头示意向维也纳逃亡的方向，另有难民逃往南斯拉夫。莫斯科是苏联决策中心。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What political message could an attack on the monument in A convey? Why is it weak evidence of national opinion?",
+          "zh-HK": "攻擊A的紀念像可傳達甚麼政治信息？為何不足反映全國民意？",
+          "zh-CN": "攻击A的纪念像可传达甚么政治信息？为何不足反映全国民意？"
+        },
+        "answer": {
+          "en": "Removing a public symbol of Stalin challenged the prestige of Soviet authority. A crowd able to act at one Budapest site could be politically important without representing every Hungarian voter or district.",
+          "zh-HK": "移除史太林的公共象徵挑戰蘇聯權威。一群能在布達佩斯一處行動的人可有重大政治影響，卻不能代表全國選民或各區。",
+          "zh-CN": "移除史太林的公共象征挑战苏联权威。一群能在布达佩斯一处行动的人可有重大政治影响，却不能代表全国选民或各区。"
+        }
+      },
+      {
+        "question": {
+          "en": "Can B establish an external attack of the kind described in C? Explain the direction of movement and one missing fact.",
+          "zh-HK": "B能否確立C所述外來攻擊？解釋移動方向及一項缺漏事實。",
+          "zh-CN": "B能否确立C所述外来攻击？解释移动方向及一项缺漏事实。"
+        },
+        "answer": {
+          "en": "The arrow towards Austria records an outward escape route, while the treaty envisages a member suffering armed attack. Evidence of foreign forces entering Hungary as attackers would be needed to invoke that obligation on this basis.",
+          "zh-HK": "朝奧地利的箭嘴表示外逃路線，條約則設想成員遭武裝攻擊。要據此援引義務，須有外軍進入匈牙利發動襲擊的證據。",
+          "zh-CN": "朝奥地利的箭嘴表示外逃路线，条约则设想成员遭武装攻击。要据此援引义务，须有外军进入匈牙利发动袭击的证据。"
+        }
+      }
+    ]
   },
   {
     "id": "middle",
@@ -1313,7 +1651,33 @@
       "en": "The line connects the Mediterranean entrance and the Gulf of Suez. The Sinai Peninsula lies to its east. Cairo is west of the canal and Tel Aviv is on the Mediterranean coast.",
       "zh-HK": "線條連接地中海入口與蘇伊士灣。西奈半島在其東面，開羅在運河以西，特拉維夫位於地中海沿岸。",
       "zh-CN": "线条连接地中海入口与苏伊士湾。西奈半岛在其东面，开罗在运河以西，特拉维夫位于地中海沿岸。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Use A and B to explain the military value of Port Said. State one limit on what occupation of the port could achieve.",
+          "zh-HK": "用A及B解釋塞得港的軍事價值，指出佔港成效的一項限制。",
+          "zh-CN": "用A及B解释塞得港的军事价值，指出占港成效的一项限制。"
+        },
+        "answer": {
+          "en": "The port commanded the Mediterranean entrance to the canal. A landing there could threaten shipping at one end. Holding it alone could not guarantee passage through the canal to the Gulf of Suez.",
+          "zh-HK": "該港控制運河地中海入口。登陸可威脅一端航運，單佔該港卻不能保證全程通往蘇伊士灣。",
+          "zh-CN": "该港控制运河地中海入口。登陆可威胁一端航运，单占该港却不能保证全程通往苏伊士湾。"
+        }
+      },
+      {
+        "question": {
+          "en": "Identify two audiences whose reactions Washington feared in C. Explain the risk each posed.",
+          "zh-HK": "指出C中華盛頓擔心哪兩方的反應，各解釋其風險。",
+          "zh-CN": "指出C中华盛顿担心哪两方的反应，各解释其风险。"
+        },
+        "answer": {
+          "en": "Newly independent states might see a double standard if Washington condemned Moscow in Hungary but tolerated its European allies in Egypt. Soviet leaders might intervene directly, widening a regional crisis into a superpower confrontation.",
+          "zh-HK": "新獨立國家或認為華府譴責蘇聯干預匈牙利卻容忍歐洲盟友進攻埃及，是雙重標準。蘇聯領袖亦可能直接介入，使地區危機變成超級大國對抗。",
+          "zh-CN": "新独立国家或认为华府谴责苏联干预匈牙利却容忍欧洲盟友进攻埃及，是双重标准。苏联领袖亦可能直接介入，使地区危机变成超级大国对抗。"
+        }
+      }
+    ]
   },
   {
     "id": "balkans",
@@ -1407,7 +1771,33 @@
       "en": "Five of the six designated areas are labelled. Žepa, also in the east, is omitted for scale. Designation gave distant enclaves the same legal label without ensuring equal military protection.",
       "zh-HK": "圖示六個指定區域中的五個。受比例所限，省略同在東部的澤帕。飛地雖有同樣法律名義，軍事保護未必相等。",
       "zh-CN": "图示六个指定区域中的五个。受比例所限，省略同在东部的泽帕。飞地虽有同样法律名义，军事保护未必相等。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "A pupil counts five safe areas on B. Explain the error and its significance for interpreting the map.",
+          "zh-HK": "同學從B數出五個安全區。解釋錯誤及其對讀圖的意義。",
+          "zh-CN": "同学从B数出五个安全区。解释错误及其对读图的意义。"
+        },
+        "answer": {
+          "en": "The map selects five labels and omits Žepa for scale. Six areas were designated. A missing label therefore cannot establish that a community was excluded from the protection promised by designation.",
+          "zh-HK": "地圖因比例只標五處，略去熱帕。指定區共六處。欠缺標記不能證明某社區未獲指定保護承諾。",
+          "zh-CN": "地图因比例只标五处，略去热帕。指定区共六处。欠缺标记不能证明某社区未获指定保护承诺。"
+        }
+      },
+      {
+        "question": {
+          "en": "Compare A and C as evidence of how the killings were publicly acknowledged. What distinctive role does each perform?",
+          "zh-HK": "比較A和C如何反映社會公開承認屠殺。兩者各有甚麼獨特作用？",
+          "zh-CN": "比较A和C如何反映社会公开承认屠杀。两者各有甚么独特作用？"
+        },
+        "answer": {
+          "en": "The memorial gives bereaved families a public place of remembrance and shows commemoration continuing in 2009. The 2004 judgement records a legal finding after examining evidence and distinguishes the crime from one individual’s precise responsibility.",
+          "zh-HK": "紀念地為遺屬提供公開悼念場所，顯示紀念延續至2009年。2004年判決則記錄審證後的法律裁定，區分罪行與個別人士的具體責任。",
+          "zh-CN": "纪念地为遗属提供公开悼念场所，显示纪念延续至2009年。2004年判决则记录审证后的法律裁定，区分罪行与个别人士的具体责任。"
+        }
+      }
+    ]
   },
   {
     "id": "africa",
@@ -1501,7 +1891,33 @@
       "en": "Police found documents at Rivonia, near Johannesburg. The trial took place in Pretoria. The line links the court with Robben Island, off Cape Town, where Mandela spent part of his imprisonment.",
       "zh-HK": "警方在約翰內斯堡附近的里沃尼亞發現文件，審訊在比勒陀利亞進行。虛線連接法院及開普敦對開的羅本島，曼德拉曾在島上服刑。",
       "zh-CN": "警方在约翰内斯堡附近的里沃尼亚发现文件，审讯在比勒陀利亚进行。虚线连接法院及开普敦对开的罗本岛，曼德拉曾在岛上服刑。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What feature of apartheid did the phrase “equal opportunities” challenge? Supply one historical example.",
+          "zh-HK": "「平等機會」一語挑戰種族隔離哪個特點？舉一史例。",
+          "zh-CN": "「平等机会」一语挑战种族隔离哪个特点？举一史例。"
+        },
+        "answer": {
+          "en": "It challenged the allocation of life chances by racial category. Bantu Education placed African pupils in a separate system which limited routes into skilled employment, precisely the kind of inequality the phrase contests.",
+          "zh-HK": "它挑戰按種族劃分人生機會。班圖教育把非洲裔學生置於獨立制度，限制進入技術職位的途徑，正是該語反對的不平等。",
+          "zh-CN": "它挑战按种族划分人生机会。班图教育把非洲裔学生置于独立制度，限制进入技术职位的途径，正是该语反对的不平等。"
+        }
+      },
+      {
+        "question": {
+          "en": "Why might B be helpful for studying repression but insufficient for studying Mandela’s influence during imprisonment?",
+          "zh-HK": "為何B有助研究鎮壓，卻不足研究曼德拉被囚期間的影響？",
+          "zh-CN": "为何B有助研究镇压，却不足研究曼德拉被囚期间的影响？"
+        },
+        "answer": {
+          "en": "The distance from the trial city to an offshore prison illustrates the resources used to isolate a leader. Letters, campaign material and prison testimony would show whether his words still reached supporters despite that separation.",
+          "zh-HK": "審訊城市與離岸監獄的距離顯示隔離領袖所用資源。書信、運動文宣及獄中證言才可顯示言論能否越過阻隔傳至支持者。",
+          "zh-CN": "审讯城市与离岸监狱的距离显示隔离领袖所用资源。书信、运动文宣及狱中证言才可显示言论能否越过阻隔传至支持者。"
+        }
+      }
+    ]
   },
   {
     "id": "peacekeeping",
@@ -1595,7 +2011,33 @@
       "en": "Léopoldville was the national capital and Elisabethville the Katangese centre. Ndola was across the border in Northern Rhodesia. The lines connect places in the dispute and mediation.",
       "zh-HK": "利奧波德維爾是首都，伊利沙伯維爾是加丹加中心。恩多拉在邊界另一面的北羅得西亞。線條連繫爭端及調停地點。",
       "zh-CN": "利奥波德维尔是首都，伊利沙伯维尔是加丹加中心。恩多拉在边界另一面的北罗得西亚。线条连系争端及调停地点。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Use A and B to explain why the camp’s location mattered to the central government.",
+          "zh-HK": "據A及B解釋營地位置為何對中央政府重要。",
+          "zh-CN": "据A及B解释营地位置为何对中央政府重要。"
+        },
+        "answer": {
+          "en": "The camp was near Elisabethville, the centre of secession, far from Léopoldville. UN personnel there could observe or affect the challenge to territorial unity closer to its source than officials in the capital.",
+          "zh-HK": "營地近分離運動中心伊利沙伯維爾，遠離利奧波德維爾。當地聯合國人員可比首都官員更接近挑戰領土統一的源頭，觀察或影響局勢。",
+          "zh-CN": "营地近分离运动中心伊利沙伯维尔，远离利奥波德维尔。当地联合国人员可比首都官员更接近挑战领土统一的源头，观察或影响局势。"
+        }
+      },
+      {
+        "question": {
+          "en": "Explain two reasons why the request for help in C did not settle what neutrality required.",
+          "zh-HK": "解釋C中求援要求為何未能確定中立的含義。舉兩項理由。",
+          "zh-CN": "解释C中求援要求为何未能确定中立的含义。举两项理由。"
+        },
+        "answer": {
+          "en": "Removing foreign troops could defend independence without deciding a domestic dispute. Ending Katangese secession, however, would strengthen one Congolese authority against another. An invitation to help left the line between these roles contested.",
+          "zh-HK": "撤走外軍可保障獨立而毋須裁決內部糾紛。但結束加丹加分離會加強剛果一方權力。求援後兩種角色的分界仍有爭議。",
+          "zh-CN": "撤走外军可保障独立而毋须裁决内部纠纷。但结束加丹加分离会加强刚果一方权力。求援后两种角色的分界仍有争议。"
+        }
+      }
+    ]
   },
   {
     "id": "europe",
@@ -1689,7 +2131,33 @@
       "en": "Paris hosted the OEEC. The lines show selected participating governments. Compare nearby Vienna and Prague to test whether distance from Paris explains the pattern.",
       "zh-HK": "歐洲經濟合作組織設於巴黎。虛線表示部分參與政府。比較相近的維也納與布拉格，檢驗離巴黎遠近能否解釋分布。",
       "zh-CN": "欧洲经济合作组织设于巴黎。虚线表示部分参与政府。比较相近的维也纳与布拉格，检验离巴黎远近能否解释分布。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What does the windmill in A suggest about the relationship between national effort and recovery?",
+          "zh-HK": "A的風車暗示各國努力與復甦有甚麼關係？",
+          "zh-CN": "A的风车暗示各国努力与复苏有甚么关系？"
+        },
+        "answer": {
+          "en": "Several sails contribute to the movement of a single machine. This presents distinct national efforts as mutually reinforcing and encourages viewers to see cooperation as productive.",
+          "zh-HK": "多片風帆合力帶動同一機器。這把各國努力描繪成互相促進，鼓勵觀眾相信合作有助生產。",
+          "zh-CN": "多片风帆合力带动同一机器。这把各国努力描绘成互相促进，鼓励观众相信合作有助生产。"
+        }
+      },
+      {
+        "question": {
+          "en": "Why compare Vienna and Prague on B? Explain the geographic control and a political factor it helps isolate.",
+          "zh-HK": "為何比較B中維也納與布拉格？解釋地理對照及有助辨識的政治因素。",
+          "zh-CN": "为何比较B中维也纳与布拉格？解释地理对照及有助辨识的政治因素。"
+        },
+        "answer": {
+          "en": "Both were central European capitals at broadly comparable distances from Paris. Their different participation makes sheer remoteness unconvincing. Soviet pressure on Czechoslovakia helps explain why an interested government could withdraw.",
+          "zh-HK": "兩者均為中歐首都，距巴黎大致相近。參與不同令單純距離說欠說服力。蘇聯向捷克斯洛伐克施壓可解釋有意參與的政府為何退出。",
+          "zh-CN": "两者均为中欧首都，距巴黎大致相近。参与不同令单纯距离说欠说服力。苏联向捷克斯洛伐克施压可解释有意参与的政府为何退出。"
+        }
+      }
+    ]
   },
   {
     "id": "planet",
@@ -1783,7 +2251,33 @@
       "en": "Each label gives a target with the base year set to 100. The EU figure refers to the European Community and its members at the time. The US figure records the negotiated text.",
       "zh-HK": "各標籤以基年為100表示目標。歐盟數字指當時的歐洲共同體及其成員。美國數字來自議定文本。",
       "zh-CN": "各标签以基年为100表示目标。欧盟数字指当时的欧洲共同体及其成员。美国数字来自议定文本。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Using the US target on B, calculate a five-year assigned amount for hypothetical annual base emissions of 200 units. Ignore adjustments.",
+          "zh-HK": "據B的美國目標，假設基年排放200單位，計算五年分配量。毋須調整。",
+          "zh-CN": "据B的美国目标，假设基年排放200单位，计算五年分配量。毋须调整。"
+        },
+        "answer": {
+          "en": "The figure 93 denotes 93 per cent. Multiplying 200 by 0.93 gives 186 per year on average. Over five years the illustrative budget would be 930 units.",
+          "zh-HK": "93表示百分之九十三。200乘0.93得年均186，五年示例總額為930單位。",
+          "zh-CN": "93表示百分之九十三。200乘0.93得年均186，五年示例总额为930单位。"
+        }
+      },
+      {
+        "question": {
+          "en": "Can A or C establish that the US was legally bound by that amount? Explain the importance of date and ratification.",
+          "zh-HK": "A或C能否確定美國受該數額法律約束？解釋日期及批准程序的重要性。",
+          "zh-CN": "A或C能否确定美国受该数额法律约束？解释日期及批准程序的重要性。"
+        },
+        "answer": {
+          "en": "A shows a venue decades after negotiation and records no national consent. C records negotiated terms. Checking ratifications reveals that the United States never ratified the protocol, so a listed target cannot establish a binding US duty.",
+          "zh-HK": "A顯示談判數十年後的會場，沒有國家同意的紀錄。C記下議定條文。查批准紀錄可見美國從未批准議定書，列明目標不能證明美方有法律責任。",
+          "zh-CN": "A显示谈判数十年后的会场，没有国家同意的纪录。C记下议定条文。查批准纪录可见美国从未批准议定书，列明目标不能证明美方有法律责任。"
+        }
+      }
+    ]
   },
   {
     "id": "health",
@@ -1877,6 +2371,32 @@
       "en": "CERN is near Geneva on the Franco-Swiss border. The lines illustrate the problem of sharing documents between research centres. They are schematic examples, with no claim about the first network connections.",
       "zh-HK": "歐洲核子研究中心在日內瓦附近法瑞邊界。虛線舉例說明跨研究中心共享文件的問題，並不代表最初的網絡連線。",
       "zh-CN": "欧洲核子研究中心在日内瓦附近法瑞边界。虚线举例说明跨研究中心共享文件的问题，并不代表最初的网络连线。"
-    }
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "From C and B infer one practical problem facing a research team working at several sites.",
+          "zh-HK": "從C及B推論跨地點研究團隊面對的一項實際困難。",
+          "zh-CN": "从C及B推论跨地点研究团队面对的一项实际困难。"
+        },
+        "answer": {
+          "en": "Researchers at separate institutions could lose track of a report when a colleague moved or files changed location. The dispersed centres give a geographic reason why information loss at CERN concerned the author.",
+          "zh-HK": "不同機構的研究員可能因同事調職或檔案搬遷找不到報告。分散的研究中心從地理上解釋作者為何關注歐洲核子研究組織的資訊流失。",
+          "zh-CN": "不同机构的研究员可能因同事调职或档案搬迁找不到报告。分散的研究中心从地理上解释作者为何关注欧洲核子研究组织的资讯流失。"
+        }
+      },
+      {
+        "question": {
+          "en": "Explain how the purposes of A and C affect their usefulness for dating the invention of the Web.",
+          "zh-HK": "解釋A與C的目的如何影響它們確定萬維網發明日期的價值。",
+          "zh-CN": "解释A与C的目的如何影响它们确定万维网发明日期的价值。"
+        },
+        "answer": {
+          "en": "The proposal records a problem and an intended solution in 1989 with a later revision. It does not establish when a working service began. The museum display identifies surviving equipment, but its 2005 photograph dates public presentation rather than first operation.",
+          "zh-HK": "建議書記錄1989年的問題和構想，後有修訂，未能確定服務啟動時間。展覽展示留存設備，2005年照片記錄的是展示時間，無法確立首次運作日期。",
+          "zh-CN": "建议书记录1989年的问题和构想，后有修订，未能确定服务启动时间。展览展示留存设备，2005年照片记录的是展示时间，无法确立首次运作日期。"
+        }
+      }
+    ]
   }
 ]

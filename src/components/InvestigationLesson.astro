@@ -11,6 +11,13 @@ const t = (key:string) => uiText(key,locale);
 const lesson = getInvestigation(id);
 const map = studyMap('case-'+id);
 const picture = studyPhoto('case-'+id);
+const questions = [...lesson.parts, lesson];
+const marks = [3,4,8];
+const criteria = [
+  { text:t('caseInfer'), marks:3 },
+  { text:t('caseCompare'), marks:4 },
+  ...lesson.criteria.map(c=>({text:c[locale],marks:2}))
+];
 const src = import.meta.env.BASE_URL + picture.src;
 ---
 <section id="investigation" data-paper>
@@ -33,27 +40,29 @@ const src = import.meta.env.BASE_URL + picture.src;
     <p>{lesson.document[locale]}</p>
     <figcaption><a href={lesson.url}>{lesson.citation[locale]} ↗</a></figcaption>
   </figure>
-  <div class="part">
-    <p class="kicker">{t('dbqNotice')} · 8 {t('dbqMark')} · 15 {t('dbqTime')}</p>
-    <h3 id="case-question">{lesson.question[locale]}</h3>
-    <p class="no-print">{t('caseTask')} <a href="#context">{t('caseNotes')} ↓</a></p>
-    <textarea class="no-print" rows="7" autocomplete="off" aria-labelledby="case-question" placeholder={t('dbqDraft')}></textarea>
-    <div class="writing" aria-hidden="true"></div>
-    <p class="response-copy"></p>
-    <p class="note no-print">{t('dbqPrivacy')}</p>
+  <div class="exercise">
+    <p class="kicker">{t('dbqNotice')} · 15 {t('dbqMark')} · 30 {t('dbqTime')}</p>
     <PaperTools {locale}/>
+    <p class="note no-print">{t('dbqPrivacy')}</p>
+    {questions.map((q,i)=><div class="part">
+      <h3 id={'case-question-'+i}>{i+1}. {q.question[locale]} ({marks[i]})</h3>
+      {i===2 && <p class="no-print">{t('caseTask')} <a href="#context">{t('caseNotes')} ↓</a></p>}
+      <textarea class="no-print" rows={marks[i]} autocomplete="off" aria-labelledby={'case-question-'+i} placeholder={t('dbqDraft')}></textarea>
+      <div class="writing" aria-hidden="true">{Array.from({length:marks[i]*2},()=><div></div>)}</div>
+      <p class="response-copy"></p>
+    </div>)}
     <details>
       <summary>{t('dbqShow')}</summary>
       <div class="scheme">
         <h3>{t('dbqModel')}</h3>
-        <p>{lesson.answer[locale]}</p>
+        {questions.map((q,i)=><p><b>{i+1}. </b>{q.answer[locale]}</p>)}
         <h3>{t('dbqScheme')}</h3>
         <p class="note">{t('dbqCredit')}</p>
-        {lesson.criteria.map(c=><label>
-          <span>{c[locale]} (2)</span>
-          <select hidden class="no-print">{[0,1,2].map(m=><option value={m}>{m} / 2</option>)}</select>
+        {criteria.map((c,i)=><label>
+          <span><b>{Math.min(3,i+1)}. </b>{c.text} ({c.marks})</span>
+          <select hidden class="no-print">{Array.from({length:c.marks+1},(_,m)=><option value={m}>{m} / {c.marks}</option>)}</select>
         </label>)}
-        <output hidden class="no-print">{t('dbqScore')} <b>0</b> / 8</output>
+        <output hidden class="no-print">{t('dbqScore')} <b>0</b> / 15</output>
       </div>
     </details>
   </div>
@@ -74,7 +83,7 @@ img {display:block;width:100%;height:auto;max-height:21rem;object-fit:contain;ba
 figcaption {font-size:.95rem;margin-top:.75rem;overflow-wrap:anywhere}
 .document {margin:1rem 0;border-left:4px solid var(--brick)}
 .document p {margin:.5rem 0}
-.part,#context {max-width:48rem;margin:2rem auto;scroll-margin:1rem}
+.exercise,#context {max-width:48rem;margin:2rem auto;scroll-margin:1rem}
 textarea {font:inherit;background:var(--sheet);border:1px solid var(--muted);padding:1rem;width:100%;resize:vertical}
 summary {cursor:pointer;color:var(--teal);font-weight:bold;padding:1rem 0}
 .scheme {padding:1rem;background:var(--sheet);border-left:3px solid var(--brick)}
@@ -94,7 +103,8 @@ output {display:block;text-align:right;font-weight:bold;color:var(--brick)}
   summary, section:not([data-mode="key"]) details {display:none!important}
   section[data-mode]:not([data-mode="key"]) #context {display:none}
   [data-mode="responses"] .response-copy {display:block;white-space:pre-wrap;overflow-wrap:anywhere}
-  [data-mode="paper"] .writing {display:block;height:14cm;border:1px solid #aaa;break-inside:avoid}
+  [data-mode="paper"] .writing {display:block}
+  .writing div {height:1cm;border-bottom:1px solid #aaa;break-inside:avoid}
   label {break-inside:avoid}
 }
 </style>

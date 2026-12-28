@@ -11,7 +11,7 @@ guided = json.loads(Path('src/data/synthesis.json').read_text())
 units = json.loads(Path('src/data/senior.json').read_text())
 
 
-def check_print(page, count=3):
+def check_print(page, count=3, spaces=None):
     page.evaluate('window.print=()=>{}')
     page.locator('summary').first.click()
     page.locator('textarea').first.fill('Student draft <1>')
@@ -19,7 +19,7 @@ def check_print(page, count=3):
         page.locator('[data-output=' + mode + ']').click()
         page.emulate_media(media='print')
         assert page.locator('.scheme:visible').count() == (count if mode == 'key' else 0)
-        assert page.locator('.writing:visible').count() == (count if mode == 'paper' else 0)
+        assert page.locator('.writing:visible').count() == ((spaces or count) if mode == 'paper' else 0)
         assert ('Student draft <1>' in page.locator('body').inner_text()) == (mode == 'responses')
         page.evaluate('window.dispatchEvent(new Event("afterprint"))')
         page.emulate_media(media='screen')
@@ -49,15 +49,15 @@ with sync_playwright() as playwright:
                     assert page.locator('figure svg').count() == 2
                     assert page.locator('#investigation details[open]').count() == 0
                     if row['id'] == 'civic':
-                        check_print(page, 1)
+                        check_print(page, 1, 3)
                     else:
                         page.locator('#investigation summary').click()
-                    assert page.locator('#investigation select:visible').count() == 4
+                    assert page.locator('#investigation select:visible').count() == 6
                     page.locator('#investigation select').evaluate_all('''els=>els.forEach(s=>{
-                        s.value='2';
+                        s.selectedIndex=s.length-1;
                         s.dispatchEvent(new Event('change'));
                     })''')
-                    assert page.locator('#investigation output b').inner_text() == '8'
+                    assert page.locator('#investigation output b').inner_text() == '15'
                     assert page.locator('.layout section').count() == len(row['sections'])
                     if row['code'] != 'I':
                         assert page.locator('#practice a[href*="/essays/"]').count() > 0

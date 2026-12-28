@@ -777,6 +777,7 @@ for (const {id} of studies) {
   if (!lesson || !courseMapIds.has('case-'+id) || !coursePhotoIds.has('case-'+id) ||
       !lesson.url.startsWith('https://') || !['title','citation','mapNote','document','question','answer'].every(k=>isLocalized(lesson[k])) ||
       lesson.sections.length !== 3 || !lesson.sections.every(s=>isLocalized(s.heading) && isLocalized(s.body)) ||
+      lesson.parts.length !== 2 || !lesson.parts.every(p=>isLocalized(p.question) && isLocalized(p.answer)) ||
       lesson.criteria.length !== 4 || !lesson.criteria.every(isLocalized)) fail('Incomplete investigation '+id);
 }
 const synthesis = readJson('src/data/synthesis.json');
