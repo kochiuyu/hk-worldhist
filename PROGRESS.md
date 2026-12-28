@@ -52,3 +52,10 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Added 30 explanations across Topics 1, 2, 5, 10 and 12. The weakest areas by teaching time were European civilisation and the rise of modern Europe. Examples now include jury payments, estate records, printing costs, theories of planetary motion, child labour and the purchasing power of wages.
 - Clarified the distinction between the founding of the Central School for Girls and its later naming for Belilios. Grouped the Vietnamisation study with Cold War developments.
 - The shortest English chapter by teaching time now provides about 308 words per suggested period across its reading materials. This rough measure includes captions, tables, glossary panels, headings and model answers. It excludes multiple-choice questions and is not a measure of continuous narrative or a textbook equivalence rating.
+
+## Additional practice across all 12 topics
+
+- Added 104 application questions with explanations to chapter self-checks. Topic 1 gained 16 and each other topic gained eight.
+- Added 120 event-ordering questions based on selected groups of three dated events. Each chapter has its own ten-question set in the lesson guide and revision directory. Dated feedback links to the timeline.
+- The bank now contains 1,460 questions, including 348 individually authored questions. Stable question IDs preserve existing progress.
+- Validated answer ordering against the timeline, built 772 pages and checked 45,067 links to sections. Chromium tests covered the expanded self-checks and ordering sets in all three languages and exercised marking, retry and saved progress.

@@ -14,7 +14,9 @@ Live site: [https://kochiuyu.github.io/hk-worldhist/](https://kochiuyu.github.io
 - Complete S1 Topics 1–4, S2 Topics 5–8 and S3 Topics 9–12 notes, Natural Earth study maps, picture studies, comparison tables, diagrams, glossary, figures and quizzes
 - [Study library](https://kochiuyu.github.io/hk-worldhist/library/) with filters for grade, topic, resource type and keyword. Filter settings travel with the URL.
 - 324 images, 84 schematic study maps, 80 diagrams including chronological sequences, 157 historical profiles, 320 timeline entries and 408 topic glossary entries
-- [14 written investigations](https://kochiuyu.github.io/hk-worldhist/library/?kind=inquiry) with suggested answers and marking guidance, plus 244 authored quiz questions and 992 revision questions derived from the lesson records
+- [14 written investigations](https://kochiuyu.github.io/hk-worldhist/library/?kind=inquiry) with suggested answers and marking guidance, plus 348 authored quiz questions and 1,112 revision questions derived from the lesson records
+
+Each topic has a self-check and a ten-question [event ordering exercise](https://kochiuyu.github.io/hk-worldhist/revision/order-human-needs/). The event groups in `src/lib/sequences.mjs` use timeline IDs in chronological order. The site varies their display order and shows the dated answer after marking.
 
 ## Editing the textbook
 

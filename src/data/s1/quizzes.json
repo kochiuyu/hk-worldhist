@@ -4124,6 +4124,1566 @@
         "zh-HK": "包山是長洲太平清醮的核心景象。",
         "zh-CN": "包山是长洲太平清醮的核心景象。"
       }
+    },
+    {
+      "id": "t1-apply-01",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "stone-age",
+      "stem": {
+        "en": "Which find most strongly suggests that families stayed in one place for several years?",
+        "zh-HK": "哪項發現最能說明家庭在同一地點居住了數年？",
+        "zh-CN": "哪项发现最能说明家庭在同一地点居住了数年？"
+      },
+      "options": [
+        {
+          "en": "A broken hunting spear",
+          "zh-HK": "折斷的獵矛",
+          "zh-CN": "折断的猎矛"
+        },
+        {
+          "en": "House floors repaired several times",
+          "zh-HK": "多次修補的房屋地面",
+          "zh-CN": "多次修补的房屋地面"
+        },
+        {
+          "en": "A hearth with a single layer of ash",
+          "zh-HK": "只有一層灰燼的火塘",
+          "zh-CN": "只有一层灰烬的火塘"
+        },
+        {
+          "en": "A handful of wild berries",
+          "zh-HK": "一小撮野莓",
+          "zh-CN": "一小撮野莓"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Repeated repairs show people invested labour in maintaining a home over time. A fire or a lost tool could come from a brief visit.",
+        "zh-HK": "多次修補顯示居民長期花工夫維護住所。生火或遺下工具則可能只反映短暫停留。",
+        "zh-CN": "多次修补显示居民长期花工夫维护住所。生火或遗下工具则可能只反映短暂停留。"
+      }
+    },
+    {
+      "id": "t1-apply-02",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "stone-age",
+      "stem": {
+        "en": "Shells, fish bones and cultivated rice occur in the same village layer. Which conclusion fits all three finds?",
+        "zh-HK": "同一村落地層出土貝殼、魚骨和栽培稻米。哪項結論最符合三項發現？",
+        "zh-CN": "同一村落地层出土贝壳、鱼骨和栽培稻米。哪项结论最符合三项发现？"
+      },
+      "options": [
+        {
+          "en": "Farming displaced fishing completely.",
+          "zh-HK": "農耕完全取代了捕魚。",
+          "zh-CN": "农耕完全取代了捕鱼。"
+        },
+        {
+          "en": "Residents combined farming with gathering and fishing.",
+          "zh-HK": "居民兼營農耕、採集和捕魚。",
+          "zh-CN": "居民兼营农耕、采集和捕鱼。"
+        },
+        {
+          "en": "Residents ate only wild plants.",
+          "zh-HK": "居民只吃野生植物。",
+          "zh-CN": "居民只吃野生植物。"
+        },
+        {
+          "en": "Rice was the village’s main export.",
+          "zh-HK": "稻米是村落主要出口貨物。",
+          "zh-CN": "稻米是村落主要出口货物。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The remains point to several food sources. They do not tell us how much rice was traded.",
+        "zh-HK": "遺留物顯示食物來源多樣，卻無法說明稻米的交易量。",
+        "zh-CN": "遗留物显示食物来源多样，却无法说明稻米的交易量。"
+      }
+    },
+    {
+      "id": "t1-apply-03",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "sources",
+      "stem": {
+        "en": "Charcoal lies beside a stone blade. What does a radiocarbon test on the charcoal date directly?",
+        "zh-HK": "炭屑在石刃旁出土。放射性碳測年直接測定甚麼？",
+        "zh-CN": "炭屑在石刃旁出土。放射性碳测年直接测定甚么？"
+      },
+      "options": [
+        {
+          "en": "When the floor was paved",
+          "zh-HK": "鋪設地面的時間",
+          "zh-CN": "铺设地面的时间"
+        },
+        {
+          "en": "When the blade was sharpened",
+          "zh-HK": "石刃磨利的時間",
+          "zh-CN": "石刃磨利的时间"
+        },
+        {
+          "en": "When the site was abandoned",
+          "zh-HK": "遺址被廢棄的時間",
+          "zh-CN": "遗址被废弃的时间"
+        },
+        {
+          "en": "When the wood stopped taking in carbon",
+          "zh-HK": "木材停止吸收碳的時間",
+          "zh-CN": "木材停止吸收碳的时间"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "The test measures carbon remaining in once-living material. Linking the result to the blade requires evidence that the finds belong together.",
+        "zh-HK": "測試量度曾有生命的物質所餘的碳。要推斷石刃的年代，須證明兩者屬於同一時期。",
+        "zh-CN": "测试量度曾有生命的物质所余的碳。要推断石刃的年代，须证明两者属于同一时期。"
+      }
+    },
+    {
+      "id": "t1-apply-04",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "sources",
+      "stem": {
+        "en": "A later rubbish pit cuts through an older floor. Why might a potsherd deep in the pit be younger than the floor?",
+        "zh-HK": "後期垃圾坑穿過較早的地面。為何坑底陶片可能比地面年代晚？",
+        "zh-CN": "后期垃圾坑穿过较早的地面。为何坑底陶片可能比地面年代晚？"
+      },
+      "options": [
+        {
+          "en": "Deep objects always come from earlier periods.",
+          "zh-HK": "深層物件必定來自較早時期。",
+          "zh-CN": "深层物件必定来自较早时期。"
+        },
+        {
+          "en": "Firing clay resets the date of the floor.",
+          "zh-HK": "燒陶會改變地面的年代。",
+          "zh-CN": "烧陶会改变地面的年代。"
+        },
+        {
+          "en": "Digging carried later material into older layers.",
+          "zh-HK": "挖坑令後期物件進入早期地層。",
+          "zh-CN": "挖坑令后期物件进入早期地层。"
+        },
+        {
+          "en": "Pottery always sinks faster than soil.",
+          "zh-HK": "陶器總比泥土下沉得快。",
+          "zh-CN": "陶器总比泥土下沉得快。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The pit was dug after the floor existed. Its fill interrupts the normal sequence of layers.",
+        "zh-HK": "挖坑時地面已經存在。坑內填土打亂了原來的地層次序。",
+        "zh-CN": "挖坑时地面已经存在。坑内填土打乱了原来的地层次序。"
+      }
+    },
+    {
+      "id": "t1-apply-05",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "sources",
+      "stem": {
+        "en": "Two websites repeat the same claim about Wong Tei Tung. Which step best tests whether the reports are independent?",
+        "zh-HK": "兩個網站對黃地峒提出相同說法。怎樣最能查證兩份報道是否互相獨立？",
+        "zh-CN": "两个网站对黄地峒提出相同说法。怎样最能查证两份报道是否互相独立？"
+      },
+      "options": [
+        {
+          "en": "Choose the page updated most recently.",
+          "zh-HK": "選擇最近更新的網頁。",
+          "zh-CN": "选择最近更新的网页。"
+        },
+        {
+          "en": "Compare the sizes of the headlines.",
+          "zh-HK": "比較標題的大小。",
+          "zh-CN": "比较标题的大小。"
+        },
+        {
+          "en": "Count the photographs on each page.",
+          "zh-HK": "點算兩頁的相片數目。",
+          "zh-CN": "点算两页的相片数目。"
+        },
+        {
+          "en": "Trace each claim back to its original evidence.",
+          "zh-HK": "追查兩者引用的原始證據。",
+          "zh-CN": "追查两者引用的原始证据。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Two writers may rely on the same excavation report. Repetition alone adds no independent observation.",
+        "zh-HK": "兩位作者可能引用同一份發掘報告。重複引述並沒有增加獨立觀察。",
+        "zh-CN": "两位作者可能引用同一份发掘报告。重复引述并没有增加独立观察。"
+      }
+    },
+    {
+      "id": "t1-apply-06",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "civilisations",
+      "stem": {
+        "en": "A village harvests 120 baskets of grain. Families need 80 to eat and 25 for seed. How many baskets could support craftspeople if none is lost?",
+        "zh-HK": "村落收穫120籃穀物，居民食用80籃，留種25籃。若沒有損耗，可撥多少籃供養工匠？",
+        "zh-CN": "村落收获120篮谷物，居民食用80篮，留种25篮。若没有损耗，可拨多少篮供养工匠？"
+      },
+      "options": [
+        {
+          "en": "95",
+          "zh-HK": "95籃",
+          "zh-CN": "95篮"
+        },
+        {
+          "en": "40",
+          "zh-HK": "40籃",
+          "zh-CN": "40篮"
+        },
+        {
+          "en": "105",
+          "zh-HK": "105籃",
+          "zh-CN": "105篮"
+        },
+        {
+          "en": "15",
+          "zh-HK": "15籃",
+          "zh-CN": "15篮"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Subtract both food and seed. The 15 baskets left could feed people who spend their time making tools.",
+        "zh-HK": "扣除口糧和種子後，餘下15籃可供養專門製作工具的人。",
+        "zh-CN": "扣除口粮和种子后，余下15篮可供养专门制作工具的人。"
+      }
+    },
+    {
+      "id": "t1-apply-07",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "civilisations",
+      "stem": {
+        "en": "Which pattern gives the strongest evidence of specialised pottery production?",
+        "zh-HK": "哪種分布最能反映製陶已成為專門工作？",
+        "zh-CN": "哪种分布最能反映制陶已成为专门工作？"
+      },
+      "options": [
+        {
+          "en": "Many kilns and failed pots in one workshop area",
+          "zh-HK": "同一工場區有大量陶窯和燒壞的陶器",
+          "zh-CN": "同一工场区有大量陶窑和烧坏的陶器"
+        },
+        {
+          "en": "A jar holding stored grain",
+          "zh-HK": "一個盛穀物的陶罐",
+          "zh-CN": "一个盛谷物的陶罐"
+        },
+        {
+          "en": "Clay along the riverbank",
+          "zh-HK": "河岸有黏土",
+          "zh-CN": "河岸有黏土"
+        },
+        {
+          "en": "One bowl in each household",
+          "zh-HK": "每戶有一隻碗",
+          "zh-CN": "每户有一只碗"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Kilns and waste from repeated firing identify a production area. Finished bowls alone show where pottery was used.",
+        "zh-HK": "陶窯和反覆燒製留下的廢品可顯示生產區。成品只顯示使用陶器的地方。",
+        "zh-CN": "陶窑和反复烧制留下的废品可显示生产区。成品只显示使用陶器的地方。"
+      }
+    },
+    {
+      "id": "t1-apply-08",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "fertile-crescent",
+      "stem": {
+        "en": "A clay tablet lists barley received, barley issued and a balance. What task did writing help with here?",
+        "zh-HK": "泥板列出收進、發出及剩餘的大麥。文字在這裏有何用途？",
+        "zh-CN": "泥板列出收进、发出及剩余的大麦。文字在这里有何用途？"
+      },
+      "options": [
+        {
+          "en": "Explaining the origin of the world",
+          "zh-HK": "解釋世界起源",
+          "zh-CN": "解释世界起源"
+        },
+        {
+          "en": "Checking stocks in a storehouse",
+          "zh-HK": "核對倉庫存量",
+          "zh-CN": "核对仓库存量"
+        },
+        {
+          "en": "Predicting the next flood",
+          "zh-HK": "預測下次洪水",
+          "zh-CN": "预测下次洪水"
+        },
+        {
+          "en": "Recording a ruler’s ancestry",
+          "zh-HK": "記錄統治者的世系",
+          "zh-CN": "记录统治者的世系"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "An official could compare the recorded balance with grain actually in storage to spot losses.",
+        "zh-HK": "官員可把帳面結餘與實際存糧比較，找出損耗。",
+        "zh-CN": "官员可把帐面结余与实际存粮比较，找出损耗。"
+      }
+    },
+    {
+      "id": "t1-apply-09",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "fertile-crescent",
+      "stem": {
+        "en": "A Babylonian law prescribes a penalty. What extra evidence would show whether courts applied it?",
+        "zh-HK": "巴比倫法律訂明一項刑罰。哪項補充證據最能顯示法庭有否執行？",
+        "zh-CN": "巴比伦法律订明一项刑罚。哪项补充证据最能显示法庭有否执行？"
+      },
+      "options": [
+        {
+          "en": "A portrait of the ruler",
+          "zh-HK": "統治者的肖像",
+          "zh-CN": "统治者的肖像"
+        },
+        {
+          "en": "A map of the kingdom",
+          "zh-HK": "王國地圖",
+          "zh-CN": "王国地图"
+        },
+        {
+          "en": "A second copy of the same law",
+          "zh-HK": "同一法例的另一份抄本",
+          "zh-CN": "同一法例的另一份抄本"
+        },
+        {
+          "en": "A judgement in a matching case",
+          "zh-HK": "同類案件的判決紀錄",
+          "zh-CN": "同类案件的判决纪录"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "The written law sets a rule. A judgement records how a court decided a particular dispute.",
+        "zh-HK": "法例列明規則，判決則記錄法庭如何處理具體爭議。",
+        "zh-CN": "法例列明规则，判决则记录法庭如何处理具体争议。"
+      }
+    },
+    {
+      "id": "t1-apply-10",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "nile",
+      "stem": {
+        "en": "Why might an Egyptian ruler want reports of the Nile’s flood level before planning grain collections?",
+        "zh-HK": "埃及統治者為何在計劃徵收穀物前想知道尼羅河的水位？",
+        "zh-CN": "埃及统治者为何在计划征收谷物前想知道尼罗河的水位？"
+      },
+      "options": [
+        {
+          "en": "Higher water always meant a larger harvest.",
+          "zh-HK": "水位越高必定代表收成越好。",
+          "zh-CN": "水位越高必定代表收成越好。"
+        },
+        {
+          "en": "Each flood measured the amount already stored.",
+          "zh-HK": "每次氾濫都可測出現有存糧。",
+          "zh-CN": "每次泛滥都可测出现有存粮。"
+        },
+        {
+          "en": "Flood levels affected the land available for crops.",
+          "zh-HK": "氾濫水位影響可耕地面積。",
+          "zh-CN": "泛滥水位影响可耕地面积。"
+        },
+        {
+          "en": "The water level fixed the price of every grain sale.",
+          "zh-HK": "水位決定每宗穀物交易的價格。",
+          "zh-CN": "水位决定每宗谷物交易的价格。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Too little flooding left fields dry and too much could damage settlements. Expected yields affected the grain available to collect.",
+        "zh-HK": "水量不足會令田地乾旱，過多則可能破壞聚落。預期收成影響可徵收的穀物量。",
+        "zh-CN": "水量不足会令田地干旱，过多则可能破坏聚落。预期收成影响可征收的谷物量。"
+      }
+    },
+    {
+      "id": "t1-apply-11",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "nile",
+      "stem": {
+        "en": "Which discovery would best help estimate how pyramid workers were fed?",
+        "zh-HK": "哪項發現最有助估計金字塔工人的膳食供應？",
+        "zh-CN": "哪项发现最有助估计金字塔工人的膳食供应？"
+      },
+      "options": [
+        {
+          "en": "An inscription listing a king’s titles",
+          "zh-HK": "列出國王頭銜的銘文",
+          "zh-CN": "列出国王头衔的铭文"
+        },
+        {
+          "en": "Stars painted on a tomb ceiling",
+          "zh-HK": "墓室天花繪畫的星星",
+          "zh-CN": "墓室天花绘画的星星"
+        },
+        {
+          "en": "Bread ovens and animal bones in a workers’ settlement",
+          "zh-HK": "工人聚落中的麵包爐及獸骨",
+          "zh-CN": "工人聚落中的面包炉及兽骨"
+        },
+        {
+          "en": "A statue showing the pharaoh’s crown",
+          "zh-HK": "展示法老王冠的雕像",
+          "zh-CN": "展示法老王冠的雕像"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Food remains and equipment at the settlement connect meals to the workforce. Royal images answer questions about kingship.",
+        "zh-HK": "聚落的食物遺留物及設備能把膳食與工人聯繫起來。王室圖像有助研究王權。",
+        "zh-CN": "聚落的食物遗留物及设备能把膳食与工人联系起来。王室图像有助研究王权。"
+      }
+    },
+    {
+      "id": "t1-apply-12",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "indus",
+      "stem": {
+        "en": "Two Indus towns used similar sets of weights. Which activity would this make easier?",
+        "zh-HK": "兩座印度河城市使用相似的砝碼。這最有利於哪項活動？",
+        "zh-CN": "两座印度河城市使用相似的砝码。这最有利于哪项活动？"
+      },
+      "options": [
+        {
+          "en": "Agreeing on the quantity of goods traded",
+          "zh-HK": "議定交易貨物的數量",
+          "zh-CN": "议定交易货物的数量"
+        },
+        {
+          "en": "Deciphering inscriptions on seals",
+          "zh-HK": "解讀印章上的文字",
+          "zh-CN": "解读印章上的文字"
+        },
+        {
+          "en": "Choosing a common ruler",
+          "zh-HK": "推選共同統治者",
+          "zh-CN": "推选共同统治者"
+        },
+        {
+          "en": "Forecasting monsoon rainfall",
+          "zh-HK": "預測季候風降雨量",
+          "zh-CN": "预测季候风降雨量"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Shared measures let buyers and sellers check quantities using the same standard, even in different towns.",
+        "zh-HK": "共同度量標準讓不同城市的買賣雙方都能核對貨物數量。",
+        "zh-CN": "共同度量标准让不同城市的买卖双方都能核对货物数量。"
+      }
+    },
+    {
+      "id": "t1-apply-13",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "indus",
+      "stem": {
+        "en": "A house drain connects to a covered street drain. What can we infer most confidently?",
+        "zh-HK": "一條住戶排水渠連接有蓋街渠。哪項推論最可靠？",
+        "zh-CN": "一条住户排水渠连接有盖街渠。哪项推论最可靠？"
+      },
+      "options": [
+        {
+          "en": "One king designed the entire city.",
+          "zh-HK": "整座城市由一位國王設計。",
+          "zh-CN": "整座城市由一位国王设计。"
+        },
+        {
+          "en": "All households had equal wealth.",
+          "zh-HK": "所有家庭財富相等。",
+          "zh-CN": "所有家庭财富相等。"
+        },
+        {
+          "en": "Builders coordinated work beyond a single house.",
+          "zh-HK": "建造者協調了多戶以外的街道工程。",
+          "zh-CN": "建造者协调了多户以外的街道工程。"
+        },
+        {
+          "en": "Every resident paid the same tax.",
+          "zh-HK": "所有居民繳納相同稅款。",
+          "zh-CN": "所有居民缴纳相同税款。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Connecting channels requires agreement about levels and routes. The remains reveal little about how costs were shared.",
+        "zh-HK": "連接渠道須協調高度及走線。遺跡很少顯示各戶如何分擔費用。",
+        "zh-CN": "连接渠道须协调高度及走线。遗迹很少显示各户如何分担费用。"
+      }
+    },
+    {
+      "id": "t1-apply-14",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "huanghe",
+      "stem": {
+        "en": "A Shang diviner asked whether rain would fall. Which evidence on the bone would tell us what happened afterwards?",
+        "zh-HK": "商代占卜者問會否下雨。甲骨上的哪項資料能告訴我們後來發生甚麼事？",
+        "zh-CN": "商代占卜者问会否下雨。甲骨上的哪项资料能告诉我们后来发生甚么事？"
+      },
+      "options": [
+        {
+          "en": "A later note recording the actual weather",
+          "zh-HK": "其後記下實際天氣的驗辭",
+          "zh-CN": "其后记下实际天气的验辞"
+        },
+        {
+          "en": "The name of the diviner",
+          "zh-HK": "占卜者姓名",
+          "zh-CN": "占卜者姓名"
+        },
+        {
+          "en": "The question itself",
+          "zh-HK": "占卜的問題",
+          "zh-CN": "占卜的问题"
+        },
+        {
+          "en": "A prediction that rain was likely",
+          "zh-HK": "可能下雨的預言",
+          "zh-CN": "可能下雨的预言"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A prediction describes an expectation. A record of the outcome allows us to compare that expectation with what was observed.",
+        "zh-HK": "預言記錄期望，驗辭記載結果，兩者可互相比較。",
+        "zh-CN": "预言记录期望，验辞记载结果，两者可互相比较。"
+      }
+    },
+    {
+      "id": "t1-apply-15",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "huanghe",
+      "stem": {
+        "en": "A workshop contains clay moulds that fit pieces of bronze vessels. Which process do they help reconstruct?",
+        "zh-HK": "工場出土的陶範與青銅器部件吻合。這有助重構哪項工序？",
+        "zh-CN": "工场出土的陶范与青铜器部件吻合。这有助重构哪项工序？"
+      },
+      "options": [
+        {
+          "en": "Casting molten metal into shaped forms",
+          "zh-HK": "把熔化的金屬注入模具鑄造",
+          "zh-CN": "把熔化的金属注入模具铸造"
+        },
+        {
+          "en": "Spinning silk thread",
+          "zh-HK": "紡製絲線",
+          "zh-CN": "纺制丝线"
+        },
+        {
+          "en": "Carving symbols into bone",
+          "zh-HK": "在骨上刻字",
+          "zh-CN": "在骨上刻字"
+        },
+        {
+          "en": "Grinding grain into flour",
+          "zh-HK": "把穀物磨成粉",
+          "zh-CN": "把谷物磨成粉"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The shaped cavities determined the surfaces of the cast metal. Matching moulds link finished vessels to the manufacturing process.",
+        "zh-HK": "範腔形狀決定金屬鑄件表面。吻合的陶範把成品與製造工序聯繫起來。",
+        "zh-CN": "范腔形状决定金属铸件表面。吻合的陶范把成品与制造工序联系起来。"
+      }
+    },
+    {
+      "id": "t1-apply-16",
+      "topicId": "human-needs",
+      "grade": "s1",
+      "noteAnchor": "comparison",
+      "stem": {
+        "en": "A student says the earliest known writing proves where farming began first. Which comparison would best test the claim?",
+        "zh-HK": "有同學說最早的文字能證明農耕首先在哪裏出現。哪項比較最能驗證此說？",
+        "zh-CN": "有同学说最早的文字能证明农耕首先在哪里出现。哪项比较最能验证此说？"
+      },
+      "options": [
+        {
+          "en": "Heights of surviving religious buildings",
+          "zh-HK": "現存宗教建築的高度",
+          "zh-CN": "现存宗教建筑的高度"
+        },
+        {
+          "en": "Dates of cultivated seeds and of written records across regions",
+          "zh-HK": "各地栽培種子與文字紀錄的年代",
+          "zh-CN": "各地栽培种子与文字纪录的年代"
+        },
+        {
+          "en": "Numbers of symbols in each script",
+          "zh-HK": "各種文字的符號數目",
+          "zh-CN": "各种文字的符号数目"
+        },
+        {
+          "en": "Lengths of the four main rivers",
+          "zh-HK": "四條主要河流的長度",
+          "zh-CN": "四条主要河流的长度"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Farming can predate writing by thousands of years. Dated plant remains provide an independent way to compare its beginnings.",
+        "zh-HK": "農耕可比文字早數千年出現。已測年的植物遺留物為比較農耕起源提供獨立證據。",
+        "zh-CN": "农耕可比文字早数千年出现。已测年的植物遗留物为比较农耕起源提供独立证据。"
+      }
+    },
+    {
+      "id": "t2-apply-01",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "classical-overview",
+      "stem": {
+        "en": "Why is 476 a better date for a change of government than for the end of Roman culture?",
+        "zh-HK": "為何476年較適合標誌政權轉變，而難以標誌羅馬文化終結？",
+        "zh-CN": "为何476年较适合标志政权转变，而难以标志罗马文化终结？"
+      },
+      "options": [
+        {
+          "en": "Rome first acquired an emperor that year.",
+          "zh-HK": "羅馬該年首次有皇帝。",
+          "zh-CN": "罗马该年首次有皇帝。"
+        },
+        {
+          "en": "Roman roads were all rebuilt that year.",
+          "zh-HK": "羅馬道路全在該年重建。",
+          "zh-CN": "罗马道路全在该年重建。"
+        },
+        {
+          "en": "The eastern empire fell that year.",
+          "zh-HK": "東羅馬帝國在該年滅亡。",
+          "zh-CN": "东罗马帝国在该年灭亡。"
+        },
+        {
+          "en": "Latin and Roman customs survived the loss of a western emperor.",
+          "zh-HK": "西部皇帝被廢後，拉丁語和羅馬習俗仍然流傳。",
+          "zh-CN": "西部皇帝被废后，拉丁语和罗马习俗仍然流传。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Political offices can change in a day. Language and customs often endure across changes of government.",
+        "zh-HK": "政權可以一日之間更替，語言及習俗卻可延續多代。",
+        "zh-CN": "政权可以一日之间更替，语言及习俗却可延续多代。"
+      }
+    },
+    {
+      "id": "t2-apply-02",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "greece",
+      "stem": {
+        "en": "Which Athenian citizen would benefit most from pay for jury duty?",
+        "zh-HK": "哪位雅典公民最能受惠於陪審津貼？",
+        "zh-CN": "哪位雅典公民最能受惠于陪审津贴？"
+      },
+      "options": [
+        {
+          "en": "A labourer losing a day’s wages to attend court",
+          "zh-HK": "因出庭而損失一天工資的工人",
+          "zh-CN": "因出庭而损失一天工资的工人"
+        },
+        {
+          "en": "A merchant applying for a trading permit",
+          "zh-HK": "申請貿易許可的商人",
+          "zh-CN": "申请贸易许可的商人"
+        },
+        {
+          "en": "A landowner trying to sell a field",
+          "zh-HK": "想賣田的地主",
+          "zh-CN": "想卖田的地主"
+        },
+        {
+          "en": "A general seeking another military command",
+          "zh-HK": "希望再次領軍的將軍",
+          "zh-CN": "希望再次领军的将军"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Payment reduced the cost of serving for people who depended on daily earnings.",
+        "zh-HK": "津貼減輕靠日薪維生者參與陪審的負擔。",
+        "zh-CN": "津贴减轻靠日薪维生者参与陪审的负担。"
+      }
+    },
+    {
+      "id": "t2-apply-03",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "greece",
+      "stem": {
+        "en": "Why might Athens elect generals while filling many other offices by lot?",
+        "zh-HK": "雅典為何選舉將軍，許多其他公職卻以抽籤分配？",
+        "zh-CN": "雅典为何选举将军，许多其他公职却以抽签分配？"
+      },
+      "options": [
+        {
+          "en": "Voters could weigh military experience.",
+          "zh-HK": "選民可以衡量軍事經驗。",
+          "zh-CN": "选民可以衡量军事经验。"
+        },
+        {
+          "en": "A lottery always favoured veterans.",
+          "zh-HK": "抽籤總有利於退伍軍人。",
+          "zh-CN": "抽签总有利于退伍军人。"
+        },
+        {
+          "en": "Generals inherited their posts.",
+          "zh-HK": "將軍的職位由世襲取得。",
+          "zh-CN": "将军的职位由世袭取得。"
+        },
+        {
+          "en": "Elections removed the need for citizens.",
+          "zh-HK": "選舉無需公民參與。",
+          "zh-CN": "选举无需公民参与。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Election allowed citizens to consider a candidate’s record. A lottery gave eligible citizens a chance regardless of experience.",
+        "zh-HK": "選舉讓公民考慮候選人的往績，抽籤則讓合資格公民不論經驗都有機會任職。",
+        "zh-CN": "选举让公民考虑候选人的往绩，抽签则让合资格公民不论经验都有机会任职。"
+      }
+    },
+    {
+      "id": "t2-apply-04",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "stem": {
+        "en": "Identical pottery stamps occur near two Roman ports. Which claim needs further evidence?",
+        "zh-HK": "兩座羅馬港口附近出土印記相同的陶器。哪項說法最需要額外證據？",
+        "zh-CN": "两座罗马港口附近出土印记相同的陶器。哪项说法最需要额外证据？"
+      },
+      "options": [
+        {
+          "en": "Pottery was present in both areas.",
+          "zh-HK": "兩地均有陶器。",
+          "zh-CN": "两地均有陶器。"
+        },
+        {
+          "en": "The potters used a stamp to mark their work.",
+          "zh-HK": "陶工使用印記標示作品。",
+          "zh-CN": "陶工使用印记标示作品。"
+        },
+        {
+          "en": "The pots travelled the entire route by road.",
+          "zh-HK": "陶器全程經陸路運送。",
+          "zh-CN": "陶器全程经陆路运送。"
+        },
+        {
+          "en": "The same workshop mark circulated at both ports.",
+          "zh-HK": "相同工場印記在兩港流通。",
+          "zh-CN": "相同工场印记在两港流通。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The stamps link the finds. Evidence from shipwrecks and roadside sites could help distinguish sea from land routes.",
+        "zh-HK": "印記能連繫兩地發現。沉船及路旁遺址的證據有助分辨水陸運輸。",
+        "zh-CN": "印记能连系两地发现。沉船及路旁遗址的证据有助分辨水陆运输。"
+      }
+    },
+    {
+      "id": "t2-apply-05",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "rome",
+      "stem": {
+        "en": "How could years of military campaigning hurt a Roman family with a small farm?",
+        "zh-HK": "多年征戰如何損害羅馬小農家庭的生計？",
+        "zh-CN": "多年征战如何损害罗马小农家庭的生计？"
+      },
+      "options": [
+        {
+          "en": "Military service ended the use of coins.",
+          "zh-HK": "服兵役令貨幣停止流通。",
+          "zh-CN": "服兵役令货币停止流通。"
+        },
+        {
+          "en": "Soldiers had to surrender their farms on enlistment.",
+          "zh-HK": "士兵入伍時必須交出田產。",
+          "zh-CN": "士兵入伍时必须交出田产。"
+        },
+        {
+          "en": "A family member might miss several harvests.",
+          "zh-HK": "家中勞動力可能缺席數次收割。",
+          "zh-CN": "家中劳动力可能缺席数次收割。"
+        },
+        {
+          "en": "Armies banned farming near Rome.",
+          "zh-HK": "軍隊禁止在羅馬附近耕種。",
+          "zh-CN": "军队禁止在罗马附近耕种。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Prolonged absence reduced available labour and made it harder to maintain a small holding.",
+        "zh-HK": "長期離家令農戶缺乏人手，較難維持小農場。",
+        "zh-CN": "长期离家令农户缺乏人手，较难维持小农场。"
+      }
+    },
+    {
+      "id": "t2-apply-06",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "feudal",
+      "stem": {
+        "en": "Which source would best reveal fines for missing harvest work on a medieval manor?",
+        "zh-HK": "哪項史料最能反映中世紀莊園缺席收割勞役的罰款？",
+        "zh-CN": "哪项史料最能反映中世纪庄园缺席收割劳役的罚款？"
+      },
+      "options": [
+        {
+          "en": "A knight’s family tree",
+          "zh-HK": "騎士家譜",
+          "zh-CN": "骑士家谱"
+        },
+        {
+          "en": "A manor court roll",
+          "zh-HK": "莊園法庭紀錄",
+          "zh-CN": "庄园法庭纪录"
+        },
+        {
+          "en": "A cathedral floor plan",
+          "zh-HK": "主教座堂平面圖",
+          "zh-CN": "主教座堂平面图"
+        },
+        {
+          "en": "A royal coronation prayer",
+          "zh-HK": "國王加冕禱文",
+          "zh-CN": "国王加冕祷文"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The manor court recorded breaches of local obligations and the penalties imposed.",
+        "zh-HK": "莊園法庭記下違反地方義務的個案和所判罰款。",
+        "zh-CN": "庄园法庭记下违反地方义务的个案和所判罚款。"
+      }
+    },
+    {
+      "id": "t2-apply-07",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "church",
+      "stem": {
+        "en": "Why would a medieval king care who became a bishop?",
+        "zh-HK": "中世紀國王為何關心誰出任主教？",
+        "zh-CN": "中世纪国王为何关心谁出任主教？"
+      },
+      "options": [
+        {
+          "en": "Bishops commanded every town guild.",
+          "zh-HK": "主教統領所有城鎮行會。",
+          "zh-CN": "主教统领所有城镇行会。"
+        },
+        {
+          "en": "Bishops inherited the throne automatically.",
+          "zh-HK": "主教自動繼承王位。",
+          "zh-CN": "主教自动继承王位。"
+        },
+        {
+          "en": "Bishops selected all European kings.",
+          "zh-HK": "主教選出全歐洲的國王。",
+          "zh-CN": "主教选出全欧洲的国王。"
+        },
+        {
+          "en": "Bishops controlled lands and advised rulers.",
+          "zh-HK": "主教掌管土地並向君主進言。",
+          "zh-CN": "主教掌管土地并向君主进言。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "A bishop’s wealth and influence made the appointment politically important as well as religiously significant.",
+        "zh-HK": "主教擁有財富和影響力，任命兼具政治和宗教意義。",
+        "zh-CN": "主教拥有财富和影响力，任命兼具政治和宗教意义。"
+      }
+    },
+    {
+      "id": "t2-apply-08",
+      "topicId": "european-civilisation",
+      "grade": "s1",
+      "noteAnchor": "medieval-life",
+      "stem": {
+        "en": "After the Black Death, English lawmakers tried to limit wages. What pressure helps explain this?",
+        "zh-HK": "黑死病後英格蘭立法限制工資。哪種壓力有助解釋此舉？",
+        "zh-CN": "黑死病后英格兰立法限制工资。哪种压力有助解释此举？"
+      },
+      "options": [
+        {
+          "en": "Workers competed for fewer sources of drinking water.",
+          "zh-HK": "工人爭奪減少了的水源。",
+          "zh-CN": "工人争夺减少了的水源。"
+        },
+        {
+          "en": "Employers competed for fewer workers.",
+          "zh-HK": "僱主爭相聘用人數減少的工人。",
+          "zh-CN": "雇主争相聘用人数减少的工人。"
+        },
+        {
+          "en": "A surplus of workers ended bargaining.",
+          "zh-HK": "工人過剩令議價停止。",
+          "zh-CN": "工人过剩令议价停止。"
+        },
+        {
+          "en": "An increase in population lowered wages.",
+          "zh-HK": "人口上升令工資下跌。",
+          "zh-CN": "人口上升令工资下跌。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Population loss gave survivors more bargaining power. Employers wanted to restrain the resulting wage increases.",
+        "zh-HK": "人口下降提升倖存者的議價能力，僱主希望壓抑工資升幅。",
+        "zh-CN": "人口下降提升幸存者的议价能力，雇主希望压抑工资升幅。"
+      }
+    },
+    {
+      "id": "t3-apply-01",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "islam-founding",
+      "stem": {
+        "en": "Why is the migration to Medina a turning point in the history of Islam?",
+        "zh-HK": "遷往麥地那為何是伊斯蘭歷史的轉捩點？",
+        "zh-CN": "迁往麦地那为何是伊斯兰历史的转捩点？"
+      },
+      "options": [
+        {
+          "en": "Muslims formed an organised community there.",
+          "zh-HK": "穆斯林在當地建立有組織的社群。",
+          "zh-CN": "穆斯林在当地建立有组织的社群。"
+        },
+        {
+          "en": "The pilgrimage to Mecca ended.",
+          "zh-HK": "前往麥加朝覲的活動終止。",
+          "zh-CN": "前往麦加朝觐的活动终止。"
+        },
+        {
+          "en": "The first revelations occurred there.",
+          "zh-HK": "最初的啟示在當地出現。",
+          "zh-CN": "最初的启示在当地出现。"
+        },
+        {
+          "en": "Baghdad became the capital that year.",
+          "zh-HK": "巴格達同年成為首都。",
+          "zh-CN": "巴格达同年成为首都。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The migration in 622 gave Muhammad and his followers a new base for religious and civic life.",
+        "zh-HK": "622年的遷徙讓穆罕默德及其追隨者有新的宗教和社會生活基地。",
+        "zh-CN": "622年的迁徙让穆罕默德及其追随者有新的宗教和社会生活基地。"
+      }
+    },
+    {
+      "id": "t3-apply-02",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "islam-founding",
+      "stem": {
+        "en": "Which practice most directly redistributes wealth to people in need?",
+        "zh-HK": "哪項宗教實踐最直接把財富分配給有需要的人？",
+        "zh-CN": "哪项宗教实践最直接把财富分配给有需要的人？"
+      },
+      "options": [
+        {
+          "en": "Making the pilgrimage",
+          "zh-HK": "前往朝覲",
+          "zh-CN": "前往朝觐"
+        },
+        {
+          "en": "Giving zakat",
+          "zh-HK": "繳納天課",
+          "zh-CN": "缴纳天课"
+        },
+        {
+          "en": "Fasting during Ramadan",
+          "zh-HK": "在齋月封齋",
+          "zh-CN": "在斋月封斋"
+        },
+        {
+          "en": "Praying daily",
+          "zh-HK": "每天禮拜",
+          "zh-CN": "每天礼拜"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Zakat sets aside part of eligible wealth for designated recipients, including the poor.",
+        "zh-HK": "天課把符合條件的部分財富撥給指定人士，包括貧困者。",
+        "zh-CN": "天课把符合条件的部分财富拨给指定人士，包括贫困者。"
+      }
+    },
+    {
+      "id": "t3-apply-03",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "eurasia-contact",
+      "stem": {
+        "en": "Why could a merchant profit from the Silk Roads without travelling from China to Europe?",
+        "zh-HK": "商人為何毋須從中國走到歐洲也能從絲路獲利？",
+        "zh-CN": "商人为何毋须从中国走到欧洲也能从丝路获利？"
+      },
+      "options": [
+        {
+          "en": "All journeys were paid for by one empire.",
+          "zh-HK": "所有旅程由同一帝國出資。",
+          "zh-CN": "所有旅程由同一帝国出资。"
+        },
+        {
+          "en": "Goods changed hands at intermediate markets.",
+          "zh-HK": "貨物在沿途市場轉手。",
+          "zh-CN": "货物在沿途市场转手。"
+        },
+        {
+          "en": "Silk could only be sold at its place of origin.",
+          "zh-HK": "絲綢只能在產地出售。",
+          "zh-CN": "丝绸只能在产地出售。"
+        },
+        {
+          "en": "Each caravan used the same currency throughout Eurasia.",
+          "zh-HK": "商隊在整個歐亞大陸使用同一貨幣。",
+          "zh-CN": "商队在整个欧亚大陆使用同一货币。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Merchants often covered one section of a route and resold goods to traders continuing farther.",
+        "zh-HK": "商人往往只走一段路，再把貨物轉售給繼續前行的商人。",
+        "zh-CN": "商人往往只走一段路，再把货物转售给继续前行的商人。"
+      }
+    },
+    {
+      "id": "t3-apply-04",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "eurasia-contact",
+      "stem": {
+        "en": "Which information would most help a captain plan a return voyage across the Indian Ocean?",
+        "zh-HK": "哪項資料最有助船長安排橫渡印度洋的回程？",
+        "zh-CN": "哪项资料最有助船长安排横渡印度洋的回程？"
+      },
+      "options": [
+        {
+          "en": "The months when monsoon winds reverse",
+          "zh-HK": "季候風轉向的月份",
+          "zh-CN": "季候风转向的月份"
+        },
+        {
+          "en": "The change in caravan tolls in Central Asia",
+          "zh-HK": "中亞商隊通行費的變化",
+          "zh-CN": "中亚商队通行费的变化"
+        },
+        {
+          "en": "The harvest dates of inland wheat crops",
+          "zh-HK": "內陸小麥的收割日期",
+          "zh-CN": "内陆小麦的收割日期"
+        },
+        {
+          "en": "The dates of the next pilgrimage to Mecca",
+          "zh-HK": "下次前往麥加朝覲的日期",
+          "zh-CN": "下次前往麦加朝觐的日期"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Seasonal changes in wind direction affected the sailing windows for outward and return journeys.",
+        "zh-HK": "風向隨季節改變，影響去程和回程的適航時間。",
+        "zh-CN": "风向随季节改变，影响去程和回程的适航时间。"
+      }
+    },
+    {
+      "id": "t3-apply-05",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "achievements",
+      "stem": {
+        "en": "Which evidence best shows that a scholar developed a translated work further?",
+        "zh-HK": "哪項證據最能顯示學者進一步發展了譯著的內容？",
+        "zh-CN": "哪项证据最能显示学者进一步发展了译著的内容？"
+      },
+      "options": [
+        {
+          "en": "A copy in larger handwriting",
+          "zh-HK": "字體較大的抄本",
+          "zh-CN": "字体较大的抄本"
+        },
+        {
+          "en": "A longer list of owners",
+          "zh-HK": "較長的藏書人名單",
+          "zh-CN": "较长的藏书人名单"
+        },
+        {
+          "en": "New observations correcting an earlier calculation",
+          "zh-HK": "以新觀察修正早期計算",
+          "zh-CN": "以新观察修正早期计算"
+        },
+        {
+          "en": "A costly cover on a manuscript",
+          "zh-HK": "昂貴的手稿封面",
+          "zh-CN": "昂贵的手稿封面"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Testing and revising a claim adds knowledge beyond the work of translating it.",
+        "zh-HK": "驗證和修正論點能在翻譯之外增加知識。",
+        "zh-CN": "验证和修正论点能在翻译之外增加知识。"
+      }
+    },
+    {
+      "id": "t3-apply-06",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "achievements",
+      "stem": {
+        "en": "What makes Arabic and Latin versions of a medical text useful to compare?",
+        "zh-HK": "比較醫學著作的阿拉伯文版與拉丁文版有何作用？",
+        "zh-CN": "比较医学著作的阿拉伯文版与拉丁文版有何作用？"
+      },
+      "options": [
+        {
+          "en": "They give the total number of patients.",
+          "zh-HK": "得知病人總數。",
+          "zh-CN": "得知病人总数。"
+        },
+        {
+          "en": "They establish the income of all doctors.",
+          "zh-HK": "確定所有醫生的收入。",
+          "zh-CN": "确定所有医生的收入。"
+        },
+        {
+          "en": "They reveal how terms and ideas changed in translation.",
+          "zh-HK": "可見術語和觀念在翻譯中如何改變。",
+          "zh-CN": "可见术语和观念在翻译中如何改变。"
+        },
+        {
+          "en": "They prove every remedy worked.",
+          "zh-HK": "證明每種療法都有效。",
+          "zh-CN": "证明每种疗法都有效。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Matching passages show what translators retained, omitted or explained for a new audience.",
+        "zh-HK": "對照段落可見譯者為新讀者保留、省略或解釋了甚麼。",
+        "zh-CN": "对照段落可见译者为新读者保留、省略或解释了甚么。"
+      }
+    },
+    {
+      "id": "t3-apply-07",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "pre-medieval",
+      "stem": {
+        "en": "Chinese silk is found in a distant tomb. What remains uncertain?",
+        "zh-HK": "遠方墓葬中出土中國絲綢。哪一點仍未能確定？",
+        "zh-CN": "远方墓葬中出土中国丝绸。哪一点仍未能确定？"
+      },
+      "options": [
+        {
+          "en": "Whether the find was far from China",
+          "zh-HK": "出土地點是否遠離中國",
+          "zh-CN": "出土地点是否远离中国"
+        },
+        {
+          "en": "Whether the material could be transported",
+          "zh-HK": "這種物料能否運送",
+          "zh-CN": "这种物料能否运送"
+        },
+        {
+          "en": "Whether silk was present in the tomb",
+          "zh-HK": "墓中有沒有絲綢",
+          "zh-CN": "墓中有没有丝绸"
+        },
+        {
+          "en": "Whether a Chinese trader personally reached the tomb site",
+          "zh-HK": "是否有中國商人親自到達墓地",
+          "zh-CN": "是否有中国商人亲自到达墓地"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Objects can pass through many hands. Their final location does not identify the people who carried them.",
+        "zh-HK": "物件可經多人轉手，最終出土地點無法確定運送者身分。",
+        "zh-CN": "物件可经多人转手，最终出土地点无法确定运送者身分。"
+      }
+    },
+    {
+      "id": "t3-apply-08",
+      "topicId": "islamic-civilisation-eurasia",
+      "grade": "s1",
+      "noteAnchor": "pre-medieval",
+      "stem": {
+        "en": "Why might an oasis become a centre of cultural exchange?",
+        "zh-HK": "綠洲為何可能成為文化交流中心？",
+        "zh-CN": "绿洲为何可能成为文化交流中心？"
+      },
+      "options": [
+        {
+          "en": "The desert prevented people from meeting.",
+          "zh-HK": "沙漠阻止人們相遇。",
+          "zh-CN": "沙漠阻止人们相遇。"
+        },
+        {
+          "en": "Ships needed deep ocean harbours there.",
+          "zh-HK": "船隻需要當地的深海港口。",
+          "zh-CN": "船只需要当地的深海港口。"
+        },
+        {
+          "en": "Travellers avoided places with supplies.",
+          "zh-HK": "旅客避開有補給的地方。",
+          "zh-CN": "旅客避开有补给的地方。"
+        },
+        {
+          "en": "Travellers stopped for water and met other groups.",
+          "zh-HK": "旅客停下取水並接觸其他群體。",
+          "zh-CN": "旅客停下取水并接触其他群体。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Regular stops for food, water and rest brought speakers of different languages together.",
+        "zh-HK": "定期補充糧水和休息讓使用不同語言的人有機會相遇。",
+        "zh-CN": "定期补充粮水和休息让使用不同语言的人有机会相遇。"
+      }
+    },
+    {
+      "id": "t4-apply-01",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "Which evidence would best trace a clan’s claim that its ancestors migrated to the New Territories?",
+        "zh-HK": "哪項證據最有助追查宗族所說祖先遷入新界的經歷？",
+        "zh-CN": "哪项证据最有助追查宗族所说祖先迁入新界的经历？"
+      },
+      "options": [
+        {
+          "en": "A photograph of the ancestral hall today",
+          "zh-HK": "現時宗祠的照片",
+          "zh-CN": "现时宗祠的照片"
+        },
+        {
+          "en": "Dated genealogies compared with land deeds",
+          "zh-HK": "族譜年代與地契互相對照",
+          "zh-CN": "族谱年代与地契互相对照"
+        },
+        {
+          "en": "A map of present-day village surnames",
+          "zh-HK": "現今村落姓氏分布圖",
+          "zh-CN": "现今村落姓氏分布图"
+        },
+        {
+          "en": "A modern guidebook based on one family legend",
+          "zh-HK": "只根據一則家族傳說寫成的現代指南",
+          "zh-CN": "只根据一则家族传说写成的现代指南"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A genealogy records family memory. A deed can independently connect named people with land at a given date.",
+        "zh-HK": "族譜記錄家族記憶，地契可獨立查證某時某人與土地的關係。",
+        "zh-CN": "族谱记录家族记忆，地契可独立查证某时某人与土地的关系。"
+      }
+    },
+    {
+      "id": "t4-apply-02",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "Why might two villages celebrate the same festival in different ways?",
+        "zh-HK": "為何兩條村落會以不同方式慶祝同一節日？",
+        "zh-CN": "为何两条村落会以不同方式庆祝同一节日？"
+      },
+      "options": [
+        {
+          "en": "Villages could never share beliefs.",
+          "zh-HK": "村落不可能有共同信仰。",
+          "zh-CN": "村落不可能有共同信仰。"
+        },
+        {
+          "en": "Local histories shaped the rituals adopted.",
+          "zh-HK": "地方歷史影響各村採用的儀式。",
+          "zh-CN": "地方历史影响各村采用的仪式。"
+        },
+        {
+          "en": "One celebration must be a recent invention.",
+          "zh-HK": "其中一種慶典必定是新創的。",
+          "zh-CN": "其中一种庆典必定是新创的。"
+        },
+        {
+          "en": "The villages must have different calendars.",
+          "zh-HK": "兩村必定使用不同曆法。",
+          "zh-CN": "两村必定使用不同历法。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Communities adapt shared traditions to their own experiences and local needs.",
+        "zh-HK": "不同社群會按自身經驗和地方需要調整共同傳統。",
+        "zh-CN": "不同社群会按自身经验和地方需要调整共同传统。"
+      }
+    },
+    {
+      "id": "t4-apply-03",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "early-groups",
+      "stem": {
+        "en": "What immediate hardship would the Qing coastal evacuation create for fishing families?",
+        "zh-HK": "清初遷界對漁民家庭造成甚麼直接困難？",
+        "zh-CN": "清初迁界对渔民家庭造成甚么直接困难？"
+      },
+      "options": [
+        {
+          "en": "A ban on all inland farming",
+          "zh-HK": "內陸全面禁止耕種",
+          "zh-CN": "内陆全面禁止耕种"
+        },
+        {
+          "en": "A shortage of ocean fish caused by overfishing",
+          "zh-HK": "過度捕魚令海魚短缺",
+          "zh-CN": "过度捕鱼令海鱼短缺"
+        },
+        {
+          "en": "A sudden fall in the price of silk",
+          "zh-HK": "絲綢價格突然下跌",
+          "zh-CN": "丝绸价格突然下跌"
+        },
+        {
+          "en": "Loss of access to boats and fishing grounds",
+          "zh-HK": "難以使用船隻和前往漁場",
+          "zh-CN": "难以使用船只和前往渔场"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Moving inland separated many families from the coastal resources on which their livelihood depended.",
+        "zh-HK": "遷往內陸使不少家庭遠離賴以維生的沿海資源。",
+        "zh-CN": "迁往内陆使不少家庭远离赖以维生的沿海资源。"
+      }
+    },
+    {
+      "id": "t4-apply-04",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "A temple beam carries an inscription dated 1880 recording repairs. What can it date most securely?",
+        "zh-HK": "廟宇橫樑刻有1880年修葺銘文。它最能確定哪項日期？",
+        "zh-CN": "庙宇横梁刻有1880年修葺铭文。它最能确定哪项日期？"
+      },
+      "options": [
+        {
+          "en": "The first construction of the temple",
+          "zh-HK": "廟宇最初興建",
+          "zh-CN": "庙宇最初兴建"
+        },
+        {
+          "en": "The founding of the religion",
+          "zh-HK": "宗教創立",
+          "zh-CN": "宗教创立"
+        },
+        {
+          "en": "The recorded restoration",
+          "zh-HK": "銘文記載的修葺工程",
+          "zh-CN": "铭文记载的修葺工程"
+        },
+        {
+          "en": "The first settlement nearby",
+          "zh-HK": "附近最早有人定居",
+          "zh-CN": "附近最早有人定居"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Repair inscriptions usually describe a particular phase of work. The original building could be much older.",
+        "zh-HK": "重修銘文一般記載某次工程，原建築可能早已存在。",
+        "zh-CN": "重修铭文一般记载某次工程，原建筑可能早已存在。"
+      }
+    },
+    {
+      "id": "t4-apply-05",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "How could a walled village’s narrow entrance help protect residents?",
+        "zh-HK": "圍村的狹窄入口如何保護居民？",
+        "zh-CN": "围村的狭窄入口如何保护居民？"
+      },
+      "options": [
+        {
+          "en": "It increased airflow through the village.",
+          "zh-HK": "增加村內的空氣流通。",
+          "zh-CN": "增加村内的空气流通。"
+        },
+        {
+          "en": "It allowed more carts to enter side by side.",
+          "zh-HK": "方便更多車輛並排進入。",
+          "zh-CN": "方便更多车辆并排进入。"
+        },
+        {
+          "en": "It allowed entry to be monitored at one point.",
+          "zh-HK": "方便集中監察進出。",
+          "zh-CN": "方便集中监察进出。"
+        },
+        {
+          "en": "It channelled floodwater away from low fields.",
+          "zh-HK": "把洪水引離低窪農田。",
+          "zh-CN": "把洪水引离低洼农田。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A restricted entrance made it easier for a small group to control access through the wall.",
+        "zh-HK": "入口有限，少量人手也較容易控制人員進出圍牆。",
+        "zh-CN": "入口有限，少量人手也较容易控制人员进出围墙。"
+      }
+    },
+    {
+      "id": "t4-apply-06",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage",
+      "stem": {
+        "en": "Which record best complements an ancestral hall’s layout when investigating who could join ceremonies?",
+        "zh-HK": "研究誰能參與祭祀時，哪項紀錄最適合配合宗祠平面圖？",
+        "zh-CN": "研究谁能参与祭祀时，哪项纪录最适合配合宗祠平面图？"
+      },
+      "options": [
+        {
+          "en": "Clan rules about participation",
+          "zh-HK": "有關參與資格的族規",
+          "zh-CN": "有关参与资格的族规"
+        },
+        {
+          "en": "A modern street directory",
+          "zh-HK": "現代街道指南",
+          "zh-CN": "现代街道指南"
+        },
+        {
+          "en": "Measurements of roof tiles",
+          "zh-HK": "瓦片尺寸",
+          "zh-CN": "瓦片尺寸"
+        },
+        {
+          "en": "A list of building materials",
+          "zh-HK": "建築材料清單",
+          "zh-CN": "建筑材料清单"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The layout shows available space. Written rules identify who was entitled to use it.",
+        "zh-HK": "平面圖顯示活動空間，族規則記錄誰有資格使用。",
+        "zh-CN": "平面图显示活动空间，族规则记录谁有资格使用。"
+      }
+    },
+    {
+      "id": "t4-apply-07",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage-compare",
+      "stem": {
+        "en": "Which action preserves the skills behind a traditional festival?",
+        "zh-HK": "哪項行動能保存傳統節慶背後的技藝？",
+        "zh-CN": "哪项行动能保存传统节庆背后的技艺？"
+      },
+      "options": [
+        {
+          "en": "Displaying a photograph of the venue",
+          "zh-HK": "展示場地照片",
+          "zh-CN": "展示场地照片"
+        },
+        {
+          "en": "Recording only the visitor count",
+          "zh-HK": "只記錄參觀人次",
+          "zh-CN": "只记录参观人次"
+        },
+        {
+          "en": "Repainting a nearby building",
+          "zh-HK": "為附近建築重新髹漆",
+          "zh-CN": "为附近建筑重新髹漆"
+        },
+        {
+          "en": "Training apprentices to make the ritual objects",
+          "zh-HK": "培訓學徒製作儀式用品",
+          "zh-CN": "培训学徒制作仪式用品"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Learning from practitioners passes practical knowledge to another generation.",
+        "zh-HK": "向傳承人學習能把實際技藝傳給下一代。",
+        "zh-CN": "向传承人学习能把实际技艺传给下一代。"
+      }
+    },
+    {
+      "id": "t4-apply-08",
+      "topicId": "early-hong-kong",
+      "grade": "s1",
+      "noteAnchor": "heritage-compare",
+      "stem": {
+        "en": "What is the best way to check whether a heritage building has changed its use?",
+        "zh-HK": "如何最有效查證歷史建築的用途有否改變？",
+        "zh-CN": "如何最有效查证历史建筑的用途有否改变？"
+      },
+      "options": [
+        {
+          "en": "Compare dated plans, tenant records and present use.",
+          "zh-HK": "比較不同年份的平面圖、租戶紀錄和現時用途。",
+          "zh-CN": "比较不同年份的平面图、租户纪录和现时用途。"
+        },
+        {
+          "en": "Read only its current nameplate.",
+          "zh-HK": "只閱讀現時的名牌。",
+          "zh-CN": "只阅读现时的名牌。"
+        },
+        {
+          "en": "Count its windows today.",
+          "zh-HK": "點算今天的窗戶。",
+          "zh-CN": "点算今天的窗户。"
+        },
+        {
+          "en": "Measure the width of one doorway.",
+          "zh-HK": "量度一道門口的寬度。",
+          "zh-CN": "量度一道门口的宽度。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Records from different dates allow us to trace changes in occupants and activities.",
+        "zh-HK": "不同年代的紀錄可追查使用者和活動的轉變。",
+        "zh-CN": "不同年代的纪录可追查使用者和活动的转变。"
+      }
     }
   ],
   "sets": [
@@ -4153,7 +5713,23 @@
         "t1-13",
         "t1-14",
         "t1-15",
-        "t1-16"
+        "t1-16",
+        "t1-apply-01",
+        "t1-apply-02",
+        "t1-apply-03",
+        "t1-apply-04",
+        "t1-apply-05",
+        "t1-apply-06",
+        "t1-apply-07",
+        "t1-apply-08",
+        "t1-apply-09",
+        "t1-apply-10",
+        "t1-apply-11",
+        "t1-apply-12",
+        "t1-apply-13",
+        "t1-apply-14",
+        "t1-apply-15",
+        "t1-apply-16"
       ]
     },
     {
@@ -4182,7 +5758,15 @@
         "t2-13",
         "t2-14",
         "t2-15",
-        "t2-16"
+        "t2-16",
+        "t2-apply-01",
+        "t2-apply-02",
+        "t2-apply-03",
+        "t2-apply-04",
+        "t2-apply-05",
+        "t2-apply-06",
+        "t2-apply-07",
+        "t2-apply-08"
       ]
     },
     {
@@ -4209,7 +5793,15 @@
         "t3-11",
         "t3-12",
         "t3-13",
-        "t3-14"
+        "t3-14",
+        "t3-apply-01",
+        "t3-apply-02",
+        "t3-apply-03",
+        "t3-apply-04",
+        "t3-apply-05",
+        "t3-apply-06",
+        "t3-apply-07",
+        "t3-apply-08"
       ]
     },
     {
@@ -4234,7 +5826,15 @@
         "t4-09",
         "t4-10",
         "t4-11",
-        "t4-12"
+        "t4-12",
+        "t4-apply-01",
+        "t4-apply-02",
+        "t4-apply-03",
+        "t4-apply-04",
+        "t4-apply-05",
+        "t4-apply-06",
+        "t4-apply-07",
+        "t4-apply-08"
       ]
     },
     {

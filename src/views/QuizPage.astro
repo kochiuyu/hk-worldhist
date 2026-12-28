@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
-import { getQuizSet, questionsForSet, allQuestions, uiText } from '../lib/data';
+import { getCurriculumTopic, getQuizSet, questionsForSet, allQuestions, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -14,7 +14,9 @@ interface Props {
 const { locale, setId } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const set = setId === 'missed' ? null : getQuizSet(setId);
-const title = set ? set.title[locale] : uiText('allMissed', locale);
+const title = set?.topicId && set.kind === 'skill'
+  ? set.title[locale] + ' · ' + getCurriculumTopic(set.topicId).name[locale]
+  : set ? set.title[locale] : uiText('allMissed', locale);
 const introductions: Record<string, string> = {
   's1-causes': 'causesLead',
   's1-timeline': 'timelineQuizLead',
@@ -33,7 +35,7 @@ const introductions: Record<string, string> = {
   's2-picture-study': 'pictureQuizLead',
   's3-picture-study': 'pictureQuizLead',
 };
-const intro = uiText(introductions[setId] ?? 'checkedHint', locale);
+const intro = uiText(setId.startsWith('order-') ? 'timelineQuizLead' : introductions[setId] ?? 'checkedHint', locale);
 const revision = localeHref(locale, 'revision', base);
 ---
 

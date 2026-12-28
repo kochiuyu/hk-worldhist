@@ -40,6 +40,7 @@ const pictures = picturesByTopic.get(topicId) ?? [];
 const layers = pictures.filter(p=>p.layer).sort((a,b)=>Number(a.layer)-Number(b.layer));
 const quiz = getQuizSet(topicQuizId(topicId));
 const questions = questionsForSet(quiz);
+const orderSet = getQuizSet('order-' + topicId);
 const lessons = topicsByGrade(topic.grade).filter((item) => item.status === 'available').map((item) => ({
   id: item.id, label: lessonLabel(item.id, locale), href: localeHref(locale, topicPath(item), base),
 }));
@@ -85,6 +86,7 @@ const next = lessons[index + 1];
           {terms.length > 0 && <a href="#terms">{uiText('terms', locale)}</a>}
           {figures.length > 0 && <a href="#people">{uiText('relatedFigures', locale)}</a>}
           <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
+          <a href={localeHref(locale, 'revision/' + orderSet.id, base)}>{orderSet.title[locale]} ({orderSet.questionIds.length}) →</a>
         </div>
       </details>
     </nav>

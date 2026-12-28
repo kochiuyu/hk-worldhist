@@ -3027,6 +3027,1254 @@
         "zh-CN": "旗杆屋是英军住所。"
       },
       "pictureId": "flagstaff-house"
+    },
+    {
+      "id": "t5-apply-01",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "renaissance",
+      "stem": {
+        "en": "A merchant’s family emblem appears in a chapel painting. Which question does it most help answer?",
+        "zh-HK": "禮拜堂畫作上有商人家徽。這最有助解答哪個問題？",
+        "zh-CN": "礼拜堂画作上有商人家徽。这最有助解答哪个问题？"
+      },
+      "options": [
+        {
+          "en": "Who may have paid for the work?",
+          "zh-HK": "誰可能出資委託這幅畫？",
+          "zh-CN": "谁可能出资委托这幅画？"
+        },
+        {
+          "en": "How many artists worked in the city?",
+          "zh-HK": "城中有多少畫家？",
+          "zh-CN": "城中有多少画家？"
+        },
+        {
+          "en": "How long did the paint take to dry?",
+          "zh-HK": "顏料多久才乾？",
+          "zh-CN": "颜料多久才干？"
+        },
+        {
+          "en": "How many worshippers could read?",
+          "zh-HK": "有多少信徒識字？",
+          "zh-CN": "有多少信徒识字？"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Donors often had family symbols included to make their patronage visible.",
+        "zh-HK": "捐助人常把家族標記加入畫作，以展示其贊助。",
+        "zh-CN": "捐助人常把家族标记加入画作，以展示其赞助。"
+      }
+    },
+    {
+      "id": "t5-apply-02",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "renaissance",
+      "stem": {
+        "en": "A document attributed to a Roman emperor mentions several much later institutions. What should a humanist investigate first?",
+        "zh-HK": "一份據稱出自羅馬皇帝的文件提及多個後世制度。人文學者應先查考甚麼？",
+        "zh-CN": "一份据称出自罗马皇帝的文件提及多个后世制度。人文学者应先查考甚么？"
+      },
+      "options": [
+        {
+          "en": "Whether the seal looks attractive",
+          "zh-HK": "印章是否美觀",
+          "zh-CN": "印章是否美观"
+        },
+        {
+          "en": "Whether the paper is expensive today",
+          "zh-HK": "紙張今天是否昂貴",
+          "zh-CN": "纸张今天是否昂贵"
+        },
+        {
+          "en": "Whether the claimed date fits the vocabulary",
+          "zh-HK": "聲稱的年代是否符合用詞",
+          "zh-CN": "声称的年代是否符合用词"
+        },
+        {
+          "en": "Whether the author owned land",
+          "zh-HK": "作者有否擁有土地",
+          "zh-CN": "作者有否拥有土地"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Repeated use of later vocabulary can expose a document written after its supposed date.",
+        "zh-HK": "多處出現後世詞彙，可能揭示文件寫於聲稱年代之後。",
+        "zh-CN": "多处出现后世词汇，可能揭示文件写于声称年代之后。"
+      }
+    },
+    {
+      "id": "t5-apply-03",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "reformation",
+      "stem": {
+        "en": "Why could a printed pamphlet influence people who could not read?",
+        "zh-HK": "印刷小冊子為何也能影響不識字的人？",
+        "zh-CN": "印刷小册子为何也能影响不识字的人？"
+      },
+      "options": [
+        {
+          "en": "Printers replaced every word with a picture.",
+          "zh-HK": "印刷商把所有文字改成圖畫。",
+          "zh-CN": "印刷商把所有文字改成图画。"
+        },
+        {
+          "en": "Printing made all books free.",
+          "zh-HK": "印刷使所有書籍免費。",
+          "zh-CN": "印刷使所有书籍免费。"
+        },
+        {
+          "en": "The Church closed all schools.",
+          "zh-HK": "教會關閉所有學校。",
+          "zh-CN": "教会关闭所有学校。"
+        },
+        {
+          "en": "Readers could share arguments aloud.",
+          "zh-HK": "讀者可向旁人朗讀論點。",
+          "zh-CN": "读者可向旁人朗读论点。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "A single copy could reach many listeners in a workshop or marketplace.",
+        "zh-HK": "一份小冊子在工場或市集朗讀，便可接觸多名聽眾。",
+        "zh-CN": "一份小册子在工场或市集朗读，便可接触多名听众。"
+      }
+    },
+    {
+      "id": "t5-apply-04",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "science-enlightenment",
+      "stem": {
+        "en": "What did Galileo’s observations of moons orbiting Jupiter directly challenge?",
+        "zh-HK": "伽利略觀察到衞星繞木星運行，直接挑戰哪項說法？",
+        "zh-CN": "伽利略观察到衞星绕木星运行，直接挑战哪项说法？"
+      },
+      "options": [
+        {
+          "en": "Earth moves around the Sun.",
+          "zh-HK": "地球繞太陽運行。",
+          "zh-CN": "地球绕太阳运行。"
+        },
+        {
+          "en": "Planets reflect sunlight.",
+          "zh-HK": "行星反射陽光。",
+          "zh-CN": "行星反射阳光。"
+        },
+        {
+          "en": "Every heavenly body orbits Earth directly.",
+          "zh-HK": "所有天體都直接繞地球運行。",
+          "zh-CN": "所有天体都直接绕地球运行。"
+        },
+        {
+          "en": "The Moon orbits Earth.",
+          "zh-HK": "月球繞地球運行。",
+          "zh-CN": "月球绕地球运行。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The observed moons circled Jupiter. Their motion alone could not establish whether Earth moved.",
+        "zh-HK": "這些衞星繞木星運行，單憑其運動仍無法確定地球有否移動。",
+        "zh-CN": "这些衞星绕木星运行，单凭其运动仍无法确定地球有否移动。"
+      }
+    },
+    {
+      "id": "t5-apply-05",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "industrial",
+      "stem": {
+        "en": "A mill schedules a ten-year-old for six nine-hour days. The weekly limit is 48 hours. How many hours must be cut at minimum?",
+        "zh-HK": "紡織廠安排十歲童工每週工作六天，每天九小時。若每週上限為48小時，最少須削減多少小時？",
+        "zh-CN": "纺织厂安排十岁童工每周工作六天，每天九小时。若每周上限为48小时，最少须削减多少小时？"
+      },
+      "options": [
+        {
+          "en": "3 hours",
+          "zh-HK": "3小時",
+          "zh-CN": "3小时"
+        },
+        {
+          "en": "6 hours",
+          "zh-HK": "6小時",
+          "zh-CN": "6小时"
+        },
+        {
+          "en": "8 hours",
+          "zh-HK": "8小時",
+          "zh-CN": "8小时"
+        },
+        {
+          "en": "9 hours",
+          "zh-HK": "9小時",
+          "zh-CN": "9小时"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Six shifts of nine hours total 54 hours. Reducing this by six meets the weekly limit.",
+        "zh-HK": "六天各九小時共54小時，減少六小時便符合每週上限。",
+        "zh-CN": "六天各九小时共54小时，减少六小时便符合每周上限。"
+      }
+    },
+    {
+      "id": "t5-apply-06",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "industrial",
+      "stem": {
+        "en": "A faster loom uses twice as much yarn per day. Which improvement would most directly prevent a shortage?",
+        "zh-HK": "新織布機每天用紗量倍增。哪項改良最能直接防止缺紗？",
+        "zh-CN": "新织布机每天用纱量倍增。哪项改良最能直接防止缺纱？"
+      },
+      "options": [
+        {
+          "en": "Increase spinning capacity.",
+          "zh-HK": "提升紡紗能力。",
+          "zh-CN": "提升纺纱能力。"
+        },
+        {
+          "en": "Expand warehouses for finished cloth.",
+          "zh-HK": "擴建成布倉庫。",
+          "zh-CN": "扩建成布仓库。"
+        },
+        {
+          "en": "Reduce deliveries of raw cotton.",
+          "zh-HK": "減少原棉供應。",
+          "zh-CN": "减少原棉供应。"
+        },
+        {
+          "en": "Install more of the same looms.",
+          "zh-HK": "加裝同款織布機。",
+          "zh-CN": "加装同款织布机。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Spinning turns fibres into yarn. Faster weaving increased demand for this input.",
+        "zh-HK": "紡紗把纖維製成紗線，織布加快便增加對紗線的需求。",
+        "zh-CN": "纺纱把纤维制成纱线，织布加快便增加对纱线的需求。"
+      }
+    },
+    {
+      "id": "t5-apply-07",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "french-revolution",
+      "stem": {
+        "en": "Why did doubling the Third Estate’s delegates fail to guarantee more voting power?",
+        "zh-HK": "為何第三等級代表人數加倍仍未必增加表決權？",
+        "zh-CN": "为何第三等级代表人数加倍仍未必增加表决权？"
+      },
+      "options": [
+        {
+          "en": "All votes had to be unanimous.",
+          "zh-HK": "表決必須全體一致。",
+          "zh-CN": "表决必须全体一致。"
+        },
+        {
+          "en": "Each estate could still cast just one vote.",
+          "zh-HK": "每個等級仍可能只有一票。",
+          "zh-CN": "每个等级仍可能只有一票。"
+        },
+        {
+          "en": "Only nobles could attend the meeting.",
+          "zh-HK": "只有貴族可出席。",
+          "zh-CN": "只有贵族可出席。"
+        },
+        {
+          "en": "The Third Estate had no representatives.",
+          "zh-HK": "第三等級沒有代表。",
+          "zh-CN": "第三等级没有代表。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "With voting by estate, clergy and nobles could outvote commoners by two votes to one.",
+        "zh-HK": "按等級表決，教士和貴族可聯手以二比一擊敗平民。",
+        "zh-CN": "按等级表决，教士和贵族可联手以二比一击败平民。"
+      }
+    },
+    {
+      "id": "t5-apply-08",
+      "topicId": "rise-of-modern-europe",
+      "grade": "s2",
+      "noteAnchor": "asian-empires",
+      "stem": {
+        "en": "What difficulty did both Mughal and Ottoman rulers face when officers collected local revenue for military service?",
+        "zh-HK": "莫臥兒和奧斯曼君主讓軍官以收取地方稅收換取軍役時，都面對哪項困難？",
+        "zh-CN": "莫卧儿和奥斯曼君主让军官以收取地方税收换取军役时，都面对哪项困难？"
+      },
+      "options": [
+        {
+          "en": "Finding a common alphabet for Europe",
+          "zh-HK": "為歐洲尋找統一字母",
+          "zh-CN": "为欧洲寻找统一字母"
+        },
+        {
+          "en": "Replacing all farming with sea trade",
+          "zh-HK": "以海上貿易完全取代農業",
+          "zh-CN": "以海上贸易完全取代农业"
+        },
+        {
+          "en": "Keeping all officers in the capital",
+          "zh-HK": "讓所有軍官留在首都",
+          "zh-CN": "让所有军官留在首都"
+        },
+        {
+          "en": "Checking that officers supplied the promised troops",
+          "zh-HK": "核實軍官有否提供承諾的兵力",
+          "zh-CN": "核实军官有否提供承诺的兵力"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Granting local collection rights reduced central payments but made supervision over distance important.",
+        "zh-HK": "授予地方徵稅權減少中央直接付款，卻使遠距離監管更重要。",
+        "zh-CN": "授予地方征税权减少中央直接付款，却使远距离监管更重要。"
+      }
+    },
+    {
+      "id": "t6-apply-01",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "reasons",
+      "stem": {
+        "en": "Why did Portuguese merchants seek a sea route around Africa to Asia?",
+        "zh-HK": "葡萄牙商人為何尋找繞過非洲前往亞洲的航線？",
+        "zh-CN": "葡萄牙商人为何寻找绕过非洲前往亚洲的航线？"
+      },
+      "options": [
+        {
+          "en": "To buy spices through fewer intermediaries",
+          "zh-HK": "減少購買香料時經過的中間商",
+          "zh-CN": "减少购买香料时经过的中间商"
+        },
+        {
+          "en": "To reach China through the Mediterranean alone",
+          "zh-HK": "只經地中海抵達中國",
+          "zh-CN": "只经地中海抵达中国"
+        },
+        {
+          "en": "To obtain exclusive control of Mediterranean ports",
+          "zh-HK": "獨佔地中海港口",
+          "zh-CN": "独占地中海港口"
+        },
+        {
+          "en": "To avoid sailing in the Indian Ocean",
+          "zh-HK": "避免在印度洋航行",
+          "zh-CN": "避免在印度洋航行"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Direct access to Asian markets offered a chance to retain more of the trading profit.",
+        "zh-HK": "直接進入亞洲市場有機會保留更多貿易利潤。",
+        "zh-CN": "直接进入亚洲市场有机会保留更多贸易利润。"
+      }
+    },
+    {
+      "id": "t6-apply-02",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "reasons",
+      "stem": {
+        "en": "Why would control of a narrow strait appeal to a small naval power?",
+        "zh-HK": "為何控制狹窄海峽會吸引規模較小的海軍強國？",
+        "zh-CN": "为何控制狭窄海峡会吸引规模较小的海军强国？"
+      },
+      "options": [
+        {
+          "en": "Merchant ships needed no pilots there.",
+          "zh-HK": "商船在海峽毋須領航員。",
+          "zh-CN": "商船在海峡毋须领航员。"
+        },
+        {
+          "en": "Many ships passed through a limited area.",
+          "zh-HK": "大量船隻通過有限水域。",
+          "zh-CN": "大量船只通过有限水域。"
+        },
+        {
+          "en": "A coastal fort gave direct control of inland production.",
+          "zh-HK": "海岸炮台可直接控制內陸生產。",
+          "zh-CN": "海岸炮台可直接控制内陆生产。"
+        },
+        {
+          "en": "All routes around the strait were equally short.",
+          "zh-HK": "所有繞過海峽的航線同樣短。",
+          "zh-CN": "所有绕过海峡的航线同样短。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Concentrated shipping made it easier to monitor trade and demand payments with a limited fleet.",
+        "zh-HK": "航運集中令有限艦隊較易監察貿易並收取費用。",
+        "zh-CN": "航运集中令有限舰队较易监察贸易并收取费用。"
+      }
+    },
+    {
+      "id": "t6-apply-03",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "policy-impact",
+      "stem": {
+        "en": "A plantation account lists sugar sales but no wages for enslaved workers. Which cost does a profit figure conceal?",
+        "zh-HK": "種植園帳簿列出售糖收入，卻沒有奴隸工資。盈利數字掩蓋了哪項代價？",
+        "zh-CN": "种植园帐簿列出售糖收入，却没有奴隶工资。盈利数字掩盖了哪项代价？"
+      },
+      "options": [
+        {
+          "en": "The owner’s recorded shipping payments",
+          "zh-HK": "園主記錄的運費",
+          "zh-CN": "园主记录的运费"
+        },
+        {
+          "en": "The market price of sugar",
+          "zh-HK": "糖的市價",
+          "zh-CN": "糖的市价"
+        },
+        {
+          "en": "The human cost of forced labour",
+          "zh-HK": "強迫勞動造成的人命和生活代價",
+          "zh-CN": "强迫劳动造成的人命和生活代价"
+        },
+        {
+          "en": "The recorded number of barrels sold",
+          "zh-HK": "帳上售出的桶數",
+          "zh-CN": "帐上售出的桶数"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The owner’s accounts measure financial returns. Coercion and family separation require other evidence.",
+        "zh-HK": "園主帳目量度財務回報。強迫勞動和家庭離散須從其他史料了解。",
+        "zh-CN": "园主帐目量度财务回报。强迫劳动和家庭离散须从其他史料了解。"
+      }
+    },
+    {
+      "id": "t6-apply-04",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "policy-impact",
+      "stem": {
+        "en": "Why could an export colony face food shortages even as its plantation output rose?",
+        "zh-HK": "為何殖民地種植園產量上升，仍可能出現糧荒？",
+        "zh-CN": "为何殖民地种植园产量上升，仍可能出现粮荒？"
+      },
+      "options": [
+        {
+          "en": "Export growth removed the need for imports.",
+          "zh-HK": "出口增加令進口變得多餘。",
+          "zh-CN": "出口增加令进口变得多余。"
+        },
+        {
+          "en": "Higher exports ensured every household owned land.",
+          "zh-HK": "出口增加保證每戶都有土地。",
+          "zh-CN": "出口增加保证每户都有土地。"
+        },
+        {
+          "en": "All plantation crops were eaten locally.",
+          "zh-HK": "所有種植園作物都在本地食用。",
+          "zh-CN": "所有种植园作物都在本地食用。"
+        },
+        {
+          "en": "Export crops displaced local food crops.",
+          "zh-HK": "出口作物佔用了糧食作物的農地。",
+          "zh-CN": "出口作物占用了粮食作物的农地。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "More land devoted to commercial crops could leave less for local food production.",
+        "zh-HK": "種植經濟作物的土地增加，可令生產本地糧食的土地減少。",
+        "zh-CN": "种植经济作物的土地增加，可令生产本地粮食的土地减少。"
+      }
+    },
+    {
+      "id": "t6-apply-05",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "policy-impact",
+      "stem": {
+        "en": "Why is an alliance with local opponents of the Aztecs important in explaining the Spanish conquest?",
+        "zh-HK": "解釋西班牙征服阿茲特克時，為何要考慮其與當地反對勢力的結盟？",
+        "zh-CN": "解释西班牙征服阿兹特克时，为何要考虑其与当地反对势力的结盟？"
+      },
+      "options": [
+        {
+          "en": "Spain had already ruled Mexico for centuries.",
+          "zh-HK": "西班牙此前已統治墨西哥數百年。",
+          "zh-CN": "西班牙此前已统治墨西哥数百年。"
+        },
+        {
+          "en": "Local allies provided fighters and knowledge of the region.",
+          "zh-HK": "本地盟友提供兵力和地區知識。",
+          "zh-CN": "本地盟友提供兵力和地区知识。"
+        },
+        {
+          "en": "Alliances prevented the spread of disease.",
+          "zh-HK": "結盟阻止了疫症傳播。",
+          "zh-CN": "结盟阻止了疫症传播。"
+        },
+        {
+          "en": "All indigenous groups had identical interests.",
+          "zh-HK": "所有原住群體的利益一致。",
+          "zh-CN": "所有原住群体的利益一致。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Rivalries within the region helped a small Spanish force gain substantial local support.",
+        "zh-HK": "區內的敵對關係讓人數較少的西班牙軍隊獲得大量本地支援。",
+        "zh-CN": "区内的敌对关系让人数较少的西班牙军队获得大量本地支援。"
+      }
+    },
+    {
+      "id": "t6-apply-06",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "policy-impact",
+      "stem": {
+        "en": "Which evidence would best test whether emancipation changed workers’ freedom to leave a plantation?",
+        "zh-HK": "哪項證據最能驗證廢奴後工人離開種植園的自由有否改變？",
+        "zh-CN": "哪项证据最能验证废奴后工人离开种植园的自由有否改变？"
+      },
+      "options": [
+        {
+          "en": "The dimensions of a sugar warehouse",
+          "zh-HK": "糖倉的尺寸",
+          "zh-CN": "糖仓的尺寸"
+        },
+        {
+          "en": "The colour of the plantation owner’s flag",
+          "zh-HK": "園主旗幟的顏色",
+          "zh-CN": "园主旗帜的颜色"
+        },
+        {
+          "en": "Labour contracts and court records before and after emancipation",
+          "zh-HK": "廢奴前後的勞動合約及法庭紀錄",
+          "zh-CN": "废奴前后的劳动合约及法庭纪录"
+        },
+        {
+          "en": "A single map of Atlantic currents",
+          "zh-HK": "一張大西洋洋流圖",
+          "zh-CN": "一张大西洋洋流图"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Rules and their enforcement reveal whether workers could actually change employers.",
+        "zh-HK": "規則及執行情況能反映工人能否實際轉換僱主。",
+        "zh-CN": "规则及执行情况能反映工人能否实际转换雇主。"
+      }
+    },
+    {
+      "id": "t6-apply-07",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "east-asia",
+      "stem": {
+        "en": "What does Dutch trade at Dejima reveal about Tokugawa Japan?",
+        "zh-HK": "荷蘭人在出島貿易反映德川時代日本的甚麼情況？",
+        "zh-CN": "荷兰人在出岛贸易反映德川时代日本的甚么情况？"
+      },
+      "options": [
+        {
+          "en": "Japan had ended all foreign trade.",
+          "zh-HK": "日本已停止所有對外貿易。",
+          "zh-CN": "日本已停止所有对外贸易。"
+        },
+        {
+          "en": "The Dutch governed the whole of Japan.",
+          "zh-HK": "荷蘭人統治全日本。",
+          "zh-CN": "荷兰人统治全日本。"
+        },
+        {
+          "en": "Every port welcomed European merchants.",
+          "zh-HK": "每個港口都歡迎歐洲商人。",
+          "zh-CN": "每个港口都欢迎欧洲商人。"
+        },
+        {
+          "en": "Foreign contact continued through controlled channels.",
+          "zh-HK": "外來接觸透過受管制的渠道持續。",
+          "zh-CN": "外来接触透过受管制的渠道持续。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Confining traders to a designated place allowed officials to supervise continuing exchanges.",
+        "zh-HK": "指定商人活動地點，讓官員能監管持續的交流。",
+        "zh-CN": "指定商人活动地点，让官员能监管持续的交流。"
+      }
+    },
+    {
+      "id": "t6-apply-08",
+      "topicId": "european-colonial-expansion",
+      "grade": "s2",
+      "noteAnchor": "east-asia",
+      "stem": {
+        "en": "Which feature did the Canton system and trade at Dejima share?",
+        "zh-HK": "廣州一口通商與出島貿易有何共同特點？",
+        "zh-CN": "广州一口通商与出岛贸易有何共同特点？"
+      },
+      "options": [
+        {
+          "en": "Officials restricted where certain foreign merchants could trade.",
+          "zh-HK": "官員限制部分外商的貿易地點。",
+          "zh-CN": "官员限制部分外商的贸易地点。"
+        },
+        {
+          "en": "Both prohibited sales of Asian goods.",
+          "zh-HK": "兩者均禁止銷售亞洲貨品。",
+          "zh-CN": "两者均禁止销售亚洲货品。"
+        },
+        {
+          "en": "Foreign merchants elected the rulers.",
+          "zh-HK": "外商選舉統治者。",
+          "zh-CN": "外商选举统治者。"
+        },
+        {
+          "en": "Both allowed unrestricted missionary activity.",
+          "zh-HK": "兩者均容許自由傳教。",
+          "zh-CN": "两者均容许自由传教。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Both governments used location to regulate overseas contacts, although their rules differed.",
+        "zh-HK": "兩地政府都藉指定地點規管海外接觸，具體規例則有差別。",
+        "zh-CN": "两地政府都藉指定地点规管海外接触，具体规例则有差别。"
+      }
+    },
+    {
+      "id": "t7-apply-01",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "Why might a colonist oppose a small tax even if it cost very little?",
+        "zh-HK": "殖民地居民為何可能反對金額很少的稅項？",
+        "zh-CN": "殖民地居民为何可能反对金额很少的税项？"
+      },
+      "options": [
+        {
+          "en": "The tax required the colonies to withdraw their MPs from London.",
+          "zh-HK": "稅項要求殖民地撤回派駐倫敦的國會議員。",
+          "zh-CN": "税项要求殖民地撤回派驻伦敦的国会议员。"
+        },
+        {
+          "en": "The colonist questioned Parliament’s authority to tax without representation.",
+          "zh-HK": "居民質疑沒有代表參與的國會有權徵稅。",
+          "zh-CN": "居民质疑没有代表参与的国会有权征税。"
+        },
+        {
+          "en": "The colonist had voted to repeal the tax in Westminster.",
+          "zh-HK": "居民曾在英國國會投票廢除該稅。",
+          "zh-CN": "居民曾在英国国会投票废除该税。"
+        },
+        {
+          "en": "The tax was collected only from members of the colonial assemblies.",
+          "zh-HK": "稅項只向殖民地議員徵收。",
+          "zh-CN": "税项只向殖民地议员征收。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The dispute concerned who could authorise taxation as well as how much people paid.",
+        "zh-HK": "爭議涉及誰有權批准徵稅，也涉及稅款多少。",
+        "zh-CN": "争议涉及谁有权批准征税，也涉及税款多少。"
+      }
+    },
+    {
+      "id": "t7-apply-02",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "How did the American victory at Saratoga affect the wider war?",
+        "zh-HK": "美軍在薩拉托加獲勝如何影響整體戰局？",
+        "zh-CN": "美军在萨拉托加获胜如何影响整体战局？"
+      },
+      "options": [
+        {
+          "en": "It led Britain to join the American side.",
+          "zh-HK": "促使英國加入美軍一方。",
+          "zh-CN": "促使英国加入美军一方。"
+        },
+        {
+          "en": "It ended all fighting immediately.",
+          "zh-HK": "立即結束所有戰事。",
+          "zh-CN": "立即结束所有战事。"
+        },
+        {
+          "en": "It prevented foreign aid reaching the colonies.",
+          "zh-HK": "阻止外援抵達殖民地。",
+          "zh-CN": "阻止外援抵达殖民地。"
+        },
+        {
+          "en": "It encouraged France to enter a formal alliance.",
+          "zh-HK": "促使法國正式結盟。",
+          "zh-CN": "促使法国正式结盟。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "The victory made American success more credible. French military and naval assistance widened the war.",
+        "zh-HK": "勝利令美國獲勝的前景更可信。法國海陸軍支援擴大了戰爭規模。",
+        "zh-CN": "胜利令美国获胜的前景更可信。法国海陆军支援扩大了战争规模。"
+      }
+    },
+    {
+      "id": "t7-apply-03",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "american-revolution",
+      "stem": {
+        "en": "Which example shows a constitutional check on executive power in the United States?",
+        "zh-HK": "哪個例子顯示美國憲法對行政權的制衡？",
+        "zh-CN": "哪个例子显示美国宪法对行政权的制衡？"
+      },
+      "options": [
+        {
+          "en": "Congress overrides a presidential veto by the required majority.",
+          "zh-HK": "國會以法定多數推翻總統否決。",
+          "zh-CN": "国会以法定多数推翻总统否决。"
+        },
+        {
+          "en": "The president appoints an adviser.",
+          "zh-HK": "總統任命顧問。",
+          "zh-CN": "总统任命顾问。"
+        },
+        {
+          "en": "A governor delivers a speech.",
+          "zh-HK": "州長發表演說。",
+          "zh-CN": "州长发表演说。"
+        },
+        {
+          "en": "Voters discuss a campaign promise.",
+          "zh-HK": "選民討論競選承諾。",
+          "zh-CN": "选民讨论竞选承诺。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A two-thirds majority in each house can enact a bill despite the president’s objection.",
+        "zh-HK": "兩院各以三分之二多數通過，便可在總統反對下使法案成為法律。",
+        "zh-CN": "两院各以三分之二多数通过，便可在总统反对下使法案成为法律。"
+      }
+    },
+    {
+      "id": "t7-apply-04",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "expansion-monroe",
+      "stem": {
+        "en": "A map shows a large gain in US territory in 1803. What question is hardest to answer from its borders alone?",
+        "zh-HK": "地圖顯示美國領土在1803年大幅增加。單憑邊界最難回答哪個問題？",
+        "zh-CN": "地图显示美国领土在1803年大幅增加。单凭边界最难回答哪个问题？"
+      },
+      "options": [
+        {
+          "en": "Was the territory inland or on an island?",
+          "zh-HK": "該地是內陸還是島嶼？",
+          "zh-CN": "该地是内陆还是岛屿？"
+        },
+        {
+          "en": "How did Indigenous communities respond to the transfer?",
+          "zh-HK": "原住民社群如何回應領土轉移？",
+          "zh-CN": "原住民社群如何回应领土转移？"
+        },
+        {
+          "en": "Which territories touched the new boundary?",
+          "zh-HK": "哪些地區與新邊界相接？",
+          "zh-CN": "哪些地区与新边界相接？"
+        },
+        {
+          "en": "Did the territory extend west of the Mississippi?",
+          "zh-HK": "領土有否延伸至密西西比河以西？",
+          "zh-CN": "领土有否延伸至密西西比河以西？"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The Louisiana Purchase map shows claims to territory. Indigenous accounts and treaties help explain responses.",
+        "zh-HK": "路易斯安那購地圖顯示領土主張。原住民記述和條約有助了解各方反應。",
+        "zh-CN": "路易斯安那购地图显示领土主张。原住民记述和条约有助了解各方反应。"
+      }
+    },
+    {
+      "id": "t7-apply-05",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "expansion-monroe",
+      "stem": {
+        "en": "Which action would most directly challenge the Monroe Doctrine as stated in 1823?",
+        "zh-HK": "哪項行動最直接挑戰1823年提出的門羅主義？",
+        "zh-CN": "哪项行动最直接挑战1823年提出的门罗主义？"
+      },
+      "options": [
+        {
+          "en": "A European power establishes a new colony in the Americas.",
+          "zh-HK": "歐洲強國在美洲建立新殖民地。",
+          "zh-CN": "欧洲强国在美洲建立新殖民地。"
+        },
+        {
+          "en": "Two American republics exchange ambassadors.",
+          "zh-HK": "兩個美洲共和國互派大使。",
+          "zh-CN": "两个美洲共和国互派大使。"
+        },
+        {
+          "en": "A merchant exports cotton to Britain.",
+          "zh-HK": "商人向英國出口棉花。",
+          "zh-CN": "商人向英国出口棉花。"
+        },
+        {
+          "en": "A European student visits New York.",
+          "zh-HK": "歐洲學生到訪紐約。",
+          "zh-CN": "欧洲学生到访纽约。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The doctrine opposed new European colonisation in the Americas while recognising existing colonies.",
+        "zh-HK": "門羅主義反對歐洲在美洲建立新殖民地，同時承認現有殖民地。",
+        "zh-CN": "门罗主义反对欧洲在美洲建立新殖民地，同时承认现有殖民地。"
+      }
+    },
+    {
+      "id": "t7-apply-06",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "civil-war",
+      "stem": {
+        "en": "Why did admitting a new slave state provoke debate over the US Senate?",
+        "zh-HK": "為何接納一個新蓄奴州會引起關於美國參議院的爭論？",
+        "zh-CN": "为何接纳一个新蓄奴州会引起关于美国参议院的争论？"
+      },
+      "options": [
+        {
+          "en": "Only the largest states could send representatives.",
+          "zh-HK": "只有最大的州可派出代表。",
+          "zh-CN": "只有最大的州可派出代表。"
+        },
+        {
+          "en": "Seats were allocated according to the number of enslaved workers.",
+          "zh-HK": "議席按奴隸人數分配。",
+          "zh-CN": "议席按奴隶人数分配。"
+        },
+        {
+          "en": "New states held a veto over federal laws.",
+          "zh-HK": "新州對聯邦法例有否決權。",
+          "zh-CN": "新州对联邦法例有否决权。"
+        },
+        {
+          "en": "Every state sent two senators regardless of population.",
+          "zh-HK": "各州不論人口多少均有兩名參議員。",
+          "zh-CN": "各州不论人口多少均有两名参议员。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "An additional state could shift the balance between slave and free states in the Senate.",
+        "zh-HK": "新增一州可能改變參議院中蓄奴州與自由州的力量平衡。",
+        "zh-CN": "新增一州可能改变参议院中蓄奴州与自由州的力量平衡。"
+      }
+    },
+    {
+      "id": "t7-apply-07",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "civil-war",
+      "stem": {
+        "en": "Why was the Thirteenth Amendment still important after the Emancipation Proclamation?",
+        "zh-HK": "為何《解放奴隸宣言》後仍需要第十三條修正案？",
+        "zh-CN": "为何《解放奴隶宣言》后仍需要第十三条修正案？"
+      },
+      "options": [
+        {
+          "en": "The proclamation created new slave states.",
+          "zh-HK": "宣言設立新的蓄奴州。",
+          "zh-CN": "宣言设立新的蓄奴州。"
+        },
+        {
+          "en": "The proclamation only concerned voting rights.",
+          "zh-HK": "宣言只涉及投票權。",
+          "zh-CN": "宣言只涉及投票权。"
+        },
+        {
+          "en": "The proclamation applied to specified areas in rebellion.",
+          "zh-HK": "宣言適用於指定的叛亂地區。",
+          "zh-CN": "宣言适用于指定的叛乱地区。"
+        },
+        {
+          "en": "The proclamation freed only factory workers.",
+          "zh-HK": "宣言只解放工廠工人。",
+          "zh-CN": "宣言只解放工厂工人。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The amendment established a nationwide constitutional prohibition of slavery with an exception for punishment after conviction.",
+        "zh-HK": "修正案在全國憲法層面禁止奴隸制，依法定罪後的刑罰則屬例外。",
+        "zh-CN": "修正案在全国宪法层面禁止奴隶制，依法定罪后的刑罚则属例外。"
+      }
+    },
+    {
+      "id": "t7-apply-08",
+      "topicId": "united-states",
+      "grade": "s2",
+      "noteAnchor": "chinese-labourers",
+      "stem": {
+        "en": "Which evidence best tests whether Chinese railway workers received equal compensation for similar jobs?",
+        "zh-HK": "哪項證據最能驗證華工與其他鐵路工人同工是否同酬？",
+        "zh-CN": "哪项证据最能验证华工与其他铁路工人同工是否同酬？"
+      },
+      "options": [
+        {
+          "en": "A timetable for passenger trains",
+          "zh-HK": "客運列車時間表",
+          "zh-CN": "客运列车时间表"
+        },
+        {
+          "en": "A photograph of a completed bridge",
+          "zh-HK": "竣工橋樑的照片",
+          "zh-CN": "竣工桥梁的照片"
+        },
+        {
+          "en": "Pay records including deductions for food and lodging",
+          "zh-HK": "包括膳宿扣款的工資紀錄",
+          "zh-CN": "包括膳宿扣款的工资纪录"
+        },
+        {
+          "en": "A railway company’s route map",
+          "zh-HK": "鐵路公司的路線圖",
+          "zh-CN": "铁路公司的路线图"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Compare workers doing equivalent tasks and account for deductions that changed take-home pay.",
+        "zh-HK": "須比較從事相同工作的人，並計及影響實收工資的扣款。",
+        "zh-CN": "须比较从事相同工作的人，并计及影响实收工资的扣款。"
+      }
+    },
+    {
+      "id": "t8-apply-01",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "colonial-rule",
+      "stem": {
+        "en": "A map shades Hong Kong Island, southern Kowloon and the New Territories in one colour in 1900. What distinction is hidden?",
+        "zh-HK": "1900年的地圖把香港島、九龍南部和新界塗成同一顏色。它掩蓋了哪項分別？",
+        "zh-CN": "1900年的地图把香港岛、九龙南部和新界涂成同一颜色。它掩盖了哪项分别？"
+      },
+      "options": [
+        {
+          "en": "Cession and a fixed-term lease",
+          "zh-HK": "割讓與定期租借",
+          "zh-CN": "割让与定期租借"
+        },
+        {
+          "en": "British and Portuguese rule over the island",
+          "zh-HK": "英國和葡萄牙對港島的管治",
+          "zh-CN": "英国和葡萄牙对港岛的管治"
+        },
+        {
+          "en": "Two independent colonial governments",
+          "zh-HK": "兩個獨立殖民政府",
+          "zh-CN": "两个独立殖民政府"
+        },
+        {
+          "en": "Different currencies required on each shore",
+          "zh-HK": "兩岸必須使用的不同貨幣",
+          "zh-CN": "两岸必须使用的不同货币"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The earlier treaties ceded the island and southern Kowloon. The 1898 convention leased the New Territories for 99 years.",
+        "zh-HK": "早期條約割讓港島和九龍南部，1898年專條則租借新界99年。",
+        "zh-CN": "早期条约割让港岛和九龙南部，1898年专条则租借新界99年。"
+      }
+    },
+    {
+      "id": "t8-apply-02",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "colonial-rule",
+      "stem": {
+        "en": "A Chinese professional joined the Legislative Council by appointment. What changed most directly?",
+        "zh-HK": "一位華人專業人士獲委任加入立法局。這帶來甚麼直接轉變？",
+        "zh-CN": "一位华人专业人士获委任加入立法局。这带来甚么直接转变？"
+      },
+      "options": [
+        {
+          "en": "All residents gained a vote.",
+          "zh-HK": "全港居民獲得投票權。",
+          "zh-CN": "全港居民获得投票权。"
+        },
+        {
+          "en": "The governor became an elected official.",
+          "zh-HK": "港督改由選舉產生。",
+          "zh-CN": "港督改由选举产生。"
+        },
+        {
+          "en": "The government gained another channel for advice.",
+          "zh-HK": "政府多了一個諮詢渠道。",
+          "zh-CN": "政府多了一个咨询渠道。"
+        },
+        {
+          "en": "The Executive Council ceased to exist.",
+          "zh-HK": "行政局停止運作。",
+          "zh-CN": "行政局停止运作。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A new voice entered the council through appointment. The public had no vote in choosing that member.",
+        "zh-HK": "委任讓議會多了一種聲音，市民並無投票選出該議員。",
+        "zh-CN": "委任让议会多了一种声音，市民并无投票选出该议员。"
+      }
+    },
+    {
+      "id": "t8-apply-03",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "economy-livelihood",
+      "stem": {
+        "en": "A Hong Kong merchant pays a tea supplier today but receives payment overseas in two months. What would help most during the gap?",
+        "zh-HK": "香港商人今天向茶商付款，兩個月後才收到海外貨款。這段期間最需要甚麼？",
+        "zh-CN": "香港商人今天向茶商付款，两个月后才收到海外货款。这段期间最需要甚么？"
+      },
+      "options": [
+        {
+          "en": "Short-term bank credit",
+          "zh-HK": "銀行短期信貸",
+          "zh-CN": "银行短期信贷"
+        },
+        {
+          "en": "A new boundary survey",
+          "zh-HK": "新的邊界測量",
+          "zh-CN": "新的边界测量"
+        },
+        {
+          "en": "A deeper dry dock",
+          "zh-HK": "更深的乾船塢",
+          "zh-CN": "更深的干船坞"
+        },
+        {
+          "en": "A passenger ferry ticket",
+          "zh-HK": "客輪船票",
+          "zh-CN": "客轮船票"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A short loan lets the merchant pay suppliers while waiting for the buyer’s money.",
+        "zh-HK": "短期貸款讓商人在等待買家付款時先向供應商支付貨款。",
+        "zh-CN": "短期贷款让商人在等待买家付款时先向供应商支付货款。"
+      }
+    },
+    {
+      "id": "t8-apply-04",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "economy-livelihood",
+      "stem": {
+        "en": "Why do histories of the Star Ferry mention both 1888 and 1898?",
+        "zh-HK": "天星小輪的歷史為何同時提及1888年和1898年？",
+        "zh-CN": "天星小轮的历史为何同时提及1888年和1898年？"
+      },
+      "options": [
+        {
+          "en": "A service suspended in 1888 resumed in 1898.",
+          "zh-HK": "1888年停辦的航線於1898年復辦。",
+          "zh-CN": "1888年停办的航线于1898年复办。"
+        },
+        {
+          "en": "Both dates refer to the signing and ratification of a harbour treaty.",
+          "zh-HK": "兩個年份分別指海港條約的簽署和批准。",
+          "zh-CN": "两个年份分别指海港条约的签署和批准。"
+        },
+        {
+          "en": "The first date marks a railway opening and the second a ferry opening.",
+          "zh-HK": "前者是鐵路通車，後者是渡輪開航。",
+          "zh-CN": "前者是铁路通车，后者是渡轮开航。"
+        },
+        {
+          "en": "The service began before the new company took it over.",
+          "zh-HK": "航線早於新公司接手前已經營運。",
+          "zh-CN": "航线早于新公司接手前已经营运。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "The Kowloon Ferry service began in 1888. The Star Ferry Company took over in 1898.",
+        "zh-HK": "九龍小輪在1888年開辦服務，天星小輪公司於1898年接手。",
+        "zh-CN": "九龙小轮在1888年开办服务，天星小轮公司于1898年接手。"
+      }
+    },
+    {
+      "id": "t8-apply-05",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "local-organisations",
+      "stem": {
+        "en": "An ordinance for Tung Wah Hospital dates to 1870 and an opening notice to 1872. What explains the difference?",
+        "zh-HK": "東華醫院的條例訂於1870年，開院通告卻寫1872年。原因是甚麼？",
+        "zh-CN": "东华医院的条例订于1870年，开院通告却写1872年。原因是甚么？"
+      },
+      "options": [
+        {
+          "en": "The notices describe hospitals on different islands.",
+          "zh-HK": "兩份文件指不同島嶼的醫院。",
+          "zh-CN": "两份文件指不同岛屿的医院。"
+        },
+        {
+          "en": "One date must be a printing error.",
+          "zh-HK": "其中一年必定印錯。",
+          "zh-CN": "其中一年必定印错。"
+        },
+        {
+          "en": "The hospital closed permanently in 1870.",
+          "zh-HK": "醫院於1870年永久關閉。",
+          "zh-CN": "医院于1870年永久关闭。"
+        },
+        {
+          "en": "Legal incorporation preceded the start of hospital services.",
+          "zh-HK": "醫院先立案，後開院服務。",
+          "zh-CN": "医院先立案，后开院服务。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "An ordinance can give an institution legal status before its premises are ready for patients.",
+        "zh-HK": "條例可在院舍準備好接收病人前賦予機構法律地位。",
+        "zh-CN": "条例可在院舍准备好接收病人前赋予机构法律地位。"
+      }
+    },
+    {
+      "id": "t8-apply-06",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "local-organisations",
+      "stem": {
+        "en": "Which source best supplements an official photograph of street cleaning during the 1894 plague?",
+        "zh-HK": "哪項史料最適合補充1894年鼠疫期間清潔街道的官方照片？",
+        "zh-CN": "哪项史料最适合补充1894年鼠疫期间清洁街道的官方照片？"
+      },
+      "options": [
+        {
+          "en": "Another print of the same photograph",
+          "zh-HK": "同一張相的另一張印本",
+          "zh-CN": "同一张相的另一张印本"
+        },
+        {
+          "en": "A list of ships built in 1863",
+          "zh-HK": "1863年建造的船隻名單",
+          "zh-CN": "1863年建造的船只名单"
+        },
+        {
+          "en": "A resident’s account of a house inspection",
+          "zh-HK": "居民記述入屋巡查的經歷",
+          "zh-CN": "居民记述入屋巡查的经历"
+        },
+        {
+          "en": "A governor’s formal portrait",
+          "zh-HK": "港督的正式肖像",
+          "zh-CN": "港督的正式肖像"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A resident can describe fear, privacy and disruption inside homes that a street photograph leaves out.",
+        "zh-HK": "居民可描述街景照片未能呈現的恐懼、私隱和家居生活受到的干擾。",
+        "zh-CN": "居民可描述街景照片未能呈现的恐惧、私隐和家居生活受到的干扰。"
+      }
+    },
+    {
+      "id": "t8-apply-07",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "minorities",
+      "stem": {
+        "en": "Why was a comprador useful to a foreign trading firm considering a local customer’s request for credit?",
+        "zh-HK": "外商考慮向本地客戶提供信貸時，買辦有何作用？",
+        "zh-CN": "外商考虑向本地客户提供信贷时，买办有何作用？"
+      },
+      "options": [
+        {
+          "en": "Commanding the harbour patrol",
+          "zh-HK": "指揮海港巡邏隊",
+          "zh-CN": "指挥海港巡逻队"
+        },
+        {
+          "en": "Assessing the customer’s reputation through local contacts",
+          "zh-HK": "透過本地人脈了解客戶信譽",
+          "zh-CN": "透过本地人脉了解客户信誉"
+        },
+        {
+          "en": "Setting the government’s tax rates",
+          "zh-HK": "制定政府稅率",
+          "zh-CN": "制定政府税率"
+        },
+        {
+          "en": "Issuing British currency",
+          "zh-HK": "發行英國貨幣",
+          "zh-CN": "发行英国货币"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Local business knowledge helped firms judge whether a customer was likely to repay.",
+        "zh-HK": "熟悉本地商情有助公司判斷客戶能否還款。",
+        "zh-CN": "熟悉本地商情有助公司判断客户能否还款。"
+      }
+    },
+    {
+      "id": "t8-apply-08",
+      "topicId": "hong-kong-late-19th",
+      "grade": "s2",
+      "noteAnchor": "minorities",
+      "stem": {
+        "en": "What would best test whether a bilingual school helped pupils enter commercial careers?",
+        "zh-HK": "怎樣最能查證雙語學校有否幫助學生投身商界？",
+        "zh-CN": "怎样最能查证双语学校有否帮助学生投身商界？"
+      },
+      "options": [
+        {
+          "en": "Compare photographs of two classrooms.",
+          "zh-HK": "比較兩間課室的照片。",
+          "zh-CN": "比较两间课室的照片。"
+        },
+        {
+          "en": "Match pupil lists to later employment records.",
+          "zh-HK": "把學生名冊與日後就業紀錄配對。",
+          "zh-CN": "把学生名册与日后就业纪录配对。"
+        },
+        {
+          "en": "Measure the school building.",
+          "zh-HK": "量度校舍。",
+          "zh-CN": "量度校舍。"
+        },
+        {
+          "en": "Count the languages in a textbook title.",
+          "zh-HK": "點算課本書名使用的語言。",
+          "zh-CN": "点算课本书名使用的语言。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "School records identify pupils. Employment records show what work they later obtained.",
+        "zh-HK": "校方紀錄確定學生身分，就業紀錄則顯示其後從事的工作。",
+        "zh-CN": "校方纪录确定学生身分，就业纪录则显示其后从事的工作。"
+      }
     }
   ],
   "sets": [
@@ -3048,7 +4296,15 @@
         "t5-05",
         "t5-06",
         "t5-07",
-        "t5-08"
+        "t5-08",
+        "t5-apply-01",
+        "t5-apply-02",
+        "t5-apply-03",
+        "t5-apply-04",
+        "t5-apply-05",
+        "t5-apply-06",
+        "t5-apply-07",
+        "t5-apply-08"
       ]
     },
     {
@@ -3069,7 +4325,15 @@
         "t6-05",
         "t6-06",
         "t6-07",
-        "t6-08"
+        "t6-08",
+        "t6-apply-01",
+        "t6-apply-02",
+        "t6-apply-03",
+        "t6-apply-04",
+        "t6-apply-05",
+        "t6-apply-06",
+        "t6-apply-07",
+        "t6-apply-08"
       ]
     },
     {
@@ -3090,7 +4354,15 @@
         "t7-05",
         "t7-06",
         "t7-07",
-        "t7-08"
+        "t7-08",
+        "t7-apply-01",
+        "t7-apply-02",
+        "t7-apply-03",
+        "t7-apply-04",
+        "t7-apply-05",
+        "t7-apply-06",
+        "t7-apply-07",
+        "t7-apply-08"
       ]
     },
     {
@@ -3111,7 +4383,15 @@
         "t8-05",
         "t8-06",
         "t8-07",
-        "t8-08"
+        "t8-08",
+        "t8-apply-01",
+        "t8-apply-02",
+        "t8-apply-03",
+        "t8-apply-04",
+        "t8-apply-05",
+        "t8-apply-06",
+        "t8-apply-07",
+        "t8-apply-08"
       ]
     },
     {

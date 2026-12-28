@@ -662,6 +662,17 @@ for (const term of [...glossary,...s2Glossary,...s3Glossary]) {
 const items = [...questions,...s2Questions,...s3Questions,...bank.questions];
 if(new Set(items.map(q=>q.id)).size !== items.length) fail('Duplicate assessment id');
 for (const q of bank.questions) {
+  if (q.timeline?.skill === 'sequence') {
+    const years = q.timeline.eventIds.map(id => allDates.find(e => e.id === id && e.topicId === q.topicId)?.year);
+    for (const locale of LOCALES) {
+      for (const [index, label] of q.options.entries()) {
+        const order = label[locale].split(' → ').map(Number);
+        if (order.slice().sort().join() !== '1,2,3') fail('Invalid sequence option for ' + q.id);
+        const chronological = order.every((position, i) => !i || years[position-1] > years[order[i-1]-1]);
+        if (chronological !== (index === q.answer)) fail('Wrong sequence answer for ' + q.id);
+      }
+    }
+  }
   if (!chapters.find(c=>c.id===q.topicId)?.sections.some(s=>s.id===q.noteAnchor)) fail('Unknown note for '+q.id);
   if (!isLocalized(q.stem) || !isLocalized(q.explanation) || !q.options[q.answer] || LOCALES.some(l=>new Set(q.options.map(o=>o[l])).size!==4)) fail('Invalid exercise '+q.id);
 }
@@ -672,7 +683,7 @@ for (const [label, count, minimum] of [
   ['distinct picture sources', new Set(photos.map(p => p.sourceUrl)).size, 300],
   ['maps', atlas.length, 80], ['figures', people.length, 150],
   ['timeline', allDates.length, 300], ['diagrams', visuals.length, 80],
-  ['terms', allGradeGlossaryIds.length, 400], ['questions', items.length, 800],
+  ['terms', allGradeGlossaryIds.length, 400], ['questions', items.length, 1460],
 ]) {
   if (count < minimum) fail(`Expected at least ${minimum} ${label}, got ${count}`);
 }
@@ -693,9 +704,13 @@ for (const chapter of chapters) {
       if (!/^https:\/\//.test(task.url) || !['reading','source','question','answer'].every(k=>isLocalized(task[k]))) fail('Invalid investigation in ' + section.id);
     }
   }
+  const quiz = [...quizzes.sets, ...s2Quizzes.sets, ...s3Quizzes.sets].find(s => s.id === 'topic-' + chapter.id);
+  if (new Set(quiz?.questionIds).size < (chapter.id === 'human-needs' ? 32 : 16)) {
+    fail('Incomplete chapter self-check for ' + chapter.id);
+  }
   const investigations = chapter.sections.flatMap(s => s.investigations ?? []);
   if (!investigations.length) fail('Missing source enquiry in ' + chapter.id);
-  for (const [kind, minimum] of [['words', 4], ['dates', 4], ['sources', 4]]) {
+  for (const [kind, minimum] of [['words', 4], ['dates', 4], ['sources', 4], ['order', 10]]) {
     const set = bank.sets.find(s => s.id === kind + '-' + chapter.id);
     if (!set || set.questionIds.length < minimum) fail('Incomplete practice set ' + kind + '-' + chapter.id);
   }

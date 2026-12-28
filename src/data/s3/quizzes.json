@@ -3029,6 +3029,1254 @@
         "zh-CN": "维港天际线显示后来的金融城市。"
       },
       "pictureId": "victoria-harbour-finance"
+    },
+    {
+      "id": "t9-apply-01",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "pre-wwi-relations",
+      "stem": {
+        "en": "Why could a government’s defensive naval programme make war more likely?",
+        "zh-HK": "政府為防衞而擴建海軍，為何反而可能增加戰爭風險？",
+        "zh-CN": "政府为防衞而扩建海军，为何反而可能增加战争风险？"
+      },
+      "options": [
+        {
+          "en": "Rivals could read the build-up as a threat and rearm.",
+          "zh-HK": "對手可能視之為威脅並擴軍。",
+          "zh-CN": "对手可能视之为威胁并扩军。"
+        },
+        {
+          "en": "Rivals had to reduce their own fleets.",
+          "zh-HK": "對手必須削減艦隊。",
+          "zh-CN": "对手必须削减舰队。"
+        },
+        {
+          "en": "Naval spending ended competition over colonies.",
+          "zh-HK": "海軍開支令殖民競爭終止。",
+          "zh-CN": "海军开支令殖民竞争终止。"
+        },
+        {
+          "en": "New ships automatically cancelled alliances.",
+          "zh-HK": "新艦自動令同盟解散。",
+          "zh-CN": "新舰自动令同盟解散。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Each side could see its own policy as defensive while fearing the growing power of the other.",
+        "zh-HK": "雙方都可能視自身政策為防衞，同時害怕對方實力增長。",
+        "zh-CN": "双方都可能视自身政策为防衞，同时害怕对方实力增长。"
+      }
+    },
+    {
+      "id": "t9-apply-02",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "wwi-outbreak",
+      "stem": {
+        "en": "Why did railway timetables matter during the July Crisis?",
+        "zh-HK": "鐵路時間表在七月危機期間為何重要？",
+        "zh-CN": "铁路时间表在七月危机期间为何重要？"
+      },
+      "options": [
+        {
+          "en": "All governments shared a single mobilisation timetable.",
+          "zh-HK": "各國政府共用一份動員時間表。",
+          "zh-CN": "各国政府共用一份动员时间表。"
+        },
+        {
+          "en": "Commanders feared delays would give rivals a head start.",
+          "zh-HK": "指揮官擔心延誤會讓對方搶佔先機。",
+          "zh-CN": "指挥官担心延误会让对方抢占先机。"
+        },
+        {
+          "en": "Military trains could only use tracks in neutral countries.",
+          "zh-HK": "軍用列車只能使用中立國的鐵路。",
+          "zh-CN": "军用列车只能使用中立国的铁路。"
+        },
+        {
+          "en": "Railway companies negotiated the deadlines in diplomatic demands.",
+          "zh-HK": "鐵路公司商議外交要求的最後期限。",
+          "zh-CN": "铁路公司商议外交要求的最后期限。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Moving large armies depended on carefully timed trains. Pressure to act quickly narrowed the time available for diplomacy.",
+        "zh-HK": "大軍調動依靠嚴密的列車時間表。迅速行動的壓力縮短外交斡旋時間。",
+        "zh-CN": "大军调动依靠严密的列车时间表。迅速行动的压力缩短外交斡旋时间。"
+      }
+    },
+    {
+      "id": "t9-apply-03",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "versailles-interwar",
+      "stem": {
+        "en": "Why should a student distinguish 1919 from 1921 when discussing German reparations?",
+        "zh-HK": "討論德國賠款時，為何須分清1919年和1921年？",
+        "zh-CN": "讨论德国赔款时，为何须分清1919年和1921年？"
+      },
+      "options": [
+        {
+          "en": "Germany had to pay the entire sum in each year.",
+          "zh-HK": "德國須在兩年各付清全數。",
+          "zh-CN": "德国须在两年各付清全数。"
+        },
+        {
+          "en": "Payments had ended before peace terms were signed.",
+          "zh-HK": "和約簽署前賠款已付清。",
+          "zh-CN": "和约签署前赔款已付清。"
+        },
+        {
+          "en": "The peace conference began only in 1921.",
+          "zh-HK": "和會到1921年才開始。",
+          "zh-CN": "和会到1921年才开始。"
+        },
+        {
+          "en": "Liability was established before the amount was fixed.",
+          "zh-HK": "賠償責任先確立，金額其後才釐定。",
+          "zh-CN": "赔偿责任先确立，金额其后才厘定。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "The Versailles settlement established responsibility in 1919. The total was specified in 1921.",
+        "zh-HK": "凡爾賽和約於1919年確立責任，總額於1921年釐定。",
+        "zh-CN": "凡尔赛和约于1919年确立责任，总额于1921年厘定。"
+      }
+    },
+    {
+      "id": "t9-apply-04",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "versailles-interwar",
+      "stem": {
+        "en": "Why could a banking collapse in the United States damage factories in Germany?",
+        "zh-HK": "美國銀行倒閉為何可能打擊德國工廠？",
+        "zh-CN": "美国银行倒闭为何可能打击德国工厂？"
+      },
+      "options": [
+        {
+          "en": "German factories paid no wages before the crisis.",
+          "zh-HK": "危機前德國工廠不用支付工資。",
+          "zh-CN": "危机前德国工厂不用支付工资。"
+        },
+        {
+          "en": "German companies were all US government property.",
+          "zh-HK": "德國公司全屬美國政府所有。",
+          "zh-CN": "德国公司全属美国政府所有。"
+        },
+        {
+          "en": "US lenders could withdraw credit German firms relied on.",
+          "zh-HK": "美國債權人可能收回德國企業依賴的信貸。",
+          "zh-CN": "美国债权人可能收回德国企业依赖的信贷。"
+        },
+        {
+          "en": "Factories no longer needed to borrow.",
+          "zh-HK": "工廠毋須再借貸。",
+          "zh-CN": "工厂毋须再借贷。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Cross-border lending connected economies. A loss of credit could force firms to cut production and jobs.",
+        "zh-HK": "跨境借貸連繫各國經濟。信貸減少可迫使企業削減生產和職位。",
+        "zh-CN": "跨境借贷连系各国经济。信贷减少可迫使企业削减生产和职位。"
+      }
+    },
+    {
+      "id": "t9-apply-05",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "totalitarianism-wwii",
+      "stem": {
+        "en": "A caption calls the paper Chamberlain displayed on returning from Munich the Munich Agreement. What should be checked?",
+        "zh-HK": "圖片說明稱張伯倫從慕尼黑回國時展示的是慕尼黑協定。應查核甚麼？",
+        "zh-CN": "图片说明称张伯伦从慕尼黑回国时展示的是慕尼黑协定。应查核甚么？"
+      },
+      "options": [
+        {
+          "en": "The aeroplane’s ticket price",
+          "zh-HK": "機票價格",
+          "zh-CN": "机票价格"
+        },
+        {
+          "en": "The document’s signatories and wording",
+          "zh-HK": "文件的簽署人和內容",
+          "zh-CN": "文件的签署人和内容"
+        },
+        {
+          "en": "The number of people at the airport",
+          "zh-HK": "機場的人數",
+          "zh-CN": "机场的人数"
+        },
+        {
+          "en": "The camera manufacturer",
+          "zh-HK": "相機製造商",
+          "zh-CN": "相机制造商"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "He displayed a separate Anglo-German declaration. Comparing signatures and wording distinguishes the two documents.",
+        "zh-HK": "他展示的是另一份英德宣言。比較署名和內容可分辨兩份文件。",
+        "zh-CN": "他展示的是另一份英德宣言。比较署名和内容可分辨两份文件。"
+      }
+    },
+    {
+      "id": "t9-apply-06",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "decolonisation",
+      "stem": {
+        "en": "Why did states with different Cold War loyalties cooperate at Bandung?",
+        "zh-HK": "冷戰立場不同的國家為何在萬隆合作？",
+        "zh-CN": "冷战立场不同的国家为何在万隆合作？"
+      },
+      "options": [
+        {
+          "en": "They shared opposition to colonial rule and racial discrimination.",
+          "zh-HK": "它們共同反對殖民統治和種族歧視。",
+          "zh-CN": "它们共同反对殖民统治和种族歧视。"
+        },
+        {
+          "en": "They had all accepted a single military command.",
+          "zh-HK": "它們已接受統一軍事指揮。",
+          "zh-CN": "它们已接受统一军事指挥。"
+        },
+        {
+          "en": "They supported a common scheme for European control of Asian trade.",
+          "zh-HK": "它們支持由歐洲控制亞洲貿易的共同計劃。",
+          "zh-CN": "它们支持由欧洲控制亚洲贸易的共同计划。"
+        },
+        {
+          "en": "They had all pledged to join the same Cold War bloc.",
+          "zh-HK": "它們均承諾加入同一冷戰陣營。",
+          "zh-CN": "它们均承诺加入同一冷战阵营。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Agreement on anti-colonial aims allowed cooperation despite differences over relations with the superpowers.",
+        "zh-HK": "反殖民目標的共識使各國即使對超級大國的態度不同也能合作。",
+        "zh-CN": "反殖民目标的共识使各国即使对超级大国的态度不同也能合作。"
+      }
+    },
+    {
+      "id": "t9-apply-07",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "wars-inventions",
+      "stem": {
+        "en": "Why did discovering penicillin fail to provide an immediate supply for wartime hospitals?",
+        "zh-HK": "為何發現青霉素後，戰地醫院仍未能立即大量使用？",
+        "zh-CN": "为何发现青霉素后，战地医院仍未能立即大量使用？"
+      },
+      "options": [
+        {
+          "en": "The mould was first observed after the war ended.",
+          "zh-HK": "黴菌在戰後才首次被發現。",
+          "zh-CN": "霉菌在战后才首次被发现。"
+        },
+        {
+          "en": "The original mould produced enough for hospitals without further processing.",
+          "zh-HK": "原有黴菌毋須加工便能滿足醫院需求。",
+          "zh-CN": "原有霉菌毋须加工便能满足医院需求。"
+        },
+        {
+          "en": "Purification, testing and mass production took time.",
+          "zh-HK": "提純、測試和大量生產需要時間。",
+          "zh-CN": "提纯、测试和大量生产需要时间。"
+        },
+        {
+          "en": "The drug had to work against viruses before it could be used on bacteria.",
+          "zh-HK": "藥物須先能對付病毒才能用於細菌感染。",
+          "zh-CN": "药物须先能对付病毒才能用于细菌感染。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Researchers and manufacturers had to turn a laboratory observation into a reliable treatment at scale.",
+        "zh-HK": "研究人員和廠商須把實驗室觀察轉化為能大量供應的可靠療法。",
+        "zh-CN": "研究人员和厂商须把实验室观察转化为能大量供应的可靠疗法。"
+      }
+    },
+    {
+      "id": "t9-apply-08",
+      "topicId": "two-world-wars",
+      "grade": "s3",
+      "noteAnchor": "holocaust",
+      "stem": {
+        "en": "What can a deportation list and a survivor’s testimony establish together more fully than either alone?",
+        "zh-HK": "強制遣送名單與倖存者證詞合用，比單用其中一項更能說明甚麼？",
+        "zh-CN": "强制遣送名单与幸存者证词合用，比单用其中一项更能说明甚么？"
+      },
+      "options": [
+        {
+          "en": "The complete death toll across Europe",
+          "zh-HK": "全歐洲的死亡總數",
+          "zh-CN": "全欧洲的死亡总数"
+        },
+        {
+          "en": "How every victim felt at every stage",
+          "zh-HK": "每位受害者在各階段的感受",
+          "zh-CN": "每位受害者在各阶段的感受"
+        },
+        {
+          "en": "The motives of every official involved",
+          "zh-HK": "所有參與官員的動機",
+          "zh-CN": "所有参与官员的动机"
+        },
+        {
+          "en": "How an administrative order affected individual lives",
+          "zh-HK": "行政命令如何影響個人生活",
+          "zh-CN": "行政命令如何影响个人生活"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "A list can identify people and dates. Testimony can explain coercion and experiences omitted from official entries.",
+        "zh-HK": "名單可確認人名和日期，證詞可補充官方紀錄遺漏的脅迫和遭遇。",
+        "zh-CN": "名单可确认人名和日期，证词可补充官方纪录遗漏的胁迫和遭遇。"
+      }
+    },
+    {
+      "id": "t10-apply-01",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-causes",
+      "stem": {
+        "en": "Why did Soviet control of Eastern Europe deepen mistrust after 1945?",
+        "zh-HK": "為何蘇聯控制東歐加深了戰後的猜疑？",
+        "zh-CN": "为何苏联控制东欧加深了战后的猜疑？"
+      },
+      "options": [
+        {
+          "en": "All sides agreed on free elections in practice.",
+          "zh-HK": "各方在實行自由選舉方面意見一致。",
+          "zh-CN": "各方在实行自由选举方面意见一致。"
+        },
+        {
+          "en": "The US had joined the Warsaw Pact.",
+          "zh-HK": "美國已加入華沙公約組織。",
+          "zh-CN": "美国已加入华沙公约组织。"
+        },
+        {
+          "en": "The Soviet Union had withdrawn from Europe.",
+          "zh-HK": "蘇聯已撤出歐洲。",
+          "zh-CN": "苏联已撤出欧洲。"
+        },
+        {
+          "en": "Moscow saw protection where Western leaders saw expansion.",
+          "zh-HK": "莫斯科視之為自保，西方領袖卻視之為擴張。",
+          "zh-CN": "莫斯科视之为自保，西方领袖却视之为扩张。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Soviet leaders wanted friendly neighbours after invasion. Pressure on opposition parties alarmed the West.",
+        "zh-HK": "蘇聯遇襲後希望鄰國友好，向反對派施壓卻令西方不安。",
+        "zh-CN": "苏联遇袭后希望邻国友好，向反对派施压却令西方不安。"
+      }
+    },
+    {
+      "id": "t10-apply-02",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-causes",
+      "stem": {
+        "en": "Why did the Western powers choose an airlift during the Berlin Blockade?",
+        "zh-HK": "柏林封鎖期間，西方國家為何採用空運？",
+        "zh-CN": "柏林封锁期间，西方国家为何采用空运？"
+      },
+      "options": [
+        {
+          "en": "The western sectors shared a land border with West Germany.",
+          "zh-HK": "柏林西部各區與西德有共同陸地邊界。",
+          "zh-CN": "柏林西部各区与西德有共同陆地边界。"
+        },
+        {
+          "en": "Air corridors allowed supplies to bypass blocked land routes.",
+          "zh-HK": "空中走廊可繞過被封鎖的陸路運送物資。",
+          "zh-CN": "空中走廊可绕过被封锁的陆路运送物资。"
+        },
+        {
+          "en": "Supplies arrived directly by ocean-going ships.",
+          "zh-HK": "遠洋船舶可直達運送物資。",
+          "zh-CN": "远洋船舶可直达运送物资。"
+        },
+        {
+          "en": "The blockade applied only to flights from the East.",
+          "zh-HK": "封鎖只針對來自東方的航班。",
+          "zh-CN": "封锁只针对来自东方的航班。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Flying in food and fuel kept the city supplied without forcing a land convoy through Soviet positions.",
+        "zh-HK": "空運糧食和燃料維持城市供應，避免車隊強闖蘇軍陣地。",
+        "zh-CN": "空运粮食和燃料维持城市供应，避免车队强闯苏军阵地。"
+      }
+    },
+    {
+      "id": "t10-apply-03",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-developments",
+      "stem": {
+        "en": "Which change most directly explains China’s entry into the Korean War in 1950?",
+        "zh-HK": "哪項變化最直接解釋中國於1950年參加韓戰？",
+        "zh-CN": "哪项变化最直接解释中国于1950年参加韩战？"
+      },
+      "options": [
+        {
+          "en": "Japan surrendered to the Allies.",
+          "zh-HK": "日本向盟軍投降。",
+          "zh-CN": "日本向盟军投降。"
+        },
+        {
+          "en": "US troops withdrew from Vietnam.",
+          "zh-HK": "美軍撤出越南。",
+          "zh-CN": "美军撤出越南。"
+        },
+        {
+          "en": "UN forces advanced towards the Chinese border.",
+          "zh-HK": "聯合國軍向中國邊境推進。",
+          "zh-CN": "联合国军向中国边境推进。"
+        },
+        {
+          "en": "The armistice created a demilitarised zone.",
+          "zh-HK": "停戰協定設立非軍事區。",
+          "zh-CN": "停战协定设立非军事区。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The advance towards the Yalu after the Inchon landing brought fighting close to China’s frontier.",
+        "zh-HK": "仁川登陸後聯合國軍向鴨綠江推進，戰火逼近中國邊境。",
+        "zh-CN": "仁川登陆后联合国军向鸭绿江推进，战火逼近中国边境。"
+      }
+    },
+    {
+      "id": "t10-apply-04",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-developments",
+      "stem": {
+        "en": "Why might a US newspaper in October 1962 understate American concessions over Cuba?",
+        "zh-HK": "為何1962年十月的美國報章可能低估美方在古巴危機中的讓步？",
+        "zh-CN": "为何1962年十月的美国报章可能低估美方在古巴危机中的让步？"
+      },
+      "options": [
+        {
+          "en": "Cuba had already joined NATO.",
+          "zh-HK": "古巴早已加入北約。",
+          "zh-CN": "古巴早已加入北约。"
+        },
+        {
+          "en": "The assurance about missiles in Turkey was private.",
+          "zh-HK": "關於土耳其導彈的保證是私下作出的。",
+          "zh-CN": "关于土耳其导弹的保证是私下作出的。"
+        },
+        {
+          "en": "All negotiations took place on television.",
+          "zh-HK": "所有談判均在電視上進行。",
+          "zh-CN": "所有谈判均在电视上进行。"
+        },
+        {
+          "en": "US missiles were never stationed in Turkey.",
+          "zh-HK": "美國從未在土耳其部署導彈。",
+          "zh-CN": "美国从未在土耳其部署导弹。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A later diplomatic account reveals the private assurance that contemporary readers could easily miss.",
+        "zh-HK": "後來公開的外交紀錄揭示當時讀者難以得知的私下保證。",
+        "zh-CN": "后来公开的外交纪录揭示当时读者难以得知的私下保证。"
+      }
+    },
+    {
+      "id": "t10-apply-05",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-developments",
+      "stem": {
+        "en": "How could the Tet Offensive damage US confidence despite heavy communist losses?",
+        "zh-HK": "春節攻勢中共產黨軍隊損失慘重，為何仍能打擊美國信心？",
+        "zh-CN": "春节攻势中共产党军队损失惨重，为何仍能打击美国信心？"
+      },
+      "options": [
+        {
+          "en": "The US had no troops in Vietnam.",
+          "zh-HK": "美國沒有派兵到越南。",
+          "zh-CN": "美国没有派兵到越南。"
+        },
+        {
+          "en": "Saigon fell permanently during the offensive.",
+          "zh-HK": "西貢在攻勢中永久失守。",
+          "zh-CN": "西贡在攻势中永久失守。"
+        },
+        {
+          "en": "The scale of attacks contradicted claims that victory was near.",
+          "zh-HK": "襲擊規模與勝利在望的說法矛盾。",
+          "zh-CN": "袭击规模与胜利在望的说法矛盾。"
+        },
+        {
+          "en": "The offensive ended the war in 1968.",
+          "zh-HK": "攻勢使戰爭在1968年結束。",
+          "zh-CN": "攻势使战争在1968年结束。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Attacks in many cities challenged official accounts of progress. Military losses and political impact could differ.",
+        "zh-HK": "多座城市遇襲令公眾質疑官方戰況報告。軍事損失和政治影響可以不同。",
+        "zh-CN": "多座城市遇袭令公众质疑官方战况报告。军事损失和政治影响可以不同。"
+      }
+    },
+    {
+      "id": "t10-apply-06",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "end-and-post",
+      "stem": {
+        "en": "Which date best marks the end of Germany’s division into two states?",
+        "zh-HK": "哪一年最適合標誌德國分裂為兩個國家的局面結束？",
+        "zh-CN": "哪一年最适合标志德国分裂为两个国家的局面结束？"
+      },
+      "options": [
+        {
+          "en": "1990",
+          "zh-HK": "1990年",
+          "zh-CN": "1990年"
+        },
+        {
+          "en": "1989",
+          "zh-HK": "1989年",
+          "zh-CN": "1989年"
+        },
+        {
+          "en": "1991",
+          "zh-HK": "1991年",
+          "zh-CN": "1991年"
+        },
+        {
+          "en": "1961",
+          "zh-HK": "1961年",
+          "zh-CN": "1961年"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The wall opened in 1989. Formal reunification followed on 3 October 1990, before the Soviet Union dissolved.",
+        "zh-HK": "圍牆於1989年開放，德國在1990年十月三日正式統一，早於蘇聯解體。",
+        "zh-CN": "围墙于1989年开放，德国在1990年十月三日正式统一，早于苏联解体。"
+      }
+    },
+    {
+      "id": "t10-apply-07",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "end-and-post",
+      "stem": {
+        "en": "What helped the Security Council authorise force against Iraq in 1990?",
+        "zh-HK": "甚麼因素有助安理會在1990年授權對伊拉克使用武力？",
+        "zh-CN": "甚么因素有助安理会在1990年授权对伊拉克使用武力？"
+      },
+      "options": [
+        {
+          "en": "All permanent members lost their vetoes.",
+          "zh-HK": "所有常任理事國失去否決權。",
+          "zh-CN": "所有常任理事国失去否决权。"
+        },
+        {
+          "en": "Kuwait had joined the Warsaw Pact.",
+          "zh-HK": "科威特加入了華沙公約組織。",
+          "zh-CN": "科威特加入了华沙公约组织。"
+        },
+        {
+          "en": "The UN had abolished the Security Council.",
+          "zh-HK": "聯合國已廢除安理會。",
+          "zh-CN": "联合国已废除安理会。"
+        },
+        {
+          "en": "Both the US and the Soviet Union supported the resolution.",
+          "zh-HK": "美蘇均支持決議。",
+          "zh-CN": "美苏均支持决议。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Superpower agreement removed a frequent obstacle to action. Resolution 678 set a deadline for Iraqi compliance.",
+        "zh-HK": "兩大國達成共識，消除常見的行動障礙。第678號決議設下伊拉克履行要求的限期。",
+        "zh-CN": "两大国达成共识，消除常见的行动障碍。第678号决议设下伊拉克履行要求的限期。"
+      }
+    },
+    {
+      "id": "t10-apply-08",
+      "topicId": "cold-war",
+      "grade": "s3",
+      "noteAnchor": "cold-war-leaders",
+      "stem": {
+        "en": "Which consequence of greater openness weakened Gorbachev’s control?",
+        "zh-HK": "開放政策的哪項後果削弱了戈爾巴喬夫的控制力？",
+        "zh-CN": "开放政策的哪项后果削弱了戈尔巴乔夫的控制力？"
+      },
+      "options": [
+        {
+          "en": "Critics gained a public platform to challenge central policies.",
+          "zh-HK": "批評者取得公開質疑中央政策的平台。",
+          "zh-CN": "批评者取得公开质疑中央政策的平台。"
+        },
+        {
+          "en": "Republican leaders lost their independent electoral support.",
+          "zh-HK": "加盟共和國領袖失去獨立的選民支持。",
+          "zh-CN": "加盟共和国领袖失去独立的选民支持。"
+        },
+        {
+          "en": "Elections became less competitive.",
+          "zh-HK": "選舉競爭減少。",
+          "zh-CN": "选举竞争减少。"
+        },
+        {
+          "en": "Public discussion of shortages ended.",
+          "zh-HK": "民眾停止討論物資短缺。",
+          "zh-CN": "民众停止讨论物资短缺。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Openness encouraged discussion of problems and gave opponents opportunities to mobilise support.",
+        "zh-HK": "開放鼓勵討論問題，也讓反對者有機會動員支持。",
+        "zh-CN": "开放鼓励讨论问题，也让反对者有机会动员支持。"
+      }
+    },
+    {
+      "id": "t11-apply-01",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "cooperation-background",
+      "stem": {
+        "en": "Why did leaving oil out of sanctions against Italy weaken the League’s response in 1935?",
+        "zh-HK": "1935年國聯制裁意大利時沒有包括石油，為何削弱了制裁作用？",
+        "zh-CN": "1935年国联制裁意大利时没有包括石油，为何削弱了制裁作用？"
+      },
+      "options": [
+        {
+          "en": "Italy’s membership made it exempt from economic sanctions.",
+          "zh-HK": "意大利的會員身分使它獲豁免經濟制裁。",
+          "zh-CN": "意大利的会员身分使它获豁免经济制裁。"
+        },
+        {
+          "en": "Italy could still obtain fuel for military operations.",
+          "zh-HK": "意大利仍能取得軍事行動所需的燃料。",
+          "zh-CN": "意大利仍能取得军事行动所需的燃料。"
+        },
+        {
+          "en": "The sanctions forced Italy to obtain all fuel from Ethiopia.",
+          "zh-HK": "制裁迫使意大利完全依靠埃塞俄比亞供應燃料。",
+          "zh-CN": "制裁迫使意大利完全依靠埃塞俄比亚供应燃料。"
+        },
+        {
+          "en": "The sanctions covered only Ethiopia’s exports.",
+          "zh-HK": "制裁只涵蓋埃塞俄比亞的出口。",
+          "zh-CN": "制裁只涵盖埃塞俄比亚的出口。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A vital supply remained available, limiting the economic pressure on the invading power.",
+        "zh-HK": "重要物資仍可供應，限制了對侵略國的經濟壓力。",
+        "zh-CN": "重要物资仍可供应，限制了对侵略国的经济压力。"
+      }
+    },
+    {
+      "id": "t11-apply-02",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "cooperation-background",
+      "stem": {
+        "en": "Why did UN founders accept the risk of deadlock created by a veto?",
+        "zh-HK": "聯合國創立者為何接受否決權造成僵局的風險？",
+        "zh-CN": "联合国创立者为何接受否决权造成僵局的风险？"
+      },
+      "options": [
+        {
+          "en": "They wanted the major powers to remain involved.",
+          "zh-HK": "希望主要強國繼續參與。",
+          "zh-CN": "希望主要强国继续参与。"
+        },
+        {
+          "en": "They intended to remove the Security Council.",
+          "zh-HK": "準備廢除安理會。",
+          "zh-CN": "准备废除安理会。"
+        },
+        {
+          "en": "They wanted all votes to be secret.",
+          "zh-HK": "希望所有表決都採用秘密投票。",
+          "zh-CN": "希望所有表决都采用秘密投票。"
+        },
+        {
+          "en": "They wanted every member to have a veto.",
+          "zh-HK": "希望每個會員國都有否決權。",
+          "zh-CN": "希望每个会员国都有否决权。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Special powers made participation more attractive to major states whose cooperation mattered for security.",
+        "zh-HK": "特權使對國際安全舉足輕重的大國更願意參與。",
+        "zh-CN": "特权使对国际安全举足轻重的大国更愿意参与。"
+      }
+    },
+    {
+      "id": "t11-apply-03",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "A substantive Security Council proposal receives 14 votes in favour. One permanent member votes against. What happens?",
+        "zh-HK": "安理會一項實質議案獲14票贊成，一個常任理事國投反對票。結果如何？",
+        "zh-CN": "安理会一项实质议案获14票赞成，一个常任理事国投反对票。结果如何？"
+      },
+      "options": [
+        {
+          "en": "The Secretary-General casts a deciding vote.",
+          "zh-HK": "秘書長投決定票。",
+          "zh-CN": "秘书长投决定票。"
+        },
+        {
+          "en": "The 14 votes automatically override the objection.",
+          "zh-HK": "14票自動推翻反對票。",
+          "zh-CN": "14票自动推翻反对票。"
+        },
+        {
+          "en": "The proposal fails because of the veto.",
+          "zh-HK": "議案因否決權而未獲通過。",
+          "zh-CN": "议案因否决权而未获通过。"
+        },
+        {
+          "en": "It becomes a treaty automatically.",
+          "zh-HK": "議案自動成為條約。",
+          "zh-CN": "议案自动成为条约。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A negative vote by a permanent member blocks a substantive resolution even with more than nine votes in favour.",
+        "zh-HK": "常任理事國投反對票可否決實質議案，即使贊成票超過九票亦然。",
+        "zh-CN": "常任理事国投反对票可否决实质议案，即使赞成票超过九票亦然。"
+      }
+    },
+    {
+      "id": "t11-apply-04",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "In the General Assembly, how many votes do two small member states have together compared with one large member state?",
+        "zh-HK": "在聯合國大會，兩個小會員國合計的票數與一個大會員國相比如何？",
+        "zh-CN": "在联合国大会，两个小会员国合计的票数与一个大会员国相比如何？"
+      },
+      "options": [
+        {
+          "en": "It depends on financial contributions.",
+          "zh-HK": "視乎會費而定。",
+          "zh-CN": "视乎会费而定。"
+        },
+        {
+          "en": "Two votes against one",
+          "zh-HK": "兩票對一票",
+          "zh-CN": "两票对一票"
+        },
+        {
+          "en": "One vote against two",
+          "zh-HK": "一票對兩票",
+          "zh-CN": "一票对两票"
+        },
+        {
+          "en": "It depends on population.",
+          "zh-HK": "視乎人口而定。",
+          "zh-CN": "视乎人口而定。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Each member has one General Assembly vote regardless of population or contribution.",
+        "zh-HK": "大會每個會員國各有一票，與人口或會費無關。",
+        "zh-CN": "大会每个会员国各有一票，与人口或会费无关。"
+      }
+    },
+    {
+      "id": "t11-apply-05",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "Which finding would best show that a buffer zone reduced armed clashes?",
+        "zh-HK": "哪項資料最能顯示緩衝區減少了武裝衝突？",
+        "zh-CN": "哪项资料最能显示缓冲区减少了武装冲突？"
+      },
+      "options": [
+        {
+          "en": "The number of flags at UN headquarters",
+          "zh-HK": "聯合國總部的旗幟數目",
+          "zh-CN": "联合国总部的旗帜数目"
+        },
+        {
+          "en": "A photograph of a warning sign",
+          "zh-HK": "一張警告牌照片",
+          "zh-CN": "一张警告牌照片"
+        },
+        {
+          "en": "The length of the founding treaty",
+          "zh-HK": "創立條約的篇幅",
+          "zh-CN": "创立条约的篇幅"
+        },
+        {
+          "en": "Comparable incident reports from before and after deployment",
+          "zh-HK": "部署前後可比較的衝突報告",
+          "zh-CN": "部署前后可比较的冲突报告"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Incident counts over equal periods can show change. A sign confirms a restriction but gives no measure of its effect.",
+        "zh-HK": "比較相同時段的衝突次數可顯示變化。標誌能證明有限制，卻無法量度成效。",
+        "zh-CN": "比较相同时段的冲突次数可显示变化。标志能证明有限制，却无法量度成效。"
+      }
+    },
+    {
+      "id": "t11-apply-06",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "united-nations",
+      "stem": {
+        "en": "Why did the global smallpox campaign depend on local health workers?",
+        "zh-HK": "全球根除天花計劃為何依賴地方醫護人員？",
+        "zh-CN": "全球根除天花计划为何依赖地方医护人员？"
+      },
+      "options": [
+        {
+          "en": "They could identify cases and reach nearby communities.",
+          "zh-HK": "他們可識別病例並接觸附近社群。",
+          "zh-CN": "他们可识别病例并接触附近社群。"
+        },
+        {
+          "en": "They could certify global eradication from a single district’s figures.",
+          "zh-HK": "他們可用一區的數字確認全球已根除天花。",
+          "zh-CN": "他们可用一区的数字确认全球已根除天花。"
+        },
+        {
+          "en": "They could assume unreported areas had no cases.",
+          "zh-HK": "他們可假定沒有通報的地區就沒有病例。",
+          "zh-CN": "他们可假定没有通报的地区就没有病例。"
+        },
+        {
+          "en": "They could replace international reporting with local estimates.",
+          "zh-HK": "他們可用地方估算取代國際通報。",
+          "zh-CN": "他们可用地方估算取代国际通报。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "International coordination relied on local reporting and vaccination to interrupt transmission.",
+        "zh-HK": "國際協調須依靠地方通報及疫苗接種來阻截傳播。",
+        "zh-CN": "国际协调须依靠地方通报及疫苗接种来阻截传播。"
+      }
+    },
+    {
+      "id": "t11-apply-07",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "regional-ngos",
+      "stem": {
+        "en": "Why were coal and steel chosen for early European integration?",
+        "zh-HK": "歐洲早期一體化為何選擇煤和鋼？",
+        "zh-CN": "欧洲早期一体化为何选择煤和钢？"
+      },
+      "options": [
+        {
+          "en": "Both were produced only outside Europe.",
+          "zh-HK": "兩者都只在歐洲以外生產。",
+          "zh-CN": "两者都只在欧洲以外生产。"
+        },
+        {
+          "en": "Neither could be traded across borders.",
+          "zh-HK": "兩者都不能跨境交易。",
+          "zh-CN": "两者都不能跨境交易。"
+        },
+        {
+          "en": "They had no military use.",
+          "zh-HK": "兩者均無軍事用途。",
+          "zh-CN": "两者均无军事用途。"
+        },
+        {
+          "en": "Both were essential to industry and armaments.",
+          "zh-HK": "兩者都是工業及軍備生產的要素。",
+          "zh-CN": "两者都是工业及军备生产的要素。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Joint oversight supported reconstruction and made secret rearmament more difficult.",
+        "zh-HK": "共同監管有助重建，亦令秘密重整軍備更困難。",
+        "zh-CN": "共同监管有助重建，亦令秘密重整军备更困难。"
+      }
+    },
+    {
+      "id": "t11-apply-08",
+      "topicId": "international-cooperation",
+      "grade": "s3",
+      "noteAnchor": "regional-ngos",
+      "stem": {
+        "en": "What change did Vietnam’s entry into ASEAN in 1995 illustrate?",
+        "zh-HK": "越南在1995年加入東盟反映甚麼轉變？",
+        "zh-CN": "越南在1995年加入东盟反映甚么转变？"
+      },
+      "options": [
+        {
+          "en": "Joining required members to adopt one currency.",
+          "zh-HK": "加入東盟須採用單一貨幣。",
+          "zh-CN": "加入东盟须采用单一货币。"
+        },
+        {
+          "en": "ASEAN membership required a single military alliance.",
+          "zh-HK": "東盟要求會員國加入單一軍事同盟。",
+          "zh-CN": "东盟要求会员国加入单一军事同盟。"
+        },
+        {
+          "en": "Former regional opponents could enter the same forum.",
+          "zh-HK": "昔日區內對手可以加入同一平台。",
+          "zh-CN": "昔日区内对手可以加入同一平台。"
+        },
+        {
+          "en": "ASEAN began replacing its founding states with new members.",
+          "zh-HK": "東盟開始以新成員取代創始成員。",
+          "zh-CN": "东盟开始以新成员取代创始成员。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The end of the Cold War opened opportunities for regular consultation across former divisions.",
+        "zh-HK": "冷戰結束為昔日分屬不同陣營的國家提供定期磋商機會。",
+        "zh-CN": "冷战结束为昔日分属不同阵营的国家提供定期磋商机会。"
+      }
+    },
+    {
+      "id": "t12-apply-01",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "interwar-hk",
+      "stem": {
+        "en": "How could a strike in Hong Kong affect businesses in Guangzhou in the 1920s?",
+        "zh-HK": "1920年代香港的罷工如何影響廣州商戶？",
+        "zh-CN": "1920年代香港的罢工如何影响广州商户？"
+      },
+      "options": [
+        {
+          "en": "Hong Kong officials set wages in both cities.",
+          "zh-HK": "香港官員決定兩市的工資。",
+          "zh-CN": "香港官员决定两市的工资。"
+        },
+        {
+          "en": "Workers and cargo moved regularly between the ports.",
+          "zh-HK": "工人和貨物經常往來兩地港口。",
+          "zh-CN": "工人和货物经常往来两地港口。"
+        },
+        {
+          "en": "Guangzhou merchants had to hire only Hong Kong seamen.",
+          "zh-HK": "廣州商戶只准聘用香港海員。",
+          "zh-CN": "广州商户只准聘用香港海员。"
+        },
+        {
+          "en": "The two cities shared one municipal council.",
+          "zh-HK": "兩市共用同一市議會。",
+          "zh-CN": "两市共用同一市议会。"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Disruption to transport, labour and orders could spread along existing trade links.",
+        "zh-HK": "運輸、人力和訂單受阻可沿原有商貿網絡波及另一地。",
+        "zh-CN": "运输、人力和订单受阻可沿原有商贸网络波及另一地。"
+      }
+    },
+    {
+      "id": "t12-apply-02",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "japanese-occupation",
+      "stem": {
+        "en": "Why can a fall in Hong Kong’s wartime population exceed the number of deaths?",
+        "zh-HK": "為何戰時香港人口減幅可大於死亡人數？",
+        "zh-CN": "为何战时香港人口减幅可大于死亡人数？"
+      },
+      "options": [
+        {
+          "en": "A population count automatically excludes everyone born elsewhere.",
+          "zh-HK": "人口統計自動排除所有外地出生者。",
+          "zh-CN": "人口统计自动排除所有外地出生者。"
+        },
+        {
+          "en": "Every decline in births must be counted as a death.",
+          "zh-HK": "每次出生減少都須當作死亡計算。",
+          "zh-CN": "每次出生减少都须当作死亡计算。"
+        },
+        {
+          "en": "Residents entering Hong Kong reduced the total population.",
+          "zh-HK": "入境居民令總人口下降。",
+          "zh-CN": "入境居民令总人口下降。"
+        },
+        {
+          "en": "Residents also fled or were forced to leave.",
+          "zh-HK": "居民亦有逃難或被迫離境。",
+          "zh-CN": "居民亦有逃难或被迫离境。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Population change reflects births, deaths and migration. Death registers alone cannot account for departures.",
+        "zh-HK": "人口變化涉及出生、死亡和遷移。死亡登記無法交代離境人數。",
+        "zh-CN": "人口变化涉及出生、死亡和迁移。死亡登记无法交代离境人数。"
+      }
+    },
+    {
+      "id": "t12-apply-03",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "japanese-occupation",
+      "stem": {
+        "en": "A newspaper taught Japanese phrases during the occupation. What can the column alone establish?",
+        "zh-HK": "日佔時期報章教授日語短句。單憑專欄能確定甚麼？",
+        "zh-CN": "日占时期报章教授日语短句。单凭专栏能确定甚么？"
+      },
+      "options": [
+        {
+          "en": "Every school used that column.",
+          "zh-HK": "每所學校都用該專欄。",
+          "zh-CN": "每所学校都用该专栏。"
+        },
+        {
+          "en": "All readers became fluent in Japanese.",
+          "zh-HK": "所有讀者都能流利使用日語。",
+          "zh-CN": "所有读者都能流利使用日语。"
+        },
+        {
+          "en": "Readers were offered Japanese language instruction.",
+          "zh-HK": "讀者有機會學習日語。",
+          "zh-CN": "读者有机会学习日语。"
+        },
+        {
+          "en": "Most residents supported the occupation.",
+          "zh-HK": "大部分居民支持佔領。",
+          "zh-CN": "大部分居民支持占领。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Publication shows language promotion. Readers’ attitudes and learning outcomes need other evidence.",
+        "zh-HK": "刊登專欄反映語言推廣，讀者態度和學習成果須另找證據。",
+        "zh-CN": "刊登专栏反映语言推广，读者态度和学习成果须另找证据。"
+      }
+    },
+    {
+      "id": "t12-apply-04",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "japanese-occupation",
+      "stem": {
+        "en": "A warship arrived on 30 August 1945, but a surrender document is dated 16 September. How should these dates be used?",
+        "zh-HK": "軍艦於1945年8月30日抵港，受降文件卻註明9月16日。應如何理解？",
+        "zh-CN": "军舰于1945年8月30日抵港，受降文件却注明9月16日。应如何理解？"
+      },
+      "options": [
+        {
+          "en": "Both must describe the same ceremony.",
+          "zh-HK": "兩者必定指同一儀式。",
+          "zh-CN": "两者必定指同一仪式。"
+        },
+        {
+          "en": "The ship arrived after the September ceremony.",
+          "zh-HK": "軍艦在九月儀式後才抵達。",
+          "zh-CN": "军舰在九月仪式后才抵达。"
+        },
+        {
+          "en": "The ship’s arrival records the start of the occupation.",
+          "zh-HK": "軍艦抵達標誌日佔開始。",
+          "zh-CN": "军舰抵达标志日占开始。"
+        },
+        {
+          "en": "They mark military arrival and formal surrender respectively.",
+          "zh-HK": "兩者分別標誌軍隊抵達和正式受降。",
+          "zh-CN": "两者分别标志军队抵达和正式受降。"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "en": "Military movements and the signing of a formal document could occur on different days.",
+        "zh-HK": "軍事調動和正式簽署文件可在不同日子發生。",
+        "zh-CN": "军事调动和正式签署文件可在不同日子发生。"
+      }
+    },
+    {
+      "id": "t12-apply-05",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "At the height of water rationing in 1963, supply lasted four hours every four days. How many scheduled supply hours fell in three complete cycles?",
+        "zh-HK": "1963年制水最嚴厲時每四天供水四小時。三個完整周期共供水多少小時？",
+        "zh-CN": "1963年制水最严厉时每四天供水四小时。三个完整周期共供水多少小时？"
+      },
+      "options": [
+        {
+          "en": "12",
+          "zh-HK": "12小時",
+          "zh-CN": "12小时"
+        },
+        {
+          "en": "48",
+          "zh-HK": "48小時",
+          "zh-CN": "48小时"
+        },
+        {
+          "en": "4",
+          "zh-HK": "4小時",
+          "zh-CN": "4小时"
+        },
+        {
+          "en": "16",
+          "zh-HK": "16小時",
+          "zh-CN": "16小时"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Three cycles each provided four hours. Families had to collect and store water for the gaps.",
+        "zh-HK": "每個周期供水四小時，三個周期共十二小時。家庭須取水和儲水以應付停水時段。",
+        "zh-CN": "每个周期供水四小时，三个周期共十二小时。家庭须取水和储水以应付停水时段。"
+      }
+    },
+    {
+      "id": "t12-apply-06",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "Why could toy exports rise while factory employment in Hong Kong fell?",
+        "zh-HK": "為何香港工廠職位減少，玩具出口卻可能增加？",
+        "zh-CN": "为何香港工厂职位减少，玩具出口却可能增加？"
+      },
+      "options": [
+        {
+          "en": "Sales to local customers were reclassified as overseas shipments.",
+          "zh-HK": "本地銷售改列為海外付運。",
+          "zh-CN": "本地销售改列为海外付运。"
+        },
+        {
+          "en": "Export statistics counted only goods assembled in Hong Kong.",
+          "zh-HK": "出口統計只計算在港裝配的貨物。",
+          "zh-CN": "出口统计只计算在港装配的货物。"
+        },
+        {
+          "en": "Assembly moved across the border while Hong Kong firms managed sales.",
+          "zh-HK": "裝配工序北移，香港公司仍負責銷售。",
+          "zh-CN": "装配工序北移，香港公司仍负责销售。"
+        },
+        {
+          "en": "Employment in design was always counted as assembly work.",
+          "zh-HK": "設計人員一直算作裝配工人。",
+          "zh-CN": "设计人员一直算作装配工人。"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Production, design and trade could occur in different places. Re-exports could grow as local assembly jobs declined.",
+        "zh-HK": "生產、設計和貿易可分處不同地方。轉口增加的同時，本地裝配職位可以減少。",
+        "zh-CN": "生产、设计和贸易可分处不同地方。转口增加的同时，本地装配职位可以减少。"
+      }
+    },
+    {
+      "id": "t12-apply-07",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "postwar-return",
+      "stem": {
+        "en": "Which document would you consult first to check the powers of the HKSAR legislature after 1997?",
+        "zh-HK": "查考1997年後香港特區立法機關的權力，應先參閱哪份文件？",
+        "zh-CN": "查考1997年后香港特区立法机关的权力，应先参阅哪份文件？"
+      },
+      "options": [
+        {
+          "en": "The Treaty of Nanking",
+          "zh-HK": "《南京條約》",
+          "zh-CN": "《南京条约》"
+        },
+        {
+          "en": "The Basic Law",
+          "zh-HK": "《基本法》",
+          "zh-CN": "《基本法》"
+        },
+        {
+          "en": "The 1898 extension convention",
+          "zh-HK": "《展拓香港界址專條》",
+          "zh-CN": "《展拓香港界址专条》"
+        },
+        {
+          "en": "The Japanese surrender document",
+          "zh-HK": "日軍投降文件",
+          "zh-CN": "日军投降文件"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The Basic Law came into effect on 1 July 1997 and sets out the powers of the Legislative Council.",
+        "zh-HK": "《基本法》於1997年7月1日生效，訂明立法會的職權。",
+        "zh-CN": "《基本法》于1997年7月1日生效，订明立法会的职权。"
+      }
+    },
+    {
+      "id": "t12-apply-08",
+      "topicId": "hong-kong-20th-century",
+      "grade": "s3",
+      "noteAnchor": "popular-culture",
+      "stem": {
+        "en": "Why could a television drama help a Cantonese theme song become widely known?",
+        "zh-HK": "電視劇為何有助粵語主題曲廣泛流傳？",
+        "zh-CN": "电视剧为何有助粤语主题曲广泛流传？"
+      },
+      "options": [
+        {
+          "en": "Repeated broadcasts brought the song into many homes.",
+          "zh-HK": "多次播放令歌曲進入千家萬戶。",
+          "zh-CN": "多次播放令歌曲进入千家万户。"
+        },
+        {
+          "en": "Viewers needed to buy the record before watching each episode.",
+          "zh-HK": "觀眾須購買唱片才能收看每集節目。",
+          "zh-CN": "观众须购买唱片才能收看每集节目。"
+        },
+        {
+          "en": "Only audiences at ticketed events could hear the theme.",
+          "zh-HK": "只有購票入場的觀眾才能聽到主題曲。",
+          "zh-CN": "只有购票入场的观众才能听到主题曲。"
+        },
+        {
+          "en": "Broadcasting rights prevented the song from reaching local audiences.",
+          "zh-HK": "播放權限制使本地觀眾無法聽到歌曲。",
+          "zh-CN": "播放权限制使本地观众无法听到歌曲。"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Regular viewers heard the theme repeatedly and associated it with familiar characters and stories.",
+        "zh-HK": "固定觀眾反覆聽到主題曲，並把它與熟悉的角色和故事聯繫起來。",
+        "zh-CN": "固定观众反复听到主题曲，并把它与熟悉的角色和故事联系起来。"
+      }
     }
   ],
   "sets": [
@@ -3050,7 +4298,15 @@
         "t9-05",
         "t9-06",
         "t9-07",
-        "t9-08"
+        "t9-08",
+        "t9-apply-01",
+        "t9-apply-02",
+        "t9-apply-03",
+        "t9-apply-04",
+        "t9-apply-05",
+        "t9-apply-06",
+        "t9-apply-07",
+        "t9-apply-08"
       ]
     },
     {
@@ -3071,7 +4327,15 @@
         "t10-05",
         "t10-06",
         "t10-07",
-        "t10-08"
+        "t10-08",
+        "t10-apply-01",
+        "t10-apply-02",
+        "t10-apply-03",
+        "t10-apply-04",
+        "t10-apply-05",
+        "t10-apply-06",
+        "t10-apply-07",
+        "t10-apply-08"
       ]
     },
     {
@@ -3092,7 +4356,15 @@
         "t11-05",
         "t11-06",
         "t11-07",
-        "t11-08"
+        "t11-08",
+        "t11-apply-01",
+        "t11-apply-02",
+        "t11-apply-03",
+        "t11-apply-04",
+        "t11-apply-05",
+        "t11-apply-06",
+        "t11-apply-07",
+        "t11-apply-08"
       ]
     },
     {
@@ -3113,7 +4385,15 @@
         "t12-05",
         "t12-06",
         "t12-07",
-        "t12-08"
+        "t12-08",
+        "t12-apply-01",
+        "t12-apply-02",
+        "t12-apply-03",
+        "t12-apply-04",
+        "t12-apply-05",
+        "t12-apply-06",
+        "t12-apply-07",
+        "t12-apply-08"
       ]
     },
     {

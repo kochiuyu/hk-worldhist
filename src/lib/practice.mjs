@@ -1,3 +1,5 @@
+import { orderQuestions } from './sequences.mjs';
+
 // Stable question keys keep revision history valid as new source records arrive.
 function rank(value) {
   let h = 17;
@@ -13,6 +15,13 @@ export function practice(topics, terms, events, pictures) {
   /** @type {import('./types').QuizSet[]} */
   const sets = [];
   for (const {id:topicId, grade} of topics) {
+    const order = orderQuestions(topicId, grade, events, rank);
+    questions.push(...order);
+    sets.push({
+      id: 'order-' + topicId, kind: 'skill', grade, topicId,
+      title: enZh('Put events in order', '事件排序練習', '事件排序练习'),
+      questionIds: order.map(question => question.id),
+    });
     const groups = [
       ['words', enZh('Concepts in context','辨認概念','辨认概念'),
         terms.filter(t=>t.topicIds[0]===topicId).map(t=>({
