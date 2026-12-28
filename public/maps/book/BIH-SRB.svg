@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310">
+  <!-- Simplified from Natural Earth (public domain), land and river data. -->
+  <rect width="400" height="310" fill="#c4dfe0"/>
+  <path fill="#f6efdb" stroke="#7ea49f" stroke-width="1" fill-rule="evenodd" d="M0.0,280.0L6.5,281.3L13.1,285.2L14.8,287.1L6.1,287.3L0.0,286.3ZM15.3,261.6L9.1,262.9L0.0,262.6L0.0,259.0L3.6,259.4L15.3,261.6ZM51.6,305.1L58.6,310.0L52.4,310.0L28.4,302.5L32.4,301.5L36.1,301.3L51.6,305.1ZM400.0,0.0L400.0,310.0L82.9,310.0L70.5,301.6L49.6,296.8L20.9,280.8L2.2,275.1L9.3,273.8L17.5,273.8L61.7,295.2L56.8,289.5L49.6,284.5L45.4,281.5L27.2,262.9L9.6,251.2L0.0,240.5L0.0,310.0L0.0,0.0Z"/>
+  <path fill="none" stroke="#507873" stroke-opacity=".13" stroke-width=".75" d="M40 0V310M80 0V310M120 0V310M160 0V310M200 0V310M240 0V310M280 0V310M320 0V310M360 0V310M0 35H400M0 75H400M0 115H400M0 155H400M0 195H400M0 235H400M0 275H400"/>
+</svg>

@@ -1,0 +1,180 @@
+[
+  {
+    "en": {
+      "title": "Ozone depletion",
+      "link": "https://en.wikipedia.org/wiki/Ozone_depletion",
+      "revision": "1393359691",
+      "paragraphs": [
+        {
+          "text": "Ozone depletion consists of two related events observed since the late 1970s: a lowered total amount of ozone in Earth's upper atmosphere, and a much larger springtime decrease in stratospheric ozone (the ozone layer) around Earth's polar regions. The latter phenomenon is referred to as the ozone hole. There are also springtime polar tropospheric ozone depletion events in addition to these stratospheric events.",
+          "breakBefore": false
+        },
+        {
+          "text": "The main causes of ozone depletion and the ozone hole are manufactured chemicals, especially manufactured halocarbon refrigerants, solvents, propellants, and foam-blowing agents (chlorofluorocarbons (CFCs), HCFCs, halons), referred to as ozone-depleting substances (ODS). These compounds are transported into the stratosphere by turbulent mixing after being emitted from the surface, mixing much faster than the molecules can settle. Once in the stratosphere, they release atoms from the halogen group through photodissociation, which catalyze the breakdown of ozone (O3) into oxygen (O2). Both types of ozone depletion were observed to increase as emissions of halocarbons increased.",
+          "breakBefore": false
+        },
+        {
+          "text": "Ozone depletion and the ozone hole have generated worldwide concern over increased cancer risks and other negative effects. The ozone layer prevents harmful wavelengths of ultraviolet (UVB) light from passing through the Earth's atmosphere. These wavelengths cause skin cancer, sunburn, permanent blindness, and cataracts, which were projected to increase dramatically as a result of thinning ozone, as well as harming plants and animals. These concerns led to the adoption of the Montreal Protocol in 1987, which bans the production of CFCs, halons, and other ozone-depleting chemicals. Over time, scientists have developed new refrigerants with lower global warming potential (GWP) to replace older ones. For example, in new automobiles, R-1234yf systems are now common, being chosen over refrigerants with much higher GWP such as R-134a and R-12.",
+          "breakBefore": false
+        },
+        {
+          "text": "Three forms (or allotropes) of oxygen are involved in the ozone-oxygen cycle: oxygen atoms (O or atomic oxygen), oxygen gas (O2 or diatomic oxygen), and ozone gas (O3 or triatomic oxygen). Ozone is formed in the stratosphere when oxygen gas molecules photodissociate after absorbing UVC photons. This converts a single O2 into two atomic oxygen radicals. The atomic oxygen radicals then combine with separate O2 molecules to create two O3 molecules. These ozone molecules absorb UVB light, following which ozone splits into a molecule of O2 and an oxygen atom. The oxygen atom then joins up with an oxygen molecule to regenerate ozone. This is a continuing process that terminates when an oxygen atom recombines with an ozone molecule to make two O2 molecules. It is worth noting that ozone is the only atmospheric gas that absorbs UVB light.",
+          "breakBefore": false
+        }
+      ]
+    },
+    "zh-HK": {
+      "title": "臭氧層空洞",
+      "link": "https://zh.wikipedia.org/wiki/%E8%87%AD%E6%B0%A7%E5%B1%82%E7%A9%BA%E6%B4%9E",
+      "revision": "96253282",
+      "paragraphs": [
+        {
+          "text": "臭氧層破洞地球大氣上空平流層（臭氧層）的臭氧從1970年代開始，以每十年4％的速度遞減的一種現象。在兩極地區的部份季節，遞減速度還超過每十年4％，而在春季時連對流層的臭氧也在減少，形成所謂臭氧層破洞。",
+          "breakBefore": false
+        },
+        {
+          "text": "臭氧被消耗的主要原因是氯化物和溴化物對臭氧分解的催化作用引起的，這些鹵素主要來源於地面釋放的氟氯烴，商品名稱為氟里昂。",
+          "breakBefore": false
+        },
+        {
+          "text": "因為臭氧層可以阻擋對生物有害的紫外線（波長為270-315 奈米）進入大氣層，被消耗而稀薄甚至破洞的臭氧層會導致皮膚癌，白內障等疾病患者的增加，並造成一些生物品種（如海洋浮游生物）的滅絕，所以蒙特利爾議定書規定禁止生產氟氯烴等一些能造成臭氧層被消耗的物質。",
+          "breakBefore": false
+        },
+        {
+          "text": "臭氧會被一些遊離基催化形成氧氣而消失，主要的遊離基有氫氧基（OH·），一氧化氮遊離基（NO·），氯原子（Cl·）和溴原子（Br·）。這些遊離基有自然生成的，也有人為造成的，其中氫氧基和一氧化氮主要是自然產生的，而氯原子和溴原子則是由於人類活動產生的，主要是一些人造物質，如氟氯烴和氟里昂，因為比較穩定，釋放到大氣中後，不會分解，而到平流層後在紫外線的作用下會則會分解，成為遊離狀態。",
+          "breakBefore": false
+        },
+        {
+          "text": "遊離氯和溴原子通過催化作用，會消耗臭氧。一個氯原子會和一個臭氧分子作用，奪去其一個氧原子，形成ClO，使其還原為氧氣分子，而ClO會進一步和另外一個臭氧分子作用，產生兩個氧氣分子並還原成氯原子，然後繼續和臭氧作用。",
+          "breakBefore": false
+        },
+        {
+          "text": "這種催化作用導致臭氧的進一步被消耗，直到氯原子重新回到對流層，形成其他化合物而被固定，例如形成氯化氫或氮氯化合物等，這一過程大約持續有兩年時間。溴原子對臭氧的被消耗甚至比氯原子更嚴重，不過好在溴原子的量比較少。其他鹵素原子，如氟和碘也有類似的效應，不過氟原子由於比較活躍，很快就能和水以及甲烷作用形成不易分解的氫氟酸，碘原子甚至在低層大氣中就被有機分子俘獲，這兩種元素對臭氧的被消耗沒有重要的作用。",
+          "breakBefore": false
+        }
+      ]
+    },
+    "zh-CN": {
+      "title": "臭氧层空洞",
+      "link": "https://zh.wikipedia.org/wiki/%E8%87%AD%E6%B0%A7%E5%B1%82%E7%A9%BA%E6%B4%9E",
+      "revision": "96253282",
+      "paragraphs": [
+        {
+          "text": "臭氧层破洞地球大气上空平流层（臭氧层）的臭氧从1970年代开始，以每十年4％的速度递减的一种现象。在两极地区的部份季节，递减速度还超过每十年4％，而在春季时连对流层的臭氧也在减少，形成所谓臭氧层破洞。",
+          "breakBefore": false
+        },
+        {
+          "text": "臭氧被消耗的主要原因是氯化物和溴化物对臭氧分解的催化作用引起的，这些卤素主要来源于地面释放的氟氯烃，商品名称为氟里昂。",
+          "breakBefore": false
+        },
+        {
+          "text": "因为臭氧层可以阻挡对生物有害的紫外线（波长为270-315 奈米）进入大气层，被消耗而稀薄甚至破洞的臭氧层会导致皮肤癌，白内障等疾病患者的增加，并造成一些生物品种（如海洋浮游生物）的灭绝，所以蒙特利尔议定书规定禁止生产氟氯烃等一些能造成臭氧层被消耗的物质。",
+          "breakBefore": false
+        },
+        {
+          "text": "臭氧会被一些游离基催化形成氧气而消失，主要的游离基有氢氧基（OH·），一氧化氮游离基（NO·），氯原子（Cl·）和溴原子（Br·）。这些游离基有自然生成的，也有人为造成的，其中氢氧基和一氧化氮主要是自然产生的，而氯原子和溴原子则是由于人类活动产生的，主要是一些人造物质，如氟氯烃和氟里昂，因为比较稳定，释放到大气中后，不会分解，而到平流层后在紫外线的作用下会则会分解，成为游离状态。",
+          "breakBefore": false
+        },
+        {
+          "text": "游离氯和溴原子通过催化作用，会消耗臭氧。一个氯原子会和一个臭氧分子作用，夺去其一个氧原子，形成ClO，使其还原为氧气分子，而ClO会进一步和另外一个臭氧分子作用，产生两个氧气分子并还原成氯原子，然后继续和臭氧作用。",
+          "breakBefore": false
+        },
+        {
+          "text": "这种催化作用导致臭氧的进一步被消耗，直到氯原子重新回到对流层，形成其他化合物而被固定，例如形成氯化氢或氮氯化合物等，这一过程大约持续有两年时间。溴原子对臭氧的被消耗甚至比氯原子更严重，不过好在溴原子的量比较少。其他卤素原子，如氟和碘也有类似的效应，不过氟原子由于比较活跃，很快就能和水以及甲烷作用形成不易分解的氢氟酸，碘原子甚至在低层大气中就被有机分子俘获，这两种元素对臭氧的被消耗没有重要的作用。",
+          "breakBefore": false
+        }
+      ]
+    }
+  },
+  {
+    "en": {
+      "title": "Montreal Protocol",
+      "link": "https://en.wikipedia.org/wiki/Montreal_Protocol",
+      "revision": "1393466839",
+      "paragraphs": [
+        {
+          "text": "The Montreal Protocol has been ratified by 198 parties (197 states and the European Union), making it the first universally ratified treaty in United Nations history. Due to its widespread adoption and implementation, it has been hailed as an example of successful international co-operation. Former United Nations (UN) secretary-general Kofi Annan stated \"perhaps the single most successful international agreement to date has been the Montreal Protocol\".",
+          "breakBefore": false
+        },
+        {
+          "text": "As a result of the Protocol, the ozone hole over Antarctica is slowly recovering. Climate projections indicate that the ozone layer will return to 1980 levels between 2040 across much of the world and 2066 over Antarctica.",
+          "breakBefore": false
+        },
+        {
+          "text": "The terms of the Montreal Protocol establish control measures, timelines, assessment and review, data reporting, methods of dealing with non-compliance, and measures to assist developing countries with compliance.",
+          "breakBefore": false
+        },
+        {
+          "text": "Timelines to phase out production and consumption of ozone-depleting substances (ODSs) covered by the Protocol are grouped by type. Specific ODS compounds belonging to each group are defined in the annexures to the Protocol.",
+          "breakBefore": false
+        },
+        {
+          "text": "Article 5 of the Protocol creates separate obligations for developing countries, allowing additional time to achieve compliance with the Protocol's control measures. Article 10 of the Protocol establishes a financial mechanism to help those countries achieve compliance.",
+          "breakBefore": false
+        },
+        {
+          "text": "The phasedown and phase-out schedules include a few exceptions for \"essential uses\" where no acceptable substitutes were initially found (for example, metered dose inhalers commonly used to treat asthma and chronic obstructive pulmonary disease were previously exempt). Another exception was made for Halon fire suppression systems used in submarines and aircraft (but not in general industry).",
+          "breakBefore": false
+        },
+        {
+          "text": "In 1990, the Parties to the Montreal Protocol established a Technology and Economic Assessment Panel (TEAP) as a technology and economics advisory body. The TEAP provides, at the request of Parties, technical information related to alternative technologies that have made it possible to virtually eliminate the use of ODSs that harm the ozone layer. The TEAP is also tasked by the Parties every year to assess and evaluate various technical issues, including evaluating nominations for essential use exemptions for CFCs and halons, and nominations for critical use exemptions for methyl bromide. TEAP's annual reports are a basis for the Parties' informed decision-making.",
+          "breakBefore": false
+        },
+        {
+          "text": "Numerous reports have been published by various inter-governmental, governmental and non-governmental organizations to catalogue and assess alternatives to the ozone depleting substances, since the substances have been used in various technical sectors, like in refrigeration, air conditioning, flexible and rigid foam, fire protection, aerospace, electronics, agriculture, and laboratory measurements.",
+          "breakBefore": false
+        },
+        {
+          "text": "Hydrochlorofluorocarbons, commonly known as HCFCs, are a group of human-made compounds containing hydrogen, chlorine, fluorine and carbon. They are not found anywhere in nature. HCFC production began to take off after countries agreed to phase out the use of CFCs in the 1980s, which were found to be destroying the ozone layer. Like CFCs, HCFCs are used for refrigeration, aerosol propellants, foam manufacture and air conditioning. Unlike the CFCs, however, most HCFCs are broken down in the lowest part of the atmosphere and pose a much smaller risk to the ozone layer. Nevertheless, HCFCs are very potent greenhouse gases, despite their very low atmospheric concentrations, measured in parts per trillion (ppt).",
+          "breakBefore": false
+        }
+      ]
+    },
+    "zh-HK": {
+      "title": "蒙特利爾議定書",
+      "link": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E5%88%A9%E5%B0%94%E8%AE%AE%E5%AE%9A%E4%B9%A6",
+      "revision": "94646442",
+      "paragraphs": [
+        {
+          "text": "《蒙特婁議定書》，全名為《蒙特婁破壞臭氧層物質管制議定書》或《關於消耗臭氧層物質的蒙特利爾議定書》，是聯合國為了避免工業產品中的氟氯碳化物對地球臭氧層繼續造成惡化及損害，承續1985年保護臭氧層維也納公約的大原則，於1987年9月16日邀請所屬26個會員國在加拿大蒙特婁所簽署的環境保護議定書。該議定書自1989年1月1日起生效。是世界上除了《日內瓦公約》以外唯一一個所有聯合國成員國都簽署的條約。",
+          "breakBefore": false
+        },
+        {
+          "text": "蒙特婁議定書中對CFC-11、CFC-12、CFC-113、CFC-114、CFC-115等五項氟氯碳化物及三項海龍的生產做了嚴格的管制規定，並規定各國有共同努力保護臭氧層的義務，凡是對臭氧層有不良影響的活動，各國均應採取適當防治措施，影響的層面涉及電子光學清洗劑、冷氣機、發泡劑、噴霧劑、滅火器......等等。各國還應當定期召開大會及報告淘汰消耗臭氧層物質的數量和進度，並以法規等手段促進代替CFC等物質的替代品和替代技術的研發。此外，議定書還要求各國考慮採用何種機制實現在技術援助方面的合作。",
+          "breakBefore": false
+        },
+        {
+          "text": "議定書中雖然規定將氟氯碳化物的生產凍結在1986年的規模，並要求已開發國家在1988年減少50%的製造，同時自1994年起禁止海龍的生產。但是1988年的春天，美國太空總署發表了「全球臭氧趨勢報告」，報告中指出全球遭破壞的臭氧層並不僅止於南極與北極的上空，也間接證實了蒙特婁議定書對於氟氯碳化物的管制仍嫌不足。",
+          "breakBefore": false
+        },
+        {
+          "text": "第三次調整案於1995年12月在維也納召開的第七次締約方大會上通過。調整案的主要內容是提出甲基溴淘汰的時間表，允許發展中國家推遲10年完成CFC和海龍等物質的淘汰。",
+          "breakBefore": true
+        }
+      ]
+    },
+    "zh-CN": {
+      "title": "蒙特利尔议定书",
+      "link": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E5%88%A9%E5%B0%94%E8%AE%AE%E5%AE%9A%E4%B9%A6",
+      "revision": "94646442",
+      "paragraphs": [
+        {
+          "text": "《蒙特娄议定书》，全名为《蒙特娄破坏臭氧层物质管制议定书》或《关于消耗臭氧层物质的蒙特利尔议定书》，是联合国为了避免工业产品中的氟氯碳化物对地球臭氧层继续造成恶化及损害，承续1985年保护臭氧层维也纳公约的大原则，于1987年9月16日邀请所属26个会员国在加拿大蒙特娄所签署的环境保护议定书。该议定书自1989年1月1日起生效。是世界上除了《日内瓦公约》以外唯一一个所有联合国成员国都签署的条约。",
+          "breakBefore": false
+        },
+        {
+          "text": "蒙特娄议定书中对CFC-11、CFC-12、CFC-113、CFC-114、CFC-115等五项氟氯碳化物及三项海龙的生产做了严格的管制规定，并规定各国有共同努力保护臭氧层的义务，凡是对臭氧层有不良影响的活动，各国均应采取适当防治措施，影响的层面涉及电子光学清洗剂、冷气机、发泡剂、喷雾剂、灭火器......等等。各国还应当定期召开大会及报告淘汰消耗臭氧层物质的数量和进度，并以法规等手段促进代替CFC等物质的替代品和替代技术的研发。此外，议定书还要求各国考虑采用何种机制实现在技术援助方面的合作。",
+          "breakBefore": false
+        },
+        {
+          "text": "议定书中虽然规定将氟氯碳化物的生产冻结在1986年的规模，并要求已开发国家在1988年减少50%的制造，同时自1994年起禁止海龙的生产。但是1988年的春天，美国太空总署发表了「全球臭氧趋势报告」，报告中指出全球遭破坏的臭氧层并不仅止于南极与北极的上空，也间接证实了蒙特娄议定书对于氟氯碳化物的管制仍嫌不足。",
+          "breakBefore": false
+        },
+        {
+          "text": "第三次调整案于1995年12月在维也纳召开的第七次缔约方大会上通过。调整案的主要内容是提出甲基溴淘汰的时间表，允许发展中国家推迟10年完成CFC和海龙等物质的淘汰。",
+          "breakBefore": true
+        }
+      ]
+    }
+  }
+]

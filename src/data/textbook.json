@@ -6948,5 +6948,4549 @@
         ]
       }
     ]
+  },
+  {
+    "id": "cuba-1",
+    "unit": "cuba",
+    "question": {
+      "en": "How far did economic weakness after war cause the division of Europe?",
+      "zh-HK": "戰後經濟困境在多大程度上造成歐洲分裂？",
+      "zh-CN": "战后经济困境在多大程度上造成欧洲分裂？"
+    },
+    "dates": [
+      "1947",
+      "1948"
+    ],
+    "topics": [
+      {
+        "en": "Truman Doctrine",
+        "zh-HK": "杜魯門主義",
+        "zh-CN": "杜鲁门主义"
+      },
+      {
+        "en": "Berlin Blockade",
+        "zh-HK": "柏林封鎖",
+        "zh-CN": "柏林封锁"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Britain could no longer sustain assistance to Greece and Turkey. Truman asked Congress for funds in language that presented local crises as a worldwide struggle over political freedom, widening the commitment beyond relief.",
+        "zh-HK": "英國無力維持援助希臘土耳其。杜魯門向國會要求撥款，把局部危機說成全球政治自由鬥爭，承諾超越救濟。",
+        "zh-CN": "英国无力维持援助希腊土耳其。杜鲁门向国会要求拨款，把局部危机说成全球政治自由斗争，承诺超越救济。"
+      },
+      {
+        "en": "Western currency reform promised more reliable exchange in Germany. Moscow feared recovery outside Soviet influence and blocked land access to West Berlin. The airlift tied the western sectors more securely to their suppliers.",
+        "zh-HK": "西方貨幣改革有望穩定德國交易。莫斯科怕復興脫離蘇聯影響，封鎖西柏林陸路。空運令西部各區與供應者關係更穩固。",
+        "zh-CN": "西方货币改革有望稳定德国交易。莫斯科怕复兴脱离苏联影响，封锁西柏林陆路。空运令西部各区与供应者关系更稳固。"
+      }
+    ],
+    "judgement": {
+      "en": "Shortages created opportunities to influence governments. Rival ideas of security determined which recovery measures looked threatening and why decisions about currency produced a confrontation.",
+      "zh-HK": "短缺帶來影響政府的機會。對立安全觀決定哪些復興措施受視為威脅，以及貨幣決策何以引起對抗。",
+      "zh-CN": "短缺带来影响政府的机会。对立安全观决定哪些复兴措施受视为威胁，以及货币决策何以引起对抗。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Truman_initiating_Korean_involvement.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 637,
+        "src": "book/cuba-1a.jpg",
+        "title": {
+          "en": "President Truman at his desk during the Korean crisis",
+          "zh-HK": "韓戰危機期間辦公的杜魯門",
+          "zh-CN": "韩战危机期间办公的杜鲁门"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg",
+        "credit": "Henry Ries / USAF",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 476,
+        "src": "book/cuba-1b.jpg",
+        "title": {
+          "en": "A transport aircraft approaches Tempelhof in Berlin",
+          "zh-HK": "運輸機飛近柏林滕珀爾霍夫機場",
+          "zh-CN": "运输机飞近柏林滕珀尔霍夫机场"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1946,
+      1949,
+      1952,
+      1955
+    ],
+    "base": "maps/book/GBR-USA.svg",
+    "places": [
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 68.42,
+        "y": 183.55,
+        "values": [
+          14822,
+          14197,
+          16444,
+          17370
+        ]
+      },
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 331.58,
+        "y": 121.07,
+        "values": [
+          10751,
+          11088,
+          11303,
+          12541
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cuba-2",
+    "unit": "cuba",
+    "question": {
+      "en": "Why did American intervention preserve one divided state but fail in another?",
+      "zh-HK": "美國干預為何在一地維持分治，在另一地失敗？",
+      "zh-CN": "美国干预为何在一地维持分治，在另一地失败？"
+    },
+    "dates": [
+      "1950",
+      "1965"
+    ],
+    "topics": [
+      {
+        "en": "Korean War",
+        "zh-HK": "朝鮮戰爭",
+        "zh-CN": "朝鲜战争"
+      },
+      {
+        "en": "Vietnam War",
+        "zh-HK": "越南戰爭",
+        "zh-CN": "越南战争"
+      }
+    ],
+    "notes": [
+      {
+        "en": "North Korean invasion brought UN intervention during the Soviet boycott of the Security Council. Chinese entry frustrated unification under Seoul. The 1953 armistice left a defensible line and two rival governments.",
+        "zh-HK": "北韓入侵時蘇聯杯葛安理會，聯合國得以介入。中國參戰阻止首爾統一。1953年停戰留下可守分界及兩個敵對政府。",
+        "zh-CN": "北韩入侵时苏联杯葛安理会，联合国得以介入。中国参战阻止首尔统一。1953年停战留下可守分界及两个敌对政府。"
+      },
+      {
+        "en": "American combat forces expanded in Vietnam. Southern insurgents and northern supply networks complicated territorial control. The Tet Offensive in 1968 undermined assurances of progress, raising the political cost of continued commitment.",
+        "zh-HK": "美國擴大越南駐軍。南方游擊隊及北方補給網令地域控制困難。1968年春節攻勢削弱戰況好轉的保證，增加繼續參戰的政治代價。",
+        "zh-CN": "美国扩大越南驻军。南方游击队及北方补给网令地域控制困难。1968年春节攻势削弱战况好转的保证，增加继续参战的政治代价。"
+      }
+    ],
+    "judgement": {
+      "en": "Korea allowed containment through defence of a front. In Vietnam a secure capital and superior firepower could not ensure village allegiance or indefinite American backing. Saigon fell in 1975.",
+      "zh-HK": "朝鮮可守戰線實行圍堵。越南即使守住首都及火力佔優，也難保村民效忠或美援長久。西貢1975年陷落。",
+      "zh-CN": "朝鲜可守战线实行围堵。越南即使守住首都及火力占优，也难保村民效忠或美援长久。西贡1975年陷落。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_War_bombing_Wonsan_%28cropped%29.jpg",
+        "credit": "USAF (photo 306-PS-51(10303))",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 375,
+        "src": "book/cuba-2a.jpg",
+        "title": {
+          "en": "Bombing at Wonsan during the Korean War",
+          "zh-HK": "韓戰期間元山遭轟炸",
+          "zh-CN": "韩战期间元山遭轰炸"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavnbattle.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 376,
+        "src": "book/cuba-2b.jpg",
+        "title": {
+          "en": "Vietnamese soldiers in battle",
+          "zh-HK": "作戰中的越南士兵",
+          "zh-CN": "作战中的越南士兵"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1950,
+      1958,
+      1967,
+      1975
+    ],
+    "base": "maps/book/KOR-VNM.svg",
+    "places": [
+      {
+        "code": "KOR",
+        "label": {
+          "en": "South Korea",
+          "zh-HK": "南韓",
+          "zh-CN": "南韩"
+        },
+        "x": 278.38,
+        "y": 63.82,
+        "values": [
+          19757319,
+          24473927,
+          30495725,
+          35875741
+        ]
+      },
+      {
+        "code": "VNM",
+        "label": {
+          "en": "Vietnam",
+          "zh-HK": "越南",
+          "zh-CN": "越南"
+        },
+        "x": 121.62,
+        "y": 246.18,
+        "values": [
+          25100732,
+          30658455,
+          38895083,
+          46482905
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cuba-3",
+    "unit": "cuba",
+    "question": {
+      "en": "When did accepting a political loss reduce the risk of war?",
+      "zh-HK": "何時接受政治損失反可減低戰爭風險？",
+      "zh-CN": "何时接受政治损失反可减低战争风险？"
+    },
+    "dates": [
+      "1961",
+      "1962"
+    ],
+    "topics": [
+      {
+        "en": "Berlin Wall",
+        "zh-HK": "柏林圍牆",
+        "zh-CN": "柏林围墙"
+      },
+      {
+        "en": "Cuban Missile Crisis",
+        "zh-HK": "古巴導彈危機",
+        "zh-CN": "古巴导弹危机"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Berlin Wall closed an escape route from East Germany. Western leaders protested but defended access to West Berlin without using force to reopen the city frontier. Refugees paid for that restraint.",
+        "zh-HK": "柏林圍牆封閉逃離東德的途徑。西方領袖抗議並維護進出西柏林權利，但不用武力重開市界。逃亡者承擔克制代價。",
+        "zh-CN": "柏林围墙封闭逃离东德的途径。西方领袖抗议并维护进出西柏林权利，但不用武力重开市界。逃亡者承担克制代价。"
+      },
+      {
+        "en": "In October Kennedy chose quarantine instead of immediate attack. Khrushchev withdrew missiles in exchange for an assurance against invasion and a private understanding about American missiles in Turkey.",
+        "zh-HK": "十月甘迺迪選海上封鎖而非即時攻擊。赫魯曉夫以撤彈換取不入侵保證及美國在土耳其導彈的秘密諒解。",
+        "zh-CN": "十月甘迺迪选海上封锁而非即时攻击。赫鲁晓夫以撤弹换取不入侵保证及美国在土耳其导弹的秘密谅解。"
+      }
+    ],
+    "judgement": {
+      "en": "Both crises ended when leaders separated an essential interest from a public position. Cuba required reciprocal concessions, whereas restraint in Berlin largely accepted a unilateral action.",
+      "zh-HK": "兩次危機中領袖均區分核心利益與公開立場。古巴需要互讓，柏林克制主要是接受單方行動。",
+      "zh-CN": "两次危机中领袖均区分核心利益与公开立场。古巴需要互让，柏林克制主要是接受单方行动。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+        "credit": "Noir",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 380,
+        "src": "book/cuba-3a.jpg",
+        "title": {
+          "en": "Berlin Wall and the controlled area beside it",
+          "zh-HK": "柏林圍牆及旁邊的管制地帶",
+          "zh-CN": "柏林围墙及旁边的管制地带"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Missile_Parade_Moscow_1964.jpg",
+        "credit": "Thomas Taylor Hammond (1920-1993)",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 324,
+        "src": "book/cuba-3b.jpg",
+        "title": {
+          "en": "Soviet missiles on parade in Moscow in 1964, two years after the crisis",
+          "zh-HK": "危機兩年後的1964年莫斯科閱兵展示蘇聯導彈",
+          "zh-CN": "危机两年后的1964年莫斯科阅兵展示苏联导弹"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1960,
+      1963,
+      1967,
+      1970
+    ],
+    "base": "maps/book/CUB-DEU.svg",
+    "places": [
+      {
+        "code": "CUB",
+        "label": {
+          "en": "Cuba",
+          "zh-HK": "古巴",
+          "zh-CN": "古巴"
+        },
+        "x": 68.42,
+        "y": 208.33,
+        "values": [
+          7238083,
+          7701665,
+          8352627,
+          8824389
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 331.58,
+        "y": 101.67,
+        "values": [
+          72811635,
+          74698003,
+          76970794,
+          78205103
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cuba-4",
+    "unit": "cuba",
+    "question": {
+      "en": "Why did détente fail to prevent renewed confrontation?",
+      "zh-HK": "緩和為何未能阻止對抗重現？",
+      "zh-CN": "缓和为何未能阻止对抗重现？"
+    },
+    "dates": [
+      "1972",
+      "1979"
+    ],
+    "topics": [
+      {
+        "en": "Détente",
+        "zh-HK": "緩和政策",
+        "zh-CN": "缓和政策"
+      },
+      {
+        "en": "Soviet–Afghan War",
+        "zh-HK": "蘇阿戰爭",
+        "zh-CN": "苏阿战争"
+      }
+    ],
+    "notes": [
+      {
+        "en": "SALT I limited certain launchers and the ABM Treaty restricted missile defences. Both governments could economise while preserving retaliation. Neither agreement prohibited competition for influence in other states.",
+        "zh-HK": "第一階段限制戰略武器協議限制部分發射器，反彈道導彈條約限制防禦。兩國可節省開支並保留報復能力。協議均未禁止在他國爭奪影響力。",
+        "zh-CN": "第一阶段限制战略武器协议限制部分发射器，反弹道导弹条约限制防御。两国可节省开支并保留报复能力。协议均未禁止在他国争夺影响力。"
+      },
+      {
+        "en": "Moscow sent troops to sustain an allied regime in Afghanistan. Washington interpreted intervention as a threat towards the Gulf. The SALT II ratification process stalled and aid to Afghan resistance increased.",
+        "zh-HK": "莫斯科派兵維持阿富汗盟友政權。華盛頓視為威脅海灣。第二階段限武批准程序停頓，阿富汗抵抗者獲援增加。",
+        "zh-CN": "莫斯科派兵维持阿富汗盟友政权。华盛顿视为威胁海湾。第二阶段限武批准程序停顿，阿富汗抵抗者获援增加。"
+      }
+    ],
+    "judgement": {
+      "en": "Shared fear of nuclear destruction was narrower than agreement over acceptable political intervention. Détente worked where each side could specify weapons to count and failed where intentions remained disputed.",
+      "zh-HK": "共同害怕核毀滅不等於同意何謂可接受的政治干預。緩和在武器可點算時較有效，在意圖存爭議時失靈。",
+      "zh-CN": "共同害怕核毁灭不等于同意何谓可接受的政治干预。缓和在武器可点算时较有效，在意图存争议时失灵。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skylab_2_crew_members_with_Richard_Nixon_and_Leonid_Brezhnev.jpg",
+        "credit": "NASA",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 321,
+        "src": "book/cuba-4a.jpg",
+        "title": {
+          "en": "Nixon and Brezhnev meet American astronauts",
+          "zh-HK": "尼克遜與勃列日涅夫會見美國太空人",
+          "zh-CN": "尼克逊与勃列日涅夫会见美国太空人"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mortar_attack_on_Shigal_Tarna_garrison%2C_Kunar_Province%2C_87.jpg",
+        "credit": "erwinlux",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 324,
+        "src": "book/cuba-4b.jpg",
+        "title": {
+          "en": "Fighting near Shigal in Afghanistan",
+          "zh-HK": "阿富汗希加爾附近戰鬥",
+          "zh-CN": "阿富汗希加尔附近战斗"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1970,
+      1975,
+      1980,
+      1985
+    ],
+    "base": "maps/book/RUS-USA.svg",
+    "places": [
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 68.42,
+        "y": 115.14,
+        "values": [
+          23958,
+          25956,
+          29611,
+          33023
+        ]
+      },
+      {
+        "code": "RUS",
+        "label": {
+          "en": "Russia",
+          "zh-HK": "俄羅斯",
+          "zh-CN": "俄罗斯"
+        },
+        "x": 331.58,
+        "y": 68.59,
+        "values": [
+          9234,
+          11164,
+          12204,
+          12475
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cuba-5",
+    "unit": "cuba",
+    "question": {
+      "en": "Did economic failure alone bring down the Soviet bloc?",
+      "zh-HK": "單靠經濟失敗能否解釋蘇聯集團瓦解？",
+      "zh-CN": "单靠经济失败能否解释苏联集团瓦解？"
+    },
+    "dates": [
+      "1989",
+      "1991"
+    ],
+    "topics": [
+      {
+        "en": "Revolutions of 1989",
+        "zh-HK": "東歐劇變",
+        "zh-CN": "东欧剧变"
+      },
+      {
+        "en": "Dissolution of the Soviet Union",
+        "zh-HK": "蘇聯解體",
+        "zh-CN": "苏联解体"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Solidarity’s electoral success in Poland and Hungary’s opening towards Austria tested Moscow. Gorbachev withheld military enforcement. East Germans could leave through neighbouring territory, accelerating pressure to open the Wall.",
+        "zh-HK": "波蘭團結工會選舉勝利及匈牙利向奧地利開放考驗莫斯科。戈爾巴喬夫沒有出兵。東德人可經鄰國離開，加速開牆壓力。",
+        "zh-CN": "波兰团结工会选举胜利及匈牙利向奥地利开放考验莫斯科。戈尔巴乔夫没有出兵。东德人可经邻国离开，加速开墙压力。"
+      },
+      {
+        "en": "The Warsaw Pact dissolved in July. The failed August coup then discredited Soviet central institutions. Republic leaders could claim mandates of their own, especially after Ukraine voted for independence in December.",
+        "zh-HK": "華約七月解散。八月政變失敗進一步損害蘇聯中央機構。各共和國領袖可聲稱有自身授權，尤其烏克蘭十二月公投支持獨立後。",
+        "zh-CN": "华约七月解散。八月政变失败进一步损害苏联中央机构。各共和国领袖可声称有自身授权，尤其乌克兰十二月公投支持独立后。"
+      }
+    ],
+    "judgement": {
+      "en": "Economic strain limited the resources available for coercion. Non-intervention explains the fall of satellite governments. Competition for authority inside the union explains the later collapse of the USSR itself.",
+      "zh-HK": "經濟壓力限制強制資源。不干預解釋衞星國政權倒台，聯盟內爭奪權力解釋其後蘇聯本身解體。",
+      "zh-CN": "经济压力限制强制资源。不干预解释衞星国政权倒台，联盟内争夺权力解释其后苏联本身解体。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poland%2C_Warsaw_Fortepan_77346-in_color.jpg",
+        "credit": "FOTO:FORTEPAN / tm",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 766,
+        "src": "book/cuba-5a.jpg",
+        "title": {
+          "en": "Solidarity publicity in Warsaw",
+          "zh-HK": "華沙團結工會宣傳品",
+          "zh-CN": "华沙团结工会宣传品"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg",
+        "credit": "RIA Novosti archive, image #850809 / Vladimir Vyatkin / CC-BY-SA 3.0",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 667,
+        "src": "book/cuba-5b.jpg",
+        "title": {
+          "en": "Soviet leader Mikhail Gorbachev",
+          "zh-HK": "蘇聯領袖戈爾巴喬夫",
+          "zh-CN": "苏联领袖戈尔巴乔夫"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1985,
+      1988,
+      1992,
+      1995
+    ],
+    "base": "maps/book/POL-RUS.svg",
+    "places": [
+      {
+        "code": "POL",
+        "label": {
+          "en": "Poland",
+          "zh-HK": "波蘭",
+          "zh-CN": "波兰"
+        },
+        "x": 68.42,
+        "y": 182.63,
+        "values": [
+          9022,
+          9228,
+          7874,
+          9408
+        ]
+      },
+      {
+        "code": "RUS",
+        "label": {
+          "en": "Russia",
+          "zh-HK": "俄羅斯",
+          "zh-CN": "俄罗斯"
+        },
+        "x": 331.58,
+        "y": 127.37,
+        "values": [
+          12475,
+          12720,
+          10488,
+          8586
+        ]
+      }
+    ]
+  },
+  {
+    "id": "middle-1",
+    "unit": "middle",
+    "question": {
+      "en": "Why did international promises fail to settle competing national claims?",
+      "zh-HK": "國際承諾為何未能解決民族訴求衝突？",
+      "zh-CN": "国际承诺为何未能解决民族诉求冲突？"
+    },
+    "dates": [
+      "1917",
+      "1947"
+    ],
+    "topics": [
+      {
+        "en": "Balfour Declaration",
+        "zh-HK": "貝爾福宣言",
+        "zh-CN": "贝尔福宣言"
+      },
+      {
+        "en": "United Nations Partition Plan for Palestine",
+        "zh-HK": "聯合國大會第181號決議",
+        "zh-CN": "联合国大会第181号决议"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Balfour supported a Jewish national home in Palestine and protected the civil and religious rights of existing non-Jewish communities. The wording left political sovereignty unclear to communities seeking national self-rule.",
+        "zh-HK": "貝爾福支持在巴勒斯坦建立猶太民族家園，保障原有非猶太社群的公民及宗教權利。對追求民族自治的社群，政治主權仍不明。",
+        "zh-CN": "贝尔福支持在巴勒斯坦建立犹太民族家园，保障原有非犹太社群的公民及宗教权利。对追求民族自治的社群，政治主权仍不明。"
+      },
+      {
+        "en": "UN General Assembly Resolution 181 recommended two states and an international regime for Jerusalem. Jewish Agency acceptance and Arab rejection left a proposed boundary without common consent or a force to implement it.",
+        "zh-HK": "聯大第181號決議建議兩國及耶路撒冷國際管治。猶太事務局接受而阿方拒絕，擬議邊界缺乏共同同意及執行力量。",
+        "zh-CN": "联大第181号决议建议两国及耶路撒冷国际管治。犹太事务局接受而阿方拒绝，拟议边界缺乏共同同意及执行力量。"
+      }
+    ],
+    "judgement": {
+      "en": "The second proposal was more precise about territory. Precision could not reconcile claims over mixed towns and land, especially after decades of migration, dispossession fears and political violence.",
+      "zh-HK": "第二項建議在領土方面較精確。數十年移民、失地恐懼及政治暴力後，精確仍難調和混居城鎮和土地訴求。",
+      "zh-CN": "第二项建议在领土方面较精确。数十年移民、失地恐惧及政治暴力后，精确仍难调和混居城镇和土地诉求。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balfour_declaration_unmarked.jpg",
+        "credit": "United Kingdom Government signed by Arthur Balfour",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 658,
+        "src": "book/middle-1a.jpg",
+        "title": {
+          "en": "The Balfour Declaration as a letter",
+          "zh-HK": "以書信形式發出的貝爾福宣言",
+          "zh-CN": "以书信形式发出的贝尔福宣言"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN_Palestine_Partition_Versions_1947.jpg",
+        "credit": "Zero0000A/RES/181(II)",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 1036,
+        "src": "book/middle-1b.jpg",
+        "title": {
+          "en": "Map of the proposed partition, 1947",
+          "zh-HK": "1947年建議分治圖",
+          "zh-CN": "1947年建议分治图"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1920,
+      1930,
+      1940,
+      1950
+    ],
+    "base": "maps/book/ISR-JOR.svg",
+    "places": [
+      {
+        "code": "ISR",
+        "label": {
+          "en": "Israel",
+          "zh-HK": "以色列",
+          "zh-CN": "以色列"
+        },
+        "x": 68.42,
+        "y": 173.06,
+        "values": [
+          455007,
+          587972,
+          878256,
+          1289244
+        ]
+      },
+      {
+        "code": "JOR",
+        "label": {
+          "en": "Jordan",
+          "zh-HK": "約旦",
+          "zh-CN": "约旦"
+        },
+        "x": 331.58,
+        "y": 136.94,
+        "values": [
+          196295,
+          233585,
+          246075,
+          438808
+        ]
+      }
+    ]
+  },
+  {
+    "id": "middle-2",
+    "unit": "middle",
+    "question": {
+      "en": "Did military victory secure Israel’s borders?",
+      "zh-HK": "軍事勝利能否保障以色列邊界？",
+      "zh-CN": "军事胜利能否保障以色列边界？"
+    },
+    "dates": [
+      "1948",
+      "1956"
+    ],
+    "topics": [
+      {
+        "en": "1948 Arab–Israeli War",
+        "zh-HK": "第一次中東戰爭",
+        "zh-CN": "第一次中东战争"
+      },
+      {
+        "en": "Suez Crisis",
+        "zh-HK": "第二次中東戰爭",
+        "zh-CN": "第二次中东战争"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Following Israel’s declaration of independence and the entry of neighbouring armies, fighting ended in armistices in 1949. Israel held more territory than the partition plan proposed. Hundreds of thousands of Palestinians became refugees.",
+        "zh-HK": "以色列宣布獨立及鄰國出兵後，1949年陸續停戰。以色列控制範圍超過分治方案，數十萬巴勒斯坦人成為難民。",
+        "zh-CN": "以色列宣布独立及邻国出兵后，1949年陆续停战。以色列控制范围超过分治方案，数十万巴勒斯坦人成为难民。"
+      },
+      {
+        "en": "Israeli advances across Sinai accompanied British and French intervention against Egypt. International pressure secured withdrawal. UN forces helped separate armies and navigation improved for Israel for a time.",
+        "zh-HK": "以軍橫越西奈與英法干預埃及同時發生。國際壓力促成撤軍。聯合國部隊協助分隔軍隊，以色列航行條件暫時改善。",
+        "zh-CN": "以军横越西奈与英法干预埃及同时发生。国际压力促成撤军。联合国部队协助分隔军队，以色列航行条件暂时改善。"
+      }
+    ],
+    "judgement": {
+      "en": "Armistice lines fixed military positions without an agreed political frontier. Security gains remained reversible while refugee claims and recognition of Israel were outstanding.",
+      "zh-HK": "停戰線固定軍事位置，未形成共同承認的政治邊界。難民及承認以色列問題未解決，安全改善仍可逆轉。",
+      "zh-CN": "停战线固定军事位置，未形成共同承认的政治边界。难民及承认以色列问题未解决，安全改善仍可逆转。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel_Aviv-Yafo_%28997008136796005171%29.jpg",
+        "credit": "Benno Rothenberg /Meitar Collection / National Library of Israel / The Pritzker Family National Photography Collection",
+        "licence": "CC BY 4.0",
+        "width": 500,
+        "height": 333,
+        "src": "book/middle-2a.jpg",
+        "title": {
+          "en": "Street scene in the Tel Aviv–Jaffa area during the war",
+          "zh-HK": "戰時特拉維夫雅法地區街景",
+          "zh-CN": "战时特拉维夫雅法地区街景"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suez_Canal%2C_Port_Said_-_ISS_2.jpg",
+        "credit": "NASA astronaut",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 366,
+        "src": "book/middle-2b.jpg",
+        "title": {
+          "en": "Port Said and the canal from space, a later geographical view",
+          "zh-HK": "後來從太空拍攝的塞得港及運河",
+          "zh-CN": "后来从太空拍摄的塞得港及运河"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1948,
+      1952,
+      1956,
+      1960
+    ],
+    "base": "maps/book/EGY-ISR.svg",
+    "places": [
+      {
+        "code": "ISR",
+        "label": {
+          "en": "Israel",
+          "zh-HK": "以色列",
+          "zh-CN": "以色列"
+        },
+        "x": 298.2,
+        "y": 63.82,
+        "values": [
+          1182170,
+          1414224,
+          1660640,
+          1891941
+        ]
+      },
+      {
+        "code": "EGY",
+        "label": {
+          "en": "Egypt",
+          "zh-HK": "埃及",
+          "zh-CN": "埃及"
+        },
+        "x": 101.8,
+        "y": 246.18,
+        "values": [
+          20095954,
+          22104946,
+          24387350,
+          26896480
+        ]
+      }
+    ]
+  },
+  {
+    "id": "middle-3",
+    "unit": "middle",
+    "question": {
+      "en": "How did battlefield outcomes change the bargaining value of territory?",
+      "zh-HK": "戰果如何改變土地作為談判籌碼的價值？",
+      "zh-CN": "战果如何改变土地作为谈判筹码的价值？"
+    },
+    "dates": [
+      "1967",
+      "1973"
+    ],
+    "topics": [
+      {
+        "en": "Six-Day War",
+        "zh-HK": "第三次中東戰爭",
+        "zh-CN": "第三次中东战争"
+      },
+      {
+        "en": "Yom Kippur War",
+        "zh-HK": "贖罪日戰爭",
+        "zh-CN": "赎罪日战争"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Israel captured Sinai, Gaza, the West Bank including East Jerusalem, and the Golan Heights. Resolution 242 connected withdrawal from occupied territories with recognition and secure boundaries. The scope and sequence remained contested.",
+        "zh-HK": "以色列奪取西奈、加沙、西岸包括東耶路撒冷及戈蘭高地。第242號決議把撤離佔領地與承認及安全邊界聯繫起來，範圍及次序仍有爭議。",
+        "zh-CN": "以色列夺取西奈、加沙、西岸包括东耶路撒冷及戈兰高地。第242号决议把撤离占领地与承认及安全边界联系起来，范围及次序仍有争议。"
+      },
+      {
+        "en": "Egyptian troops crossed the Suez Canal and Syria attacked on the Golan. Israeli recovery did not erase the shock. The cost of maintaining the status quo rose and American mediation gained importance.",
+        "zh-HK": "埃軍渡過蘇伊士運河，敘軍攻戈蘭。以軍扭轉戰局仍難消除震撼。維持現狀代價上升，美國調停更重要。",
+        "zh-CN": "埃军渡过苏伊士运河，叙军攻戈兰。以军扭转战局仍难消除震撼。维持现状代价上升，美国调停更重要。"
+      }
+    ],
+    "judgement": {
+      "en": "The first war gave Israel territory to exchange. The second increased the incentive to exchange it and gave Egypt a stronger domestic case for negotiating.",
+      "zh-HK": "第一戰給以色列交換土地的籌碼，第二戰增加交換誘因，也使埃及更能在國內為談判辯護。",
+      "zh-CN": "第一战给以色列交换土地的筹码，第二战增加交换诱因，也使埃及更能在国内为谈判辩护。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_75860_tank_to_the_rescue.jpg",
+        "credit": "Ronnie Kenigsberg Pikiwiki Israel",
+        "licence": "CC BY 2.5",
+        "width": 500,
+        "height": 337,
+        "src": "book/middle-3a.jpg",
+        "title": {
+          "en": "Israeli tank in Sinai, 1967",
+          "zh-HK": "1967年西奈的以色列坦克",
+          "zh-CN": "1967年西奈的以色列坦克"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anwar_Sadat_cropped.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 739,
+        "src": "book/middle-3b.jpg",
+        "title": {
+          "en": "Anwar Sadat, Egyptian president during the October war",
+          "zh-HK": "十月戰爭時埃及總統薩達特",
+          "zh-CN": "十月战争时埃及总统萨达特"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1965,
+      1970,
+      1975,
+      1980
+    ],
+    "base": "maps/book/EGY-ISR.svg",
+    "places": [
+      {
+        "code": "EGY",
+        "label": {
+          "en": "Egypt",
+          "zh-HK": "埃及",
+          "zh-CN": "埃及"
+        },
+        "x": 101.8,
+        "y": 246.18,
+        "values": [
+          1934,
+          1999,
+          2265,
+          3298
+        ]
+      },
+      {
+        "code": "ISR",
+        "label": {
+          "en": "Israel",
+          "zh-HK": "以色列",
+          "zh-CN": "以色列"
+        },
+        "x": 298.2,
+        "y": 63.82,
+        "values": [
+          9997,
+          12913,
+          16176,
+          17508
+        ]
+      }
+    ]
+  },
+  {
+    "id": "middle-4",
+    "unit": "middle",
+    "question": {
+      "en": "Why did Egyptian–Israeli peace advance faster than Palestinian autonomy?",
+      "zh-HK": "埃以和平為何比巴勒斯坦自治進展快？",
+      "zh-CN": "埃以和平为何比巴勒斯坦自治进展快？"
+    },
+    "dates": [
+      "1978",
+      "1979"
+    ],
+    "topics": [
+      {
+        "en": "Camp David Accords",
+        "zh-HK": "戴維營協議",
+        "zh-CN": "戴维营协议"
+      },
+      {
+        "en": "Egypt–Israel peace treaty",
+        "zh-HK": "埃以和約",
+        "zh-CN": "埃以和约"
+      }
+    ],
+    "notes": [
+      {
+        "en": "At Camp David Carter helped negotiate separate frameworks. Sadat and Begin could make commitments for their own governments. No equivalent Palestinian delegation could bind people living under occupation.",
+        "zh-HK": "大衞營會談卡特協助分開議定框架。薩達特及比金可代表各自政府承諾，卻沒有相應巴勒斯坦代表團可約束佔領下居民。",
+        "zh-CN": "大衞营会谈卡特协助分开议定框架。萨达特及比金可代表各自政府承诺，却没有相应巴勒斯坦代表团可约束占领下居民。"
+      },
+      {
+        "en": "The peace treaty linked recognition to phased Israeli withdrawal from Sinai, completed in 1982. Monitoring arrangements helped verify compliance. Palestinian sovereignty, settlements and Jerusalem lacked a comparable timetable for resolution.",
+        "zh-HK": "和約把承認與分階段撤離西奈聯繫，1982年完成撤軍。監察有助核實履行。巴勒斯坦主權、定居點及耶路撒冷卻缺乏相應解決時間表。",
+        "zh-CN": "和约把承认与分阶段撤离西奈联系，1982年完成撤军。监察有助核实履行。巴勒斯坦主权、定居点及耶路撒冷却缺乏相应解决时间表。"
+      }
+    ],
+    "judgement": {
+      "en": "A bilateral exchange had identifiable parties and measurable stages. Excluding a central claimant simplified one agreement while leaving the wider conflict unresolved.",
+      "zh-HK": "雙邊交換有明確締約方及可量度階段。排除核心聲索者簡化一份協議，卻留下更廣泛衝突。",
+      "zh-CN": "双边交换有明确缔约方及可量度阶段。排除核心声索者简化一份协议，却留下更广泛冲突。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Begin_Brzezinski_Camp_David_Chess.jpg",
+        "credit": "Unknown photographer, for the Executive Office of the President of the United States",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 333,
+        "src": "book/middle-4a.jpg",
+        "title": {
+          "en": "Begin and Brzezinski at Camp David",
+          "zh-HK": "貝京與布熱津斯基在大衞營",
+          "zh-CN": "贝京与布热津斯基在大衞营"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_THE_TRIPLE_HANDSHAKE_IN_THE_PEACE_TREATY_SIGNING_BETWEEN_ISRAEL_AND_EGYPT.jpg",
+        "credit": "Government Press Office (Israel)",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 510,
+        "src": "book/middle-4b.jpg",
+        "title": {
+          "en": "Handshake at the Egyptian–Israeli peace signing",
+          "zh-HK": "埃以簽署和約時握手",
+          "zh-CN": "埃以签署和约时握手"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1975,
+      1980,
+      1985,
+      1990
+    ],
+    "base": "maps/book/EGY-ISR.svg",
+    "places": [
+      {
+        "code": "EGY",
+        "label": {
+          "en": "Egypt",
+          "zh-HK": "埃及",
+          "zh-CN": "埃及"
+        },
+        "x": 101.8,
+        "y": 246.18,
+        "values": [
+          2265,
+          3298,
+          3939,
+          4022
+        ]
+      },
+      {
+        "code": "ISR",
+        "label": {
+          "en": "Israel",
+          "zh-HK": "以色列",
+          "zh-CN": "以色列"
+        },
+        "x": 298.2,
+        "y": 63.82,
+        "values": [
+          16176,
+          17508,
+          18605,
+          20829
+        ]
+      }
+    ]
+  },
+  {
+    "id": "middle-5",
+    "unit": "middle",
+    "question": {
+      "en": "Why did mutual recognition fail to produce a final settlement by 2000?",
+      "zh-HK": "互相承認為何到2000年仍未帶來最終解決？",
+      "zh-CN": "互相承认为何到2000年仍未带来最终解决？"
+    },
+    "dates": [
+      "1987",
+      "1993"
+    ],
+    "topics": [
+      {
+        "en": "First Intifada",
+        "zh-HK": "第一次巴勒斯坦大起義",
+        "zh-CN": "第一次巴勒斯坦大起义"
+      },
+      {
+        "en": "Oslo Accords",
+        "zh-HK": "奧斯陸協議",
+        "zh-CN": "奥斯陆协议"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The first Intifada combined demonstrations, strikes and boycotts with violent confrontations. Civilian participation made the cost of prolonged occupation more visible abroad and challenged existing leadership on both sides.",
+        "zh-HK": "第一次大起義結合示威、罷工、抵制及暴力衝突。平民參與令外界更看清長期佔領代價，挑戰雙方既有領導。",
+        "zh-CN": "第一次大起义结合示威、罢工、抵制及暴力冲突。平民参与令外界更看清长期占领代价，挑战双方既有领导。"
+      },
+      {
+        "en": "Israel and the PLO exchanged letters of recognition. Oslo arranged interim self-government and deferred final borders, refugees, settlements and Jerusalem. Rabin’s assassination in 1995 weakened political support for the process.",
+        "zh-HK": "以色列與巴解組織互致承認信。奧斯陸安排過渡自治，延後邊界、難民、定居點及耶路撒冷問題。1995年拉賓遇刺削弱政治支持。",
+        "zh-CN": "以色列与巴解组织互致承认信。奥斯陆安排过渡自治，延后边界、难民、定居点及耶路撒冷问题。1995年拉宾遇刺削弱政治支持。"
+      }
+    ],
+    "judgement": {
+      "en": "Deferral made initial agreement possible at the price of uncertainty. Continued settlement activity and attacks against civilians damaged confidence before final-status negotiations could resolve the hardest questions.",
+      "zh-HK": "延後爭議以不確定性換取初步協議。定居點持續發展及襲擊平民在最終談判解決難題前已破壞互信。",
+      "zh-CN": "延后争议以不确定性换取初步协议。定居点持续发展及袭击平民在最终谈判解决难题前已破坏互信。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intifada_in_Gaza_Strip%2C_1987_V_Dan_Hadani_Archive.jpg",
+        "credit": "Efi Sharir / Photographer: Israel Press and Photo Agency (I.P.P.A.) / Dan Hadani collection, National Library of Israel / CC BY 4.0",
+        "licence": "CC BY 4.0",
+        "width": 500,
+        "height": 326,
+        "src": "book/middle-5a.jpg",
+        "title": {
+          "en": "Gaza Strip during the uprising in 1987",
+          "zh-HK": "1987年起義時的加沙地帶",
+          "zh-CN": "1987年起义时的加沙地带"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bill_Clinton%2C_Yitzhak_Rabin%2C_Yasser_Arafat_at_the_White_House_1993-09-13.jpg",
+        "credit": "Vince Musi / The White House",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 333,
+        "src": "book/middle-5b.jpg",
+        "title": {
+          "en": "Clinton, Rabin and Arafat in Washington",
+          "zh-HK": "在華盛頓的克林頓、拉賓及阿拉法特",
+          "zh-CN": "在华盛顿的克林顿、拉宾及阿拉法特"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1985,
+      1990,
+      1995,
+      2000
+    ],
+    "base": "maps/book/ISR-PSE.svg",
+    "places": [
+      {
+        "code": "PSE",
+        "label": {
+          "en": "Palestine",
+          "zh-HK": "巴勒斯坦",
+          "zh-CN": "巴勒斯坦"
+        },
+        "x": 231.82,
+        "y": 63.82,
+        "values": [
+          1745262,
+          2139065,
+          2636554,
+          3151800
+        ]
+      },
+      {
+        "code": "ISR",
+        "label": {
+          "en": "Israel",
+          "zh-HK": "以色列",
+          "zh-CN": "以色列"
+        },
+        "x": 168.18,
+        "y": 246.18,
+        "values": [
+          4105362,
+          4544995,
+          5354734,
+          6111194
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balkans-1",
+    "unit": "balkans",
+    "question": {
+      "en": "Why did federal autonomy fail to preserve Yugoslav unity?",
+      "zh-HK": "聯邦自治為何未能維繫南斯拉夫統一？",
+      "zh-CN": "联邦自治为何未能维系南斯拉夫统一？"
+    },
+    "dates": [
+      "1974",
+      "1990"
+    ],
+    "topics": [
+      {
+        "en": "Socialist Federal Republic of Yugoslavia",
+        "zh-HK": "南斯拉夫社會主義聯邦共和國",
+        "zh-CN": "南斯拉夫社会主义联邦共和国"
+      },
+      {
+        "en": "Breakup of Yugoslavia",
+        "zh-HK": "南斯拉夫解體",
+        "zh-CN": "南斯拉夫解体"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Constitutional change widened republican and provincial autonomy. Vetoes reassured smaller communities, while Tito and the League of Communists still supplied authority across republican borders.",
+        "zh-HK": "修憲擴大共和國及自治省權力。否決權安撫小社群，鐵托及共產主義者聯盟仍提供跨境權威。",
+        "zh-CN": "修宪扩大共和国及自治省权力。否决权安抚小社群，铁托及共产主义者联盟仍提供跨境权威。"
+      },
+      {
+        "en": "Economic difficulties after Tito’s death sharpened disputes over transfers between richer and poorer regions. The federal party broke apart in 1990. Competitive elections rewarded leaders claiming to defend particular nations.",
+        "zh-HK": "鐵托死後經濟困難激化貧富地區間轉移資源爭議。聯邦執政黨1990年分裂。競爭選舉有利聲稱保護特定民族的領袖。",
+        "zh-CN": "铁托死后经济困难激化贫富地区间转移资源争议。联邦执政党1990年分裂。竞争选举有利声称保护特定民族的领袖。"
+      }
+    ],
+    "judgement": {
+      "en": "Autonomy was sustainable with a centre able to broker compromise. Its institutions became resources for exit when central authority weakened and republican leaders preferred separate mandates.",
+      "zh-HK": "有中央調協時自治可以維持。中央弱化、共和國領袖追求各自授權，自治機構便成為脫離聯邦的資源。",
+      "zh-CN": "有中央调协时自治可以维持。中央弱化、共和国领袖追求各自授权，自治机构便成为脱离联邦的资源。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jugoslavija_turisti%C4%8Dka_mapa.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 387,
+        "src": "book/balkans-1a.jpg",
+        "title": {
+          "en": "Tourist map of Yugoslavia before dissolution",
+          "zh-HK": "解體前的南斯拉夫旅遊地圖",
+          "zh-CN": "解体前的南斯拉夫旅游地图"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Franjo_Tudjman_1995.jpg",
+        "credit": "Mark Reinstein",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 795,
+        "src": "book/balkans-1b.jpg",
+        "title": {
+          "en": "Franjo Tuđman, Croatian president, in 1995",
+          "zh-HK": "1995年克羅地亞總統圖季曼",
+          "zh-CN": "1995年克罗地亚总统图季曼"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1980,
+      1983,
+      1987,
+      1990
+    ],
+    "base": "maps/book/SRB-SVN.svg",
+    "places": [
+      {
+        "code": "SVN",
+        "label": {
+          "en": "Slovenia",
+          "zh-HK": "斯洛文尼亞",
+          "zh-CN": "斯洛文尼亚"
+        },
+        "x": 68.42,
+        "y": 91.92,
+        "values": [
+          21151,
+          20451,
+          20851,
+          18093
+        ]
+      },
+      {
+        "code": "SRB",
+        "label": {
+          "en": "Serbia",
+          "zh-HK": "塞爾維亞",
+          "zh-CN": "塞尔维亚"
+        },
+        "x": 331.58,
+        "y": 218.08,
+        "values": [
+          10724,
+          10707,
+          10973,
+          9754
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balkans-2",
+    "unit": "balkans",
+    "question": {
+      "en": "Why did two declarations of independence bring wars of different duration?",
+      "zh-HK": "兩份獨立宣言為何帶來長短不同的戰爭？",
+      "zh-CN": "两份独立宣言为何带来长短不同的战争？"
+    },
+    "dates": [
+      "1991",
+      "1991"
+    ],
+    "topics": [
+      {
+        "en": "Ten-Day War",
+        "zh-HK": "十日戰爭 (斯洛文尼亞)",
+        "zh-CN": "十日战争 (斯洛文尼亚)"
+      },
+      {
+        "en": "Croatian War of Independence",
+        "zh-HK": "克羅埃西亞獨立戰爭",
+        "zh-CN": "克罗埃西亚独立战争"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Slovenia’s seizure of border posts brought intervention by the federal army. Limited territorial claims by neighbouring Serb communities made withdrawal a more acceptable option after the Brioni talks.",
+        "zh-HK": "斯洛文尼亞控制邊防站引致聯邦軍干預。鄰近塞族社群領土訴求有限，布里俄尼談判後撤軍較能接受。",
+        "zh-CN": "斯洛文尼亚控制边防站引致联邦军干预。邻近塞族社群领土诉求有限，布里俄尼谈判后撤军较能接受。"
+      },
+      {
+        "en": "In Croatia substantial Serb communities contested Zagreb’s authority. Fighting around Vukovar showed that control of mixed districts and transport routes mattered even after a republic declared sovereignty.",
+        "zh-HK": "克羅地亞眾多塞族居民挑戰薩格勒布權威。武科瓦爾附近戰鬥顯示共和國宣布主權後仍須爭奪混居區及交通線。",
+        "zh-CN": "克罗地亚众多塞族居民挑战萨格勒布权威。武科瓦尔附近战斗显示共和国宣布主权后仍须争夺混居区及交通线。"
+      }
+    ],
+    "judgement": {
+      "en": "Both faced the same constitutional crisis. Different territorial stakes and the support available to local armed groups explain why a brief conflict in Slovenia contrasted with fighting in Croatia until 1995.",
+      "zh-HK": "兩地面臨同一憲政危機。領土利害及地方武裝可獲支援不同，解釋斯國戰事短暫而克國延至1995年。",
+      "zh-CN": "两地面临同一宪政危机。领土利害及地方武装可获支援不同，解释斯国战事短暂而克国延至1995年。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teritorialci_so_z_armbrustom_zadeli_tank_v_kri%C5%BEi%C5%A1%C4%8Du_pred_MMP_Ro%C5%BEna_Dolina..jpg",
+        "credit": "Peter Božič",
+        "licence": "CC BY 3.0",
+        "width": 500,
+        "height": 275,
+        "src": "book/balkans-2a.jpg",
+        "title": {
+          "en": "Fighting during Slovenia’s Ten-Day War",
+          "zh-HK": "斯洛文尼亞十日戰爭中的戰鬥",
+          "zh-CN": "斯洛文尼亚十日战争中的战斗"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dubrovnik_Wartime_Stradun_%28cropped%29.jpg",
+        "credit": "Peter Denton from Teddington, UK",
+        "licence": "CC BY-SA 2.0",
+        "width": 500,
+        "height": 397,
+        "src": "book/balkans-2b.jpg",
+        "title": {
+          "en": "A street in Dubrovnik during the Croatian war",
+          "zh-HK": "克羅地亞戰事中杜布羅夫尼克街道",
+          "zh-CN": "克罗地亚战事中杜布罗夫尼克街道"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1990,
+      1992,
+      1994,
+      1996
+    ],
+    "base": "maps/book/HRV-SVN.svg",
+    "places": [
+      {
+        "code": "SVN",
+        "label": {
+          "en": "Slovenia",
+          "zh-HK": "斯洛文尼亞",
+          "zh-CN": "斯洛文尼亚"
+        },
+        "x": 68.42,
+        "y": 117.15,
+        "values": [
+          1998010,
+          1995862,
+          1988262,
+          1986792
+        ]
+      },
+      {
+        "code": "HRV",
+        "label": {
+          "en": "Croatia",
+          "zh-HK": "克羅地亞",
+          "zh-CN": "克罗地亚"
+        },
+        "x": 331.58,
+        "y": 192.85,
+        "values": [
+          4835067,
+          4782235,
+          4675517,
+          4562290
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balkans-3",
+    "unit": "balkans",
+    "question": {
+      "en": "Why did the struggle for territory place civilians at the centre of the Bosnian war?",
+      "zh-HK": "爭奪領土為何令平民成為波斯尼亞戰爭核心？",
+      "zh-CN": "争夺领土为何令平民成为波斯尼亚战争核心？"
+    },
+    "dates": [
+      "1992",
+      "1992"
+    ],
+    "topics": [
+      {
+        "en": "Bosnian War",
+        "zh-HK": "波士尼亞戰爭",
+        "zh-CN": "波士尼亚战争"
+      },
+      {
+        "en": "Siege of Sarajevo",
+        "zh-HK": "塞拉耶佛圍城戰役",
+        "zh-CN": "塞拉耶佛围城战役"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The independence referendum was boycotted by many Bosnian Serbs. Competing plans sought control over towns with mixed populations. Forced removal could turn a political claim into a demographic fact.",
+        "zh-HK": "許多波斯尼亞塞族人杯葛獨立公投。敵對方案都要控制混居城鎮。強迫遷移可把政治訴求化成人口分布事實。",
+        "zh-CN": "许多波斯尼亚塞族人杯葛独立公投。敌对方案都要控制混居城镇。强迫迁移可把政治诉求化成人口分布事实。"
+      },
+      {
+        "en": "Bosnian Serb forces besieged Sarajevo. Shelling, snipers and disrupted utilities threatened residents collecting water or reaching work. Relief flights sustained life while leaving the forces controlling the heights largely in place.",
+        "zh-HK": "波斯尼亞塞族部隊圍困薩拉熱窩。炮擊、狙擊及公共服務中斷威脅取水上班的居民。空運救濟維持生命，控制高地的軍隊仍在。",
+        "zh-CN": "波斯尼亚塞族部队围困萨拉热窝。炮击、狙击及公共服务中断威胁取水上班的居民。空运救济维持生命，控制高地的军队仍在。"
+      }
+    ],
+    "judgement": {
+      "en": "One strategy removed communities from land. Another put pressure on a government by making urban life precarious. Both made the fate of civilians part of military planning.",
+      "zh-HK": "一種戰略把社群趕離土地，另一種以危及城市生活向政府施壓。兩者都把平民命運納入軍事盤算。",
+      "zh-CN": "一种战略把社群赶离土地，另一种以危及城市生活向政府施压。两者都把平民命运纳入军事盘算。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krupa_nakon_rata.JPG",
+        "credit": "Original uploader was Bushido at bs.wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 349,
+        "src": "book/balkans-3a.jpg",
+        "title": {
+          "en": "Damage in Bosanska Krupa after the war",
+          "zh-HK": "戰後波斯尼亞克魯帕的破壞",
+          "zh-CN": "战后波斯尼亚克鲁帕的破坏"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarajevo_May_2_1992.JPG",
+        "credit": "CIA",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 427,
+        "src": "book/balkans-3b.jpg",
+        "title": {
+          "en": "Sarajevo in May 1992",
+          "zh-HK": "1992年5月薩拉熱窩",
+          "zh-CN": "1992年5月萨拉热窝"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1991,
+      1993,
+      1995,
+      1996
+    ],
+    "base": "maps/book/BIH-SRB.svg",
+    "places": [
+      {
+        "code": "BIH",
+        "label": {
+          "en": "Bosnia and Herzegovina",
+          "zh-HK": "波斯尼亞和黑塞哥維那",
+          "zh-CN": "波斯尼亚和黑塞哥维那"
+        },
+        "x": 68.42,
+        "y": 155.0,
+        "values": [
+          4458350,
+          3904484,
+          3715565,
+          3875246
+        ]
+      },
+      {
+        "code": "SRB",
+        "label": {
+          "en": "Serbia",
+          "zh-HK": "塞爾維亞",
+          "zh-CN": "塞尔维亚"
+        },
+        "x": 331.58,
+        "y": 155.0,
+        "values": [
+          7867067,
+          7849723,
+          7823281,
+          7807720
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balkans-4",
+    "unit": "balkans",
+    "question": {
+      "en": "Why did outside powers enforce a settlement after failing to protect a safe area?",
+      "zh-HK": "外力未能保護安全區後，為何能執行和平協議？",
+      "zh-CN": "外力未能保护安全区后，为何能执行和平协议？"
+    },
+    "dates": [
+      "1995",
+      "1995"
+    ],
+    "topics": [
+      {
+        "en": "Srebrenica massacre",
+        "zh-HK": "斯雷布雷尼察大屠殺",
+        "zh-CN": "斯雷布雷尼察大屠杀"
+      },
+      {
+        "en": "Dayton Agreement",
+        "zh-HK": "岱頓協定",
+        "zh-CN": "岱顿协定"
+      }
+    ],
+    "notes": [
+      {
+        "en": "In July the fall of Srebrenica exposed the gap between a UN promise and available forces. More than 8,000 Bosniak men and boys were killed in genocide despite formal protection.",
+        "zh-HK": "七月斯雷布雷尼察失守揭示聯合國承諾與可用兵力的落差。雖有正式保護，逾八千名波斯尼亞穆斯林男子及男孩在種族滅絕中被殺。",
+        "zh-CN": "七月斯雷布雷尼察失守揭示联合国承诺与可用兵力的落差。虽有正式保护，逾八千名波斯尼亚穆斯林男子及男孩在种族灭绝中被杀。"
+      },
+      {
+        "en": "NATO air strikes and changing front lines altered bargaining incentives. At Dayton negotiators preserved a single state with two entities. A heavily armed implementation force could supervise military separation under agreed terms.",
+        "zh-HK": "北約空襲及戰線改變影響談判誘因。代頓談判保留一國兩實體，重裝執行部隊按協議監督軍事分隔。",
+        "zh-CN": "北约空袭及战线改变影响谈判诱因。代顿谈判保留一国两实体，重装执行部队按协议监督军事分隔。"
+      }
+    ],
+    "judgement": {
+      "en": "Consent and military capacity changed together. Enforcing agreed lines was easier than protecting isolated enclaves against active attack. The settlement still institutionalised ethnic divisions.",
+      "zh-HK": "同意及軍力同時改變。執行協定分界比保衞受襲孤立飛地容易，協議仍把族群分隔制度化。",
+      "zh-CN": "同意及军力同时改变。执行协定分界比保衞受袭孤立飞地容易，协议仍把族群分隔制度化。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bosnia_areas_of_control_Sep_94.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 498,
+        "src": "book/balkans-4a.jpg",
+        "title": {
+          "en": "Areas of control in Bosnia, September 1994",
+          "zh-HK": "1994年9月波斯尼亞控制區",
+          "zh-CN": "1994年9月波斯尼亚控制区"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Signing_the_Dayton_Agreement_Milosevic_Tudjman_Izetbegovic.jpg",
+        "credit": "NATO",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 333,
+        "src": "book/balkans-4b.jpg",
+        "title": {
+          "en": "Signing ceremony of the Dayton peace settlement",
+          "zh-HK": "代頓和平協議簽署儀式",
+          "zh-CN": "代顿和平协议签署仪式"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1992,
+      1995,
+      1998,
+      2000
+    ],
+    "base": "maps/book/BIH-HRV.svg",
+    "places": [
+      {
+        "code": "BIH",
+        "label": {
+          "en": "Bosnia and Herzegovina",
+          "zh-HK": "波斯尼亞和黑塞哥維那",
+          "zh-CN": "波斯尼亚和黑塞哥维那"
+        },
+        "x": 261.0,
+        "y": 246.18,
+        "values": [
+          4234620,
+          3715565,
+          4089357,
+          4159785
+        ]
+      },
+      {
+        "code": "HRV",
+        "label": {
+          "en": "Croatia",
+          "zh-HK": "克羅地亞",
+          "zh-CN": "克罗地亚"
+        },
+        "x": 139.0,
+        "y": 63.82,
+        "values": [
+          4782235,
+          4619362,
+          4445669,
+          4326105
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balkans-5",
+    "unit": "balkans",
+    "question": {
+      "en": "Was NATO intervention in Kosovo a success for collective security?",
+      "zh-HK": "北約干預科索沃是否集體安全的成功？",
+      "zh-CN": "北约干预科索沃是否集体安全的成功？"
+    },
+    "dates": [
+      "1998",
+      "1999"
+    ],
+    "topics": [
+      {
+        "en": "Kosovo War",
+        "zh-HK": "科索沃戰爭",
+        "zh-CN": "科索沃战争"
+      },
+      {
+        "en": "NATO bombing of Yugoslavia",
+        "zh-HK": "北約轟炸南斯拉夫",
+        "zh-CN": "北约轰炸南斯拉夫"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Fighting between Yugoslav and Serbian forces and the Kosovo Liberation Army displaced civilians. Outside observers had limited means to enforce a ceasefire. Fear of another Bosnia shaped western responses.",
+        "zh-HK": "南斯拉夫及塞爾維亞軍與科索沃解放軍交戰迫使平民逃亡。外來觀察員執行停火手段有限。西方憂慮波斯尼亞悲劇重演。",
+        "zh-CN": "南斯拉夫及塞尔维亚军与科索沃解放军交战迫使平民逃亡。外来观察员执行停火手段有限。西方忧虑波斯尼亚悲剧重演。"
+      },
+      {
+        "en": "NATO bombed Yugoslavia without explicit Security Council authorisation for force. Yugoslav withdrawal followed. Resolution 1244 then authorised international civilian and security presences, allowing many refugees to return.",
+        "zh-HK": "北約未獲安理會明確授權動武便轟炸南斯拉夫。南軍其後撤走。第1244號決議授權國際民政及安全力量進駐，許多難民得以返回。",
+        "zh-CN": "北约未获安理会明确授权动武便轰炸南斯拉夫。南军其后撤走。第1244号决议授权国际民政及安全力量进驻，许多难民得以返回。"
+      }
+    ],
+    "judgement": {
+      "en": "Measured by ending a campaign of displacement, intervention mattered. Measured by common legal authority and safety for returning minorities, the result was more limited. Retaliatory violence continued.",
+      "zh-HK": "以制止驅逐衡量，干預作用重大。以共同法律權威及少數族群安全回歸衡量，成果較有限，報復暴力持續。",
+      "zh-CN": "以制止驱逐衡量，干预作用重大。以共同法律权威及少数族群安全回归衡量，成果较有限，报复暴力持续。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kla_members.jpg",
+        "credit": "DoD photo by Sgt. Craig J. Shell, U.S. Marine Corps",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 344,
+        "src": "book/balkans-5a.jpg",
+        "title": {
+          "en": "Members of the Kosovo Liberation Army",
+          "zh-HK": "科索沃解放軍成員",
+          "zh-CN": "科索沃解放军成员"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%82%D0%BE_%D0%B1%D0%BE%D0%BC%D0%B1%D0%B5_%D0%B8%D0%B7%D0%B0%D0%B7%D0%B8%D0%B2%D0%B0%D0%BB%D0%B5_%D0%B5%D0%BA%D0%BE%D0%BB%D0%BE%D1%88%D0%BA%D1%83_%D0%BA%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D1%83_%D1%83_%D0%9D%D0%BE%D0%B2%D0%BE%D0%BC_%D0%A1%D0%B0%D0%B4%D1%83.jpeg",
+        "credit": "Darko Dozet",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 293,
+        "src": "book/balkans-5b.jpg",
+        "title": {
+          "en": "Smoke over Novi Sad during NATO bombing",
+          "zh-HK": "北約轟炸期間諾維薩德上空濃煙",
+          "zh-CN": "北约轰炸期间诺维萨德上空浓烟"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1995,
+      1997,
+      1999,
+      2000
+    ],
+    "base": "maps/book/ALB-SRB.svg",
+    "places": [
+      {
+        "code": "ALB",
+        "label": {
+          "en": "Albania",
+          "zh-HK": "阿爾巴尼亞",
+          "zh-CN": "阿尔巴尼亚"
+        },
+        "x": 182.07,
+        "y": 246.18,
+        "values": [
+          3258573,
+          3229665,
+          3188598,
+          3166147
+        ]
+      },
+      {
+        "code": "SRB",
+        "label": {
+          "en": "Serbia",
+          "zh-HK": "塞爾維亞",
+          "zh-CN": "塞尔维亚"
+        },
+        "x": 217.93,
+        "y": 63.82,
+        "values": [
+          7823281,
+          7789186,
+          7734367,
+          7694608
+        ]
+      }
+    ]
+  },
+  {
+    "id": "africa-1",
+    "unit": "africa",
+    "question": {
+      "en": "Was apartheid chiefly about social separation or the distribution of power?",
+      "zh-HK": "種族隔離主要為分隔社會還是分配權力？",
+      "zh-CN": "种族隔离主要为分隔社会还是分配权力？"
+    },
+    "dates": [
+      "1950",
+      "1959"
+    ],
+    "topics": [
+      {
+        "en": "Apartheid",
+        "zh-HK": "南非種族隔離",
+        "zh-CN": "南非种族隔离"
+      },
+      {
+        "en": "Bantustan",
+        "zh-HK": "班圖斯坦",
+        "zh-CN": "班图斯坦"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Population Registration Act assigned racial categories. The Group Areas Act linked classification to where households could live and businesses could trade. Administrative decisions about identity acquired direct economic consequences.",
+        "zh-HK": "人口登記法劃分種族，集團住區法把分類連到住宅及經商地點。身份行政決定直接影響經濟利益。",
+        "zh-CN": "人口登记法划分种族，集团住区法把分类连到住宅及经商地点。身份行政决定直接影响经济利益。"
+      },
+      {
+        "en": "The Promotion of Bantu Self-Government Act advanced separate political units. Assigning Africans a political home outside the main centres of employment helped deny them a national claim to power while preserving access to their labour.",
+        "zh-HK": "班圖自治促進法推動分立政治單位。把非洲人的政治歸屬安排在主要就業中心以外，有助否定他們的全國政治權利而保留勞力供應。",
+        "zh-CN": "班图自治促进法推动分立政治单位。把非洲人的政治归属安排在主要就业中心以外，有助否定他们的全国政治权利而保留劳力供应。"
+      }
+    ],
+    "judgement": {
+      "en": "Separation was selective. Employers continued to need workers crossing racial boundaries, while control over property and representation remained concentrated among whites.",
+      "zh-HK": "分隔有選擇性。僱主仍需工人跨越種族界線，財產控制及代表權卻集中於白人。",
+      "zh-CN": "分隔有选择性。雇主仍需工人跨越种族界线，财产控制及代表权却集中于白人。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zuid_Afrikaanse_premier_dr._H._Verwoerd%2C_Bestanddeelnr_911-1297_%28cropped%29.jpg",
+        "credit": "Snikkers / Anefo",
+        "licence": "CC0",
+        "width": 500,
+        "height": 713,
+        "src": "book/africa-1a.jpg",
+        "title": {
+          "en": "Prime Minister Hendrik Verwoerd",
+          "zh-HK": "總理維沃爾德",
+          "zh-CN": "总理维沃尔德"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciskei2.jpg",
+        "credit": "User:Jcwf",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 364,
+        "src": "book/africa-1b.jpg",
+        "title": {
+          "en": "Ciskei, a territory designated as a separate homeland",
+          "zh-HK": "被劃作獨立家園的西斯凱",
+          "zh-CN": "被划作独立家园的西斯凯"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1950,
+      1960,
+      1970,
+      1980
+    ],
+    "base": "maps/book/NAM-ZAF.svg",
+    "places": [
+      {
+        "code": "ZAF",
+        "label": {
+          "en": "South Africa",
+          "zh-HK": "南非",
+          "zh-CN": "南非"
+        },
+        "x": 294.05,
+        "y": 246.18,
+        "values": [
+          13038501,
+          16440175,
+          22279990,
+          29518857
+        ]
+      },
+      {
+        "code": "NAM",
+        "label": {
+          "en": "Namibia",
+          "zh-HK": "納米比亞",
+          "zh-CN": "纳米比亚"
+        },
+        "x": 105.95,
+        "y": 63.82,
+        "values": [
+          514598,
+          591473,
+          757876,
+          981440
+        ]
+      }
+    ]
+  },
+  {
+    "id": "africa-2",
+    "unit": "africa",
+    "question": {
+      "en": "Why did non-violent protest encounter increasing repression?",
+      "zh-HK": "非暴力抗議為何遭遇加劇的鎮壓？",
+      "zh-CN": "非暴力抗议为何遭遇加剧的镇压？"
+    },
+    "dates": [
+      "1952",
+      "1960"
+    ],
+    "topics": [
+      {
+        "en": "African National Congress",
+        "zh-HK": "非洲人國民大會",
+        "zh-CN": "非洲人国民大会"
+      },
+      {
+        "en": "Sharpeville massacre",
+        "zh-HK": "沙佩維爾屠殺",
+        "zh-CN": "沙佩维尔屠杀"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Defiance Campaign deliberately broke discriminatory restrictions. Volunteers willing to be arrested made everyday injustice visible, encouraged membership and challenged the cost of policing segregation.",
+        "zh-HK": "蔑視運動刻意違反歧視限制。志願者甘受拘捕，揭示日常不公，吸引入會並提高執行隔離的成本。",
+        "zh-CN": "蔑视运动刻意违反歧视限制。志愿者甘受拘捕，揭示日常不公，吸引入会并提高执行隔离的成本。"
+      },
+      {
+        "en": "The Pan Africanist Congress organised anti-pass action at Sharpeville. Police killed 69 people. Emergency measures and bans on the PAC and ANC closed legal channels even as international criticism increased.",
+        "zh-HK": "泛非主義者大會在沙佩維爾組織反通行證行動。警察殺死69人。緊急措施及查禁泛非大會與非國大在國際批評增加時堵塞合法渠道。",
+        "zh-CN": "泛非主义者大会在沙佩维尔组织反通行证行动。警察杀死69人。紧急措施及查禁泛非大会与非国大在国际批评增加时堵塞合法渠道。"
+      }
+    ],
+    "judgement": {
+      "en": "Pass controls allocated labour as well as regulating movement. Open defiance threatened the state’s ability to operate the system, explaining the violent response without justifying it.",
+      "zh-HK": "通行證既分配勞工也限制流動。公開抗命威脅政府維持制度的能力，能解釋暴力回應，不能使之合理化。",
+      "zh-CN": "通行证既分配劳工也限制流动。公开抗命威胁政府维持制度的能力，能解释暴力回应，不能使之合理化。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ANC1914.jpg",
+        "credit": "Unknown photographer",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 376,
+        "src": "book/africa-2a.jpg",
+        "title": {
+          "en": "Early leaders of the organisation later known as the ANC",
+          "zh-HK": "後稱非國大的組織早期領袖",
+          "zh-CN": "后称非国大的组织早期领袖"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Protestors_discarding_passbooks_in_South_Africa.jpg",
+        "credit": "Universal Studios",
+        "licence": "CC0",
+        "width": 500,
+        "height": 368,
+        "src": "book/africa-2b.jpg",
+        "title": {
+          "en": "Protesters discard passbooks",
+          "zh-HK": "示威者棄掉通行證",
+          "zh-CN": "示威者弃掉通行证"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1950,
+      1957,
+      1964,
+      1970
+    ],
+    "base": "maps/book/ZAF-ZWE.svg",
+    "places": [
+      {
+        "code": "ZAF",
+        "label": {
+          "en": "South Africa",
+          "zh-HK": "南非",
+          "zh-CN": "南非"
+        },
+        "x": 158.35,
+        "y": 246.18,
+        "values": [
+          13038501,
+          15244838,
+          18511367,
+          22279990
+        ]
+      },
+      {
+        "code": "ZWE",
+        "label": {
+          "en": "Zimbabwe",
+          "zh-HK": "津巴布韋",
+          "zh-CN": "津巴布韦"
+        },
+        "x": 241.65,
+        "y": 63.82,
+        "values": [
+          2790908,
+          3471158,
+          4320004,
+          5215919
+        ]
+      }
+    ]
+  },
+  {
+    "id": "africa-3",
+    "unit": "africa",
+    "question": {
+      "en": "Did imprisoning opposition leaders secure lasting control?",
+      "zh-HK": "監禁反對領袖能否維持長久控制？",
+      "zh-CN": "监禁反对领袖能否维持长久控制？"
+    },
+    "dates": [
+      "1964",
+      "1976"
+    ],
+    "topics": [
+      {
+        "en": "Nelson Mandela",
+        "zh-HK": "納爾遜·曼德拉",
+        "zh-CN": "纳尔逊·曼德拉"
+      },
+      {
+        "en": "Soweto uprising",
+        "zh-HK": "索維托起義",
+        "zh-CN": "索维托起义"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Rivonia sentences isolated Mandela and other organisers. The ANC had to maintain networks in exile. Banning and imprisonment made the government appear capable of defeating organised resistance at home.",
+        "zh-HK": "里沃尼亞判刑隔離曼德拉等組織者。非國大被迫維持海外網絡。查禁及監禁令政府看似能擊敗國內組織抵抗。",
+        "zh-CN": "里沃尼亚判刑隔离曼德拉等组织者。非国大被迫维持海外网络。查禁及监禁令政府看似能击败国内组织抵抗。"
+      },
+      {
+        "en": "In Soweto students mobilised against compulsory use of Afrikaans in parts of secondary education. Police shooting spread protest across townships. Schools gave a younger generation organising spaces independent of the imprisoned leadership.",
+        "zh-HK": "索韋托學生反對中學部分科目強制使用南非語。警察開槍使抗議擴散到多個城鎮。學校給年輕一代毋須依賴在囚領袖的組織空間。",
+        "zh-CN": "索韦托学生反对中学部分科目强制使用南非语。警察开枪使抗议扩散到多个城镇。学校给年轻一代毋须依赖在囚领袖的组织空间。"
+      }
+    ],
+    "judgement": {
+      "en": "Repression weakened particular organisations. It left grievances built into education and employment, so resistance could revive through different networks and new leaders.",
+      "zh-HK": "鎮壓削弱特定組織，教育及就業制度內的不滿依然存在，抵抗能透過新領袖及網絡復興。",
+      "zh-CN": "镇压削弱特定组织，教育及就业制度内的不满依然存在，抵抗能透过新领袖及网络复兴。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_Mandela.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 685,
+        "src": "book/africa-3a.jpg",
+        "title": {
+          "en": "Mandela in 1937 before his political career",
+          "zh-HK": "1937年投身政治前的曼德拉",
+          "zh-CN": "1937年投身政治前的曼德拉"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Nelson_Mandela_House.jpg",
+        "credit": "A. Bailey",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 357,
+        "src": "book/africa-3b.jpg",
+        "title": {
+          "en": "The Mandela house in Soweto",
+          "zh-HK": "索韋托曼德拉故居",
+          "zh-CN": "索韦托曼德拉故居"
+        }
+      }
+    ],
+    "measure": "L",
+    "years": [
+      1960,
+      1968,
+      1977,
+      1985
+    ],
+    "base": "maps/book/ZAF-ZMB.svg",
+    "places": [
+      {
+        "code": "ZAF",
+        "label": {
+          "en": "South Africa",
+          "zh-HK": "南非",
+          "zh-CN": "南非"
+        },
+        "x": 188.69,
+        "y": 246.18,
+        "values": [
+          52.6,
+          55.2,
+          58.5,
+          62.2
+        ]
+      },
+      {
+        "code": "ZMB",
+        "label": {
+          "en": "Zambia",
+          "zh-HK": "贊比亞",
+          "zh-CN": "赞比亚"
+        },
+        "x": 211.31,
+        "y": 63.82,
+        "values": [
+          50.6,
+          52.7,
+          56.3,
+          52.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "africa-4",
+    "unit": "africa",
+    "question": {
+      "en": "How did domestic resistance turn international condemnation into negotiating pressure?",
+      "zh-HK": "國內抵抗怎樣把國際譴責轉為談判壓力？",
+      "zh-CN": "国内抵抗怎样把国际谴责转为谈判压力？"
+    },
+    "dates": [
+      "1984",
+      "1990"
+    ],
+    "topics": [
+      {
+        "en": "Desmond Tutu",
+        "zh-HK": "戴斯蒙·屠圖",
+        "zh-CN": "戴斯蒙·屠图"
+      },
+      {
+        "en": "F. W. de Klerk",
+        "zh-HK": "弗雷德裏克·威廉·戴克拉克",
+        "zh-CN": "弗雷德里克·威廉·戴克拉克"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The tricameral parliament excluded the black majority. Township boycotts and strikes undermined local administration. Tutu’s Nobel Peace Prize gave an internal advocate of sanctions an influential international platform.",
+        "zh-HK": "三院議會排除黑人多數。城鎮抵制及罷工削弱地方行政。圖圖獲諾貝爾和平獎，使主張制裁的國內人士取得國際發言平台。",
+        "zh-CN": "三院议会排除黑人多数。城镇抵制及罢工削弱地方行政。图图获诺贝尔和平奖，使主张制裁的国内人士取得国际发言平台。"
+      },
+      {
+        "en": "De Klerk legalised opposition movements and released Mandela. Foreign banks’ reluctance to renew loans after 1985 had increased financial pressure. The Cold War’s end weakened arguments portraying negotiation as Soviet victory.",
+        "zh-HK": "戴克拉克解除反對組織禁令並釋放曼德拉。1985年起外國銀行不願續貸增加財政壓力。冷戰結束削弱把談判視為蘇聯勝利的論點。",
+        "zh-CN": "戴克拉克解除反对组织禁令并释放曼德拉。1985年起外国银行不愿续贷增加财政压力。冷战结束削弱把谈判视为苏联胜利的论点。"
+      }
+    ],
+    "judgement": {
+      "en": "Business faced both an unstable workforce and restricted credit. Their interaction made compromise increasingly attractive even to some who had gained materially from exclusion.",
+      "zh-HK": "企業同時面對勞動力不穩及信貸有限。兩者相互作用令部分曾受惠於排斥制度的人也逐漸傾向妥協。",
+      "zh-CN": "企业同时面对劳动力不稳及信贷有限。两者相互作用令部分曾受惠于排斥制度的人也逐渐倾向妥协。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archbishop-Tutu-medium.jpg",
+        "credit": "Benny Gool",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 750,
+        "src": "book/africa-4a.jpg",
+        "title": {
+          "en": "Archbishop Desmond Tutu",
+          "zh-HK": "圖圖大主教",
+          "zh-CN": "图图大主教"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederik_de_Klerk_with_Nelson_Mandela_-_World_Economic_Forum_Annual_Meeting_Davos_1992.jpg",
+        "credit": "Copyright World Economic Forum (www.weforum.org)",
+        "licence": "CC BY-SA 2.0",
+        "width": 500,
+        "height": 391,
+        "src": "book/africa-4b.jpg",
+        "title": {
+          "en": "De Klerk and Mandela shaking hands",
+          "zh-HK": "戴克拉克與曼德拉握手",
+          "zh-CN": "戴克拉克与曼德拉握手"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1980,
+      1985,
+      1990,
+      1994
+    ],
+    "base": "maps/book/ZAF-ZWE.svg",
+    "places": [
+      {
+        "code": "ZAF",
+        "label": {
+          "en": "South Africa",
+          "zh-HK": "南非",
+          "zh-CN": "南非"
+        },
+        "x": 158.35,
+        "y": 246.18,
+        "values": [
+          6998,
+          6385,
+          6111,
+          6173
+        ]
+      },
+      {
+        "code": "ZWE",
+        "label": {
+          "en": "Zimbabwe",
+          "zh-HK": "津巴布韋",
+          "zh-CN": "津巴布韦"
+        },
+        "x": 241.65,
+        "y": 63.82,
+        "values": [
+          2064,
+          2128,
+          2160,
+          2111
+        ]
+      }
+    ]
+  },
+  {
+    "id": "africa-5",
+    "unit": "africa",
+    "question": {
+      "en": "Did majority rule achieve reconciliation by 2000?",
+      "zh-HK": "多數統治到2000年是否實現和解？",
+      "zh-CN": "多数统治到2000年是否实现和解？"
+    },
+    "dates": [
+      "1994",
+      "1996"
+    ],
+    "topics": [
+      {
+        "en": "1994 South African general election",
+        "zh-HK": "1994年南非大選",
+        "zh-CN": "1994年南非大选"
+      },
+      {
+        "en": "Truth and Reconciliation Commission (South Africa)",
+        "zh-HK": "真相與和解委員會 (南非)",
+        "zh-CN": "真相与和解委员会 (南非)"
+      }
+    ],
+    "notes": [
+      {
+        "en": "A common electoral roll allowed adults of all races to vote in the national election. Proportional representation and cabinet participation reassured losing parties. Violent conflict in KwaZulu-Natal showed the fragility of agreement.",
+        "zh-HK": "共同選民名冊讓各種族成年人投票。比例代表制及參加內閣安撫落敗政黨。夸祖魯納塔爾暴力衝突仍顯示協議脆弱。",
+        "zh-CN": "共同选民名册让各种族成年人投票。比例代表制及参加内阁安抚落败政党。夸祖鲁纳塔尔暴力冲突仍显示协议脆弱。"
+      },
+      {
+        "en": "Public hearings of the Truth and Reconciliation Commission allowed victims to testify. Individual amnesty depended on full disclosure and a political objective. Survivors could gain recognition without obtaining prosecution or adequate restitution.",
+        "zh-HK": "真相與和解委員會公開聆訊讓受害者作證。個人特赦須全面披露且行動有政治目的。倖存者可獲承認，卻未必有檢控或充分補償。",
+        "zh-CN": "真相与和解委员会公开聆讯让受害者作证。个人特赦须全面披露且行动有政治目的。幸存者可获承认，却未必有检控或充分补偿。"
+      }
+    ],
+    "judgement": {
+      "en": "The new order achieved wider political membership and a public record of abuses. Persistent inequalities in land, income and housing make social reconciliation a harder claim to sustain.",
+      "zh-HK": "新秩序擴大政治成員資格，公開記錄侵害。土地、收入及住屋不平等持續，社會和解較難成立。",
+      "zh-CN": "新秩序扩大政治成员资格，公开记录侵害。土地、收入及住屋不平等持续，社会和解较难成立。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_African_1994_election_ballot_paper.jpg",
+        "credit": "Minnekon",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 667,
+        "src": "book/africa-5a.jpg",
+        "title": {
+          "en": "A ballot from the 1994 South African election",
+          "zh-HK": "1994年南非選票",
+          "zh-CN": "1994年南非选票"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buthelezi2_%28cropped%29.jpg",
+        "credit": "Ernmuhl at Luxembourgish Wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 666,
+        "src": "book/africa-5b.jpg",
+        "title": {
+          "en": "Mangosuthu Buthelezi, a rival of the ANC in the new political system",
+          "zh-HK": "新政治體制中的非國大對手布特萊齊",
+          "zh-CN": "新政治体制中的非国大对手布特莱齐"
+        }
+      }
+    ],
+    "measure": "L",
+    "years": [
+      1990,
+      1993,
+      1997,
+      2000
+    ],
+    "base": "maps/book/NAM-ZAF.svg",
+    "places": [
+      {
+        "code": "ZAF",
+        "label": {
+          "en": "South Africa",
+          "zh-HK": "南非",
+          "zh-CN": "南非"
+        },
+        "x": 294.05,
+        "y": 246.18,
+        "values": [
+          62.9,
+          62.6,
+          60.5,
+          58.4
+        ]
+      },
+      {
+        "code": "NAM",
+        "label": {
+          "en": "Namibia",
+          "zh-HK": "納米比亞",
+          "zh-CN": "纳米比亚"
+        },
+        "x": 105.95,
+        "y": 63.82,
+        "values": [
+          61.4,
+          59.3,
+          55.8,
+          52.9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peacekeeping-1",
+    "unit": "peacekeeping",
+    "question": {
+      "en": "Did the veto make the United Nations stronger or weaker?",
+      "zh-HK": "否決權使聯合國更強還是更弱？",
+      "zh-CN": "否决权使联合国更强还是更弱？"
+    },
+    "dates": [
+      "1945",
+      "1950"
+    ],
+    "topics": [
+      {
+        "en": "History of the United Nations",
+        "zh-HK": "聯合國歷史",
+        "zh-CN": "联合国历史"
+      },
+      {
+        "en": "United Nations Security Council",
+        "zh-HK": "聯合國安全理事會",
+        "zh-CN": "联合国安全理事会"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Permanent seats and veto power reassured great powers that the Security Council could not normally authorise coercive measures against their opposition. Participation came at the price of unequal influence.",
+        "zh-HK": "常任席位和否決權令大國放心，安理會通常不能違其反對通過強制行動。參與的代價是影響力不平等。",
+        "zh-CN": "常任席位和否决权令大国放心，安理会通常不能违其反对通过强制行动。参与的代价是影响力不平等。"
+      },
+      {
+        "en": "The Soviet boycott over Chinese representation allowed decisions on Korea without a Soviet veto. The General Assembly’s Uniting for Peace procedure later offered recommendations during deadlock, without acquiring identical binding powers.",
+        "zh-HK": "蘇聯因中國代表權杯葛，令韓戰決議免遭蘇聯否決。後來聯大聯合一致共策和平程序可在僵局提出建議，卻沒有同等約束力。",
+        "zh-CN": "苏联因中国代表权杯葛，令韩战决议免遭苏联否决。后来联大联合一致共策和平程序可在僵局提出建议，却没有同等约束力。"
+      }
+    ],
+    "judgement": {
+      "en": "The veto favoured survival of the organisation over consistent enforcement. Korea demonstrates how a change in attendance could alter action even when underlying rivalries persisted.",
+      "zh-HK": "否決權優先保障組織存續，犧牲執行一致性。韓戰顯示根本對立未變，出席情況也能改變行動。",
+      "zh-CN": "否决权优先保障组织存续，牺牲执行一致性。韩战显示根本对立未变，出席情况也能改变行动。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_%22Fight_For_Freedom%22_poster.jpg",
+        "credit": "Naciones_Unidas_3.jpg: The original uploader was Commanderraf at English Wikipedia. derivative work: Beao",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 706,
+        "src": "book/peacekeeping-1a.jpg",
+        "title": {
+          "en": "Allied poster using the term United Nations in 1943, before the organisation was founded",
+          "zh-HK": "1943年盟國海報，在組織成立前已用聯合國一詞",
+          "zh-CN": "1943年盟国海报，在组织成立前已用联合国一词"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+        "credit": "Wikiweeki",
+        "licence": "CC BY 4.0",
+        "width": 500,
+        "height": 319,
+        "src": "book/peacekeeping-1b.jpg",
+        "title": {
+          "en": "Security Council chamber in 2023, a later view",
+          "zh-HK": "2023年安理會會議廳，供跨期比較",
+          "zh-CN": "2023年安理会会议厅，供跨期比较"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1945,
+      1950,
+      1955,
+      1960
+    ],
+    "base": "maps/book/RUS-USA.svg",
+    "places": [
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 68.42,
+        "y": 115.14,
+        "values": [
+          138111665,
+          154202683,
+          166200028,
+          180274556
+        ]
+      },
+      {
+        "code": "RUS",
+        "label": {
+          "en": "Russia",
+          "zh-HK": "俄羅斯",
+          "zh-CN": "俄罗斯"
+        },
+        "x": 331.58,
+        "y": 68.59,
+        "values": [
+          97782535,
+          103392364,
+          111160996,
+          119934143
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peacekeeping-2",
+    "unit": "peacekeeping",
+    "question": {
+      "en": "Why was host-state consent both an asset and a weakness for peacekeepers?",
+      "zh-HK": "駐在國同意為何既有利亦有礙維和？",
+      "zh-CN": "驻在国同意为何既有利亦有碍维和？"
+    },
+    "dates": [
+      "1956",
+      "1967"
+    ],
+    "topics": [
+      {
+        "en": "United Nations peacekeeping",
+        "zh-HK": "聯合國維持和平行動列表",
+        "zh-CN": "联合国维持和平行动列表"
+      },
+      {
+        "en": "Dag Hammarskjöld",
+        "zh-HK": "達格·哈馬舍爾德",
+        "zh-CN": "达格·哈马舍尔德"
+      }
+    ],
+    "notes": [
+      {
+        "en": "During Suez Hammarskjöld helped develop a force drawn from states outside the main confrontation. Egypt’s consent allowed deployment on Egyptian territory and offered the invaders a route to withdraw without renewed fighting.",
+        "zh-HK": "蘇伊士危機中夏馬紹協助組織由主要衝突方以外國家組成的部隊。埃及同意在境內部署，方便入侵者毋須再戰而撤退。",
+        "zh-CN": "苏伊士危机中夏马绍协助组织由主要冲突方以外国家组成的部队。埃及同意在境内部署，方便入侵者毋须再战而撤退。"
+      },
+      {
+        "en": "Egypt requested removal of the force. Its departure eliminated a buffer as troops gathered and shipping restrictions increased tension. Keeping troops in place against Egypt’s will would have required a different mandate.",
+        "zh-HK": "埃及要求部隊離開。撤走在軍隊集結及航運限制加劇緊張時移除緩衝。違反埃及意願駐軍需要另一授權。",
+        "zh-CN": "埃及要求部队离开。撤走在军队集结及航运限制加剧紧张时移除缓冲。违反埃及意愿驻军需要另一授权。"
+      }
+    ],
+    "judgement": {
+      "en": "The arrangement worked when both sides valued a pause. It could observe a truce but could not compel a government determined to change the conditions sustaining it.",
+      "zh-HK": "雙方珍惜停戰時安排有效。部隊可監察休戰，卻無力強迫決意改變休戰條件的政府。",
+      "zh-CN": "双方珍惜停战时安排有效。部队可监察休战，却无力强迫决意改变休战条件的政府。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN-Marty.jpg",
+        "credit": "HoCComms",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 571,
+        "src": "book/peacekeeping-2a.jpg",
+        "title": {
+          "en": "A Canadian peacekeeper wearing a UN helmet in 1976",
+          "zh-HK": "1976年佩戴聯合國頭盔的加拿大維和人員",
+          "zh-CN": "1976年佩戴联合国头盔的加拿大维和人员"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dag_Hammarskj%C3%B6ld.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 709,
+        "src": "book/peacekeeping-2b.jpg",
+        "title": {
+          "en": "UN Secretary-General Dag Hammarskjöld",
+          "zh-HK": "聯合國秘書長夏馬紹",
+          "zh-CN": "联合国秘书长夏马绍"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1955,
+      1960,
+      1965,
+      1970
+    ],
+    "base": "maps/book/EGY-ISR.svg",
+    "places": [
+      {
+        "code": "EGY",
+        "label": {
+          "en": "Egypt",
+          "zh-HK": "埃及",
+          "zh-CN": "埃及"
+        },
+        "x": 101.8,
+        "y": 246.18,
+        "values": [
+          23795234,
+          26896480,
+          30629174,
+          34623990
+        ]
+      },
+      {
+        "code": "ISR",
+        "label": {
+          "en": "Israel",
+          "zh-HK": "以色列",
+          "zh-CN": "以色列"
+        },
+        "x": 298.2,
+        "y": 63.82,
+        "values": [
+          1599497,
+          1891941,
+          2331450,
+          2864773
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peacekeeping-3",
+    "unit": "peacekeeping",
+    "question": {
+      "en": "Whose authority should the UN have defended in the Congo?",
+      "zh-HK": "聯合國在剛果應保護誰的權威？",
+      "zh-CN": "联合国在刚果应保护谁的权威？"
+    },
+    "dates": [
+      "1960",
+      "1961"
+    ],
+    "topics": [
+      {
+        "en": "Congo Crisis",
+        "zh-HK": "剛果危機",
+        "zh-CN": "刚果危机"
+      },
+      {
+        "en": "Patrice Lumumba",
+        "zh-HK": "帕特里斯·盧蒙巴",
+        "zh-CN": "帕特里斯·卢蒙巴"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Lumumba requested assistance against Belgian intervention. Katanga’s secession threatened the central government’s mineral revenues. UN refusal to fight immediately for one Congolese faction encouraged Lumumba to seek Soviet aid.",
+        "zh-HK": "盧蒙巴要求協助應付比利時干預。加丹加分離威脅中央礦產收入。聯合國拒絕立即為一派作戰，促使盧蒙巴求蘇援。",
+        "zh-CN": "卢蒙巴要求协助应付比利时干预。加丹加分离威胁中央矿产收入。联合国拒绝立即为一派作战，促使卢蒙巴求苏援。"
+      },
+      {
+        "en": "Lumumba’s murder exposed the limits of personal protection. Stronger authorisation against mercenaries later supported operations that ended secession in 1963, raising criticism that the UN had become a combatant.",
+        "zh-HK": "盧蒙巴遇害暴露人身保護限制。其後授權加強對付僱傭兵，支持1963年結束分離的行動，引來聯合國成為交戰方的批評。",
+        "zh-CN": "卢蒙巴遇害暴露人身保护限制。其后授权加强对付雇佣兵，支持1963年结束分离的行动，引来联合国成为交战方的批评。"
+      }
+    ],
+    "judgement": {
+      "en": "Defending territorial unity proved more achievable than defending an individual leader or constitutional order. The return of central control cannot alone establish impartiality.",
+      "zh-HK": "維護領土完整比保護個別領袖或憲政秩序更能實現。單靠恢復中央控制無法證明公正。",
+      "zh-CN": "维护领土完整比保护个别领袖或宪政秩序更能实现。单靠恢复中央控制无法证明公正。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wounded_Swedish_ONUC_soldier.jpg",
+        "credit": "Gert Gustavsson, battalion photographer",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 333,
+        "src": "book/peacekeeping-3a.jpg",
+        "title": {
+          "en": "Swedish UN troops in the Congo",
+          "zh-HK": "剛果的瑞典聯合國部隊",
+          "zh-CN": "刚果的瑞典联合国部队"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PatriceLumumba1960.jpg",
+        "credit": "Harry Pot for Anefo )",
+        "licence": "CC BY 4.0",
+        "width": 500,
+        "height": 667,
+        "src": "book/peacekeeping-3b.jpg",
+        "title": {
+          "en": "Patrice Lumumba in 1960",
+          "zh-HK": "1960年盧蒙巴",
+          "zh-CN": "1960年卢蒙巴"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1960,
+      1963,
+      1967,
+      1970
+    ],
+    "base": "maps/book/COD-ZMB.svg",
+    "places": [
+      {
+        "code": "COD",
+        "label": {
+          "en": "DR Congo",
+          "zh-HK": "剛果民主共和國",
+          "zh-CN": "刚果民主共和国"
+        },
+        "x": 167.21,
+        "y": 63.82,
+        "values": [
+          1192,
+          1248,
+          1176,
+          1224
+        ]
+      },
+      {
+        "code": "ZMB",
+        "label": {
+          "en": "Zambia",
+          "zh-HK": "贊比亞",
+          "zh-CN": "赞比亚"
+        },
+        "x": 232.79,
+        "y": 246.18,
+        "values": [
+          1530,
+          1438,
+          1765,
+          1710
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peacekeeping-4",
+    "unit": "peacekeeping",
+    "question": {
+      "en": "Did the Cyprus mission preserve peace or manage division?",
+      "zh-HK": "塞浦路斯任務維持和平還是管理分裂？",
+      "zh-CN": "塞浦路斯任务维持和平还是管理分裂？"
+    },
+    "dates": [
+      "1964",
+      "1974"
+    ],
+    "topics": [
+      {
+        "en": "Cyprus problem",
+        "zh-HK": "賽普勒斯問題",
+        "zh-CN": "赛普勒斯问题"
+      },
+      {
+        "en": "Turkish invasion of Cyprus",
+        "zh-HK": "土耳其入侵塞浦路斯",
+        "zh-CN": "土耳其入侵塞浦路斯"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Constitutional disputes and violence between Greek and Turkish Cypriots led to a UN force. Patrols and local negotiation could help residents move and prevent isolated incidents from spreading.",
+        "zh-HK": "希土兩族塞浦路斯人因憲政爭議及暴力引入聯合國部隊。巡邏及地方談判可便利居民通行，防止零星事件擴大。",
+        "zh-CN": "希土两族塞浦路斯人因宪政争议及暴力引入联合国部队。巡逻及地方谈判可便利居民通行，防止零星事件扩大。"
+      },
+      {
+        "en": "A coup backed by the Greek junta was followed by Turkish military intervention. UN personnel monitored a buffer zone after fighting. Displacement and rival administrations hardened the division across the island.",
+        "zh-HK": "希臘軍政府支持政變後土耳其軍事干預。聯合國戰後監察緩衝區。人口遷移及對立政府使全島分裂加深。",
+        "zh-CN": "希腊军政府支持政变后土耳其军事干预。联合国战后监察缓冲区。人口迁移及对立政府使全岛分裂加深。"
+      }
+    ],
+    "judgement": {
+      "en": "A ceasefire was a valuable achievement for communities at risk. It could also allow leaders to postpone compromise over property, security guarantees and the constitutional future.",
+      "zh-HK": "停火對受威脅社群是重要成就，也讓領袖延後就財產、安全保證及憲制前途妥協。",
+      "zh-CN": "停火对受威胁社群是重要成就，也让领袖延后就财产、安全保证及宪制前途妥协。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taksim_graffiti_in_Nicosia_late_1950s.jpg",
+        "credit": "Don Christie",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 335,
+        "src": "book/peacekeeping-4a.jpg",
+        "title": {
+          "en": "Graffiti advocating partition in Nicosia",
+          "zh-HK": "尼科西亞支持分治的塗鴉",
+          "zh-CN": "尼科西亚支持分治的涂鸦"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicosia_Green_Line_10.JPG",
+        "credit": "Julian Nyča",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 333,
+        "src": "book/peacekeeping-4b.jpg",
+        "title": {
+          "en": "The Green Line in Nicosia",
+          "zh-HK": "尼科西亞綠線",
+          "zh-CN": "尼科西亚绿线"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1960,
+      1967,
+      1974,
+      1980
+    ],
+    "base": "maps/book/CYP-GRC-TUR.svg",
+    "places": [
+      {
+        "code": "CYP",
+        "label": {
+          "en": "Cyprus",
+          "zh-HK": "塞浦路斯",
+          "zh-CN": "塞浦路斯"
+        },
+        "x": 311.84,
+        "y": 209.92,
+        "values": [
+          3496,
+          5732,
+          6503,
+          9451
+        ]
+      },
+      {
+        "code": "GRC",
+        "label": {
+          "en": "Greece",
+          "zh-HK": "希臘",
+          "zh-CN": "希腊"
+        },
+        "x": 68.42,
+        "y": 100.08,
+        "values": [
+          5015,
+          7892,
+          11716,
+          14300
+        ]
+      },
+      {
+        "code": "TUR",
+        "label": {
+          "en": "Türkiye",
+          "zh-HK": "土耳其",
+          "zh-CN": "土耳其"
+        },
+        "x": 331.58,
+        "y": 100.08,
+        "values": [
+          3041,
+          3929,
+          5353,
+          6070
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peacekeeping-5",
+    "unit": "peacekeeping",
+    "question": {
+      "en": "Can punishment after atrocities compensate for failures of prevention?",
+      "zh-HK": "暴行後的懲罰能否彌補預防失敗？",
+      "zh-CN": "暴行后的惩罚能否弥补预防失败？"
+    },
+    "dates": [
+      "1993",
+      "1994"
+    ],
+    "topics": [
+      {
+        "en": "Rwandan genocide",
+        "zh-HK": "盧旺達種族滅絕",
+        "zh-CN": "卢旺达种族灭绝"
+      },
+      {
+        "en": "International Criminal Tribunal for the former Yugoslavia",
+        "zh-HK": "前南斯拉夫問題國際刑事法庭",
+        "zh-CN": "前南斯拉夫问题国际刑事法庭"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Security Council created a tribunal for the former Yugoslavia while fighting continued. Indictments individualised responsibility and created a record for later trials. Arrests depended on cooperation from states and military forces.",
+        "zh-HK": "安理會在戰事持續時設前南刑庭。起訴釐清個人責任並為日後審訊建立紀錄，拘捕則靠各國與軍隊合作。",
+        "zh-CN": "安理会在战事持续时设前南刑庭。起诉厘清个人责任并为日后审讯建立纪录，拘捕则靠各国与军队合作。"
+      },
+      {
+        "en": "During the genocide against the Tutsi in Rwanda, the Security Council reduced the existing mission in April. Later reinforcement came too slowly for many victims. A separate tribunal was established in November.",
+        "zh-HK": "盧旺達圖西族遭種族滅絕期間，安理會四月縮減當地任務。增援對許多受害者來得太遲。十一月另設刑庭。",
+        "zh-CN": "卢旺达图西族遭种族灭绝期间，安理会四月缩减当地任务。增援对许多受害者来得太迟。十一月另设刑庭。"
+      }
+    ],
+    "judgement": {
+      "en": "Prosecution can challenge denial and establish individual guilt. Prevention requires political decisions while people remain in danger. Counting convictions measures a different outcome from lives protected.",
+      "zh-HK": "檢控能反駁否認及確定個人罪責。預防需要人民仍遇險時作政治決定。定罪數字與保住生命衡量不同結果。",
+      "zh-CN": "检控能反驳否认及确定个人罪责。预防需要人民仍遇险时作政治决定。定罪数字与保住生命衡量不同结果。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juv%C3%A9nal_Habyarimana_%281980%29.jpg",
+        "credit": "DF-SC-83-02204.jpg: Templeton derivative work: César (talk)",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 703,
+        "src": "book/peacekeeping-5a.jpg",
+        "title": {
+          "en": "Rwandan president Juvénal Habyarimana in 1980",
+          "zh-HK": "1980年盧旺達總統哈比亞利馬納",
+          "zh-CN": "1980年卢旺达总统哈比亚利马纳"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ICTY.JPG",
+        "credit": "Julian Nyča",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 334,
+        "src": "book/peacekeeping-5b.jpg",
+        "title": {
+          "en": "The former Yugoslavia tribunal building in The Hague",
+          "zh-HK": "海牙前南斯拉夫問題國際刑事法庭大樓",
+          "zh-CN": "海牙前南斯拉夫问题国际刑事法庭大楼"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1990,
+      1993,
+      1997,
+      2000
+    ],
+    "base": "maps/book/BIH-RWA.svg",
+    "places": [
+      {
+        "code": "RWA",
+        "label": {
+          "en": "Rwanda",
+          "zh-HK": "盧旺達",
+          "zh-CN": "卢旺达"
+        },
+        "x": 222.39,
+        "y": 246.18,
+        "values": [
+          7375313,
+          7981142,
+          7755237,
+          8213936
+        ]
+      },
+      {
+        "code": "BIH",
+        "label": {
+          "en": "Bosnia and Herzegovina",
+          "zh-HK": "波斯尼亞和黑塞哥維那",
+          "zh-CN": "波斯尼亚和黑塞哥维那"
+        },
+        "x": 177.61,
+        "y": 63.82,
+        "values": [
+          4448658,
+          3904484,
+          4018228,
+          4159785
+        ]
+      }
+    ]
+  },
+  {
+    "id": "europe-1",
+    "unit": "europe",
+    "question": {
+      "en": "Did reconstruction deepen the division of Europe?",
+      "zh-HK": "重建有否加深歐洲分裂？",
+      "zh-CN": "重建有否加深欧洲分裂？"
+    },
+    "dates": [
+      "1947",
+      "1949"
+    ],
+    "topics": [
+      {
+        "en": "Marshall Plan",
+        "zh-HK": "馬歇爾計劃",
+        "zh-CN": "马歇尔计划"
+      },
+      {
+        "en": "Comecon",
+        "zh-HK": "經濟互助委員會",
+        "zh-CN": "经济互助委员会"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Marshall offer required a coordinated plan. Western governments pooled estimates of needs and Washington gained information about European economies. Moscow regarded outside scrutiny as a threat to control in its sphere.",
+        "zh-HK": "馬歇爾援助要求協調計劃。西方政府彙合需求估算，華盛頓掌握歐洲經濟資料。莫斯科視外部審查為勢力範圍內控制權的威脅。",
+        "zh-CN": "马歇尔援助要求协调计划。西方政府汇合需求估算，华盛顿掌握欧洲经济资料。莫斯科视外部审查为势力范围内控制权的威胁。"
+      },
+      {
+        "en": "Comecon linked socialist economies through planned trade. Access to Soviet raw materials benefited industry, but specialisation also tied producers to designated buyers and limited alternatives when demand changed.",
+        "zh-HK": "經互會以計劃貿易聯繫社會主義經濟體。蘇聯原料有利工業，專業分工卻把生產者與指定買家掛鈎，需求改變時選擇有限。",
+        "zh-CN": "经互会以计划贸易联系社会主义经济体。苏联原料有利工业，专业分工却把生产者与指定买家挂钩，需求改变时选择有限。"
+      }
+    ],
+    "judgement": {
+      "en": "Both programmes reduced uncertainty by directing trade towards partners. Recovery itself could reinforce division as plants and payment arrangements became dependent on different systems.",
+      "zh-HK": "兩計劃都以伙伴貿易減少不確定。工廠與結算安排依靠不同體系，復興本身也可強化分裂。",
+      "zh-CN": "两计划都以伙伴贸易减少不确定。工厂与结算安排依靠不同体系，复兴本身也可强化分裂。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_C._Marshall%2C_U.S._Secretary_of_State.jpg",
+        "credit": "U.S. Department of State from United States",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 625,
+        "src": "book/europe-1a.jpg",
+        "title": {
+          "en": "US Secretary of State George Marshall",
+          "zh-HK": "美國國務卿馬歇爾",
+          "zh-CN": "美国国务卿马歇尔"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ex-Comecon_building%2C_2009-06-22.jpg",
+        "credit": "Own work",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 750,
+        "src": "book/europe-1b.jpg",
+        "title": {
+          "en": "Former Comecon headquarters in Moscow, photographed in 2009",
+          "zh-HK": "莫斯科經互會舊總部，攝於2009年",
+          "zh-CN": "莫斯科经互会旧总部，摄于2009年"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1950,
+      1957,
+      1964,
+      1970
+    ],
+    "base": "maps/book/FRA-POL.svg",
+    "places": [
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 68.42,
+        "y": 225.78,
+        "values": [
+          8266,
+          10779,
+          14057,
+          18187
+        ]
+      },
+      {
+        "code": "POL",
+        "label": {
+          "en": "Poland",
+          "zh-HK": "波蘭",
+          "zh-CN": "波兰"
+        },
+        "x": 331.58,
+        "y": 84.22,
+        "values": [
+          3900,
+          4721,
+          5773,
+          7058
+        ]
+      }
+    ]
+  },
+  {
+    "id": "europe-2",
+    "unit": "europe",
+    "question": {
+      "en": "Why begin European integration with coal and steel?",
+      "zh-HK": "歐洲一體化何以從煤鋼開始？",
+      "zh-CN": "欧洲一体化何以从煤钢开始？"
+    },
+    "dates": [
+      "1951",
+      "1957"
+    ],
+    "topics": [
+      {
+        "en": "European Coal and Steel Community",
+        "zh-HK": "歐洲煤鋼共同體",
+        "zh-CN": "欧洲煤钢共同体"
+      },
+      {
+        "en": "European Economic Community",
+        "zh-HK": "歐洲經濟共同體",
+        "zh-CN": "欧洲经济共同体"
+      }
+    ],
+    "notes": [
+      {
+        "en": "France needed German coal and feared renewed German power. The Paris Treaty placed two essential war industries under a common High Authority, offering West Germany equal participation in return for supervision.",
+        "zh-HK": "法國需要德國煤炭又怕德國再強大。巴黎條約以共同高級機構監管兩項重要軍工，西德接受監督換取平等參與。",
+        "zh-CN": "法国需要德国煤炭又怕德国再强大。巴黎条约以共同高级机构监管两项重要军工，西德接受监督换取平等参与。"
+      },
+      {
+        "en": "Rome extended cooperation into a common market. Removing internal customs duties by 1968 enlarged markets for firms, while a common external tariff required agreement over trade with outsiders.",
+        "zh-HK": "羅馬條約把合作擴到共同市場。1968年完成取消內部關稅，擴大企業市場，共同對外關稅則要求協商與外國貿易。",
+        "zh-CN": "罗马条约把合作扩到共同市场。1968年完成取消内部关税，扩大企业市场，共同对外关税则要求协商与外国贸易。"
+      }
+    ],
+    "judgement": {
+      "en": "A limited sector made security gains visible and supervision practical. Expansion required a further bargain because agriculture and consumer goods distributed costs among different groups.",
+      "zh-HK": "有限行業讓安全利益可見且便於監督。擴展涉及農業和消費品，不同群體分擔成本，須再協商。",
+      "zh-CN": "有限行业让安全利益可见且便于监督。扩展涉及农业和消费品，不同群体分担成本，须再协商。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oprichtingsverdrag_EGKS_NL-HaNA_2.02.20_10123.jpg",
+        "credit": "Nationaal Archief, Den Haag, Kabinet der Koningin [periode 1946-1975], nummer toegang 2.02.20, inventarisnummer 10123",
+        "licence": "CC0",
+        "width": 500,
+        "height": 705,
+        "src": "book/europe-2a.jpg",
+        "title": {
+          "en": "The founding treaty of the coal and steel community",
+          "zh-HK": "煤鋼共同體創立條約",
+          "zh-CN": "煤钢共同体创立条约"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-45653-0001%2C_Rom%2C_Vertr%C3%A4ge_%C3%BCber_Zollpakt_und_Eurotom_unterzeichnet.jpg",
+        "credit": "Bundesarchiv, Bild 183-45653-0001 / CC-BY-SA 3.0",
+        "licence": "CC BY-SA 3.0 DE",
+        "width": 500,
+        "height": 365,
+        "src": "book/europe-2b.jpg",
+        "title": {
+          "en": "Signing the Treaty of Rome",
+          "zh-HK": "簽署羅馬條約",
+          "zh-CN": "签署罗马条约"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1950,
+      1958,
+      1966,
+      1973
+    ],
+    "base": "maps/book/DEU-FRA-ITA.svg",
+    "places": [
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 122.27,
+        "y": 177.79,
+        "values": [
+          8266,
+          10927,
+          15213,
+          20441
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 246.64,
+        "y": 63.82,
+        "values": [
+          6186,
+          10739,
+          14964,
+          19074
+        ]
+      },
+      {
+        "code": "ITA",
+        "label": {
+          "en": "Italy",
+          "zh-HK": "意大利",
+          "zh-CN": "意大利"
+        },
+        "x": 277.73,
+        "y": 246.18,
+        "values": [
+          5582,
+          8544,
+          12659,
+          16950
+        ]
+      }
+    ]
+  },
+  {
+    "id": "europe-3",
+    "unit": "europe",
+    "question": {
+      "en": "Why did free trade alone fail to satisfy all western European governments?",
+      "zh-HK": "為何單靠自由貿易未能滿足所有西歐政府？",
+      "zh-CN": "为何单靠自由贸易未能满足所有西欧政府？"
+    },
+    "dates": [
+      "1960",
+      "1962"
+    ],
+    "topics": [
+      {
+        "en": "European Free Trade Association",
+        "zh-HK": "歐洲自由貿易聯盟",
+        "zh-CN": "欧洲自由贸易联盟"
+      },
+      {
+        "en": "Common Agricultural Policy",
+        "zh-HK": "共同農業政策",
+        "zh-CN": "共同农业政策"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Britain helped create EFTA to lower industrial trade barriers without a common external tariff. This preserved freedom to arrange trade with Commonwealth partners and limited the authority of common institutions.",
+        "zh-HK": "英國協助成立歐洲自由貿易聯盟，降低工業貿易障礙而毋須共同對外關稅。這保留英聯邦貿易自主，也限制共同機構權力。",
+        "zh-CN": "英国协助成立欧洲自由贸易联盟，降低工业贸易障碍而毋须共同对外关税。这保留英联邦贸易自主，也限制共同机构权力。"
+      },
+      {
+        "en": "The EEC’s agricultural policy protected farm incomes through common price arrangements. France gained a market for produce while industrial exporters gained access to consumers. Surpluses later raised budget and storage costs.",
+        "zh-HK": "歐共體共同農業政策以共同價格安排保障農民收入。法國取得農產品市場，工業出口者接觸更多消費者。過剩其後提高預算及儲存成本。",
+        "zh-CN": "欧共体共同农业政策以共同价格安排保障农民收入。法国取得农产品市场，工业出口者接触更多消费者。过剩其后提高预算及储存成本。"
+      }
+    ],
+    "judgement": {
+      "en": "Britain’s 1973 entry into the EEC suggests that market size could outweigh autonomy. Disputes over contributions show why joining did not settle who should pay for integration.",
+      "zh-HK": "英國1973年加入歐共體顯示市場規模可勝過自主。供款爭議則反映入會未解決誰應付整合成本。",
+      "zh-CN": "英国1973年加入欧共体显示市场规模可胜过自主。供款争议则反映入会未解决谁应付整合成本。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:EFTA_House.jpg",
+        "credit": "Boubloub",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/europe-3a.jpg",
+        "title": {
+          "en": "EFTA House in Brussels in 2022, evidence of continuing cooperation",
+          "zh-HK": "2022年布魯塞爾自由貿易聯盟大樓，顯示合作延續",
+          "zh-CN": "2022年布鲁塞尔自由贸易联盟大楼，显示合作延续"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F004665-0003%2C_Walter_Hallstein.jpg",
+        "credit": "Bundesarchiv, B 145 Bild-F004665-0003 / Unterberg, Rolf / CC-BY-SA 3.0",
+        "licence": "CC BY-SA 3.0 DE",
+        "width": 500,
+        "height": 619,
+        "src": "book/europe-3b.jpg",
+        "title": {
+          "en": "Walter Hallstein, first president of the EEC Commission",
+          "zh-HK": "歐共體委員會首任主席哈爾斯坦",
+          "zh-CN": "欧共体委员会首任主席哈尔斯坦"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1960,
+      1967,
+      1974,
+      1980
+    ],
+    "base": "maps/book/FRA-GBR.svg",
+    "places": [
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 170.7,
+        "y": 63.82,
+        "values": [
+          13780,
+          16018,
+          18903,
+          20612
+        ]
+      },
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 229.3,
+        "y": 246.18,
+        "values": [
+          11792,
+          15792,
+          20902,
+          23537
+        ]
+      }
+    ]
+  },
+  {
+    "id": "europe-4",
+    "unit": "europe",
+    "question": {
+      "en": "How far had Europeans gained a common citizenship by the 1990s?",
+      "zh-HK": "九十年代歐洲人取得共同公民身份到甚麼程度？",
+      "zh-CN": "九十年代欧洲人取得共同公民身份到甚么程度？"
+    },
+    "dates": [
+      "1985",
+      "1992"
+    ],
+    "topics": [
+      {
+        "en": "Schengen Agreement",
+        "zh-HK": "申根公約",
+        "zh-CN": "申根公约"
+      },
+      {
+        "en": "Maastricht Treaty",
+        "zh-HK": "馬斯特裏赫特條約",
+        "zh-CN": "马斯特里赫特条约"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Five governments signed Schengen. Implementation in 1995 reduced checks at internal frontiers while increasing the need for cooperation over external entry. Participation differed from membership of the European Community.",
+        "zh-HK": "五國簽署申根協定。1995年實施減少內部邊檢，同時增加外部入境合作需要。參加範圍與歐共體成員不同。",
+        "zh-CN": "五国签署申根协定。1995年实施减少内部边检，同时增加外部入境合作需要。参加范围与欧共体成员不同。"
+      },
+      {
+        "en": "Maastricht established Union citizenship through nationality of a member state. Eligible residents gained voting rights in municipal and European elections elsewhere in the Union. National authorities still controlled nationality.",
+        "zh-HK": "馬城條約透過成員國國籍建立聯盟公民身份。合資格居民可在其他成員國參與地方及歐洲選舉。國籍仍由各國決定。",
+        "zh-CN": "马城条约透过成员国国籍建立联盟公民身份。合资格居民可在其他成员国参与地方及欧洲选举。国籍仍由各国决定。"
+      }
+    ],
+    "judgement": {
+      "en": "Border mobility and political rights grew through separate arrangements. A resident could enjoy new rights abroad while national elections and access to citizenship remained bounded by states.",
+      "zh-HK": "跨境流動與政治權利透過不同安排擴大。居民在外國享有新權利，全國選舉及取得國籍仍受國界限制。",
+      "zh-CN": "跨境流动与政治权利透过不同安排扩大。居民在外国享有新权利，全国选举及取得国籍仍受国界限制。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schengen_Agreement_%281985%29_signatures.jpg",
+        "credit": "Zinneke",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 389,
+        "src": "book/europe-4a.jpg",
+        "title": {
+          "en": "Signatures on the 1985 Schengen Agreement",
+          "zh-HK": "1985年申根協定簽名",
+          "zh-CN": "1985年申根协定签名"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_memorial_in_front_of_the_entry_to_the_Limburg_Province_government_building_in_Maastricht%2C_Netherlands%2C_commemorating_the_signing_of_the_Maastricht_Treaty_in_February_1992.jpg",
+        "credit": "Dozura",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 683,
+        "src": "book/europe-4b.jpg",
+        "title": {
+          "en": "Memorial to the Maastricht Treaty",
+          "zh-HK": "馬城條約紀念碑",
+          "zh-CN": "马城条约纪念碑"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1985,
+      1990,
+      1995,
+      2000
+    ],
+    "base": "maps/book/DEU-FRA.svg",
+    "places": [
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 103.33,
+        "y": 246.18,
+        "values": [
+          55467153,
+          56990239,
+          58192207,
+          59483716
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 296.67,
+        "y": 63.82,
+        "values": [
+          77863423,
+          79707963,
+          82019890,
+          81797255
+        ]
+      }
+    ]
+  },
+  {
+    "id": "europe-5",
+    "unit": "europe",
+    "question": {
+      "en": "Did monetary union require political union?",
+      "zh-HK": "貨幣聯盟是否需要政治統一？",
+      "zh-CN": "货币联盟是否需要政治统一？"
+    },
+    "dates": [
+      "1993",
+      "1999"
+    ],
+    "topics": [
+      {
+        "en": "History of the euro",
+        "zh-HK": "歐元",
+        "zh-CN": "欧元"
+      },
+      {
+        "en": "European Union",
+        "zh-HK": "歐洲聯盟",
+        "zh-CN": "欧洲联盟"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The single market made exchanging goods and capital easier. Currency movements could still erase a profit between signing and settling a contract. Governments differed over how much control of interest rates to surrender.",
+        "zh-HK": "單一市場便利商品資本流通，匯率仍可在簽約到付款間抵銷利潤。各國對交出多少利率控制權意見不一。",
+        "zh-CN": "单一市场便利商品资本流通，汇率仍可在签约到付款间抵销利润。各国对交出多少利率控制权意见不一。"
+      },
+      {
+        "en": "Eleven economies locked exchange rates and adopted the euro for accounts and electronic transactions. The European Central Bank set a common monetary policy. National budgets remained separate and Britain retained sterling.",
+        "zh-HK": "十一個經濟體鎖定匯率，以歐元記帳及電子交易。歐洲央行訂共同貨幣政策，各國預算仍分開，英國保留英鎊。",
+        "zh-CN": "十一个经济体锁定汇率，以欧元记帐及电子交易。欧洲央行订共同货币政策，各国预算仍分开，英国保留英镑。"
+      }
+    ],
+    "judgement": {
+      "en": "Common rules and an independent bank made a currency possible before a single government existed. Uneven economic conditions meant one interest rate could still impose differing adjustment costs.",
+      "zh-HK": "共同規則及獨立央行令單一政府出現前已有共同貨幣。經濟情況不一，同一利率仍會帶來不同調整成本。",
+      "zh-CN": "共同规则及独立央行令单一政府出现前已有共同货币。经济情况不一，同一利率仍会带来不同调整成本。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F078267-0023%2C_Bonn%2C_Ministerpr%C3%A4sidenten_mit_EU-Kommissar_Delors-CROPPED.jpg",
+        "credit": "Bundesarchiv, B 145 Bild-F078267-0023 / Wegmann, Ludwig / CC-BY-SA",
+        "licence": "CC BY-SA 3.0 DE",
+        "width": 500,
+        "height": 702,
+        "src": "book/europe-5a.jpg",
+        "title": {
+          "en": "Jacques Delors, an advocate of monetary union",
+          "zh-HK": "提倡貨幣聯盟的德洛爾",
+          "zh-CN": "提倡货币联盟的德洛尔"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schengen_Agreement_place.jpg",
+        "credit": "carrasco",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 160,
+        "src": "book/europe-5b.jpg",
+        "title": {
+          "en": "The site commemorating the Schengen Agreement, another form of integration",
+          "zh-HK": "申根協定紀念地，展示另一種整合",
+          "zh-CN": "申根协定纪念地，展示另一种整合"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1990,
+      1993,
+      1997,
+      2000
+    ],
+    "base": "maps/book/DEU-GBR-ITA.svg",
+    "places": [
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 254.92,
+        "y": 113.56,
+        "values": [
+          25391,
+          27251,
+          30187,
+          33367
+        ]
+      },
+      {
+        "code": "ITA",
+        "label": {
+          "en": "Italy",
+          "zh-HK": "意大利",
+          "zh-CN": "意大利"
+        },
+        "x": 276.89,
+        "y": 246.18,
+        "values": [
+          26003,
+          26902,
+          29961,
+          32717
+        ]
+      },
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 123.11,
+        "y": 63.82,
+        "values": [
+          26189,
+          26349,
+          29260,
+          31946
+        ]
+      }
+    ]
+  },
+  {
+    "id": "planet-1",
+    "unit": "planet",
+    "question": {
+      "en": "How far can family size be explained by government policy?",
+      "zh-HK": "政府政策在多大程度上解釋家庭規模？",
+      "zh-CN": "政府政策在多大程度上解释家庭规模？"
+    },
+    "dates": [
+      "1974",
+      "1979"
+    ],
+    "topics": [
+      {
+        "en": "Demographic transition",
+        "zh-HK": "人口轉型",
+        "zh-CN": "人口转型"
+      },
+      {
+        "en": "One-child policy",
+        "zh-HK": "一孩政策",
+        "zh-CN": "一孩政策"
+      }
+    ],
+    "notes": [
+      {
+        "en": "At Bucharest developing countries argued that schooling, health and income affected fertility choices. When child survival improved, parents could expect more children to reach adulthood without increasing births.",
+        "zh-HK": "布加勒斯特會議上發展中國家指出教育、健康及收入影響生育。兒童存活改善，父母毋須增加生育便可預期更多孩子長大。",
+        "zh-CN": "布加勒斯特会议上发展中国家指出教育、健康及收入影响生育。儿童存活改善，父母毋须增加生育便可预期更多孩子长大。"
+      },
+      {
+        "en": "China tightened birth limits after an earlier campaign promoting later marriage and wider intervals. Local enforcement varied. Fertility had already fallen, complicating attempts to credit the later one-child policy with the entire change.",
+        "zh-HK": "中國在提倡晚婚及延長生育間距後收緊生育限制，各地執行不一。生育率早已下降，難把全部變化歸功於後來的一孩政策。",
+        "zh-CN": "中国在提倡晚婚及延长生育间距后收紧生育限制，各地执行不一。生育率早已下降，难把全部变化归功于后来的一孩政策。"
+      }
+    ],
+    "judgement": {
+      "en": "Population can keep growing after fertility falls because a large generation reaches parenthood. Age-specific birth rates are better evidence of changing choices than total population alone.",
+      "zh-HK": "大批人口進入生育年齡，生育率下降後總人口仍可增長。分齡生育率比總人口更能顯示選擇改變。",
+      "zh-CN": "大批人口进入生育年龄，生育率下降后总人口仍可增长。分龄生育率比总人口更能显示选择改变。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Familyplanningmalaysia.jpg",
+        "credit": "Stephen Codrington",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 765,
+        "src": "book/planet-1a.jpg",
+        "title": {
+          "en": "Family planning services in Malaysia",
+          "zh-HK": "馬來西亞家庭計劃服務",
+          "zh-CN": "马来西亚家庭计划服务"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PlannedBirthCeramicPaintings-Xinhui.jpg",
+        "credit": "Clpro2",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 299,
+        "src": "book/planet-1b.jpg",
+        "title": {
+          "en": "Family planning publicity on a wall in Xinhui",
+          "zh-HK": "新會牆上的計劃生育宣傳",
+          "zh-CN": "新会墙上的计划生育宣传"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1960,
+      1973,
+      1987,
+      2000
+    ],
+    "base": "maps/book/CHN-IND.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 331.58,
+        "y": 85.49,
+        "values": [
+          654802068,
+          882576945,
+          1096217445,
+          1269581174
+        ]
+      },
+      {
+        "code": "IND",
+        "label": {
+          "en": "India",
+          "zh-HK": "印度",
+          "zh-CN": "印度"
+        },
+        "x": 68.42,
+        "y": 224.51,
+        "values": [
+          435990342,
+          583465599,
+          808931268,
+          1057922731
+        ]
+      }
+    ]
+  },
+  {
+    "id": "planet-2",
+    "unit": "planet",
+    "question": {
+      "en": "Why could an increase in food production deepen dependence on energy supplies?",
+      "zh-HK": "糧產增加何以加深對能源供應的依賴？",
+      "zh-CN": "粮产增加何以加深对能源供应的依赖？"
+    },
+    "dates": [
+      "1966",
+      "1973"
+    ],
+    "topics": [
+      {
+        "en": "Green Revolution",
+        "zh-HK": "綠色革命",
+        "zh-CN": "绿色革命"
+      },
+      {
+        "en": "OPEC",
+        "zh-HK": "石油輸出國組織",
+        "zh-CN": "石油输出国组织"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Indian adoption of high-yielding varieties increased the returns from reliable irrigation, fertiliser and credit. Farmers in well-served districts could bear costs that small producers dependent on rainfall found risky.",
+        "zh-HK": "印度採用高產作物令穩定灌溉、肥料及信貸回報上升。設施充足地區農民能承擔靠雨水的小農覺得冒險的成本。",
+        "zh-CN": "印度采用高产作物令稳定灌溉、肥料及信贷回报上升。设施充足地区农民能承担靠雨水的小农觉得冒险的成本。"
+      },
+      {
+        "en": "Arab oil exporters used an embargo during the October war and prices rose sharply. Importing economies faced higher transport and pumping costs. Increased export earnings for producers meant a foreign exchange squeeze elsewhere.",
+        "zh-HK": "十月戰爭期間阿拉伯石油出口國禁運，油價急升。進口經濟體運輸及抽水成本上漲。產油國出口收入增加，別國卻面對外匯短缺。",
+        "zh-CN": "十月战争期间阿拉伯石油出口国禁运，油价急升。进口经济体运输及抽水成本上涨。产油国出口收入增加，别国却面对外汇短缺。"
+      }
+    ],
+    "judgement": {
+      "en": "The Green Revolution relaxed a constraint on land while increasing demand for purchased inputs. Oil shocks could therefore affect food affordability even where harvests improved.",
+      "zh-HK": "綠色革命紓緩土地限制，卻增加外購投入需求。即使收成改善，石油衝擊仍可影響糧食負擔能力。",
+      "zh-CN": "绿色革命纾缓土地限制，却增加外购投入需求。即使收成改善，石油冲击仍可影响粮食负担能力。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norman_Borlaug.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 426,
+        "src": "book/planet-2a.jpg",
+        "title": {
+          "en": "Agricultural scientist Norman Borlaug",
+          "zh-HK": "農業科學家諾曼博洛格",
+          "zh-CN": "农业科学家诺曼博洛格"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:GASOLINE_SHORTAGE_HIT_THE_STATE_OF_OREGON_IN_THE_FALL_OF_1973_BY_MIDDAY_GASOLINE_WAS_BECOMING_UNAVAILABLE_ALONG..._-_NARA_-_555405.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 340,
+        "src": "book/planet-2b.jpg",
+        "title": {
+          "en": "Fuel shortages in the United States",
+          "zh-HK": "美國的燃料短缺",
+          "zh-CN": "美国的燃料短缺"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1960,
+      1967,
+      1974,
+      1980
+    ],
+    "base": "maps/book/IND-SAU.svg",
+    "places": [
+      {
+        "code": "IND",
+        "label": {
+          "en": "India",
+          "zh-HK": "印度",
+          "zh-CN": "印度"
+        },
+        "x": 331.58,
+        "y": 163.66,
+        "values": [
+          1200,
+          1286,
+          1344,
+          1495
+        ]
+      },
+      {
+        "code": "SAU",
+        "label": {
+          "en": "Saudi Arabia",
+          "zh-HK": "沙特阿拉伯",
+          "zh-CN": "沙特阿拉伯"
+        },
+        "x": 68.42,
+        "y": 146.34,
+        "values": [
+          5928,
+          10302,
+          19659,
+          21068
+        ]
+      }
+    ]
+  },
+  {
+    "id": "planet-3",
+    "unit": "planet",
+    "question": {
+      "en": "How did developing countries influence the global environmental agenda?",
+      "zh-HK": "發展中國家如何影響全球環境議程？",
+      "zh-CN": "发展中国家如何影响全球环境议程？"
+    },
+    "dates": [
+      "1972",
+      "1992"
+    ],
+    "topics": [
+      {
+        "en": "United Nations Conference on the Human Environment",
+        "zh-HK": "聯合國人類環境會議",
+        "zh-CN": "联合国人类环境会议"
+      },
+      {
+        "en": "Earth Summit",
+        "zh-HK": "地球高峯會",
+        "zh-CN": "地球高峰会"
+      }
+    ],
+    "notes": [
+      {
+        "en": "At Stockholm delegates from poorer states challenged proposals that appeared to restrict industrialisation after richer countries had already benefited from it. UNEP’s establishment in Nairobi gave environmental diplomacy a permanent institutional centre.",
+        "zh-HK": "斯德哥爾摩會議上窮國代表質疑富國從工業化獲益後才限制別國。聯合國環境規劃署設於內羅畢，給環境外交常設中心。",
+        "zh-CN": "斯德哥尔摩会议上穷国代表质疑富国从工业化获益后才限制别国。联合国环境规划署设于内罗毕，给环境外交常设中心。"
+      },
+      {
+        "en": "At Rio the declaration acknowledged common but differentiated responsibilities. Agenda 21 linked environmental planning with poverty, consumption and local government. Conventions on climate and biodiversity opened for signature.",
+        "zh-HK": "里約宣言承認共同但有區別的責任。二十一世紀議程聯繫環境規劃與貧窮、消費及地方政府。氣候與生物多樣性公約開放簽署。",
+        "zh-CN": "里约宣言承认共同但有区别的责任。二十一世纪议程联系环境规划与贫穷、消费及地方政府。气候与生物多样性公约开放签署。"
+      }
+    ],
+    "judgement": {
+      "en": "Influence over language and institutional design was substantial. It was harder to obtain guaranteed finance. A declaration, an action plan and a ratified treaty create different expectations of compliance.",
+      "zh-HK": "對措辭及制度設計影響大，確保資金較難。宣言、行動計劃及獲批准條約帶來不同履約期望。",
+      "zh-CN": "对措辞及制度设计影响大，确保资金较难。宣言、行动计划及获批准条约带来不同履约期望。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:UNEP-conferentie_over_ozonlaag_in_Den_Haag_v.l.n.r._ex_minister_Ginjaar_%2C_mini%2C_Bestanddeelnr_934-3407.jpg",
+        "credit": "Rob Croes for Anefo",
+        "licence": "CC0",
+        "width": 500,
+        "height": 332,
+        "src": "book/planet-3a.jpg",
+        "title": {
+          "en": "A 1988 UNEP conference on ozone, a later example of the institution’s work",
+          "zh-HK": "1988年聯合國環境規劃署臭氧會議，展示該機構後來的工作",
+          "zh-CN": "1988年联合国环境规划署臭氧会议，展示该机构后来的工作"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-06-12_Altes_Abgeordnetenhochhaus%2C_Bonn_IMG_5597.jpg",
+        "credit": "Photo: Eckhard Henkel / Wikimedia Commons / CC BY-SA 3.0 DE",
+        "licence": "CC BY-SA 3.0 DE",
+        "width": 500,
+        "height": 397,
+        "src": "book/planet-3b.jpg",
+        "title": {
+          "en": "UN offices in Bonn, home of the climate secretariat established after Rio",
+          "zh-HK": "波恩聯合國辦事處，里約會議後成立的氣候秘書處所在地",
+          "zh-CN": "波恩联合国办事处，里约会议后成立的气候秘书处所在地"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1970,
+      1980,
+      1990,
+      2000
+    ],
+    "base": "maps/book/BRA-SWE.svg",
+    "places": [
+      {
+        "code": "BRA",
+        "label": {
+          "en": "Brazil",
+          "zh-HK": "巴西",
+          "zh-CN": "巴西"
+        },
+        "x": 124.8,
+        "y": 245.67,
+        "values": [
+          95375656,
+          121207451,
+          149143223,
+          174018278
+        ]
+      },
+      {
+        "code": "SWE",
+        "label": {
+          "en": "Sweden",
+          "zh-HK": "瑞典",
+          "zh-CN": "瑞典"
+        },
+        "x": 275.2,
+        "y": 63.32,
+        "values": [
+          8042783,
+          8310470,
+          8558571,
+          8872099
+        ]
+      }
+    ]
+  },
+  {
+    "id": "planet-4",
+    "unit": "planet",
+    "question": {
+      "en": "Why did governments accept restrictions on ozone-depleting substances?",
+      "zh-HK": "政府何以接受限制消耗臭氧層物質？",
+      "zh-CN": "政府何以接受限制消耗臭氧层物质？"
+    },
+    "dates": [
+      "1985",
+      "1987"
+    ],
+    "topics": [
+      {
+        "en": "Ozone depletion",
+        "zh-HK": "臭氧層空洞",
+        "zh-CN": "臭氧层空洞"
+      },
+      {
+        "en": "Montreal Protocol",
+        "zh-HK": "蒙特利爾議定書",
+        "zh-CN": "蒙特利尔议定书"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Research on severe Antarctic ozone loss attracted attention to damage far from the sources of emissions. The Vienna Convention created a framework for research and exchange before governments fixed detailed controls.",
+        "zh-HK": "南極臭氧大量流失研究令各國關注遠離排放源的損害。維也納公約在詳細管制前建立研究交流框架。",
+        "zh-CN": "南极臭氧大量流失研究令各国关注远离排放源的损害。维也纳公约在详细管制前建立研究交流框架。"
+      },
+      {
+        "en": "Montreal specified controls on production and consumption of named chemicals. Transition periods and the Multilateral Fund agreed in 1990 helped poorer countries meet the extra costs of changing industrial processes.",
+        "zh-HK": "蒙特利爾議定書規管指定化學品生產消耗。過渡期及1990年議決多邊基金協助窮國應付轉變工業工序的額外成本。",
+        "zh-CN": "蒙特利尔议定书规管指定化学品生产消耗。过渡期及1990年议决多边基金协助穷国应付转变工业工序的额外成本。"
+      }
+    ],
+    "judgement": {
+      "en": "Scientific agreement explained urgency. The ability to identify producers, develop substitutes and share costs made stricter targets politically feasible. Atmospheric recovery would take much longer than changing industrial rules.",
+      "zh-HK": "科學共識解釋迫切性。能識別生產商、開發替代品及分擔成本令收緊目標政治上可行。大氣恢復遠慢於更改工業規例。",
+      "zh-CN": "科学共识解释迫切性。能识别生产商、开发替代品及分担成本令收紧目标政治上可行。大气恢复远慢于更改工业规例。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Min_ozone.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 386,
+        "src": "book/planet-4a.jpg",
+        "title": {
+          "en": "Annual ozone minima measured by satellite instrumentation",
+          "zh-HK": "衞星儀器量度的年度臭氧最低值",
+          "zh-CN": "衞星仪器量度的年度臭氧最低值"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Delivers_Remarks_About_the_Montreal_Protocol_in_Kigali_%2830319892895%29.jpg",
+        "credit": "U.S. Department of State from United States",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 333,
+        "src": "book/planet-4b.jpg",
+        "title": {
+          "en": "A later meeting on the Montreal Protocol in Kigali in 2016",
+          "zh-HK": "2016年基加利討論蒙特利爾議定書的後續會議",
+          "zh-CN": "2016年基加利讨论蒙特利尔议定书的后续会议"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1985,
+      1990,
+      1995,
+      2000
+    ],
+    "base": "maps/book/GBR-IND.svg",
+    "places": [
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 68.42,
+        "y": 88.21,
+        "values": [
+          22579,
+          26189,
+          27861,
+          31946
+        ]
+      },
+      {
+        "code": "IND",
+        "label": {
+          "en": "India",
+          "zh-HK": "印度",
+          "zh-CN": "印度"
+        },
+        "x": 331.58,
+        "y": 221.79,
+        "values": [
+          1720,
+          2087,
+          2356,
+          2753
+        ]
+      }
+    ]
+  },
+  {
+    "id": "planet-5",
+    "unit": "planet",
+    "question": {
+      "en": "Was Kyoto a diplomatic success by the end of the century?",
+      "zh-HK": "到世紀末京都會議是否外交成功？",
+      "zh-CN": "到世纪末京都会议是否外交成功？"
+    },
+    "dates": [
+      "1992",
+      "1997"
+    ],
+    "topics": [
+      {
+        "en": "United Nations Framework Convention on Climate Change",
+        "zh-HK": "聯合國氣候變化框架公約",
+        "zh-CN": "联合国气候变化框架公约"
+      },
+      {
+        "en": "Kyoto Protocol",
+        "zh-HK": "京都議定書",
+        "zh-CN": "京都议定书"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The climate convention promoted national reporting and distinguished obligations according to capacity and historical contribution. It left the level and distribution of binding reductions to later negotiation.",
+        "zh-HK": "氣候公約推動各國報告，按能力及歷史責任區分義務，具約束力的減排幅度及分配留待協商。",
+        "zh-CN": "气候公约推动各国报告，按能力及历史责任区分义务，具约束力的减排幅度及分配留待协商。"
+      },
+      {
+        "en": "Kyoto negotiated different quantified commitments for industrialised economies over 2008–12. The US Senate opposed an agreement it considered economically harmful or unequal. Signing in 1998 did not secure American ratification.",
+        "zh-HK": "京都議定工業化經濟體2008至12年不同量化承諾。美國參議院反對認為有損經濟或不平等的協議。1998年簽署未帶來美國批准。",
+        "zh-CN": "京都议定工业化经济体2008至12年不同量化承诺。美国参议院反对认为有损经济或不平等的协议。1998年签署未带来美国批准。"
+      }
+    ],
+    "judgement": {
+      "en": "A diplomatic target was an advance on general promises. Neither rising income nor a figure in an annex measures actual emissions. A judgement ending in 2000 must leave implementation open.",
+      "zh-HK": "外交目標較一般承諾進步。收入上升及附件數字均不量度實際排放。評至2000年必須保留對執行的判斷。",
+      "zh-CN": "外交目标较一般承诺进步。收入上升及附件数字均不量度实际排放。评至2000年必须保留对执行的判断。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_Laudato_Si%27_Philippines_intervention_at_COP27_Catholic_Actors_meeting_with_the_Holy_See_delegation.jpg",
+        "credit": "Vicente G. Cajilig, Jr. / Living Laudato Si' Philippines",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/planet-5a.jpg",
+        "title": {
+          "en": "A later climate conference contribution from the Philippines",
+          "zh-HK": "菲律賓在後來氣候會議上的發言",
+          "zh-CN": "菲律宾在后来气候会议上的发言"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AirPollutionSource.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 672,
+        "src": "book/planet-5b.jpg",
+        "title": {
+          "en": "Industrial emissions, an illustration of the problem facing negotiators",
+          "zh-HK": "工業排放，說明談判者面對的問題",
+          "zh-CN": "工业排放，说明谈判者面对的问题"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1990,
+      1993,
+      1997,
+      2000
+    ],
+    "base": "maps/book/CHN-JPN-USA.svg",
+    "places": [
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 90.21,
+        "y": 116.32,
+        "values": [
+          36982,
+          37762,
+          41723,
+          45886
+        ]
+      },
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 317.83,
+        "y": 120.47,
+        "values": [
+          2982,
+          3506,
+          4311,
+          4730
+        ]
+      },
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 353.36,
+        "y": 119.09,
+        "values": [
+          29949,
+          30921,
+          33038,
+          33211
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health-1",
+    "unit": "health",
+    "question": {
+      "en": "Why did international health work require different kinds of organisation?",
+      "zh-HK": "國際衞生工作何以需要不同組織？",
+      "zh-CN": "国际衞生工作何以需要不同组织？"
+    },
+    "dates": [
+      "1946",
+      "1948"
+    ],
+    "topics": [
+      {
+        "en": "World Health Organization",
+        "zh-HK": "世界衞生組織",
+        "zh-CN": "世界衞生组织"
+      },
+      {
+        "en": "UNICEF",
+        "zh-HK": "聯合國兒童基金會",
+        "zh-CN": "联合国儿童基金会"
+      }
+    ],
+    "notes": [
+      {
+        "en": "UNICEF began with emergency help for children after the war. Supplies could reach a family before a damaged national service was rebuilt. Its continuation beyond emergency relief recognised persistent inequality between children.",
+        "zh-HK": "聯合國兒童基金會戰後緊急援助兒童。即使國家服務未重建，物資也可送達家庭。緊急救援後延續工作反映兒童間不平等持續。",
+        "zh-CN": "联合国儿童基金会战后紧急援助儿童。即使国家服务未重建，物资也可送达家庭。紧急救援后延续工作反映儿童间不平等持续。"
+      },
+      {
+        "en": "The WHO constitution took effect with a broad understanding of health. Governments could agree on common reporting and professional standards. The 1978 Alma-Ata declaration with UNICEF emphasised access to primary care.",
+        "zh-HK": "世衞憲章生效，採廣義健康觀。各國可協定共同報告及專業標準。1978年與兒童基金會的阿拉木圖宣言重視基層醫療的可及性。",
+        "zh-CN": "世衞宪章生效，采广义健康观。各国可协定共同报告及专业标准。1978年与儿童基金会的阿拉木图宣言重视基层医疗的可及性。"
+      }
+    ],
+    "judgement": {
+      "en": "A supply agency could answer an immediate shortage while a specialist body coordinated national institutions. Neither could ensure access without teachers, clinics and reliable local funding.",
+      "zh-HK": "物資機構應付眼前短缺，專門機構協調國家制度。沒有教師、診所及穩定地方財政，兩者都難確保普及。",
+      "zh-CN": "物资机构应付眼前短缺，专门机构协调国家制度。没有教师、诊所及稳定地方财政，两者都难确保普及。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sudan_Envoy_-_UNICEF_Tent.jpg",
+        "credit": "Sudan Envoy",
+        "licence": "CC BY 2.0",
+        "width": 500,
+        "height": 332,
+        "src": "book/health-1a.jpg",
+        "title": {
+          "en": "UNICEF tent in Sudan, a later example of emergency work",
+          "zh-HK": "蘇丹兒童基金會帳篷，展示後來的應急工作",
+          "zh-CN": "苏丹儿童基金会帐篷，展示后来的应急工作"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg",
+        "credit": "Guilhem Vellut from Annecy, France",
+        "licence": "CC BY 2.0",
+        "width": 500,
+        "height": 333,
+        "src": "book/health-1b.jpg",
+        "title": {
+          "en": "WHO headquarters in Geneva",
+          "zh-HK": "日內瓦世衞總部",
+          "zh-CN": "日内瓦世衞总部"
+        }
+      }
+    ],
+    "measure": "L",
+    "years": [
+      1950,
+      1960,
+      1970,
+      1980
+    ],
+    "base": "maps/book/IND-KEN.svg",
+    "places": [
+      {
+        "code": "IND",
+        "label": {
+          "en": "India",
+          "zh-HK": "印度",
+          "zh-CN": "印度"
+        },
+        "x": 331.58,
+        "y": 83.08,
+        "values": [
+          41.2,
+          45.6,
+          48.6,
+          53.6
+        ]
+      },
+      {
+        "code": "KEN",
+        "label": {
+          "en": "Kenya",
+          "zh-HK": "肯尼亞",
+          "zh-CN": "肯尼亚"
+        },
+        "x": 68.42,
+        "y": 226.92,
+        "values": [
+          36.9,
+          48.5,
+          54.1,
+          59.2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health-2",
+    "unit": "health",
+    "question": {
+      "en": "Could success in one global health campaign be repeated on a timetable?",
+      "zh-HK": "全球衞生運動的一次成功能否按時間表複製？",
+      "zh-CN": "全球衞生运动的一次成功能否按时间表复制？"
+    },
+    "dates": [
+      "1980",
+      "1988"
+    ],
+    "topics": [
+      {
+        "en": "A brief history of vaccination and the eradication of smallpox",
+        "zh-HK": "天花",
+        "zh-CN": "天花"
+      },
+      {
+        "en": "Polio eradication",
+        "zh-HK": "根除脊髓灰質炎計劃",
+        "zh-CN": "根除脊髓灰质炎计划"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The World Health Assembly endorsed the eradication of smallpox after an international commission reviewed evidence from many countries. Former Cold War opponents shared credit. Years separated the final natural case from formal recognition.",
+        "zh-HK": "國際委員會審查多國證據後，世界衞生大會確認消滅天花。冷戰對手共享成就。最後自然個案與正式承認相隔多年。",
+        "zh-CN": "国际委员会审查多国证据后，世界衞生大会确认消灭天花。冷战对手共享成就。最后自然个案与正式承认相隔多年。"
+      },
+      {
+        "en": "The global polio effort brought together governments, Rotary, WHO and UNICEF with an aim of eradication by 2000. Certification in the Americas in 1994 was a regional achievement. Worldwide eradication remained unfinished at the deadline.",
+        "zh-HK": "全球消滅小兒麻痺運動集合各國、扶輪社、世衞及兒童基金會，目標在2000年前完成。1994年美洲獲確認是區域成就，限期屆滿全球仍未完成。",
+        "zh-CN": "全球消灭小儿麻痺运动集合各国、扶轮社、世衞及儿童基金会，目标在2000年前完成。1994年美洲获确认是区域成就，限期届满全球仍未完成。"
+      }
+    ],
+    "judgement": {
+      "en": "The earlier achievement supplied political confidence and a model of shared responsibility. Differences in public services and conflict made the ability to sustain work across every country the critical test.",
+      "zh-HK": "早期成就提供政治信心及共同責任模式。公共服務差異及衝突令能否在每個國家維持工作成為關鍵考驗。",
+      "zh-CN": "早期成就提供政治信心及共同责任模式。公共服务差异及冲突令能否在每个国家维持工作成为关键考验。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalighat_Shitala.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 592,
+        "src": "book/health-2a.jpg",
+        "title": {
+          "en": "A historical image of Shitala, associated with protection from smallpox in South Asia",
+          "zh-HK": "南亞與保護人免受天花相關的希塔拉神歷史圖像",
+          "zh-CN": "南亚与保护人免受天花相关的希塔拉神历史图像"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vaccination-polio-india.jpg",
+        "credit": "Centers for Disease Control and Prevention",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 725,
+        "src": "book/health-2b.jpg",
+        "title": {
+          "en": "A public health campaign in India",
+          "zh-HK": "印度的公共衞生運動",
+          "zh-CN": "印度的公共衞生运动"
+        }
+      }
+    ],
+    "measure": "L",
+    "years": [
+      1970,
+      1980,
+      1990,
+      2000
+    ],
+    "base": "maps/book/IND-NGA.svg",
+    "places": [
+      {
+        "code": "IND",
+        "label": {
+          "en": "India",
+          "zh-HK": "印度",
+          "zh-CN": "印度"
+        },
+        "x": 331.58,
+        "y": 129.64,
+        "values": [
+          48.6,
+          53.6,
+          58.6,
+          62.7
+        ]
+      },
+      {
+        "code": "NGA",
+        "label": {
+          "en": "Nigeria",
+          "zh-HK": "尼日利亞",
+          "zh-CN": "尼日利亚"
+        },
+        "x": 68.42,
+        "y": 180.36,
+        "values": [
+          40.0,
+          46.0,
+          45.7,
+          47.1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health-3",
+    "unit": "health",
+    "question": {
+      "en": "Why did international scientific cooperation create disputes about equality?",
+      "zh-HK": "國際科學合作為何引起平等爭議？",
+      "zh-CN": "国际科学合作为何引起平等争议？"
+    },
+    "dates": [
+      "1957",
+      "1968"
+    ],
+    "topics": [
+      {
+        "en": "International Atomic Energy Agency",
+        "zh-HK": "國際原子能機構",
+        "zh-CN": "国际原子能机构"
+      },
+      {
+        "en": "Treaty on the Non-Proliferation of Nuclear Weapons",
+        "zh-HK": "不擴散核武器條約",
+        "zh-CN": "不扩散核武器条约"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The International Atomic Energy Agency provided a forum for peaceful applications and safeguards. States seeking expertise could participate without relying entirely on a bilateral relationship with a single great power.",
+        "zh-HK": "國際原子能機構提供和平應用及保障監督平台。尋求技術的國家毋須完全依靠與單一大國的雙邊關係。",
+        "zh-CN": "国际原子能机构提供和平应用及保障监督平台。寻求技术的国家毋须完全依靠与单一大国的双边关系。"
+      },
+      {
+        "en": "The Non-Proliferation Treaty opened for signature. It distinguished five recognised nuclear-weapon states from others and included obligations to pursue disarmament negotiations. India objected to an unequal division of rights.",
+        "zh-HK": "不擴散核武器條約開放簽署，區分五個獲承認核武國及其他國家，並訂明推動裁軍談判責任。印度反對權利劃分不平等。",
+        "zh-CN": "不扩散核武器条约开放签署，区分五个获承认核武国及其他国家，并订明推动裁军谈判责任。印度反对权利划分不平等。"
+      }
+    ],
+    "judgement": {
+      "en": "An institution could distribute expertise more widely while treaty rules preserved differences of status. Participation in technical cooperation therefore did not guarantee agreement about the politics of security.",
+      "zh-HK": "機構可擴散知識，條約卻保留地位差別。參與技術合作不保證認同安全政治安排。",
+      "zh-CN": "机构可扩散知识，条约却保留地位差别。参与技术合作不保证认同安全政治安排。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vienna_International_Center.jpg",
+        "credit": "IAEA Imagebank",
+        "licence": "CC BY-SA 2.0",
+        "width": 500,
+        "height": 345,
+        "src": "book/health-3a.jpg",
+        "title": {
+          "en": "Vienna International Centre, seat of the IAEA",
+          "zh-HK": "國際原子能機構所在地維也納國際中心",
+          "zh-CN": "国际原子能机构所在地维也纳国际中心"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1968_TNP_NPT.jpg",
+        "credit": "Marc Baronnet",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 667,
+        "src": "book/health-3b.jpg",
+        "title": {
+          "en": "The 1968 Non-Proliferation Treaty",
+          "zh-HK": "1968年不擴散核武器條約",
+          "zh-CN": "1968年不扩散核武器条约"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1955,
+      1963,
+      1972,
+      1980
+    ],
+    "base": "maps/book/IND-USA.svg",
+    "places": [
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 68.42,
+        "y": 106.93,
+        "values": [
+          17370,
+          19514,
+          25414,
+          29611
+        ]
+      },
+      {
+        "code": "IND",
+        "label": {
+          "en": "India",
+          "zh-HK": "印度",
+          "zh-CN": "印度"
+        },
+        "x": 331.58,
+        "y": 134.4,
+        "values": [
+          1078,
+          1242,
+          1329,
+          1495
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health-4",
+    "unit": "health",
+    "question": {
+      "en": "Did the success of European research depend on public institutions or individual initiative?",
+      "zh-HK": "歐洲科研成功依賴公共機構還是個人主動？",
+      "zh-CN": "欧洲科研成功依赖公共机构还是个人主动？"
+    },
+    "dates": [
+      "1954",
+      "1989"
+    ],
+    "topics": [
+      {
+        "en": "CERN",
+        "zh-HK": "歐洲核子研究組織",
+        "zh-CN": "欧洲核子研究组织"
+      },
+      {
+        "en": "History of the World Wide Web",
+        "zh-HK": "萬維網",
+        "zh-CN": "万维网"
+      }
+    ],
+    "notes": [
+      {
+        "en": "European governments founded CERN to share the costs of facilities beyond many national budgets. Researchers moved between universities and a common laboratory, creating demand for compatible systems of recording work.",
+        "zh-HK": "歐洲各國創立歐洲核子研究中心，共擔多國預算難以負擔的設施。學者往返大學及共同實驗室，產生兼容紀錄系統的需要。",
+        "zh-CN": "欧洲各国创立欧洲核子研究中心，共担多国预算难以负担的设施。学者往返大学及共同实验室，产生兼容纪录系统的需要。"
+      },
+      {
+        "en": "Berners-Lee proposed linked information at CERN. The institute’s decision to release Web software into the public domain in 1993 allowed developers elsewhere to build compatible tools without negotiating a licence fee.",
+        "zh-HK": "伯納斯李在中心提出連結資訊。1993年中心把萬維網軟件置於公有領域，其他開發者毋須協商授權費便能建立兼容工具。",
+        "zh-CN": "伯纳斯李在中心提出连结资讯。1993年中心把万维网软件置于公有领域，其他开发者毋须协商授权费便能建立兼容工具。"
+      }
+    ],
+    "judgement": {
+      "en": "The individual recognised a problem and demonstrated an answer. Public cooperation explains why the problem arose on this scale and why the solution could travel so widely.",
+      "zh-HK": "個人辨認問題及示範解法。公共合作解釋問題何以達到這規模，也說明解決方法為何能廣傳。",
+      "zh-CN": "个人辨认问题及示范解法。公共合作解释问题何以达到这规模，也说明解决方法为何能广传。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CERN-aerial_1.jpg",
+        "credit": "Brücke-Osteuropa",
+        "licence": "CC0",
+        "width": 500,
+        "height": 281,
+        "src": "book/health-4a.jpg",
+        "title": {
+          "en": "Aerial view of the CERN site",
+          "zh-HK": "歐洲核子研究中心鳥瞰",
+          "zh-CN": "欧洲核子研究中心鸟瞰"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CERN_web_corridor.jpg",
+        "credit": "Lupus sat",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 667,
+        "src": "book/health-4b.jpg",
+        "title": {
+          "en": "The corridor at CERN linked to the invention of the Web",
+          "zh-HK": "中心內與萬維網誕生有關的走廊",
+          "zh-CN": "中心内与万维网诞生有关的走廊"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1955,
+      1968,
+      1982,
+      1995
+    ],
+    "base": "maps/book/CHE-FRA.svg",
+    "places": [
+      {
+        "code": "CHE",
+        "label": {
+          "en": "Switzerland",
+          "zh-HK": "瑞士",
+          "zh-CN": "瑞士"
+        },
+        "x": 331.58,
+        "y": 130.38,
+        "values": [
+          13999,
+          21395,
+          27661,
+          36004
+        ]
+      },
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 68.42,
+        "y": 179.62,
+        "values": [
+          9881,
+          16365,
+          24120,
+          29419
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health-5",
+    "unit": "health",
+    "question": {
+      "en": "Did space exploration leave Cold War rivalry behind?",
+      "zh-HK": "太空探索有否擺脱冷戰競爭？",
+      "zh-CN": "太空探索有否摆脱冷战竞争？"
+    },
+    "dates": [
+      "1957",
+      "1998"
+    ],
+    "topics": [
+      {
+        "en": "Space Race",
+        "zh-HK": "太空競賽",
+        "zh-CN": "太空竞赛"
+      },
+      {
+        "en": "International Space Station",
+        "zh-HK": "國際空間站",
+        "zh-CN": "国际空间站"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Sputnik demonstrated Soviet scientific achievement to a worldwide audience. The American response included investment in schools and a civilian space agency. The 1969 Moon landing offered a competing demonstration of national capability.",
+        "zh-HK": "人造衞星一號向全球展示蘇聯科學成就。美國回應包括投資學校及民用太空機構。1969年登月成為競相展示國力的成果。",
+        "zh-CN": "人造衞星一号向全球展示苏联科学成就。美国回应包括投资学校及民用太空机构。1969年登月成为竞相展示国力的成果。"
+      },
+      {
+        "en": "The first modules of the International Space Station were joined. Partners supplied different components and shared operating costs. Cooperation built on the 1975 Apollo–Soyuz meeting, which had taken place before the Soviet collapse.",
+        "zh-HK": "國際太空站首批艙段連接。伙伴供應不同部件並分擔運作成本。合作建基於蘇聯解體前1975年的阿波羅與聯盟號會合。",
+        "zh-CN": "国际太空站首批舱段连接。伙伴供应不同部件并分担运作成本。合作建基于苏联解体前1975年的阿波罗与联盟号会合。"
+      }
+    ],
+    "judgement": {
+      "en": "The end of bipolar rivalry widened the scope for lasting projects. Cooperation had already occurred during détente, while governments still sought prestige and retained control of their financial contributions.",
+      "zh-HK": "兩極對立結束擴大長期項目空間。緩和時期早有合作，政府仍追求威望並控制財政供款。",
+      "zh-CN": "两极对立结束扩大长期项目空间。缓和时期早有合作，政府仍追求威望并控制财政供款。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg",
+        "credit": "NSSDC, NASA[1]",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 410,
+        "src": "book/health-5a.jpg",
+        "title": {
+          "en": "Sputnik model displayed at a museum",
+          "zh-HK": "博物館展示的人造衞星一號模型",
+          "zh-CN": "博物馆展示的人造衞星一号模型"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+        "credit": "NASA",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 332,
+        "src": "book/health-5b.jpg",
+        "title": {
+          "en": "The International Space Station after expansion",
+          "zh-HK": "擴建後的國際太空站",
+          "zh-CN": "扩建后的国际太空站"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1960,
+      1973,
+      1987,
+      2000
+    ],
+    "base": "maps/book/RUS-USA.svg",
+    "places": [
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 68.42,
+        "y": 115.14,
+        "values": [
+          18057,
+          26602,
+          34730,
+          45886
+        ]
+      },
+      {
+        "code": "RUS",
+        "label": {
+          "en": "Russia",
+          "zh-HK": "俄羅斯",
+          "zh-CN": "俄罗斯"
+        },
+        "x": 331.58,
+        "y": 68.59,
+        "values": [
+          5557,
+          10492,
+          12597,
+          10553
+        ]
+      }
+    ]
   }
 ]
