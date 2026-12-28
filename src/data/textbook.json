@@ -3412,5 +3412,3541 @@
         ]
       }
     ]
+  },
+  {
+    "id": "japan-1",
+    "unit": "japan",
+    "question": {
+      "en": "How democratic was Japan at the height of party government?",
+      "zh-HK": "政黨政治全盛時期日本有多民主？",
+      "zh-CN": "政党政治全盛时期日本有多民主？"
+    },
+    "dates": [
+      "1889",
+      "1925"
+    ],
+    "topics": [
+      {
+        "en": "Meiji Constitution",
+        "zh-HK": "大日本帝國憲法",
+        "zh-CN": "大日本帝国宪法"
+      },
+      {
+        "en": "Taishō Democracy",
+        "zh-HK": "大正民主",
+        "zh-CN": "大正民主"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Meiji Constitution gave an elected lower house a say over budgets. Ministers answered to the emperor. Supreme command offered military leaders a basis for claiming independence from party cabinets.",
+        "zh-HK": "明治憲法讓民選眾議院參與預算，國務大臣向天皇負責。統帥權給軍方主張獨立於政黨內閣的依據。",
+        "zh-CN": "明治宪法让民选众议院参与预算，国务大臣向天皇负责。统帅权给军方主张独立于政党内阁的依据。"
+      },
+      {
+        "en": "Universal male suffrage removed the tax qualification for men aged at least 25. The Peace Preservation Law passed the same year threatened organisations seeking fundamental changes to the national polity or private property.",
+        "zh-HK": "男子普選取消年滿二十五歲男子納稅資格限制。同年治安維持法威脅試圖根本改變國體或私有財產制度的組織。",
+        "zh-CN": "男子普选取消年满二十五岁男子纳税资格限制。同年治安维持法威胁试图根本改变国体或私有财产制度的组织。"
+      }
+    ],
+    "judgement": {
+      "en": "Hara’s party cabinet in 1918 showed what convention could achieve. Women lacked a national vote, dissent remained risky and military autonomy survived. Practice moved further towards democracy than the underlying constitution.",
+      "zh-HK": "1918年原敬政黨內閣顯示慣例的力量。女性無國會選票，異議仍有風險，軍權獨立依舊。實踐比憲制更接近民主。",
+      "zh-CN": "1918年原敬政党内阁显示惯例的力量。女性无国会选票，异议仍有风险，军权独立依旧。实践比宪制更接近民主。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kenpohapu-chikanobu.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 250,
+        "src": "book/japan-1a.jpg",
+        "title": {
+          "en": "The promulgation of the Meiji Constitution in a Japanese print",
+          "zh-HK": "日本版畫中的明治憲法頒布",
+          "zh-CN": "日本版画中的明治宪法颁布"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Parliament_in_session.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 645,
+        "src": "book/japan-1b.jpg",
+        "title": {
+          "en": "An early sitting of the Imperial Diet",
+          "zh-HK": "早期帝國議會開會情況",
+          "zh-CN": "早期帝国议会开会情况"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1900,
+      1910,
+      1920,
+      1930
+    ],
+    "base": "maps/book/GBR-JPN.svg",
+    "places": [
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 130.25,
+        "values": [
+          2123,
+          2317,
+          2974,
+          3334
+        ]
+      },
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 68.42,
+        "y": 82.41,
+        "values": [
+          7594,
+          7718,
+          7017,
+          8673
+        ]
+      }
+    ]
+  },
+  {
+    "id": "japan-2",
+    "unit": "japan",
+    "question": {
+      "en": "Did natural disaster or financial policy do more to discredit civilian rule?",
+      "zh-HK": "天災還是金融政策更削弱文官統治的威信？",
+      "zh-CN": "天灾还是金融政策更削弱文官统治的威信？"
+    },
+    "dates": [
+      "1923",
+      "1927"
+    ],
+    "topics": [
+      {
+        "en": "Great Kantō Earthquake",
+        "zh-HK": "關東大地震",
+        "zh-CN": "关东大地震"
+      },
+      {
+        "en": "Shōwa financial crisis",
+        "zh-HK": "昭和金融恐慌",
+        "zh-CN": "昭和金融恐慌"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Kantō earthquake destroyed warehouses, homes and commercial records. Emergency rediscounting of bills kept firms afloat, but banks could include weak debts incurred before the disaster. Relief postponed the recognition of losses.",
+        "zh-HK": "關東地震摧毀貨倉、住宅及商業紀錄。緊急票據再貼現維持企業運作，銀行卻可混入災前壞帳，救濟延遲確認損失。",
+        "zh-CN": "关东地震摧毁货仓、住宅及商业纪录。紧急票据再贴现维持企业运作，银行却可混入灾前坏帐，救济延迟确认损失。"
+      },
+      {
+        "en": "Debate over earthquake bills exposed fragile banks. A minister’s premature announcement helped trigger withdrawals. The Privy Council blocked emergency support for the Bank of Taiwan and Wakatsuki’s cabinet resigned.",
+        "zh-HK": "震災票據辯論暴露銀行脆弱。大臣過早宣布消息觸發提款。樞密院否決緊急支援台灣銀行，若槻內閣辭職。",
+        "zh-CN": "震灾票据辩论暴露银行脆弱。大臣过早宣布消息触发提款。枢密院否决紧急支援台湾银行，若槻内阁辞职。"
+      }
+    ],
+    "judgement": {
+      "en": "The earthquake explains the immediate need for credit. Political handling explains why a delayed banking crisis damaged confidence in cabinets. Consolidation then appeared to favour large financial groups over small depositors.",
+      "zh-HK": "地震解釋信貸急需，政治處理解釋延後出現的銀行危機為何打擊內閣威信。銀行合併又令人覺得大財團比小存戶更受照顧。",
+      "zh-CN": "地震解释信贷急需，政治处理解释延后出现的银行危机为何打击内阁威信。银行合并又令人觉得大财团比小存户更受照顾。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Kanto_Earthquake_%283767766524%29_%28cropped%29.jpg",
+        "credit": "urbzoo",
+        "licence": "CC BY 2.0",
+        "width": 500,
+        "height": 322,
+        "src": "book/japan-2a.jpg",
+        "title": {
+          "en": "Buildings destroyed by the Great Kantō Earthquake",
+          "zh-HK": "關東大地震摧毀的建築",
+          "zh-CN": "关东大地震摧毁的建筑"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_run_during_the_Showa_Financial_Crisis.JPG",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 690,
+        "src": "book/japan-2b.jpg",
+        "title": {
+          "en": "Customers queue during the 1927 bank run",
+          "zh-HK": "1927年擠提期間排隊的存戶",
+          "zh-CN": "1927年挤提期间排队的存户"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1920,
+      1924,
+      1928,
+      1932
+    ],
+    "base": "maps/book/JPN-USA.svg",
+    "places": [
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 353.36,
+        "y": 118.85,
+        "values": [
+          2974,
+          3316,
+          3554,
+          3529
+        ]
+      },
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 90.21,
+        "y": 116.07,
+        "values": [
+          10153,
+          11127,
+          11451,
+          8381
+        ]
+      }
+    ]
+  },
+  {
+    "id": "japan-3",
+    "unit": "japan",
+    "question": {
+      "en": "Why did a treaty bargain become a weapon against party rule?",
+      "zh-HK": "條約妥協為何變成打擊政黨統治的武器？",
+      "zh-CN": "条约妥协为何变成打击政党统治的武器？"
+    },
+    "dates": [
+      "1922",
+      "1932"
+    ],
+    "topics": [
+      {
+        "en": "Washington Naval Treaty",
+        "zh-HK": "華盛頓海軍條約",
+        "zh-CN": "华盛顿海军条约"
+      },
+      {
+        "en": "May 15 incident",
+        "zh-HK": "五一五事件",
+        "zh-CN": "五一五事件"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Washington settlement saved expenditure but placed Japan below Britain and America in capital ships. Naval critics could present a technical compromise as an insult to national rank, recalling the failure of racial equality proposals at Paris.",
+        "zh-HK": "華盛頓協議節省開支，日本主力艦卻少於英美。海軍批評者聯想到巴黎和會種族平等提案失敗，把技術妥協說成國格受辱。",
+        "zh-CN": "华盛顿协议节省开支，日本主力舰却少于英美。海军批评者联想到巴黎和会种族平等提案失败，把技术妥协说成国格受辱。"
+      },
+      {
+        "en": "After the 1930 London dispute over supreme command, junior naval officers killed Prime Minister Inukai on 15 May 1932. His successor Saitō was an admiral. Leaders selecting cabinets now had to reckon with assassination.",
+        "zh-HK": "1930年倫敦條約引起統帥權爭議後，海軍少壯軍官於1932年5月15日刺殺犬養毅。繼任齋藤為海軍大將。選擇內閣者必須考慮暗殺威脅。",
+        "zh-CN": "1930年伦敦条约引起统帅权争议后，海军少壮军官于1932年5月15日刺杀犬养毅。继任斋藤为海军大将。选择内阁者必须考虑暗杀威胁。"
+      }
+    ],
+    "judgement": {
+      "en": "The ten-year interval weakens a direct causal claim. Depression, criticism of party links with zaibatsu and public sympathy for the killers helped turn nationalist grievance into a veto exercised through violence.",
+      "zh-HK": "相隔十年令直接因果說薄弱。蕭條、政黨與財閥關係受批評及公眾同情兇手，令民族不滿演變成暴力否決權。",
+      "zh-CN": "相隔十年令直接因果说薄弱。萧条、政党与财阀关系受批评及公众同情凶手，令民族不满演变成暴力否决权。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Akagi_1925.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 328,
+        "src": "book/japan-3a.jpg",
+        "title": {
+          "en": "Akagi under conversion to an aircraft carrier",
+          "zh-HK": "改建為航空母艦的赤城號",
+          "zh-CN": "改建为航空母舰的赤城号"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:OKAWA_Shumei.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 788,
+        "src": "book/japan-3b.jpg",
+        "title": {
+          "en": "Nationalist intellectual Ōkawa Shūmei",
+          "zh-HK": "民族主義思想家大川周明",
+          "zh-CN": "民族主义思想家大川周明"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1920,
+      1925,
+      1930,
+      1935
+    ],
+    "base": "maps/book/JPN-USA.svg",
+    "places": [
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 353.36,
+        "y": 118.85,
+        "values": [
+          56328237,
+          60339562,
+          64665549,
+          68986531
+        ]
+      },
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 90.21,
+        "y": 116.07,
+        "values": [
+          103898175,
+          111732111,
+          119629770,
+          124448298
+        ]
+      }
+    ]
+  },
+  {
+    "id": "japan-4",
+    "unit": "japan",
+    "question": {
+      "en": "Did military disobedience strengthen the authority of senior officers?",
+      "zh-HK": "軍人抗命有否加強軍方高層權威？",
+      "zh-CN": "军人抗命有否加强军方高层权威？"
+    },
+    "dates": [
+      "1931",
+      "1936"
+    ],
+    "topics": [
+      {
+        "en": "Mukden incident",
+        "zh-HK": "九一八事變",
+        "zh-CN": "九一八事变"
+      },
+      {
+        "en": "February 26 incident",
+        "zh-HK": "二二六事件",
+        "zh-CN": "二二六事件"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Kwantung Army used the Mukden railway explosion to advance beyond cabinet limits. Recognition of Manchukuo rewarded unilateral action. Criticism in the Lytton Report encouraged claims that diplomats could not protect Japan’s position.",
+        "zh-HK": "關東軍利用柳條湖鐵路爆炸，超越內閣限制進軍。承認滿洲國獎勵單方面行動。李頓報告批評令外交官無法保障日本地位的說法更流行。",
+        "zh-CN": "关东军利用柳条湖铁路爆炸，超越内阁限制进军。承认满洲国奖励单方面行动。李顿报告批评令外交官无法保障日本地位的说法更流行。"
+      },
+      {
+        "en": "The emperor insisted that the February 26 uprising be suppressed. The purge weakened radical junior officers. Restoring the active-duty requirement for service ministers enabled senior commanders to obstruct cabinet formation by withholding nominees.",
+        "zh-HK": "天皇堅持鎮壓二二六事件，清洗削弱激進少壯軍人。恢復軍部大臣現役武官制令高層能以拒薦人選阻礙組閣。",
+        "zh-CN": "天皇坚持镇压二二六事件，清洗削弱激进少壮军人。恢复军部大臣现役武官制令高层能以拒荐人选阻碍组阁。"
+      }
+    ],
+    "judgement": {
+      "en": "The outcomes for rebels were opposite. Both crises narrowed civilian choice, first through accepting accomplished facts abroad and then through a domestic rule governing appointments.",
+      "zh-HK": "兩批叛軍下場相反。危機都收窄文官選擇，先是被迫接受海外既成事實，後是國內任命規則受限。",
+      "zh-CN": "两批叛军下场相反。危机都收窄文官选择，先是被迫接受海外既成事实，后是国内任命规则受限。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:193109_mukden_incident_railway_sabotage.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 299,
+        "src": "book/japan-4a.jpg",
+        "title": {
+          "en": "Railway scene connected with the September 1931 incident",
+          "zh-HK": "九一八事變相關鐵路場景",
+          "zh-CN": "九一八事变相关铁路场景"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araki_Sadao.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 667,
+        "src": "book/japan-4b.jpg",
+        "title": {
+          "en": "Araki Sadao, an influential figure in the Imperial Way faction",
+          "zh-HK": "皇道派重要人物荒木貞夫",
+          "zh-CN": "皇道派重要人物荒木贞夫"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1929,
+      1932,
+      1935,
+      1937
+    ],
+    "base": "maps/book/CHN-JPN.svg",
+    "places": [
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 149.95,
+        "values": [
+          3665,
+          3529,
+          3825,
+          4075
+        ]
+      },
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 68.42,
+        "y": 160.05,
+        "values": [
+          1003,
+          1039,
+          1007,
+          1034
+        ]
+      }
+    ]
+  },
+  {
+    "id": "japan-5",
+    "unit": "japan",
+    "question": {
+      "en": "Why did expansion fail to secure Japan’s access to resources?",
+      "zh-HK": "擴張為何未能保障日本取得資源？",
+      "zh-CN": "扩张为何未能保障日本取得资源？"
+    },
+    "dates": [
+      "1937",
+      "1941"
+    ],
+    "topics": [
+      {
+        "en": "Second Sino-Japanese War",
+        "zh-HK": "中國抗日戰爭",
+        "zh-CN": "中国抗日战争"
+      },
+      {
+        "en": "Pacific War",
+        "zh-HK": "太平洋戰爭",
+        "zh-CN": "太平洋战争"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Fighting after the Marco Polo Bridge Incident spread to Shanghai and Nanjing. Capturing cities required garrisons and long supply lines. The Nationalist move inland denied Japan a political settlement to match military victories.",
+        "zh-HK": "盧溝橋事變後戰事擴大到上海南京。佔城須駐軍及維持漫長補給線。國民政府內遷，使日本軍事勝利未換來政治解決。",
+        "zh-CN": "卢沟桥事变后战事扩大到上海南京。占城须驻军及维持漫长补给线。国民政府内迁，使日本军事胜利未换来政治解决。"
+      },
+      {
+        "en": "Occupation of southern Indochina brought an American asset freeze and loss of oil supplies. Attacks on Pearl Harbor and Southeast Asia aimed to shield access to southern oilfields while opening war with industrially powerful opponents.",
+        "zh-HK": "進佔印度支那南部引致美國凍結資產，失去石油供應。突襲珍珠港及東南亞旨在保護南方油田通道，卻與工業強敵開戰。",
+        "zh-CN": "进占印度支那南部引致美国冻结资产，失去石油供应。突袭珍珠港及东南亚旨在保护南方油田通道，却与工业强敌开战。"
+      }
+    ],
+    "judgement": {
+      "en": "Oil in occupied territory had to reach Japan by sea. Shipping losses converted conquest into shortage. Occupied communities meanwhile bore requisition, forced labour and violence regardless of whether Japan gained lasting security.",
+      "zh-HK": "佔領區石油須海運返日。船舶損失令征服變成短缺。無論日本能否長保安全，被佔社群已承受徵用、強迫勞動及暴力。",
+      "zh-CN": "占领区石油须海运返日。船舶损失令征服变成短缺。无论日本能否长保安全，被占社群已承受征用、强迫劳动及暴力。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Special_Naval_Landing_Forces_in_Battle_of_Shanghai_1937.jpg",
+        "credit": "Unknown photographer, Ministry of the Navy",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 398,
+        "src": "book/japan-5a.jpg",
+        "title": {
+          "en": "Japanese naval landing forces in China",
+          "zh-HK": "侵華日軍海軍陸戰隊",
+          "zh-CN": "侵华日军海军陆战队"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 379,
+        "src": "book/japan-5b.jpg",
+        "title": {
+          "en": "US Marines raise the flag at Iwo Jima in 1945",
+          "zh-HK": "美軍1945年在硫磺島升旗",
+          "zh-CN": "美军1945年在硫磺岛升旗"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1935,
+      1938,
+      1942,
+      1945
+    ],
+    "base": "maps/book/CHN-JPN-USA.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 317.83,
+        "y": 120.47,
+        "values": [
+          496610129,
+          505493263,
+          516914309,
+          525143778
+        ]
+      },
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 353.36,
+        "y": 119.09,
+        "values": [
+          68986531,
+          71686216,
+          75612006,
+          78819521
+        ]
+      },
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 90.21,
+        "y": 116.32,
+        "values": [
+          124448298,
+          127089938,
+          132508765,
+          138111665
+        ]
+      }
+    ]
+  },
+  {
+    "id": "growth-1",
+    "unit": "growth",
+    "question": {
+      "en": "How far did occupation change who exercised power in Japan?",
+      "zh-HK": "佔領在多大程度上改變日本權力分配？",
+      "zh-CN": "占领在多大程度上改变日本权力分配？"
+    },
+    "dates": [
+      "1946",
+      "1947"
+    ],
+    "topics": [
+      {
+        "en": "Occupation of Japan",
+        "zh-HK": "同盟國軍事佔領日本",
+        "zh-CN": "同盟国军事占领日本"
+      },
+      {
+        "en": "Constitution of Japan",
+        "zh-HK": "日本國憲法",
+        "zh-CN": "日本国宪法"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Women voted in a national election for the first time. Land reform required many absentee owners to sell land for redistribution. An owner-cultivator could vote with less fear of losing a tenancy.",
+        "zh-HK": "婦女首次參與全國投票。農地改革要求許多不在村地主出售土地再分配。自耕農投票時較少擔心失去租地。",
+        "zh-CN": "妇女首次参与全国投票。农地改革要求许多不在村地主出售土地再分配。自耕农投票时较少担心失去租地。"
+      },
+      {
+        "en": "The new constitution located sovereignty in the people. The emperor became a symbol and the cabinet depended on the Diet. Yet occupation authorities could still block action such as the planned general strike of February 1947.",
+        "zh-HK": "新憲法確認主權在民，天皇成為象徵，內閣依靠國會。佔領當局卻仍可阻止1947年2月籌劃的大罷工等行動。",
+        "zh-CN": "新宪法确认主权在民，天皇成为象征，内阁依靠国会。占领当局却仍可阻止1947年2月筹划的大罢工等行动。"
+      }
+    ],
+    "judgement": {
+      "en": "Political rights acquired economic support through land reform. Their exercise was uneven while occupation continued, especially when labour demands conflicted with American recovery priorities.",
+      "zh-HK": "土改給政治權利經濟支持。佔領持續時權利行使不均，尤其勞工要求與美國重建優次衝突時。",
+      "zh-CN": "土改给政治权利经济支持。占领持续时权利行使不均，尤其劳工要求与美国重建优次冲突时。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:5th_Gurkha_Rifles%2C_Japan_1946.jpg",
+        "credit": "No 9 Army Film & Photographic Unit",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 449,
+        "src": "book/growth-1a.jpg",
+        "title": {
+          "en": "Gurkha troops on occupation duty in Japan, 1946",
+          "zh-HK": "1946年參與佔領日本的啹喀部隊",
+          "zh-CN": "1946年参与占领日本的啹喀部队"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nihon_Kenpo01.jpg",
+        "credit": "English: Japanese government",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 718,
+        "src": "book/growth-1b.jpg",
+        "title": {
+          "en": "The post-war Constitution of Japan",
+          "zh-HK": "戰後日本國憲法",
+          "zh-CN": "战后日本国宪法"
+        }
+      }
+    ],
+    "measure": "L",
+    "years": [
+      1947,
+      1951,
+      1956,
+      1960
+    ],
+    "base": "maps/book/JPN-USA.svg",
+    "places": [
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 353.36,
+        "y": 118.85,
+        "values": [
+          51.7,
+          61.0,
+          65.6,
+          67.7
+        ]
+      },
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 90.21,
+        "y": 116.07,
+        "values": [
+          66.8,
+          68.2,
+          69.6,
+          69.8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "growth-2",
+    "unit": "growth",
+    "question": {
+      "en": "How independent was Japan after the peace settlement?",
+      "zh-HK": "和約後日本有多獨立？",
+      "zh-CN": "和约后日本有多独立？"
+    },
+    "dates": [
+      "1951",
+      "1960"
+    ],
+    "topics": [
+      {
+        "en": "Treaty of San Francisco",
+        "zh-HK": "舊金山和約",
+        "zh-CN": "旧金山和约"
+      },
+      {
+        "en": "Treaty of Mutual Cooperation and Security between the United States and Japan",
+        "zh-HK": "美日安保條約",
+        "zh-CN": "美日安保条约"
+      }
+    ],
+    "notes": [
+      {
+        "en": "San Francisco restored sovereignty when the treaty took effect in 1952. A separate security agreement retained American bases. Exclusion of both Chinese governments from the peace conference complicated regional reconciliation.",
+        "zh-HK": "三藩市和約1952年生效恢復主權，另一安保條約保留美軍基地。兩個中國政府均未出席和會，區域和解更複雜。",
+        "zh-CN": "三藩市和约1952年生效恢复主权，另一安保条约保留美军基地。两个中国政府均未出席和会，区域和解更复杂。"
+      },
+      {
+        "en": "Revision brought an American obligation to defend territories under Japanese administration. Opposition to Kishi’s handling of ratification brought mass protests, yet the treaty survived his resignation.",
+        "zh-HK": "修約使美國負有保衞日本管轄領土的責任。岸信介處理批准程序引起大規模示威，辭職後條約仍延續。",
+        "zh-CN": "修约使美国负有保衞日本管辖领土的责任。岸信介处理批准程序引起大规模示威，辞职后条约仍延续。"
+      }
+    ],
+    "judgement": {
+      "en": "Japan bargained for better terms within a continuing alliance. The return of Okinawa to Japanese administration only in 1972 illustrates the uneven geographical reach of recovered sovereignty.",
+      "zh-HK": "日本在持續同盟中爭取改善條件。沖繩至1972年才回歸日本管治，反映恢復主權的地域差異。",
+      "zh-CN": "日本在持续同盟中争取改善条件。冲绳至1972年才回归日本管治，反映恢复主权的地域差异。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshida_signs_San_Francisco_Peace_Treaty.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 414,
+        "src": "book/growth-2a.jpg",
+        "title": {
+          "en": "Yoshida signs the San Francisco treaty",
+          "zh-HK": "吉田茂簽署三藩市和約",
+          "zh-CN": "吉田茂签署三藩市和约"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japan_US_Treaty_of_Mutual_Security_and_Cooperation_19_January_1960.jpg",
+        "credit": "World Imaging",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 302,
+        "src": "book/growth-2b.jpg",
+        "title": {
+          "en": "The Japan–US security treaty",
+          "zh-HK": "日美安保條約",
+          "zh-CN": "日美安保条约"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1952,
+      1958,
+      1964,
+      1970
+    ],
+    "base": "maps/book/JPN-KOR.svg",
+    "places": [
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 155.0,
+        "values": [
+          3724,
+          5243,
+          9035,
+          15484
+        ]
+      },
+      {
+        "code": "KOR",
+        "label": {
+          "en": "South Korea",
+          "zh-HK": "南韓",
+          "zh-CN": "南韩"
+        },
+        "x": 68.42,
+        "y": 155.0,
+        "values": [
+          1038,
+          1518,
+          1835,
+          2975
+        ]
+      }
+    ]
+  },
+  {
+    "id": "growth-3",
+    "unit": "growth",
+    "question": {
+      "en": "Did external demand matter more than domestic investment to high growth?",
+      "zh-HK": "外需是否比國內投資更能解釋高速增長？",
+      "zh-CN": "外需是否比国内投资更能解释高速增长？"
+    },
+    "dates": [
+      "1950",
+      "1973"
+    ],
+    "topics": [
+      {
+        "en": "Japanese economic miracle",
+        "zh-HK": "日本戰後經濟奇蹟",
+        "zh-CN": "日本战后经济奇迹"
+      },
+      {
+        "en": "1973 oil crisis",
+        "zh-HK": "第一次石油危機",
+        "zh-CN": "第一次石油危机"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Korean War procurement filled spare factory capacity and earned dollars for equipment. Sustained investment depended on bank credit, household savings and a workforce moving from farming into urban employment.",
+        "zh-HK": "韓戰特需善用工廠閒置產能，賺取美元添置設備。持續投資依靠銀行信貸、家庭儲蓄及從農業轉到城市工作的人力。",
+        "zh-CN": "韩战特需善用工厂闲置产能，赚取美元添置设备。持续投资依靠银行信贷、家庭储蓄及从农业转到城市工作的人力。"
+      },
+      {
+        "en": "The oil shock raised input costs for steel and petrochemicals. Firms with efficient processes and products such as smaller cars had ways to adapt that a simple recovery of foreign orders could not supply.",
+        "zh-HK": "石油危機提高鋼鐵及石化成本。高效率生產及小型車等產品讓企業適應，單靠外國訂單回升無此作用。",
+        "zh-CN": "石油危机提高钢铁及石化成本。高效率生产及小型车等产品让企业适应，单靠外国订单回升无此作用。"
+      }
+    ],
+    "judgement": {
+      "en": "External shocks explain turning points. Domestic reinvestment turned a temporary market into improved productivity and helped firms adjust when the price of energy changed.",
+      "zh-HK": "外部衝擊解釋轉折。國內再投資把短期市場化為生產力改善，並協助企業適應能源價格改變。",
+      "zh-CN": "外部冲击解释转折。国内再投资把短期市场化为生产力改善，并协助企业适应能源价格改变。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amberley_TV.jpg",
+        "credit": "Les Chatfield from Brighton, England",
+        "licence": "CC BY 2.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/growth-3a.jpg",
+        "title": {
+          "en": "Japanese television set from the high-growth era",
+          "zh-HK": "高速增長時期日本製電視機",
+          "zh-CN": "高速增长时期日本制电视机"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:No_gas_1974.jpg",
+        "credit": "David Falconer, Photographer",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 738,
+        "src": "book/growth-3b.jpg",
+        "title": {
+          "en": "An American service station during the 1974 fuel shortage",
+          "zh-HK": "1974年燃料短缺期間美國油站",
+          "zh-CN": "1974年燃料短缺期间美国油站"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1950,
+      1958,
+      1967,
+      1975
+    ],
+    "base": "maps/book/GBR-JPN.svg",
+    "places": [
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 130.25,
+        "values": [
+          3062,
+          5243,
+          11400,
+          18082
+        ]
+      },
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 68.42,
+        "y": 82.41,
+        "values": [
+          11061,
+          12698,
+          16018,
+          18884
+        ]
+      }
+    ]
+  },
+  {
+    "id": "growth-4",
+    "unit": "growth",
+    "question": {
+      "en": "Can national prosperity be judged from asset prices and output?",
+      "zh-HK": "資產價格與產出足以衡量國家繁榮嗎？",
+      "zh-CN": "资产价格与产出足以衡量国家繁荣吗？"
+    },
+    "dates": [
+      "1956",
+      "1989"
+    ],
+    "topics": [
+      {
+        "en": "Minamata disease",
+        "zh-HK": "水俁病",
+        "zh-CN": "水俣病"
+      },
+      {
+        "en": "Japanese asset price bubble",
+        "zh-HK": "日本泡沫經濟",
+        "zh-CN": "日本泡沫经济"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Families in Minamata lost income when pollution damaged fishing. Compensation disputes show why recording the value of factory goods without lost earnings and care costs inflated the apparent benefit.",
+        "zh-HK": "水俁家庭因污染漁業而失去收入。賠償爭議說明只計工業產值，漏算收入損失及照顧成本，會誇大收益。",
+        "zh-CN": "水俣家庭因污染渔业而失去收入。赔偿争议说明只计工业产值，漏算收入损失及照顾成本，会夸大收益。"
+      },
+      {
+        "en": "Rising property values increased collateral for loans that financed further purchases. After the stock market peaked in December, falling asset prices exposed doubtful loans and constrained later investment.",
+        "zh-HK": "樓價上升增加抵押品價值，支持貸款再購。股市12月見頂後，資產價格下跌暴露壞帳，限制日後投資。",
+        "zh-CN": "楼价上升增加抵押品价值，支持贷款再购。股市12月见顶后，资产价格下跌暴露坏帐，限制日后投资。"
+      }
+    ],
+    "judgement": {
+      "en": "Both examples expose distribution and timing. A gain booked immediately by a producer or landowner could carry costs borne much later by a fishing household or a bank depositor.",
+      "zh-HK": "兩例揭示分配及時間問題。廠商或地主即時入帳的收益，代價可在多年後由漁戶或銀行存戶承擔。",
+      "zh-CN": "两例揭示分配及时间问题。厂商或地主即时入帐的收益，代价可在多年后由渔户或银行存户承担。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E4%BF%A3%E7%97%85-%E4%BD%8D%E7%BD%AE-%E5%9C%B0%E5%9B%B3.jpg",
+        "credit": "Source1: Lincun Source2: Sankakukei, InoueKeisuke.[1] Derivative work: Dubianman",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 659,
+        "src": "book/growth-4a.jpg",
+        "title": {
+          "en": "Minamata in Kumamoto Prefecture, marked in red",
+          "zh-HK": "熊本縣水俁市位置，紅色標示",
+          "zh-CN": "熊本县水俣市位置，红色标示"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_Vase_with_Fifteen_Sunflowers.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 646,
+        "src": "book/growth-4b.jpg",
+        "title": {
+          "en": "Van Gogh’s Sunflowers, acquired by a Japanese insurer in 1987",
+          "zh-HK": "日本保險公司1987年購入的梵高《向日葵》",
+          "zh-CN": "日本保险公司1987年购入的梵高《向日葵》"
+        }
+      }
+    ],
+    "measure": "L",
+    "years": [
+      1955,
+      1968,
+      1982,
+      1995
+    ],
+    "base": "maps/book/JPN-KOR.svg",
+    "places": [
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 155.0,
+        "values": [
+          65.7,
+          71.7,
+          77.1,
+          79.7
+        ]
+      },
+      {
+        "code": "KOR",
+        "label": {
+          "en": "South Korea",
+          "zh-HK": "南韓",
+          "zh-CN": "南韩"
+        },
+        "x": 68.42,
+        "y": 155.0,
+        "values": [
+          48.4,
+          60.9,
+          67.1,
+          73.4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "growth-5",
+    "unit": "growth",
+    "question": {
+      "en": "Why did cooperation with South Korea advance while disputes about the past persisted?",
+      "zh-HK": "日本與南韓合作加深，為何歷史爭議仍在？",
+      "zh-CN": "日本与南韩合作加深，为何历史争议仍在？"
+    },
+    "dates": [
+      "1965",
+      "1993"
+    ],
+    "topics": [
+      {
+        "en": "Japan–South Korea relations",
+        "zh-HK": "日本—韓國關係",
+        "zh-CN": "日本—韩国关系"
+      },
+      {
+        "en": "Japanese war crimes",
+        "zh-HK": "日本戰爭罪行",
+        "zh-CN": "日本战争罪行"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Normalisation established diplomatic relations and provided grants and loans for development. Seoul could direct funds to infrastructure. A state settlement left victims concerned about recognition of individual suffering.",
+        "zh-HK": "邦交正常化確立外交關係並提供發展贈款和貸款。首爾可投資基建。國家間協議下，受害者仍關心個人遭遇能否獲承認。",
+        "zh-CN": "邦交正常化确立外交关系并提供发展赠款和贷款。首尔可投资基建。国家间协议下，受害者仍关心个人遭遇能否获承认。"
+      },
+      {
+        "en": "The Kōno Statement acknowledged military involvement in the comfort station system and expressed apology. Subsequent disputes over responsibility and compensation showed that an official declaration needed sustained domestic support.",
+        "zh-HK": "河野談話承認軍方涉及慰安所制度並致歉。其後責任及賠償爭議顯示官方聲明需要國內持續支持。",
+        "zh-CN": "河野谈话承认军方涉及慰安所制度并致歉。其后责任及赔偿争议显示官方声明需要国内持续支持。"
+      }
+    ],
+    "judgement": {
+      "en": "Industrial cooperation produced benefits that governments could divide by negotiation. Memory involved survivors, schools and public ceremonies over which the two foreign ministries had much less control.",
+      "zh-HK": "工業合作利益可由政府談判分配。記憶牽涉倖存者、學校及公祭，兩國外交部較難掌控。",
+      "zh-CN": "工业合作利益可由政府谈判分配。记忆牵涉幸存者、学校及公祭，两国外交部较难掌控。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Lee_Myung-bak_and_Japanese_Prime_Minister_Yukio_Hatoyama_held_a_summit_meeting_at_Cheong_Wa_Dae_on_Oct._9%2C_2009_%284347069193%29.jpg",
+        "credit": "Korea.net / Korean Culture and Information Service (Photographer name)",
+        "licence": "CC BY-SA 2.0",
+        "width": 500,
+        "height": 344,
+        "src": "book/growth-5a.jpg",
+        "title": {
+          "en": "Hatoyama and Lee meet in 2009, a later diplomatic encounter",
+          "zh-HK": "鳩山與李明博2009年會面，供跨期比較",
+          "zh-CN": "鸠山与李明博2009年会面，供跨期比较"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wed-protest.JPG",
+        "credit": "Pudmaker at Korean Wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 667,
+        "src": "book/growth-5b.jpg",
+        "title": {
+          "en": "Demonstration outside the Japanese embassy in Seoul, 2012",
+          "zh-HK": "2012年首爾日本大使館外示威",
+          "zh-CN": "2012年首尔日本大使馆外示威"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1965,
+      1975,
+      1985,
+      1995
+    ],
+    "base": "maps/book/JPN-KOR.svg",
+    "places": [
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 155.0,
+        "values": [
+          9459,
+          18082,
+          24437,
+          31887
+        ]
+      },
+      {
+        "code": "KOR",
+        "label": {
+          "en": "South Korea",
+          "zh-HK": "南韓",
+          "zh-CN": "南韩"
+        },
+        "x": 68.42,
+        "y": 155.0,
+        "values": [
+          1917,
+          4362,
+          8859,
+          19089
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asean-1",
+    "unit": "asean",
+    "question": {
+      "en": "How did colonial rule help nationalists organise against it?",
+      "zh-HK": "殖民統治如何幫助民族主義者組織反抗？",
+      "zh-CN": "殖民统治如何帮助民族主义者组织反抗？"
+    },
+    "dates": [
+      "1887",
+      "1930"
+    ],
+    "topics": [
+      {
+        "en": "French Indochina",
+        "zh-HK": "法屬印度支那",
+        "zh-CN": "法属印度支那"
+      },
+      {
+        "en": "Dutch East Indies",
+        "zh-HK": "荷屬東印度",
+        "zh-CN": "荷属东印度"
+      }
+    ],
+    "notes": [
+      {
+        "en": "French Indochina joined distinct territories for administration. Taxes and monopolies supported the colonial state. A small educated group could use French political language to expose unequal access to citizenship.",
+        "zh-HK": "法屬印度支那結合不同地區管治。稅收及專賣支持殖民政府。少數受教育者可用法國政治語言揭露公民資格不平等。",
+        "zh-CN": "法属印度支那结合不同地区管治。税收及专卖支持殖民政府。少数受教育者可用法国政治语言揭露公民资格不平等。"
+      },
+      {
+        "en": "By the Dutch census of 1930 plantations and ports linked distant communities. Schools and a Malay-language press connected activists. The 1928 Youth Pledge had already claimed one homeland, nation and language.",
+        "zh-HK": "到荷屬東印度1930年人口普查時，種植園和港口聯繫各地。學校及馬來語報刊連接行動者。1928年青年誓言已提出一個祖國、民族及語言。",
+        "zh-CN": "到荷属东印度1930年人口普查时，种植园和港口联系各地。学校及马来语报刊连接行动者。1928年青年誓言已提出一个祖国、民族及语言。"
+      }
+    ],
+    "judgement": {
+      "en": "Administrative borders supplied a possible political unit. Different outcomes in Indochina and Indonesia show why turning it into a nation still required choices about language and leadership.",
+      "zh-HK": "行政邊界提供潛在政治單位。印度支那與印尼的不同結果顯示，成為民族國家還須選擇語言及領導。",
+      "zh-CN": "行政边界提供潜在政治单位。印度支那与印尼的不同结果显示，成为民族国家还须选择语言及领导。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presidential_Palace_of_Vietnam.jpg",
+        "credit": "Jorge Láscar",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 375,
+        "src": "book/asean-1a.jpg",
+        "title": {
+          "en": "Hanoi’s Presidential Palace, built under French rule",
+          "zh-HK": "法國殖民時期興建的河內主席府",
+          "zh-CN": "法国殖民时期兴建的河内主席府"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_barge_or_prau_pengluput_with_dragon_head%2C_Bengawan_Solo_river_%28near_gresik%29.jpg",
+        "credit": "John Newman",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 212,
+        "src": "book/asean-1b.jpg",
+        "title": {
+          "en": "A historical illustration of transport by water in the East Indies",
+          "zh-HK": "歷史插圖描繪東印度水運",
+          "zh-CN": "历史插图描绘东印度水运"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1900,
+      1913,
+      1927,
+      1940
+    ],
+    "base": "maps/book/IDN-VNM.svg",
+    "places": [
+      {
+        "code": "VNM",
+        "label": {
+          "en": "Vietnam",
+          "zh-HK": "越南",
+          "zh-CN": "越南"
+        },
+        "x": 191.73,
+        "y": 63.82,
+        "values": [
+          11800814,
+          18975768,
+          17830074,
+          19114980
+        ]
+      },
+      {
+        "code": "IDN",
+        "label": {
+          "en": "Indonesia",
+          "zh-HK": "印尼",
+          "zh-CN": "印尼"
+        },
+        "x": 208.27,
+        "y": 246.18,
+        "values": [
+          38179623,
+          44180972,
+          51467289,
+          61843190
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asean-2",
+    "unit": "asean",
+    "question": {
+      "en": "Why did Dutch and French colonial withdrawal follow different military paths?",
+      "zh-HK": "荷法撤離殖民地的軍事過程為何不同？",
+      "zh-CN": "荷法撤离殖民地的军事过程为何不同？"
+    },
+    "dates": [
+      "1945",
+      "1954"
+    ],
+    "topics": [
+      {
+        "en": "Indonesian National Revolution",
+        "zh-HK": "印度尼西亞民族革命",
+        "zh-CN": "印度尼西亚民族革命"
+      },
+      {
+        "en": "First Indochina War",
+        "zh-HK": "第一次印度支那戰爭",
+        "zh-CN": "第一次印度支那战争"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Republicans proclaimed independence immediately after Japanese surrender in Indonesia. Dutch offensives retook cities without ending guerrilla resistance. American financial pressure helped make the 1949 Hague negotiations decisive.",
+        "zh-HK": "印尼共和派在日本投降後立即宣布獨立。荷軍重奪城市仍未平息游擊抵抗。美國財政壓力促使1949年海牙談判成為關鍵。",
+        "zh-CN": "印尼共和派在日本投降后立即宣布独立。荷军重夺城市仍未平息游击抵抗。美国财政压力促使1949年海牙谈判成为关键。"
+      },
+      {
+        "en": "Chinese support after 1949 strengthened the Viet Minh while Washington increasingly financed France. Defeat at Dien Bien Phu undermined French willingness to fight. Geneva arranged temporary military regrouping across a divided Vietnam.",
+        "zh-HK": "1949年後中國支援加強越盟，美國日益資助法國。奠邊府戰敗削弱法國戰意。日內瓦會議安排越南暫時分區集結軍隊。",
+        "zh-CN": "1949年后中国支援加强越盟，美国日益资助法国。奠边府战败削弱法国战意。日内瓦会议安排越南暂时分区集结军队。"
+      }
+    ],
+    "judgement": {
+      "en": "Both movements survived stronger opponents. Cold War alignments encouraged Washington to hasten Dutch compromise but subsidise continued French fighting. Recognition of sovereignty left different problems of territorial unity.",
+      "zh-HK": "兩運動均抵住強敵。冷戰陣營令美國催促荷蘭妥協，卻資助法國繼續作戰。承認主權留下不同領土統一難題。",
+      "zh-CN": "两运动均抵住强敌。冷战阵营令美国催促荷兰妥协，却资助法国继续作战。承认主权留下不同领土统一难题。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Een_afdeling_TNI_militairen_marcheert_door_een_lege_straat%2C_Bestanddeelnr_888.jpg",
+        "credit": "Burgt, Th. van de / DLC",
+        "licence": "CC0",
+        "width": 500,
+        "height": 329,
+        "src": "book/asean-2a.jpg",
+        "title": {
+          "en": "Indonesian troops on the march",
+          "zh-HK": "行進中的印尼軍隊",
+          "zh-CN": "行进中的印尼军队"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indochine_physique_-_dress%C3%A9e_par_Ary_Imbert_-_btv1b53213364h_%281_of_2%29.jpg",
+        "credit": "Imbert, Ary. Cartographe",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 704,
+        "src": "book/asean-2b.jpg",
+        "title": {
+          "en": "Physical map of Indochina published during French rule",
+          "zh-HK": "法國殖民時期出版的印度支那地形圖",
+          "zh-CN": "法国殖民时期出版的印度支那地形图"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1945,
+      1950,
+      1955,
+      1960
+    ],
+    "base": "maps/book/IDN-VNM.svg",
+    "places": [
+      {
+        "code": "IDN",
+        "label": {
+          "en": "Indonesia",
+          "zh-HK": "印尼",
+          "zh-CN": "印尼"
+        },
+        "x": 208.27,
+        "y": 246.18,
+        "values": [
+          64894598,
+          68799031,
+          77273505,
+          88296074
+        ]
+      },
+      {
+        "code": "VNM",
+        "label": {
+          "en": "Vietnam",
+          "zh-HK": "越南",
+          "zh-CN": "越南"
+        },
+        "x": 191.73,
+        "y": 63.82,
+        "values": [
+          21814974,
+          25100732,
+          28166451,
+          32531929
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asean-3",
+    "unit": "asean",
+    "question": {
+      "en": "Why did British withdrawal leave two states on the Malay Peninsula?",
+      "zh-HK": "英國撤離為何在馬來半島留下兩個國家？",
+      "zh-CN": "英国撤离为何在马来半岛留下两个国家？"
+    },
+    "dates": [
+      "1948",
+      "1965"
+    ],
+    "topics": [
+      {
+        "en": "Malayan Emergency",
+        "zh-HK": "馬來亞緊急狀態",
+        "zh-CN": "马来亚紧急状态"
+      },
+      {
+        "en": "Independence of Singapore Agreement 1965",
+        "zh-HK": "新加坡歷史",
+        "zh-CN": "新加坡历史"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Emergency pushed Britain to isolate communist guerrillas through resettlement and security measures. The Alliance offered constitutional cooperation among communal parties, making independence in 1957 compatible with British strategic interests.",
+        "zh-HK": "緊急狀態促使英國以遷村及保安措施孤立共產黨游擊隊。聯盟黨提供族群政黨間憲政合作，1957年獨立可兼容英國戰略利益。",
+        "zh-CN": "紧急状态促使英国以迁村及保安措施孤立共产党游击队。联盟党提供族群政党间宪政合作，1957年独立可兼容英国战略利益。"
+      },
+      {
+        "en": "Singapore had joined Malaysia in 1963 for security and market access. Disputes about federal revenue, the common market and communal politics undermined cooperation. Separation made the city responsible for its own defence and employment.",
+        "zh-HK": "新加坡1963年為安全及市場加入馬來西亞。聯邦收入、共同市場及族群政治爭議破壞合作。分離令城市自行負責國防及就業。",
+        "zh-CN": "新加坡1963年为安全及市场加入马来西亚。联邦收入、共同市场及族群政治争议破坏合作。分离令城市自行负责国防及就业。"
+      }
+    ],
+    "judgement": {
+      "en": "Fear of insurgency encouraged cooperation during decolonisation. Once governments disputed how to distribute power and resources, the same concern could not hold the federation together in its original form.",
+      "zh-HK": "非殖民化時對叛亂的恐懼鼓勵合作。政府一旦爭議權力和資源分配，同一憂慮不足以維持原有聯邦。",
+      "zh-CN": "非殖民化时对叛乱的恐惧鼓励合作。政府一旦争议权力和资源分配，同一忧虑不足以维持原有联邦。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RAAFAvroLincolnMalaya1950.jpg",
+        "credit": "Australian Government",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 501,
+        "src": "book/asean-3a.jpg",
+        "title": {
+          "en": "Australian aircraft over Malaya in 1950",
+          "zh-HK": "1950年馬來亞上空的澳洲軍機",
+          "zh-CN": "1950年马来亚上空的澳洲军机"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ST10August1965.jpg",
+        "credit": "The Straits Times.",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 710,
+        "src": "book/asean-3b.jpg",
+        "title": {
+          "en": "Newspaper front page on Singapore’s separation, August 1965",
+          "zh-HK": "1965年8月新加坡分離的報章頭版",
+          "zh-CN": "1965年8月新加坡分离的报章头版"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1957,
+      1963,
+      1969,
+      1975
+    ],
+    "base": "maps/book/MYS-SGP.svg",
+    "places": [
+      {
+        "code": "MYS",
+        "label": {
+          "en": "Malaysia",
+          "zh-HK": "馬來西亞",
+          "zh-CN": "马来西亚"
+        },
+        "x": 138.14,
+        "y": 63.82,
+        "values": [
+          2319,
+          2660,
+          3196,
+          4221
+        ]
+      },
+      {
+        "code": "SGP",
+        "label": {
+          "en": "Singapore",
+          "zh-HK": "新加坡",
+          "zh-CN": "新加坡"
+        },
+        "x": 261.86,
+        "y": 246.18,
+        "values": [
+          2874,
+          4049,
+          5931,
+          9602
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asean-4",
+    "unit": "asean",
+    "question": {
+      "en": "Why did electoral politics give way to personal rule in two independent states?",
+      "zh-HK": "為何兩個獨立國家的選舉政治讓位於個人統治？",
+      "zh-CN": "为何两个独立国家的选举政治让位于个人统治？"
+    },
+    "dates": [
+      "1959",
+      "1972"
+    ],
+    "topics": [
+      {
+        "en": "Sukarno",
+        "zh-HK": "蘇卡諾",
+        "zh-CN": "苏卡诺"
+      },
+      {
+        "en": "Ferdinand Marcos",
+        "zh-HK": "費迪南德·馬科斯",
+        "zh-CN": "费迪南德·马科斯"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Sukarno restored the 1945 Constitution by decree after constitutional deadlock. Guided Democracy gave him room to balance the army, nationalists and communists while weakening parliamentary control.",
+        "zh-HK": "蘇卡諾在制憲僵局後頒令恢復1945年憲法。「指導式民主」方便他平衡軍方、民族派及共產黨，同時削弱議會監督。",
+        "zh-CN": "苏卡诺在制宪僵局后颁令恢复1945年宪法。「指导式民主」方便他平衡军方、民族派及共产党，同时削弱议会监督。"
+      },
+      {
+        "en": "Marcos invoked disorder and insurgency to impose martial law. Arrests and media restrictions disabled opponents. Concentrated patronage benefited allies, making return to open competition costly for the governing circle.",
+        "zh-HK": "馬可斯以動亂及叛亂為由實施戒嚴。拘捕及限制傳媒令對手失勢。集中恩庇惠及盟友，令管治集團恢復公開競爭的代價高昂。",
+        "zh-CN": "马可斯以动乱及叛乱为由实施戒严。拘捕及限制传媒令对手失势。集中恩庇惠及盟友，令管治集团恢复公开竞争的代价高昂。"
+      }
+    ],
+    "judgement": {
+      "en": "Crisis arguments justified wider executive discretion. Sukarno depended on balancing organised rivals, whereas Marcos used security powers to exclude rivals and prolong an existing presidency.",
+      "zh-HK": "危機論證為擴大行政權辯護。蘇卡諾依靠平衡組織勢力，馬可斯則以保安權力排除對手及延長總統任期。",
+      "zh-CN": "危机论证为扩大行政权辩护。苏卡诺依靠平衡组织势力，马可斯则以保安权力排除对手及延长总统任期。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presiden_Sukarno_%283x4_cropped%29.jpg",
+        "credit": "Onbekend/Anonymous",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 667,
+        "src": "book/asean-4a.jpg",
+        "title": {
+          "en": "President Sukarno",
+          "zh-HK": "蘇卡諾總統",
+          "zh-CN": "苏卡诺总统"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferdinand_Marcos%27_official_portrait_during_his_second_term_%281969%29_%28cropped%29.jpg",
+        "credit": "Malacañang Press",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 687,
+        "src": "book/asean-4b.jpg",
+        "title": {
+          "en": "Official portrait of Ferdinand Marcos",
+          "zh-HK": "馬可斯官方肖像",
+          "zh-CN": "马可斯官方肖像"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1960,
+      1969,
+      1978,
+      1986
+    ],
+    "base": "maps/book/IDN-PHL.svg",
+    "places": [
+      {
+        "code": "IDN",
+        "label": {
+          "en": "Indonesia",
+          "zh-HK": "印尼",
+          "zh-CN": "印尼"
+        },
+        "x": 152.33,
+        "y": 246.18,
+        "values": [
+          1613,
+          1739,
+          2727,
+          3269
+        ]
+      },
+      {
+        "code": "PHL",
+        "label": {
+          "en": "Philippines",
+          "zh-HK": "菲律賓",
+          "zh-CN": "菲律宾"
+        },
+        "x": 247.67,
+        "y": 63.82,
+        "values": [
+          2353,
+          2789,
+          3606,
+          3161
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asean-5",
+    "unit": "asean",
+    "question": {
+      "en": "Did ASEAN grow from economic ambition or political insecurity?",
+      "zh-HK": "東盟源於經濟抱負還是政治不安？",
+      "zh-CN": "东盟源于经济抱负还是政治不安？"
+    },
+    "dates": [
+      "1966",
+      "1967"
+    ],
+    "topics": [
+      {
+        "en": "Konfrontasi",
+        "zh-HK": "印度尼西亞—馬來西亞對抗",
+        "zh-CN": "印度尼西亚—马来西亚对抗"
+      },
+      {
+        "en": "ASEAN",
+        "zh-HK": "東南亞國家聯盟",
+        "zh-CN": "东南亚国家联盟"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Ending Indonesia’s confrontation with Malaysia removed an immediate military obstacle. Both needed a stable environment for development. Leaders could explore consultation without accepting a supranational authority over recent enemies.",
+        "zh-HK": "印尼結束與馬來西亞對抗，消除眼前軍事障礙。雙方發展都需穩定，可試行磋商而毋須接受凌駕昔日敵國的機構。",
+        "zh-CN": "印尼结束与马来西亚对抗，消除眼前军事障碍。双方发展都需稳定，可试行磋商而毋须接受凌驾昔日敌国的机构。"
+      },
+      {
+        "en": "The Bangkok Declaration united five governments around practical cooperation. The 1976 Treaty of Amity and Cooperation emphasised peaceful settlement. The free trade area agreed in 1992 carried economic commitments further.",
+        "zh-HK": "曼谷宣言團結五國推動實際合作。1976年友好合作條約重視和平解決爭端，1992年議決自由貿易區深化經濟承諾。",
+        "zh-CN": "曼谷宣言团结五国推动实际合作。1976年友好合作条约重视和平解决争端，1992年议决自由贸易区深化经济承诺。"
+      }
+    ],
+    "judgement": {
+      "en": "Political reassurance explains the timing and preference for consensus. Economic objectives became easier to pursue once repeated meetings had lowered the risk of renewed confrontation.",
+      "zh-HK": "政治互信解釋時機和偏好共識。反覆會晤減低再度對抗風險，經濟目標遂較易推進。",
+      "zh-CN": "政治互信解释时机和偏好共识。反复会晤减低再度对抗风险，经济目标遂较易推进。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_forces_in_Borneo_during_Confrontation.jpg",
+        "credit": "British Army official photographer",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 508,
+        "src": "book/asean-5a.jpg",
+        "title": {
+          "en": "British helicopter operations in Borneo during Confrontation",
+          "zh-HK": "對抗期間英軍直升機在婆羅洲行動",
+          "zh-CN": "对抗期间英军直升机在婆罗洲行动"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:On_28_January_1992%2C_the_Association_of_Southeast_Asian_Nations_%28ASEAN%29_Free_Trade_Area_or_AFTA_Agreement_was_signed_in_Singapore.jpg",
+        "credit": "Department of Foreign Affairs, Republic of the Philippines",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 335,
+        "src": "book/asean-5b.jpg",
+        "title": {
+          "en": "ASEAN meeting in January 1992",
+          "zh-HK": "東盟1992年1月會議",
+          "zh-CN": "东盟1992年1月会议"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1967,
+      1977,
+      1987,
+      1997
+    ],
+    "base": "maps/book/IDN-MYS-THA.svg",
+    "places": [
+      {
+        "code": "IDN",
+        "label": {
+          "en": "Indonesia",
+          "zh-HK": "印尼",
+          "zh-CN": "印尼"
+        },
+        "x": 237.21,
+        "y": 246.18,
+        "values": [
+          1470,
+          2670,
+          3370,
+          6056
+        ]
+      },
+      {
+        "code": "MYS",
+        "label": {
+          "en": "Malaysia",
+          "zh-HK": "馬來西亞",
+          "zh-CN": "马来西亚"
+        },
+        "x": 171.06,
+        "y": 155.0,
+        "values": [
+          2917,
+          4903,
+          6723,
+          13345
+        ]
+      },
+      {
+        "code": "THA",
+        "label": {
+          "en": "Thailand",
+          "zh-HK": "泰國",
+          "zh-CN": "泰国"
+        },
+        "x": 162.79,
+        "y": 63.82,
+        "values": [
+          2369,
+          3585,
+          5453,
+          9996
+        ]
+      }
+    ]
+  },
+  {
+    "id": "july-1",
+    "unit": "july",
+    "question": {
+      "en": "Did two rival blocs make a European war unavoidable?",
+      "zh-HK": "兩大陣營是否令歐戰無法避免？",
+      "zh-CN": "两大阵营是否令欧战无法避免？"
+    },
+    "dates": [
+      "1882",
+      "1907"
+    ],
+    "topics": [
+      {
+        "en": "Triple Alliance (1882)",
+        "zh-HK": "三國同盟",
+        "zh-CN": "三国同盟"
+      },
+      {
+        "en": "Triple Entente",
+        "zh-HK": "三國協約",
+        "zh-CN": "三国协约"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Triple Alliance offered Italy support against France and protection to Germany and Austria-Hungary under specified conditions. Italy’s rivalry with Austria over Italian-speaking lands limited confidence in automatic support.",
+        "zh-HK": "三國同盟在指定情況下支持意大利對法及保障德奧。意奧爭奪意語區，令人難相信援助必然到來。",
+        "zh-CN": "三国同盟在指定情况下支持意大利对法及保障德奥。意奥争夺意语区，令人难相信援助必然到来。"
+      },
+      {
+        "en": "The Anglo-Russian Convention settled disputes over Persia, Afghanistan and Tibet. Together with the Anglo-French Entente and Franco-Russian alliance it narrowed German options. Britain still retained discretion over fighting in Europe.",
+        "zh-HK": "英俄協約解決波斯、阿富汗及西藏爭議。連同英法協約及法俄同盟，德國選擇收窄。英國仍可自行決定是否在歐參戰。",
+        "zh-CN": "英俄协约解决波斯、阿富汗及西藏争议。连同英法协约及法俄同盟，德国选择收窄。英国仍可自行决定是否在欧参战。"
+      }
+    ],
+    "judgement": {
+      "en": "Blocs increased expectations of support. Italy’s neutrality in 1914 and the British cabinet debate demonstrate how governments interpreted commitments according to circumstances.",
+      "zh-HK": "陣營提高獲援期望。1914年意大利中立及英國內閣辯論顯示各國按情勢詮釋承諾。",
+      "zh-CN": "阵营提高获援期望。1914年意大利中立及英国内阁辩论显示各国按情势诠释承诺。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triple_Alliance_Lustige_Blatter.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 628,
+        "src": "book/july-1a.jpg",
+        "title": {
+          "en": "A German satirical view of the Triple Alliance",
+          "zh-HK": "德國諷刺畫眼中的三國同盟",
+          "zh-CN": "德国讽刺画眼中的三国同盟"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triple_Entente.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 683,
+        "src": "book/july-1b.jpg",
+        "title": {
+          "en": "Russian poster celebrating the Entente, 1914",
+          "zh-HK": "1914年俄國宣揚協約的海報",
+          "zh-CN": "1914年俄国宣扬协约的海报"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1890,
+      1898,
+      1906,
+      1914
+    ],
+    "base": "maps/book/DEU-FRA-RUS.svg",
+    "places": [
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 104.72,
+        "y": 158.64,
+        "values": [
+          48674276,
+          54217548,
+          60982895,
+          64033646
+        ]
+      },
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 68.42,
+        "y": 195.09,
+        "values": [
+          39532330,
+          39924553,
+          40315932,
+          39582334
+        ]
+      },
+      {
+        "code": "RUS",
+        "label": {
+          "en": "Russia",
+          "zh-HK": "俄羅斯",
+          "zh-CN": "俄罗斯"
+        },
+        "x": 331.58,
+        "y": 114.91,
+        "values": [
+          59235670,
+          63681265,
+          68460405,
+          73569093
+        ]
+      }
+    ]
+  },
+  {
+    "id": "july-2",
+    "unit": "july",
+    "question": {
+      "en": "Why did a German policy intended to deter Britain draw British forces closer?",
+      "zh-HK": "德國威懾英國的政策為何反令英軍靠近？",
+      "zh-CN": "德国威慑英国的政策为何反令英军靠近？"
+    },
+    "dates": [
+      "1900",
+      "1906"
+    ],
+    "topics": [
+      {
+        "en": "Anglo-German naval arms race",
+        "zh-HK": "英德海軍造艦競賽",
+        "zh-CN": "英德海军造舰竞赛"
+      },
+      {
+        "en": "HMS Dreadnought (1906)",
+        "zh-HK": "無畏號戰艦",
+        "zh-CN": "无畏号战舰"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The second German naval law envisaged a fleet capable of inflicting unacceptable losses. Tirpitz calculated that even a victorious Britain would fear exposure to another naval power after a battle.",
+        "zh-HK": "德國第二次海軍法預期建成能重創敵人的艦隊。鐵必制計算英國即使勝出也怕戰後受另一海軍強國威脅。",
+        "zh-CN": "德国第二次海军法预期建成能重创敌人的舰队。铁必制计算英国即使胜出也怕战后受另一海军强国威胁。"
+      },
+      {
+        "en": "Dreadnought’s heavy guns and turbines changed the standard for comparing fleets. Britain could concentrate new ships in home waters as naval understandings helped distribute duties in Asia and the Mediterranean.",
+        "zh-HK": "無畏號重炮及渦輪機改變比較艦隊的標準。海軍諒解分擔亞洲及地中海任務，英國可集中新艦於本土。",
+        "zh-CN": "无畏号重炮及涡轮机改变比较舰队的标准。海军谅解分担亚洲及地中海任务，英国可集中新舰于本土。"
+      }
+    ],
+    "judgement": {
+      "en": "Britain responded by changing deployments and partners. Counting ships without asking where they served would miss why German construction increased British power in the North Sea.",
+      "zh-HK": "英國改變部署及伙伴。只數艦艇而忽略服役地點，便看不出德國造艦何以令北海英軍增強。",
+      "zh-CN": "英国改变部署及伙伴。只数舰艇而忽略服役地点，便看不出德国造舰何以令北海英军增强。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_134-C1743%2C_Alfred_von_Tirpitz.jpg",
+        "credit": "Bundesarchiv, Bild 134-C1743 / CC-BY-SA 3.0",
+        "licence": "CC BY-SA 3.0 DE",
+        "width": 500,
+        "height": 719,
+        "src": "book/july-2a.jpg",
+        "title": {
+          "en": "German admiral Alfred von Tirpitz",
+          "zh-HK": "德國海軍將領鐵必制",
+          "zh-CN": "德国海军将领铁必制"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Dreadnought_1906_H61017.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 376,
+        "src": "book/july-2b.jpg",
+        "title": {
+          "en": "HMS Dreadnought in 1906",
+          "zh-HK": "1906年英艦無畏號",
+          "zh-CN": "1906年英舰无畏号"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1900,
+      1904,
+      1909,
+      1913
+    ],
+    "base": "maps/book/DEU-GBR.svg",
+    "places": [
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 68.42,
+        "y": 100.97,
+        "values": [
+          7594,
+          7455,
+          7557,
+          8212
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 331.58,
+        "y": 209.03,
+        "values": [
+          4758,
+          4914,
+          5220,
+          5815
+        ]
+      }
+    ]
+  },
+  {
+    "id": "july-3",
+    "unit": "july",
+    "question": {
+      "en": "How far did the Moroccan crises achieve Germany’s aims?",
+      "zh-HK": "摩洛哥危機多大程度達成德國目標？",
+      "zh-CN": "摩洛哥危机多大程度达成德国目标？"
+    },
+    "dates": [
+      "1905",
+      "1911"
+    ],
+    "topics": [
+      {
+        "en": "First Moroccan Crisis",
+        "zh-HK": "第一次摩洛哥危機",
+        "zh-CN": "第一次摩洛哥危机"
+      },
+      {
+        "en": "Agadir Crisis",
+        "zh-HK": "第二次摩洛哥危機",
+        "zh-CN": "第二次摩洛哥危机"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Wilhelm II’s visit to Tangier challenged French influence and tested the new Anglo-French understanding. At Algeciras in 1906 Britain backed France, leaving Germany little support beyond Austria-Hungary.",
+        "zh-HK": "威廉二世訪丹吉爾挑戰法國勢力並試探英法協約。1906年阿爾赫西拉斯會議英國支持法國，德國除奧匈外少有支援。",
+        "zh-CN": "威廉二世访丹吉尔挑战法国势力并试探英法协约。1906年阿尔赫西拉斯会议英国支持法国，德国除奥匈外少有支援。"
+      },
+      {
+        "en": "The gunboat Panther appeared at Agadir after French troops entered Fez. British officials feared a German Atlantic base. A settlement gave Germany territory in central Africa in return for accepting French predominance in Morocco.",
+        "zh-HK": "法軍入非斯後德國炮艦豹號駛至阿加迪爾。英方擔心德國設大西洋基地。協議令德國取得中非土地，交換承認法國在摩洛哥的優勢。",
+        "zh-CN": "法军入非斯后德国炮舰豹号驶至阿加迪尔。英方担心德国设大西洋基地。协议令德国取得中非土地，交换承认法国在摩洛哥的优势。"
+      }
+    ],
+    "judgement": {
+      "en": "Germany secured compensation in the second crisis but failed the larger diplomatic test twice. British willingness to incur risk for France increased as German pressure intensified.",
+      "zh-HK": "德國第二次取得補償，兩次較大的外交考驗卻均失敗。德國施壓愈大，英國愈願為法國冒險。",
+      "zh-CN": "德国第二次取得补偿，两次较大的外交考验却均失败。德国施压愈大，英国愈愿为法国冒险。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guglielmo_II_a_Tangeri_%281905%29.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 299,
+        "src": "book/july-3a.jpg",
+        "title": {
+          "en": "Kaiser Wilhelm II at Tangier, 1905",
+          "zh-HK": "1905年德皇威廉二世在丹吉爾",
+          "zh-CN": "1905年德皇威廉二世在丹吉尔"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_view_sea_side_from_Kasbah_of_Agadir_Oufella_%28cropped%29.jpg",
+        "credit": "Abdeaitali",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 334,
+        "src": "book/july-3b.jpg",
+        "title": {
+          "en": "The Atlantic coast at Agadir, where Germany sent the gunboat Panther",
+          "zh-HK": "德國派炮艦豹號前往的阿加迪爾大西洋沿岸",
+          "zh-CN": "德国派炮舰豹号前往的阿加迪尔大西洋沿岸"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1900,
+      1904,
+      1908,
+      1912
+    ],
+    "base": "maps/book/DEU-FRA-MAR.svg",
+    "places": [
+      {
+        "code": "MAR",
+        "label": {
+          "en": "Morocco",
+          "zh-HK": "摩洛哥",
+          "zh-CN": "摩洛哥"
+        },
+        "x": 139.77,
+        "y": 246.18,
+        "values": [
+          4681030,
+          4972344,
+          5301801,
+          5527518
+        ]
+      },
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 200.0,
+        "y": 114.48,
+        "values": [
+          40019136,
+          40216118,
+          40415980,
+          40047151
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 260.23,
+        "y": 63.82,
+        "values": [
+          55775391,
+          59181365,
+          62839208,
+          64385385
+        ]
+      }
+    ]
+  },
+  {
+    "id": "july-4",
+    "unit": "july",
+    "question": {
+      "en": "Why was a further Balkan confrontation more dangerous after 1913?",
+      "zh-HK": "為何1913年後巴爾幹再起衝突更危險？",
+      "zh-CN": "为何1913年后巴尔干再起冲突更危险？"
+    },
+    "dates": [
+      "1908",
+      "1913"
+    ],
+    "topics": [
+      {
+        "en": "Bosnian Crisis",
+        "zh-HK": "波斯尼亞危機",
+        "zh-CN": "波斯尼亚危机"
+      },
+      {
+        "en": "Balkan Wars",
+        "zh-HK": "巴爾幹戰爭",
+        "zh-CN": "巴尔干战争"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Austria-Hungary annexed Bosnia and Herzegovina, frustrating Serbian hopes of South Slav unity. Russia backed down under German pressure. Retreat left Russian leaders sensitive to another loss of prestige.",
+        "zh-HK": "奧匈吞併波斯尼亞及黑塞哥維那，打擊塞爾維亞團結南斯拉夫人的希望。俄國受德國壓力退讓，領袖更怕再失威信。",
+        "zh-CN": "奥匈吞并波斯尼亚及黑塞哥维那，打击塞尔维亚团结南斯拉夫人的希望。俄国受德国压力退让，领袖更怕再失威信。"
+      },
+      {
+        "en": "The Balkan Wars enlarged Serbia while Albania’s creation blocked Serbian access to the Adriatic. Vienna confronted a stronger neighbour still dissatisfied with the territorial settlement.",
+        "zh-HK": "巴爾幹戰爭擴大塞國，但阿爾巴尼亞成立阻止塞國通往亞得里亞海。維也納面對更強而仍不滿領土安排的鄰國。",
+        "zh-CN": "巴尔干战争扩大塞国，但阿尔巴尼亚成立阻止塞国通往亚得里亚海。维也纳面对更强而仍不满领土安排的邻国。"
+      }
+    ],
+    "judgement": {
+      "en": "The balance shifted in two ways. Vienna felt greater urgency to weaken Serbia, and its potential Russian opponent had less political room for compromise. National rivalry alone misses this change in timing.",
+      "zh-HK": "均勢有兩個改變。維也納更急於削弱塞國，潛在對手俄國的妥協空間則更小。只談民族矛盾難解釋時機。",
+      "zh-CN": "均势有两个改变。维也纳更急于削弱塞国，潜在对手俄国的妥协空间则更小。只谈民族矛盾难解释时机。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Petit_Journal_Balkan_Crisis_%281908%29.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 726,
+        "src": "book/july-4a.jpg",
+        "title": {
+          "en": "French press illustration of the Balkan crisis in 1908",
+          "zh-HK": "法國報刊描繪1908年巴爾幹危機",
+          "zh-CN": "法国报刊描绘1908年巴尔干危机"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luleburgaz_Battle_Postcard.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 322,
+        "src": "book/july-4b.jpg",
+        "title": {
+          "en": "Postcard depicting the Battle of Lüleburgaz",
+          "zh-HK": "描繪呂萊布爾加茲戰役的明信片",
+          "zh-CN": "描绘吕莱布尔加兹战役的明信片"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1900,
+      1904,
+      1909,
+      1913
+    ],
+    "base": "maps/book/BGR-BIH-SRB.svg",
+    "places": [
+      {
+        "code": "SRB",
+        "label": {
+          "en": "Serbia",
+          "zh-HK": "塞爾維亞",
+          "zh-CN": "塞尔维亚"
+        },
+        "x": 178.07,
+        "y": 129.81,
+        "values": [
+          2313842,
+          2444528,
+          2623394,
+          2815772
+        ]
+      },
+      {
+        "code": "BIH",
+        "label": {
+          "en": "Bosnia and Herzegovina",
+          "zh-HK": "波斯尼亞和黑塞哥維那",
+          "zh-CN": "波斯尼亚和黑塞哥维那"
+        },
+        "x": 68.42,
+        "y": 129.81,
+        "values": [
+          1764005,
+          1847213,
+          1955182,
+          2024705
+        ]
+      },
+      {
+        "code": "BGR",
+        "label": {
+          "en": "Bulgaria",
+          "zh-HK": "保加利亞",
+          "zh-CN": "保加利亚"
+        },
+        "x": 331.58,
+        "y": 180.19,
+        "values": [
+          3956269,
+          4157917,
+          4415050,
+          4623562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "july-5",
+    "unit": "july",
+    "question": {
+      "en": "Which decision most widened the war in July and August 1914?",
+      "zh-HK": "1914年七八月哪項決定最令戰爭擴大？",
+      "zh-CN": "1914年七八月哪项决定最令战争扩大？"
+    },
+    "dates": [
+      "1914",
+      "1914"
+    ],
+    "topics": [
+      {
+        "en": "Assassination of Archduke Franz Ferdinand",
+        "zh-HK": "薩拉熱窩事件",
+        "zh-CN": "萨拉热窝事件"
+      },
+      {
+        "en": "July Crisis",
+        "zh-HK": "七月危機",
+        "zh-CN": "七月危机"
+      }
+    ],
+    "notes": [
+      {
+        "en": "On 28 June Princip killed Franz Ferdinand and his wife at Sarajevo. The German assurance of early July encouraged Vienna to issue severe demands. Rejecting Serbia’s partial acceptance made a local war a deliberate choice.",
+        "zh-HK": "6月28日普林西普在薩拉熱窩刺殺斐迪南夫婦。7月初德國保證鼓勵維也納提出嚴苛要求。拒絕塞方局部接受的答覆，顯示局部開戰是刻意選擇。",
+        "zh-CN": "6月28日普林西普在萨拉热窝刺杀斐迪南夫妇。7月初德国保证鼓励维也纳提出严苛要求。拒绝塞方局部接受的答复，显示局部开战是刻意选择。"
+      },
+      {
+        "en": "Russian general mobilisation on 30 July heightened German fears of two fronts. Attacking France via neutral Belgium offered speed but supplied British ministers with treaty and strategic arguments for entry on 4 August.",
+        "zh-HK": "7月30日俄國總動員加深德國兩線作戰恐懼。經中立比利時攻法求快，卻給英國閣員條約和戰略理由在8月4日參戰。",
+        "zh-CN": "7月30日俄国总动员加深德国两线作战恐惧。经中立比利时攻法求快，却给英国阁员条约和战略理由在8月4日参战。"
+      }
+    ],
+    "judgement": {
+      "en": "The assurance best explains Austrian risk-taking. German deployment decisions did more to determine the geographical extent of war by carrying an eastern crisis into the Channel region.",
+      "zh-HK": "德國保證最能解釋奧方冒險。德軍部署把東方危機引到海峽地區，更能決定戰爭地域範圍。",
+      "zh-CN": "德国保证最能解释奥方冒险。德军部署把东方危机引到海峡地区，更能决定战争地域范围。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Postcard_for_the_assassination_of_Archduke_Franz_Ferdinand_in_Sarajevo.jpg",
+        "credit": "Walter Tausch",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 320,
+        "src": "book/july-5a.jpg",
+        "title": {
+          "en": "Franz Ferdinand and Sophie leaving Sarajevo Town Hall",
+          "zh-HK": "斐迪南夫婦離開薩拉熱窩市政廳",
+          "zh-CN": "斐迪南夫妇离开萨拉热窝市政厅"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Istv%C3%A1n_Tisza_and_Conrad_von_H%C3%B6tzendorf.jpg",
+        "credit": "Unknown 1914, July crisis.",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 354,
+        "src": "book/july-5b.jpg",
+        "title": {
+          "en": "Hungarian premier Tisza and Austrian chief of staff Conrad",
+          "zh-HK": "匈牙利首相蒂薩與奧方參謀總長康拉德",
+          "zh-CN": "匈牙利首相蒂萨与奥方参谋总长康拉德"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1910,
+      1913,
+      1916,
+      1918
+    ],
+    "base": "maps/book/DEU-FRA-GBR.svg",
+    "places": [
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 287.91,
+        "y": 132.21,
+        "values": [
+          5337,
+          5815,
+          4678,
+          4755
+        ]
+      },
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 170.7,
+        "y": 246.18,
+        "values": [
+          4726,
+          5555,
+          5520,
+          3819
+        ]
+      },
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 112.09,
+        "y": 63.82,
+        "values": [
+          7718,
+          8212,
+          8702,
+          8630
+        ]
+      }
+    ]
+  },
+  {
+    "id": "versailles-1",
+    "unit": "versailles",
+    "question": {
+      "en": "Could the peace settlement combine self-determination and French security?",
+      "zh-HK": "和約能否兼顧民族自決及法國安全？",
+      "zh-CN": "和约能否兼顾民族自决及法国安全？"
+    },
+    "dates": [
+      "1919",
+      "1919"
+    ],
+    "topics": [
+      {
+        "en": "Paris Peace Conference (1919–1920)",
+        "zh-HK": "巴黎和會",
+        "zh-CN": "巴黎和会"
+      },
+      {
+        "en": "Treaty of Versailles",
+        "zh-HK": "凡爾賽條約",
+        "zh-CN": "凡尔赛条约"
+      }
+    ],
+    "notes": [
+      {
+        "en": "At Paris Wilson wanted a durable international organisation. Clemenceau faced voters whose factories and homes had been destroyed twice by German invasions within living memory. Security required a credible barrier to renewed attack.",
+        "zh-HK": "巴黎會議上威爾遜要建立持久國際組織。克里孟梭面對一代人內兩度遭德國入侵的選民。安全需要可靠屏障防再受攻擊。",
+        "zh-CN": "巴黎会议上威尔逊要建立持久国际组织。克里孟梭面对一代人内两度遭德国入侵的选民。安全需要可靠屏障防再受攻击。"
+      },
+      {
+        "en": "Versailles returned Alsace-Lorraine to France and demilitarised the Rhineland. Giving Poland access to the Baltic separated East Prussia from much of Germany. Danzig became a free city under League protection.",
+        "zh-HK": "凡爾賽和約歸還阿爾薩斯洛林予法，萊茵區非軍事化。波蘭取得波羅的海出路，使東普魯士與德國大部分分隔。但澤成為國聯保護下的自由市。",
+        "zh-CN": "凡尔赛和约归还阿尔萨斯洛林予法，莱茵区非军事化。波兰取得波罗的海出路，使东普鲁士与德国大部分分隔。但泽成为国联保护下的自由市。"
+      }
+    ],
+    "judgement": {
+      "en": "Some transfers satisfied national claims and security together. Mixed settlements and ports serving inland populations made a universal rule based on local majorities impossible without creating further minorities.",
+      "zh-HK": "部分移交兼顧民族及安全要求。混居及港口服務內陸人口，令一律按當地多數劃界必然產生更多少數族群問題。",
+      "zh-CN": "部分移交兼顾民族及安全要求。混居及港口服务内陆人口，令一律按当地多数划界必然产生更多少数族群问题。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dignitaries_gathering_in_the_Hall_of_Mirrors_at_the_Palace_of_Versailles%2C_France%2C_to_sign_the_Treaty_of_Versailles.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 360,
+        "src": "book/versailles-1a.jpg",
+        "title": {
+          "en": "Delegates gather in the Hall of Mirrors at Versailles",
+          "zh-HK": "各國代表聚集凡爾賽宮鏡廳",
+          "zh-CN": "各国代表聚集凡尔赛宫镜厅"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treaty_of_Versailles%2C_English_version.jpg",
+        "credit": "David Lloyd George, Woodrow Wilson and Georges Clemenceau",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 761,
+        "src": "book/versailles-1b.jpg",
+        "title": {
+          "en": "The treaty in an English edition",
+          "zh-HK": "和約英文本",
+          "zh-CN": "和约英文本"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1910,
+      1915,
+      1920,
+      1925
+    ],
+    "base": "maps/book/DEU-FRA-POL.svg",
+    "places": [
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 192.26,
+        "y": 107.81,
+        "values": [
+          64056716,
+          63858476,
+          63273356,
+          65030007
+        ]
+      },
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 68.42,
+        "y": 225.78,
+        "values": [
+          40344819,
+          39351947,
+          38529587,
+          39513139
+        ]
+      },
+      {
+        "code": "POL",
+        "label": {
+          "en": "Poland",
+          "zh-HK": "波蘭",
+          "zh-CN": "波兰"
+        },
+        "x": 331.58,
+        "y": 84.22,
+        "values": [
+          25809505,
+          24702547,
+          23791651,
+          25401234
+        ]
+      }
+    ]
+  },
+  {
+    "id": "versailles-2",
+    "unit": "versailles",
+    "question": {
+      "en": "Why did loans obtain cooperation where occupation had failed?",
+      "zh-HK": "為何貸款能取得佔領未能換來的合作？",
+      "zh-CN": "为何贷款能取得占领未能换来的合作？"
+    },
+    "dates": [
+      "1923",
+      "1924"
+    ],
+    "topics": [
+      {
+        "en": "Occupation of the Ruhr",
+        "zh-HK": "佔領魯爾",
+        "zh-CN": "占领鲁尔"
+      },
+      {
+        "en": "Dawes Plan",
+        "zh-HK": "道威斯計劃",
+        "zh-CN": "道威斯计划"
+      }
+    ],
+    "notes": [
+      {
+        "en": "French and Belgian troops entered the Ruhr after German delivery defaults. Berlin paid workers to resist. Expanding the money supply while output fell accelerated inflation and left the occupiers with fewer usable deliveries.",
+        "zh-HK": "德國未按時交貨後法比軍進佔魯爾。柏林付薪支持消極抵抗。產量下降時增發貨幣加速通脹，令佔領軍能取得的貨物更少。",
+        "zh-CN": "德国未按时交货后法比军进占鲁尔。柏林付薪支持消极抵抗。产量下降时增发货币加速通胀，令占领军能取得的货物更少。"
+      },
+      {
+        "en": "The Dawes Plan started with smaller payments and brought an international loan. A stabilised currency and capital imports aided production, enabling German payments to help Allied governments service American debts.",
+        "zh-HK": "道威斯計劃降低初期付款並引入國際貸款。貨幣穩定及資金流入促進生產，德國賠款也助協約國償還美債。",
+        "zh-CN": "道威斯计划降低初期付款并引入国际贷款。货币稳定及资金流入促进生产，德国赔款也助协约国偿还美债。"
+      }
+    ],
+    "judgement": {
+      "en": "A creditor needed German factories to produce as well as Germany to obey. The solution was vulnerable because the flow of American credit could stop before the obligations ended.",
+      "zh-HK": "債權人既要德國服從，也要德廠生產。解決辦法仍脆弱，美國信貸可在債務清償前中斷。",
+      "zh-CN": "债权人既要德国服从，也要德厂生产。解决办法仍脆弱，美国信贷可在债务清偿前中断。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R09876%2C_Ruhrbesetzung.jpg",
+        "credit": "Bundesarchiv, Bild 183-R09876 / CC-BY-SA 3.0",
+        "licence": "CC BY-SA 3.0 DE",
+        "width": 500,
+        "height": 344,
+        "src": "book/versailles-2a.jpg",
+        "title": {
+          "en": "Occupation forces in the Ruhr",
+          "zh-HK": "魯爾佔領軍",
+          "zh-CN": "鲁尔占领军"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chas_G_Dawes-H%26E.jpg",
+        "credit": "Harris & Ewing",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 613,
+        "src": "book/versailles-2b.jpg",
+        "title": {
+          "en": "Charles G. Dawes",
+          "zh-HK": "道威斯",
+          "zh-CN": "道威斯"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1919,
+      1922,
+      1926,
+      1929
+    ],
+    "base": "maps/book/DEU-FRA.svg",
+    "places": [
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 296.67,
+        "y": 63.82,
+        "values": [
+          4122,
+          5310,
+          5746,
+          6457
+        ]
+      },
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 103.33,
+        "y": 246.18,
+        "values": [
+          4481,
+          5754,
+          6773,
+          7508
+        ]
+      }
+    ]
+  },
+  {
+    "id": "versailles-3",
+    "unit": "versailles",
+    "question": {
+      "en": "Were guarantees in the 1920s equally credible in eastern and western Europe?",
+      "zh-HK": "二十年代東西歐的安全保證是否同樣可靠？",
+      "zh-CN": "二十年代东西欧的安全保证是否同样可靠？"
+    },
+    "dates": [
+      "1920",
+      "1925"
+    ],
+    "topics": [
+      {
+        "en": "League of Nations",
+        "zh-HK": "國際聯盟",
+        "zh-CN": "国际联盟"
+      },
+      {
+        "en": "Locarno Treaties",
+        "zh-HK": "洛迦諾公約",
+        "zh-CN": "洛迦诺公约"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The League Covenant asked members to respect territorial integrity and respond collectively to aggression. Without a standing force, action depended on governments deciding what sanctions or troops to provide.",
+        "zh-HK": "國聯盟約要求尊重領土完整及集體回應侵略。沒有常備軍，行動靠各國決定制裁或出兵程度。",
+        "zh-CN": "国联盟约要求尊重领土完整及集体回应侵略。没有常备军，行动靠各国决定制裁或出兵程度。"
+      },
+      {
+        "en": "At Locarno Germany accepted its western frontiers with Britain and Italy as guarantors. Arbitration agreements with Poland and Czechoslovakia contained no equivalent external guarantee of their borders.",
+        "zh-HK": "羅加諾會議德國接受西界，由英意擔保。與波蘭及捷克斯洛伐克的仲裁協定卻沒有同等外部邊界保障。",
+        "zh-CN": "罗加诺会议德国接受西界，由英意担保。与波兰及捷克斯洛伐克的仲裁协定却没有同等外部边界保障。"
+      }
+    ],
+    "judgement": {
+      "en": "Germany’s entry into the League in 1926 showed the appeal of negotiated inclusion. Eastern governments still had reason to fear peaceful revision might give way to pressure without western intervention.",
+      "zh-HK": "德國1926年入國聯顯示協商接納的吸引力。東歐政府仍有理由憂慮和平修約演成施壓而西方袖手旁觀。",
+      "zh-CN": "德国1926年入国联显示协商接纳的吸引力。东欧政府仍有理由忧虑和平修约演成施压而西方袖手旁观。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Locarno_F1_%282%29.jpg",
+        "credit": "HJPrieß not ascertainable, no stamp, name et alia",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 330,
+        "src": "book/versailles-3a.jpg",
+        "title": {
+          "en": "German delegates at Locarno",
+          "zh-HK": "羅加諾會議德國代表",
+          "zh-CN": "罗加诺会议德国代表"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R03618%2C_Locarno%2C_Gustav_Stresemann%2C_Chamberlain%2C_Briand.jpg",
+        "credit": "Bundesarchiv, Bild 183-R03618 / CC-BY-SA 3.0",
+        "licence": "CC BY-SA 3.0 DE",
+        "width": 500,
+        "height": 359,
+        "src": "book/versailles-3b.jpg",
+        "title": {
+          "en": "The Locarno negotiations",
+          "zh-HK": "羅加諾談判",
+          "zh-CN": "罗加诺谈判"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1920,
+      1923,
+      1927,
+      1930
+    ],
+    "base": "maps/book/DEU-FRA-POL.svg",
+    "places": [
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 68.42,
+        "y": 225.78,
+        "values": [
+          38529587,
+          39004517,
+          40028393,
+          40618294
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 192.26,
+        "y": 107.81,
+        "values": [
+          63273356,
+          64170268,
+          65901264,
+          67246048
+        ]
+      },
+      {
+        "code": "POL",
+        "label": {
+          "en": "Poland",
+          "zh-HK": "波蘭",
+          "zh-CN": "波兰"
+        },
+        "x": 331.58,
+        "y": 84.22,
+        "values": [
+          23791651,
+          24587764,
+          26241617,
+          27385667
+        ]
+      }
+    ]
+  },
+  {
+    "id": "versailles-4",
+    "unit": "versailles",
+    "question": {
+      "en": "Why did economic collapse help Hitler enter office without giving him a majority?",
+      "zh-HK": "經濟崩潰為何助希特拉上台，卻未給他過半支持？",
+      "zh-CN": "经济崩溃为何助希特拉上台，却未给他过半支持？"
+    },
+    "dates": [
+      "1929",
+      "1933"
+    ],
+    "topics": [
+      {
+        "en": "Great Depression",
+        "zh-HK": "大蕭條",
+        "zh-CN": "大萧条"
+      },
+      {
+        "en": "Adolf Hitler's rise to power",
+        "zh-HK": "納粹黨掌權",
+        "zh-CN": "纳粹党掌权"
+      }
+    ],
+    "notes": [
+      {
+        "en": "American credit contracted. Unemployment strained insurance funds and parties could not agree how to meet the cost. Brüning’s reliance on presidential decrees made parliamentary compromise appear less relevant.",
+        "zh-HK": "美國信貸收縮。失業使保險基金受壓，各黨未能就開支付費達成共識。布呂寧依靠總統命令，令議會妥協顯得不重要。",
+        "zh-CN": "美国信贷收缩。失业使保险基金受压，各党未能就开支付费达成共识。布吕宁依靠总统命令，令议会妥协显得不重要。"
+      },
+      {
+        "en": "Nazi support fell between July and November 1932. Conservative politicians nevertheless thought they could control Hitler in a coalition. Hindenburg appointed him chancellor on 30 January 1933.",
+        "zh-HK": "納粹支持在1932年7月至11月間下降。保守派政客仍以為能在聯合政府控制希特拉。興登堡1933年1月30日任命他為總理。",
+        "zh-CN": "纳粹支持在1932年7月至11月间下降。保守派政客仍以为能在联合政府控制希特拉。兴登堡1933年1月30日任命他为总理。"
+      }
+    ],
+    "judgement": {
+      "en": "Depression enlarged the audience for radical promises. The downturn in Nazi votes before appointment makes elite miscalculation essential to explaining who obtained executive power.",
+      "zh-HK": "蕭條擴大激進承諾的受眾。任命前納粹票數下降，顯示精英誤判是解釋誰取得行政權的關鍵。",
+      "zh-CN": "萧条扩大激进承诺的受众。任命前纳粹票数下降，显示精英误判是解释谁取得行政权的关键。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone%2C_02-1931_-_NARA_-_541927.jpg",
+        "credit": "Unknown author or not provided",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 407,
+        "src": "book/versailles-4a.jpg",
+        "title": {
+          "en": "Unemployed men queue during the Depression",
+          "zh-HK": "大蕭條期間排隊的失業者",
+          "zh-CN": "大萧条期间排队的失业者"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hitler_as_young_man.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 770,
+        "src": "book/versailles-4b.jpg",
+        "title": {
+          "en": "Hitler around 1923, before his appointment as chancellor",
+          "zh-HK": "約1923年尚未任總理的希特拉",
+          "zh-CN": "约1923年尚未任总理的希特拉"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1928,
+      1930,
+      1933,
+      1935
+    ],
+    "base": "maps/book/DEU-USA.svg",
+    "places": [
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 331.58,
+        "y": 115.09,
+        "values": [
+          6519,
+          6333,
+          5668,
+          6567
+        ]
+      },
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 68.42,
+        "y": 159.09,
+        "values": [
+          11451,
+          10695,
+          8048,
+          9681
+        ]
+      }
+    ]
+  },
+  {
+    "id": "versailles-5",
+    "unit": "versailles",
+    "question": {
+      "en": "Did appeasement undermine collective security or follow its breakdown?",
+      "zh-HK": "綏靖削弱集體安全還是源於其瓦解？",
+      "zh-CN": "绥靖削弱集体安全还是源于其瓦解？"
+    },
+    "dates": [
+      "1935",
+      "1938"
+    ],
+    "topics": [
+      {
+        "en": "Second Italo-Ethiopian War",
+        "zh-HK": "第二次義大利—衣索比亞戰爭",
+        "zh-CN": "第二次义大利—衣索比亚战争"
+      },
+      {
+        "en": "Munich Agreement",
+        "zh-HK": "慕尼黑協定",
+        "zh-CN": "慕尼黑协定"
+      }
+    ],
+    "notes": [
+      {
+        "en": "When Italy invaded Ethiopia the League imposed selective sanctions. Britain and France feared driving Mussolini towards Hitler. Leaving oil outside sanctions weakened the threat of sustained economic pressure.",
+        "zh-HK": "意大利侵埃後國聯選擇性制裁。英法怕把墨索里尼推向希特拉。石油不受制裁削弱持續經濟施壓的威脅。",
+        "zh-CN": "意大利侵埃后国联选择性制裁。英法怕把墨索里尼推向希特拉。石油不受制裁削弱持续经济施压的威胁。"
+      },
+      {
+        "en": "Munich transferred defended borderlands without a Czech voice in the decisive bargaining. Supporters valued time for British rearmament. Germany also acquired stronger positions for its next advance.",
+        "zh-HK": "慕尼黑會議移交設防邊地，捷方無從參與關鍵談判。支持者重視英國重整軍備的時間，德國也取得下次進軍的有利位置。",
+        "zh-CN": "慕尼黑会议移交设防边地，捷方无从参与关键谈判。支持者重视英国重整军备的时间，德国也取得下次进军的有利位置。"
+      }
+    ],
+    "judgement": {
+      "en": "The relationship ran both ways. Half-hearted enforcement reduced confidence in common action. Bargaining at smaller states’ expense then encouraged governments to rely less on guarantees.",
+      "zh-HK": "兩者互相影響。執行不力削弱集體行動信心，犧牲小國的談判又令各國更難信賴保證。",
+      "zh-CN": "两者互相影响。执行不力削弱集体行动信心，牺牲小国的谈判又令各国更难信赖保证。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passo_Uarieu.jpg",
+        "credit": "Unknown author",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 284,
+        "src": "book/versailles-5a.jpg",
+        "title": {
+          "en": "Italian forces in the Ethiopian campaign",
+          "zh-HK": "意軍在埃塞俄比亞戰事中",
+          "zh-CN": "意军在埃塞俄比亚战事中"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konrad_Henlein_%281898-1945%29.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 697,
+        "src": "book/versailles-5b.jpg",
+        "title": {
+          "en": "Sudeten German leader Konrad Henlein",
+          "zh-HK": "蘇台德德裔領袖亨萊因",
+          "zh-CN": "苏台德德裔领袖亨莱因"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1930,
+      1933,
+      1937,
+      1940
+    ],
+    "base": "maps/book/DEU-ETH-ITA.svg",
+    "places": [
+      {
+        "code": "ITA",
+        "label": {
+          "en": "Italy",
+          "zh-HK": "意大利",
+          "zh-CN": "意大利"
+        },
+        "x": 153.0,
+        "y": 98.56,
+        "values": [
+          40159184,
+          41185511,
+          42583457,
+          43602046
+        ]
+      },
+      {
+        "code": "ETH",
+        "label": {
+          "en": "Ethiopia",
+          "zh-HK": "埃塞俄比亞",
+          "zh-CN": "埃塞俄比亚"
+        },
+        "x": 254.52,
+        "y": 246.18,
+        "values": [
+          17476313,
+          17476313,
+          17476313,
+          17476313
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 145.48,
+        "y": 63.82,
+        "values": [
+          67246048,
+          68666619,
+          70629352,
+          71740083
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wars-1",
+    "unit": "wars",
+    "question": {
+      "en": "Why did industrial power fail to produce a quick decision on the Western Front?",
+      "zh-HK": "工業實力為何未能令西線速戰速決？",
+      "zh-CN": "工业实力为何未能令西线速战速决？"
+    },
+    "dates": [
+      "1914",
+      "1916"
+    ],
+    "topics": [
+      {
+        "en": "Western Front (World War I)",
+        "zh-HK": "西方戰線 (第一次世界大戰)",
+        "zh-CN": "西方战线 (第一次世界大战)"
+      },
+      {
+        "en": "Battle of the Somme",
+        "zh-HK": "索姆河戰役",
+        "zh-CN": "索姆河战役"
+      }
+    ],
+    "notes": [
+      {
+        "en": "After the Marne both armies tried to outflank each other until the front reached the sea. Railways moved reserves towards a threatened sector more quickly than advancing infantry could carry supplies across damaged ground.",
+        "zh-HK": "馬恩河戰後兩軍迂迴包抄直到海邊。鐵路增援受威脅地段，比前進步兵穿越破壞地面運補更快。",
+        "zh-CN": "马恩河战后两军迂回包抄直到海边。铁路增援受威胁地段，比前进步兵穿越破坏地面运补更快。"
+      },
+      {
+        "en": "At the Somme bombardment failed to destroy many dugouts. Defenders returned to machine guns when shelling lifted. Capturing trenches seldom brought the fresh troops and artillery needed to exploit a gap.",
+        "zh-HK": "索姆河炮擊未能摧毀許多掩體。炮火轉移後守軍重回機槍陣地。攻下壕溝後往往缺乏生力軍及火炮擴大突破。",
+        "zh-CN": "索姆河炮击未能摧毁许多掩体。炮火转移后守军重回机枪阵地。攻下壕沟后往往缺乏生力军及火炮扩大突破。"
+      }
+    ],
+    "judgement": {
+      "en": "Industry supplied both attack and defence. A tactical gain depended on local firepower, while a strategic breakthrough required moving support faster than the defender could reorganise.",
+      "zh-HK": "工業同時支持攻防。戰術得益靠局部火力，戰略突破須讓支援比守軍重組更快。",
+      "zh-CN": "工业同时支持攻防。战术得益靠局部火力，战略突破须让支援比守军重组更快。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eerste_Wereldoorlog%2C_landoorlog%2C_Duitse_loopgraaf_aan_het_westelijk_front%2C_1915%2C_SFA001005349.jpg",
+        "credit": "Arthur Tervooren",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 378,
+        "src": "book/wars-1a.jpg",
+        "title": {
+          "en": "German troops in a Western Front trench",
+          "zh-HK": "西線戰壕中的德軍",
+          "zh-CN": "西线战壕中的德军"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Going_over_the_top_01.jpg",
+        "credit": "Ivor Castle",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 364,
+        "src": "book/wars-1b.jpg",
+        "title": {
+          "en": "Troops go over the parapet during the Somme campaign",
+          "zh-HK": "索姆河戰役期間越過胸牆的士兵",
+          "zh-CN": "索姆河战役期间越过胸墙的士兵"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1913,
+      1915,
+      1917,
+      1919
+    ],
+    "base": "maps/book/DEU-FRA-GBR.svg",
+    "places": [
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 112.09,
+        "y": 63.82,
+        "values": [
+          45404707,
+          45781070,
+          46160552,
+          46487478
+        ]
+      },
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 170.7,
+        "y": 246.18,
+        "values": [
+          39814066,
+          39351947,
+          38895178,
+          38558175
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 287.91,
+        "y": 132.21,
+        "values": [
+          64209282,
+          63858476,
+          63509528,
+          63226761
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wars-2",
+    "unit": "wars",
+    "question": {
+      "en": "Why did war destroy two imperial governments with different national structures?",
+      "zh-HK": "戰爭何以摧毀民族結構不同的兩個帝國政府？",
+      "zh-CN": "战争何以摧毁民族结构不同的两个帝国政府？"
+    },
+    "dates": [
+      "1917",
+      "1918"
+    ],
+    "topics": [
+      {
+        "en": "Russian Revolution",
+        "zh-HK": "1917年俄國革命",
+        "zh-CN": "1917年俄国革命"
+      },
+      {
+        "en": "Dissolution of Austria-Hungary",
+        "zh-HK": "奧匈帝國解體",
+        "zh-CN": "奥匈帝国解体"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Food queues and mutiny made the tsar’s orders unenforceable. The Provisional Government continued the war, allowing Bolshevik appeals for peace and land to challenge its authority among soldiers and peasants.",
+        "zh-HK": "糧隊及兵變使沙皇命令無法執行。臨時政府繼續戰爭，布爾什維克和平及土地訴求得以在軍民中挑戰政府。",
+        "zh-CN": "粮队及兵变使沙皇命令无法执行。临时政府继续战争，布尔什维克和平及土地诉求得以在军民中挑战政府。"
+      },
+      {
+        "en": "Military defeat and shortages undermined Habsburg loyalty. Czech and South Slav political organisations could offer alternative governments, and Allied recognition made independence more credible as imperial forces disintegrated.",
+        "zh-HK": "戰敗與短缺削弱對哈布斯堡的效忠。捷克及南斯拉夫政治組織提供替代政府，協約國承認令軍隊瓦解時獨立更可信。",
+        "zh-CN": "战败与短缺削弱对哈布斯堡的效忠。捷克及南斯拉夫政治组织提供替代政府，协约国承认令军队瓦解时独立更可信。"
+      }
+    ],
+    "judgement": {
+      "en": "Both centres lost the capacity to command soldiers. National organisations channelled collapse towards separate states in central Europe, while competing claims to class power drove Russian civil war.",
+      "zh-HK": "兩中央均失去指揮軍隊能力。民族組織使中歐瓦解走向分立國家，俄國則因階級政權競爭陷入內戰。",
+      "zh-CN": "两中央均失去指挥军队能力。民族组织使中欧瓦解走向分立国家，俄国则因阶级政权竞争陷入内战。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%82%D0%B8%D0%BD%D0%B3_%D0%BD%D0%B0_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%BC_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B5_%281917%29.jpg",
+        "credit": "George Shuklin",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 322,
+        "src": "book/wars-2a.jpg",
+        "title": {
+          "en": "Demonstration on Nevsky Prospekt in 1917",
+          "zh-HK": "1917年涅瓦大街示威",
+          "zh-CN": "1917年涅瓦大街示威"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris_1919_Australian_delegation.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 343,
+        "src": "book/wars-2b.jpg",
+        "title": {
+          "en": "Australia’s delegation at Paris, where the new borders were debated",
+          "zh-HK": "澳洲代表出席討論新邊界的巴黎和會",
+          "zh-CN": "澳洲代表出席讨论新边界的巴黎和会"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1910,
+      1913,
+      1917,
+      1920
+    ],
+    "base": "maps/book/AUT-HUN-RUS.svg",
+    "places": [
+      {
+        "code": "AUT",
+        "label": {
+          "en": "Austria",
+          "zh-HK": "奧地利",
+          "zh-CN": "奥地利"
+        },
+        "x": 68.42,
+        "y": 196.24,
+        "values": [
+          6571587,
+          6573637,
+          6510448,
+          6486069
+        ]
+      },
+      {
+        "code": "HUN",
+        "label": {
+          "en": "Hungary",
+          "zh-HK": "匈牙利",
+          "zh-CN": "匈牙利"
+        },
+        "x": 94.97,
+        "y": 201.87,
+        "values": [
+          7604701,
+          7707596,
+          7827817,
+          7942153
+        ]
+      },
+      {
+        "code": "RUS",
+        "label": {
+          "en": "Russia",
+          "zh-HK": "俄羅斯",
+          "zh-CN": "俄罗斯"
+        },
+        "x": 331.58,
+        "y": 108.13,
+        "values": [
+          70982800,
+          72906633,
+          75592802,
+          77706431
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wars-3",
+    "unit": "wars",
+    "question": {
+      "en": "Did defence defeat Germany more effectively than counterattack?",
+      "zh-HK": "防禦是否比反攻更有效挫敗德國？",
+      "zh-CN": "防御是否比反攻更有效挫败德国？"
+    },
+    "dates": [
+      "1940",
+      "1943"
+    ],
+    "topics": [
+      {
+        "en": "Battle of Britain",
+        "zh-HK": "不列顛戰役",
+        "zh-CN": "不列颠战役"
+      },
+      {
+        "en": "Battle of Stalingrad",
+        "zh-HK": "斯大林格勒戰役",
+        "zh-CN": "斯大林格勒战役"
+      }
+    ],
+    "notes": [
+      {
+        "en": "During the Battle of Britain radar stations, observers and control rooms directed limited fighters towards raids. Preserving Fighter Command denied Germany the air superiority required for invasion and kept a western base available.",
+        "zh-HK": "不列顛戰役中雷達、觀察員及指揮室引導有限戰機迎敵。保存戰鬥機司令部令德國失去入侵所需制空權，西方保住基地。",
+        "zh-CN": "不列颠战役中雷达、观察员及指挥室引导有限战机迎敌。保存战斗机司令部令德国失去入侵所需制空权，西方保住基地。"
+      },
+      {
+        "en": "At Stalingrad Soviet forces resisted inside the city while building strength outside. Attacks on weaker Axis flanks in November 1942 encircled the German Sixth Army, which surrendered in early 1943.",
+        "zh-HK": "史達林格勒蘇軍市內抵抗，市外集結。1942年11月攻擊較弱軸心側翼包圍德國第六軍團，翌年初該軍投降。",
+        "zh-CN": "史达林格勒苏军市内抵抗，市外集结。1942年11月攻击较弱轴心侧翼包围德国第六军团，翌年初该军投降。"
+      }
+    ],
+    "judgement": {
+      "en": "Survival in Britain prevented a German objective. In the Soviet Union defence pinned down forces that a counterattack could destroy. The criteria of denial and destruction give different answers.",
+      "zh-HK": "英國存續阻止德國達標。蘇聯防禦牽制敵軍，反攻方能殲滅。以阻止或消滅為準會有不同答案。",
+      "zh-CN": "英国存续阻止德国达标。苏联防御牵制敌军，反攻方能歼灭。以阻止或消灭为准会有不同答案。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spitfire_and_He_111_during_Battle_of_Britain_1940.jpg",
+        "credit": "Australian armed forces",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 336,
+        "src": "book/wars-3a.jpg",
+        "title": {
+          "en": "Fighters and a bomber during the Battle of Britain",
+          "zh-HK": "不列顛戰役中的戰鬥機及轟炸機",
+          "zh-CN": "不列颠战役中的战斗机及轰炸机"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9_76%2C2-%D0%BC%D0%BC_%D0%BF%D1%83%D1%88%D0%BA%D0%B8_%D0%97%D0%B8%D0%A1-3_%D0%B2%D0%B5%D0%B4%D0%B5%D1%82_%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C_%D0%B2_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_1942_%D0%B3.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 353,
+        "src": "book/wars-3b.jpg",
+        "title": {
+          "en": "Soviet artillery crew at Stalingrad",
+          "zh-HK": "史達林格勒蘇聯炮兵",
+          "zh-CN": "史达林格勒苏联炮兵"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1938,
+      1940,
+      1943,
+      1945
+    ],
+    "base": "maps/book/DEU-GBR.svg",
+    "places": [
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 68.42,
+        "y": 100.97,
+        "values": [
+          9988,
+          10928,
+          12344,
+          11247
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 331.58,
+        "y": 209.03,
+        "values": [
+          7960,
+          8612,
+          9389,
+          7195
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wars-4",
+    "unit": "wars",
+    "question": {
+      "en": "How did states extend violence against civilians during the Second World War?",
+      "zh-HK": "二戰期間國家如何擴大針對平民的暴力？",
+      "zh-CN": "二战期间国家如何扩大针对平民的暴力？"
+    },
+    "dates": [
+      "1942",
+      "1945"
+    ],
+    "topics": [
+      {
+        "en": "The Holocaust",
+        "zh-HK": "納粹大屠殺",
+        "zh-CN": "纳粹大屠杀"
+      },
+      {
+        "en": "Atomic bombings of Hiroshima and Nagasaki",
+        "zh-HK": "廣島與長崎原子彈爆炸",
+        "zh-CN": "广岛与长崎原子弹爆炸"
+      }
+    ],
+    "notes": [
+      {
+        "en": "At Wannsee officials coordinated deportation and murder already under way. Registration, confiscation and rail transport connected administrative offices across occupied Europe to the genocide of Jews.",
+        "zh-HK": "萬湖會議官員協調已開始的驅逐與屠殺。登記、沒收及鐵路運輸把歐洲佔領區行政機關連到對猶太人的種族滅絕。",
+        "zh-CN": "万湖会议官员协调已开始的驱逐与屠杀。登记、没收及铁路运输把欧洲占领区行政机关连到对犹太人的种族灭绝。"
+      },
+      {
+        "en": "Atomic bombing devastated Hiroshima and Nagasaki. American leaders sought rapid surrender. Historians debate alternatives and the weight of Soviet entry into the war. Civilian deaths and lasting injuries are central to evaluating the decision.",
+        "zh-HK": "原子彈摧毀廣島和長崎。美方追求迅速投降，史家爭論其他選擇及蘇聯參戰的作用。平民死亡及長期傷害是評價決策的重點。",
+        "zh-CN": "原子弹摧毁广岛和长崎。美方追求迅速投降，史家争论其他选择及苏联参战的作用。平民死亡及长期伤害是评价决策的重点。"
+      }
+    ],
+    "judgement": {
+      "en": "Modern administration and technology increased the reach of state violence. A responsible comparison distinguishes a programme to destroy a people from bombing intended to compel surrender while examining civilian harm in both.",
+      "zh-HK": "現代行政及科技擴大國家暴力範圍。比較須區分消滅族群的計劃與迫使投降的轟炸，同時研究兩者的平民傷害。",
+      "zh-CN": "现代行政及科技扩大国家暴力范围。比较须区分消灭族群的计划与迫使投降的轰炸，同时研究两者的平民伤害。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau%2C_1944_%28Auschwitz_Album%29_1b.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 335,
+        "src": "book/wars-4a.jpg",
+        "title": {
+          "en": "Deportees on arrival at Auschwitz-Birkenau",
+          "zh-HK": "被驅逐者抵達奧斯威辛比克瑙",
+          "zh-CN": "被驱逐者抵达奥斯威辛比克瑙"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atomic_bombing_of_Japan.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 297,
+        "src": "book/wars-4b.jpg",
+        "title": {
+          "en": "The two atomic bombings of August 1945",
+          "zh-HK": "1945年8月兩次原子彈爆炸",
+          "zh-CN": "1945年8月两次原子弹爆炸"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1939,
+      1941,
+      1944,
+      1946
+    ],
+    "base": "maps/book/JPN-POL.svg",
+    "places": [
+      {
+        "code": "POL",
+        "label": {
+          "en": "Poland",
+          "zh-HK": "波蘭",
+          "zh-CN": "波兰"
+        },
+        "x": 68.42,
+        "y": 101.45,
+        "values": [
+          28993497,
+          28631257,
+          27184994,
+          26170895
+        ]
+      },
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 150.64,
+        "values": [
+          72625078,
+          74587386,
+          77735509,
+          79918650
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wars-5",
+    "unit": "wars",
+    "question": {
+      "en": "Did the victors agree more readily on defeating Germany than governing Europe?",
+      "zh-HK": "戰勝國是否較易就打敗德國而非管治歐洲取得共識？",
+      "zh-CN": "战胜国是否较易就打败德国而非管治欧洲取得共识？"
+    },
+    "dates": [
+      "1945",
+      "1945"
+    ],
+    "topics": [
+      {
+        "en": "Yalta Conference",
+        "zh-HK": "雅爾塔會議",
+        "zh-CN": "雅尔塔会议"
+      },
+      {
+        "en": "Potsdam Conference",
+        "zh-HK": "波茨坦會議",
+        "zh-CN": "波茨坦会议"
+      }
+    ],
+    "notes": [
+      {
+        "en": "At Yalta in February Allied leaders anticipated occupation zones and promised representative institutions in liberated Europe. Poland exposed ambiguity over who would supervise elections where the Red Army was already present.",
+        "zh-HK": "二月雅爾塔會議領袖預計分區佔領，承諾解放地區建立代議制度。波蘭暴露紅軍駐地誰監督選舉的含糊。",
+        "zh-CN": "二月雅尔塔会议领袖预计分区占领，承诺解放地区建立代议制度。波兰暴露红军驻地谁监督选举的含糊。"
+      },
+      {
+        "en": "At Potsdam in July and August leaders agreed on disarmament and denazification. Reparations drawn mainly from each power’s zone let differing economic policies develop behind a common declaration.",
+        "zh-HK": "七八月波茨坦會議領袖同意解除武裝及消除納粹。各國主要從本區取賠償，共同宣言下發展不同經濟政策。",
+        "zh-CN": "七八月波茨坦会议领袖同意解除武装及消除纳粹。各国主要从本区取赔偿，共同宣言下发展不同经济政策。"
+      }
+    ],
+    "judgement": {
+      "en": "Military occupation supplied a way to implement negative aims such as removing weapons. Rebuilding economies and choosing legitimate governments required agreement about political authority that wartime strategy had postponed.",
+      "zh-HK": "軍事佔領能執行解除武裝等消極目標。經濟重建及選擇合法政府則須解決戰時戰略擱置的政治權威問題。",
+      "zh-CN": "军事占领能执行解除武装等消极目标。经济重建及选择合法政府则须解决战时战略搁置的政治权威问题。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_%28Churchill%2C_Roosevelt%2C_Stalin%29_%28B%26W%29.jpg",
+        "credit": "US government photographer",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 412,
+        "src": "book/wars-5a.jpg",
+        "title": {
+          "en": "Churchill, Roosevelt and Stalin at Yalta",
+          "zh-HK": "邱吉爾、羅斯福及史達林在雅爾塔",
+          "zh-CN": "邱吉尔、罗斯福及史达林在雅尔塔"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R67561%2C_Potsdamer_Konferenz%2C_Konferenztisch.jpg",
+        "credit": "Bundesarchiv, Bild 183-R67561 / CC-BY-SA 3.0",
+        "licence": "CC BY-SA 3.0 DE",
+        "width": 500,
+        "height": 333,
+        "src": "book/wars-5b.jpg",
+        "title": {
+          "en": "A session of the Potsdam Conference",
+          "zh-HK": "波茨坦會議開會情況",
+          "zh-CN": "波茨坦会议开会情况"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1945,
+      1948,
+      1952,
+      1955
+    ],
+    "base": "maps/book/DEU-POL.svg",
+    "places": [
+      {
+        "code": "POL",
+        "label": {
+          "en": "Poland",
+          "zh-HK": "波蘭",
+          "zh-CN": "波兰"
+        },
+        "x": 331.58,
+        "y": 131.52,
+        "values": [
+          26673126,
+          25194625,
+          25672466,
+          27063640
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 68.42,
+        "y": 178.48,
+        "values": [
+          71376625,
+          70925507,
+          69826948,
+          70334149
+        ]
+      }
+    ]
   }
 ]
