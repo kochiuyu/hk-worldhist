@@ -84,11 +84,15 @@ const check=item.interpretation;
       {readings.map((r,i)=>
         <div class="reading" id={'reading-'+i}>
           <h3>{letters[i]} · {r.title}</h3>
-          <p class="credit">{r.revision?<>
+          {!r.original && <p class="credit">{r.revision?<>
             {t('bookEdition')} <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ·
             <a href={r.link}>{t('bookRevision')}</a> · <a href={r.link+'?oldid='+r.revision}>{t('bookOriginal')} #{r.revision}</a>
-          </>:<a href={r.link}>{t('bookWho')} ↗</a>}</p>
+          </>:<a href={r.link}>{t('bookWho')} ↗</a>}</p>}
           {r.paragraphs.map(p=><p>{p.breakBefore && <span class="ellipsis">[…] </span>}{p.text}</p>)}
+          {r.original && <div class="credit references">
+            {r.document && <a href={r.document.link}>{r.document.label} ↗</a>}
+            <a href={r.revision ? r.link+'?oldid='+r.revision : r.link}>{t('bookFurther')} · {r.revision ? t('bookWiki') : t('bookWHORef')} ↗</a>
+          </div>}
           <nav class="jump no-print">
             <a href="#comparison">↑ {t('bookBack')}</a>
             <a href="#exercise">{t('bookExercise')} ↓</a>
@@ -227,6 +231,7 @@ h4+p{margin-top:0}
 #interpretation details{padding:0;border:0}
 #interpretation p{max-width:72ch;margin:.75rem 0}
 #readings{max-width:48rem;margin:auto;padding-bottom:0}
+.references{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem;margin-block:1rem}
 .reading{scroll-margin:1.5rem}
 dialog{width:min(64rem,calc(100% - 1rem));max-width:100%;max-height:85dvh;background:var(--paper);color:inherit;border:0;padding:0 1rem 1rem;overscroll-behavior:contain}
 dialog::backdrop{background:rgb(10 30 34 / .62)}

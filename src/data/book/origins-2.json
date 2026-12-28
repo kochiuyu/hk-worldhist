@@ -6,14 +6,19 @@
       "revision": "1393428931",
       "paragraphs": [
         {
-          "text": "The American Revolution (1765–1789) was a political movement in the Thirteen Colonies of Great Britain. It began as a colonial rebellion and evolved into a revolution, the result of which was the creation of the United States following the revolutionaries’ victory in the American Revolutionary War (1775–1783) and British recognition of their sovereign independence in the Treaty of Paris. The Second Continental Congress, as the provisional government, established the Continental Army and appointed George Washington as its commander-in-chief in 1775. In May 1776, Congress voted to suppress all forms of Crown authority, to be replaced by locally created authority, and each state created a constitution. The Congress passed the Lee Resolution for independence on July 2 and unanimously adopted the Declaration of Independence on July 4 arguing for the separation based on \"inalienable rights\". The individual member states together created a shared sovereignty under the Articles of Confederation to facilitate international affairs and the promulgation of the war. Throughout most of the conflict the outcome appeared uncertain, but a decisive 1781 victory by combined French and Continental Army forces commanded by Washington in the Siege of Yorktown led King George III and the Fox–North coalition in government to negotiate the cessation of British colonial rule, and the acknowledgment of American sovereignty. A more centralized federal republic was created with the passage of the Constitution of the United States that took effect in 1789, and the Bill of Rights codifying some of the rights that motivated the Revolution was ratified in 1791.",
+          "text": "Britain ended the Seven Years’ War in 1763 with debts and a larger empire to defend. The Stamp Act of 1765 made colonists pay a duty on items including newspapers and legal documents. Opposition brought printers, lawyers and merchants into common action across colonial boundaries.",
           "breakBefore": false
         },
         {
-          "text": "Discontent with British colonial rule began shortly after the end of the French and Indian War in 1763. Although the Thirteen Colonies had fought and supported the war directly, the British Parliament imposed new taxes on the colonists, ostensibly to compensate for wartime costs, and transferred control of the colonies' western lands to British officials in Montreal. In 1765, Representatives from several colonies held the Stamp Act Congress in New York City, resulting in the Declaration of Rights and Grievances, which argued that taxation without representation, among other British policies, violated their rights as Englishmen. The Stamp Act was repealed in 1767, but tensions increased again following Parliament's passage of the Townshend Acts. In an effort to quell the mounting rebellion, King George III deployed British troops to the colony of Massachusetts, which resulted in the Boston Massacre in 1770. In December 1773, a local faction of the Sons of Liberty orchestrated the Boston Tea Party, during which they dumped chests of taxed tea owned by the British East India Company into Boston Harbor. Parliament responded by enacting a series of punitive laws, called the Intolerable Acts. These were intended to end self-government in Massachusetts, but instead increased American support for revolution.",
+          "text": "In 1776 the Declaration of Independence made the consent of the governed a test of legitimate power. State constitutions still determined who voted. Property qualifications varied, and the persistence of slavery exposed a profound division over whose consent counted.",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true,
+      "document": {
+        "link": "https://www.archives.gov/founding-docs/declaration-transcript",
+        "label": "US Declaration of Independence (1776)"
+      }
     },
     "zh-HK": {
       "title": "美國革命",
@@ -21,26 +26,19 @@
       "revision": "95501837",
       "paragraphs": [
         {
-          "text": "美國革命又稱美國獨立革命，泛指北美十三殖民地脱離大英帝國，並創建美利堅合眾國的一連串事件與思潮。歷史學界普遍視1760年代的抗税運動為美國革命的源頭，經歷美國獨立戰爭（1775-1783年），最後以美國制憲會議（1787年）結束。",
+          "text": "1763年七年戰爭結束，英國負債纍纍，還要防守擴大了的帝國。1765年《印花稅法》規定報章、法律文書等須繳稅，促使各殖民地的印刷商、律師和商人聯手抗議。",
           "breakBefore": false
         },
         {
-          "text": "美國革命的內涵有多種解讀方式，各個範疇的時間斷代也略有不同。比如美國革命的諸多主張，就受到歐洲17世紀的自由主義、啟蒙運動和宗教改革運動影響。革命在實現共和主義和聯邦主義上也經歷了相當長的過渡時期，通常以第四任總統詹姆斯·麥迪遜（1809-1817任內）和1812年戰爭為下限。革命也促進了社會經濟劇變，特別體現在各州之間的陸路聯繫大幅改善，出版傳播盛行，人口高速增長，西部擴張，以及南方農業和北方工業的躍進發展。",
-          "breakBefore": false
-        },
-        {
-          "text": "美國革命對後世影響深遠，其推崇的個人自由及共和主義思想，直接影響了法國大革命和拉丁美洲獨立戰爭，也時常被後來的殖民地獨立運動援引參考。至於革命主張的生而平等及自然權利也觸及奴隸制和美國種族主義矛盾，與之相關的爭議一直影響美國政治至今。",
-          "breakBefore": false
-        },
-        {
-          "text": "英美之間的衝突最早可追朔到1651年的航海法案，這項法案禁止美洲殖民地與英格蘭以外的國家貿易。這項法案受到當時大量走私交易，所以在經濟上對殖民地衝擊有限，但在政治上商人開始感受到貿易逐漸受政策所幹預。在菲利普國王戰爭期間，新英格蘭地區的居民並沒有接受母國任何的軍事支援，而是靠著一己之力戰勝對手，歷史學家認為，這個事件是殖民地地區的居民瞭解到自身有著獨特的向心力，而非倚靠母國的軍事庇護。",
-          "breakBefore": false
-        },
-        {
-          "text": "然而，國王查理二世決定更加收緊殖民地的貿易，甚至廢止了殖民地特許狀。詹姆士二世時期剝奪了大部分地區的特許權並建立了自治領，限制殖民地的種種政策，使得當地居民相當憤恨。隨著詹姆士二世離開倫敦，1689年新英格蘭自治領被取消，重新由殖民地政府所控制，並不再試圖建立自治領。",
+          "text": "1776年《獨立宣言》提出，政府的正當權力來自人民的同意。選民資格仍由各州決定，財產限制因州而異。奴隸制度繼續存在，顯示各方對哪些人有權表示同意，分歧甚深。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true,
+      "document": {
+        "link": "https://www.archives.gov/founding-docs/declaration-transcript",
+        "label": "美國《獨立宣言》（1776年）"
+      }
     },
     "zh-CN": {
       "title": "美国革命",
@@ -48,26 +46,19 @@
       "revision": "95501837",
       "paragraphs": [
         {
-          "text": "美国革命又称美国独立革命，泛指北美十三殖民地脱离大英帝国，并创建美利坚合众国的一连串事件与思潮。历史学界普遍视1760年代的抗税运动为美国革命的源头，经历美国独立战争（1775-1783年），最后以美国制宪会议（1787年）结束。",
+          "text": "1763年七年战争结束，英国负债累累，还要防守扩大了的帝国。1765年《印花税法》规定报章、法律文书等须缴税，促使各殖民地的印刷商、律师和商人联手抗议。",
           "breakBefore": false
         },
         {
-          "text": "美国革命的内涵有多种解读方式，各个范畴的时间断代也略有不同。比如美国革命的诸多主张，就受到欧洲17世纪的自由主义、启蒙运动和宗教改革运动影响。革命在实现共和主义和联邦主义上也经历了相当长的过渡时期，通常以第四任总统詹姆斯·麦迪逊（1809-1817任内）和1812年战争为下限。革命也促进了社会经济剧变，特别体现在各州之间的陆路联系大幅改善，出版传播盛行，人口高速增长，西部扩张，以及南方农业和北方工业的跃进发展。",
-          "breakBefore": false
-        },
-        {
-          "text": "美国革命对后世影响深远，其推崇的个人自由及共和主义思想，直接影响了法国大革命和拉丁美洲独立战争，也时常被后来的殖民地独立运动援引参考。至于革命主张的生而平等及自然权利也触及奴隶制和美国种族主义矛盾，与之相关的争议一直影响美国政治至今。",
-          "breakBefore": false
-        },
-        {
-          "text": "英美之间的冲突最早可追朔到1651年的航海法案，这项法案禁止美洲殖民地与英格兰以外的国家贸易。这项法案受到当时大量走私交易，所以在经济上对殖民地冲击有限，但在政治上商人开始感受到贸易逐渐受政策所干预。在菲利普国王战争期间，新英格兰地区的居民并没有接受母国任何的军事支援，而是靠著一己之力战胜对手，历史学家认为，这个事件是殖民地地区的居民了解到自身有著独特的向心力，而非倚靠母国的军事庇护。",
-          "breakBefore": false
-        },
-        {
-          "text": "然而，国王查理二世决定更加收紧殖民地的贸易，甚至废止了殖民地特许状。詹姆士二世时期剥夺了大部分地区的特许权并建立了自治领，限制殖民地的种种政策，使得当地居民相当愤恨。随著詹姆士二世离开伦敦，1689年新英格兰自治领被取消，重新由殖民地政府所控制，并不再试图建立自治领。",
+          "text": "1776年《独立宣言》提出，政府的正当权力来自人民的同意。选民资格仍由各州决定，财产限制因州而异。奴隶制度继续存在，显示各方对哪些人有权表示同意，分歧甚深。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true,
+      "document": {
+        "link": "https://www.archives.gov/founding-docs/declaration-transcript",
+        "label": "美国《独立宣言》（1776年）"
+      }
     }
   },
   {
@@ -77,30 +68,19 @@
       "revision": "1389203205",
       "paragraphs": [
         {
-          "text": "The French Revolution was a period resulting in the political and societal changes in France that began with the Estates General of 1789 and ended with the Coup of 18 Brumaire on 9 November 1799. Many of the revolution's ideas are considered fundamental principles of liberal democracy, and its values remain central to modern French political discourse. It was caused by a combination of social, political, and economic factors which the existing regime proved unable to manage.",
+          "text": "Facing a financial crisis in 1789, Louis XVI summoned the Estates-General. Voting by estate would allow clergy and nobles together to outvote the Third Estate whatever its size. The dispute over voting became a struggle over who represented France when the Third Estate declared itself the National Assembly.",
           "breakBefore": false
         },
         {
-          "text": "Financial crisis and widespread social distress led to the convocation of the Estates General in May 1789, its first meeting since February 1614. The representatives of the Third Estate broke away and re-constituted themselves as a National Assembly in June. The Storming of the Bastille in Paris on 14 July led to a series of radical measures by the Assembly, including the abolition of feudalism, state control over the Catholic Church in France, and issuing the Declaration of the Rights of Man and of the Citizen.",
-          "breakBefore": false
-        },
-        {
-          "text": "The next three years were dominated by a struggle for political control. King Louis XVI's attempted flight to Varennes in June 1791 further discredited the French monarchy, and military defeats after the outbreak of the French Revolutionary Wars in April 1792 led to the insurrection of 10 August 1792. As a result, the monarchy was replaced by the French First Republic in September, followed by the execution of Louis XVI himself in January 1793.",
-          "breakBefore": false
-        },
-        {
-          "text": "After another revolt in June 1793, the constitution was suspended, and political power passed from the National Convention to the Committee of Public Safety, dominated by radical Jacobins led by Maximilien Robespierre. About 16,000 people were sentenced by the Revolutionary Tribunal and executed in the Reign of Terror, which ended in July 1794 with the Thermidorian Reaction. Weakened by external threats and internal opposition, the Committee of Public Safety was replaced in November 1795 by the Directory. Its instability ended in 1799 with the coup of 18 Brumaire and the establishment of the Consulate, with Napoleon Bonaparte as First Consul.",
-          "breakBefore": false
-        },
-        {
-          "text": "The French Revolution resulted from multiple long-term and short-term factors, culminating in a social, economic, financial and political crisis in the late 1780s. Combined with resistance to reform by the ruling elite and indecisive policy by King Louis XVI and his ministers, the result was a crisis the state was unable to manage.",
-          "breakBefore": false
-        },
-        {
-          "text": "Between 1715 and 1789, the French population grew from 21 to 28 million, 20% of whom lived in towns or cities, Paris alone having over 600,000 inhabitants. This was accompanied by a tripling in the size of the middle class, which comprised almost 10% of the population by 1789. Despite increases in overall prosperity, its benefits were largely restricted to the rentier and mercantile classes, while the living standards fell for wage labourers and peasant farmers who rented their land. Economic recession from 1785, combined with bad harvests in 1787 and 1788, led to high unemployment and food prices, causing a financial and political crisis.",
+          "text": "Article 3 of the Declaration of the Rights of Man and of the Citizen located sovereignty in the nation. Women who marched to Versailles in October helped force the king back to Paris, yet the constitution of 1791 excluded them from elections.",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true,
+      "document": {
+        "link": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
+        "label": "Declaration of the Rights of Man and of the Citizen, Article 3"
+      }
     },
     "zh-HK": {
       "title": "法國大革命",
@@ -108,18 +88,19 @@
       "revision": "96235148",
       "paragraphs": [
         {
-          "text": "法國大革命是法國歷史上的重大政治與社會變革，始於1789年召開三級會議，終於1799年拿破崙發動霧月政變。這場革命對法國以及全世界都留下了深遠影響，其諸多構想被視為是「民主自由」的基石，至今仍在法國政治中舉足輕重。",
+          "text": "1789年路易十六為解決財政危機，召開三級會議。若每個等級各投一票，教士和貴族聯手便可壓倒人數眾多的第三等級。第三等級自組國民議會，表決方式之爭遂演變為誰有權代表法國的爭議。",
           "breakBefore": false
         },
         {
-          "text": "法國大革命的爆發源自法蘭西王國社會、政治與經濟的多重危機。1789年5月，法王路易十六為解決嚴峻的財政危機與普遍的社會動盪，召開自1614年以來從未召開的三級會議。然而第三等級代表隨後自立門户，於6月重組為國民議會。7月14日，巴黎革命者攻佔巴士底獄，促使議會採取一系列激進措施，包括廢除封建制度、將法國天主教會納入國家管控，以及頒布《人權和公民權宣言》。1791年6月，路易十六企圖逃往瓦雷訥，導致王室聲譽進一步下滑。1792年4月，法國大革命戰爭爆發。然而初組建的法蘭西革命軍屢戰屢敗，導致巴黎爆發八月十日事件，於9月廢止君主制建立共和國，並於1793年1月處決路易十六。",
-          "breakBefore": false
-        },
-        {
-          "text": "與此同時，法軍於各戰線勢如破竹，攻下比利時、萊茵蘭、薩伏依等地，並於1793年2月至3月對英國、荷蘭與西班牙宣戰。同年6月，法國再度爆發起義，憲法隨即中止，國民公會將政權移交給羅伯斯比爾領導的雅各賓派把持的救國委員會。恐怖統治時期，約有1.6萬人經革命法庭判決後處決，後因1794年7月的熱月政變終止。此後，受困於內憂外患的救國委員會，於1795年11月被督政府取代。1797年，第一次反法同盟戰爭結束，法國已征服奧屬尼德蘭、荷蘭、萊茵河左岸與整個義大利北部。1798年，第二次反法同盟戰爭爆發，法國於戰爭前期一度陷入絕境，但在瑞士及荷蘭地區大勝後局勢好轉，而拿破崙亦於1799年10月發動霧月政變建立執政府，結束大革命時期。",
+          "text": "《人權宣言》第三條訂明主權屬於國民。十月，婦女遊行至凡爾賽宮，迫使國王遷回巴黎。她們雖能左右政局，按1791年憲法卻無權投票。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true,
+      "document": {
+        "link": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
+        "label": "《人權宣言》第三條"
+      }
     },
     "zh-CN": {
       "title": "法国大革命",
@@ -127,18 +108,19 @@
       "revision": "96235148",
       "paragraphs": [
         {
-          "text": "法国大革命是法国历史上的重大政治与社会变革，始于1789年召开三级会议，终于1799年拿破仑发动雾月政变。这场革命对法国以及全世界都留下了深远影响，其诸多构想被视为是「民主自由」的基石，至今仍在法国政治中举足轻重。",
+          "text": "1789年路易十六为解决财政危机，召开三级会议。若每个等级各投一票，教士和贵族联手便可压倒人数众多的第三等级。第三等级自组国民议会，表决方式之争遂演变为谁有权代表法国的争议。",
           "breakBefore": false
         },
         {
-          "text": "法国大革命的爆发源自法兰西王国社会、政治与经济的多重危机。1789年5月，法王路易十六为解决严峻的财政危机与普遍的社会动荡，召开自1614年以来从未召开的三级会议。然而第三等级代表随后自立门户，于6月重组为国民议会。7月14日，巴黎革命者攻占巴士底狱，促使议会采取一系列激进措施，包括废除封建制度、将法国天主教会纳入国家管控，以及颁布《人权和公民权宣言》。1791年6月，路易十六企图逃往瓦雷讷，导致王室声誉进一步下滑。1792年4月，法国大革命战争爆发。然而初组建的法兰西革命军屡战屡败，导致巴黎爆发八月十日事件，于9月废止君主制建立共和国，并于1793年1月处决路易十六。",
-          "breakBefore": false
-        },
-        {
-          "text": "与此同时，法军于各战线势如破竹，攻下比利时、莱茵兰、萨伏依等地，并于1793年2月至3月对英国、荷兰与西班牙宣战。同年6月，法国再度爆发起义，宪法随即中止，国民公会将政权移交给罗伯斯比尔领导的雅各宾派把持的救国委员会。恐怖统治时期，约有1.6万人经革命法庭判决后处决，后因1794年7月的热月政变终止。此后，受困于内忧外患的救国委员会，于1795年11月被督政府取代。1797年，第一次反法同盟战争结束，法国已征服奥属尼德兰、荷兰、莱茵河左岸与整个义大利北部。1798年，第二次反法同盟战争爆发，法国于战争前期一度陷入绝境，但在瑞士及荷兰地区大胜后局势好转，而拿破仑亦于1799年10月发动雾月政变建立执政府，结束大革命时期。",
+          "text": "《人权宣言》第三条订明主权属于国民。十月，妇女游行至凡尔赛宫，迫使国王迁回巴黎。她们虽能左右政局，按1791年宪法却无权投票。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true,
+      "document": {
+        "link": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
+        "label": "《人权宣言》第三条"
+      }
     }
   }
 ]

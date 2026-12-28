@@ -6,6 +6,8 @@ export type Lesson = typeof lessons[number];
 export const pathFor = (item: Lesson) => 'senior/'+item.unit+'/'+item.id.split('-')[1];
 export const lessonPaths = () => lessons.map(item=>({params:{unit:item.unit,part:item.id.split('-')[1]},props:{item}}));
 type Reading = Record<Locale, {
+  original?:boolean;
+  document?:{label:string;link:string};
   title:string;
   link:string;
   revision:string;

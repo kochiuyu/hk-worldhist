@@ -6,14 +6,15 @@
       "revision": "1385593609",
       "paragraphs": [
         {
-          "text": "The Shek Kip Mei fire took place in Hong Kong on 25 December 1953. It destroyed the Shek Kip Mei shanty town of immigrants from mainland China who had fled to Hong Kong, leaving over 53,000 people homeless.",
+          "text": "On Christmas night in 1953 fire spread rapidly among closely packed wooden huts at Shek Kip Mei. More than 50,000 people lost their homes. Renting private rooms at market rates was beyond the means of many households whose belongings and tools had also been destroyed.",
           "breakBefore": false
         },
         {
-          "text": "After the fire, the governor Alexander Grantham launched a public housing programme to introduce the idea of \"multi-storey building\" for the immigrant population living there. The standardised new structures offered fire- and flood-resistant construction to previously vulnerable hut dwellers. The programme involved demolishing the rest of the makeshift houses left untouched by the fire, and the construction of the Shek Kip Mei Low-cost Housing Estate in their stead. Alongside a huge volunteer effort, the council spent nearly HK$16 million in relief work.",
+          "text": "The first permanent resettlement blocks used two long wings joined by shared washing and toilet facilities. This H-shaped design accommodated many families on scarce urban land. It also meant that queuing for water and finding space to cook shaped daily life in the estate.",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     },
     "zh-HK": {
       "title": "石硤尾大火",
@@ -21,18 +22,15 @@
       "revision": "95230213",
       "paragraphs": [
         {
-          "text": "石硤尾大火於1953年12月25日聖誕節在香港新九龍石硤尾木屋區發生，這場大範圍的火災，受災面積達41英畝，相當於約23個足球場，近6萬名災民失去居所，這場大火成為政府發展香港公共房屋的開端。",
+          "text": "1953年聖誕夜，石硤尾密集的木屋迅速陷入火海，逾五萬人無家可歸。許多家庭連家當和謀生工具也付之一炬，根本無力按市值租住私人樓宇。",
           "breakBefore": false
         },
         {
-          "text": "1945年8月香港重光時香港人口僅有60萬人，但中國不久便發生國共內戰，大批中國大陸難民湧到當時是英國殖民地的英屬香港，香港在1950年代初增加至超過200萬人口。因為人口在數年間增加逾三倍，香港住房又嚴重不足，很多難民無法負擔住宅樓宇的高昂租金，所以大部分難民需要用木頭、木板及鋅鐵片在山邊搭建木屋棲息，在市區邊緣形成雜亂無章的寮屋區，在當年的香港一度有近25%人口居於寮屋，在市區周邊的山坡寮屋林立，位於九龍北部的市郊山區便有多個難民聚居的寮屋村落。因為港府在1950年代初認為湧入香港的難民，只是暫時到香港逃避中國的戰亂和動亂，不會在香港落地生根，難民等到中國局勢緩和後便會離開香港，所以當時港府未有主動興建大量房屋安置難民。",
-          "breakBefore": false
-        },
-        {
-          "text": "因為寮屋區是由居民自行搭建木屋而形成，既沒有規劃，木屋之間的通道也十分狹窄，沒有自來水且缺乏消防設備，又因為取水不易，一旦發生火警，火勢不易受控。寮屋區人煙稠密，燒水及煮食主要靠燒柴或火水爐，但煮食的位置通常沒有間隔，又因早年的寮屋沒有市電供應，晚上主要靠蠟燭、油燈或火水燈照明，稍有不慎便容易燒著曬晾的衣服、被鋪或家居雜物。此外，有不少寮屋居民從事家庭式手工業的「山寨廠」維持生計，如人手針織、製作棉胎、手作五金或皮革製品等等，寮屋既是家庭的住所，也是謀生的工場，也因此部分寮屋會存放有手工業所需的物料及機器，當中不乏膠水及油料等易燃物品。",
+          "text": "首批永久徙置大廈以公用浴室和廁所連接兩翼，平面呈「工」字形。市區土地有限，這種設計可容納大批災民。輪候取水、找地方煮食，也就成為徙置區居民日常生活的一部分。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     },
     "zh-CN": {
       "title": "石硖尾大火",
@@ -40,97 +38,65 @@
       "revision": "95230213",
       "paragraphs": [
         {
-          "text": "石硖尾大火于1953年12月25日圣诞节在香港新九龙石硖尾木屋区发生，这场大范围的火灾，受灾面积达41英亩，相当于约23个足球场，近6万名灾民失去居所，这场大火成为政府发展香港公共房屋的开端。",
+          "text": "1953年圣诞夜，石硖尾密集的木屋迅速陷入火海，逾五万人无家可归。许多家庭连家当和谋生工具也付之一炬，根本无力按市值租住私人楼宇。",
           "breakBefore": false
         },
         {
-          "text": "1945年8月香港重光时香港人口仅有60万人，但中国不久便发生国共内战，大批中国大陆难民涌到当时是英国殖民地的英属香港，香港在1950年代初增加至超过200万人口。因为人口在数年间增加逾三倍，香港住房又严重不足，很多难民无法负担住宅楼宇的高昂租金，所以大部分难民需要用木头、木板及锌铁片在山边搭建木屋栖息，在市区边缘形成杂乱无章的寮屋区，在当年的香港一度有近25%人口居于寮屋，在市区周边的山坡寮屋林立，位于九龙北部的市郊山区便有多个难民聚居的寮屋村落。因为港府在1950年代初认为涌入香港的难民，只是暂时到香港逃避中国的战乱和动乱，不会在香港落地生根，难民等到中国局势缓和后便会离开香港，所以当时港府未有主动兴建大量房屋安置难民。",
-          "breakBefore": false
-        },
-        {
-          "text": "因为寮屋区是由居民自行搭建木屋而形成，既没有规划，木屋之间的通道也十分狭窄，没有自来水且缺乏消防设备，又因为取水不易，一旦发生火警，火势不易受控。寮屋区人烟稠密，烧水及煮食主要靠烧柴或火水炉，但煮食的位置通常没有间隔，又因早年的寮屋没有市电供应，晚上主要靠蜡烛、油灯或火水灯照明，稍有不慎便容易烧著晒晾的衣服、被铺或家居杂物。此外，有不少寮屋居民从事家庭式手工业的「山寨厂」维持生计，如人手针织、制作棉胎、手作五金或皮革制品等等，寮屋既是家庭的住所，也是谋生的工场，也因此部分寮屋会存放有手工业所需的物料及机器，当中不乏胶水及油料等易燃物品。",
+          "text": "首批永久徙置大厦以公用浴室和厕所连接两翼，平面呈「工」字形。市区土地有限，这种设计可容纳大批灾民。轮候取水、找地方煮食，也就成为徙置区居民日常生活的一部分。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     }
   },
   {
     "en": {
-      "title": "Public housing in Hong Kong",
+      "title": "The ten-year housing programme",
       "link": "https://en.wikipedia.org/wiki/Public_housing_in_Hong_Kong",
       "revision": "1391541274",
       "paragraphs": [
         {
-          "text": "Public housing in Hong Kong is a set of mass housing programmes through which the Government of Hong Kong provides affordable housing for lower-income residents. It is a major component of housing in Hong Kong, with nearly half of the population now residing in some form of public housing. The public housing policy dates to 1954, after a fire in Shek Kip Mei destroyed thousands of shanty homes and prompted the government to begin constructing homes for the poor.",
+          "text": "By the early 1970s households in old resettlement estates were raising a second generation in cramped rooms. Governor MacLehose announced a ten-year housing programme in 1972 with a target of providing adequate accommodation for 1.8 million people. The figure measured ambition at the outset.",
           "breakBefore": false
         },
         {
-          "text": "Public housing is mainly built by the Hong Kong Housing Authority and the Hong Kong Housing Society. Rents and prices are significantly lower than those for private housing and are heavily subsidised by the government, with revenues partially recovered from sources such as rents and charges collected from car parks and shops within or near the residences.",
-          "breakBefore": false
-        },
-        {
-          "text": "Many public housing estates are built in the new towns of the New Territories, but urban expansion has left some older estates deep in central urban areas. They are found in every district of Hong Kong except in Wan Chai District. The vast majority of public housing are provided in high-rise buildings, and recent blocks usually comprise 40 or more storeys.",
-          "breakBefore": false
-        },
-        {
-          "text": "On 25 December 1953, a major fire in Shek Kip Mei destroyed the makeshift homes of refugees from Mainland China, leaving more than 50,000 people homeless. After the fire, and facing a surge of immigrant population, then governor Alexander Grantham launched a public housing program to introduce the idea of \"multi-storey building\" for the immigrant population living there, thus commencing a programme of mass public housing, providing affordable homes for those on low incomes. Some scholars have argued that the government has been overstating the role of the fire in the history of public housing in Hong Kong. For example, Faure argues that Grantham was concerned with introducing subsidised housing as early as 1949, but encountered opposition from Chinese members of the Legislative Council.",
-          "breakBefore": true
-        },
-        {
-          "text": "In 1961, the \"low-cost housing\" scheme was introduced through the construction of 62,380 flats (capable of housing 363,000 people with monthly household incomes of no more than HK$600) in 18 estates, while HA accommodation would be available to those whose household incomes were between $900 and $1500.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1963, due to the rapid escalation of squatter numbers, squatters' eligibility for public housing was frozen, and future squatter areas came under licensing per the 1964 White Paper. The settlements of these squatters on the urban fringe were cleared in order to provide housing and industrial sites. With the formation of this ad hoc resettlement scheme, it later evolved into a policy tool to support the burgeoning manufacturing industry. The Housing Board was set up with the role of coordinating between agencies responsible for domestic housing. It made recommendations to have annual evaluations of supply and demand of housing, as well as increasing the minimum standard floor area per person to 35 sq ft (3.3 m).",
+          "text": "The reorganisation of the Housing Authority in 1973 brought construction and management into closer coordination. In Sha Tin, reclaiming land for flats also meant planning schools, shops and rail connections. A family’s gains depended partly on how soon these services followed.",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     },
     "zh-HK": {
-      "title": "香港公共房屋",
+      "title": "十年建屋計劃",
       "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%85%AC%E5%85%B1%E6%88%BF%E5%B1%8B",
       "revision": "95203740",
       "paragraphs": [
         {
-          "text": "1953年聖誕夜深水埗發生石硤尾寮屋區大火，令58,203名災民無家可歸。當時政府為了盡快為災民提供安身之所，於1954年2月率先在災場原址附近興建首批兩層高的包寧平房，同年6月成立徙置事務處後在原址興建徙置大廈（俗稱七層大廈）。此後，政府又在香港島及九龍各處興建徙置區以吸引居所簡陋，衞生環境較差的木屋居民入住。這些徙置區分佈黃大仙、老虎巖、深水埗李鄭屋等地。自此香港政府大量建造公營房屋。",
+          "text": "至1970年代初，不少徙置區家庭已在狹小的房間內養育下一代。1972年港督麥理浩公布十年建屋計劃，目標是為一百八十萬人提供合適居所。這個數字代表政府訂下的目標，實際成果須另作考察。",
           "breakBefore": false
         },
         {
-          "text": "1954年開始大量興建徙置區，當時的徙置大廈沒有獨立廁所或廚房，在頂層則設有天台小學，方便住在徙置區的兒童上學。後來，政府不斷加建學校（尤其是在較新式的徙置區及新型政府廉租屋邨，興建「火柴盒」小學），天台小學被淘汰，並改建為社區中心等公共設施。1954年，香港模範屋宇會在北角興建模範邨。在1960年代，香港屋宇建設委員會推出廉租屋邨，包括長沙灣蘇屋邨、荃灣福來邨及牛池灣彩虹邨等。1961年，香港平民屋宇有限公司獲香港政府以特惠地價批出土地興建大坑西新邨。1962年開始發展政府廉租屋。",
-          "breakBefore": false
-        },
-        {
-          "text": "有學者認為，石硤尾大火是香港公共房屋發展的分水嶺事件；也有學者認為，香港政府對公共房屋的投入，實為1950年代以來一個不斷學習的過程。",
-          "breakBefore": true
-        },
-        {
-          "text": "香港公共房屋的發展，起因非單是政府仁慈施政，也有方便管治（去除市民不滿）等等政治考慮。香港公共房屋的發展，既壓低基層生活負擔、又提供穩定廉價勞工促進出口工業的發展、還有利可圖（包括：政府透過清理寮屋，獲得大量的土地以作發展）；是政府對社會資源的重新分配工具，也是對整體社會的直接投資，更是經濟收益的來源。香港公共房屋的發展，回應當代市民的生活需求，亦順應社會發展的需要，構成香港文化部份（如：屋邨文化）。",
+          "text": "1973年房屋委員會改組，建屋和屋邨管理得以更緊密配合。以沙田為例，填海建屋之餘，還要規劃學校、商店及鐵路接駁。居民何時能享用這些設施，直接影響遷居帶來的好處。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     },
     "zh-CN": {
-      "title": "香港公共房屋",
+      "title": "十年建屋计划",
       "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%85%AC%E5%85%B1%E6%88%BF%E5%B1%8B",
       "revision": "95203740",
       "paragraphs": [
         {
-          "text": "1953年圣诞夜深水埗发生石硖尾寮屋区大火，令58,203名灾民无家可归。当时政府为了尽快为灾民提供安身之所，于1954年2月率先在灾场原址附近兴建首批两层高的包宁平房，同年6月成立徙置事务处后在原址兴建徙置大厦（俗称七层大厦）。此后，政府又在香港岛及九龙各处兴建徙置区以吸引居所简陋，衞生环境较差的木屋居民入住。这些徙置区分布黄大仙、老虎岩、深水埗李郑屋等地。自此香港政府大量建造公营房屋。",
+          "text": "至1970年代初，不少徙置区家庭已在狭小的房间内养育下一代。1972年港督麦理浩公布十年建屋计划，目标是为一百八十万人提供合适居所。这个数字代表政府订下的目标，实际成果须另作考察。",
           "breakBefore": false
         },
         {
-          "text": "1954年开始大量兴建徙置区，当时的徙置大厦没有独立厕所或厨房，在顶层则设有天台小学，方便住在徙置区的儿童上学。后来，政府不断加建学校（尤其是在较新式的徙置区及新型政府廉租屋邨，兴建「火柴盒」小学），天台小学被淘汰，并改建为社区中心等公共设施。1954年，香港模范屋宇会在北角兴建模范邨。在1960年代，香港屋宇建设委员会推出廉租屋邨，包括长沙湾苏屋邨、荃湾福来邨及牛池湾彩虹邨等。1961年，香港平民屋宇有限公司获香港政府以特惠地价批出土地兴建大坑西新邨。1962年开始发展政府廉租屋。",
-          "breakBefore": false
-        },
-        {
-          "text": "有学者认为，石硖尾大火是香港公共房屋发展的分水岭事件；也有学者认为，香港政府对公共房屋的投入，实为1950年代以来一个不断学习的过程。",
-          "breakBefore": true
-        },
-        {
-          "text": "香港公共房屋的发展，起因非单是政府仁慈施政，也有方便管治（去除市民不满）等等政治考虑。香港公共房屋的发展，既压低基层生活负担、又提供稳定廉价劳工促进出口工业的发展、还有利可图（包括：政府透过清理寮屋，获得大量的土地以作发展）；是政府对社会资源的重新分配工具，也是对整体社会的直接投资，更是经济收益的来源。香港公共房屋的发展，回应当代市民的生活需求，亦顺应社会发展的需要，构成香港文化部份（如：屋邨文化）。",
+          "text": "1973年房屋委员会改组，建屋和屋邨管理得以更紧密配合。以沙田为例，填海建屋之余，还要规划学校、商店及铁路接驳。居民何时能享用这些设施，直接影响迁居带来的好处。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     }
   }
 ]

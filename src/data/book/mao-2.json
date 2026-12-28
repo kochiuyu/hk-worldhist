@@ -6,22 +6,15 @@
       "revision": "1393610720",
       "paragraphs": [
         {
-          "text": "The Land Reform Movement, also known by the Chinese abbreviation Tǔgǎi, was a mass movement led by the Chinese Communist Party (CCP) leader Mao Zedong during the late phase of the Chinese Civil War during and after the Second Sino-Japanese War and in the early People's Republic of China, which achieved land redistribution to the peasantry. Landlords – whose status, according to Marxist doctrine, was defined through the percentage of income derived from exploitation as opposed to labor – had their land confiscated and they were subjected to mass killing by the CCP and former tenants, with the estimated death toll ranging from hundreds of thousands to millions. The campaign resulted in hundreds of millions of peasants receiving a plot of land for the first time.",
+          "text": "Under the Agrarian Reform Law of 1950, work teams helped villagers classify households according to landholding and sources of income. Confiscating landlords’ property allowed poor peasants to acquire fields and implements. Public accusations also led to humiliation, violence and executions.",
           "breakBefore": false
         },
         {
-          "text": "By 1953, land reform had been completed in mainland China with the exception of Xinjiang, Tibet, Qinghai, and Sichuan. From 1953 onwards, the CCP launched further \"socialist transformation\" and began to implement the collective ownership of expropriated land through the creation of Agricultural Production Cooperatives, transferring property rights of the seized land to the Chinese state. Farmers were compelled to join collective farms, which were grouped into people's communes with centrally controlled property rights.",
-          "breakBefore": false
-        },
-        {
-          "text": "As early as 1927, Mao Zedong believed that the countryside would be the basis of revolution. Land reform was key for the CCP both to carry out its program of social equality and to extend its control to the countryside. Unlike in Russia before the revolution, peasants in imperial China were not in feudal bondage to large estates; they either owned their land or rented it. They marketed their crops for cash in village markets, but local elites used their connections with officialdom to dominate local society. When the central government began to lose control in the late 19th century and then disintegrated after 1911, the local gentry and clan organizations became even more powerful. In addition to breaking the political control of traditional rural elites and pursuing Communist views of justice through land redistribution to the peasantry, the Communist Party's motivations also included an expectation that land reform would liberate the productive forces by channeling peasant labor into greater agricultural production and put surpluses to better use than rural elites' wasteful consumption.",
-          "breakBefore": false
-        },
-        {
-          "text": "Mao's 1927 Report on an Investigation of the Peasant Movement in Hunan advocated a strategy of mobilizing poor peasants to carry out struggle (douzheng); a position which differed from the classical Marxist focus on the urban proletariat as the revolutionary class. Mao from that point on rejected the idea of peaceful land reform, arguing that peasants could not achieve true liberation unless they participated in the violent overthrow of the landlords. In Mao's view, peasant uprisings were organic events, and as a revolutionary party, the Communists should choose to lead them rather than stand in their way or to trail behind them and criticize. He concluded that \"ithout using the greatest force, the peasants cannot possibly overthrow the deep-rooted authority of the landlords, which has lasted for thousands of years.\"",
+          "text": "A household that acquired land could still lack the oxen and seed needed to cultivate it. Mutual aid teams pooled labour and equipment. The later move into advanced cooperatives changed the settlement again, as land passed into collective ownership and remuneration depended increasingly on work.",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     },
     "zh-HK": {
       "title": "土地改革運動",
@@ -29,18 +22,15 @@
       "revision": "95810585",
       "paragraphs": [
         {
-          "text": "土地改革運動，是中華人民共和國建立初期由中國共產黨中央委員會主席毛澤東等中國共產黨高層主導，在中國大陸進行的土地改革，也是中國共產黨於第二次國共內戰期間在“解放區”內所實行的土地改革的延續。截止1953年，除新疆、西藏、青海、川邊等少數民族地區，中國大陸大部分地區的土地改革基本完成，3億多無地或少地的農民無償分得約7億畝土地及生產資料，並每年免除地租3000萬噸糧食。從1953年開始，中國共產黨開始在中國大陸推行土地集體所有制，包括實施農產品統購統銷政策、農業合作化運動以及“人民公社”運動等，收回了農民對土地的所有權、使用權和經營權。至改革開放初期，1980年家庭聯產承包責任制實施後，農民重獲土地的使用權、經營權。",
+          "text": "1950年《土地改革法》頒布後，工作隊協助村民按土地佔有情況和收入來源劃分階級成分。沒收地主財產後，貧農分得田地和農具。公開鬥爭亦伴隨侮辱、暴力和處決。",
           "breakBefore": false
         },
         {
-          "text": "土地改革運動的開展，從政治和經濟上改變了兩千多年來“皇權不下縣”的局面，國家政權的動員力從此深入村鎮基層。1950年6月頒佈的《中華人民共和國土地改革法》表示，土改的目的和任務是“藉以解放農村生產力，發展農業生產，為中華人民共和國工業化開闢道路”。與此同時，土地改革運動導致了大量人口遭處決或自殺，有學者指出毛澤東曾估計200萬-300萬人死亡、周恩來估計為83萬，其他人士估計的死亡人數多在100萬-500萬之間。中國自秦、漢以來作為地方統治階級的地主和鄉紳階層在土地改革運動中消亡，使得共產主義意識形態得以進入農村基層。",
+          "text": "農戶即使分得土地，也可能缺乏耕牛和種子。互助組讓農民合用農具，互相出力。其後推行高級農業生產合作社，土地轉為集體所有，農民所得的報酬愈來愈取決於勞動量。",
           "breakBefore": false
-        },
-        {
-          "text": "中華人民共和國成立後，截止1950年6月，據劉少奇報告，全國“已完成或基本上完成了土地改革的地區約有農業人口一億四千五百萬（總人口約一億六千萬），尚有約二億六千四百萬農業人口的地區（總人口約三億一千萬）沒有進行土地改革”。",
-          "breakBefore": true
         }
-      ]
+      ],
+      "original": true
     },
     "zh-CN": {
       "title": "土地改革运动",
@@ -48,101 +38,65 @@
       "revision": "95810585",
       "paragraphs": [
         {
-          "text": "土地改革运动，是中华人民共和国建立初期由中国共产党中央委员会主席毛泽东等中国共产党高层主导，在中国大陆进行的土地改革，也是中国共产党于第二次国共内战期间在“解放区”内所实行的土地改革的延续。截止1953年，除新疆、西藏、青海、川边等少数民族地区，中国大陆大部分地区的土地改革基本完成，3亿多无地或少地的农民无偿分得约7亿亩土地及生产资料，并每年免除地租3000万吨粮食。从1953年开始，中国共产党开始在中国大陆推行土地集体所有制，包括实施农产品统购统销政策、农业合作化运动以及“人民公社”运动等，收回了农民对土地的所有权、使用权和经营权。至改革开放初期，1980年家庭联产承包责任制实施后，农民重获土地的使用权、经营权。",
+          "text": "1950年《土地改革法》颁布后，工作队协助村民按土地占有情况和收入来源划分阶级成分。没收地主财产后，贫农分得田地和农具。公开斗争亦伴随侮辱、暴力和处决。",
           "breakBefore": false
         },
         {
-          "text": "土地改革运动的开展，从政治和经济上改变了两千多年来“皇权不下县”的局面，国家政权的动员力从此深入村镇基层。1950年6月颁布的《中华人民共和国土地改革法》表示，土改的目的和任务是“借以解放农村生产力，发展农业生产，为中华人民共和国工业化开辟道路”。与此同时，土地改革运动导致了大量人口遭处决或自杀，有学者指出毛泽东曾估计200万-300万人死亡、周恩来估计为83万，其他人士估计的死亡人数多在100万-500万之间。中国自秦、汉以来作为地方统治阶级的地主和乡绅阶层在土地改革运动中消亡，使得共产主义意识形态得以进入农村基层。",
+          "text": "农户即使分得土地，也可能缺乏耕牛和种子。互助组让农民合用农具，互相出力。其后推行高级农业生产合作社，土地转为集体所有，农民所得的报酬愈来愈取决于劳动量。",
           "breakBefore": false
-        },
-        {
-          "text": "中华人民共和国成立后，截止1950年6月，据刘少奇报告，全国“已完成或基本上完成了土地改革的地区约有农业人口一亿四千五百万（总人口约一亿六千万），尚有约二亿六千四百万农业人口的地区（总人口约三亿一千万）没有进行土地改革”。",
-          "breakBefore": true
         }
-      ]
+      ],
+      "original": true
     }
   },
   {
     "en": {
-      "title": "1st Five-Year Plan (China)",
+      "title": "China’s First Five-Year Plan",
       "link": "https://en.wikipedia.org/wiki/1st_Five-Year_Plan_(China)",
       "revision": "1392835653",
       "paragraphs": [
         {
-          "text": "The 1st Five-Year Plan was the first five-year plan adopted by the People's Republic of China after its establishment in 1949. It lasted from 1953 until 1957. The plan focused on industrialization and the socialist transformation of the Chinese economy, with technical assistance from the Soviet Union.",
+          "text": "China’s First Five-Year Plan covered 1953–57. Soviet loans, designs and engineers helped build industrial plants such as the First Automobile Works in Changchun. A truck factory also required steel, electricity, trained technicians and transport, so planners coordinated investment across several industries.",
           "breakBefore": false
         },
         {
-          "text": "Industrial development was the primary goal. The Plan's highest industrial sector priorities included: power plants, steel, mining, machinery, chemicals, and national defense, centered on steel and coal. To support these priorities, transportation, communication, and mining surveys also received significant state support. With Soviet assistance in the form of both funds and experts, China began to develop industries from scratch. Consistent with the focus on developing industry, northeast China was the region which received the greatest share of state funds during the First Plan.",
-          "breakBefore": true
-        },
-        {
-          "text": "The Plan strained agricultural production. Because the Plan set a goal of food self-sufficiency, food imports were restricted. At the same time, the growing industrial labor force and urban population stretched China's technological undeveloped agricultural production. Since traditional family farming practices were not sufficient to support the country's ambitious industrialization projects, CCP officials encouraged families to pool their farms into small cooperatives in order to increase farm yields. Agricultural collectivization in China followed a step-by-step process, starting with mutual aid teams, then moving to producers’ cooperatives, and later to more advanced collectives. Throughout this period, the government organized mass campaigns and public criticism meetings to push the transformation of rural life according to socialist principles.",
-          "breakBefore": true
-        },
-        {
-          "text": "In terms of economic growth, the First Five-Year Plan was quite successful, especially in those areas emphasized by the Soviet-style development strategy. During this Plan period, China began developing a heavy-industrial base and brought its industrial production above what it had been prior to war. Thousands of industrial and mining enterprises were constructed, including 156 major facilities. Industrial production increased at an average annual rate of 18.7% between 1953 and 1957, and national income grew at a rate of 9% a year.",
-          "breakBefore": true
-        },
-        {
-          "text": "Although urbanization had not been a specific goal of the plan's focus on industrialization, industrialization also prompted extensive urban growth. Between 1952 and 1957, China's urban population grew 30%. The creation of new state industrial projects created new factory towns and new industrial districts in older cities. In the early part of the 1950s, city plans also followed the socialist city planning principles from the Soviet 1935 Moscow Master Plan. These principles included maintaining the old city core as administrative areas while building industry on the periphery with green space and residences between the two.",
+          "text": "The state purchased grain at controlled prices to supply an expanding urban workforce. Keeping food costs low helped contain industrial wage costs. Farmers had less freedom to seek higher prices, while investment in consumer goods took second place to heavy industry.",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     },
     "zh-HK": {
-      "title": "第一個五年計劃 (中國)",
+      "title": "中國第一個五年計劃",
       "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%BA%94%E5%B9%B4%E8%AE%A1%E5%88%92_(%E4%B8%AD%E5%9B%BD)",
       "revision": "95670185",
       "paragraphs": [
         {
-          "text": "第一個五年計劃（簡稱一五計劃）是國民經濟恢復運動和朝鮮戰爭後，由中華人民共和國政府制定的從1953年到1957年發展國民經濟的計劃。該計劃由中央人民政府政務院總理周恩來、副總理陳雲主持制定，在中華人民共和國歷史上有重要地位。該計劃的成功為中國工業化打下基礎，成為了50年代後發展國家工業化的成功案例。 培養了大量的技術專家，產業工人，提高了國民收入，並且通過蘇聯和東歐技術的引進提高了解放軍的現代化水平。",
+          "text": "中國第一個五年計劃為期五年（1953至1957年）。蘇聯提供貸款、設計和工程技術人員，協助興建長春第一汽車製造廠等企業。生產貨車需要鋼材、電力、技工和運輸配合，政府因而統籌多個行業的投資。",
           "breakBefore": false
         },
         {
-          "text": "1954年4月19日，中共中央正式發出關於成立編制五年計劃綱要草案八人工作小組的決定，指出工作小組的任務是：進一步研究第一個五年計劃綱要的工業發展速度，蘇聯援助的141個建設項目，投資比例，對農業、手工業和私營工商業社會主義改造的程度及穩定市場等問題。組長陳雲。6月29日、30日，陳雲就第一個五年計劃編制情況向中共中央作了彙報。",
-          "breakBefore": false
-        },
-        {
-          "text": "第一個五年計劃的指導思想是“把重點轉到基本建設上來”。安排總投資766.4億元人民幣。其中基本建設投資427.4億元，佔總支出的55.8%；其它的339億元佔總支出的44.2%的投資中，還有相當大的部分用於基本建設所需的資源勘探、工程勘測、工程設計、器材儲備等。",
-          "breakBefore": false
-        },
-        {
-          "text": "鋼鐵工業安排投資34.52億元，實際完成投資37.93億元。有色金屬工業安排投資19.91億元，實際完成投資18.45億元。",
-          "breakBefore": false
-        },
-        {
-          "text": "計劃所規定的建設任務，於1957年底完成。建立起了中華人民共和國社會主義工業化的初步基礎。對個體農業、手工業以及私營工商業的社會主義改造基本完成。社會主義生產關係基本確定。",
+          "text": "國家透過統購，以規定價格收購糧食，供應日益增多的城市工人。糧價偏低有助控制工業工資成本，農民卻較難另覓高價買家。消費品工業所得的投資也不及重工業。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     },
     "zh-CN": {
-      "title": "第一个五年计划 (中国)",
+      "title": "中国第一个五年计划",
       "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%BA%94%E5%B9%B4%E8%AE%A1%E5%88%92_(%E4%B8%AD%E5%9B%BD)",
       "revision": "95670185",
       "paragraphs": [
         {
-          "text": "第一个五年计划（简称一五计划）是国民经济恢复运动和朝鲜战争后，由中华人民共和国政府制定的从1953年到1957年发展国民经济的计划。该计划由中央人民政府政务院总理周恩来、副总理陈云主持制定，在中华人民共和国历史上有重要地位。该计划的成功为中国工业化打下基础，成为了50年代后发展国家工业化的成功案例。 培养了大量的技术专家，产业工人，提高了国民收入，并且通过苏联和东欧技术的引进提高了解放军的现代化水平。",
+          "text": "中国第一个五年计划为期五年（1953至1957年）。苏联提供贷款、设计和工程技术人员，协助兴建长春第一汽车制造厂等企业。生产货车需要钢材、电力、技工和运输配合，政府因而统筹多个行业的投资。",
           "breakBefore": false
         },
         {
-          "text": "1954年4月19日，中共中央正式发出关于成立编制五年计划纲要草案八人工作小组的决定，指出工作小组的任务是：进一步研究第一个五年计划纲要的工业发展速度，苏联援助的141个建设项目，投资比例，对农业、手工业和私营工商业社会主义改造的程度及稳定市场等问题。组长陈云。6月29日、30日，陈云就第一个五年计划编制情况向中共中央作了汇报。",
-          "breakBefore": false
-        },
-        {
-          "text": "第一个五年计划的指导思想是“把重点转到基本建设上来”。安排总投资766.4亿元人民币。其中基本建设投资427.4亿元，占总支出的55.8%；其它的339亿元占总支出的44.2%的投资中，还有相当大的部分用于基本建设所需的资源勘探、工程勘测、工程设计、器材储备等。",
-          "breakBefore": false
-        },
-        {
-          "text": "钢铁工业安排投资34.52亿元，实际完成投资37.93亿元。有色金属工业安排投资19.91亿元，实际完成投资18.45亿元。",
-          "breakBefore": false
-        },
-        {
-          "text": "计划所规定的建设任务，于1957年底完成。建立起了中华人民共和国社会主义工业化的初步基础。对个体农业、手工业以及私营工商业的社会主义改造基本完成。社会主义生产关系基本确定。",
+          "text": "国家透过统购，以规定价格收购粮食，供应日益增多的城市工人。粮价偏低有助控制工业工资成本，农民却较难另觅高价买家。消费品工业所得的投资也不及重工业。",
           "breakBefore": false
         }
-      ]
+      ],
+      "original": true
     }
   }
 ]
