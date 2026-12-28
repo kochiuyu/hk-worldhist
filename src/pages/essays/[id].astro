@@ -2,9 +2,9 @@
 import Essay from '../../views/Essay.astro';
 import { essays } from '../../lib/studies';
 
-import { synthesis } from '../../lib/synthesis';
+import { synthesis, paragraphs } from '../../lib/synthesis';
 export function getStaticPaths() {
-  return [...essays,...synthesis].map(item => ({ params: { id: item.id } }));
+  return [...essays,...synthesis,...paragraphs].map(item => ({ params: { id: item.id } }));
 }
 ---
 <Essay locale="en" id={Astro.params.id!} />

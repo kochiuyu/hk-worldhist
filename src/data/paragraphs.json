@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "p01",
+    "unit": "origins",
+    "refs": [
+      "origins-1",
+      "origins-2"
+    ],
+    "question": {
+      "en": "Assess the part played by enslaved people in changing the meaning of Atlantic liberty.",
+      "zh-HK": "評價被奴役者在改變大西洋世界自由觀念方面的作用。",
+      "zh-CN": "评价被奴役者在改变大西洋世界自由观念方面的作用。"
+    },
+    "paragraph": {
+      "en": "Saint-Domingue exported sugar and coffee through a plantation system dependent on coerced labour. In 1791 enslaved people revolted while French legislators debated the rights of free men of colour. Insurgents transformed a dispute over political inclusion into a struggle over slavery itself. France abolished colonial slavery in 1794. Napoleon’s attempt to restore metropolitan control met organised resistance, and Haiti declared independence in 1804. The decisive test of liberty came from people excluded from its earliest declarations.",
+      "zh-HK": "聖多明各靠強迫勞動的種植園出口糖和咖啡。1791年法國議員辯論有色自由男性權利時，奴隸起義，把參政爭議變成反奴隸制度鬥爭。法國於1794年廢除殖民地奴隸制。拿破崙企圖恢復本土控制，遇有組織抵抗，海地於1804年獨立。最早自由宣言所排除的人，正是考驗自由含義的關鍵。",
+      "zh-CN": "圣多明各靠强迫劳动的种植园出口糖和咖啡。1791年法国议员辩论有色自由男性权利时，奴隶起义，把参政争议变成反奴隶制度斗争。法国于1794年废除殖民地奴隶制。拿破仑企图恢复本土控制，遇有组织抵抗，海地于1804年独立。最早自由宣言所排除的人，正是考验自由含义的关键。"
+    }
+  },
+  {
+    "id": "p02",
+    "unit": "origins",
+    "refs": [
+      "origins-1",
+      "origins-3"
+    ],
+    "question": {
+      "en": "How far did mechanised textile production depend on developments outside Britain?",
+      "zh-HK": "紡織機械化多大程度依靠英國以外的發展？",
+      "zh-CN": "纺织机械化多大程度依靠英国以外的发展？"
+    },
+    "paragraph": {
+      "en": "A power loom raised the speed of weaving, increasing the value of regular supplies of yarn and raw cotton. Lancashire manufacturers drew heavily on cotton grown by enslaved workers in the American South. During the US Civil War the interruption caused the Lancashire Cotton Famine, putting operatives on short time despite the survival of the mills. British engineering explains the capacity to produce. Shipping, distant labour systems and access to export markets explain how fully that capacity was used.",
+      "zh-HK": "動力織布機加快織布，令穩定供應棉紗與原棉更重要。蘭開夏廠商大量採用美國南部奴隸種植的棉花。美國內戰期間供應中斷，造成蘭開夏棉荒，廠房雖在，工人仍須縮短工時。英國工程技術解釋生產能力，航運、海外勞工制度與出口市場則決定能發揮多少。",
+      "zh-CN": "动力织布机加快织布，令稳定供应棉纱与原棉更重要。兰开夏厂商大量采用美国南部奴隶种植的棉花。美国内战期间供应中断，造成兰开夏棉荒，厂房虽在，工人仍须缩短工时。英国工程技术解释生产能力，航运、海外劳工制度与出口市场则决定能发挥多少。"
+    }
+  },
+  {
+    "id": "p03",
+    "unit": "origins",
+    "refs": [
+      "origins-4",
+      "origins-5"
+    ],
+    "question": {
+      "en": "Explain why nineteenth-century treaty systems distributed sovereignty unevenly.",
+      "zh-HK": "解釋為何十九世紀條約體制令各國享有的主權不平等。",
+      "zh-CN": "解释为何十九世纪条约体制令各国享有的主权不平等。"
+    },
+    "paragraph": {
+      "en": "The Treaty of the Bogue in 1843 extended the settlement imposed after the Opium War. Consular jurisdiction limited the reach of Chinese courts over British subjects, while most-favoured-nation treatment allowed Britain to claim privileges subsequently granted to others. In Africa the Berlin conference required notification of certain new coastal possessions to other signatories. In both settings the machinery for recognising claims privileged the states exchanging concessions over the communities directly governed by them.",
+      "zh-HK": "1843年《虎門條約》延伸鴉片戰爭後安排。領事裁判權限制中國法院對英國臣民的管轄，片面最惠國待遇令英國可享日後給予他國的特權。非洲方面，柏林會議規定部分新佔沿海地區要通報其他締約國。兩者承認權利的機制均較照顧交換利益的國家，當地受管治社群地位較低。",
+      "zh-CN": "1843年《虎门条约》延伸鸦片战争后安排。领事裁判权限制中国法院对英国臣民的管辖，片面最惠国待遇令英国可享日后给予他国的特权。非洲方面，柏林会议规定部分新占沿海地区要通报其他缔约国。两者承认权利的机制均较照顾交换利益的国家，当地受管治社群地位较低。"
+    }
+  },
+  {
+    "id": "p04",
+    "unit": "civic",
+    "refs": [
+      "civic-1",
+      "civic-2"
+    ],
+    "question": {
+      "en": "“The war changed the language of reform more than the distribution of power in Hong Kong.” Discuss to 1952.",
+      "zh-HK": "「戰爭改變香港改革的用語，多於改變權力分配。」討論至1952年。",
+      "zh-CN": "「战争改变香港改革的用语，多于改变权力分配。」讨论至1952年。"
+    },
+    "paragraph": {
+      "en": "Before the occupation, a Chinese unofficial member could claim to convey local opinion without facing an electorate. In 1946 Governor Mark Young proposed a municipal council with an elected majority, partly to encourage identification with Hong Kong after occupation. Critics questioned whether municipal responsibilities justified an entirely new institution. Under Grantham the larger scheme lapsed. Elections resumed for two Urban Council seats in 1952. The revived franchise offered a narrower form of participation than the political language of reconstruction had suggested.",
+      "zh-HK": "淪陷前華人非官守議員毋須面對選民也可自稱反映民意。1946年港督楊慕琦提出成立民選佔多數的市議會，部分希望戰後增強香港歸屬感。批評者質疑市政職責是否值得另設機構。葛量洪任內大計擱置，1952年市政局恢復兩席選舉。實際參與遠較重建時的政治言辭所示狹窄。",
+      "zh-CN": "沦陷前华人非官守议员毋须面对选民也可自称反映民意。1946年港督杨慕琦提出成立民选占多数的市议会，部分希望战后增强香港归属感。批评者质疑市政职责是否值得另设机构。葛量洪任内大计搁置，1952年市政局恢复两席选举。实际参与远较重建时的政治言辞所示狭窄。"
+    }
+  },
+  {
+    "id": "p05",
+    "unit": "civic",
+    "refs": [
+      "civic-3",
+      "civic-4"
+    ],
+    "question": {
+      "en": "Compare the purposes of Hong Kong’s administrative and electoral reforms between 1967 and 1985.",
+      "zh-HK": "比較1967至85年香港行政及選舉改革的目的。",
+      "zh-CN": "比较1967至85年香港行政及选举改革的目的。"
+    },
+    "paragraph": {
+      "en": "City District Officers began work in 1968. A resident could take a grievance to an official with access to departments, helping government detect discontent before it spread. District Board elections in 1982 gave candidates an incentive to gather complaints independently. The 1985 Legislative Council elections carried district and occupational interests into the legislature through electoral colleges and functional constituencies. The successive reforms widened the routes by which pressure travelled upwards while keeping the choice of executive outside popular control.",
+      "zh-HK": "1968年民政主任開始工作，居民可向能聯絡部門的官員申訴，當局較早察覺不滿。1982年區議會選舉令候選人有誘因自行收集民怨。1985年立法局選舉以選舉團及功能組別把地區和行業利益帶入議會。改革逐步拓闊由下而上施壓的渠道，行政首長人選仍非市民決定。",
+      "zh-CN": "1968年民政主任开始工作，居民可向能联络部门的官员申诉，当局较早察觉不满。1982年区议会选举令候选人有诱因自行收集民怨。1985年立法局选举以选举团及功能组别把地区和行业利益带入议会。改革逐步拓阔由下而上施压的渠道，行政首长人选仍非市民决定。"
+    }
+  },
+  {
+    "id": "p06",
+    "unit": "civic",
+    "refs": [
+      "civic-4",
+      "civic-5"
+    ],
+    "question": {
+      "en": "Assess the extent of legislative continuity across 1997 in Hong Kong.",
+      "zh-HK": "評估香港立法機關跨越1997年的延續程度。",
+      "zh-CN": "评估香港立法机关跨越1997年的延续程度。"
+    },
+    "paragraph": {
+      "en": "The 1995 elections filled the last colonial Legislative Council under revised arrangements, including nine new functional constituencies with broad occupational franchises. Disagreement over those reforms prevented the council from continuing across the handover. A Provisional Legislative Council served after the transfer until the first SAR Legislative Council took office in 1998. Geographical and functional seats remained recognisable categories. That continuity in vocabulary concealed breaks in membership, electoral rules and the legal source of legislative authority.",
+      "zh-HK": "1995年最後一屆殖民地立法局按新安排選出，包括九個選民基礎廣泛的新功能組別。改革爭議令議會未能跨越主權移交。臨時立法會在移交後運作，至1998年首屆特區立法會就任。地方及功能議席名稱延續，背後議員組成、選舉規則和立法權法律來源均有轉變。",
+      "zh-CN": "1995年最后一届殖民地立法局按新安排选出，包括九个选民基础广泛的新功能组别。改革争议令议会未能跨越主权移交。临时立法会在移交后运作，至1998年首届特区立法会就任。地方及功能议席名称延续，背后议员组成、选举规则和立法权法律来源均有转变。"
+    }
+  },
+  {
+    "id": "p07",
+    "unit": "housing",
+    "refs": [
+      "housing-1",
+      "housing-2"
+    ],
+    "question": {
+      "en": "How did two interruptions to China trade affect Hong Kong differently in 1925–26 and the early 1950s?",
+      "zh-HK": "1925至26年和1950年代初兩次對華貿易中斷如何對香港產生不同影響？",
+      "zh-CN": "1925至26年和1950年代初两次对华贸易中断如何对香港产生不同影响？"
+    },
+    "paragraph": {
+      "en": "During the Canton–Hong Kong strike, pickets and boycotts diverted trade and workers left the colony. Restoring access to the hinterland allowed an existing commercial system to revive. Restrictions during the Korean War lasted long enough to change investment decisions. Refugee entrepreneurs brought machinery and expertise, while manufacturers sold textiles to customers outside China. The second interruption mattered more structurally because labour, capital and overseas demand were available together for an alternative use.",
+      "zh-HK": "省港大罷工時糾察和抵制使貿易轉移，工人離港。恢復腹地聯繫可令既有商業復甦。韓戰時限制持續較久，改變投資決定。來港企業家帶來機器和技術，廠商向中國以外客戶出售紡織品。第二次對結構影響較深，因勞力、資本及海外需求可同時投入其他用途。",
+      "zh-CN": "省港大罢工时纠察和抵制使贸易转移，工人离港。恢复腹地联系可令既有商业复苏。韩战时限制持续较久，改变投资决定。来港企业家带来机器和技术，厂商向中国以外客户出售纺织品。第二次对结构影响较深，因劳力、资本及海外需求可同时投入其他用途。"
+    }
+  },
+  {
+    "id": "p08",
+    "unit": "housing",
+    "refs": [
+      "housing-3",
+      "housing-4"
+    ],
+    "question": {
+      "en": "Was Hong Kong’s new-town programme essentially a housing policy?",
+      "zh-HK": "香港新市鎮計劃本質上是否住屋政策？",
+      "zh-CN": "香港新市镇计划本质上是否住屋政策？"
+    },
+    "paragraph": {
+      "en": "Early resettlement concentrated on moving families from dangerous squatter areas into basic blocks. Developing Sha Tin or Tuen Mun on a much larger scale required industrial sites, schools and connections to established employment centres. Electrification of the Kowloon–Canton Railway reached Sha Tin in 1982 and reduced the inconvenience of commuting. Housing targets explain the urgency. The coordination of employment, transport and social facilities explains why a new town was more demanding than an estate of similar population.",
+      "zh-HK": "早期徙置集中把危險寮屋居民遷入簡單樓宇。沙田、屯門規模更大，須有工業地、學校及通往原有就業區的交通。1982年九廣鐵路電氣化服務抵達沙田，便利通勤。房屋指標解釋迫切性，就業、交通和社會設施的配合則說明新市鎮較人口相若的屋邨更費工夫。",
+      "zh-CN": "早期徙置集中把危险寮屋居民迁入简单楼宇。沙田、屯门规模更大，须有工业地、学校及通往原有就业区的交通。1982年九广铁路电气化服务抵达沙田，便利通勤。房屋指标解释迫切性，就业、交通和社会设施的配合则说明新市镇较人口相若的屋邨更费工夫。"
+    }
+  },
+  {
+    "id": "p09",
+    "unit": "housing",
+    "refs": [
+      "housing-2",
+      "housing-5"
+    ],
+    "question": {
+      "en": "“International success depended on local distinctiveness.” Evaluate Hong Kong popular culture in the 1970s and 1980s.",
+      "zh-HK": "「國際成功取決於地方特色。」就1970及80年代香港流行文化評價。",
+      "zh-CN": "「国际成功取决于地方特色。」就1970及80年代香港流行文化评价。"
+    },
+    "paragraph": {
+      "en": "Television supplied audiences who recognised Cantonese speech, housing conditions and workplace jokes. In 1974 the Hui brothers’ Games Gamblers Play linked cinema to a market for Cantonese songs. Local recognition lowered the risk of financing further productions. Overseas success also depended on distributors, subtitles, dubbing and visual forms of comedy and action that travelled across language barriers. Distinctiveness helped build a productive home industry. Distribution and adaptation determined how far its products travelled.",
+      "zh-HK": "電視培養熟悉粵語、住屋處境及職場笑話的觀眾。1974年許氏兄弟《鬼馬雙星》連繫電影與粵語歌市場。本地認同減低投資新作風險。外銷亦靠發行商、字幕、配音，以及跨越語言隔閡的動作與喜劇。地方特色建立活躍的本土工業，發行與改編則決定產品能傳多遠。",
+      "zh-CN": "电视培养熟悉粤语、住屋处境及职场笑话的观众。1974年许氏兄弟《鬼马双星》连系电影与粤语歌市场。本地认同减低投资新作风险。外销亦靠发行商、字幕、配音，以及跨越语言隔阂的动作与喜剧。地方特色建立活跃的本土工业，发行与改编则决定产品能传多远。"
+    }
+  },
+  {
+    "id": "p10",
+    "unit": "republic",
+    "refs": [
+      "republic-1",
+      "republic-2"
+    ],
+    "question": {
+      "en": "Was the 1911 Revolution chiefly a provincial revolt against centralisation?",
+      "zh-HK": "辛亥革命是否主要是地方反抗中央集權？",
+      "zh-CN": "辛亥革命是否主要是地方反抗中央集权？"
+    },
+    "paragraph": {
+      "en": "The Qing decision to nationalise railway projects threatened Sichuan investors, including households whose taxes had helped finance construction. Suppression of the Railway Protection Movement drew troops from Hubei, easing the task of revolutionaries at Wuchang. Provincial assemblies then offered influential men a means of organising declarations of independence. Yet the eventual transfer of the presidency to Yuan depended on bargaining with the strongest northern army. Provincial opposition opened the crisis without controlling the constitutional outcome.",
+      "zh-HK": "清廷把鐵路收歸國有，威脅四川投資者，包括曾以稅款資助建設的家庭。鎮壓保路運動調走湖北軍隊，有利武昌革命黨人。諮議局讓地方要人組織宣佈獨立。但總統之位最終轉交袁世凱，取決於與北方強軍談判。地方反抗引發危機，卻未掌握憲政結果。",
+      "zh-CN": "清廷把铁路收归国有，威胁四川投资者，包括曾以税款资助建设的家庭。镇压保路运动调走湖北军队，有利武昌革命党人。咨议局让地方要人组织宣布独立。但总统之位最终转交袁世凯，取决于与北方强军谈判。地方反抗引发危机，却未掌握宪政结果。"
+    }
+  },
+  {
+    "id": "p11",
+    "unit": "republic",
+    "refs": [
+      "republic-2",
+      "republic-3"
+    ],
+    "question": {
+      "en": "Explain why intellectuals questioned traditional social relationships after the founding of the Republic.",
+      "zh-HK": "解釋民國成立後知識分子為何質疑傳統社會關係。",
+      "zh-CN": "解释民国成立后知识分子为何质疑传统社会关系。"
+    },
+    "paragraph": {
+      "en": "The fall of the monarchy left habits of deference inside families and schools largely intact. Chen Duxiu used New Youth from 1915 to appeal directly to young readers capable of independent judgement. Hu Shi’s advocacy of vernacular writing widened the potential readership beyond those trained in classical composition. Debate over marriage and obedience therefore had a political purpose. A republic dependent on active citizens seemed insecure if children learned unquestioning submission long before they encountered a ballot.",
+      "zh-HK": "帝制雖終，家庭和學校服從尊長的習慣仍在。1915年陳獨秀創辦《青年雜誌》，後改稱《新青年》，號召青年獨立判斷。胡適倡白話文，潛在讀者擴至未受古文訓練的人。婚姻和服從之爭有政治目的。兒童若在接觸選票前便學會盲從，依靠積極公民的共和制度便難穩固。",
+      "zh-CN": "帝制虽终，家庭和学校服从尊长的习惯仍在。1915年陈独秀创办《青年杂志》，后改称《新青年》，号召青年独立判断。胡适倡白话文，潜在读者扩至未受古文训练的人。婚姻和服从之争有政治目的。儿童若在接触选票前便学会盲从，依靠积极公民的共和制度便难稳固。"
+    }
+  },
+  {
+    "id": "p12",
+    "unit": "republic",
+    "refs": [
+      "republic-4",
+      "republic-5"
+    ],
+    "question": {
+      "en": "How far did war with Japan undermine the Nationalist government’s chances of surviving the civil war?",
+      "zh-HK": "抗日戰爭在多大程度上削弱國民政府在內戰中生存的機會？",
+      "zh-CN": "抗日战争在多大程度上削弱国民政府在内战中生存的机会？"
+    },
+    "paragraph": {
+      "en": "Moving inland after 1937 preserved a national government at Chongqing but cut it off from much coastal customs revenue. Financing a long war through currency issue contributed to inflation. Communist forces expanded rural organisation behind Japanese lines while Nationalist armies bore major conventional campaigns. These uneven burdens shaped the balance in 1945. They left room for choice, as subsequent currency policy, deployment in Manchuria and the treatment of civilians decided whether military resources could secure political support.",
+      "zh-HK": "1937年後內遷保住重慶國民政府，卻失去大量沿海關稅。發鈔應付長期戰費加劇通脹。共軍在敵後擴展農村組織，國軍負擔大型正面戰役。負擔差異影響1945年力量對比。其後貨幣政策、東北部署及對待平民方式仍決定軍事資源能否換取政治支持。",
+      "zh-CN": "1937年后内迁保住重庆国民政府，却失去大量沿海关税。发钞应付长期战费加剧通胀。共军在敌后扩展农村组织，国军负担大型正面战役。负担差异影响1945年力量对比。其后货币政策、东北部署及对待平民方式仍决定军事资源能否换取政治支持。"
+    }
+  },
+  {
+    "id": "p13",
+    "unit": "mao",
+    "refs": [
+      "mao-1",
+      "mao-2"
+    ],
+    "question": {
+      "en": "How revolutionary were changes to family life in China between 1949 and 1956?",
+      "zh-HK": "1949至56年中國家庭生活的改變有多大革命性？",
+      "zh-CN": "1949至56年中国家庭生活的改变有多大革命性？"
+    },
+    "paragraph": {
+      "en": "The 1950 Marriage Law established free choice of partner and challenged arranged marriage. A woman seeking divorce could now appeal to an authority outside the household. Village implementation depended on cadres who might share neighbours’ concern for family stability or agricultural work. Land redistribution and subsequent cooperatives also shifted the economic basis of family decisions. Formal rights changed rapidly. The ability to exercise them depended on local enforcement and whether a person could support a household independently.",
+      "zh-HK": "1950年《婚姻法》確立婚姻自主，挑戰包辦婚姻。婦女求離婚可訴諸家庭以外權威。鄉村執行靠幹部，他們可能同樣關注家庭穩定或農務。土改及隨後合作化亦改變家庭決策的經濟基礎。法定權利迅速改變，能否行使則視乎地方執法及個人能否獨立維生。",
+      "zh-CN": "1950年《婚姻法》确立婚姻自主，挑战包办婚姻。妇女求离婚可诉诸家庭以外权威。乡村执行靠干部，他们可能同样关注家庭稳定或农务。土改及随后合作化亦改变家庭决策的经济基础。法定权利迅速改变，能否行使则视乎地方执法及个人能否独立维生。"
+    }
+  },
+  {
+    "id": "p14",
+    "unit": "mao",
+    "refs": [
+      "mao-2",
+      "mao-4"
+    ],
+    "question": {
+      "en": "Compare the methods of industrialisation used in China in 1953–57 and 1958–60.",
+      "zh-HK": "比較中國1953至57年與1958至60年的工業化方法。",
+      "zh-CN": "比较中国1953至57年与1958至60年的工业化方法。"
+    },
+    "paragraph": {
+      "en": "Soviet assistance during the First Five-Year Plan included designs, equipment and technical training for large projects such as the Anshan steel complex. The Great Leap sought to supplement modern plants with mass participation in small furnaces. Local output targets encouraged cadres to count metal regardless of its usefulness and diverted labour during harvests. Both strategies prioritised heavy industry. Their different treatment of technical expertise helps explain why an apparent increase in tonnage could accompany a decline in usable goods.",
+      "zh-HK": "第一個五年計劃期間蘇聯為鞍鋼等大型工程提供設計、設備及技術訓練。大躍進鼓勵群眾用小爐補充現代工廠。地方產量指標令幹部不問金屬是否適用便計入產量，又在收割時抽調勞力。兩者同重重工業。對專業知識態度不同，解釋為何噸數表面上升而可用產品反減。",
+      "zh-CN": "第一个五年计划期间苏联为鞍钢等大型工程提供设计、设备及技术训练。大跃进鼓励群众用小炉补充现代工厂。地方产量指标令干部不问金属是否适用便计入产量，又在收割时抽调劳力。两者同重重工业。对专业知识态度不同，解释为何吨数表面上升而可用产品反减。"
+    }
+  },
+  {
+    "id": "p15",
+    "unit": "mao",
+    "refs": [
+      "mao-3",
+      "mao-5"
+    ],
+    "question": {
+      "en": "Assess the consequences of political campaigns for expertise in China between 1957 and 1976.",
+      "zh-HK": "評價1957至76年間政治運動對中國專業知識發展的後果。",
+      "zh-CN": "评价1957至76年间政治运动对中国专业知识发展的后果。"
+    },
+    "paragraph": {
+      "en": "The Anti-Rightist Campaign raised the personal cost of challenging a superior’s technical assumptions. During the Cultural Revolution attacks on teachers and disruption of entrance examinations affected the next generation as well. Universities gradually admitted worker-peasant-soldier students through recommendation, opening doors for some with practical experience. Yet selection now rewarded political credentials and local endorsement. Campaigns altered both the willingness of specialists to speak and the means by which new specialists acquired recognised qualifications.",
+      "zh-HK": "反右運動提高質疑上級技術假設的個人代價。文革期間教師受衝擊及升學試中斷，影響下一代。大學逐漸以推薦招收工農兵學員，部分有實務經驗者獲機會。可是甄選重政治條件及地方推薦。政治運動既影響專家發言意願，也改變培養專才及認可資格的途徑。",
+      "zh-CN": "反右运动提高质疑上级技术假设的个人代价。文革期间教师受冲击及升学试中断，影响下一代。大学逐渐以推荐招收工农兵学员，部分有实务经验者获机会。可是甄选重政治条件及地方推荐。政治运动既影响专家发言意愿，也改变培养专才及认可资格的途径。"
+    }
+  },
+  {
+    "id": "p16",
+    "unit": "reform",
+    "refs": [
+      "reform-1",
+      "reform-2"
+    ],
+    "question": {
+      "en": "Was rural reform after 1978 a revolution from below?",
+      "zh-HK": "1978年後農村改革是否一場由下而上的革命？",
+      "zh-CN": "1978年后农村改革是否一场由下而上的革命？"
+    },
+    "paragraph": {
+      "en": "In Xiaogang, Anhui, households divided work and assumed responsibility for deliveries in 1978, hoping to keep more of what extra effort produced. Similar experiments could have been reversed as violations of collective practice. Provincial protection and the central rural policy documents of the early 1980s gave families confidence that contracts would continue. Villagers supplied a working solution. Official recognition changed the risk of adopting it, helping explain why a local initiative spread across very different rural regions.",
+      "zh-HK": "1978年安徽小崗農戶分工包產，承擔交售責任，希望保留更多額外勞動所得。類似試驗原可因違背集體做法被取消。省級保護及1980年代初中央農村政策文件令家庭相信合約能延續。村民提供可行辦法，官方承認改變採用風險，促使地方倡議傳至不同農區。",
+      "zh-CN": "1978年安徽小岗农户分工包产，承担交售责任，希望保留更多额外劳动所得。类似试验原可因违背集体做法被取消。省级保护及1980年代初中央农村政策文件令家庭相信合约能延续。村民提供可行办法，官方承认改变采用风险，促使地方倡议传至不同农区。"
+    }
+  },
+  {
+    "id": "p17",
+    "unit": "reform",
+    "refs": [
+      "reform-2",
+      "reform-4"
+    ],
+    "question": {
+      "en": "Did the growth of private enterprise explain all the employment changes of the reform era?",
+      "zh-HK": "私營企業增長能否解釋改革時期所有就業轉變？",
+      "zh-CN": "私营企业增长能否解释改革时期所有就业转变？"
+    },
+    "paragraph": {
+      "en": "Township and village enterprises absorbed workers released from farming. Many were nominally collective and benefited from local government access to credit, land and contracts. Their variety makes it hazardous to count every job outside a state factory as private employment. In the 1990s restructuring also removed benefits once supplied through urban work units. For a laid-off worker, losing subsidised housing or medical cover could matter as much as finding a new employer.",
+      "zh-HK": "鄉鎮企業吸納離農勞工，許多名義上屬集體，受惠於地方政府取得信貸、土地和合約的能力。形式多樣，不能把國營工廠外每份工作都算作私營。1990年代重組亦削減城市單位福利。對下崗工人，失去補貼住房或醫療保障的影響可媲美另覓僱主。",
+      "zh-CN": "乡镇企业吸纳离农劳工，许多名义上属集体，受惠于地方政府取得信贷、土地和合约的能力。形式多样，不能把国营工厂外每份工作都算作私营。1990年代重组亦削减城市单位福利。对下岗工人，失去补贴住房或医疗保障的影响可媲美另觅雇主。"
+    }
+  },
+  {
+    "id": "p18",
+    "unit": "reform",
+    "refs": [
+      "reform-3",
+      "reform-5"
+    ],
+    "question": {
+      "en": "Assess the importance of Hong Kong to China’s opening before 2000.",
+      "zh-HK": "評價2000年前香港對中國開放的重要性。",
+      "zh-CN": "评价2000年前香港对中国开放的重要性。"
+    },
+    "paragraph": {
+      "en": "A Hong Kong exporter could provide designs, imported components and customer contacts while a Guangdong partner supplied premises and labour. This arrangement gave mainland producers access to orders without waiting to build their own international sales networks. Shenzhen benefited particularly from proximity. The decision to develop Pudong in 1990 showed that Beijing also wanted a gateway drawing on Shanghai’s industrial and financial base. Hong Kong was especially important in the early transfer of commercial knowledge, while alternative centres subsequently grew.",
+      "zh-HK": "香港出口商可提供設計、進口零件及客戶網絡，廣東夥伴供應廠房和勞力。內地生產者毋須等到自建國際銷售網便可接單，深圳近港尤其受惠。1990年決定開發浦東，顯示北京也希望利用上海工商金融基礎另建門戶。香港尤其有助早期轉移商業知識，其後其他中心亦成長。",
+      "zh-CN": "香港出口商可提供设计、进口零件及客户网络，广东伙伴供应厂房和劳力。内地生产者毋须等到自建国际销售网便可接单，深圳近港尤其受惠。1990年决定开发浦东，显示北京也希望利用上海工商金融基础另建门户。香港尤其有助早期转移商业知识，其后其他中心亦成长。"
+    }
+  },
+  {
+    "id": "p19",
+    "unit": "japan",
+    "refs": [
+      "japan-1",
+      "japan-2"
+    ],
+    "question": {
+      "en": "Did the expansion of the electorate stabilise Japanese party politics in the 1920s?",
+      "zh-HK": "1920年代選民增加有否穩定日本政黨政治？",
+      "zh-CN": "1920年代选民增加有否稳定日本政党政治？"
+    },
+    "paragraph": {
+      "en": "The 1925 reform removed the tax qualification for adult male voters aged at least twenty-five. The enlarged electorate first voted in a general election in 1928. Parties had to maintain wider local organisations and finance campaigning, encouraging relationships with wealthy patrons that opponents could denounce as corruption. The Peace Preservation Law of 1925 narrowed the space for radical alternatives. Participation expanded faster than public confidence in how parties represented new interests.",
+      "zh-HK": "1925年改革取消年滿二十五歲男性選民的納稅資格限制。擴大的選民群於1928年首次參加大選。政黨須維持更廣地方組織及籌措競選經費，與富商關係易被對手指為腐敗。1925年《治安維持法》又壓縮激進選擇空間。參與擴大快於公眾對政黨代表新利益的信心。",
+      "zh-CN": "1925年改革取消年满二十五岁男性选民的纳税资格限制。扩大的选民群于1928年首次参加大选。政党须维持更广地方组织及筹措竞选经费，与富商关系易被对手指为腐败。1925年《治安维持法》又压缩激进选择空间。参与扩大快于公众对政党代表新利益的信心。"
+    }
+  },
+  {
+    "id": "p20",
+    "unit": "japan",
+    "refs": [
+      "japan-2",
+      "japan-4"
+    ],
+    "question": {
+      "en": "How important was rural hardship to the appeal of military solutions in Japan?",
+      "zh-HK": "農村困境對日本軍事方案的吸引力有多重要？",
+      "zh-CN": "农村困境对日本军事方案的吸引力有多重要？"
+    },
+    "paragraph": {
+      "en": "When American demand for raw silk collapsed during the Depression, households raising silkworms lost cash needed to pay debts and purchase goods. Conscription brought stories of village distress into the barracks. Officers could present expansion in Manchuria as a route to land, markets and national revival. That appeal helped justify action already favoured by military planners protecting railway and strategic interests. Hardship helps explain sympathy for expansion more directly than the decision to stage the Mukden Incident.",
+      "zh-HK": "大蕭條時美國生絲需求驟減，養蠶家庭失去還債和購物的現金。徵兵使農村苦況傳入軍營。軍官可把擴張滿洲包裝成取得土地、市場和振興國家的出路，為原已關注鐵路及戰略權益的軍方計劃辯護。困境較直接解釋同情擴張，較難解釋策動九一八事變的決定。",
+      "zh-CN": "大萧条时美国生丝需求骤减，养蚕家庭失去还债和购物的现金。征兵使农村苦况传入军营。军官可把扩张满洲包装成取得土地、市场和振兴国家的出路，为原已关注铁路及战略权益的军方计划辩护。困境较直接解释同情扩张，较难解释策动九一八事变的决定。"
+    }
+  },
+  {
+    "id": "p21",
+    "unit": "japan",
+    "refs": [
+      "japan-3",
+      "japan-5"
+    ],
+    "question": {
+      "en": "Explain the change in Japan’s relations with the Western powers from the Washington Conference to the Tripartite Pact.",
+      "zh-HK": "解釋從華盛頓會議至三國同盟條約期間日本與西方列強關係的改變。",
+      "zh-CN": "解释从华盛顿会议至三国同盟条约期间日本与西方列强关系的改变。"
+    },
+    "paragraph": {
+      "en": "Acceptance of the Nine-Power Treaty in 1922 committed Japan to respect Chinese territorial integrity and equal commercial opportunity. Recognition of Manchukuo and withdrawal from the League undermined confidence in those commitments. By 1940 joining Germany and Italy offered a way to deter American interference while European powers were occupied at home. It also encouraged Washington to interpret Japanese moves in Asia as part of a wider threat. An alliance intended to discourage intervention deepened the suspicion behind it.",
+      "zh-HK": "1922年日本接受《九國公約》，承諾尊重中國領土完整及商業機會均等。承認滿洲國和退出國聯削弱承諾可信性。1940年乘歐洲列強忙於本土戰事與德意結盟，希望阻嚇美國干預，卻使華府把日本在亞洲行動視為更廣泛威脅的一環。旨在阻嚇干預的同盟加深猜疑。",
+      "zh-CN": "1922年日本接受《九国公约》，承诺尊重中国领土完整及商业机会均等。承认满洲国和退出国联削弱承诺可信性。1940年乘欧洲列强忙于本土战事与德意结盟，希望阻吓美国干预，却使华府把日本在亚洲行动视为更广泛威胁的一环。旨在阻吓干预的同盟加深猜疑。"
+    }
+  },
+  {
+    "id": "p22",
+    "unit": "growth",
+    "refs": [
+      "growth-1",
+      "growth-2"
+    ],
+    "question": {
+      "en": "How far was the occupation of Japan consistent in its aims from 1945 to 1952?",
+      "zh-HK": "1945至52年佔領日本的目標前後有多一致？",
+      "zh-CN": "1945至52年占领日本的目标前后有多一致？"
+    },
+    "paragraph": {
+      "en": "Early purges and encouragement of trade unions sought to weaken groups associated with wartime mobilisation. Concern about communist influence and economic instability then shifted priorities. Occupation authorities prevented the planned general strike of February 1947. The Korean War accelerated the establishment of a National Police Reserve in 1950 despite constitutional renunciation of war. Civilian institutions survived the shift. The main change lay in how far reform could proceed when it conflicted with rebuilding a reliable American partner.",
+      "zh-HK": "初期整肅及鼓勵工會旨在削弱戰時動員勢力。憂慮共產主義影響及經濟不穩令重點改變。佔領當局阻止1947年二月大罷工。雖然憲法放棄戰爭，韓戰仍加速1950年成立警察預備隊。文官制度得以保留。主要轉變是改革與重建可靠美國夥伴衝突時可以走多遠。",
+      "zh-CN": "初期整肃及鼓励工会旨在削弱战时动员势力。忧虑共产主义影响及经济不稳令重点改变。占领当局阻止1947年二月大罢工。虽然宪法放弃战争，韩战仍加速1950年成立警察预备队。文官制度得以保留。主要转变是改革与重建可靠美国伙伴冲突时可以走多远。"
+    }
+  },
+  {
+    "id": "p23",
+    "unit": "growth",
+    "refs": [
+      "growth-3",
+      "growth-4"
+    ],
+    "question": {
+      "en": "Assess the economic importance of the 1973 oil crisis to Japan.",
+      "zh-HK": "評估1973年石油危機對日本經濟的重要性。",
+      "zh-CN": "评估1973年石油危机对日本经济的重要性。"
+    },
+    "paragraph": {
+      "en": "An economy importing most of its fuel faced higher costs throughout steel, transport and petrochemicals. The shock contributed to a contraction in 1974 and sharpened incentives to conserve energy. Investment in efficient production and smaller cars later helped Japanese firms compete abroad. Slower growth also reflected the diminishing returns from rebuilding and catching up technologically. The crisis accelerated a change in industrial priorities whose long-term causes extended beyond the oil market.",
+      "zh-HK": "日本大部分燃料靠進口，鋼鐵、運輸及石化成本齊升。衝擊促成1974年經濟收縮，增強節能誘因。其後投資高效生產及小型汽車有助海外競爭。增長放慢亦因重建和追趕技術的收益遞減。危機加速工業重點轉變，長期成因超越石油市場。",
+      "zh-CN": "日本大部分燃料靠进口，钢铁、运输及石化成本齐升。冲击促成1974年经济收缩，增强节能诱因。其后投资高效生产及小型汽车有助海外竞争。增长放慢亦因重建和追赶技术的收益递减。危机加速工业重点转变，长期成因超越石油市场。"
+    }
+  },
+  {
+    "id": "p24",
+    "unit": "growth",
+    "refs": [
+      "growth-2",
+      "growth-5"
+    ],
+    "question": {
+      "en": "“Normalisation brought governments closer than peoples.” Discuss Japanese relations with its neighbours to 2000.",
+      "zh-HK": "「邦交正常化使政府比人民更接近。」就截至2000年日本與鄰國關係討論。",
+      "zh-CN": "「邦交正常化使政府比人民更接近。」就截至2000年日本与邻国关系讨论。"
+    },
+    "paragraph": {
+      "en": "Japan’s 1965 agreements with South Korea linked diplomatic recognition to grants and loans, helping finance infrastructure and industrial projects. The two governments could pursue strategic cooperation while individual victims disputed whether their experiences had received adequate recognition. In 1998 the Kim Dae-jung and Obuchi declaration coupled an apology for colonial rule with plans for exchange. That initiative showed how official diplomacy could encourage cultural contact, although its very necessity exposed the limits of the earlier settlement.",
+      "zh-HK": "1965年日韓協議把外交承認與贈款及貸款連結，協助基建和工業計劃。兩國政府可戰略合作，個別受害人仍質疑經歷有否充分獲承認。1998年金大中與小淵惠三宣言把殖民統治道歉與交流計劃結合。官方外交可推動文化接觸，但須再倡議亦反映早期協議的局限。",
+      "zh-CN": "1965年日韩协议把外交承认与赠款及贷款连结，协助基建和工业计划。两国政府可战略合作，个别受害人仍质疑经历有否充分获承认。1998年金大中与小渊惠三宣言把殖民统治道歉与交流计划结合。官方外交可推动文化接触，但须再倡议亦反映早期协议的局限。"
+    }
+  },
+  {
+    "id": "p25",
+    "unit": "asean",
+    "refs": [
+      "asean-1",
+      "asean-2"
+    ],
+    "question": {
+      "en": "How far did Japanese occupation hasten Indonesian independence?",
+      "zh-HK": "日本佔領在多大程度上加快印尼獨立？",
+      "zh-CN": "日本占领在多大程度上加快印尼独立？"
+    },
+    "paragraph": {
+      "en": "The collapse of Dutch rule in 1942 damaged the image of European invincibility. Japan needed Indonesian cooperation and allowed Sukarno and Hatta access to mass audiences. The Japanese-sponsored PETA forces supplied military experience later useful in resistance. Forced labour and requisitions also made occupation deeply unpopular. Japan’s surrender created an opening that Indonesian youths pressed leaders to use immediately. Occupation changed the resources available to nationalists, while the timing of proclamation reflected Indonesian decisions.",
+      "zh-HK": "1942年荷蘭統治崩潰打擊歐洲無敵形象。日本需要印尼合作，讓蘇加諾、哈達接觸群眾。日方扶植的鄉土防衞義勇軍提供日後抵抗所用軍事經驗。強迫勞動與徵用亦令佔領不得人心。日本投降帶來機會，青年催促領袖立即行動。佔領改變民族主義者可用資源，宣告時間則反映印尼人的決定。",
+      "zh-CN": "1942年荷兰统治崩溃打击欧洲无敌形象。日本需要印尼合作，让苏加诺、哈达接触群众。日方扶植的乡土防衞义勇军提供日后抵抗所用军事经验。强迫劳动与征用亦令占领不得人心。日本投降带来机会，青年催促领袖立即行动。占领改变民族主义者可用资源，宣告时间则反映印尼人的决定。"
+    }
+  },
+  {
+    "id": "p26",
+    "unit": "asean",
+    "refs": [
+      "asean-2",
+      "asean-3"
+    ],
+    "question": {
+      "en": "Compare the influence of communist insurgency on British and French withdrawal from Southeast Asia.",
+      "zh-HK": "比較共產黨武裝鬥爭對英法撤出東南亞的影響。",
+      "zh-CN": "比较共产党武装斗争对英法撤出东南亚的影响。"
+    },
+    "paragraph": {
+      "en": "In Malaya the Emergency from 1948 encouraged Britain to isolate guerrillas through resettlement while cultivating politicians who could govern after independence. The Alliance victory in the 1955 federal election demonstrated a constitutional route to office. In Indochina the Viet Minh combined a claim to national leadership with an army able to defeat the French at Dien Bien Phu in 1954. Britain could transfer power to opponents of the insurgency. France had to negotiate with its military adversary.",
+      "zh-HK": "1948年起馬來亞緊急狀態促使英國以遷村孤立游擊隊，同時培養獨立後可管治的政客。聯盟在1955年聯邦選舉勝出，顯示可循憲政掌權。印度支那的越盟兼具民族領導訴求及軍力，1954年於奠邊府擊敗法軍。英國可把權力交予反對叛亂者，法國則須與軍事對手談判。",
+      "zh-CN": "1948年起马来亚紧急状态促使英国以迁村孤立游击队，同时培养独立后可管治的政客。联盟在1955年联邦选举胜出，显示可循宪政掌权。印度支那的越盟兼具民族领导诉求及军力，1954年于奠边府击败法军。英国可把权力交予反对叛乱者，法国则须与军事对手谈判。"
+    }
+  },
+  {
+    "id": "p27",
+    "unit": "asean",
+    "refs": [
+      "asean-4",
+      "asean-5"
+    ],
+    "question": {
+      "en": "Why did ASEAN membership widen so rapidly in the 1990s?",
+      "zh-HK": "為何東盟成員在1990年代迅速增加？",
+      "zh-CN": "为何东盟成员在1990年代迅速增加？"
+    },
+    "paragraph": {
+      "en": "The conflict over Cambodia had placed ASEAN governments and Vietnam on opposite sides of a regional dispute. Vietnamese withdrawal in 1989 and the Paris agreements of 1991 reduced that obstacle. Vietnam joined in 1995, Laos and Myanmar in 1997 and Cambodia in 1999. Consensus and restraint on interference allowed states with unlike domestic systems to participate. The end of confrontation opened negotiations, while the organisation’s limited political conditions made actual accession easier.",
+      "zh-HK": "柬埔寨衝突令東盟各國與越南對立。1989年越軍撤走及1991年巴黎協議減少障礙。越南於1995年加入，老撾和緬甸於1997年，柬埔寨於1999年加入。共識決策和克制干預讓不同政體參與。對抗結束開啟談判，組織政治條件有限則便利正式加入。",
+      "zh-CN": "柬埔寨冲突令东盟各国与越南对立。1989年越军撤走及1991年巴黎协议减少障碍。越南于1995年加入，老挝和缅甸于1997年，柬埔寨于1999年加入。共识决策和克制干预让不同政体参与。对抗结束开启谈判，组织政治条件有限则便利正式加入。"
+    }
+  },
+  {
+    "id": "p28",
+    "unit": "july",
+    "refs": [
+      "july-1",
+      "july-3"
+    ],
+    "question": {
+      "en": "“Colonial settlements strengthened alliances more effectively than military threats did.” Assess British diplomacy, 1898–1911.",
+      "zh-HK": "「解決殖民爭端較軍事威脅更能鞏固結盟。」評價1898至1911年英國外交。",
+      "zh-CN": "「解决殖民争端较军事威胁更能巩固结盟。」评价1898至1911年英国外交。"
+    },
+    "paragraph": {
+      "en": "The Fashoda confrontation in 1898 showed how easily British and French ambitions in Africa could collide. The 1904 Entente settled several disputes, allowing France greater freedom in Morocco while accepting British predominance in Egypt. This removed reasons for fighting each other. German challenges in Morocco then encouraged military conversations and diplomatic support. Colonial bargains explain why rapprochement became possible. Repeated threats explain why officials began to consider how the two states might fight together.",
+      "zh-HK": "1898年法紹達對峙顯示英法在非洲利益容易衝突。1904年協約處理多項爭端，法國在摩洛哥有較大自由，亦承認英國在埃及的優勢。兩國交戰誘因減少。德國在摩洛哥挑戰再促進軍事磋商與外交支持。殖民交易解釋修好可能，接連威脅解釋官員為何開始考慮聯合作戰。",
+      "zh-CN": "1898年法绍达对峙显示英法在非洲利益容易冲突。1904年协约处理多项争端，法国在摩洛哥有较大自由，亦承认英国在埃及的优势。两国交战诱因减少。德国在摩洛哥挑战再促进军事磋商与外交支持。殖民交易解释修好可能，接连威胁解释官员为何开始考虑联合作战。"
+    }
+  },
+  {
+    "id": "p29",
+    "unit": "july",
+    "refs": [
+      "july-2",
+      "july-5"
+    ],
+    "question": {
+      "en": "How far did Germany’s naval programme account for British entry into the First World War?",
+      "zh-HK": "德國海軍計劃可在多大程度上解釋英國參加一戰？",
+      "zh-CN": "德国海军计划可在多大程度上解释英国参加一战？"
+    },
+    "paragraph": {
+      "en": "Tirpitz hoped that a costly battle against a German fleet would make Britain accommodate German ambitions. Britain instead concentrated more ships in home waters. Naval conversations with France encouraged a division of labour under which France concentrated in the Mediterranean, making the security of its Channel coast a British concern. Cabinet disagreement persisted in July 1914. The invasion of Belgium supplied an immediate legal and political case for intervention that shipbuilding alone had failed to create.",
+      "zh-HK": "提爾皮茨希望英國因與德艦作戰代價高而遷就德國。英國反把更多戰艦集中本土。英法海軍磋商促成分工，法國集中地中海，英國因而關注法國海峽沿岸安全。1914年七月英國內閣仍有分歧。比利時遭入侵提供了單憑造艦未能產生的即時法律及政治參戰理由。",
+      "zh-CN": "提尔皮茨希望英国因与德舰作战代价高而迁就德国。英国反把更多战舰集中本土。英法海军磋商促成分工，法国集中地中海，英国因而关注法国海峡沿岸安全。1914年七月英国内阁仍有分歧。比利时遭入侵提供了单凭造舰未能产生的即时法律及政治参战理由。"
+    }
+  },
+  {
+    "id": "p30",
+    "unit": "july",
+    "refs": [
+      "july-4",
+      "july-5"
+    ],
+    "question": {
+      "en": "Assess Serbia’s responsibility for the July Crisis of 1914.",
+      "zh-HK": "評價塞爾維亞對1914年七月危機的責任。",
+      "zh-CN": "评价塞尔维亚对1914年七月危机的责任。"
+    },
+    "paragraph": {
+      "en": "Bosnian Serb conspirators benefited from contacts with individuals linked to Serbian military intelligence. That connection made Austrian demands for action understandable, but complicity by particular officers cannot establish that the Serbian cabinet ordered assassination. Serbia accepted many demands while resisting participation by Austrian officials in its judicial inquiry. Vienna chose war despite opportunities for further discussion and after securing German support. Distinguishing conspirators, cabinet and foreign governments prevents responsibility for an assassination from becoming responsibility for every subsequent decision.",
+      "zh-HK": "波斯尼亞塞族密謀者得與塞國軍事情報部門有關人士協助，奧方要求行動有其原因。但個別軍官涉事未能證明塞國內閣下令行刺。塞國接受多項要求，卻反對奧方官員參與司法調查。維也納取得德國支持後仍有商議餘地卻選擇開戰。須分開密謀者、內閣及各國，免把行刺責任等同其後每項決定的責任。",
+      "zh-CN": "波斯尼亚塞族密谋者得与塞国军事情报部门有关人士协助，奥方要求行动有其原因。但个别军官涉事未能证明塞国内阁下令行刺。塞国接受多项要求，却反对奥方官员参与司法调查。维也纳取得德国支持后仍有商议余地却选择开战。须分开密谋者、内阁及各国，免把行刺责任等同其后每项决定的责任。"
+    }
+  },
+  {
+    "id": "p31",
+    "unit": "versailles",
+    "refs": [
+      "versailles-1",
+      "versailles-3"
+    ],
+    "question": {
+      "en": "Did the Paris settlement apply self-determination consistently in central Europe?",
+      "zh-HK": "巴黎和會在中歐是否一致實行民族自決？",
+      "zh-CN": "巴黎和会在中欧是否一致实行民族自决？"
+    },
+    "paragraph": {
+      "en": "In Upper Silesia a plebiscite in 1921 offered a direct vote, though mixed settlement and the location of mines complicated division between Poland and Germany. The new Czechoslovak state inherited the historic Bohemian frontier and a large German-speaking population. Strategic mountains and industrial districts mattered to its viability. The contrast shows that nationality influenced the creation of states while economic resources, defence and the difficulty of drawing a clean linguistic boundary shaped their exact borders.",
+      "zh-HK": "上西里西亞於1921年公投，居民可直接表態，惟雜居與礦場位置使波德分割複雜。新捷克斯洛伐克承繼波希米亞舊界，境內有大量德語人口。山區防線及工業區關乎生存。對比可見民族原則影響建國，資源、國防及難劃清語界則決定具體邊界。",
+      "zh-CN": "上西里西亚于1921年公投，居民可直接表态，惟杂居与矿场位置使波德分割复杂。新捷克斯洛伐克承继波希米亚旧界，境内有大量德语人口。山区防线及工业区关乎生存。对比可见民族原则影响建国，资源、国防及难划清语界则决定具体边界。"
+    }
+  },
+  {
+    "id": "p32",
+    "unit": "versailles",
+    "refs": [
+      "versailles-2",
+      "versailles-4"
+    ],
+    "question": {
+      "en": "How important was dependence on American credit in weakening the Weimar Republic?",
+      "zh-HK": "依靠美國信貸對削弱威瑪共和國有多重要？",
+      "zh-CN": "依靠美国信贷对削弱威玛共和国有多重要？"
+    },
+    "paragraph": {
+      "en": "German borrowers often financed long projects with loans that could be recalled at short notice. After 1929 the loss of foreign credit threatened banks and firms simultaneously. Brüning responded to falling revenue with cuts and higher taxes, weakening demand further. As parliamentary coalitions failed, presidential emergency decrees became routine. Credit dependence explains the severity of the shock. The use of emergency government helps explain why a banking and employment crisis became a constitutional one.",
+      "zh-HK": "德國借款者常以可短期收回的貸款支付長期工程。1929年後外資抽走，同時威脅銀行和企業。布呂寧以削支加稅應付收入下降，需求更弱。議會聯盟瓦解，總統緊急法令日趨普遍。信貸依賴解釋衝擊程度，緊急管治解釋銀行與就業危機如何成為憲政危機。",
+      "zh-CN": "德国借款者常以可短期收回的贷款支付长期工程。1929年后外资抽走，同时威胁银行和企业。布吕宁以削支加税应付收入下降，需求更弱。议会联盟瓦解，总统紧急法令日趋普遍。信贷依赖解释冲击程度，紧急管治解释银行与就业危机如何成为宪政危机。"
+    }
+  },
+  {
+    "id": "p33",
+    "unit": "versailles",
+    "refs": [
+      "versailles-3",
+      "versailles-5"
+    ],
+    "question": {
+      "en": "Was 1936 a more important turning point in European security than 1938?",
+      "zh-HK": "1936年是否比1938年更能標誌歐洲安全的轉捩點？",
+      "zh-CN": "1936年是否比1938年更能标志欧洲安全的转捩点？"
+    },
+    "paragraph": {
+      "en": "Remilitarising the Rhineland in March 1936 violated both Versailles and Locarno. France could no longer rely on an undefended zone when considering action in support of eastern allies. The absence of a military response also strengthened Hitler’s confidence in taking further risks. Munich in 1938 cost Czechoslovakia heavily fortified frontier positions. That sacrifice had greater immediate impact on one country, while the earlier change had already weakened the credibility of several French commitments at once.",
+      "zh-HK": "1936年三月萊茵區重駐軍隊違反凡爾賽及羅加諾安排。法國考慮援助東方盟友時不能再倚靠非武裝區。欠缺軍事回應亦增加希特拉再冒險的信心。1938年慕尼黑協定使捷克斯洛伐克失去重要邊防工事。後者對一國即時影響較大，前者卻早已同時削弱法國多項承諾的可信性。",
+      "zh-CN": "1936年三月莱茵区重驻军队违反凡尔赛及罗加诺安排。法国考虑援助东方盟友时不能再倚靠非武装区。欠缺军事回应亦增加希特拉再冒险的信心。1938年慕尼黑协定使捷克斯洛伐克失去重要边防工事。后者对一国即时影响较大，前者却早已同时削弱法国多项承诺的可信性。"
+    }
+  },
+  {
+    "id": "p34",
+    "unit": "wars",
+    "refs": [
+      "wars-1",
+      "wars-2"
+    ],
+    "question": {
+      "en": "How far did the home front decide the outcome of the First World War?",
+      "zh-HK": "後方在多大程度上決定一戰結果？",
+      "zh-CN": "后方在多大程度上决定一战结果？"
+    },
+    "paragraph": {
+      "en": "The British blockade tightened pressure on German imports of food and fertiliser. Poor harvests aggravated shortages during the turnip winter of 1916–17. In Russia transport breakdown and queues helped turn war weariness into demonstrations and mutiny. Germany continued fighting after Russia withdrew, showing that scarcity alone had no fixed political result. The exhaustion of German reserves after the spring offensives of 1918 and Allied counterattacks made continued domestic sacrifice particularly hard to justify.",
+      "zh-HK": "英國封鎖令德國糧食與肥料進口受壓。歉收加劇1916至17年蕪菁之冬的短缺。俄國運輸失靈與排隊令厭戰轉化成示威及兵變。俄國退出後德國仍作戰，可見短缺無固定政治結果。1918年春季攻勢耗盡德軍後備力量，加上協約國反攻，繼續要求後方犧牲更難自圓其說。",
+      "zh-CN": "英国封锁令德国粮食与肥料进口受压。歉收加剧1916至17年芜菁之冬的短缺。俄国运输失灵与排队令厌战转化成示威及兵变。俄国退出后德国仍作战，可见短缺无固定政治结果。1918年春季攻势耗尽德军后备力量，加上协约国反攻，继续要求后方牺牲更难自圆其说。"
+    }
+  },
+  {
+    "id": "p35",
+    "unit": "wars",
+    "refs": [
+      "wars-1",
+      "wars-3"
+    ],
+    "question": {
+      "en": "Compare the importance of logistics in the defeat of Germany in the two world wars.",
+      "zh-HK": "比較後勤對兩次世界大戰德國戰敗的重要性。",
+      "zh-CN": "比较后勤对两次世界大战德国战败的重要性。"
+    },
+    "paragraph": {
+      "en": "Railways delivered men and shells to the Western Front faster than attackers could move supplies across cratered ground. In 1918 German advances extended these fragile connections as Allied armies benefited from American reinforcement. In the Soviet Union distances were far greater. At Stalingrad the Luftwaffe failed to supply an encircled army by air after Soviet attacks on its flanks. In both wars tactical success became precarious once forces moved beyond the transport network sustaining them.",
+      "zh-HK": "鐵路運人員炮彈至西線，速度快於進攻者跨越彈坑補給。1918年德軍推進拉長脆弱補給線，協約國則獲美軍增援。蘇聯戰場距離更遠。蘇軍攻擊兩翼後，德國空軍無法空運足夠物資予史太林格勒被圍軍隊。兩戰中部隊一旦超出運輸網支援範圍，戰術成果便難保。",
+      "zh-CN": "铁路运人员炮弹至西线，速度快于进攻者跨越弹坑补给。1918年德军推进拉长脆弱补给线，协约国则获美军增援。苏联战场距离更远。苏军攻击两翼后，德国空军无法空运足够物资予史太林格勒被围军队。两战中部队一旦超出运输网支援范围，战术成果便难保。"
+    }
+  },
+  {
+    "id": "p36",
+    "unit": "wars",
+    "refs": [
+      "wars-4",
+      "wars-5"
+    ],
+    "question": {
+      "en": "Did the end of the Second World War create a new basis for holding individuals responsible for state violence?",
+      "zh-HK": "二戰結束有否為追究個人參與國家暴力的責任建立新基礎？",
+      "zh-CN": "二战结束有否为追究个人参与国家暴力的责任建立新基础？"
+    },
+    "paragraph": {
+      "en": "At Nuremberg in 1945–46 prosecutors brought charges including crimes against peace, war crimes and crimes against humanity. Government office could no longer be pleaded as automatic immunity before the tribunal. Documentary evidence connected decisions by senior officials to actions far from their desks. Yet the victorious powers selected the defendants and did not submit their own bombing policies to equivalent proceedings. The precedent for individual responsibility was significant even though its application remained selective.",
+      "zh-HK": "1945至46年紐倫堡審訊控罪包括破壞和平罪、戰爭罪及危害人類罪。政府職位不能自動免責。文件把高官決策與遠方行動連結起來。然而戰勝國選擇受審人，沒有讓本身轟炸政策接受同等審判。個人問責先例重要，實際運用仍有選擇性。",
+      "zh-CN": "1945至46年纽伦堡审讯控罪包括破坏和平罪、战争罪及危害人类罪。政府职位不能自动免责。文件把高官决策与远方行动连结起来。然而战胜国选择受审人，没有让本身轰炸政策接受同等审判。个人问责先例重要，实际运用仍有选择性。"
+    }
+  },
+  {
+    "id": "p37",
+    "unit": "cuba",
+    "refs": [
+      "cuba-1",
+      "cuba-2"
+    ],
+    "question": {
+      "en": "Compare the decisions to intervene in Korea in 1950 and to escalate American involvement in Vietnam in 1965.",
+      "zh-HK": "比較1950年出兵朝鮮與1965年美國擴大參與越戰的決定。",
+      "zh-CN": "比较1950年出兵朝鲜与1965年美国扩大参与越战的决定。"
+    },
+    "paragraph": {
+      "en": "North Korea’s advance across the thirty-eighth parallel offered a visible act of aggression against which Washington could seek Security Council support. In Vietnam the United States had already committed advisers to a succession of politically fragile governments. Losing credibility with other allies loomed large when Johnson sent combat troops in 1965. Containment supplied a common rationale. The obligation to defend earlier American commitments weighed more heavily in the gradual escalation in Vietnam.",
+      "zh-HK": "北韓越過三八線，明顯侵略令華府可爭取安理會支持。越南方面，美國早已向多屆不穩政府派遣顧問。約翰遜於1965年派戰鬥部隊時，很擔心失信於其他盟友。兩者均以圍堵作理據。維護美國過去承諾在越南逐步升級中分量更重。",
+      "zh-CN": "北韩越过三八线，明显侵略令华府可争取安理会支持。越南方面，美国早已向多届不稳政府派遣顾问。约翰逊于1965年派战斗部队时，很担心失信于其他盟友。两者均以围堵作理据。维护美国过去承诺在越南逐步升级中分量更重。"
+    }
+  },
+  {
+    "id": "p38",
+    "unit": "cuba",
+    "refs": [
+      "cuba-3",
+      "cuba-4"
+    ],
+    "question": {
+      "en": "Assess the significance of 1962 for arms control up to 1979.",
+      "zh-HK": "評估1962年對截至1979年軍備管制的意義。",
+      "zh-CN": "评估1962年对截至1979年军备管制的意义。"
+    },
+    "paragraph": {
+      "en": "Delays and ambiguous signals during the missile crisis encouraged a direct communications link in 1963. The same year’s Partial Test Ban Treaty restricted testing in several environments while leaving underground tests possible. By 1972 limits on anti-ballistic missile systems recognised that an effective shield might encourage a first strike. Neither arrangement prevented the multiplication of warheads. The main legacy of Cuba was acceptance of negotiated risk reduction even while competition in the quality of weapons continued.",
+      "zh-HK": "導彈危機期間通訊延誤和訊號含糊，促成1963年建立直接通訊線路。同年《部分禁止核試驗條約》限制多種環境的試驗，仍可地下試驗。1972年限制反彈道導彈系統，承認有效防盾可能鼓勵先發制人。兩項安排均未阻止彈頭增加。古巴危機主要遺產是即使武器質素競爭持續，仍接受協商降低風險。",
+      "zh-CN": "导弹危机期间通讯延误和讯号含糊，促成1963年建立直接通讯线路。同年《部分禁止核试验条约》限制多种环境的试验，仍可地下试验。1972年限制反弹道导弹系统，承认有效防盾可能鼓励先发制人。两项安排均未阻止弹头增加。古巴危机主要遗产是即使武器质素竞争持续，仍接受协商降低风险。"
+    }
+  },
+  {
+    "id": "p39",
+    "unit": "cuba",
+    "refs": [
+      "cuba-4",
+      "cuba-5"
+    ],
+    "question": {
+      "en": "Was reform in the Soviet Union more important than popular action in ending communist rule in eastern Europe?",
+      "zh-HK": "蘇聯改革是否較民眾行動更能解釋東歐共產黨統治結束？",
+      "zh-CN": "苏联改革是否较民众行动更能解释东欧共产党统治结束？"
+    },
+    "paragraph": {
+      "en": "Poland’s Solidarity survived the imposition of martial law in 1981 through underground organisation and links with the Church. Round Table negotiations in 1989 and partly free elections converted that resilience into political office. In East Germany demonstrations and departures through Hungary exposed the government’s loss of authority. Gorbachev’s unwillingness to repeat earlier Soviet interventions lowered the danger facing challengers. It explains the regional opportunity, while differences in organisation explain the varied routes to power.",
+      "zh-HK": "波蘭團結工會透過地下組織及教會聯繫熬過1981年戒嚴。1989年圓桌談判及部分自由選舉把韌力轉化為政治職位。東德示威及經匈牙利外逃暴露政府威信流失。戈爾巴喬夫無意重演蘇聯以往干預，減低挑戰者風險。此舉解釋全區機會，組織差異則解釋掌權道路不同。",
+      "zh-CN": "波兰团结工会透过地下组织及教会联系熬过1981年戒严。1989年圆桌谈判及部分自由选举把韧力转化为政治职位。东德示威及经匈牙利外逃暴露政府威信流失。戈尔巴乔夫无意重演苏联以往干预，减低挑战者风险。此举解释全区机会，组织差异则解释掌权道路不同。"
+    }
+  },
+  {
+    "id": "p40",
+    "unit": "middle",
+    "refs": [
+      "middle-1",
+      "middle-2"
+    ],
+    "question": {
+      "en": "How far did British policy make partition in Palestine more difficult between 1917 and 1948?",
+      "zh-HK": "1917至48年間英國政策在多大程度上使巴勒斯坦分治更困難？",
+      "zh-CN": "1917至48年间英国政策在多大程度上使巴勒斯坦分治更困难？"
+    },
+    "paragraph": {
+      "en": "The mandate promoted a Jewish national home while requiring protection of existing communities. Rising immigration and disputes over land made simultaneous fulfilment increasingly contentious. The Peel Commission proposed partition in 1937 after the Arab revolt began. The 1939 White Paper then restricted immigration just as European Jews urgently needed refuge. Conflicting shifts eroded trust among both communities. By 1947 any proposed frontier also faced the practical difficulties of mixed settlement and competing claims to Jerusalem.",
+      "zh-HK": "委任統治促進猶太民族家園，同時要求保障原有社群。移民增加和土地糾紛使兩者愈難兼顧。阿拉伯起義後皮爾委員會於1937年提出分治。1939年白皮書卻在歐洲猶太人急需避難時限制移民。政策反覆削弱雙方信任。到1947年劃界亦面對雜居及耶路撒冷歸屬之爭。",
+      "zh-CN": "委任统治促进犹太民族家园，同时要求保障原有社群。移民增加和土地纠纷使两者愈难兼顾。阿拉伯起义后皮尔委员会于1937年提出分治。1939年白皮书却在欧洲犹太人急需避难时限制移民。政策反复削弱双方信任。到1947年划界亦面对杂居及耶路撒冷归属之争。"
+    }
+  },
+  {
+    "id": "p41",
+    "unit": "middle",
+    "refs": [
+      "middle-2",
+      "middle-3"
+    ],
+    "question": {
+      "en": "Compare the political gains Egypt obtained from the wars of 1956 and 1973.",
+      "zh-HK": "比較埃及從1956及1973年戰爭所得的政治利益。",
+      "zh-CN": "比较埃及从1956及1973年战争所得的政治利益。"
+    },
+    "paragraph": {
+      "en": "In 1956 the survival of Nasser’s government and continued Egyptian control of the canal allowed him to present military reverses as a victory over colonial pressure. In 1973 crossing the canal broke the impression of Israeli invulnerability, although Israeli forces later crossed in the opposite direction. Sadat used restored bargaining credibility to pursue disengagement and the eventual return of Sinai. Nasser gained regional prestige more immediately. Sadat obtained a longer-term territorial settlement at a cost to Arab solidarity.",
+      "zh-HK": "1956年納賽爾政權存續，埃及保有運河控制權，使他能把軍事挫折說成抵抗殖民壓力的勝利。1973年渡河打破以色列無敵印象，雖然以軍稍後反向渡河。薩達特利用恢復的談判地位推動脫離接觸，終取回西奈。納賽爾即時取得地區威望，薩達特以阿拉伯團結為代價取得長期領土安排。",
+      "zh-CN": "1956年纳赛尔政权存续，埃及保有运河控制权，使他能把军事挫折说成抵抗殖民压力的胜利。1973年渡河打破以色列无敌印象，虽然以军稍后反向渡河。萨达特利用恢复的谈判地位推动脱离接触，终取回西奈。纳赛尔即时取得地区威望，萨达特以阿拉伯团结为代价取得长期领土安排。"
+    }
+  },
+  {
+    "id": "p42",
+    "unit": "middle",
+    "refs": [
+      "middle-4",
+      "middle-5"
+    ],
+    "question": {
+      "en": "Why was Palestinian representation such a contentious issue in peace negotiations up to 2000?",
+      "zh-HK": "為何巴勒斯坦代表權在2000年以前的和談中如此具爭議性？",
+      "zh-CN": "为何巴勒斯坦代表权在2000年以前的和谈中如此具争议性？"
+    },
+    "paragraph": {
+      "en": "The 1978 Camp David framework envisaged Palestinian participation in autonomy arrangements while the PLO remained outside the negotiations. Jordan’s disengagement from the West Bank in 1988 weakened the option of relying on another Arab government to speak for Palestinians. Mutual recognition between Israel and the PLO in 1993 settled who could negotiate more clearly than who could enforce an agreement. Rival organisations and disagreements over refugees left representation contested beyond the territories under limited self-rule.",
+      "zh-HK": "1978年大衞營框架設想巴人參與自治安排，巴解組織卻未參與談判。1988年約旦與西岸脫離行政關係，削弱由其他阿拉伯政府代表巴人的選擇。1993年以色列與巴解互認，較清楚解決誰談判，卻未解決誰能執行協議。競爭組織及難民分歧令代表權爭議超越有限自治地區。",
+      "zh-CN": "1978年大衞营框架设想巴人参与自治安排，巴解组织却未参与谈判。1988年约旦与西岸脱离行政关系，削弱由其他阿拉伯政府代表巴人的选择。1993年以色列与巴解互认，较清楚解决谁谈判，却未解决谁能执行协议。竞争组织及难民分歧令代表权争议超越有限自治地区。"
+    }
+  },
+  {
+    "id": "p43",
+    "unit": "balkans",
+    "refs": [
+      "balkans-1",
+      "balkans-2"
+    ],
+    "question": {
+      "en": "How important was economic inequality to the collapse of Yugoslavia?",
+      "zh-HK": "經濟不平等對南斯拉夫瓦解有多重要？",
+      "zh-CN": "经济不平等对南斯拉夫瓦解有多重要？"
+    },
+    "paragraph": {
+      "en": "Richer republics such as Slovenia resented transfers to less developed regions, while unemployment in poorer areas made continued redistribution politically important. Debt and austerity in the 1980s made compromise harder because there was less growth to distribute. Federal bargaining became an occasion for leaders to blame other republics. Yet different decisions over autonomy, control of the army and recognition of minority rights determined whether arguments over money led to withdrawal or violence.",
+      "zh-HK": "斯洛文尼亞等富裕共和國不滿向落後地區轉移資金，貧困地區失業則令持續再分配有政治重要性。1980年代債務及緊縮令可分配增長減少，更難妥協。領袖利用聯邦協商指責其他共和國。然而自治、軍隊控制及少數族群權利的不同決策，才決定金錢糾紛是否走向退出或暴力。",
+      "zh-CN": "斯洛文尼亚等富裕共和国不满向落后地区转移资金，贫困地区失业则令持续再分配有政治重要性。1980年代债务及紧缩令可分配增长减少，更难妥协。领袖利用联邦协商指责其他共和国。然而自治、军队控制及少数族群权利的不同决策，才决定金钱纠纷是否走向退出或暴力。"
+    }
+  },
+  {
+    "id": "p44",
+    "unit": "balkans",
+    "refs": [
+      "balkans-2",
+      "balkans-3"
+    ],
+    "question": {
+      "en": "“Population geography explains the pattern of fighting in former Yugoslavia.” Discuss with reference to Croatia and Bosnia.",
+      "zh-HK": "「人口地理解釋前南斯拉夫的戰事分佈。」就克羅地亞和波斯尼亞討論。",
+      "zh-CN": "「人口地理解释前南斯拉夫的战事分布。」就克罗地亚和波斯尼亚讨论。"
+    },
+    "paragraph": {
+      "en": "In Croatia concentrations of Serbs in the Krajina region gave opponents of independence a territorial base. In Bosnia mixed municipalities and roads connecting separated settlements made the control of corridors a military objective. The siege of Sarajevo also demonstrated the symbolic value of a capital associated with coexistence. Settlement patterns explain why particular districts mattered. Organised forces, political direction and decisions to expel civilians explain how neighbourhoods became battlefields.",
+      "zh-HK": "克羅地亞克拉伊納地區塞族集中，為反獨立者提供地域基地。波斯尼亞城鎮雜居，連接分散聚落的道路使走廊成軍事目標。薩拉熱窩圍城亦顯示象徵共存的首都有特殊價值。聚居分佈解釋地區重要性，有組織武力、政治指揮和驅逐平民的決定才解釋社區如何成戰場。",
+      "zh-CN": "克罗地亚克拉伊纳地区塞族集中，为反独立者提供地域基地。波斯尼亚城镇杂居，连接分散聚落的道路使走廊成军事目标。萨拉热窝围城亦显示象征共存的首都有特殊价值。聚居分布解释地区重要性，有组织武力、政治指挥和驱逐平民的决定才解释社区如何成战场。"
+    }
+  },
+  {
+    "id": "p45",
+    "unit": "balkans",
+    "refs": [
+      "balkans-4",
+      "balkans-5"
+    ],
+    "question": {
+      "en": "Compare international involvement in governing Bosnia and Kosovo by 2000.",
+      "zh-HK": "比較截至2000年國際社會參與管治波斯尼亞及科索沃的情況。",
+      "zh-CN": "比较截至2000年国际社会参与管治波斯尼亚及科索沃的情况。"
+    },
+    "paragraph": {
+      "en": "The Dayton settlement preserved Bosnia as a state containing two entities. An international High Representative oversaw civilian implementation while foreign troops helped enforce military provisions. In Kosovo, Security Council Resolution 1244 in 1999 authorised an interim civil administration and an international security presence while leaving final status unsettled. Outside officials thus helped supervise an agreed constitutional structure in one case and exercised extensive temporary administrative functions pending a political settlement in the other.",
+      "zh-HK": "代頓協議保留波斯尼亞一國兩實體。國際高級代表監督民事落實，外軍協助執行軍事條款。1999年安理會第1244號決議授權在科索沃設臨時民政與國際安全力量，最終地位未決。外來官員在前者協助監督議定憲制，後者則在政治解決前廣泛行使臨時行政職能。",
+      "zh-CN": "代顿协议保留波斯尼亚一国两实体。国际高级代表监督民事落实，外军协助执行军事条款。1999年安理会第1244号决议授权在科索沃设临时民政与国际安全力量，最终地位未决。外来官员在前者协助监督议定宪制，后者则在政治解决前广泛行使临时行政职能。"
+    }
+  },
+  {
+    "id": "p46",
+    "unit": "africa",
+    "refs": [
+      "africa-1",
+      "africa-2"
+    ],
+    "question": {
+      "en": "How did apartheid laws make resistance part of daily life in South Africa?",
+      "zh-HK": "種族隔離法例如何使反抗成為南非日常生活的一部分？",
+      "zh-CN": "种族隔离法例如何使反抗成为南非日常生活的一部分？"
+    },
+    "paragraph": {
+      "en": "Pass controls made movement to work dependent on documents open to police inspection. Group Areas legislation threatened residents with removal from homes near jobs and customers. The Defiance Campaign in 1952 turned ordinary acts such as using a restricted entrance into coordinated breaches of law. Women marching on Pretoria in 1956 challenged the extension of pass controls. Because enforcement reached into work and family routines, organisations could mobilise around grievances experienced far outside party meetings.",
+      "zh-HK": "通行證管制令上班須持證件接受警察檢查。《集團住區法》使居民可能被迫遷離工作或顧客附近住所。1952年蔑視不公法令運動把使用受限入口等日常行動化為協調違法。1956年婦女往比勒陀利亞遊行反對擴大通行證管制。執法深入工作家庭，組織可動員遠超政黨會議範圍的民怨。",
+      "zh-CN": "通行证管制令上班须持证件接受警察检查。《集团住区法》使居民可能被迫迁离工作或顾客附近住所。1952年蔑视不公法令运动把使用受限入口等日常行动化为协调违法。1956年妇女往比勒陀利亚游行反对扩大通行证管制。执法深入工作家庭，组织可动员远超政党会议范围的民怨。"
+    }
+  },
+  {
+    "id": "p47",
+    "unit": "africa",
+    "refs": [
+      "africa-2",
+      "africa-3"
+    ],
+    "question": {
+      "en": "Assess the importance of young people to opposition against apartheid after 1960.",
+      "zh-HK": "評價1960年後青年對反種族隔離運動的重要性。",
+      "zh-CN": "评价1960年后青年对反种族隔离运动的重要性。"
+    },
+    "paragraph": {
+      "en": "Banning the ANC and PAC restricted established channels of protest. Black Consciousness activists including Steve Biko encouraged students to challenge assumptions of racial inferiority. In Soweto in June 1976 opposition to the use of Afrikaans in teaching brought pupils into the streets. Police shootings widened the conflict and some young people later joined organisations in exile. Youth action renewed mobilisation inside South Africa, although sustaining pressure also required adult networks in workplaces and communities.",
+      "zh-HK": "非國大和泛非大會遭禁，原有抗議渠道受限。比科等黑人意識運動者鼓勵學生挑戰種族低劣觀念。1976年六月索韋托學生上街反對用南非荷蘭語教學。警察開槍擴大衝突，部分青年後來加入流亡組織。青年行動重振境內動員，持續施壓亦須工場及社區成人網絡。",
+      "zh-CN": "非国大和泛非大会遭禁，原有抗议渠道受限。比科等黑人意识运动者鼓励学生挑战种族低劣观念。1976年六月索韦托学生上街反对用南非荷兰语教学。警察开枪扩大冲突，部分青年后来加入流亡组织。青年行动重振境内动员，持续施压亦须工场及社区成人网络。"
+    }
+  },
+  {
+    "id": "p48",
+    "unit": "africa",
+    "refs": [
+      "africa-4",
+      "africa-5"
+    ],
+    "question": {
+      "en": "How far did compromise determine South Africa’s transition to majority rule?",
+      "zh-HK": "妥協在多大程度上決定南非過渡至多數統治？",
+      "zh-CN": "妥协在多大程度上决定南非过渡至多数统治？"
+    },
+    "paragraph": {
+      "en": "The unbanning of political organisations in 1990 made direct bargaining possible, but violence repeatedly threatened negotiations. An interim constitution, proportional representation and provision for a Government of National Unity offered former rulers a continuing role after the 1994 election. Opponents of apartheid obtained a common franchise while accepting limits on immediate control. The bargain reduced the incentive to obstruct transfer of power, although it left new ministers to confront inequalities in land, employment and education.",
+      "zh-HK": "1990年解除政治組織禁令使直接談判成為可能，暴力卻屢次威脅談判。臨時憲法、比例代表制與民族團結政府安排令原統治者在1994年大選後仍有角色。反種族隔離者取得共同選舉權，接受即時掌權有所限制。妥協減少阻撓權力移交的誘因，土地、就業及教育不平等仍待新政府處理。",
+      "zh-CN": "1990年解除政治组织禁令使直接谈判成为可能，暴力却屡次威胁谈判。临时宪法、比例代表制与民族团结政府安排令原统治者在1994年大选后仍有角色。反种族隔离者取得共同选举权，接受即时掌权有所限制。妥协减少阻挠权力移交的诱因，土地、就业及教育不平等仍待新政府处理。"
+    }
+  },
+  {
+    "id": "p49",
+    "unit": "peacekeeping",
+    "refs": [
+      "peacekeeping-1",
+      "peacekeeping-2"
+    ],
+    "question": {
+      "en": "How effectively could the General Assembly respond to Security Council deadlock during the Cold War?",
+      "zh-HK": "冷戰期間聯合國大會能否有效應付安理會僵局？",
+      "zh-CN": "冷战期间联合国大会能否有效应付安理会僵局？"
+    },
+    "paragraph": {
+      "en": "The Uniting for Peace resolution of 1950 provided for urgent Assembly consideration when permanent members divided. During Suez in 1956 British and French vetoes obstructed action in the Council. An emergency special session helped create the first UN Emergency Force and gave states outside the great-power circle a role in the solution. Assembly recommendations carried political authority, but deployment still depended on willing contributors and Egyptian consent. A procedural route around a veto could never compel those contributions.",
+      "zh-HK": "1950年「聯合一致共策和平」決議讓常任理事國分歧時由大會緊急審議。1956年蘇伊士危機英法否決阻礙安理會。緊急特別會議協助成立首支聯合國緊急部隊，讓列強以外國家參與解決。大會建議有政治分量，部署仍靠各國自願出兵及埃及同意。程序可繞過否決，卻不能強迫出兵。",
+      "zh-CN": "1950年「联合一致共策和平」决议让常任理事国分歧时由大会紧急审议。1956年苏伊士危机英法否决阻碍安理会。紧急特别会议协助成立首支联合国紧急部队，让列强以外国家参与解决。大会建议有政治分量，部署仍靠各国自愿出兵及埃及同意。程序可绕过否决，却不能强迫出兵。"
+    }
+  },
+  {
+    "id": "p50",
+    "unit": "peacekeeping",
+    "refs": [
+      "peacekeeping-3",
+      "peacekeeping-4"
+    ],
+    "question": {
+      "en": "Compare the difficulties of impartiality in the Congo and Cyprus.",
+      "zh-HK": "比較剛果與塞浦路斯行動保持公正的困難。",
+      "zh-CN": "比较刚果与塞浦路斯行动保持公正的困难。"
+    },
+    "paragraph": {
+      "en": "In the Congo a mission defending territorial integrity eventually used force against Katangese secession. To separatists the preservation of an internationally recognised state looked like alignment with their domestic opponents. In Cyprus supervision of a buffer zone after 1974 reduced encounters between armed forces but also made a divided island easier to administer indefinitely. In both cases a mission could follow its instructions impartially while producing political effects that benefited one side more than the other.",
+      "zh-HK": "剛果行動維護領土完整，最終向加丹加分離勢力用武。分離者看來，維護國際承認的國家等於支持國內對手。1974年後塞浦路斯緩衝區監察減少武裝接觸，也讓分治較易長期維持。兩者即使公正執行任務，政治效果亦可能較有利一方。",
+      "zh-CN": "刚果行动维护领土完整，最终向加丹加分离势力用武。分离者看来，维护国际承认的国家等于支持国内对手。1974年后塞浦路斯缓冲区监察减少武装接触，也让分治较易长期维持。两者即使公正执行任务，政治效果亦可能较有利一方。"
+    }
+  },
+  {
+    "id": "p51",
+    "unit": "peacekeeping",
+    "refs": [
+      "peacekeeping-1",
+      "peacekeeping-5"
+    ],
+    "question": {
+      "en": "Why did the end of superpower rivalry fail to guarantee effective UN protection in the 1990s?",
+      "zh-HK": "為何超級大國對抗結束仍未能保證1990年代聯合國有效保護平民？",
+      "zh-CN": "为何超级大国对抗结束仍未能保证1990年代联合国有效保护平民？"
+    },
+    "paragraph": {
+      "en": "The authorisation of force after Iraq invaded Kuwait in 1990 showed what agreement among permanent members could permit when governments supplied troops. In Rwanda in April 1994 the Security Council reduced the peacekeeping presence as mass killing spread. Later approval of reinforcements did little for people requiring immediate protection. The contrast highlights the gap between a legal mandate and forces available on the ground. Ending rivalry removed one obstacle without creating a standing army or a uniform political interest in intervention.",
+      "zh-HK": "1990年伊拉克入侵科威特後獲授權動武，顯示常任理事國同意且各國出兵時可有何行動。1994年四月盧旺達屠殺蔓延，安理會縮減維和人員。後來批准增援對急需保護者幫助有限。法律授權與現場兵力有差距。對抗結束消除一項障礙，未能建立常備軍或一致干預意願。",
+      "zh-CN": "1990年伊拉克入侵科威特后获授权动武，显示常任理事国同意且各国出兵时可有何行动。1994年四月卢旺达屠杀蔓延，安理会缩减维和人员。后来批准增援对急需保护者帮助有限。法律授权与现场兵力有差距。对抗结束消除一项障碍，未能建立常备军或一致干预意愿。"
+    }
+  },
+  {
+    "id": "p52",
+    "unit": "europe",
+    "refs": [
+      "europe-1",
+      "europe-2"
+    ],
+    "question": {
+      "en": "Was the Marshall Plan the beginning of European integration?",
+      "zh-HK": "馬歇爾計劃是否歐洲一體化的開端？",
+      "zh-CN": "马歇尔计划是否欧洲一体化的开端？"
+    },
+    "paragraph": {
+      "en": "The Organisation for European Economic Co-operation gave recipients of American aid a forum to compare needs and coordinate reconstruction in 1948. Its governments retained the decisive voice. The Schuman proposal of 1950 went further by envisaging an independent High Authority over coal and steel, including production in France and West Germany. Distributing aid encouraged habits of consultation. The decision to submit strategically sensitive industries to common supervision marked a more radical beginning for integration as a transfer of authority.",
+      "zh-HK": "1948年歐洲經濟合作組織讓美援接受國比較需要並協調重建，各政府保留決定權。1950年舒曼計劃更提出由獨立高級機構管理包括法國與西德的煤鋼生產。分配援助培養磋商習慣。若以權力轉移衡量一體化，把戰略工業交共同監管才是較深遠的開端。",
+      "zh-CN": "1948年欧洲经济合作组织让美援接受国比较需要并协调重建，各政府保留决定权。1950年舒曼计划更提出由独立高级机构管理包括法国与西德的煤钢生产。分配援助培养磋商习惯。若以权力转移衡量一体化，把战略工业交共同监管才是较深远的开端。"
+    }
+  },
+  {
+    "id": "p53",
+    "unit": "europe",
+    "refs": [
+      "europe-2",
+      "europe-3"
+    ],
+    "question": {
+      "en": "Explain Britain’s changing attitude to European economic integration between 1957 and 1973.",
+      "zh-HK": "解釋1957至73年英國對歐洲經濟一體化態度的變化。",
+      "zh-CN": "解释1957至73年英国对欧洲经济一体化态度的变化。"
+    },
+    "paragraph": {
+      "en": "Commonwealth preferences and reluctance to accept a common external tariff encouraged Britain to favour a free-trade area. Faster growth inside the Six and the possibility of exclusion from an expanding market altered the calculation. Britain applied in 1961 and again in 1967, encountering opposition from de Gaulle on both occasions. Membership in 1973 reflected changes on both sides of the Channel. British commercial priorities shifted before French political objections ceased to block entry.",
+      "zh-HK": "英聯邦優惠及不願接受共同對外關稅，使英國傾向自由貿易區。六國增長較快，英國又可能被排除於擴張市場外，遂改變考慮。英國於1961及1967年申請，兩次均遇戴高樂反對。1973年入會反映海峽兩岸轉變。英國商業取向先變，法國政治反對其後才不再阻礙入會。",
+      "zh-CN": "英联邦优惠及不愿接受共同对外关税，使英国倾向自由贸易区。六国增长较快，英国又可能被排除于扩张市场外，遂改变考虑。英国于1961及1967年申请，两次均遇戴高乐反对。1973年入会反映海峡两岸转变。英国商业取向先变，法国政治反对其后才不再阻碍入会。"
+    }
+  },
+  {
+    "id": "p54",
+    "unit": "europe",
+    "refs": [
+      "europe-4",
+      "europe-5"
+    ],
+    "question": {
+      "en": "“By 2000 there were several Europes within the European Union.” Discuss.",
+      "zh-HK": "「至2000年歐洲聯盟內存在多個歐洲。」討論此說。",
+      "zh-CN": "「至2000年欧洲联盟内存在多个欧洲。」讨论此说。"
+    },
+    "paragraph": {
+      "en": "Maastricht established Union citizenship, giving nationals of member states rights extending beyond their home country. Participation in particular projects nevertheless varied. Britain stayed outside the common currency and retained its border controls. Denmark participated in the Union with negotiated exceptions, including on currency. Eleven countries adopted the euro for accounting and electronic transactions in 1999, with notes and coins still to come. A common legal membership therefore coexisted with different experiences of mobility and monetary policy.",
+      "zh-HK": "馬城條約確立聯盟公民身分，使成員國國民享有超越本國的權利。個別計劃參與程度各異。英國不採用共同貨幣並保留邊境管制。丹麥經協商取得包括貨幣的例外。1999年十一國採用歐元記帳及電子交易，紙鈔硬幣尚待推出。共同法律身分與不同流動和貨幣政策經驗並存。",
+      "zh-CN": "马城条约确立联盟公民身分，使成员国国民享有超越本国的权利。个别计划参与程度各异。英国不采用共同货币并保留边境管制。丹麦经协商取得包括货币的例外。1999年十一国采用欧元记帐及电子交易，纸钞硬币尚待推出。共同法律身分与不同流动和货币政策经验并存。"
+    }
+  },
+  {
+    "id": "p55",
+    "unit": "planet",
+    "refs": [
+      "planet-1",
+      "planet-2"
+    ],
+    "question": {
+      "en": "Why did the Green Revolution produce unequal benefits within developing countries?",
+      "zh-HK": "為何綠色革命在發展中國家內部帶來不均等利益？",
+      "zh-CN": "为何绿色革命在发展中国家内部带来不均等利益？"
+    },
+    "paragraph": {
+      "en": "High-yielding crops rewarded reliable irrigation and timely purchases of inputs. In regions such as the Indian Punjab farmers with wells, credit and access to procurement markets could risk the investment sooner. Tenants on rain-fed land faced the same borrowing costs without equivalent assurance of harvest. Greater grain availability could still benefit urban consumers through more stable supplies. The distribution of water, land rights and credit therefore mattered as much to household welfare as the national total harvested.",
+      "zh-HK": "高產作物有賴穩定灌溉及適時購買物資。印度旁遮普等地擁有水井、信貸和收購市場的農民較早有能力投資。靠雨水的佃農即使負擔同樣借貸成本，收成亦較無保證。糧食增加仍可穩定供應，惠及城市消費者。水源、土地權及信貸分佈對家庭福祉與全國收成總量同樣重要。",
+      "zh-CN": "高产作物有赖稳定灌溉及适时购买物资。印度旁遮普等地拥有水井、信贷和收购市场的农民较早有能力投资。靠雨水的佃农即使负担同样借贷成本，收成亦较无保证。粮食增加仍可稳定供应，惠及城市消费者。水源、土地权及信贷分布对家庭福祉与全国收成总量同样重要。"
+    }
+  },
+  {
+    "id": "p56",
+    "unit": "planet",
+    "refs": [
+      "planet-3",
+      "planet-4"
+    ],
+    "question": {
+      "en": "How far did development concerns shape global environmental agreements from Stockholm to Rio?",
+      "zh-HK": "從斯德哥爾摩至里約，發展訴求在多大程度上塑造全球環境協議？",
+      "zh-CN": "从斯德哥尔摩至里约，发展诉求在多大程度上塑造全球环境协议？"
+    },
+    "paragraph": {
+      "en": "At Stockholm in 1972 poorer countries stressed that poverty and inadequate infrastructure also damaged health and the environment. The Brundtland report in 1987 linked present needs to the opportunities of future generations. A multilateral fund agreed in 1990 helped developing countries meet the costs of changing technologies under the Montreal Protocol. Rio’s principle of common but differentiated responsibilities expressed this bargain more widely. Development concerns shaped financing and obligations as well as conference language.",
+      "zh-HK": "1972年斯德哥爾摩會議上窮國強調貧困和基建不足也損害健康與環境。1987年布倫特蘭報告把當代需要連繫後代機會。1990年同意成立多邊基金，協助發展中國家負擔《蒙特利爾議定書》下技術轉換成本。里約「共同但有區別的責任」原則更廣泛表達此妥協。發展訴求影響資金和義務，也影響會議措辭。",
+      "zh-CN": "1972年斯德哥尔摩会议上穷国强调贫困和基建不足也损害健康与环境。1987年布伦特兰报告把当代需要连系后代机会。1990年同意成立多边基金，协助发展中国家负担《蒙特利尔议定书》下技术转换成本。里约「共同但有区别的责任」原则更广泛表达此妥协。发展诉求影响资金和义务，也影响会议措辞。"
+    }
+  },
+  {
+    "id": "p57",
+    "unit": "planet",
+    "refs": [
+      "planet-4",
+      "planet-5"
+    ],
+    "question": {
+      "en": "Evaluate the importance of deadlines in environmental diplomacy before 2000.",
+      "zh-HK": "評價2000年前限期在環境外交中的重要性。",
+      "zh-CN": "评价2000年前限期在环境外交中的重要性。"
+    },
+    "paragraph": {
+      "en": "A dated phase-out schedule under the Montreal system allowed manufacturers to plan investment and governments to tighten controls as alternatives improved. Different timetables accommodated the needs of poorer countries. Kyoto likewise established a future commitment period, but a government could negotiate a figure without completing ratification. Judging the two by announced dates alone would miss this distinction. Deadlines influenced behaviour most when financial assistance, substitute products and legal participation made compliance credible.",
+      "zh-HK": "蒙特利爾制度的淘汰時間表讓廠商規劃投資，政府在替代品改善時收緊管制。不同時間表照顧窮國需要。京都亦訂日後承諾期，政府卻可議定數字而未完成批准。單憑公布日期評價會忽視差別。有資助、替代品及法律參與令履約可信時，限期最能影響行為。",
+      "zh-CN": "蒙特利尔制度的淘汰时间表让厂商规划投资，政府在替代品改善时收紧管制。不同时间表照顾穷国需要。京都亦订日后承诺期，政府却可议定数字而未完成批准。单凭公布日期评价会忽视差别。有资助、替代品及法律参与令履约可信时，限期最能影响行为。"
+    }
+  },
+  {
+    "id": "p58",
+    "unit": "health",
+    "refs": [
+      "health-1",
+      "health-2"
+    ],
+    "question": {
+      "en": "Did international health organisations become more responsive to local priorities after 1945?",
+      "zh-HK": "1945年後國際衞生組織是否更重視地方需要？",
+      "zh-CN": "1945年后国际衞生组织是否更重视地方需要？"
+    },
+    "paragraph": {
+      "en": "UNICEF’s early relief work concentrated on urgent needs of children after war. The 1978 Alma-Ata conference, convened by WHO and UNICEF, endorsed primary health care and community participation. Its declaration raised questions about who chose priorities and whether families could reach services. International campaigns with a single measurable goal continued to attract donors. Local needs gained a clearer place in policy, but the appeal of easily reported results meant that funding did not always follow the broader commitment.",
+      "zh-HK": "聯合國兒童基金會早期救援集中戰後兒童急需。1978年世衞及兒基會召開阿拉木圖會議，支持基層醫療和社區參與。宣言引起誰定優次及家庭能否取得服務的問題。目標單一可量度的國際運動仍吸引捐助。地方需要在政策中更清晰，但易匯報的成果具吸引力，資金未必配合廣泛承諾。",
+      "zh-CN": "联合国儿童基金会早期救援集中战后儿童急需。1978年世衞及儿基会召开阿拉木图会议，支持基层医疗和社区参与。宣言引起谁定优次及家庭能否取得服务的问题。目标单一可量度的国际运动仍吸引捐助。地方需要在政策中更清晰，但易汇报的成果具吸引力，资金未必配合广泛承诺。"
+    }
+  },
+  {
+    "id": "p59",
+    "unit": "health",
+    "refs": [
+      "health-3",
+      "health-4"
+    ],
+    "question": {
+      "en": "Compare approaches to sharing scientific information at CERN and in international nuclear governance.",
+      "zh-HK": "比較歐洲核子研究組織及國際核管治分享科學資訊的方式。",
+      "zh-CN": "比较欧洲核子研究组织及国际核管治分享科学资讯的方式。"
+    },
+    "paragraph": {
+      "en": "CERN’s founding convention provided for publication of research results. Releasing Web software into the public domain in 1993 allowed institutions to adopt it without negotiating licence fees. The International Atomic Energy Agency, established in 1957, also promoted peaceful exchange, yet its safeguards responsibilities required controlled access to sensitive information. The contrast arose from different public purposes. Rapid diffusion helped create a common communications system, while international confidence in nuclear governance also required protection of confidential records.",
+      "zh-HK": "歐洲核子研究組織創立公約規定公開研究成果。1993年把萬維網軟件置於公有領域，機構毋須洽談授權費便可採用。1957年成立的國際原子能機構亦促進和平交流，但保障監督職責要求限制敏感資料存取。差異源於公共目的不同。快速傳播有助建立共同通訊系統，國際核管治的信心亦須保護機密紀錄。",
+      "zh-CN": "欧洲核子研究组织创立公约规定公开研究成果。1993年把万维网软件置于公有领域，机构毋须洽谈授权费便可采用。1957年成立的国际原子能机构亦促进和平交流，但保障监督职责要求限制敏感资料存取。差异源于公共目的不同。快速传播有助建立共同通讯系统，国际核管治的信心亦须保护机密纪录。"
+    }
+  },
+  {
+    "id": "p60",
+    "unit": "health",
+    "refs": [
+      "health-4",
+      "health-5"
+    ],
+    "question": {
+      "en": "Was international scientific cooperation chiefly a European achievement in the second half of the twentieth century?",
+      "zh-HK": "二十世紀下半葉國際科研合作是否主要屬歐洲成就？",
+      "zh-CN": "二十世纪下半叶国际科研合作是否主要属欧洲成就？"
+    },
+    "paragraph": {
+      "en": "Pooling resources at CERN gave European scientists access to facilities expensive for individual states and attracted researchers from beyond Europe. Space cooperation also developed through the rival superpowers. The Apollo–Soyuz docking in 1975 required agreement on procedures even amid strategic competition. By 1998 the first International Space Station elements brought Russian and American contributions into a longer partnership with other participants. Europe supplied an influential institutional example, while shared technical demands encouraged collaboration across other political boundaries.",
+      "zh-HK": "歐洲核子研究組織集資興建單一國家難負擔的設施，吸引歐洲以外研究員。太空合作亦經兩個競爭超級大國發展。1975年阿波羅與聯盟號對接，即使戰略競爭仍須議定程序。1998年國際太空站首批組件結合俄美貢獻，與其他參與者展開更長合作。歐洲提供有影響力的制度先例，共同技術需求亦促成跨越其他政治邊界的合作。",
+      "zh-CN": "欧洲核子研究组织集资兴建单一国家难负担的设施，吸引欧洲以外研究员。太空合作亦经两个竞争超级大国发展。1975年阿波罗与联盟号对接，即使战略竞争仍须议定程序。1998年国际太空站首批组件结合俄美贡献，与其他参与者展开更长合作。欧洲提供有影响力的制度先例，共同技术需求亦促成跨越其他政治边界的合作。"
+    }
+  }
+]

@@ -20,6 +20,7 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
   <Crumbs {locale} items={[{label:heading}]} />
   <h1>{heading}</h1>
   <p class="lede">{intro}</p>
+  {senior ? <p>{t('bookSenior')}</p> : <p>{t('bookDrills')} <a href={href('senior')}>{t('bookList')} →</a></p>}
   {senior ? <ExamGuide {locale}/> : <div class="page-actions">
     <a href={href('senior')}>{t('seniorTitle')} →</a>
     <a href={href('essays')}>{t('essayTitle')} →</a>
@@ -62,6 +63,7 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
                 </>}
               </div>
             </a>
+            {senior && <a class="case" href={href('senior/'+p.id)+'#chapters'}>{t('bookTitle')} · 5 →</a>}
             {senior && <a class="case" href={href('senior/'+p.id)+'#investigation'}>
               <b>{t('investigation')}</b> · {getInvestigation(p.id).title[locale]} →
             </a>}

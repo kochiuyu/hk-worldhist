@@ -802,6 +802,18 @@ for (const [i,m] of synthesis.entries()) {
   }
 }
 console.log(synthesis.length,'guided essay questions with annotated responses');
+const plans = readJson('src/data/paragraphs.json');
+walkLocalized(plans,'paragraphs');
+for (const s of studies) {
+  if (textbook.filter(l=>l.unit===s.id).length!==5 || plans.filter(p=>p.unit===s.id).length!==3) fail('Missing chapter material '+s.id);
+}
+for (const [i,p] of plans.entries()) {
+  if (p.id!=='p'+String(i+1).padStart(2,'0') || !isLocalized(p.paragraph) || !isLocalized(p.question) ||
+      essayQuestions.has(p.question.en) || new Set(p.refs).size!==2 ||
+      p.refs.some(id=>!textbook.some(t=>t.id===id && t.unit===p.unit))) fail('Invalid paragraph exercise '+p.id);
+  essayQuestions.add(p.question.en);
+}
+console.log(essayQuestions.size,'essay questions including',plans.length,'paragraph exercises');
 walkLocalized(essays,'essays');
 for (const set of ['a','b','c','d']) {
   for (let n=1; n<=7; n++) {

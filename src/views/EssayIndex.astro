@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
-import { synthesis } from '../lib/synthesis';
+import { synthesis, paragraphs } from '../lib/synthesis';
 import { essays, sets, framework, studies } from '../lib/studies';
 import type { Locale } from '../lib/types';
 interface Props { locale: Locale }
@@ -18,6 +18,7 @@ const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
   <nav class="page-actions no-print">
     {sets.map(set=><a class="button" href={'#'+set}>{t('essaySet')} {set.toUpperCase()}{set==='d' && ' · '+t('longModels')}</a>)}
     <a class="button" href="#s">{t('synthBank')} · {synthesis.length}</a>
+    <a class="button" href="#p">{t('planTitle')} · {paragraphs.length}</a>
     <button type="button" class="secondary" data-print>{t('essayPrint')}</button>
   </nav>
   {sets.map(set=><section id={set}>
@@ -49,6 +50,21 @@ const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
       <p role="status">{t('synthNoResults')}</p>
     </>)}
   </section>
+  <section id="p">
+    <h2>{t('planTitle')}</h2>
+    <p>{t('planIntro')}</p>
+    <label class="no-print" hidden>{t('synthFilter')}
+      <select id="plan-filter">
+        <option value="">{t('synthAll')}</option>
+        {studies.map(u=><option value={u.id}>{u.grade.toUpperCase()} · {u.title[locale]}</option>)}
+      </select>
+    </label>
+    <ul>
+      {paragraphs.map(p=><li data-units={p.unit}>
+        <a href={href('essays/'+p.id)}><small>{p.id.toUpperCase()} · {studies.find(u=>u.id===p.unit)!.title[locale]}</small>{p.question[locale]} →</a>
+      </li>)}
+    </ul>
+  </section>
   <p class="no-print"><a href={framework}>{t('framework')} ↗</a></p>
 </Base>
 <style>
@@ -67,13 +83,13 @@ li a:hover {text-decoration:underline}
 </style>
 
 <script>
-  const filter=document.querySelector<HTMLSelectElement>('#chapter-filter')!;
-  filter.closest('label')!.hidden=false;
-  function update() {
-    for (const row of document.querySelectorAll<HTMLElement>('[data-units]')) {
-      row.hidden=!!filter.value && !row.dataset.units!.split(' ').includes(filter.value);
+  document.querySelectorAll<HTMLSelectElement>('#chapter-filter, #plan-filter').forEach(filter=>{
+    filter.closest('label')!.hidden=false;
+    const rows=filter.closest('section')!.querySelectorAll<HTMLElement>('[data-units]');
+    function update() {
+      rows.forEach(row=>{ row.hidden=!!filter.value && !row.dataset.units!.split(' ').includes(filter.value) });
     }
-  }
-  filter.addEventListener('change',update);
-  window.addEventListener('pageshow',update);
+    filter.addEventListener('change',update);
+    window.addEventListener('pageshow',update);
+  });
 </script>

@@ -5,7 +5,7 @@ import PaperTools from '../components/PaperTools.astro';
 import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import { essays, getStudy } from '../lib/studies';
-import { synthesis } from '../lib/synthesis';
+import { synthesis, paragraphs } from '../lib/synthesis';
 import { pathFor } from '../lib/textbook';
 import type { Locale } from '../lib/types';
 interface Props { locale: Locale; id:string }
@@ -14,18 +14,20 @@ const t = (key:string) => uiText(key,locale);
 const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
 const guided = synthesis.find(e=>e.id===id);
 const standard = essays.find(e=>e.id===id);
-const item = (guided ?? standard)!;
-const facts = guided?.evidence.map((l,i)=>({
+const plan = paragraphs.find(e=>e.id===id);
+const exercise = guided ?? plan;
+const item = (exercise ?? standard)!;
+const facts = exercise?.evidence.map((l,i)=>({
   link:href(pathFor(l)),
   caption:l.topics.map((x,j)=>l.dates[j]+' · '+x[locale]).join(' / '),
   text:[...l.notes,l.judgement].map(p=>p[locale]).join(locale==='en'?' ':''),
-  transition:i===Math.floor(guided.refs.length/2)
+  transition:i===Math.floor(exercise!.refs.length/2)
 }));
 const examples = facts?.map(p=>p.caption).join(' • ');
 const criteria = [
   {title:t('essayFocus'), text:t('essayFocusText'), marks:4},
-  {title:t('essayEvidence'), text:guided ? t('synthFacts')+' '+examples : standard!.evidence[locale], marks:6},
-  {title:t('essayAnalysis'), text:guided ? t('synthTest')+' '+guided.transition[locale] : standard!.analysis[locale], marks:6},
+  {title:t('essayEvidence'), text:exercise ? t('synthFacts')+' '+examples : standard!.evidence[locale], marks:6},
+  {title:t('essayAnalysis'), text:plan ? t('planReview') : guided ? t('synthTest')+' '+guided.transition[locale] : standard!.analysis[locale], marks:6},
   {title:t('essayJudgement'), text:t('essayJudgeText'), marks:4}
 ];
 const full = !!guided || id.startsWith('d');
@@ -36,6 +38,7 @@ const back = href('essays')+'#'+id[0];
   <article data-paper>
     <p class="kicker">{id.toUpperCase()} · {t('dbqNotice')} · 20 {t('dbqMark')} · 45 {t('dbqTime')}</p>
     <h1 id="question">{item.question[locale]}</h1>
+    {plan && <p class="note">{t('planIntro')}</p>}
     <PaperTools {locale}/>
     <section class="part">
       <h2 class="no-print">{t('essayWrite')}</h2>
@@ -44,10 +47,17 @@ const back = href('essays')+'#'+id[0];
       <div class="writing" aria-hidden="true">{Array.from({length:full ? 66 : 44},()=><div></div>)}</div>
       <p class="response-copy"></p>
       <details>
-        <summary>{t('dbqShow')} · {t(full ? 'longModels' : 'shortModels')}</summary>
+        <summary>{t('dbqShow')} · {t(plan ? 'planSample' : full ? 'longModels' : 'shortModels')}</summary>
         <div class="scheme">
-          <h2>{t('dbqModel')}</h2>
-          {guided ? <>
+          <h2>{t(plan?'planSample':'dbqModel')}</h2>
+          {plan ? <>
+            <p>{plan.paragraph[locale]}</p>
+            <h3>{t('planConnect')}</h3>
+            {plan.evidence.map(l=><>
+              <a class="fact" href={href(pathFor(l))}>{l.question[locale]} →</a>
+              <p>{l.judgement[locale]}</p>
+            </>)}
+          </> : guided ? <>
             <p class="note">{t('synthIntro')}</p>
             <h3>{t('essayFocus')}</h3>
             <p>{guided.opening[locale]}</p>
@@ -74,7 +84,7 @@ const back = href('essays')+'#'+id[0];
     <section class="no-print">
       <h2>{t('essayReview')}</h2>
       <ul>{item.units.map(key=><li><a href={href('senior/'+key)}>{getStudy(key).title[locale]} →</a></li>)}</ul>
-      <a href={back}>← {guided ? t('synthBank') : t('essaySet')+' '+id[0].toUpperCase()}</a>
+      <a href={back}>← {plan ? t('planTitle') : guided ? t('synthBank') : t('essaySet')+' '+id[0].toUpperCase()}</a>
     </section>
   </article>
 </Base>

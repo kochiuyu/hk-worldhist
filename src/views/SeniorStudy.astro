@@ -1,6 +1,6 @@
 ---
 import ChapterStudies from '../components/ChapterStudies.astro';
-import { synthesis } from '../lib/synthesis';
+import { synthesis, paragraphs } from '../lib/synthesis';
 import { lessons } from '../lib/textbook';
 import InvestigationLesson from '../components/InvestigationLesson.astro';
 import Base from '../layouts/Base.astro';
@@ -34,6 +34,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
     <nav class="no-print contents" aria-label={t('courseRead')}>
       {expanded && <><a href="#chapters">{t('bookTitle')} ↓</a><a href="#chronology">{t('bookTimeline')} ↓</a></>}
       {unit.sections.map((s,i)=><a href={'#section-'+i}>{s.period}</a>)}
+      <a href="#arguments">{t('planStudy')} ↓</a>
       <a href="#investigation">{t('investigation')} ↓</a>
       {writing.length>0 && <a href="#practice">{t('coursePractice')} ↓</a>}
     </nav>
@@ -67,6 +68,14 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
       </aside>
     </div>
     {expanded && <ChapterStudies {id} {locale}/>}
+    <section id="arguments">
+      <h2>{t('planStudy')}</h2>
+      {paragraphs.filter(p=>p.unit===id).map(p=><div class="argument">
+        <h3>{p.question[locale]}</h3>
+        <p>{p.paragraph[locale]}</p>
+        <a class="no-print" href={href('essays/'+p.id)}>{p.id.toUpperCase()} · {t('planAction')} →</a>
+      </div>)}
+    </section>
     <InvestigationLesson {id} {locale}/>
     {writing.length>0 && <section class="task" id="practice">
       <p class="kicker">{t('coursePractice')} · {t(scope(unit))}</p>
@@ -96,6 +105,10 @@ figure img {width:100%;height:auto;max-height:20rem;object-fit:contain;display:b
 figcaption {padding:.75rem;font-size:1rem}
 figure :global(.legend) {margin-inline:.75rem}
 .prompt {padding-inline-start:1rem;border-left:3px solid var(--brick)}
+#arguments {max-width:48rem;margin:2rem auto;border-top:3px solid var(--brick)}
+.argument+.argument {margin-top:1.25rem;padding-top:.5rem;border-top:1px solid var(--line)}
+.argument h3 {font-size:1.28rem;line-height:1.4;margin:1rem 0 .5rem;break-after:avoid}
+.argument a {font-weight:bold}
 .task {padding:1.25rem;background:var(--sheet);border-top:3px solid var(--brick)}
 .task h2 {margin-top:1rem}
 li {margin:.6rem 0}

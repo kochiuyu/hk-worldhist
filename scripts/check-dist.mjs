@@ -54,6 +54,7 @@ const s3Topics = curriculum.topics.filter((topic) => topic.grade === 's3' && top
 
 const papers = JSON.parse(readFileSync('src/data/dbq.json', 'utf8'));
 const essays = JSON.parse(readFileSync('src/data/essays.json', 'utf8'));
+const plans = JSON.parse(readFileSync('src/data/paragraphs.json','utf8'));
 const synthesis = JSON.parse(readFileSync('src/data/synthesis.json','utf8'));
 const textbook = JSON.parse(readFileSync('src/data/textbook.json','utf8'));
 const senior = JSON.parse(readFileSync('src/data/senior.json', 'utf8'));
@@ -63,7 +64,7 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}`);
   expected.push(prefix+'library/');
   expected.push(prefix+'dbq/', prefix+'senior/', prefix+'essays/');
-  for (const essay of [...essays, ...synthesis]) expected.push(prefix+'essays/'+essay.id+'/');
+  for (const essay of [...essays, ...synthesis, ...plans]) expected.push(prefix+'essays/'+essay.id+'/');
   for (const paper of papers) expected.push(prefix+'dbq/'+paper.id+'/');
   for (const lesson of textbook) expected.push(prefix+'senior/'+lesson.id.replace('-', '/')+'/');
   for (const study of senior) expected.push(prefix+'senior/'+study.id+'/');
