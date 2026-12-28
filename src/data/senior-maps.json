@@ -766,5 +766,1415 @@
         "dy": 15
       }
     ]
+  },
+  {
+    "id": "case-origins",
+    "title": {
+      "en": "Treaty ports, 1842",
+      "zh-HK": "1842年通商口岸",
+      "zh-CN": "1842年通商口岸"
+    },
+    "base": "china",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Guangzhou",
+          "zh-HK": "廣州",
+          "zh-CN": "广州"
+        },
+        "x": 177.0,
+        "y": 277.7,
+        "dx": -9,
+        "dy": -2
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Xiamen",
+          "zh-HK": "廈門",
+          "zh-CN": "厦门"
+        },
+        "x": 226.6,
+        "y": 263.7,
+        "dx": 10,
+        "dy": 15
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Fuzhou",
+          "zh-HK": "福州",
+          "zh-CN": "福州"
+        },
+        "x": 239.0,
+        "y": 247.2,
+        "dx": 10,
+        "dy": 4
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Ningbo",
+          "zh-HK": "寧波",
+          "zh-CN": "宁波"
+        },
+        "x": 262.1,
+        "y": 208.0,
+        "dx": 10,
+        "dy": 6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Shanghai",
+          "zh-HK": "上海",
+          "zh-CN": "上海"
+        },
+        "x": 261.2,
+        "y": 194.0,
+        "dx": 9,
+        "dy": -7
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Nanjing",
+          "zh-HK": "南京",
+          "zh-CN": "南京"
+        },
+        "x": 233.7,
+        "y": 185.4,
+        "dx": -10,
+        "dy": -6
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "case-civic",
+    "title": {
+      "en": "From street protest to government, 1967–74",
+      "zh-HK": "從街頭抗議到政府回應，1967至74年",
+      "zh-CN": "从街头抗议到政府回应，1967至74年"
+    },
+    "base": "hong-kong",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "San Po Kong",
+          "zh-HK": "新蒲崗",
+          "zh-CN": "新蒲岗"
+        },
+        "x": 239.4,
+        "y": 176.6,
+        "dx": 10,
+        "dy": -4
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Central",
+          "zh-HK": "中環",
+          "zh-CN": "中环"
+        },
+        "x": 214.0,
+        "y": 216.3,
+        "dx": -10,
+        "dy": 12
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Sha Tau Kok",
+          "zh-HK": "沙頭角",
+          "zh-CN": "沙头角"
+        },
+        "x": 254.0,
+        "y": 25.2,
+        "dx": -10,
+        "dy": 12
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Mong Kok",
+          "zh-HK": "旺角",
+          "zh-CN": "旺角"
+        },
+        "x": 222.2,
+        "y": 188.2,
+        "dx": -10,
+        "dy": -3
+      }
+    ],
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M239.4,176.6L214.0,216.3"
+      }
+    ]
+  },
+  {
+    "id": "case-housing",
+    "title": {
+      "en": "Regional audiences and migrants, 1970s–90s",
+      "zh-HK": "1970至90年代區域觀眾與移民",
+      "zh-CN": "1970至90年代区域观众与移民"
+    },
+    "base": "asian",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Manila",
+          "zh-HK": "馬尼拉",
+          "zh-CN": "马尼拉"
+        },
+        "x": 273.0,
+        "y": 118.2,
+        "dx": 10,
+        "dy": 6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 206.5,
+        "y": 62.7,
+        "dx": -10,
+        "dy": 0
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Singapore",
+          "zh-HK": "新加坡",
+          "zh-CN": "新加坡"
+        },
+        "x": 105.6,
+        "y": 213.8,
+        "dx": 10,
+        "dy": 9
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Taipei",
+          "zh-HK": "台北",
+          "zh-CN": "台北"
+        },
+        "x": 278.6,
+        "y": 43.0,
+        "dx": 10,
+        "dy": -6
+      }
+    ],
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M273.0,118.2L206.5,62.7"
+      },
+      {
+        "type": "ties",
+        "d": "M105.6,213.8L206.5,62.7"
+      },
+      {
+        "type": "ties",
+        "d": "M278.6,43.0L206.5,62.7"
+      }
+    ]
+  },
+  {
+    "id": "case-republic",
+    "title": {
+      "en": "Northern Expedition, selected stages, 1926–28",
+      "zh-HK": "北伐部分進程，1926至28年",
+      "zh-CN": "北伐部分进程，1926至28年"
+    },
+    "base": "china",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Guangzhou",
+          "zh-HK": "廣州",
+          "zh-CN": "广州"
+        },
+        "x": 177.0,
+        "y": 277.7,
+        "dx": -10,
+        "dy": 6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Wuchang",
+          "zh-HK": "武昌",
+          "zh-CN": "武昌"
+        },
+        "x": 187.8,
+        "y": 201.0,
+        "dx": -10,
+        "dy": 4
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Nanjing",
+          "zh-HK": "南京",
+          "zh-CN": "南京"
+        },
+        "x": 233.8,
+        "y": 185.4,
+        "dx": 10,
+        "dy": 4
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Beijing",
+          "zh-HK": "北京",
+          "zh-CN": "北京"
+        },
+        "x": 209.2,
+        "y": 104.4,
+        "dx": 10,
+        "dy": 2
+      }
+    ],
+    "paths": [
+      {
+        "type": "move",
+        "d": "M177.0,277.7L187.8,201.0"
+      },
+      {
+        "type": "move",
+        "d": "M187.8,201.0L233.8,185.4"
+      },
+      {
+        "type": "move",
+        "d": "M233.8,185.4L209.2,104.4"
+      }
+    ]
+  },
+  {
+    "id": "case-mao",
+    "title": {
+      "en": "Campaigns and provincial responses, 1966–68",
+      "zh-HK": "政治運動與地方反應，1966至68年",
+      "zh-CN": "政治运动与地方反应，1966至68年"
+    },
+    "base": "china",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Beijing",
+          "zh-HK": "北京",
+          "zh-CN": "北京"
+        },
+        "x": 209.2,
+        "y": 104.4,
+        "dx": -10,
+        "dy": -4
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Shanghai",
+          "zh-HK": "上海",
+          "zh-CN": "上海"
+        },
+        "x": 261.2,
+        "y": 194.0,
+        "dx": 10,
+        "dy": 3
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Wuhan",
+          "zh-HK": "武漢",
+          "zh-CN": "武汉"
+        },
+        "x": 187.8,
+        "y": 201.0,
+        "dx": -10,
+        "dy": 10
+      }
+    ],
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M209.2,104.4L261.2,194.0"
+      },
+      {
+        "type": "ties",
+        "d": "M209.2,104.4L187.8,201.0"
+      }
+    ]
+  },
+  {
+    "id": "case-reform",
+    "title": {
+      "en": "Four special economic zones, 1980",
+      "zh-HK": "1980年四個經濟特區",
+      "zh-CN": "1980年四个经济特区"
+    },
+    "base": "sez",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 140.9,
+        "y": 191.2,
+        "dx": 10,
+        "dy": 12
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Shenzhen",
+          "zh-HK": "深圳",
+          "zh-CN": "深圳"
+        },
+        "x": 136.0,
+        "y": 178.8,
+        "dx": 10,
+        "dy": -12
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Macau",
+          "zh-HK": "澳門",
+          "zh-CN": "澳门"
+        },
+        "x": 112.9,
+        "y": 196.8,
+        "dx": -10,
+        "dy": 15
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Zhuhai",
+          "zh-HK": "珠海",
+          "zh-CN": "珠海"
+        },
+        "x": 114.2,
+        "y": 192.7,
+        "dx": -10,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Shantou",
+          "zh-HK": "汕頭",
+          "zh-CN": "汕头"
+        },
+        "x": 252.4,
+        "y": 136.4,
+        "dx": 10,
+        "dy": 8
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Xiamen",
+          "zh-HK": "廈門",
+          "zh-CN": "厦门"
+        },
+        "x": 315.1,
+        "y": 78.5,
+        "dx": -10,
+        "dy": -6
+      }
+    ],
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M140.9,191.2L136.0,178.8"
+      },
+      {
+        "type": "ties",
+        "d": "M112.9,196.8L114.2,192.7"
+      }
+    ]
+  },
+  {
+    "id": "case-japan",
+    "title": {
+      "en": "Pacific bases under Article XIX, 1922",
+      "zh-HK": "1922年第十九條涉及的太平洋基地",
+      "zh-CN": "1922年第十九条涉及的太平洋基地"
+    },
+    "base": "pacific",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 31.5,
+        "y": 170.9,
+        "dx": 10,
+        "dy": 9
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Manila",
+          "zh-HK": "馬尼拉",
+          "zh-CN": "马尼拉"
+        },
+        "x": 82.9,
+        "y": 226.4,
+        "dx": 10,
+        "dy": 9
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Guam",
+          "zh-HK": "關島",
+          "zh-CN": "关岛"
+        },
+        "x": 262.6,
+        "y": 234.4,
+        "dx": 10,
+        "dy": 8
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Yokosuka",
+          "zh-HK": "橫須賀",
+          "zh-CN": "横须贺"
+        },
+        "x": 223.9,
+        "y": 77.3,
+        "dx": 10,
+        "dy": -5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Taiwan",
+          "zh-HK": "台灣",
+          "zh-CN": "台湾"
+        },
+        "x": 83.0,
+        "y": 160.0,
+        "dx": 10,
+        "dy": -18
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "case-growth",
+    "title": {
+      "en": "Two pollution cases, 1956 and 1965",
+      "zh-HK": "1956及1965年兩宗污染事件",
+      "zh-CN": "1956及1965年两宗污染事件"
+    },
+    "base": "japan",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Minamata",
+          "zh-HK": "水俁",
+          "zh-CN": "水俣"
+        },
+        "x": 116.4,
+        "y": 223.0,
+        "dx": 10,
+        "dy": 11
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Niigata",
+          "zh-HK": "新潟",
+          "zh-CN": "新潟"
+        },
+        "x": 273.5,
+        "y": 105.0,
+        "dx": -10,
+        "dy": -5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Tokyo",
+          "zh-HK": "東京",
+          "zh-CN": "东京"
+        },
+        "x": 285.3,
+        "y": 151.1,
+        "dx": 10,
+        "dy": 5
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "case-asean",
+    "title": {
+      "en": "Republican centres on Java, 1945–49",
+      "zh-HK": "1945至49年爪哇共和勢力中心",
+      "zh-CN": "1945至49年爪哇共和势力中心"
+    },
+    "base": "asian",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Jakarta",
+          "zh-HK": "耶加達",
+          "zh-CN": "耶加达"
+        },
+        "x": 135.1,
+        "y": 268.2,
+        "dx": -9,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Yogyakarta",
+          "zh-HK": "日惹",
+          "zh-CN": "日惹"
+        },
+        "x": 169.5,
+        "y": 279.7,
+        "dx": 0,
+        "dy": 22
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Surabaya",
+          "zh-HK": "泗水",
+          "zh-CN": "泗水"
+        },
+        "x": 192.6,
+        "y": 275.8,
+        "dx": 10,
+        "dy": -7
+      }
+    ],
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M135.1,268.2L169.5,279.7"
+      },
+      {
+        "type": "ties",
+        "d": "M135.1,268.2L192.6,275.8"
+      }
+    ]
+  },
+  {
+    "id": "case-july",
+    "title": {
+      "en": "Naval bases around the North Sea, 1906–14",
+      "zh-HK": "1906至14年北海周邊海軍基地",
+      "zh-CN": "1906至14年北海周边海军基地"
+    },
+    "base": "northsea",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Portsmouth",
+          "zh-HK": "樸茨茅夫",
+          "zh-CN": "朴茨茅夫"
+        },
+        "x": 131.9,
+        "y": 231.5,
+        "dx": 10,
+        "dy": 7
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Scapa Flow",
+          "zh-HK": "斯卡帕灣",
+          "zh-CN": "斯卡帕湾"
+        },
+        "x": 102.8,
+        "y": 64.3,
+        "dx": 10,
+        "dy": -4
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Kiel",
+          "zh-HK": "基爾",
+          "zh-CN": "基尔"
+        },
+        "x": 298.2,
+        "y": 158.7,
+        "dx": 10,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Wilhelmshaven",
+          "zh-HK": "威廉港",
+          "zh-CN": "威廉港"
+        },
+        "x": 268.1,
+        "y": 175.0,
+        "dx": -10,
+        "dy": 14
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "case-versailles",
+    "title": {
+      "en": "Munich and the Czech lands, 1938–39",
+      "zh-HK": "慕尼黑與捷克地區，1938至39年",
+      "zh-CN": "慕尼黑与捷克地区，1938至39年"
+    },
+    "base": "central",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "London",
+          "zh-HK": "倫敦",
+          "zh-CN": "伦敦"
+        },
+        "x": 94.0,
+        "y": 105.9,
+        "dx": 8,
+        "dy": -8
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        },
+        "x": 117.6,
+        "y": 149.1,
+        "dx": -10,
+        "dy": 6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Munich",
+          "zh-HK": "慕尼黑",
+          "zh-CN": "慕尼黑"
+        },
+        "x": 205.5,
+        "y": 160.9,
+        "dx": -10,
+        "dy": 18
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        },
+        "x": 214.3,
+        "y": 262.7,
+        "dx": 10,
+        "dy": 5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Prague",
+          "zh-HK": "布拉格",
+          "zh-CN": "布拉格"
+        },
+        "x": 232.6,
+        "y": 129.4,
+        "dx": 10,
+        "dy": -4
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Berlin",
+          "zh-HK": "柏林",
+          "zh-CN": "柏林"
+        },
+        "x": 222.9,
+        "y": 89.4,
+        "dx": 10,
+        "dy": -4
+      }
+    ],
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M94.0,105.9L205.5,160.9"
+      },
+      {
+        "type": "ties",
+        "d": "M117.6,149.1L205.5,160.9"
+      },
+      {
+        "type": "ties",
+        "d": "M214.3,262.7L205.5,160.9"
+      }
+    ]
+  },
+  {
+    "id": "case-wars",
+    "title": {
+      "en": "Post-war expulsions towards Germany, 1945–47",
+      "zh-HK": "1945至47年戰後向德國的驅逐遷移",
+      "zh-CN": "1945至47年战后向德国的驱逐迁移"
+    },
+    "base": "central",
+    "points": [
+      {
+        "type": "region",
+        "label": {
+          "en": "Poland",
+          "zh-HK": "波蘭",
+          "zh-CN": "波兰"
+        },
+        "x": 278.1,
+        "y": 97.9,
+        "dx": 10,
+        "dy": -8
+      },
+      {
+        "type": "region",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 193.3,
+        "y": 114.2,
+        "dx": -10,
+        "dy": -9
+      },
+      {
+        "type": "region",
+        "label": {
+          "en": "Czechoslovakia",
+          "zh-HK": "捷克斯洛伐克",
+          "zh-CN": "捷克斯洛伐克"
+        },
+        "x": 252.4,
+        "y": 145.2,
+        "dx": 10,
+        "dy": 5
+      },
+      {
+        "type": "region",
+        "label": {
+          "en": "Hungary",
+          "zh-HK": "匈牙利",
+          "zh-CN": "匈牙利"
+        },
+        "x": 277.1,
+        "y": 177.5,
+        "dx": 10,
+        "dy": 12
+      }
+    ],
+    "paths": [
+      {
+        "type": "move",
+        "d": "M278.1,97.9L193.3,114.2"
+      },
+      {
+        "type": "move",
+        "d": "M252.4,145.2L193.3,114.2"
+      },
+      {
+        "type": "move",
+        "d": "M277.1,177.5L193.3,114.2"
+      }
+    ]
+  },
+  {
+    "id": "case-cuba",
+    "title": {
+      "en": "Hungary and the Austrian border, 1956",
+      "zh-HK": "匈牙利與奧地利邊界，1956年",
+      "zh-CN": "匈牙利与奥地利边界，1956年"
+    },
+    "base": "cold-war-europe",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Budapest",
+          "zh-HK": "布達佩斯",
+          "zh-CN": "布达佩斯"
+        },
+        "x": 230.0,
+        "y": 166.5,
+        "dx": 10,
+        "dy": 15
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Sopron",
+          "zh-HK": "肖普朗",
+          "zh-CN": "肖普朗"
+        },
+        "x": 211.8,
+        "y": 164.4,
+        "dx": -10,
+        "dy": 15
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Vienna",
+          "zh-HK": "維也納",
+          "zh-CN": "维也纳"
+        },
+        "x": 210.1,
+        "y": 158.3,
+        "dx": -10,
+        "dy": -10
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Moscow",
+          "zh-HK": "莫斯科",
+          "zh-CN": "莫斯科"
+        },
+        "x": 367.6,
+        "y": 71.8,
+        "dx": -10,
+        "dy": 5
+      }
+    ],
+    "paths": [
+      {
+        "type": "move",
+        "d": "M230.0,166.5L211.8,164.4"
+      },
+      {
+        "type": "move",
+        "d": "M211.8,164.4L210.1,158.3"
+      }
+    ]
+  },
+  {
+    "id": "case-middle",
+    "title": {
+      "en": "The canal and its approaches, 1956",
+      "zh-HK": "1956年運河及其入口",
+      "zh-CN": "1956年运河及其入口"
+    },
+    "base": "levant",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Port Said",
+          "zh-HK": "塞得港",
+          "zh-CN": "塞得港"
+        },
+        "x": 151.4,
+        "y": 161.8,
+        "dx": -10,
+        "dy": -8
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Suez",
+          "zh-HK": "蘇伊士",
+          "zh-CN": "苏伊士"
+        },
+        "x": 158.6,
+        "y": 198.1,
+        "dx": 10,
+        "dy": 12
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Cairo",
+          "zh-HK": "開羅",
+          "zh-CN": "开罗"
+        },
+        "x": 121.1,
+        "y": 196.1,
+        "dx": -10,
+        "dy": 12
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Tel Aviv",
+          "zh-HK": "特拉維夫",
+          "zh-CN": "特拉维夫"
+        },
+        "x": 222.3,
+        "y": 138.4,
+        "dx": 10,
+        "dy": 5
+      }
+    ],
+    "paths": [
+      {
+        "type": "route",
+        "d": "M151.4,161.8L158.6,198.1"
+      }
+    ]
+  },
+  {
+    "id": "case-balkans",
+    "title": {
+      "en": "Selected UN safe areas, 1993",
+      "zh-HK": "1993年聯合國部分安全區",
+      "zh-CN": "1993年联合国部分安全区"
+    },
+    "base": "adriatic",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Bihać",
+          "zh-HK": "比哈奇",
+          "zh-CN": "比哈奇"
+        },
+        "x": 119.1,
+        "y": 123.2,
+        "dx": -10,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Tuzla",
+          "zh-HK": "圖茲拉",
+          "zh-CN": "图兹拉"
+        },
+        "x": 205.5,
+        "y": 134.1,
+        "dx": 0,
+        "dy": -14
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Sarajevo",
+          "zh-HK": "薩拉熱窩",
+          "zh-CN": "萨拉热窝"
+        },
+        "x": 197.2,
+        "y": 160.4,
+        "dx": -10,
+        "dy": 15
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Srebrenica",
+          "zh-HK": "斯雷布雷尼察",
+          "zh-CN": "斯雷布雷尼察"
+        },
+        "x": 224.6,
+        "y": 150.7,
+        "dx": 10,
+        "dy": 6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Goražde",
+          "zh-HK": "戈拉日代",
+          "zh-CN": "戈拉日代"
+        },
+        "x": 214.5,
+        "y": 167.8,
+        "dx": 10,
+        "dy": 18
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "case-africa",
+    "title": {
+      "en": "From trial to imprisonment, 1964",
+      "zh-HK": "從受審到入獄，1964年",
+      "zh-CN": "从受审到入狱，1964年"
+    },
+    "base": "southern",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Pretoria",
+          "zh-HK": "比勒陀利亞",
+          "zh-CN": "比勒陀利亚"
+        },
+        "x": 258.0,
+        "y": 98.2,
+        "dx": 10,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Robben Island",
+          "zh-HK": "羅本島",
+          "zh-CN": "罗本岛"
+        },
+        "x": 79.5,
+        "y": 264.5,
+        "dx": 10,
+        "dy": 3
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Rivonia",
+          "zh-HK": "里沃尼亞",
+          "zh-CN": "里沃尼亚"
+        },
+        "x": 255.6,
+        "y": 104.4,
+        "dx": -10,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Durban",
+          "zh-HK": "德班",
+          "zh-CN": "德班"
+        },
+        "x": 309.5,
+        "y": 183.1,
+        "dx": 10,
+        "dy": 4
+      }
+    ],
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M258.0,98.2L79.5,264.5"
+      }
+    ]
+  },
+  {
+    "id": "case-peacekeeping",
+    "title": {
+      "en": "Secession and mediation, 1960–63",
+      "zh-HK": "分離與調停，1960至63年",
+      "zh-CN": "分离与调停，1960至63年"
+    },
+    "base": "congobase",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Léopoldville",
+          "zh-HK": "利奧波德維爾",
+          "zh-CN": "利奥波德维尔"
+        },
+        "x": 112.8,
+        "y": 139.1,
+        "dx": -9,
+        "dy": 4
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Elisabethville",
+          "zh-HK": "伊利沙伯維爾",
+          "zh-CN": "伊利沙伯维尔"
+        },
+        "x": 260.4,
+        "y": 238.0,
+        "dx": 9,
+        "dy": -5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Ndola",
+          "zh-HK": "恩多拉",
+          "zh-CN": "恩多拉"
+        },
+        "x": 274.3,
+        "y": 255.7,
+        "dx": 10,
+        "dy": 10
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Stanleyville",
+          "zh-HK": "斯坦利維爾",
+          "zh-CN": "斯坦利维尔"
+        },
+        "x": 232.6,
+        "y": 74.0,
+        "dx": -10,
+        "dy": -6
+      }
+    ],
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M112.8,139.1L260.4,238.0"
+      },
+      {
+        "type": "ties",
+        "d": "M260.4,238.0L274.3,255.7"
+      }
+    ]
+  },
+  {
+    "id": "case-europe",
+    "title": {
+      "en": "Coordinating recovery in western Europe, 1948",
+      "zh-HK": "1948年西歐復興協調",
+      "zh-CN": "1948年西欧复兴协调"
+    },
+    "base": "central",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        },
+        "x": 117.6,
+        "y": 149.1,
+        "dx": -10,
+        "dy": 9
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "London",
+          "zh-HK": "倫敦",
+          "zh-CN": "伦敦"
+        },
+        "x": 94.0,
+        "y": 105.9,
+        "dx": -10,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Rome",
+          "zh-HK": "羅馬",
+          "zh-CN": "罗马"
+        },
+        "x": 214.3,
+        "y": 262.7,
+        "dx": 10,
+        "dy": 5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Vienna",
+          "zh-HK": "維也納",
+          "zh-CN": "维也纳"
+        },
+        "x": 251.1,
+        "y": 159.7,
+        "dx": 10,
+        "dy": 5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Prague",
+          "zh-HK": "布拉格",
+          "zh-CN": "布拉格"
+        },
+        "x": 232.6,
+        "y": 129.4,
+        "dx": 10,
+        "dy": -10
+      }
+    ],
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M117.6,149.1L94.0,105.9"
+      },
+      {
+        "type": "ties",
+        "d": "M117.6,149.1L214.3,262.7"
+      },
+      {
+        "type": "ties",
+        "d": "M117.6,149.1L251.1,159.7"
+      }
+    ]
+  },
+  {
+    "id": "case-planet",
+    "title": {
+      "en": "Selected Kyoto targets, 1997",
+      "zh-HK": "1997年京都部分排放目標",
+      "zh-CN": "1997年京都部分排放目标"
+    },
+    "base": "international-orgs",
+    "points": [
+      {
+        "type": "region",
+        "label": {
+          "en": "US 93",
+          "zh-HK": "美國93",
+          "zh-CN": "美国93"
+        },
+        "x": 47.1,
+        "y": 72.9,
+        "dx": 0,
+        "dy": 6
+      },
+      {
+        "type": "region",
+        "label": {
+          "en": "EU 92",
+          "zh-HK": "歐盟92",
+          "zh-CN": "欧盟92"
+        },
+        "x": 194.3,
+        "y": 36.5,
+        "dx": 0,
+        "dy": 8
+      },
+      {
+        "type": "region",
+        "label": {
+          "en": "Japan 94",
+          "zh-HK": "日本94",
+          "zh-CN": "日本94"
+        },
+        "x": 384.3,
+        "y": 79.0,
+        "dx": -10,
+        "dy": 5
+      },
+      {
+        "type": "region",
+        "label": {
+          "en": "Australia 108",
+          "zh-HK": "澳洲108",
+          "zh-CN": "澳洲108"
+        },
+        "x": 377.1,
+        "y": 264.4,
+        "dx": -1,
+        "dy": 6
+      }
+    ],
+    "paths": []
+  },
+  {
+    "id": "case-health",
+    "title": {
+      "en": "European research centres and CERN",
+      "zh-HK": "歐洲研究中心與歐洲核子研究中心",
+      "zh-CN": "欧洲研究中心与欧洲核子研究中心"
+    },
+    "base": "central",
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Geneva",
+          "zh-HK": "日內瓦",
+          "zh-CN": "日内瓦"
+        },
+        "x": 153.7,
+        "y": 192.5,
+        "dx": -10,
+        "dy": 10
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        },
+        "x": 117.6,
+        "y": 149.1,
+        "dx": -10,
+        "dy": -5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Oxford",
+          "zh-HK": "牛津",
+          "zh-CN": "牛津"
+        },
+        "x": 83.3,
+        "y": 102.0,
+        "dx": 10,
+        "dy": -7
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Hamburg",
+          "zh-HK": "漢堡",
+          "zh-CN": "汉堡"
+        },
+        "x": 190.4,
+        "y": 72.6,
+        "dx": 10,
+        "dy": 5
+      }
+    ],
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M153.7,192.5L117.6,149.1"
+      },
+      {
+        "type": "ties",
+        "d": "M153.7,192.5L83.3,102.0"
+      },
+      {
+        "type": "ties",
+        "d": "M153.7,192.5L190.4,72.6"
+      }
+    ]
   }
 ]

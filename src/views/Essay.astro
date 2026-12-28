@@ -17,6 +17,7 @@ const criteria = [
   {title:t('essayAnalysis'), text:item.analysis[locale], marks:6},
   {title:t('essayJudgement'), text:t('essayJudgeText'), marks:4}
 ];
+const full = id.startsWith('d');
 const back = href('essays')+'#'+id[0];
 ---
 <Base {locale} current="essays" title={id.toUpperCase()+' · '+item.question[locale]} description={t('essayIntro')}>
@@ -29,10 +30,10 @@ const back = href('essays')+'#'+id[0];
       <h2 class="no-print">{t('essayWrite')}</h2>
       <p class="note no-print">{t('dbqPrivacy')}</p>
       <textarea class="no-print" rows="15" autocomplete="off" aria-labelledby="question" placeholder={t('dbqDraft')}></textarea>
-      <div class="writing" aria-hidden="true">{Array.from({length:44},()=><div></div>)}</div>
+      <div class="writing" aria-hidden="true">{Array.from({length:full ? 66 : 44},()=><div></div>)}</div>
       <p class="response-copy"></p>
       <details>
-        <summary>{t('dbqShow')}</summary>
+        <summary>{t('dbqShow')} · {t(full ? 'longModels' : 'shortModels')}</summary>
         <div class="scheme">
           <h2>{t('dbqModel')}</h2>
           {item.model.map(p=><p>{p[locale]}</p>)}

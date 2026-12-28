@@ -4,7 +4,7 @@ import Crumbs from '../components/Crumbs.astro';
 import ExamGuide from '../components/ExamGuide.astro';
 import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
-import { papers, studies, total, scope, strands, studyPhoto, sourceLabel } from '../lib/studies';
+import { getInvestigation, papers, studies, total, scope, strands, studyPhoto, sourceLabel } from '../lib/studies';
 import type { Locale } from '../lib/types';
 interface Props {locale:Locale; section:'dbq'|'senior'}
 const {locale,section} = Astro.props;
@@ -62,6 +62,9 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
                 </>}
               </div>
             </a>
+            {senior && <a class="case" href={href('senior/'+p.id)+'#investigation'}>
+              <b>{t('investigation')}</b> · {getInvestigation(p.id).title[locale]} →
+            </a>}
           </li>
         })}
       </ul>
@@ -81,7 +84,9 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
 strong {display:block;color:var(--brick);font-size:.9rem;margin-top:.6rem}
 h2 small {font:500 1rem var(--sans);color:var(--muted)}
 .shelf {padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.15rem}
-.study {display:block;background:var(--sheet);border:1px solid var(--line);height:100%;text-decoration:none}
+.shelf > li {display:flex;flex-direction:column}
+.case {padding:.8rem 1rem;border:1px solid var(--line);border-top:0;font-size:1rem}
+.study {display:block;flex:1;background:var(--sheet);border:1px solid var(--line);text-decoration:none}
 .study:hover {border-color:var(--brick)}
 .study:hover h3 {text-decoration:underline}
 .study div {padding:1rem}

@@ -44,8 +44,19 @@ with sync_playwright() as playwright:
                 assert page.locator('h1').inner_text() == row['title'][lang]
                 assert page.locator('figure img').evaluate_all('imgs=>imgs.length && imgs.every(img=>img.naturalWidth>0)')
                 if section == 'senior':
-                    assert page.locator('figure img').count() == 2
-                    assert page.locator('figure svg').count() == 1
+                    assert page.locator('figure img').count() == 3
+                    assert page.locator('figure svg').count() == 2
+                    assert page.locator('#investigation details[open]').count() == 0
+                    if row['id'] == 'civic':
+                        check_print(page, 1)
+                    else:
+                        page.locator('#investigation summary').click()
+                    assert page.locator('#investigation select:visible').count() == 4
+                    page.locator('#investigation select').evaluate_all('''els=>els.forEach(s=>{
+                        s.value='2';
+                        s.dispatchEvent(new Event('change'));
+                    })''')
+                    assert page.locator('#investigation output b').inner_text() == '8'
                     assert page.locator('.layout section').count() == len(row['sections'])
                     if row['code'] != 'I':
                         assert page.locator('#practice a[href*="/essays/"]').count() > 0
@@ -81,7 +92,7 @@ with sync_playwright() as playwright:
             page.goto(base + prefix + 'essays/' + essay['id'] + '/')
             assert page.locator('h1').inner_text() == essay['question'][lang]
             assert not page.locator('details[open]').count()
-            if essay['id'] == 'a1':
+            if essay['id'] in ('a1', 'd1'):
                 check_print(page, 1)
             else:
                 page.locator('summary').click()

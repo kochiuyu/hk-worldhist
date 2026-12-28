@@ -19,6 +19,13 @@ SOURCES = {
 }
 
 MAPS = {
+    "asian": {"west": 93, "east": 134, "north": 31, "south": -12, "land": "50m-land", "rivers": []},
+    "sez": {"west": 111, "east": 120, "north": 26, "south": 20, "land": "50m-land", "rivers": []},
+    "pacific": {"west": 110, "east": 163, "north": 46, "south": 3, "land": "50m-land", "rivers": []},
+    "northsea": {"west": -10, "east": 17, "north": 62, "south": 47, "land": "50m-land", "rivers": []},
+    "central": {"west": -10, "east": 32, "north": 58, "south": 39, "land": "50m-land", "rivers": []},
+    "congobase": {"west": 6, "east": 39, "north": 6, "south": -17, "land": "50m-land", "rivers": []},
+
     "china": {"west": 96, "east": 135, "north": 50, "south": 20, "land": "50m-land", "rivers": []},
     "japan": {"west": 124, "east": 146, "north": 43, "south": 28, "land": "50m-land", "rivers": []},
     "levant": {"west": 27, "east": 41, "north": 37, "south": 26, "land": "50m-land", "rivers": []},

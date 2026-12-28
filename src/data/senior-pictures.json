@@ -169,5 +169,385 @@
     },
     "licence": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble%2C_AS17-148-22727.jpg"
+  },
+  {
+    "id": "case-origins",
+    "title": {
+      "en": "The Treaty of Nanking, 1846 engraving",
+      "zh-HK": "《南京條約》簽署場面，1846年版畫",
+      "zh-CN": "《南京条约》签署场面，1846年版画"
+    },
+    "alt": {
+      "en": "Officials sit around a long table on a ship, surrounded by rows of standing men in uniform.",
+      "zh-HK": "官員圍坐船上長桌，身後多排穿制服的人站立。",
+      "zh-CN": "官员围坐船上长桌，身后多排穿制服的人站立。"
+    },
+    "credit": "John Platt, engraved by John Burnet",
+    "licence": "Public domain",
+    "src": "history/case-origins.jpg",
+    "width": 960,
+    "height": 360,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Signing_of_the_Treaty_of_Nanking.jpg"
+  },
+  {
+    "id": "case-civic",
+    "title": {
+      "en": "A Kowloon bus on fire, 12 May 1967",
+      "zh-HK": "1967年5月12日九龍巴士着火",
+      "zh-CN": "1967年5月12日九龙巴士着火"
+    },
+    "alt": {
+      "en": "Smoke pours past the windows of a stationary double-decker with a Sony advertisement.",
+      "zh-HK": "停駛的雙層巴士貼有索尼廣告，濃煙掠過車窗。",
+      "zh-CN": "停驶的双层巴士贴有索尼广告，浓烟掠过车窗。"
+    },
+    "credit": "Ming Pao",
+    "licence": "Public domain",
+    "src": "history/case-civic.jpg",
+    "width": 960,
+    "height": 637,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KMB_double_decker_was_burned_on_12_May_1967.jpg"
+  },
+  {
+    "id": "case-housing",
+    "title": {
+      "en": "Avenue of Stars, Hong Kong, 2006",
+      "zh-HK": "香港星光大道，2006年",
+      "zh-CN": "香港星光大道，2006年"
+    },
+    "alt": {
+      "en": "A bronze figure of Bruce Lee in a martial arts stance stands against the harbour skyline.",
+      "zh-HK": "李小龍銅像擺出武術姿勢，背後是維港天際線。",
+      "zh-CN": "李小龙铜像摆出武术姿势，背后是维港天际线。"
+    },
+    "credit": "Johnson Lau (attributed), sculpture by Cao Chong-en",
+    "licence": "CC BY-SA 2.5",
+    "src": "history/case-housing.jpg",
+    "width": 960,
+    "height": 662,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_kong_bruce_lee_statue.jpg"
+  },
+  {
+    "id": "case-republic",
+    "title": {
+      "en": "Preparing to attack Wuchang, 1926",
+      "zh-HK": "1926年進攻武昌前的準備",
+      "zh-CN": "1926年进攻武昌前的准备"
+    },
+    "alt": {
+      "en": "National Revolutionary Army soldiers dig trenches in a bare field.",
+      "zh-HK": "國民革命軍士兵在空地上掘戰壕。",
+      "zh-CN": "国民革命军士兵在空地上掘战壕。"
+    },
+    "credit": "Unknown photographer",
+    "licence": "Public domain",
+    "src": "history/case-republic.jpg",
+    "width": 960,
+    "height": 633,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roc-1926-beifa-zhunbeidawuchang.jpg"
+  },
+  {
+    "id": "case-mao",
+    "title": {
+      "en": "Posters at Beijing Normal University, 1967",
+      "zh-HK": "北京師範大學的大字報，1967年",
+      "zh-CN": "北京师范大学的大字报，1967年"
+    },
+    "alt": {
+      "en": "Writers bend over sheets of large characters. Other sheets cover the walls of the room.",
+      "zh-HK": "書寫者俯身在大字報上，房內牆壁也貼滿大字報。",
+      "zh-CN": "书写者俯身在大字报上，房内墙壁也贴满大字报。"
+    },
+    "credit": "China Pictorial",
+    "licence": "Public domain",
+    "src": "history/case-mao.jpg",
+    "width": 960,
+    "height": 656,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-11_1967%E5%B9%B4_%E5%8C%97%E4%BA%AC%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E5%A4%A7%E5%AD%97%E6%8A%A5%E6%89%B9%E8%AF%84%E5%88%98%E5%B0%91%E5%A5%87.jpg"
+  },
+  {
+    "id": "case-reform",
+    "title": {
+      "en": "Shenzhen Bay Bridge, 2013",
+      "zh-HK": "深圳灣大橋，2013年",
+      "zh-CN": "深圳湾大桥，2013年"
+    },
+    "alt": {
+      "en": "A cable-stayed bridge spans a wide bay between two shores.",
+      "zh-HK": "斜拉橋跨越海灣兩岸。",
+      "zh-CN": "斜拉桥跨越海湾两岸。"
+    },
+    "credit": "Iswzo",
+    "licence": "CC BY-SA 4.0",
+    "src": "history/case-reform.jpg",
+    "width": 960,
+    "height": 318,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%B7%B1%E5%9C%B3%E6%B9%BE%E5%A4%A7%E6%A1%A52013.jpg"
+  },
+  {
+    "id": "case-japan",
+    "title": {
+      "en": "Signing the Washington Naval Treaty, 1922",
+      "zh-HK": "1922年簽訂《華盛頓海軍條約》",
+      "zh-CN": "1922年签订《华盛顿海军条约》"
+    },
+    "alt": {
+      "en": "A large gathering of delegates surrounds a table covered with papers.",
+      "zh-HK": "多名代表圍着放滿文件的桌子。",
+      "zh-CN": "多名代表围着放满文件的桌子。"
+    },
+    "credit": "Unknown photographer",
+    "licence": "Public domain",
+    "src": "history/case-japan.jpg",
+    "width": 960,
+    "height": 815,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_Naval_Treaty.jpg"
+  },
+  {
+    "id": "case-growth",
+    "title": {
+      "en": "A memorial at the Minamata Disease Municipal Museum",
+      "zh-HK": "水俁市立水俁病資料館紀念設施",
+      "zh-CN": "水俣市立水俣病资料馆纪念设施"
+    },
+    "alt": {
+      "en": "An outdoor memorial stands by the water under an open sky.",
+      "zh-HK": "露天紀念設施矗立水邊。",
+      "zh-CN": "露天纪念设施矗立水边。"
+    },
+    "credit": "Bobo12345",
+    "licence": "Public domain",
+    "src": "history/case-growth.jpg",
+    "width": 960,
+    "height": 1280,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minamata_memorial_%281%29.jpg"
+  },
+  {
+    "id": "case-asean",
+    "title": {
+      "en": "Jakarta, 17 August 1945",
+      "zh-HK": "耶加達，1945年8月17日",
+      "zh-CN": "耶加达，1945年8月17日"
+    },
+    "alt": {
+      "en": "Sukarno reads from a sheet at a microphone with Hatta and others beside him.",
+      "zh-HK": "蘇卡諾向咪高峰宣讀文件，哈達等人站在身旁。",
+      "zh-CN": "苏卡诺向咪高峰宣读文件，哈达等人站在身旁。"
+    },
+    "credit": "Frans Mendur",
+    "licence": "Public domain",
+    "src": "history/case-asean.jpg",
+    "width": 960,
+    "height": 685,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indonesia_declaration_of_independence_17_August_1945.jpg"
+  },
+  {
+    "id": "case-july",
+    "title": {
+      "en": "Naval competition as a card game",
+      "zh-HK": "以牌局描繪海軍競賽",
+      "zh-CN": "以牌局描绘海军竞赛"
+    },
+    "alt": {
+      "en": "Political leaders sit around a card table. Japan raises the stakes by a dreadnought.",
+      "zh-HK": "各國領袖圍坐牌桌，日本以一艘無畏艦加注。",
+      "zh-CN": "各国领袖围坐牌桌，日本以一艘无畏舰加注。"
+    },
+    "credit": "L. M. Glackens, Puck, 22 September 1909",
+    "licence": "Public domain",
+    "src": "history/case-july.jpg",
+    "width": 960,
+    "height": 1304,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naval-race-1909.jpg"
+  },
+  {
+    "id": "case-versailles",
+    "title": {
+      "en": "The Munich meeting, 29 September 1938",
+      "zh-HK": "慕尼黑會議，1938年9月29日",
+      "zh-CN": "慕尼黑会议，1938年9月29日"
+    },
+    "alt": {
+      "en": "Chamberlain, Daladier, Hitler, Mussolini and Ciano pose together in a line.",
+      "zh-HK": "張伯倫、達拉第、希特拉、墨索里尼和齊亞諾並排合照。",
+      "zh-CN": "张伯伦、达拉第、希特拉、墨索里尼和齐亚诺并排合照。"
+    },
+    "credit": "Bundesarchiv, Bild 183-R69173",
+    "licence": "CC BY-SA 3.0 DE",
+    "src": "history/case-versailles.jpg",
+    "width": 960,
+    "height": 720,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munich_Agreement_Bundesarchiv_Bild_183-R69173.jpg"
+  },
+  {
+    "id": "case-wars",
+    "title": {
+      "en": "The leaders at Potsdam, July 1945",
+      "zh-HK": "波茨坦會議領袖，1945年7月",
+      "zh-CN": "波茨坦会议领袖，1945年7月"
+    },
+    "alt": {
+      "en": "Attlee, Truman and Stalin sit in a row in front of the cameras.",
+      "zh-HK": "艾德禮、杜魯門及史達林在鏡頭前並排就座。",
+      "zh-CN": "艾德礼、杜鲁门及史达林在镜头前并排就座。"
+    },
+    "credit": "Official photographer, US Department of Energy collection",
+    "licence": "Public domain",
+    "src": "history/case-wars.jpg",
+    "width": 960,
+    "height": 747,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attlee%2C_Truman_and_Stalin_at_Potsdam.jpg"
+  },
+  {
+    "id": "case-cuba",
+    "title": {
+      "en": "Stalin’s monument in Budapest after 23 October 1956",
+      "zh-HK": "1956年10月23日後布達佩斯的史達林紀念像",
+      "zh-CN": "1956年10月23日后布达佩斯的史达林纪念像"
+    },
+    "alt": {
+      "en": "Only the boots remain on a high plinth. A ladder leans against it.",
+      "zh-HK": "高台上只留下靴子，一把梯子靠在台旁。",
+      "zh-CN": "高台上只留下靴子，一把梯子靠在台旁。"
+    },
+    "credit": "Pesti srác2 / Fortepan 46761",
+    "licence": "CC BY-SA 3.0",
+    "src": "history/case-cuba.jpg",
+    "width": 960,
+    "height": 620,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Szt%C3%A1lin_szobor_Budapest_1956.jpg"
+  },
+  {
+    "id": "case-middle",
+    "title": {
+      "en": "Port Said from the air, 5 November 1956",
+      "zh-HK": "1956年11月5日塞得港航拍照",
+      "zh-CN": "1956年11月5日塞得港航拍照"
+    },
+    "alt": {
+      "en": "Black smoke rises over buildings beside the harbour.",
+      "zh-HK": "港邊建築物上方升起黑煙。",
+      "zh-CN": "港边建筑物上方升起黑烟。"
+    },
+    "credit": "Fleet Air Arm official photographer / IWM MH 23509",
+    "licence": "Public domain",
+    "src": "history/case-middle.jpg",
+    "width": 960,
+    "height": 706,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Said_from_air.jpg"
+  },
+  {
+    "id": "case-balkans",
+    "title": {
+      "en": "Potočari memorial, March 2009",
+      "zh-HK": "波托察里紀念墓園，2009年3月",
+      "zh-CN": "波托察里纪念墓园，2009年3月"
+    },
+    "alt": {
+      "en": "Rows of white grave markers stand in a valley surrounded by wooded hills.",
+      "zh-HK": "白色墓碑整齊排列在樹林環繞的山谷中。",
+      "zh-CN": "白色墓碑整齐排列在树林环绕的山谷中。"
+    },
+    "credit": "Michael Büker",
+    "licence": "CC BY-SA 3.0",
+    "src": "history/case-balkans.jpg",
+    "width": 960,
+    "height": 570,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Srebrenica_massacre_memorial_gravestones_2009_1.jpg"
+  },
+  {
+    "id": "case-africa",
+    "title": {
+      "en": "Nelson Mandela, October 1994",
+      "zh-HK": "曼德拉，1994年10月",
+      "zh-CN": "曼德拉，1994年10月"
+    },
+    "alt": {
+      "en": "Close portrait of Mandela wearing a dark suit and tie.",
+      "zh-HK": "曼德拉穿深色西裝及打領帶的近照。",
+      "zh-CN": "曼德拉穿深色西装及打领带的近照。"
+    },
+    "credit": "Kingkongphoto & www.celebrity-photos.com",
+    "licence": "CC BY-SA 2.0",
+    "src": "history/case-africa.jpg",
+    "width": 960,
+    "height": 1242,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg"
+  },
+  {
+    "id": "case-peacekeeping",
+    "title": {
+      "en": "UN camp near Elisabethville, 1962",
+      "zh-HK": "伊利沙伯維爾附近聯合國營地，1962年",
+      "zh-CN": "伊利沙伯维尔附近联合国营地，1962年"
+    },
+    "alt": {
+      "en": "An aerial view shows tightly packed shelters for displaced Baluba families.",
+      "zh-HK": "航拍照顯示流離失所的巴盧巴家庭居所密集排列。",
+      "zh-CN": "航拍照显示流离失所的巴卢巴家庭居所密集排列。"
+    },
+    "credit": "Unknown photographer",
+    "licence": "Public domain",
+    "src": "history/case-peacekeeping.jpg",
+    "width": 960,
+    "height": 854,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN_Baluba_camp.jpg"
+  },
+  {
+    "id": "case-europe",
+    "title": {
+      "en": "European recovery poster, 1950",
+      "zh-HK": "1950年歐洲復興海報",
+      "zh-CN": "1950年欧洲复兴海报"
+    },
+    "alt": {
+      "en": "National flags form a windmill above the slogan “Whatever the weather we must move together”.",
+      "zh-HK": "多國旗幟拼成風車，下方標語呼籲各國風雨同路。",
+      "zh-CN": "多国旗帜拼成风车，下方标语呼吁各国风雨同路。"
+    },
+    "credit": "E. Spreckmeester / Economic Cooperation Administration",
+    "licence": "Public domain",
+    "src": "history/case-europe.jpg",
+    "width": 960,
+    "height": 1312,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marshall_Plan_poster.JPG"
+  },
+  {
+    "id": "case-planet",
+    "title": {
+      "en": "Kyoto International Conference Center, June 2023",
+      "zh-HK": "京都國際會館，2023年6月",
+      "zh-CN": "京都国际会馆，2023年6月"
+    },
+    "alt": {
+      "en": "Angular concrete structures rise behind a lawn and trees.",
+      "zh-HK": "草地和樹木後是有棱角的混凝土建築。",
+      "zh-CN": "草地和树木后是有棱角的混凝土建筑。"
+    },
+    "credit": "663highland",
+    "licence": "CC BY-SA 4.0",
+    "src": "history/case-planet.jpg",
+    "width": 960,
+    "height": 640,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:230603_Kyoto_International_Conference_Center_Kyoto_Japan02s3.jpg"
+  },
+  {
+    "id": "case-health",
+    "title": {
+      "en": "The first Web server on display at CERN, 2005",
+      "zh-HK": "2005年歐洲核子研究中心展出的首部萬維網伺服器",
+      "zh-CN": "2005年欧洲核子研究中心展出的首部万维网伺服器"
+    },
+    "alt": {
+      "en": "A black NeXT computer on display beside documents and a keyboard.",
+      "zh-HK": "展出的黑色NeXT電腦旁有文件及鍵盤。",
+      "zh-CN": "展出的黑色NeXT电脑旁有文件及键盘。"
+    },
+    "credit": "Coolcaesar",
+    "licence": "CC BY-SA 3.0",
+    "src": "history/case-health.jpg",
+    "width": 960,
+    "height": 720,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg"
   }
 ]

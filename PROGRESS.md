@@ -75,3 +75,10 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Added seven data-based exercises with model answers and individual marks. The senior total is 16 exercises with 48 parts. The 12 junior exercises remain available.
 - Added 21 essay questions in three sets of seven, each with a model argument and a suggested 20-mark scheme. The model answers are concise examples. Other reasoned answers can earn credit. Individual scores and drafts stay on the page until navigation or reload.
 - Checked 988 pages and 46,750 links to sections. Tested the three languages in Chromium, including answer disclosure, scoring, source zoom, printed versions and small screens. Inspected map labels and checked 74 English senior worksheet and key PDFs. Simplified Chinese uses OpenCC and still needs independent editorial review.
+
+## S4–S6 source investigations and sustained arguments
+
+- Added an investigation to every senior chapter. The 20 investigations include 60 sections of historical context, 20 cited texts, 20 additional images and 20 new study maps with reading notes. The six additional base regions use Natural Earth land data.
+- Each investigation has an original eight-mark task, a worked answer and four self-marking criteria. Students can print the question, the key or their own response separately. The course index links directly to each investigation.
+- Added seven full-length model essays in Set D, each with a question-specific evidence and analysis rubric. Sets A to C retain 21 concise models. All materials are available in English, Traditional Chinese and Simplified Chinese.
+- Added data checks for complete investigations and Set D, plus browser tests for the chapter marking controls and printable versions.

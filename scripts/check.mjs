@@ -736,19 +736,35 @@ for (const p of seniorPhotos) {
       !(p.width>0 && p.height>0) || !existsSync(join('public',p.src))) fail('Invalid senior image '+p.id);
 }
 for (const m of seniorMaps) {
+  if (m.paths.some(p=>!['ties','move','route','trade','river'].includes(p.type) || !p.d)) fail('Invalid senior map path '+m.id);
   if (!isLocalized(m.title) || !existsSync(join('public/maps',m.base+'.svg')) || m.points.length<3 ||
       m.points.some(p=>!isLocalized(p.label) || !(p.x>0 && p.x<400 && p.y>0 && p.y<310))) fail('Invalid senior map '+m.id);
 }
+const investigations = readJson('src/data/investigations.json');
+walkLocalized(investigations, 'investigations');
+if (investigations.length !== studies.length) fail('Expect one investigation per unit');
+for (const {id} of studies) {
+  const lesson = investigations.find(row => row.id === id);
+  if (!lesson || !courseMapIds.has('case-'+id) || !coursePhotoIds.has('case-'+id) ||
+      !lesson.url.startsWith('https://') || !['title','citation','mapNote','document','question','answer'].every(k=>isLocalized(lesson[k])) ||
+      lesson.sections.length !== 3 || !lesson.sections.every(s=>isLocalized(s.heading) && isLocalized(s.body)) ||
+      lesson.criteria.length !== 4 || !lesson.criteria.every(isLocalized)) fail('Incomplete investigation '+id);
+}
 walkLocalized(essays,'essays');
-for (const set of ['a','b','c']) {
+for (const set of ['a','b','c','d']) {
   for (let n=1; n<=7; n++) {
     if (!essays.some(e=>e.id===set+n)) fail('Missing essay '+set+n);
   }
 }
 for (const e of essays) {
-  if (!/^[abc][1-7]$/.test(e.id) || !e.units.length || e.units.some(key=>!studies.some(s=>s.id===key)) ||
+  if (!/^[abcd][1-7]$/.test(e.id) || !e.units.length || e.units.some(key=>!studies.some(s=>s.id===key)) ||
       !['question','evidence','analysis'].every(k=>isLocalized(e[k])) ||
       e.model.length<3 || !e.model.every(isLocalized)) fail('Invalid essay '+e.id);
+  if (e.id.startsWith('d') && (e.model.length < 6 ||
+      e.model.map(p=>p.en).join(' ').split(/\s+/).length < 500 ||
+      ['zh-HK','zh-CN'].some(lang=>e.model.map(p=>p[lang]).join('').length < 800))) {
+    fail('Expected a full-length model essay for '+e.id);
+  }
 }
 const codes = ['I','A1','A2','A3i','A3ii','B4i','B4ii','B4iiia','B4iiib','B5i','B5ii'];
 for (const code of codes) {
@@ -799,7 +815,7 @@ for (const paper of papers) {
         part.criteria.reduce((sum,c)=>sum+c.marks,0) !== totals[i]) fail('Invalid marking scheme '+paper.id+' part '+(i+1));
   });
 }
-console.log(`Source practice covers ${papers.length} papers, ${papers.flatMap(p=>p.parts).length} marked parts, ${essays.length} essays and ${studies.length} senior studies.`);
+console.log(`Source practice covers ${papers.length} papers, ${papers.flatMap(p=>p.parts).length} marked parts, ${essays.length} essays and ${studies.length} senior studies with ${investigations.length} investigations.`);
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);

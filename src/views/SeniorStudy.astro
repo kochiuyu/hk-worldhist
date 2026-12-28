@@ -1,4 +1,5 @@
 ---
+import InvestigationLesson from '../components/InvestigationLesson.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import SourceCredit from '../components/SourceCredit.astro';
@@ -28,6 +29,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
     <p class="lede">{unit.aim[locale]}</p>
     <nav class="no-print contents" aria-label={t('courseRead')}>
       {unit.sections.map((s,i)=><a href={'#section-'+i}>{s.period}</a>)}
+      <a href="#investigation">{t('investigation')} ↓</a>
       {writing.length>0 && <a href="#practice">{t('coursePractice')} ↓</a>}
     </nav>
     <div class="layout">
@@ -59,6 +61,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
         <a class="note" href={guide}>{t('seniorGuide')} ↗</a>
       </aside>
     </div>
+    <InvestigationLesson {id} {locale}/>
     {writing.length>0 && <section class="task" id="practice">
       <p class="kicker">{t('coursePractice')} · {t(scope(unit))}</p>
       {paper && <>
@@ -66,7 +69,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
         <a href={href('dbq/'+id)}>{paper.title[locale]} →</a>
       </>}
       <h2>{t('essayTitle')}</h2>
-      <ul>{writing.map(e=><li><a href={href('essays/'+e.id)}>{e.id.toUpperCase()} · {e.question[locale]} →</a></li>)}</ul>
+      <ul>{writing.map(e=><li><a href={href('essays/'+e.id)}>{e.id.toUpperCase()} · {e.id.startsWith('d') && <strong>{t('longModels')} · </strong>}{e.question[locale]} →</a></li>)}</ul>
     </section>}
     <nav class="page-actions no-print">
       <a href={href('senior')+'#'+unit.grade}>← {t('seniorTitle')}</a>
@@ -91,5 +94,5 @@ figure :global(.legend) {margin-inline:.75rem}
 .task h2 {margin-top:1rem}
 li {margin:.6rem 0}
 @media(max-width:48rem){.layout{display:block}}
-@media print{.layout{display:block}aside{display:grid;grid-template-columns:1fr 1fr;gap:1rem}figure img{max-height:6cm}}
+@media print{:global(main:has(#investigation[data-mode]) .crumbs),article:has([data-mode]) > :not(#investigation){display:none!important}.layout{display:block}aside{display:grid;grid-template-columns:1fr 1fr;gap:1rem}figure img{max-height:6cm}}
 </style>

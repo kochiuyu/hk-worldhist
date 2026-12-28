@@ -2,9 +2,9 @@
 import type { PictureStudy, Locale } from '../lib/types';
 interface Props { picture: Pick<PictureStudy,'sourceUrl'|'licence'|'credit'|'recordDate'>; locale: Locale }
 const { picture, locale } = Astro.props;
-const cc = /^CC (BY(?:-SA)?) ([\d.]+)( IGO)?$/.exec(picture.licence);
+const cc = /^CC (BY(?:-SA)?) ([\d.]+)(?: (IGO|DE))?$/.exec(picture.licence);
 const licenceUrl = cc
-  ? `https://creativecommons.org/licenses/${cc[1].toLowerCase()}/${cc[2]}/${cc[3] ? 'igo/' : ''}`
+  ? `https://creativecommons.org/licenses/${cc[1].toLowerCase()}/${cc[2]}/${cc[3] ? cc[3].toLowerCase()+'/' : ''}`
   : picture.licence === 'CC0' ? 'https://creativecommons.org/publicdomain/zero/1.0/' : undefined;
 const dateLabel = {en:'Date in source record', 'zh-HK':'來源所列日期', 'zh-CN':'来源所列日期'};
 ---

@@ -1,14 +1,21 @@
+import investigations from '../data/investigations.json';
 import papersData from '../data/dbq.json';
 import seniorData from '../data/senior.json';
 import essaysData from '../data/essays.json';
 import maps from '../data/senior-maps.json';
 import pictures from '../data/senior-pictures.json';
 import { mapsById, picturesById } from './data';
-import type { Localized } from './types';
+import type { Localized, StudyMap } from './types';
 
 export const studies = seniorData;
 export const papers = papersData;
 export const guide = 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/10.Hist_C&A_Guide_e(2015.9.25)_edit_r_23%20Oct_r1.pdf';
+
+export function getInvestigation(id: string) {
+  const lesson = investigations.find(row => row.id === id);
+  if (!lesson) throw new Error('Missing investigation ' + id);
+  return lesson;
+}
 
 export function getStudy(id: string) {
   const item = studies.find(s => s.id === id);
@@ -32,7 +39,7 @@ export function total(paper: typeof papers[number]) {
 
 export const framework = 'https://www.hkeaa.edu.hk/en/hkdse/assessment/assessment_framework/';
 export const essays = essaysData;
-export const sets = ['a', 'b', 'c'];
+export const sets = ['a', 'b', 'c', 'd'];
 export function scope(unit: typeof studies[number]) {
   if (unit.code === 'I') return 'scopeI';
   if (unit.id === 'peacekeeping') return 'scopeExtra';
@@ -50,7 +57,8 @@ export function studyPhoto(id: string) {
 export function studyMap(id: string) {
   const map = maps.find(m => m.id === id) ?? mapsById.get(id);
   if (!map) throw new Error('Missing map ' + id);
-  return map;
+  // The content check validates the path types imported from JSON.
+  return { ...map, paths: map.paths as StudyMap['paths'] };
 }
 
 export const strands = new Map([
