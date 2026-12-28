@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Great Leap Forward",
-      "link": "https://en.wikipedia.org/wiki/Great_Leap_Forward",
-      "revision": "1392709216",
-      "paragraphs": [
-        {
-          "text": "In 1958 rural cooperatives were merged into people’s communes. Officials could mobilise thousands for irrigation works and backyard steelmaking. Where this diverted workers from harvesting, grain was lost in the fields. Competition to demonstrate political enthusiasm encouraged local cadres to exaggerate yields.",
-          "breakBefore": false
-        },
-        {
-          "text": "Procurement calculated from inflated returns left villages with too little grain after deliveries to the state. Communal dining initially concealed how quickly stocks were falling. Restrictions on movement made it difficult for households in the worst affected areas to seek food elsewhere.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "大躍進",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%B7%83%E8%BF%9B",
-      "revision": "95969743",
-      "paragraphs": [
-        {
-          "text": "1958年，農業合作社合併為人民公社。幹部可動員大批人手興修水利和土法煉鋼，有些地方因抽走勞動力而耽誤收割，糧食爛在田裏。各地競相表示擁護政策，助長了幹部浮報產量的風氣。",
-          "breakBefore": false
-        },
-        {
-          "text": "上級按虛報的收成徵購糧食，村民交糧後所餘無幾。公共食堂初期令農戶難以察覺存糧消耗之快。人口流動又受限制，重災區居民難以到外地覓食。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "大跃进",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%B7%83%E8%BF%9B",
-      "revision": "95969743",
-      "paragraphs": [
-        {
-          "text": "1958年，农业合作社合并为人民公社。干部可动员大批人手兴修水利和土法炼钢，有些地方因抽走劳动力而耽误收割，粮食烂在田里。各地竞相表示拥护政策，助长了干部浮报产量的风气。",
-          "breakBefore": false
-        },
-        {
-          "text": "上级按虚报的收成征购粮食，村民交粮后所余无几。公共食堂初期令农户难以察觉存粮消耗之快。人口流动又受限制，重灾区居民难以到外地觅食。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Great Leap Forward",
+    "paragraphs": [
+      {
+        "en": "In 1958 rural cooperatives were merged into people’s communes. Officials could mobilise thousands for irrigation works and backyard steelmaking. Where this diverted workers from harvesting, grain was lost in the fields. Competition to demonstrate political enthusiasm encouraged local cadres to exaggerate yields.",
+        "zh-HK": "1958年，農業合作社合併為人民公社。幹部可動員大批人手興修水利和土法煉鋼，有些地方因抽走勞動力而耽誤收割，糧食爛在田裏。各地競相表示擁護政策，助長了幹部浮報產量的風氣。",
+        "zh-CN": "1958年，农业合作社合并为人民公社。干部可动员大批人手兴修水利和土法炼钢，有些地方因抽走劳动力而耽误收割，粮食烂在田里。各地竞相表示拥护政策，助长了干部浮报产量的风气。"
+      },
+      {
+        "en": "Procurement calculated from inflated returns left villages with too little grain after deliveries to the state. Communal dining initially concealed how quickly stocks were falling. Restrictions on movement made it difficult for households in the worst affected areas to seek food elsewhere.",
+        "zh-HK": "上級按虛報的收成徵購糧食，村民交糧後所餘無幾。公共食堂初期令農戶難以察覺存糧消耗之快。人口流動又受限制，重災區居民難以到外地覓食。",
+        "zh-CN": "上级按虚报的收成征购粮食，村民交粮后所余无几。公共食堂初期令农户难以察觉存粮消耗之快。人口流动又受限制，重灾区居民难以到外地觅食。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Great_Leap_Forward?oldid=1392709216",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%B7%83%E8%BF%9B?oldid=95969743",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%B7%83%E8%BF%9B?oldid=95969743"
     }
   },
   {
-    "en": {
-      "title": "Famine and economic readjustment",
-      "link": "https://en.wikipedia.org/wiki/Great_Chinese_Famine",
-      "revision": "1392503488",
-      "paragraphs": [
-        {
-          "text": "At Lushan in 1959 Peng Dehuai criticised excesses of the Great Leap. His dismissal as defence minister discouraged further warnings. Harvest failures varied by region, but continued procurement and preferential supplies for cities exposed rural communities to particularly severe hunger during the famine of 1959–61.",
-          "breakBefore": false
-        },
-        {
-          "text": "By 1961 the leadership was cutting industrial targets and importing grain. Private plots returned and smaller production units gained authority. These changes gave families more control over food supplies. Estimates of excess deaths differ because records are incomplete and assumptions about normal mortality vary.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "大饑荒與經濟調整",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B9%B4%E5%9B%B0%E9%9A%BE%E6%97%B6%E6%9C%9F",
-      "revision": "95311730",
-      "paragraphs": [
-        {
-          "text": "1959年廬山會議期間，彭德懷批評大躍進的偏差，其後被免去國防部長職務，其他人更不敢進言。各地失收程度有別，但國家繼續徵購糧食，優先供應城市，令農村在1959至1961年的饑荒中受害尤深。",
-          "breakBefore": false
-        },
-        {
-          "text": "至1961年，中央調低工業指標，從外國進口糧食，恢復自留地，並下放部分權力給較小的生產單位。農戶因而較能自行安排糧食供應。由於記錄不全，對正常死亡率的假設又有差異，學者估算的超額死亡人數不一。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "大饥荒与经济调整",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B9%B4%E5%9B%B0%E9%9A%BE%E6%97%B6%E6%9C%9F",
-      "revision": "95311730",
-      "paragraphs": [
-        {
-          "text": "1959年庐山会议期间，彭德怀批评大跃进的偏差，其后被免去国防部长职务，其他人更不敢进言。各地失收程度有别，但国家继续征购粮食，优先供应城市，令农村在1959至1961年的饥荒中受害尤深。",
-          "breakBefore": false
-        },
-        {
-          "text": "至1961年，中央调低工业指标，从外国进口粮食，恢复自留地，并下放部分权力给较小的生产单位。农户因而较能自行安排粮食供应。由于记录不全，对正常死亡率的假设又有差异，学者估算的超额死亡人数不一。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Famine and economic readjustment",
+    "paragraphs": [
+      {
+        "en": "At Lushan in 1959 Peng Dehuai criticised excesses of the Great Leap. His dismissal as defence minister discouraged further warnings. Harvest failures varied by region, but continued procurement and preferential supplies for cities exposed rural communities to particularly severe hunger during the famine of 1959–1961.",
+        "zh-HK": "1959年廬山會議期間，彭德懷批評大躍進的偏差，其後被免去國防部長職務，其他人更不敢進言。各地失收程度有別，但國家繼續徵購糧食，優先供應城市，令農村在1959至1961年的饑荒中受害尤深。",
+        "zh-CN": "1959年庐山会议期间，彭德怀批评大跃进的偏差，其后被免去国防部长职务，其他人更不敢进言。各地失收程度有别，但国家继续征购粮食，优先供应城市，令农村在1959至1961年的饥荒中受害尤深。"
+      },
+      {
+        "en": "By 1961 the leadership was cutting industrial targets and importing grain. Private plots returned and smaller production units gained authority. These changes gave families more control over food supplies. Estimates of excess deaths differ because records are incomplete and assumptions about normal mortality vary.",
+        "zh-HK": "至1961年，中央調低工業指標，從外國進口糧食，恢復自留地，並下放部分權力給較小的生產單位。農戶因而較能自行安排糧食供應。由於記錄不全，對正常死亡率的假設又有差異，學者估算的超額死亡人數不一。",
+        "zh-CN": "至1961年，中央调低工业指标，从外国进口粮食，恢复自留地，并下放部分权力给较小的生产单位。农户因而较能自行安排粮食供应。由于记录不全，对正常死亡率的假设又有差异，学者估算的超额死亡人数不一。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Great_Chinese_Famine?oldid=1392503488",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B9%B4%E5%9B%B0%E9%9A%BE%E6%97%B6%E6%9C%9F?oldid=95311730",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B9%B4%E5%9B%B0%E9%9A%BE%E6%97%B6%E6%9C%9F?oldid=95311730"
     }
   }
 ]

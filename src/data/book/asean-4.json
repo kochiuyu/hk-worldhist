@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Sukarno’s Guided Democracy",
-      "link": "https://en.wikipedia.org/wiki/Sukarno",
-      "revision": "1393640828",
-      "paragraphs": [
-        {
-          "text": "Indonesia’s 1955 elections produced several strong parties and no clear majority. Cabinets depended on unstable coalitions. Regional rebellions strengthened the army’s claim to defend unity, while the Constituent Assembly failed to agree on a permanent constitution.",
-          "breakBefore": false
-        },
-        {
-          "text": "In July 1959 Sukarno restored the 1945 Constitution by decree, giving the presidency wider powers. Under Guided Democracy he balanced the army against the Indonesian Communist Party and other organisations. His replacement of the elected parliament in 1960 deprived opponents of an independent platform for challenging the budget.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "蘇加諾的指導式民主",
-      "link": "https://zh.wikipedia.org/wiki/%E8%98%87%E5%8D%A1%E8%AB%BE",
-      "revision": "93233415",
-      "paragraphs": [
-        {
-          "text": "印尼1955年選舉後，幾個大黨各有實力，無一取得過半議席，內閣須依靠不穩定的政黨聯盟。地方叛亂使軍方更有理由以維護統一自居，制憲議會又未能就永久憲法達成共識。",
-          "breakBefore": false
-        },
-        {
-          "text": "1959年七月，蘇加諾頒令恢復1945年憲法，擴大總統權力。在「指導式民主」下，他利用軍方、印尼共產黨和其他組織互相牽制。1960年他撤換民選國會，反對派失去獨立審議預算的渠道。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "苏加诺的指导式民主",
-      "link": "https://zh.wikipedia.org/wiki/%E8%98%87%E5%8D%A1%E8%AB%BE",
-      "revision": "93233415",
-      "paragraphs": [
-        {
-          "text": "印尼1955年选举后，几个大党各有实力，无一取得过半议席，内阁须依靠不稳定的政党联盟。地方叛乱使军方更有理由以维护统一自居，制宪议会又未能就永久宪法达成共识。",
-          "breakBefore": false
-        },
-        {
-          "text": "1959年七月，苏加诺颁令恢复1945年宪法，扩大总统权力。在「指导式民主」下，他利用军方、印尼共产党和其他组织互相牵制。1960年他撤换民选国会，反对派失去独立审议预算的渠道。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Sukarno’s Guided Democracy",
+    "paragraphs": [
+      {
+        "en": "Indonesia’s 1955 elections produced several strong parties and no clear majority. Cabinets depended on unstable coalitions. Regional rebellions strengthened the army’s claim to defend unity, while the Constituent Assembly failed to agree on a permanent constitution.",
+        "zh-HK": "印尼1955年選舉後，幾個大黨各有實力，無一取得過半議席，內閣須依靠不穩定的政黨聯盟。地方叛亂使軍方更有理由以維護統一自居，制憲議會又未能就永久憲法達成共識。",
+        "zh-CN": "印尼1955年选举后，几个大党各有实力，无一取得过半议席，内阁须依靠不稳定的政党联盟。地方叛乱使军方更有理由以维护统一自居，制宪议会又未能就永久宪法达成共识。"
+      },
+      {
+        "en": "In July 1959 Sukarno restored the 1945 Constitution by decree, giving the presidency wider powers. Under Guided Democracy he balanced the army against the Indonesian Communist Party and other organisations. His replacement of the elected parliament in 1960 deprived opponents of an independent platform for challenging the budget.",
+        "zh-HK": "1959年七月，蘇加諾頒令恢復1945年憲法，擴大總統權力。在「指導式民主」下，他利用軍方、印尼共產黨和其他組織互相牽制。1960年他撤換民選國會，反對派失去獨立審議預算的渠道。",
+        "zh-CN": "1959年七月，苏加诺颁令恢复1945年宪法，扩大总统权力。在「指导式民主」下，他利用军方、印尼共产党和其他组织互相牵制。1960年他撤换民选国会，反对派失去独立审议预算的渠道。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Sukarno?oldid=1393640828",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E8%98%87%E5%8D%A1%E8%AB%BE?oldid=93233415",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E8%98%87%E5%8D%A1%E8%AB%BE?oldid=93233415"
     }
   },
   {
-    "en": {
-      "title": "Martial law under Ferdinand Marcos",
-      "link": "https://en.wikipedia.org/wiki/Ferdinand_Marcos",
-      "revision": "1393011341",
-      "paragraphs": [
-        {
-          "text": "Ferdinand Marcos won a second presidential term in 1969. The Philippine constitution barred him from a third consecutive term. Student protests, armed insurgency and disputes over land provided a setting in which he could present exceptional powers as necessary to restore order.",
-          "breakBefore": false
-        },
-        {
-          "text": "In September 1972 Marcos announced martial law. Troops detained opponents including Senator Benigno Aquino Jr and closed independent media outlets. Control of licences and government contracts channelled opportunities towards allies, giving influential business groups a material interest in the survival of presidential rule.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "馬可斯治下的戒嚴統治",
-      "link": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E8%BF%AA%E5%8D%97%E5%BE%B7%C2%B7%E9%A9%AC%E7%A7%91%E6%96%AF",
-      "revision": "93993469",
-      "paragraphs": [
-        {
-          "text": "馬可斯於1969年連任菲律賓總統。按當時憲法，他不得連任第三屆。學生抗議、武裝叛亂和土地糾紛接連發生，馬可斯遂以恢復秩序為由，要求行使非常權力。",
-          "breakBefore": false
-        },
-        {
-          "text": "1972年九月，馬可斯宣布戒嚴。軍隊拘捕參議員阿基諾等反對派人士，查封獨立傳媒。政府掌握牌照和合約的分配，讓親信取得商業機會，部分有影響力的商人因而有切身利益支持總統繼續掌權。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "马可斯治下的戒严统治",
-      "link": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E8%BF%AA%E5%8D%97%E5%BE%B7%C2%B7%E9%A9%AC%E7%A7%91%E6%96%AF",
-      "revision": "93993469",
-      "paragraphs": [
-        {
-          "text": "马可斯于1969年连任菲律宾总统。按当时宪法，他不得连任第三届。学生抗议、武装叛乱和土地纠纷接连发生，马可斯遂以恢复秩序为由，要求行使非常权力。",
-          "breakBefore": false
-        },
-        {
-          "text": "1972年九月，马可斯宣布戒严。军队拘捕参议员阿基诺等反对派人士，查封独立传媒。政府掌握牌照和合约的分配，让亲信取得商业机会，部分有影响力的商人因而有切身利益支持总统继续掌权。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Martial law under Ferdinand Marcos",
+    "paragraphs": [
+      {
+        "en": "Ferdinand Marcos won a second presidential term in 1969. The Philippine constitution barred him from a third consecutive term. Student protests, armed insurgency and disputes over land provided a setting in which he could present exceptional powers as necessary to restore order.",
+        "zh-HK": "馬可斯於1969年連任菲律賓總統。按當時憲法，他不得連任第三屆。學生抗議、武裝叛亂和土地糾紛接連發生，馬可斯遂以恢復秩序為由，要求行使非常權力。",
+        "zh-CN": "马科斯于1969年连任菲律宾总统。按当时宪法，他不得连任第三届。学生抗议、武装叛乱和土地纠纷接连发生，马科斯遂以恢复秩序为由，要求行使非常权力。"
+      },
+      {
+        "en": "In September 1972 Marcos announced martial law. Troops detained opponents including Senator Benigno Aquino Jr and closed independent media outlets. Control of licences and government contracts channelled opportunities towards allies, giving influential business groups a material interest in the survival of presidential rule.",
+        "zh-HK": "1972年九月，馬可斯宣布戒嚴。軍隊拘捕參議員阿基諾等反對派人士，查封獨立傳媒。政府掌握牌照和合約的分配，讓親信取得商業機會，部分有影響力的商人因而有切身利益支持總統繼續掌權。",
+        "zh-CN": "1972年九月，马科斯宣布戒严。军队拘捕参议员阿基诺等反对派人士，查封独立传媒。政府掌握牌照和合约的分配，让亲信取得商业机会，部分有影响力的商人因而有切身利益支持总统继续掌权。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Ferdinand_Marcos?oldid=1393011341",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E8%BF%AA%E5%8D%97%E5%BE%B7%C2%B7%E9%A9%AC%E7%A7%91%E6%96%AF?oldid=93993469",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E8%BF%AA%E5%8D%97%E5%BE%B7%C2%B7%E9%A9%AC%E7%A7%91%E6%96%AF?oldid=93993469"
     }
   }
 ]

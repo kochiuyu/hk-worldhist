@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "League of Nations",
-      "link": "https://en.wikipedia.org/wiki/League_of_Nations",
-      "revision": "1392008130",
-      "paragraphs": [
-        {
-          "text": "The League began work in 1920. Members undertook to submit disputes to peaceful procedures. Economic sanctions were meant to raise the cost of aggression. Governments still decided whether to supply forces, and the United States remained outside after the Senate refused to approve the peace treaty.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1921 the League settled the dispute over the Åland Islands by recognising Finnish sovereignty with guarantees for Swedish language and culture. Both governments accepted the outcome. Facing a major power unwilling to cooperate would require resources that mediation alone could scarcely supply.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "國際聯盟",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F",
-      "revision": "95135092",
-      "paragraphs": [
-        {
-          "text": "國際聯盟於1920年開始運作。會員國承諾循和平程序處理爭端，並以經濟制裁提高侵略的代價。是否出兵仍由各國政府決定，美國參議院又拒絕批准和約，美國終未加入國聯。",
-          "breakBefore": false
-        },
-        {
-          "text": "1921年國聯處理奧蘭群島爭端，確認芬蘭擁有主權，同時保障島上的瑞典語言和文化。兩國政府均接受裁決。若面對拒絕合作的強國，國聯便需要具備調停以外的手段。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "国际联盟",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F",
-      "revision": "95135092",
-      "paragraphs": [
-        {
-          "text": "国际联盟于1920年开始运作。会员国承诺循和平程序处理争端，并以经济制裁提高侵略的代价。是否出兵仍由各国政府决定，美国参议院又拒绝批准和约，美国终未加入国联。",
-          "breakBefore": false
-        },
-        {
-          "text": "1921年国联处理奥兰群岛争端，确认芬兰拥有主权，同时保障岛上的瑞典语言和文化。两国政府均接受裁决。若面对拒绝合作的强国，国联便需要具备调停以外的手段。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "League of Nations",
+    "paragraphs": [
+      {
+        "en": "The League began work in 1920. Members undertook to submit disputes to peaceful procedures. Economic sanctions were meant to raise the cost of aggression. Governments still decided whether to supply forces, and the United States remained outside after the Senate refused to approve the peace treaty.",
+        "zh-HK": "國際聯盟於1920年開始運作。會員國承諾循和平程序處理爭端，並以經濟制裁提高侵略的代價。是否出兵仍由各國政府決定，美國參議院又拒絕批准和約，美國終未加入國聯。",
+        "zh-CN": "国际联盟于1920年开始运作。会员国承诺循和平程序处理争端，并以经济制裁提高侵略的代价。是否出兵仍由各国政府决定，美国参议院又拒绝批准和约，美国终未加入国联。"
+      },
+      {
+        "en": "In 1921 the League settled the dispute over the Åland Islands by recognising Finnish sovereignty with guarantees for Swedish language and culture. Both governments accepted the outcome. Facing a major power unwilling to cooperate would require resources that mediation alone could scarcely supply.",
+        "zh-HK": "1921年國聯處理奧蘭群島爭端，確認芬蘭擁有主權，同時保障島上的瑞典語言和文化。兩國政府均接受裁決。若面對拒絕合作的強國，國聯便需要具備調停以外的手段。",
+        "zh-CN": "1921年国联处理奥兰群岛争端，确认芬兰拥有主权，同时保障岛上的瑞典语言和文化。两国政府均接受裁决。若面对拒绝合作的强国，国联便需要具备调停以外的手段。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/League_of_Nations?oldid=1392008130",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F?oldid=95135092",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F?oldid=95135092"
     }
   },
   {
-    "en": {
-      "title": "The Locarno agreements",
-      "link": "https://en.wikipedia.org/wiki/Locarno_Treaties",
-      "revision": "1384870149",
-      "paragraphs": [
-        {
-          "text": "At Locarno in 1925 Germany, France and Belgium accepted their common frontiers. Britain and Italy guaranteed the Rhineland pact. The agreement helped to reassure France while allowing Germany to negotiate as an equal. Germany entered the League Council as a permanent member in 1926.",
-          "breakBefore": false
-        },
-        {
-          "text": "Germany agreed to arbitration with Poland and Czechoslovakia. Britain and Italy supplied no equivalent guarantee of those frontiers. German governments could still seek peaceful revision in the east. A settlement celebrated in London as reconciliation therefore offered less comfort in Warsaw.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "羅加諾公約",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E8%BF%A6%E8%AF%BA%E5%85%AC%E7%BA%A6",
-      "revision": "83948582",
-      "paragraphs": [
-        {
-          "text": "1925年羅加諾會議上，德國確認與法國、比利時的共同邊界，英意兩國為萊茵公約提供保證。法國的安全顧慮因而減輕，德國也得以平等身分談判，翌年更成為國聯理事會常任理事國。",
-          "breakBefore": false
-        },
-        {
-          "text": "德國同意與波蘭和捷克斯洛伐克以仲裁處理爭端，英意卻沒有同樣保證東部邊界。德國政府仍可爭取以和平方式修改東界。倫敦視為和解成就的協議，對華沙的保障便較有限。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "罗加诺公约",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E8%BF%A6%E8%AF%BA%E5%85%AC%E7%BA%A6",
-      "revision": "83948582",
-      "paragraphs": [
-        {
-          "text": "1925年罗加诺会议上，德国确认与法国、比利时的共同边界，英意两国为莱茵公约提供保证。法国的安全顾虑因而减轻，德国也得以平等身分谈判，翌年更成为国联理事会常任理事国。",
-          "breakBefore": false
-        },
-        {
-          "text": "德国同意与波兰和捷克斯洛伐克以仲裁处理争端，英意却没有同样保证东部边界。德国政府仍可争取以和平方式修改东界。伦敦视为和解成就的协议，对华沙的保障便较有限。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The Locarno agreements",
+    "paragraphs": [
+      {
+        "en": "At Locarno in 1925 Germany, France and Belgium accepted their common frontiers. Britain and Italy guaranteed the Rhineland pact. The agreement helped to reassure France while allowing Germany to negotiate as an equal. Germany entered the League Council as a permanent member in 1926.",
+        "zh-HK": "1925年羅加諾會議上，德國確認與法國、比利時的共同邊界，英意兩國為萊茵公約提供保證。法國的安全顧慮因而減輕，德國也得以平等身分談判，1926年更成為國聯理事會常任理事國。",
+        "zh-CN": "1925年洛迦诺会议上，德国确认与法国、比利时的共同边界，英意两国为莱茵公约提供保证。法国的安全顾虑因而减轻，德国也得以平等身份谈判，1926年更成为国联理事会常任理事国。"
+      },
+      {
+        "en": "Germany agreed to arbitration with Poland and Czechoslovakia. Britain and Italy supplied no equivalent guarantee of those frontiers. German governments could still seek peaceful revision in the east. A settlement celebrated in London as reconciliation therefore offered less comfort in Warsaw.",
+        "zh-HK": "德國同意與波蘭和捷克斯洛伐克以仲裁處理爭端，英意卻沒有同樣保證東部邊界。德國政府仍可爭取以和平方式修改東界。倫敦視為和解成就的協議，對華沙的保障便較有限。",
+        "zh-CN": "德国同意与波兰和捷克斯洛伐克以仲裁处理争端，英意却没有同样保证东部边界。德国政府仍可争取以和平方式修改东界。伦敦视为和解成就的协议，对华沙的保障便较有限。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Locarno_Treaties?oldid=1384870149",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E8%BF%A6%E8%AF%BA%E5%85%AC%E7%BA%A6?oldid=83948582",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E8%BF%A6%E8%AF%BA%E5%85%AC%E7%BA%A6?oldid=83948582"
     }
   }
 ]

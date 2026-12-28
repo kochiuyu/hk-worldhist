@@ -742,6 +742,8 @@ for (const m of seniorMaps) {
 }
 const textbook = readJson('src/data/textbook.json');
 const bookPhotos = new Set();
+const readingText = new Set();
+const readingYears = text => [...new Set(text.match(/(?<![0-9])(?:1[4-9]|20)[0-9]{2}(?![0-9])/g))].sort().join(',');
 const imageQuestions = new Set();
 const interpretations = new Set();
 walkLocalized(textbook, 'textbook');
@@ -768,11 +770,31 @@ for (const row of textbook) {
   }
   const readings = readJson('src/data/book/'+id+'.json');
   if (readings.length!==2) fail('Missing paired readings in '+id);
-  for (const [n,reading] of readings.entries()) for (const lang of LOCALES) {
-    const entry = reading[lang];
-    if (!entry?.paragraphs.length || !entry.link.startsWith('https://') ||
-        (entry.link.includes('wikipedia.org') && !entry.revision) ||
-        entry.title!==row.topics[n][lang] || entry.paragraphs.some(p=>!p.text.trim())) fail('Incomplete reading '+id+' '+lang);
+  for (const [n,reading] of readings.entries()) {
+    const { topic, paragraphs, further, document } = reading;
+    if (topic !== row.topics[n]?.en || !isLocalized(row.topics[n]) ||
+        !Array.isArray(paragraphs) || paragraphs.length < 2 || !paragraphs.every(isLocalized) ||
+        !isLocalized(further) || (document && (!isLocalized(document.label) || !document.link?.startsWith('https://')))) {
+      fail('Incomplete or misplaced reading '+id+' '+n);
+      continue;
+    }
+    for (const [index, paragraph] of paragraphs.entries()) {
+      const years = readingYears(paragraph.en);
+      if (LOCALES.some(lang => readingYears(paragraph[lang]) !== years)) {
+        fail('Check dates across translations in '+id+' reading '+(n+1)+' paragraph '+(index+1));
+      }
+    }
+    for (const lang of LOCALES) {
+      const body = paragraphs.map(p => p[lang]).join(' ');
+      if (readingText.has(body) || body === row.notes[n][lang] || body.includes('[…]')) {
+        fail('Repeated or excerpted reading '+id+' '+lang);
+      }
+      readingText.add(body);
+      const url = new URL(further[lang]);
+      if (url.protocol !== 'https:' || (url.hostname.endsWith('.wikipedia.org') && !url.searchParams.get('oldid'))) {
+        fail('Invalid background reference '+id+' '+lang);
+      }
+    }
   }
   for (const p of row.images) {
     if (!isLocalized(p.title) || !existsSync(join('public',p.src)) || !p.credit || !p.licence ||

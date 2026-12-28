@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Japanese occupation of Hong Kong",
-      "link": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Hong_Kong",
-      "revision": "1393146019",
-      "paragraphs": [
-        {
-          "text": "The surrender on 25 December 1941 cut Hong Kong off from much of its former trade. Japanese military authorities gave priority to their own supplies. Families exchanged savings for military yen and spent hours seeking rice, sometimes paying black-market prices for what rations could no longer provide.",
-          "breakBefore": false
-        },
-        {
-          "text": "The authorities encouraged and compelled large numbers to leave for the mainland. By 1945 the population had fallen to roughly 600,000. Treating the whole decline as deaths would overlook the scale of displacement.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "香港日佔時期",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F",
-      "revision": "96217655",
-      "paragraphs": [
-        {
-          "text": "1941年12月25日香港守軍投降，原有的對外貿易大受打擊。日軍優先供應軍需，市民被迫把積蓄兌換成軍票，常要花上數小時購米。配給不足時，還得在黑市付高價買糧。",
-          "breakBefore": false
-        },
-        {
-          "text": "日佔當局利誘或強迫大批居民返回內地。至1945年，香港人口跌至約六十萬。若把人口減幅全當作死亡人數，便會忽略戰時大規模的人口流徙。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "香港日占时期",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F",
-      "revision": "96217655",
-      "paragraphs": [
-        {
-          "text": "1941年12月25日香港守军投降，原有的对外贸易大受打击。日军优先供应军需，市民被迫把积蓄兑换成军票，常要花上数小时购米。配给不足时，还得在黑市付高价买粮。",
-          "breakBefore": false
-        },
-        {
-          "text": "日占当局利诱或强迫大批居民返回内地。至1945年，香港人口跌至约六十万。若把人口减幅全当作死亡人数，便会忽略战时大规模的人口流徙。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Japanese occupation of Hong Kong",
+    "paragraphs": [
+      {
+        "en": "The surrender on 25 December 1941 cut Hong Kong off from much of its former trade. Japanese military authorities gave priority to their own supplies. Families exchanged savings for military yen and spent hours seeking rice, sometimes paying black-market prices for what rations could no longer provide.",
+        "zh-HK": "1941年12月25日香港守軍投降，原有的對外貿易大受打擊。日軍優先供應軍需，市民被迫把積蓄兌換成軍票，常要花上數小時購米。配給不足時，還得在黑市付高價買糧。",
+        "zh-CN": "1941年12月25日香港守军投降，原有的对外贸易大受打击。日军优先供应军需，市民被迫把积蓄兑换成军票，常要花上数小时购米。配给不足时，还得在黑市付高价买粮。"
+      },
+      {
+        "en": "The authorities encouraged and compelled large numbers to leave for the mainland. By 1945 the population had fallen to roughly 600,000. Treating the whole decline as deaths would overlook the scale of displacement.",
+        "zh-HK": "日佔當局利誘或強迫大批居民返回內地。至1945年，香港人口跌至約六十萬。若把人口減幅全當作死亡人數，便會忽略戰時大規模的人口流徙。",
+        "zh-CN": "日占当局利诱或强迫大批居民返回内地。至1945年，香港人口跌至约六十万。若把人口减幅全当作死亡人数，便会忽略战时大规模的人口流徙。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Hong_Kong?oldid=1393146019",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F?oldid=96217655",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F?oldid=96217655"
     }
   },
   {
-    "en": {
-      "title": "Governor Young’s reform proposal",
-      "link": "https://en.wikipedia.org/wiki/Young_Plan_(Hong_Kong)",
-      "revision": "1365595501",
-      "paragraphs": [
-        {
-          "text": "Returning from captivity in 1946, Governor Mark Young hoped that sharing responsibility for local services would strengthen residents’ attachment to Hong Kong. His scheme envisaged a municipal council with two thirds of its members elected and powers to raise revenue for local purposes.",
-          "breakBefore": false
-        },
-        {
-          "text": "Some unofficial councillors favoured reforming the Legislative Council instead. Governor Grantham doubted the need for another expensive body. With revolution in China and growing Cold War tensions, London had little incentive to overcome opposition. The scheme was shelved in 1952.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "楊慕琦與楊氏計劃",
-      "link": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%85%95%E7%90%A6%E8%A8%88%E5%8A%83",
-      "revision": "96156938",
-      "paragraphs": [
-        {
-          "text": "港督楊慕琦在戰時被俘，1946年復職後，希望居民分擔市政責任，從而加強對香港的歸屬感。楊氏計劃建議成立市議會，三分之二議席由選舉產生，並可自行籌措市政經費。",
-          "breakBefore": false
-        },
-        {
-          "text": "部分非官守議員主張先改革立法局。繼任港督葛量洪則質疑是否有需要增設一個耗費公帑的機構。隨着中國政局劇變和冷戰升溫，英國政府無意力排眾議，計劃於1952年擱置。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "杨慕琦与杨氏计划",
-      "link": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%85%95%E7%90%A6%E8%A8%88%E5%8A%83",
-      "revision": "96156938",
-      "paragraphs": [
-        {
-          "text": "港督杨慕琦在战时被俘，1946年复职后，希望居民分担市政责任，从而加强对香港的归属感。杨氏计划建议成立市议会，三分之二议席由选举产生，并可自行筹措市政经费。",
-          "breakBefore": false
-        },
-        {
-          "text": "部分非官守议员主张先改革立法局。继任港督葛量洪则质疑是否有需要增设一个耗费公帑的机构。随着中国政局剧变和冷战升温，英国政府无意力排众议，计划于1952年搁置。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Governor Young’s reform proposal",
+    "paragraphs": [
+      {
+        "en": "Returning from captivity in 1946, Governor Mark Young hoped that sharing responsibility for local services would strengthen residents’ attachment to Hong Kong. His scheme envisaged a municipal council with two thirds of its members elected and powers to raise revenue for local purposes.",
+        "zh-HK": "港督楊慕琦在戰時被俘，1946年復職後，希望居民分擔市政責任，從而加強對香港的歸屬感。楊氏計劃建議成立市議會，三分之二議席由選舉產生，並可自行籌措市政經費。",
+        "zh-CN": "港督杨慕琦在战时被俘，1946年复职后，希望居民分担市政责任，从而加强对香港的归属感。杨氏计划建议成立市议会，三分之二议席由选举产生，并可自行筹措市政经费。"
+      },
+      {
+        "en": "Some unofficial councillors favoured reforming the Legislative Council instead. Governor Grantham doubted the need for another expensive body. With revolution in China and growing Cold War tensions, London had little incentive to overcome opposition. The scheme was shelved in 1952.",
+        "zh-HK": "部分非官守議員主張先改革立法局。繼任港督葛量洪則質疑是否有需要增設一個耗費公帑的機構。隨着中國政局劇變和冷戰升溫，英國政府無意力排眾議，計劃於1952年擱置。",
+        "zh-CN": "部分非官守议员主张先改革立法局。继任港督葛量洪则质疑是否有需要增设一个耗费公帑的机构。随着中国政局剧变和冷战升温，英国政府无意力排众议，计划于1952年搁置。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Young_Plan_(Hong_Kong)?oldid=1365595501",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%85%95%E7%90%A6%E8%A8%88%E5%8A%83?oldid=96156938",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%85%95%E7%90%A6%E8%A8%88%E5%8A%83?oldid=96156938"
     }
   }
 ]

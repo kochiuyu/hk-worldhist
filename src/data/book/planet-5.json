@@ -1,188 +1,42 @@
 [
   {
-    "en": {
-      "title": "United Nations Framework Convention on Climate Change",
-      "link": "https://en.wikipedia.org/wiki/United_Nations_Framework_Convention_on_Climate_Change",
-      "revision": "1393593691",
-      "paragraphs": [
-        {
-          "text": "The United Nations Framework Convention on Climate Change (UNFCCC) is the UN process for negotiating an agreement to limit dangerous climate change. It is an international treaty among countries to combat \"dangerous human interference with the climate system\". The main way to do this is limiting the increase in greenhouse gases in the atmosphere. The Convention established the principle of \"common but differentiated responsibilities,\" which asserts that all countries share responsibility for addressing climate change. However, developed countries are expected to assume a leading role because of their greater historical emissions. It was signed in 1992 by 154 states at the UN Conference on Environment and Development (UNCED), known as the Earth Summit. The treaty entered into force in 1994. \"UNFCCC\" is also the name of the Secretariat charged with supporting the operation of the convention, with offices on the UN Campus in Bonn, Germany.",
-          "breakBefore": false
-        },
-        {
-          "text": "It is problematic that key signatory states are not adhering to their commitments. For this reason, the UNFCCC has been criticized as being unsuccessful in reducing greenhouse gas emission. Parties to the convention have not agreed on a process allowing for majority voting. All decisions are taken by consensus, giving individual parties or countries a veto. The effectiveness of the Paris Agreement to reach its climate goals is under debate, especially with regards to its more ambitious goal of keeping global temperature rise to under 1.5 °C. A hybrid meeting cycle alternating in-person summits with virtual sessions is proposed as a means of enhancing equity and effectiveness in climate governance under the UNFCCC.",
-          "breakBefore": false
-        },
-        {
-          "text": "The IPCC's First Assessment Report appeared in 1990. The report gave a broad overview of climate change science and the scientific consensus to date. It discussed uncertainties and provided evidence of warming. The authors said they are certain that greenhouse gases are increasing in the atmosphere because of human activity. This is resulting in more warming of the Earth's surface. The report led to the establishment of the United Nations Framework Convention on Climate Change (UNFCCC).",
-          "breakBefore": false
-        },
-        {
-          "text": "The text of the convention was produced during the meeting of an Intergovernmental Negotiating Committee in New York from 30 April to 9 May 1992. The convention was adopted on 9 May 1992 and opened for signature on 4 June 1992 at the United Nations Conference on Environment and Development (UNCED) in Rio de Janeiro (known by its popular title, the Earth Summit). On 12 June 1992, 154 nations signed the UNFCCC, which upon ratification committed signatories' governments to reduce atmospheric concentrations of greenhouse gases with the goal of \"preventing dangerous anthropogenic interference with Earth's climate system\". This commitment would require substantial reductions in greenhouse gas emissions (see the later section, \"Stabilization of greenhouse gas concentrations\"). Parties to the Convention have met annually from 1995 in Conferences of the Parties (COPs) to assess progress in dealing with climate change.",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "聯合國氣候變化框架公約",
-      "link": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96%E6%A1%86%E6%9E%B6%E5%85%AC%E7%BA%A6",
-      "revision": "94321987",
-      "paragraphs": [
-        {
-          "text": "聯合國氣候變化框架公約，於1992年5月在紐約聯合國總部通過的一個國際公約，1992年6月在巴西里約熱內盧召開的有世界各國政府首腦參加的聯合國環境與發展會議期間開放簽署。1994年3月21日，該公約生效。",
-          "breakBefore": false
-        },
-        {
-          "text": "該公約第二條規定，“本公約以及締約方會議可能通過的任何相關法律文書的最終目標是：根據本公約的各項有關規定，將大氣中温室氣體的濃度穩定在防止氣候系統受到危險的人為干擾的水平上。這一水平應當在足以使生態系統能夠自然地適應氣候變化、確保糧食生產免受威脅並使經濟發展能夠可持續地進行的時間範圍內實現。”",
-          "breakBefore": false
-        },
-        {
-          "text": "該公約沒有對個別締約方規定具體需承擔的義務，也未規定實施機制。從這個意義上説，該公約缺少法律上的約束力。但是，該公約規定可在後續從屬的議定書中設定強制排放限制。",
-          "breakBefore": false
-        },
-        {
-          "text": "UNFCCC也是負責支持該公約實施的聯合國秘書處的名稱，其辦公室位於德國波恩的聯合國園區；UNFCCC秘書處在政府間氣候變化專門委員會（Intergovernmental Panel on Climate Change，IPCC）的襄助下，旨在通過會議和有關各項戰略的討論取得共識。",
-          "breakBefore": false
-        },
-        {
-          "text": "1992年4月30日至5月9日政府間談判委員會在紐約聯合國總部舉行會議後，本公約文本於1992年5月9日獲得通過。1992年6月3日至6月14日在巴西里約熱內盧召開了有世界各國首腦參加的聯合國環境與發展會議。該會議期間，本公約開放簽署。1992年6月12日，154國簽署了該公約。",
-          "breakBefore": false
-        },
-        {
-          "text": "本公約第二十三條的規定，“本公約應自第五十份批准、接受、核准或加入的文書交存之日後第九十天起生效。”1994年3月21日，該公約生效。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "联合国气候变化框架公约",
-      "link": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96%E6%A1%86%E6%9E%B6%E5%85%AC%E7%BA%A6",
-      "revision": "94321987",
-      "paragraphs": [
-        {
-          "text": "联合国气候变化框架公约，于1992年5月在纽约联合国总部通过的一个国际公约，1992年6月在巴西里约热内卢召开的有世界各国政府首脑参加的联合国环境与发展会议期间开放签署。1994年3月21日，该公约生效。",
-          "breakBefore": false
-        },
-        {
-          "text": "该公约第二条规定，“本公约以及缔约方会议可能通过的任何相关法律文书的最终目标是：根据本公约的各项有关规定，将大气中温室气体的浓度稳定在防止气候系统受到危险的人为干扰的水平上。这一水平应当在足以使生态系统能够自然地适应气候变化、确保粮食生产免受威胁并使经济发展能够可持续地进行的时间范围内实现。”",
-          "breakBefore": false
-        },
-        {
-          "text": "该公约没有对个别缔约方规定具体需承担的义务，也未规定实施机制。从这个意义上说，该公约缺少法律上的约束力。但是，该公约规定可在后续从属的议定书中设定强制排放限制。",
-          "breakBefore": false
-        },
-        {
-          "text": "UNFCCC也是负责支持该公约实施的联合国秘书处的名称，其办公室位于德国波恩的联合国园区；UNFCCC秘书处在政府间气候变化专门委员会（Intergovernmental Panel on Climate Change，IPCC）的襄助下，旨在通过会议和有关各项战略的讨论取得共识。",
-          "breakBefore": false
-        },
-        {
-          "text": "1992年4月30日至5月9日政府间谈判委员会在纽约联合国总部举行会议后，本公约文本于1992年5月9日获得通过。1992年6月3日至6月14日在巴西里约热内卢召开了有世界各国首脑参加的联合国环境与发展会议。该会议期间，本公约开放签署。1992年6月12日，154国签署了该公约。",
-          "breakBefore": false
-        },
-        {
-          "text": "本公约第二十三条的规定，“本公约应自第五十份批准、接受、核准或加入的文书交存之日后第九十天起生效。”1994年3月21日，该公约生效。",
-          "breakBefore": false
-        }
-      ]
+    "topic": "United Nations Framework Convention on Climate Change",
+    "paragraphs": [
+      {
+        "en": "Energy use linked greenhouse gas emissions to transport, electricity and employment throughout the economy. A government accepting a limit had to consider who would pay for adjustment and whether competing economies faced similar costs. These questions divided industrialised and developing states.",
+        "zh-HK": "溫室氣體排放透過能源使用，與運輸、發電和各行業的就業息息相關。政府接受排放限制前，須考慮誰負擔調整費用，競爭對手又是否承擔相近成本。工業國和發展中國家在這些問題上意見分歧。",
+        "zh-CN": "温室气体排放透过能源使用，与运输、发电和各行业的就业息息相关。政府接受排放限制前，须考虑谁负担调整费用，竞争对手又是否承担相近成本。工业国和发展中国家在这些问题上意见分歧。"
+      },
+      {
+        "en": "The UN Framework Convention on Climate Change was adopted in 1992 and entered into force in 1994. It provided for national reporting and regular conferences, asking developed countries to take the lead. Negotiators had secured a continuing process but still had to agree on binding numerical reductions.",
+        "zh-HK": "《聯合國氣候變化框架公約》於1992年通過，1994年生效。公約規定各國提交報告，定期召開締約方會議，並要求發達國家帶頭。各國已有持續磋商的機制，具約束力的減排數字仍待商定。",
+        "zh-CN": "《联合国气候变化框架公约》于1992年通过，1994年生效。公约规定各国提交报告，定期召开缔约方会议，并要求发达国家带头。各国已有持续磋商的机制，具约束力的减排数字仍待商定。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/United_Nations_Framework_Convention_on_Climate_Change?oldid=1393593691",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96%E6%A1%86%E6%9E%B6%E5%85%AC%E7%BA%A6?oldid=94321987",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96%E6%A1%86%E6%9E%B6%E5%85%AC%E7%BA%A6?oldid=94321987"
     }
   },
   {
-    "en": {
-      "title": "Kyoto Protocol",
-      "link": "https://en.wikipedia.org/wiki/Kyoto_Protocol",
-      "revision": "1389248871",
-      "paragraphs": [
-        {
-          "text": "The Kyoto Protocol implemented the objective of the UNFCCC to reduce the onset of global warming by reducing greenhouse gas concentrations in the atmosphere to \"a level that would prevent dangerous anthropogenic interference with the climate system\" (Article 2). The Kyoto Protocol applied to the seven greenhouse gases listed in Annex A: carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulfur hexafluoride (SF6), nitrogen trifluoride (NF3). Nitrogen trifluoride was added for the second compliance period during the Doha Round.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Protocol was based on the principle of common but differentiated responsibilities: it acknowledged that individual countries have different capabilities in combating climate change, owing to economic development, and therefore placed the obligation to reduce current emissions on developed countries on the basis that they are historically responsible for the current levels of greenhouse gases in the atmosphere.",
-          "breakBefore": false
-        },
-        {
-          "text": "1992 – The UN Conference on the Environment and Development is held in Rio de Janeiro. It results in the Framework Convention on Climate Change (UNFCCC) among other agreements.",
-          "breakBefore": false
-        },
-        {
-          "text": "1995 – Parties to the UNFCCC meet in Berlin (the 1st Conference of Parties (COP) to the UNFCCC) to outline specific targets on emissions.",
-          "breakBefore": false
-        },
-        {
-          "text": "1997 – In December the parties conclude the Kyoto Protocol in Kyoto, Japan, in which they agree to the broad outlines of emissions targets.",
-          "breakBefore": false
-        },
-        {
-          "text": "The ultimate objective of the UNFCCC is the \"stabilization of greenhouse gas concentrations in the atmosphere at a level that would stop dangerous anthropogenic interference with the climate system.\" Even if Annex I Parties succeed in meeting their first-round commitments, much greater emission reductions will be required in future to stabilize atmospheric GHG concentrations.",
-          "breakBefore": false
-        },
-        {
-          "text": "For each of the different anthropogenic GHGs, different levels of emissions reductions would be required to meet the objective of stabilizing atmospheric concentrations. Carbon dioxide (CO2) is the most important anthropogenic GHG. Stabilizing the concentration of CO2 in the atmosphere would ultimately require the effective elimination of anthropogenic CO2 emissions.",
-          "breakBefore": false
-        },
-        {
-          "text": "To achieve stabilization, global GHG emissions must peak, then decline. The lower the desired stabilization level, the sooner this peak and decline must occur. For a given stabilization level, larger emissions reductions in the near term allow for less stringent emissions reductions later. On the other hand, less stringent near term emissions reductions would, for a given stabilization level, require more stringent emissions reductions later on.",
-          "breakBefore": false
-        },
-        {
-          "text": "The first period Kyoto emissions limitations can be viewed as a first-step towards achieving atmospheric stabilization of GHGs. In this sense, the first period Kyoto commitments may affect what future atmospheric stabilization level can be achieved.",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "京都議定書",
-      "link": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E8%AE%AE%E5%AE%9A%E4%B9%A6",
-      "revision": "90286258",
-      "paragraphs": [
-        {
-          "text": "京都議定書，又譯《京都協議書》、《京都條約》；全稱《聯合國氣候變化框架公約的京都議定書》是《聯合國氣候變化框架公約》（United Nations Framework Convention on Climate Change，UNFCCC）的補充條款。是1997年12月在日本京都府京都市的國立京都國際會館所召開聯合國氣候變化框架公約參加國三次會議制定的。其目標是“將大氣中的温室氣體含量穩定在一個適當的水平，以保證生態系統的平滑適應、食物的安全生產和經濟的可持續發展”。",
-          "breakBefore": false
-        },
-        {
-          "text": "京都議定書制定的限制排放量是以1990年的排放水平作為基準的，而自1990年以來，由於蘇聯解體後的大多數共和國經濟都大幅下滑，温室氣體排放也大幅下降，所以俄羅斯可輕易到達該標準。事實上，俄羅斯甚至可以銷售排放指標給達標困難的國家，來獲得不菲的經濟回報。",
-          "breakBefore": true
-        },
-        {
-          "text": "在對京都議定書的簽署問題上歐盟內部幾乎沒有任何爭議，隨着原東歐共產主義國家新加入歐盟，原有的1990年基準指標也大為抬高，相對其他的發達國家，歐盟獲得了一些潛在的好處。",
-          "breakBefore": false
-        },
-        {
-          "text": "美國作為《京都議定書》的參與國之一，曾簽署該條約，及後美國宣佈退出條約。條約只有得到美國國會的批准才會對美國有效。",
-          "breakBefore": false
-        },
-        {
-          "text": "在京都議定書的談判之前，1997年7月25日美國參議院就以95票對零票通過了「伯德·哈格爾決議」，限制美國政府不得簽署同意任何「不同等對待發展中國家和工業化國家，有具體目標和時間限制」或「對美國經濟產生嚴重危害」的條約，但1998年11月12日參加談判的副總統戈爾仍然象徵性的簽了字。考慮到參議院當時的態度不可能通過該條約，克林頓政府沒有將議定書提交國會審議。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "京都议定书",
-      "link": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E8%AE%AE%E5%AE%9A%E4%B9%A6",
-      "revision": "90286258",
-      "paragraphs": [
-        {
-          "text": "京都议定书，又译《京都协议书》、《京都条约》；全称《联合国气候变化框架公约的京都议定书》是《联合国气候变化框架公约》（United Nations Framework Convention on Climate Change，UNFCCC）的补充条款。是1997年12月在日本京都府京都市的国立京都国际会馆所召开联合国气候变化框架公约参加国三次会议制定的。其目标是“将大气中的温室气体含量稳定在一个适当的水平，以保证生态系统的平滑适应、食物的安全生产和经济的可持续发展”。",
-          "breakBefore": false
-        },
-        {
-          "text": "京都议定书制定的限制排放量是以1990年的排放水平作为基准的，而自1990年以来，由于苏联解体后的大多数共和国经济都大幅下滑，温室气体排放也大幅下降，所以俄罗斯可轻易到达该标准。事实上，俄罗斯甚至可以销售排放指标给达标困难的国家，来获得不菲的经济回报。",
-          "breakBefore": true
-        },
-        {
-          "text": "在对京都议定书的签署问题上欧盟内部几乎没有任何争议，随着原东欧共产主义国家新加入欧盟，原有的1990年基准指标也大为抬高，相对其他的发达国家，欧盟获得了一些潜在的好处。",
-          "breakBefore": false
-        },
-        {
-          "text": "美国作为《京都议定书》的参与国之一，曾签署该条约，及后美国宣布退出条约。条约只有得到美国国会的批准才会对美国有效。",
-          "breakBefore": false
-        },
-        {
-          "text": "在京都议定书的谈判之前，1997年7月25日美国参议院就以95票对零票通过了「伯德·哈格尔决议」，限制美国政府不得签署同意任何「不同等对待发展中国家和工业化国家，有具体目标和时间限制」或「对美国经济产生严重危害」的条约，但1998年11月12日参加谈判的副总统戈尔仍然象征性的签了字。考虑到参议院当时的态度不可能通过该条约，克林顿政府没有将议定书提交国会审议。",
-          "breakBefore": false
-        }
-      ]
+    "topic": "Kyoto Protocol",
+    "paragraphs": [
+      {
+        "en": "In December 1997 the Kyoto Protocol set differentiated targets for industrialised countries and economies in transition. Together their commitments aimed at emissions at least five per cent below 1990 levels over 2008–2012. Developing countries had no comparable binding targets in this period.",
+        "zh-HK": "1997年十二月，《京都議定書》為工業國和經濟轉型國家訂出不同指標，整體目標是2008至2012年間的排放量較1990年水平至少減少百分之五。發展中國家在此期間沒有同類的強制減排指標。",
+        "zh-CN": "1997年十二月，《京都议定书》为工业国和经济转型国家订出不同指标，整体目标是2008至2012年间的排放量较1990年水平至少减少百分之五。发展中国家在此期间没有同类的强制减排指标。"
+      },
+      {
+        "en": "The US Senate had already signalled opposition to an agreement that excluded developing countries from new commitments or seriously harmed the American economy. The United States signed in 1998 without ratifying. By 2000 the protocol had yet to enter into force, so its diplomatic achievement could be assessed before its emissions record.",
+        "zh-HK": "美國參議院早已表明，反對毋須發展中國家作出新承諾或會嚴重損害美國經濟的協議。美國於1998年簽署後未有批准。至2000年，議定書尚未生效，當時可評估外交成果，卻未能以履約期的排放數據檢驗成效。",
+        "zh-CN": "美国参议院早已表明，反对毋须发展中国家作出新承诺或会严重损害美国经济的协议。美国于1998年签署后未有批准。至2000年，议定书尚未生效，当时可评估外交成果，却未能以履约期的排放数据检验成效。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Kyoto_Protocol?oldid=1389248871",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E8%AE%AE%E5%AE%9A%E4%B9%A6?oldid=90286258",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E8%AE%AE%E5%AE%9A%E4%B9%A6?oldid=90286258"
     }
   }
 ]

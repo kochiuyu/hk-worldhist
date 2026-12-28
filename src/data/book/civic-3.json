@@ -1,113 +1,49 @@
 [
   {
-    "en": {
-      "title": "1967 Hong Kong riots",
-      "link": "https://en.wikipedia.org/wiki/1967_Hong_Kong_riots",
-      "revision": "1388728393",
-      "paragraphs": [
-        {
-          "text": "A dispute at a San Po Kong artificial flower factory in May 1967 drew in left-wing unions and organisations inspired by the Cultural Revolution. Demonstrations and strikes escalated into a confrontation with the colonial government. Bomb attacks endangered passers-by and alienated many potential sympathisers.",
-          "breakBefore": false
-        },
-        {
-          "text": "Officials had difficulty judging opinion outside established business circles. From 1968 City District Officers met residents and relayed complaints to departments. This gave the administration an earlier warning of discontent while leaving officials in charge of the response.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "六七暴動",
-      "link": "https://zh.wikipedia.org/wiki/%E5%85%AD%E4%B8%83%E6%9A%B4%E5%8B%95",
-      "revision": "94457825",
-      "paragraphs": [
-        {
-          "text": "1967年五月，新蒲崗一間人造花廠發生勞資糾紛。受文化大革命影響的左派工會和團體介入，示威和罷工逐漸演變為與港英政府的對抗。炸彈襲擊危及途人，令不少原本同情工人的市民反感。",
-          "breakBefore": false
-        },
-        {
-          "text": "政府向來倚重商界人士反映民意，難以掌握其他階層的想法。1968年起，民政主任接觸居民，向各部門轉達投訴。政府可較早察覺民怨，處理方法仍由官員決定。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "六七暴动",
-      "link": "https://zh.wikipedia.org/wiki/%E5%85%AD%E4%B8%83%E6%9A%B4%E5%8B%95",
-      "revision": "94457825",
-      "paragraphs": [
-        {
-          "text": "1967年五月，新蒲岗一间人造花厂发生劳资纠纷。受文化大革命影响的左派工会和团体介入，示威和罢工逐渐演变为与港英政府的对抗。炸弹袭击危及途人，令不少原本同情工人的市民反感。",
-          "breakBefore": false
-        },
-        {
-          "text": "政府向来倚重商界人士反映民意，难以掌握其他阶层的想法。1968年起，民政主任接触居民，向各部门转达投诉。政府可较早察觉民怨，处理方法仍由官员决定。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "1967 Hong Kong riots",
+    "paragraphs": [
+      {
+        "en": "A dispute at a San Po Kong artificial flower factory in May 1967 drew in left-wing unions and organisations inspired by the Cultural Revolution. Demonstrations and strikes escalated into a confrontation with the colonial government. Bomb attacks endangered passers-by and alienated many potential sympathisers.",
+        "zh-HK": "1967年五月，新蒲崗一間人造花廠發生勞資糾紛。受文化大革命影響的左派工會和團體介入，示威和罷工逐漸演變為與港英政府的對抗。炸彈襲擊危及途人，令不少原本同情工人的市民反感。",
+        "zh-CN": "1967年五月，新蒲岗一间人造花厂发生劳资纠纷。受文化大革命影响的左派工会和团体介入，示威和罢工逐渐演变为与港英政府的对抗。炸弹袭击危及途人，令不少原本同情工人的市民反感。"
+      },
+      {
+        "en": "Officials had difficulty judging opinion outside established business circles. From 1968 City District Officers met residents and relayed complaints to departments. This gave the administration an earlier warning of discontent while leaving officials in charge of the response.",
+        "zh-HK": "政府向來倚重商界人士反映民意，難以掌握其他階層的想法。1968年起，民政主任接觸居民，向各部門轉達投訴。政府可較早察覺民怨，處理方法仍由官員決定。",
+        "zh-CN": "政府向来倚重商界人士反映民意，难以掌握其他阶层的想法。1968年起，民政主任接触居民，向各部门转达投诉。政府可较早察觉民怨，处理方法仍由官员决定。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/1967_Hong_Kong_riots?oldid=1388728393",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%85%AD%E4%B8%83%E6%9A%B4%E5%8B%95?oldid=94457825",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%85%AD%E4%B8%83%E6%9A%B4%E5%8B%95?oldid=94457825"
     }
   },
   {
-    "en": {
-      "title": "The creation of the ICAC",
-      "link": "https://en.wikipedia.org/wiki/Independent_Commission_Against_Corruption_(Hong_Kong)",
-      "revision": "1393397664",
-      "paragraphs": [
-        {
-          "text": "A shopkeeper who paid protection money to police had good reason to fear reporting the offence at a police station. When senior officer Peter Godber fled Hong Kong during an investigation in 1973, public protests focused attention on who could investigate the investigators.",
-          "breakBefore": false
-        },
-        {
-          "text": "The ICAC began work in February 1974, reporting directly to the governor. Godber was extradited from Britain and convicted in 1975. Reviewing how departments allocated licences and contracts offered a longer-term remedy by reducing opportunities to demand bribes.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.icac.org.hk/en/about/history/index.html",
-        "label": "The ICAC’s account of the Godber case"
+    "topic": "The creation of the ICAC",
+    "paragraphs": [
+      {
+        "en": "A shopkeeper who paid protection money to police had good reason to fear reporting the offence at a police station. When senior officer Peter Godber fled Hong Kong during an investigation in 1973, public protests focused attention on who could investigate the investigators.",
+        "zh-HK": "若收取保護費的是警員，店主到警署舉報自然有所顧忌。1973年總警司葛柏（亦作葛栢）在受查期間潛逃，觸發市民抗議，追問應由誰監察執法人員。",
+        "zh-CN": "若收取保护费的是警员，店主到警署举报自然有所顾忌。1973年总警司葛柏在受查期间潜逃，触发市民抗议，追问应由谁监察执法人员。"
+      },
+      {
+        "en": "The ICAC began work in February 1974, reporting directly to the governor. Godber was extradited from Britain and convicted in 1975. Reviewing how departments allocated licences and contracts offered a longer-term remedy by reducing opportunities to demand bribes.",
+        "zh-HK": "總督特派廉政專員公署於1974年二月成立，直接向港督負責。葛柏從英國被引渡回港，1975年罪成。廉署又檢討政府部門發牌、批出合約的程序，從制度入手減少索賄機會。",
+        "zh-CN": "总督特派廉政专员公署于1974年二月成立，直接向港督负责。葛柏从英国被引渡回港，1975年罪成。廉署又检讨政府部门发牌、批出合约的程序，从制度入手减少索贿机会。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Independent_Commission_Against_Corruption_(Hong_Kong)?oldid=1393397664",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%BB%89%E6%94%BF%E5%85%AC%E7%BD%B2_(%E9%A6%99%E6%B8%AF)?oldid=96251934",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%BB%89%E6%94%BF%E5%85%AC%E7%BD%B2_(%E9%A6%99%E6%B8%AF)?oldid=96251934"
     },
-    "zh-HK": {
-      "title": "廉政公署的成立",
-      "link": "https://zh.wikipedia.org/wiki/%E5%BB%89%E6%94%BF%E5%85%AC%E7%BD%B2_(%E9%A6%99%E6%B8%AF)",
-      "revision": "96251934",
-      "paragraphs": [
-        {
-          "text": "若收取保護費的是警員，店主到警署舉報自然有所顧忌。1973年總警司葛柏（亦作葛栢）在受查期間潛逃，觸發市民抗議，追問應由誰監察執法人員。",
-          "breakBefore": false
-        },
-        {
-          "text": "總督特派廉政專員公署於1974年二月成立，直接向港督負責。葛柏從英國被引渡回港，1975年罪成。廉署又檢討政府部門發牌、批出合約的程序，從制度入手減少索賄機會。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.icac.org.hk/en/about/history/index.html",
-        "label": "廉政公署回顧葛柏案"
-      }
-    },
-    "zh-CN": {
-      "title": "廉政公署的成立",
-      "link": "https://zh.wikipedia.org/wiki/%E5%BB%89%E6%94%BF%E5%85%AC%E7%BD%B2_(%E9%A6%99%E6%B8%AF)",
-      "revision": "96251934",
-      "paragraphs": [
-        {
-          "text": "若收取保护费的是警员，店主到警署举报自然有所顾忌。1973年总警司葛柏（亦作葛栢）在受查期间潜逃，触发市民抗议，追问应由谁监察执法人员。",
-          "breakBefore": false
-        },
-        {
-          "text": "总督特派廉政专员公署于1974年二月成立，直接向港督负责。葛柏从英国被引渡回港，1975年罪成。廉署又检讨政府部门发牌、批出合约的程序，从制度入手减少索贿机会。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.icac.org.hk/en/about/history/index.html",
-        "label": "廉政公署回顾葛柏案"
+    "document": {
+      "link": "https://www.icac.org.hk/en/about/history/index.html",
+      "label": {
+        "en": "The ICAC’s account of the Godber case",
+        "zh-HK": "廉政公署回顧葛柏案",
+        "zh-CN": "廉政公署回顾葛柏案"
       }
     }
   }

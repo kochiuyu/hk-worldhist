@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "The late Qing reforms",
-      "link": "https://en.wikipedia.org/wiki/New_Policies",
-      "revision": "1382036406",
-      "paragraphs": [
-        {
-          "text": "Defeat in the Boxer crisis persuaded the Qing court to promote new schools and modern armies. Families still had reason to prepare sons for the civil service examinations, the most prestigious route to office. Abolition of the examinations in 1905 redirected those ambitions towards modern education.",
-          "breakBefore": false
-        },
-        {
-          "text": "Students in Japan encountered constitutional and revolutionary ideas. At home, provincial assemblies opened in 1909 gave local elites experience in organising petitions. Reform equipped groups with differing political aims to challenge the pace and direction of change.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "清末新政",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF",
-      "revision": "94289011",
-      "paragraphs": [
-        {
-          "text": "義和團事件後，清廷推行新政，興辦新式學堂，編練新軍。科舉向來是備受尊崇的入仕途徑，家長仍願供子弟應試。1905年廢除科舉，讀書人才紛紛轉向新式教育。",
-          "breakBefore": false
-        },
-        {
-          "text": "留日學生接觸到立憲和革命思想。國內各省於1909年開設諮議局，地方士紳從中累積組織請願的經驗。政見各異的群體得以借助新政建立的組織，質疑朝廷改革的步伐和方向。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "清末新政",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF",
-      "revision": "94289011",
-      "paragraphs": [
-        {
-          "text": "义和团事件后，清廷推行新政，兴办新式学堂，编练新军。科举向来是备受尊崇的入仕途径，家长仍愿供子弟应试。1905年废除科举，读书人才纷纷转向新式教育。",
-          "breakBefore": false
-        },
-        {
-          "text": "留日学生接触到立宪和革命思想。国内各省于1909年开设咨议局，地方士绅从中累积组织请愿的经验。政见各异的群体得以借助新政建立的组织，质疑朝廷改革的步伐和方向。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The late Qing reforms",
+    "paragraphs": [
+      {
+        "en": "Defeat in the Boxer crisis persuaded the Qing court to promote new schools and modern armies. Families still had reason to prepare sons for the civil service examinations, the most prestigious route to office. Abolition of the examinations in 1905 redirected those ambitions towards modern education.",
+        "zh-HK": "義和團事件後，清廷推行新政，興辦新式學堂，編練新軍。科舉向來是備受尊崇的入仕途徑，家長仍願供子弟應試。1905年廢除科舉，讀書人才紛紛轉向新式教育。",
+        "zh-CN": "义和团事件后，清廷推行新政，兴办新式学堂，编练新军。科举向来是备受尊崇的入仕途径，家长仍愿供子弟应试。1905年废除科举，读书人才纷纷转向新式教育。"
+      },
+      {
+        "en": "Students in Japan encountered constitutional and revolutionary ideas. At home, provincial assemblies opened in 1909 gave local elites experience in organising petitions. Reform equipped groups with differing political aims to challenge the pace and direction of change.",
+        "zh-HK": "留日學生接觸到立憲和革命思想。國內各省於1909年開設諮議局，地方士紳從中累積組織請願的經驗。政見各異的群體得以借助新政建立的組織，質疑朝廷改革的步伐和方向。",
+        "zh-CN": "留日学生接触到立宪和革命思想。国内各省于1909年开设咨议局，地方士绅从中累积组织请愿的经验。政见各异的群体得以借助新政建立的组织，质疑朝廷改革的步伐和方向。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/New_Policies?oldid=1382036406",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF?oldid=94289011",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF?oldid=94289011"
     }
   },
   {
-    "en": {
-      "title": "1911 Revolution",
-      "link": "https://en.wikipedia.org/wiki/1911_Revolution",
-      "revision": "1393262983",
-      "paragraphs": [
-        {
-          "text": "The decision to nationalise major railway projects in 1911 threatened the investments of Sichuan shareholders. To suppress the Railway Protection Movement, the Qing transferred troops from Hubei. In October an accidental explosion exposed revolutionaries in Wuhan, putting their comrades in the New Army at immediate risk of arrest.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Wuchang uprising of 10 October encouraged provinces to declare independence from the dynasty. The court recalled Yuan Shikai to command the Beiyang Army. His ability to negotiate with both sides helped secure the emperor’s abdication in February 1912.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "辛亥革命",
-      "link": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD",
-      "revision": "96095973",
-      "paragraphs": [
-        {
-          "text": "1911年清廷宣布把鐵路幹線收歸國有，四川股民恐怕投資受損，發起保路運動。清廷從湖北調兵入川鎮壓。十月，武漢發生意外爆炸，革命黨人的身分暴露，新軍中的同志隨時可能被捕。",
-          "breakBefore": false
-        },
-        {
-          "text": "十月十日武昌起義後，各省相繼宣布脫離清廷。朝廷重新起用袁世凱統率北洋軍。袁得以周旋於清廷和革命陣營之間，促成清帝於1912年二月退位。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "辛亥革命",
-      "link": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD",
-      "revision": "96095973",
-      "paragraphs": [
-        {
-          "text": "1911年清廷宣布把铁路干线收归国有，四川股民恐怕投资受损，发起保路运动。清廷从湖北调兵入川镇压。十月，武汉发生意外爆炸，革命党人的身分暴露，新军中的同志随时可能被捕。",
-          "breakBefore": false
-        },
-        {
-          "text": "十月十日武昌起义后，各省相继宣布脱离清廷。朝廷重新起用袁世凯统率北洋军。袁得以周旋于清廷和革命阵营之间，促成清帝于1912年二月退位。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "1911 Revolution",
+    "paragraphs": [
+      {
+        "en": "The decision to nationalise major railway projects in 1911 threatened the investments of Sichuan shareholders. To suppress the Railway Protection Movement, the Qing transferred troops from Hubei. In October an accidental explosion exposed revolutionaries in Wuhan, putting their comrades in the New Army at immediate risk of arrest.",
+        "zh-HK": "1911年清廷宣布把鐵路幹線收歸國有，四川股民恐怕投資受損，發起保路運動。清廷從湖北調兵入川鎮壓。十月，武漢發生意外爆炸，革命黨人的身分暴露，新軍中的同志隨時可能被捕。",
+        "zh-CN": "1911年清廷宣布把铁路干线收归国有，四川股民恐怕投资受损，发起保路运动。清廷从湖北调兵入川镇压。十月，武汉发生意外爆炸，革命党人的身份暴露，新军中的同志随时可能被捕。"
+      },
+      {
+        "en": "The Wuchang uprising of 10 October encouraged provinces to declare independence from the dynasty. The court recalled Yuan Shikai to command the Beiyang Army. His ability to negotiate with both sides helped secure the emperor’s abdication in February 1912.",
+        "zh-HK": "十月十日武昌起義後，各省相繼宣布脫離清廷。朝廷重新起用袁世凱統率北洋軍。袁得以周旋於清廷和革命陣營之間，促成清帝於1912年二月退位。",
+        "zh-CN": "十月十日武昌起义后，各省相继宣布脱离清廷。朝廷重新起用袁世凯统率北洋军。袁得以周旋于清廷和革命阵营之间，促成清帝于1912年二月退位。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/1911_Revolution?oldid=1393262983",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD?oldid=96095973",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD?oldid=96095973"
     }
   }
 ]

@@ -1,102 +1,50 @@
 [
   {
-    "en": {
-      "title": "Shek Kip Mei fire",
-      "link": "https://en.wikipedia.org/wiki/Shek_Kip_Mei_fire",
-      "revision": "1385593609",
-      "paragraphs": [
-        {
-          "text": "On Christmas night in 1953 fire spread rapidly among closely packed wooden huts at Shek Kip Mei. More than 50,000 people lost their homes. Renting private rooms at market rates was beyond the means of many households whose belongings and tools had also been destroyed.",
-          "breakBefore": false
-        },
-        {
-          "text": "The first permanent resettlement blocks used two long wings joined by shared washing and toilet facilities. This H-shaped design accommodated many families on scarce urban land. It also meant that queuing for water and finding space to cook shaped daily life in the estate.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "石硤尾大火",
-      "link": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E7%A1%A4%E5%B0%BE%E5%A4%A7%E7%81%AB",
-      "revision": "95230213",
-      "paragraphs": [
-        {
-          "text": "1953年聖誕夜，石硤尾密集的木屋迅速陷入火海，逾五萬人無家可歸。許多家庭連家當和謀生工具也付之一炬，根本無力按市值租住私人樓宇。",
-          "breakBefore": false
-        },
-        {
-          "text": "首批永久徙置大廈以公用浴室和廁所連接兩翼，平面呈「工」字形。市區土地有限，這種設計可容納大批災民。輪候取水、找地方煮食，也就成為徙置區居民日常生活的一部分。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "石硖尾大火",
-      "link": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E7%A1%A4%E5%B0%BE%E5%A4%A7%E7%81%AB",
-      "revision": "95230213",
-      "paragraphs": [
-        {
-          "text": "1953年圣诞夜，石硖尾密集的木屋迅速陷入火海，逾五万人无家可归。许多家庭连家当和谋生工具也付之一炬，根本无力按市值租住私人楼宇。",
-          "breakBefore": false
-        },
-        {
-          "text": "首批永久徙置大厦以公用浴室和厕所连接两翼，平面呈「工」字形。市区土地有限，这种设计可容纳大批灾民。轮候取水、找地方煮食，也就成为徙置区居民日常生活的一部分。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Shek Kip Mei fire",
+    "paragraphs": [
+      {
+        "en": "On Christmas night in 1953 fire spread rapidly among closely packed wooden huts at Shek Kip Mei. More than 50,000 people lost their homes. Renting private rooms at market rates was beyond the means of many households whose belongings and tools had also been destroyed.",
+        "zh-HK": "1953年聖誕夜，石硤尾密集的木屋迅速陷入火海，逾五萬人無家可歸。許多家庭連家當和謀生工具也付之一炬，根本無力按市值租住私人樓宇。",
+        "zh-CN": "1953年圣诞夜，石硖尾密集的木屋迅速陷入火海，逾五万人无家可归。许多家庭连家当和谋生工具也付之一炬，根本无力按市值租住私人楼宇。"
+      },
+      {
+        "en": "The first permanent resettlement blocks used two long wings joined by shared washing and toilet facilities. This H-shaped design accommodated many families on scarce urban land. It also meant that queuing for water and finding space to cook shaped daily life in the estate.",
+        "zh-HK": "首批永久徙置大廈以公用浴室和廁所連接兩翼，平面呈「工」字形。市區土地有限，這種設計可容納大批災民。輪候取水、找地方煮食，也就成為徙置區居民日常生活的一部分。",
+        "zh-CN": "首批永久徙置大厦以公用浴室和厕所连接两翼，平面呈「工」字形。市区土地有限，这种设计可容纳大批灾民。轮候取水、找地方煮食，也就成为徙置区居民日常生活的一部分。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Shek_Kip_Mei_fire?oldid=1385593609",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E7%A1%A4%E5%B0%BE%E5%A4%A7%E7%81%AB?oldid=95230213",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E7%A1%A4%E5%B0%BE%E5%A4%A7%E7%81%AB?oldid=95230213"
     }
   },
   {
-    "en": {
-      "title": "The ten-year housing programme",
-      "link": "https://en.wikipedia.org/wiki/Public_housing_in_Hong_Kong",
-      "revision": "1391541274",
-      "paragraphs": [
-        {
-          "text": "By the early 1970s households in old resettlement estates were raising a second generation in cramped rooms. Governor MacLehose announced a ten-year housing programme in 1972 with a target of providing adequate accommodation for 1.8 million people. The figure measured ambition at the outset.",
-          "breakBefore": false
-        },
-        {
-          "text": "The reorganisation of the Housing Authority in 1973 brought construction and management into closer coordination. In Sha Tin, reclaiming land for flats also meant planning schools, shops and rail connections. A family’s gains depended partly on how soon these services followed.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The ten-year housing programme",
+    "paragraphs": [
+      {
+        "en": "By the early 1970s children in old resettlement estates were growing up in the single rooms allotted to their parents. In 1972 Governor MacLehose announced a ten-year programme to provide self-contained accommodation for 1.8 million people between 1973 and 1982. To measure its success one would need records of completed homes, their facilities and the number of people rehoused.",
+        "zh-HK": "至1970年代初，不少徙置區兒童仍在父母當年獲配的單間內長大。1972年港督麥理浩宣布十年建屋計劃，目標是在1973至1982年間，為一百八十萬人提供設有獨立廚廁的居所。要衡量實際成效，須再查閱落成單位的數目、設施和入住人數。",
+        "zh-CN": "至1970年代初，不少徙置区儿童仍在父母当年获配的单间里长大。1972年港督麦理浩宣布十年建屋计划，目标是在1973至1982年间，为一百八十万人提供设有独立厨厕的住所。要衡量实际成效，须再查阅落成单位的数目、设施和入住人数。"
+      },
+      {
+        "en": "The reorganisation of the Housing Authority in 1973 brought construction and management into closer coordination. In Sha Tin, reclaiming land for flats also meant planning schools, shops and rail connections. A family’s gains depended partly on how soon these services followed.",
+        "zh-HK": "1973年房屋委員會改組，建屋和屋邨管理得以更緊密配合。以沙田為例，填海建屋之餘，還要規劃學校、商店及鐵路接駁。居民何時能享用這些設施，直接影響遷居帶來的好處。",
+        "zh-CN": "1973年房屋委员会改组，建屋和屋邨管理得以更紧密配合。以沙田为例，填海建屋之余，还要规划学校、商店及铁路接驳。居民何时能享用这些设施，直接影响迁居带来的好处。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Public_housing_in_Hong_Kong?oldid=1391541274",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%85%AC%E5%85%B1%E6%88%BF%E5%B1%8B?oldid=95203740",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%85%AC%E5%85%B1%E6%88%BF%E5%B1%8B?oldid=95203740"
     },
-    "zh-HK": {
-      "title": "十年建屋計劃",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%85%AC%E5%85%B1%E6%88%BF%E5%B1%8B",
-      "revision": "95203740",
-      "paragraphs": [
-        {
-          "text": "至1970年代初，不少徙置區家庭已在狹小的房間內養育下一代。1972年港督麥理浩公布十年建屋計劃，目標是為一百八十萬人提供合適居所。這個數字代表政府訂下的目標，實際成果須另作考察。",
-          "breakBefore": false
-        },
-        {
-          "text": "1973年房屋委員會改組，建屋和屋邨管理得以更緊密配合。以沙田為例，填海建屋之餘，還要規劃學校、商店及鐵路接駁。居民何時能享用這些設施，直接影響遷居帶來的好處。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "十年建屋计划",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%85%AC%E5%85%B1%E6%88%BF%E5%B1%8B",
-      "revision": "95203740",
-      "paragraphs": [
-        {
-          "text": "至1970年代初，不少徙置区家庭已在狭小的房间内养育下一代。1972年港督麦理浩公布十年建屋计划，目标是为一百八十万人提供合适居所。这个数字代表政府订下的目标，实际成果须另作考察。",
-          "breakBefore": false
-        },
-        {
-          "text": "1973年房屋委员会改组，建屋和屋邨管理得以更紧密配合。以沙田为例，填海建屋之余，还要规划学校、商店及铁路接驳。居民何时能享用这些设施，直接影响迁居带来的好处。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "document": {
+      "link": "https://www.housingauthority.gov.hk/en/about-us/public-housing-heritage/public-housing-development/index.html",
+      "label": {
+        "en": "Hong Kong Housing Authority timeline, 1950s–1970s",
+        "zh-HK": "香港房屋委員會公營房屋發展大事年表（1950至1970年代）",
+        "zh-CN": "香港房屋委员会公营房屋发展大事年表（1950至1970年代）"
+      }
     }
   }
 ]

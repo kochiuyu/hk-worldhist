@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Industrial Revolution",
-      "link": "https://en.wikipedia.org/wiki/Industrial_Revolution",
-      "revision": "1391044059",
-      "paragraphs": [
-        {
-          "text": "A hand spinner could stop to attend to harvest work. The owner of a water-powered mill had borrowed or invested money in buildings, machinery and a steady flow of water. Every idle hour reduced the return on that investment.",
-          "breakBefore": false
-        },
-        {
-          "text": "Two years after patenting his spinning frame in 1769, Richard Arkwright established a mill at Cromford. Recruiting whole families and providing housing helped draw workers to a rural site. The factory timetable could govern children’s lives long before Britain became predominantly urban.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "第一次工業革命",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD",
-      "revision": "96175505",
-      "paragraphs": [
-        {
-          "text": "家庭紡工可在農忙時停工收割。水力紡紗廠的東主則要籌措資金，興建廠房、裝置機器和引水。機器每停一小時，都會影響投資收益。",
-          "breakBefore": false
-        },
-        {
-          "text": "阿克萊於1769年取得水力紡紗機的專利，兩年後在克羅姆福德設廠。他招募整家人到鄉間工作，並提供住所。當時英國大部分人口仍居於鄉村，不少兒童的作息已受工廠的開工時間支配。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "第一次工业革命",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD",
-      "revision": "96175505",
-      "paragraphs": [
-        {
-          "text": "家庭纺工可在农忙时停工收割。水力纺纱厂的东主则要筹措资金，兴建厂房、装置机器和引水。机器每停一小时，都会影响投资收益。",
-          "breakBefore": false
-        },
-        {
-          "text": "阿克莱于1769年取得水力纺纱机的专利，两年后在克罗姆福德设厂。他招募整家人到乡间工作，并提供住所。当时英国大部分人口仍居于乡村，不少儿童的作息已受工厂的开工时间支配。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Industrial Revolution",
+    "paragraphs": [
+      {
+        "en": "A hand spinner could stop to attend to harvest work. The owner of a water-powered mill had borrowed or invested money in buildings, machinery and a steady flow of water. Every idle hour reduced the return on that investment.",
+        "zh-HK": "家庭紡工可在農忙時停工收割。水力紡紗廠的東主則要籌措資金，興建廠房、裝置機器和引水。機器每停一小時，都會影響投資收益。",
+        "zh-CN": "家庭纺工可在农忙时停工收割。水力纺纱厂的东主则要筹措资金，兴建厂房、装置机器和引水。机器每停一小时，都会影响投资收益。"
+      },
+      {
+        "en": "Two years after patenting his spinning frame in 1769, Richard Arkwright established a mill at Cromford. Recruiting whole families and providing housing helped draw workers to a rural site. The factory timetable could govern children’s lives long before Britain became predominantly urban.",
+        "zh-HK": "阿克萊於1769年取得水力紡紗機的專利，兩年後在克羅姆福德設廠。他招募整家人到鄉間工作，並提供住所。當時英國大部分人口仍居於鄉村，不少兒童的作息已受工廠的開工時間支配。",
+        "zh-CN": "阿克莱于1769年取得水力纺纱机的专利，两年后在克罗姆福德设厂。他招募整家人到乡间工作，并提供住所。当时英国大部分人口仍居于乡村，不少儿童的作息已受工厂的开工时间支配。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Industrial_Revolution?oldid=1391044059",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD?oldid=96175505",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD?oldid=96175505"
     }
   },
   {
-    "en": {
-      "title": "Second Industrial Revolution",
-      "link": "https://en.wikipedia.org/wiki/Second_Industrial_Revolution",
-      "revision": "1393284640",
-      "paragraphs": [
-        {
-          "text": "Iron rails wore rapidly under heavy traffic. In 1856 Henry Bessemer described how blowing air through molten iron could remove excess carbon. Early difficulties with impurities took further inventions to overcome. Once reliable steel became cheaper, railway companies could lay longer-lasting track.",
-          "breakBefore": false
-        },
-        {
-          "text": "Steelworks needed large deliveries of ore and fuel. Railway sidings reduced the cost of moving these loads. Railways therefore both bought steel and helped concentrate its production, as the growth of the Middlesbrough district illustrates.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "第二次工業革命",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD",
-      "revision": "94994454",
-      "paragraphs": [
-        {
-          "text": "列車往來頻繁，鐵軌很快磨損。1856年貝塞麥提出向熔鐵吹入空氣，除去多餘的碳。早期產品仍受雜質影響，經多次改良後，鐵路公司才得以較低成本鋪設耐用的鋼軌。",
-          "breakBefore": false
-        },
-        {
-          "text": "鋼廠須大量購入礦石和燃料，鐵路支線可直達廠區，減低運費。英國米德爾斯伯勒一帶鋼鐵業的興起，正好說明鐵路既帶來鋼材訂單，也促使鋼廠集中發展。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "第二次工业革命",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD",
-      "revision": "94994454",
-      "paragraphs": [
-        {
-          "text": "列车往来频繁，铁轨很快磨损。1856年贝塞麦提出向熔铁吹入空气，除去多余的碳。早期产品仍受杂质影响，经多次改良后，铁路公司才得以较低成本铺设耐用的钢轨。",
-          "breakBefore": false
-        },
-        {
-          "text": "钢厂须大量购入矿石和燃料，铁路支线可直达厂区，减低运费。英国米德尔斯伯勒一带钢铁业的兴起，正好说明铁路既带来钢材订单，也促使钢厂集中发展。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Second Industrial Revolution",
+    "paragraphs": [
+      {
+        "en": "Iron rails wore rapidly under heavy traffic. In 1856 Henry Bessemer described how blowing air through molten iron could remove excess carbon. Early difficulties with impurities took further inventions to overcome. Once reliable steel became cheaper, railway companies could lay longer-lasting track.",
+        "zh-HK": "列車往來頻繁，鐵軌很快磨損。1856年貝塞麥提出向熔鐵吹入空氣，除去多餘的碳。早期產品仍受雜質影響，經多次改良後，鐵路公司才得以較低成本鋪設耐用的鋼軌。",
+        "zh-CN": "列车往来频繁，铁轨很快磨损。1856年贝塞麦提出向熔铁吹入空气，除去多余的碳。早期产品仍受杂质影响，经多次改良后，铁路公司才得以较低成本铺设耐用的钢轨。"
+      },
+      {
+        "en": "Steelworks needed large deliveries of ore and fuel. Railway sidings reduced the cost of moving these loads. Railways therefore both bought steel and helped concentrate its production, as the growth of the Middlesbrough district illustrates.",
+        "zh-HK": "鋼廠須大量購入礦石和燃料，鐵路支線可直達廠區，減低運費。英國米德爾斯伯勒一帶鋼鐵業的興起，正好說明鐵路既帶來鋼材訂單，也促使鋼廠集中發展。",
+        "zh-CN": "钢厂须大量购入矿石和燃料，铁路支线可直达厂区，减低运费。英国米德尔斯伯勒一带钢铁业的兴起，正好说明铁路既带来钢材订单，也促使钢厂集中发展。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Second_Industrial_Revolution?oldid=1393284640",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD?oldid=94994454",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%B7%A5%E4%B8%9A%E9%9D%A9%E5%91%BD?oldid=94994454"
     }
   }
 ]

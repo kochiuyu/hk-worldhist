@@ -1,113 +1,49 @@
 [
   {
-    "en": {
-      "title": "Great Depression",
-      "link": "https://en.wikipedia.org/wiki/Great_Depression",
-      "revision": "1392661831",
-      "paragraphs": [
-        {
-          "text": "After the Wall Street crash of 1929 foreign lending contracted and world trade fell. German firms lost orders and access to credit at the same time. Layoffs reduced spending in local shops, drawing families far from the stock exchange into the crisis.",
-          "breakBefore": false
-        },
-        {
-          "text": "Chancellor Brüning sought to balance public finances through spending cuts and higher taxes. Disputes over how to pay for unemployment relief divided the parties. Reliance on presidential emergency decrees allowed budgets to pass but weakened voters’ confidence that parliament could protect their livelihoods.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "大蕭條",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%90%A7%E6%9D%A1",
-      "revision": "96085753",
-      "paragraphs": [
-        {
-          "text": "1929年華爾街股災後，國際借貸收縮，世界貿易下跌。德國企業既失去訂單，又難以借貸。失業工人減少在區內商店消費，危機遂波及與股票市場相距甚遠的家庭。",
-          "breakBefore": false
-        },
-        {
-          "text": "總理布呂寧削減開支、提高稅收，力求平衡財政。各黨為如何負擔失業救濟金爭持不下。政府依賴總統緊急命令通過預算，選民愈來愈懷疑國會能否保障他們的生計。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "大萧条",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%90%A7%E6%9D%A1",
-      "revision": "96085753",
-      "paragraphs": [
-        {
-          "text": "1929年华尔街股灾后，国际借贷收缩，世界贸易下跌。德国企业既失去订单，又难以借贷。失业工人减少在区内商店消费，危机遂波及与股票市场相距甚远的家庭。",
-          "breakBefore": false
-        },
-        {
-          "text": "总理布吕宁削减开支、提高税收，力求平衡财政。各党为如何负担失业救济金争持不下。政府依赖总统紧急命令通过预算，选民愈来愈怀疑国会能否保障他们的生计。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Great Depression",
+    "paragraphs": [
+      {
+        "en": "After the Wall Street crash of 1929 foreign lending contracted and world trade fell. German firms lost orders and access to credit at the same time. Layoffs reduced spending in local shops, drawing families far from the stock exchange into the crisis.",
+        "zh-HK": "1929年華爾街股災後，國際借貸收縮，世界貿易下跌。德國企業既失去訂單，又難以借貸。失業工人減少在區內商店消費，危機遂波及與股票市場相距甚遠的家庭。",
+        "zh-CN": "1929年华尔街股灾后，国际借贷收缩，世界贸易下跌。德国企业既失去订单，又难以借贷。失业工人减少在区内商店消费，危机遂波及与股票市场相距甚远的家庭。"
+      },
+      {
+        "en": "Chancellor Brüning sought to balance public finances through spending cuts and higher taxes. Disputes over how to pay for unemployment relief divided the parties. Reliance on presidential emergency decrees allowed budgets to pass but weakened voters’ confidence that parliament could protect their livelihoods.",
+        "zh-HK": "總理布呂寧削減開支、提高稅收，力求平衡財政。各黨為如何負擔失業救濟金爭持不下。政府依賴總統緊急命令通過預算，選民愈來愈懷疑國會能否保障他們的生計。",
+        "zh-CN": "总理布吕宁削减开支、提高税收，力求平衡财政。各党为如何负担失业救济金争持不下。政府依赖总统紧急命令通过预算，选民愈来愈怀疑国会能否保障他们的生计。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Great_Depression?oldid=1392661831",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%90%A7%E6%9D%A1?oldid=96085753",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%90%A7%E6%9D%A1?oldid=96085753"
     }
   },
   {
-    "en": {
-      "title": "Adolf Hitler's rise to power",
-      "link": "https://en.wikipedia.org/wiki/Adolf_Hitler%27s_rise_to_power",
-      "revision": "1389183200",
-      "paragraphs": [
-        {
-          "text": "The Nazis won about 37 per cent of the vote in July 1932 and fell to about 33 per cent in November. They remained the largest party. Conservative politicians including Franz von Papen persuaded President Hindenburg that a cabinet with few Nazi ministers could make use of Hitler’s popularity while restraining him.",
-          "breakBefore": false
-        },
-        {
-          "text": "Hindenburg appointed Hitler chancellor on 30 January 1933. After the Reichstag fire, emergency powers enabled mass arrests. In March intimidation and support from other parties helped secure the Enabling Act, allowing the cabinet to legislate without parliament.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://encyclopedia.ushmm.org/content/en/article/hitler-comes-to-power",
-        "label": "US Holocaust Memorial Museum on Hitler’s appointment"
+    "topic": "Adolf Hitler's rise to power",
+    "paragraphs": [
+      {
+        "en": "The Nazis won about 37 per cent of the vote in July 1932 and fell to about 33 per cent in November. They remained the largest party. Conservative politicians including Franz von Papen persuaded President Hindenburg that a cabinet with few Nazi ministers could make use of Hitler’s popularity while restraining him.",
+        "zh-HK": "1932年七月納粹黨得票約百分之三十七，十一月跌至約百分之三十三，仍是國會第一大黨。巴本等保守派政客游說總統興登堡，認為只讓少數納粹黨人入閣，既可借助希特拉的聲望，又能約束他。",
+        "zh-CN": "1932年七月纳粹党得票约百分之三十七，十一月跌至约百分之三十三，仍是国会第一大党。巴本等保守派政客游说总统兴登堡，认为只让少数纳粹党人入阁，既可借助希特勒的声望，又能约束他。"
+      },
+      {
+        "en": "Hindenburg appointed Hitler chancellor on 30 January 1933. After the Reichstag fire, emergency powers enabled mass arrests. In March intimidation and support from other parties helped secure the Enabling Act, allowing the cabinet to legislate without parliament.",
+        "zh-HK": "1933年一月三十日，興登堡任命希特拉為總理。國會縱火案後，政府動用緊急權力大舉拘捕異見人士。三月，納粹黨透過威嚇和爭取其他政黨支持，促成《授權法》通過，內閣從此可繞過國會立法。",
+        "zh-CN": "1933年一月三十日，兴登堡任命希特勒为总理。国会纵火案后，政府动用紧急权力大举拘捕异见人士。三月，纳粹党透过威吓和争取其他政党支持，促成《授权法》通过，内阁从此可绕过国会立法。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Adolf_Hitler%27s_rise_to_power?oldid=1389183200",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E7%B2%B9%E5%85%9A%E6%8E%8C%E6%9D%83?oldid=90107783",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E7%B2%B9%E5%85%9A%E6%8E%8C%E6%9D%83?oldid=90107783"
     },
-    "zh-HK": {
-      "title": "納粹黨掌權",
-      "link": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E7%B2%B9%E5%85%9A%E6%8E%8C%E6%9D%83",
-      "revision": "90107783",
-      "paragraphs": [
-        {
-          "text": "1932年七月納粹黨得票約百分之三十七，十一月跌至約百分之三十三，仍是國會第一大黨。巴本等保守派政客游說總統興登堡，認為只讓少數納粹黨人入閣，既可借助希特拉的聲望，又能約束他。",
-          "breakBefore": false
-        },
-        {
-          "text": "1933年一月三十日，興登堡任命希特拉為總理。國會縱火案後，政府動用緊急權力大舉拘捕異見人士。三月，納粹黨透過威嚇和爭取其他政黨支持，促成《授權法》通過，內閣從此可繞過國會立法。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://encyclopedia.ushmm.org/content/en/article/hitler-comes-to-power",
-        "label": "美國大屠殺紀念博物館論希特拉獲任命為總理的經過"
-      }
-    },
-    "zh-CN": {
-      "title": "纳粹党掌权",
-      "link": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E7%B2%B9%E5%85%9A%E6%8E%8C%E6%9D%83",
-      "revision": "90107783",
-      "paragraphs": [
-        {
-          "text": "1932年七月纳粹党得票约百分之三十七，十一月跌至约百分之三十三，仍是国会第一大党。巴本等保守派政客游说总统兴登堡，认为只让少数纳粹党人入阁，既可借助希特拉的声望，又能约束他。",
-          "breakBefore": false
-        },
-        {
-          "text": "1933年一月三十日，兴登堡任命希特拉为总理。国会纵火案后，政府动用紧急权力大举拘捕异见人士。三月，纳粹党透过威吓和争取其他政党支持，促成《授权法》通过，内阁从此可绕过国会立法。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://encyclopedia.ushmm.org/content/en/article/hitler-comes-to-power",
-        "label": "美国大屠杀纪念博物馆论希特拉获任命为总理的经过"
+    "document": {
+      "link": "https://encyclopedia.ushmm.org/content/en/article/hitler-comes-to-power",
+      "label": {
+        "en": "US Holocaust Memorial Museum on Hitler’s appointment",
+        "zh-HK": "美國大屠殺紀念博物館論希特拉獲任命為總理的經過",
+        "zh-CN": "美国大屠杀纪念博物馆论希特勒获任命为总理的经过"
       }
     }
   }

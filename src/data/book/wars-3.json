@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "The Battle of Britain",
-      "link": "https://en.wikipedia.org/wiki/Battle_of_Britain",
-      "revision": "1392485495",
-      "paragraphs": [
-        {
-          "text": "After France fell in June 1940, an invasion of Britain would require German control of the air over the Channel. British radar stations and observers transmitted warnings to operations rooms. Controllers could send fighters towards approaching formations without wasting fuel on continuous patrols.",
-          "breakBefore": false
-        },
-        {
-          "text": "German fighters had little time over southern England before they had to return. British pilots who survived being shot down over land could often fly again. In September Germany postponed invasion. Britain retained a base from which the Allies could later return to continental Europe.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "不列顛戰役",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E5%88%97%E9%A1%9B%E6%88%B0%E5%BD%B9",
-      "revision": "95985178",
-      "paragraphs": [
-        {
-          "text": "1940年六月法國戰敗後，德國若要渡海入侵英國，須先奪取英倫海峽上空的制空權。英國雷達站和觀察員把警報傳往作戰室，指揮人員可引導戰機迎擊來襲機群，節省長時間巡邏所耗的燃料。",
-          "breakBefore": false
-        },
-        {
-          "text": "德國戰機飛抵英格蘭南部後，可停留的時間很短。英軍機師若在本土上空被擊落而生還，往往可以再次參戰。九月德國押後入侵計劃，英國保住了日後盟軍重返歐洲大陸的基地。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "不列颠战役",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E5%88%97%E9%A1%9B%E6%88%B0%E5%BD%B9",
-      "revision": "95985178",
-      "paragraphs": [
-        {
-          "text": "1940年六月法国战败后，德国若要渡海入侵英国，须先夺取英伦海峡上空的制空权。英国雷达站和观察员把警报传往作战室，指挥人员可引导战机迎击来袭机群，节省长时间巡逻所耗的燃料。",
-          "breakBefore": false
-        },
-        {
-          "text": "德国战机飞抵英格兰南部后，可停留的时间很短。英军机师若在本土上空被击落而生还，往往可以再次参战。九月德国押后入侵计划，英国保住了日后盟军重返欧洲大陆的基地。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The Battle of Britain",
+    "paragraphs": [
+      {
+        "en": "After France fell in June 1940, an invasion of Britain would require German control of the air over the Channel. British radar stations and observers transmitted warnings to operations rooms. Controllers could send fighters towards approaching formations without wasting fuel on continuous patrols.",
+        "zh-HK": "1940年六月法國戰敗後，德國若要渡海入侵英國，須先奪取英倫海峽上空的制空權。英國雷達站和觀察員把警報傳往作戰室，指揮人員可引導戰機迎擊來襲機群，節省長時間巡邏所耗的燃料。",
+        "zh-CN": "1940年六月法国战败后，德国若要渡海入侵英国，须先夺取英伦海峡上空的制空权。英国雷达站和观察员把警报传往作战室，指挥人员可引导战机迎击来袭机群，节省长时间巡逻所耗的燃料。"
+      },
+      {
+        "en": "German fighters had little time over southern England before they had to return. British pilots who survived being shot down over land could often fly again. In September Germany postponed invasion. Britain retained a base from which the Allies could later return to continental Europe.",
+        "zh-HK": "德國戰機飛抵英格蘭南部後，可停留的時間很短。英軍機師若在本土上空被擊落而生還，往往可以再次參戰。九月德國押後入侵計劃，英國保住了日後盟軍重返歐洲大陸的基地。",
+        "zh-CN": "德国战机飞抵英格兰南部后，可停留的时间很短。英军机师若在本土上空被击落而生还，往往可以再次参战。九月德国押后入侵计划，英国保住了日后盟军重返欧洲大陆的基地。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Battle_of_Britain?oldid=1392485495",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E5%88%97%E9%A1%9B%E6%88%B0%E5%BD%B9?oldid=95985178",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E5%88%97%E9%A1%9B%E6%88%B0%E5%BD%B9?oldid=95985178"
     }
   },
   {
-    "en": {
-      "title": "The Battle of Stalingrad",
-      "link": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
-      "revision": "1392975084",
-      "paragraphs": [
-        {
-          "text": "Germany’s southern offensive in 1942 sought Caucasian oil and control of traffic on the Volga. Fighting inside Stalingrad absorbed German infantry in close combat among ruined buildings. Romanian armies guarding the long flanks lacked adequate weapons to stop a major armoured attack.",
-          "breakBefore": false
-        },
-        {
-          "text": "In November Soviet forces struck the flanks and encircled the German Sixth Army. Air supply fell far short of its needs. The last pockets surrendered in February 1943. Holding part of the city had bought time to assemble the forces that decided the battle outside it.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "史太林格勒戰役",
-      "link": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9",
-      "revision": "96055373",
-      "paragraphs": [
-        {
-          "text": "1942年德軍在南線發動攻勢，企圖奪取高加索石油，控制伏爾加河運輸。史太林格勒市內，德軍步兵陷於瓦礫間的近距離戰鬥。防守漫長兩翼的羅馬尼亞軍缺乏足夠武器抵擋大規模裝甲進攻。",
-          "breakBefore": false
-        },
-        {
-          "text": "十一月蘇軍攻擊兩翼，包圍德國第六軍團。空運補給遠不足以應付需要，最後一批守軍於1943年二月投降。蘇軍堅守部分市區，爭取到時間在城外集結決定勝負的兵力。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "史太林格勒战役",
-      "link": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9",
-      "revision": "96055373",
-      "paragraphs": [
-        {
-          "text": "1942年德军在南线发动攻势，企图夺取高加索石油，控制伏尔加河运输。史太林格勒市内，德军步兵陷于瓦砾间的近距离战斗。防守漫长两翼的罗马尼亚军缺乏足够武器抵挡大规模装甲进攻。",
-          "breakBefore": false
-        },
-        {
-          "text": "十一月苏军攻击两翼，包围德国第六军团。空运补给远不足以应付需要，最后一批守军于1943年二月投降。苏军坚守部分市区，争取到时间在城外集结决定胜负的兵力。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The Battle of Stalingrad",
+    "paragraphs": [
+      {
+        "en": "Germany’s southern offensive in 1942 sought Caucasian oil and control of traffic on the Volga. Fighting inside Stalingrad absorbed German infantry in close combat among ruined buildings. Romanian armies guarding the long flanks lacked adequate weapons to stop a major armoured attack.",
+        "zh-HK": "1942年德軍在南線發動攻勢，企圖奪取高加索石油，控制伏爾加河運輸。史太林格勒市內，德軍步兵陷於瓦礫間的近距離戰鬥。防守漫長兩翼的羅馬尼亞軍缺乏足夠武器抵擋大規模裝甲進攻。",
+        "zh-CN": "1942年德军在南线发动攻势，企图夺取高加索石油，控制伏尔加河运输。斯大林格勒市内，德军步兵陷于瓦砾间的近距离战斗。防守漫长两翼的罗马尼亚军缺乏足够武器抵挡大规模装甲进攻。"
+      },
+      {
+        "en": "In November Soviet forces struck the flanks and encircled the German Sixth Army. Air supply fell far short of its needs. The last pockets surrendered in February 1943. Holding part of the city had bought time to assemble the forces that decided the battle outside it.",
+        "zh-HK": "十一月蘇軍攻擊兩翼，包圍德國第六軍團。空運補給遠不足以應付需要，最後一批守軍於1943年二月投降。蘇軍堅守部分市區，爭取到時間在城外集結決定勝負的兵力。",
+        "zh-CN": "十一月苏军攻击两翼，包围德国第六军团。空运补给远不足以应付需要，最后一批守军于1943年二月投降。苏军坚守部分市区，争取到时间在城外集结决定胜负的兵力。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad?oldid=1392975084",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9?oldid=96055373",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9?oldid=96055373"
     }
   }
 ]

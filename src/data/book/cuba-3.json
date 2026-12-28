@@ -1,144 +1,50 @@
 [
   {
-    "en": {
-      "title": "Berlin Wall",
-      "link": "https://en.wikipedia.org/wiki/Berlin_Wall",
-      "revision": "1393166119",
-      "paragraphs": [
-        {
-          "text": "The Berlin Wall was a guarded concrete barrier that encircled West Berlin from 1961 to 1989, separating it from East Berlin and the German Democratic Republic (GDR; East Germany). Construction of the Berlin Wall was commenced by the government of the GDR on 13 August 1961. It included guard towers placed along large concrete walls, accompanied by a wide area (later known as the \"death strip\") that contained anti-vehicle trenches, beds of nails and other defenses. The primary intention for the Wall's construction was to prevent East German citizens from fleeing to the West.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1989, a series of revolutions in nearby Eastern Bloc countries (Poland and Hungary in particular) and the events of the \"Pan-European Picnic\" set in motion a peaceful development during which the Iron Curtain largely broke; rulers in the East came under public pressure to cease their repressive policies. After several weeks of civil unrest, the East German government announced on 9 November 1989 that all GDR citizens could visit the FRG and West Berlin. Crowds of East Germans crossed and climbed onto the Wall, joined by West Germans on the other side, and souvenir hunters chipped away parts of the Wall over the next few weeks. The Brandenburg Gate section, a few meters from the Berlin Wall, reopened on 22 December 1989, with full demolition of the Wall beginning on 13 June 1990 and concluding in 1994. The fall of the Berlin Wall paved the way for German reunification, which formally took place on 3 October 1990.",
-          "breakBefore": true
-        },
-        {
-          "text": "On 15 June 1961, First Secretary of the Socialist Unity Party and GDR State Council chairman Walter Ulbricht stated in an international press conference, \"Niemand hat die Absicht, eine Mauer zu errichten!\" (No one has the intention of erecting a wall!). It was the first time the colloquial term Mauer (wall) had been used in this context.",
-          "breakBefore": true
-        },
-        {
-          "text": "Khrushchev had become emboldened upon seeing US president John F. Kennedy's youth and inexperience, which he considered a weakness. In the 1961 Vienna summit, Kennedy made the error of admitting that the US would not actively oppose the building of a barrier. A feeling of miscalculation and failure immediately afterwards was admitted by Kennedy in a candid interview with New York Times columnist James \"Scotty\" Reston. On Saturday, 12 August 1961, the leaders of the GDR attended a garden party at a government guesthouse in Döllnsee, in a wooded area to the north of East Berlin. There, Ulbricht signed the order to close the border and erect a wall.",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "柏林圍牆",
-      "link": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86",
-      "revision": "96193167",
-      "paragraphs": [
-        {
-          "text": "柏林圍牆，港台常稱柏林圍牆，是二次世界大戰後德國分裂期間，隸屬於社會主義國家的德意志民主共和國（東德）政府環繞西柏林邊境修築的全封閉邊防系統。它最早建於1961年8月13日，全長167.8公里，最初以鐵絲網和磚石為材料，後期加固為由瞭望塔、混凝土牆、開放地帶以及反車輛壕溝組成的邊防設施。東德政府稱此牆為“反法西斯防衞牆”和“強化邊境”，建造柏林牆的目的在於阻止東德居民通過西柏林前往西德。因為柏林牆把西柏林地區如孤島一般地包圍封鎖在東德範圍之內，所以也被稱之為“自由世界的櫥窗”。它不僅是第二次世界大戰後德國分裂和冷戰的重要標誌性建築，更是分割東西歐的鐵幕的象徵。",
-          "breakBefore": false
-        },
-        {
-          "text": "1989年東歐國家發生了一系列政治變革，鄰國波蘭和匈牙利政府的政策也發生了變化。在數週的抗議活動後，1989年11月9日東德政府宣佈允許公民申請訪問西德和西柏林，當晚柏林牆在東德居民的壓力下被迫開放。隨後數週中欣喜的人羣鑿下柏林牆作為紀念品，1990年6月東德政府正式決定拆除柏林牆。柏林牆的倒塌為結束東德共產黨的統治、東德政府的倒台以及兩德統一奠定了基礎；1990年10月3日，兩德正式統一，而柏林亦成為兩德統一後的新首都。",
-          "breakBefore": false
-        },
-        {
-          "text": "雖然1952年東西柏林的邊界開始關閉，但此時東西柏林間尚未修築邊境設施，柏林市民最初是能在各區之間自由活動的，因而成為東德人前往西方的跳板。1949年到1961年大約有250萬東德人冒著被射殺的危險逃入西柏林。",
-          "breakBefore": true
-        },
-        {
-          "text": "西柏林邊境沒有在早先封鎖的一個重要原因是這樣做會切斷東德的大部分鐵路交通。自1951年起，東德開始修築了繞過西柏林地區的柏林鐵路外環線，並在1961年完工，在那之後封鎖邊境才顯得更為實際。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "柏林围墙",
-      "link": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86",
-      "revision": "96193167",
-      "paragraphs": [
-        {
-          "text": "柏林围墙，港台常称柏林围墙，是二次世界大战后德国分裂期间，隶属于社会主义国家的德意志民主共和国（东德）政府环绕西柏林边境修筑的全封闭边防系统。它最早建于1961年8月13日，全长167.8公里，最初以铁丝网和砖石为材料，后期加固为由瞭望塔、混凝土墙、开放地带以及反车辆壕沟组成的边防设施。东德政府称此墙为“反法西斯防衞墙”和“强化边境”，建造柏林墙的目的在于阻止东德居民通过西柏林前往西德。因为柏林墙把西柏林地区如孤岛一般地包围封锁在东德范围之内，所以也被称之为“自由世界的橱窗”。它不仅是第二次世界大战后德国分裂和冷战的重要标志性建筑，更是分割东西欧的铁幕的象征。",
-          "breakBefore": false
-        },
-        {
-          "text": "1989年东欧国家发生了一系列政治变革，邻国波兰和匈牙利政府的政策也发生了变化。在数周的抗议活动后，1989年11月9日东德政府宣布允许公民申请访问西德和西柏林，当晚柏林墙在东德居民的压力下被迫开放。随后数周中欣喜的人群凿下柏林墙作为纪念品，1990年6月东德政府正式决定拆除柏林墙。柏林墙的倒塌为结束东德共产党的统治、东德政府的倒台以及两德统一奠定了基础；1990年10月3日，两德正式统一，而柏林亦成为两德统一后的新首都。",
-          "breakBefore": false
-        },
-        {
-          "text": "虽然1952年东西柏林的边界开始关闭，但此时东西柏林间尚未修筑边境设施，柏林市民最初是能在各区之间自由活动的，因而成为东德人前往西方的跳板。1949年到1961年大约有250万东德人冒著被射杀的危险逃入西柏林。",
-          "breakBefore": true
-        },
-        {
-          "text": "西柏林边境没有在早先封锁的一个重要原因是这样做会切断东德的大部分铁路交通。自1951年起，东德开始修筑了绕过西柏林地区的柏林铁路外环线，并在1961年完工，在那之后封锁边境才显得更为实际。",
-          "breakBefore": false
-        }
-      ]
+    "topic": "Berlin Wall",
+    "paragraphs": [
+      {
+        "en": "East Germans could reach West Berlin through the city’s transport network even after most of the inter-German border closed. The departure of skilled workers and young professionals weakened the eastern economy. On 13 August 1961 East German authorities sealed the crossings with wire and barriers, later reinforced with concrete.",
+        "zh-HK": "兩德邊界大部分通道封閉後，東德人仍可經柏林市內的交通網絡前往西柏林。技工和年輕專業人士外流，削弱東德經濟。1961年八月十三日，東德當局以鐵絲網和路障封鎖通道，後來再築起混凝土圍牆。",
+        "zh-CN": "两德边界大部分通道封闭后，东德人仍可经柏林市内的交通网络前往西柏林。技工和年轻专业人士外流，削弱东德经济。1961年八月十三日，东德当局以铁丝网和路障封锁通道，后来再筑起混凝土围墙。"
+      },
+      {
+        "en": "Western powers protested but defended their access to West Berlin without trying to remove the barrier by force. In October both sides withdrew tanks from Checkpoint Charlie. A confrontation eased while divided families continued to bear its cost.",
+        "zh-HK": "西方提出抗議，維護進出西柏林的權利，但沒有用武力拆牆。十月，美蘇雙方坦克先後撤離查理檢查站。軍事對峙雖然緩和，兩地分隔的家庭仍須承受後果。",
+        "zh-CN": "西方提出抗议，维护进出西柏林的权利，但没有用武力拆墙。十月，美苏双方坦克先后撤离查理检查站。军事对峙虽然缓和，两地分隔的家庭仍须承受后果。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Berlin_Wall?oldid=1393166119",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86?oldid=96193167",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86?oldid=96193167"
     }
   },
   {
-    "en": {
-      "title": "Cuban Missile Crisis",
-      "link": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis",
-      "revision": "1393331288",
-      "paragraphs": [
-        {
-          "text": "The Cuban Missile Crisis, also known as the October Crisis in Cuba (Spanish: Crisis de Octubre), or the Caribbean Crisis, was a 13-day confrontation between the governments of the United States and the Soviet Union, when American deployments of nuclear missiles in the United Kingdom, Italy and Turkey were matched by Soviet deployments of nuclear missiles in Cuba. The crisis lasted from 16 to 28 October 1962. The confrontation is widely considered the closest the Cold War came to escalating into full-scale nuclear war.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1959, the US government deployed Thor nuclear missiles in England, an initiative known as Project Emily. In 1961, the US put Jupiter nuclear missiles in Italy and Turkey. All were within range of Moscow. The US had also trained a paramilitary force of Cuban expatriates for a CIA-led attempt in April 1961 to invade Cuba and overthrow its government. Starting in November of that year, the US government engaged in a violent campaign of terrorism and sabotage in Cuba, referred to as the Cuban Project, which continued throughout the first half of the 1960s. The Soviet administration was concerned about a Cuban drift towards China, with which the Soviets had an increasingly strained relationship. In response to these factors, at a meeting between leaders Nikita Khrushchev and Fidel Castro in July 1962, the Soviet and Cuban governments agreed to place nuclear missiles on Cuba to deter a future US invasion. Construction of launch facilities started shortly thereafter.",
-          "breakBefore": false
-        },
-        {
-          "text": "A U-2 spy plane captured photographic evidence of medium- and long-range launch facilities in October. US president John F. Kennedy convened a meeting of the National Security Council and other key advisers, forming the Executive Committee of the National Security Council (EXCOMM). Kennedy was advised to carry out an air strike on Cuban soil in order to compromise Soviet missile supplies, followed by an invasion of the Cuban mainland. He chose a less aggressive course in order to avoid a declaration of war. On 22 October, Kennedy ordered a naval blockade to prevent further missiles from reaching Cuba. He referred to the blockade as a \"quarantine\", not as a blockade, so the US could avoid the formal implications of a state of war.",
-          "breakBefore": false
-        },
-        {
-          "text": "An agreement was eventually reached between Kennedy and Khrushchev. The Soviets would dismantle their offensive weapons in Cuba, subject to United Nations verification, in exchange for a public US declaration and agreement to not invade Cuba again. The US also secretly agreed to dismantle all of the offensive weapons it had deployed to Turkey. All Thors in the UK were disbanded by August 1963. While the Soviets dismantled their missiles, some Soviet bombers remained in Cuba, and the United States kept the naval quarantine in place until 20 November 1962. The blockade was formally ended on 20 November after all offensive missiles and bombers had been withdrawn from Cuba. The evident necessity of a quick and direct communication line between the two powers resulted in the Moscow–Washington hotline. A series of agreements later reduced US–Soviet tensions for several years.",
-          "breakBefore": false
-        }
-      ]
+    "topic": "Cuban Missile Crisis",
+    "paragraphs": [
+      {
+        "en": "After the failed Bay of Pigs invasion in 1961, Cuba feared another attack. Soviet deployment of nuclear missiles promised protection and threatened American territory. In October 1962 US reconnaissance photographs revealed launch sites. Kennedy chose a naval quarantine, leaving time for negotiation before any air strike.",
+        "zh-HK": "1961年豬灣入侵失敗後，古巴擔心再次遇襲。蘇聯部署核導彈既可保護古巴，又可威脅美國本土。1962年十月，美軍空中偵察照片顯示導彈發射場的位置。甘迺迪選擇海上隔離措施，爭取時間在空襲前談判。",
+        "zh-CN": "1961年猪湾入侵失败后，古巴担心再次遇袭。苏联部署核导弹既可保护古巴，又可威胁美国本土。1962年十月，美军空中侦察照片显示导弹发射场的位置。肯尼迪选择海上隔离措施，争取时间在空袭前谈判。"
+      },
+      {
+        "en": "Khrushchev agreed to remove the missiles in exchange for a public American assurance against invasion. Privately, Robert Kennedy indicated that American Jupiter missiles in Turkey would soon go. The public settlement concealed an important part of the compromise.",
+        "zh-HK": "赫魯曉夫同意撤走導彈，換取美國公開保證不入侵古巴。羅拔・甘迺迪又私下暗示，美國很快會撤走部署在土耳其的朱庇特導彈。公開協議因而未能反映妥協的全部內容。",
+        "zh-CN": "赫鲁晓夫同意撤走导弹，换取美国公开保证不入侵古巴。罗伯特·肯尼迪又私下暗示，美国很快会撤走部署在土耳其的朱庇特导弹。公开协议因而未能反映妥协的全部内容。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis?oldid=1393331288",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%B7%B4%E5%AF%BC%E5%BC%B9%E5%8D%B1%E6%9C%BA?oldid=95824227",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%B7%B4%E5%AF%BC%E5%BC%B9%E5%8D%B1%E6%9C%BA?oldid=95824227"
     },
-    "zh-HK": {
-      "title": "古巴導彈危機",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%B7%B4%E5%AF%BC%E5%BC%B9%E5%8D%B1%E6%9C%BA",
-      "revision": "95824227",
-      "paragraphs": [
-        {
-          "text": "古巴導彈危機，又稱古巴危機、加勒比海導彈危機或加勒比海危機，是1962年冷戰時期在美國、蘇聯與古巴之間爆發的長達1個月零4天的嚴重政治、軍事危機。事件爆發的原因是蘇聯為應對美國在意大利和土耳其部署彈道導彈的舉措，在古巴部署了類似的彈道導彈，進一步導致對抗升級為一場世界危機。儘管這場危機持續時間很短，但其仍是美國國家安全史和核戰爭準備史中的一次重要事件，亦通常被認為是冷戰最接近升級為全面核戰爭的一次。",
-          "breakBefore": false
-        },
-        {
-          "text": "冷戰中第二次世界大戰後的兩個戰勝國美國和蘇聯分別代表兩個截然不同的經濟和思想意識形態政策，以美國為首的資本主義國家，亦即自稱自由民主國家，結成陣營，同以蘇聯為首的社會主義國家，亦即自稱代表無產階級的共產黨執政國家，展開全球性的政治較量，兩個超級大國的策略在於不斷使用新的武器來顯示自己的優勢。",
-          "breakBefore": false
-        },
-        {
-          "text": "雙方的戰略考慮均不排除向對方進行核“首發”的措施。這個戰略的目的在於向對方進行猛烈的第一次打擊，以癱瘓對方，無法進行核反擊。常規武器火力無法達到這個目的。當時兩個超級大國所擁有的導彈技術（洲際彈道飛彈）可以覆蓋到18,000公里外的目標，因此雙方均可以從自己的國土打擊對方國土內的目標。同時雙方的戰略轟炸機機隊（B-52同温層堡壘轟炸機和圖波列夫Tu-95）也能夠打擊對方領土內的目標。但是這些武器的短處在於它們的預警時間太長，因此對方有足夠的時間採取反制措施。為了縮短這個預警時間，雙方必須將其核導彈儘量部署到對方的領土附近。",
-          "breakBefore": false
-        },
-        {
-          "text": "1960年10月26日和27日美國首次從德克薩斯州的勞夫林空軍基地起飛U-2偵察機飛越古巴。1961年9月5日美國偵察機首次拍攝到SA-2地對空導彈以及米格-21戰鬥機。",
-          "breakBefore": true
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "古巴导弹危机",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%B7%B4%E5%AF%BC%E5%BC%B9%E5%8D%B1%E6%9C%BA",
-      "revision": "95824227",
-      "paragraphs": [
-        {
-          "text": "古巴导弹危机，又称古巴危机、加勒比海导弹危机或加勒比海危机，是1962年冷战时期在美国、苏联与古巴之间爆发的长达1个月零4天的严重政治、军事危机。事件爆发的原因是苏联为应对美国在意大利和土耳其部署弹道导弹的举措，在古巴部署了类似的弹道导弹，进一步导致对抗升级为一场世界危机。尽管这场危机持续时间很短，但其仍是美国国家安全史和核战争准备史中的一次重要事件，亦通常被认为是冷战最接近升级为全面核战争的一次。",
-          "breakBefore": false
-        },
-        {
-          "text": "冷战中第二次世界大战后的两个战胜国美国和苏联分别代表两个截然不同的经济和思想意识形态政策，以美国为首的资本主义国家，亦即自称自由民主国家，结成阵营，同以苏联为首的社会主义国家，亦即自称代表无产阶级的共产党执政国家，展开全球性的政治较量，两个超级大国的策略在于不断使用新的武器来显示自己的优势。",
-          "breakBefore": false
-        },
-        {
-          "text": "双方的战略考虑均不排除向对方进行核“首发”的措施。这个战略的目的在于向对方进行猛烈的第一次打击，以瘫痪对方，无法进行核反击。常规武器火力无法达到这个目的。当时两个超级大国所拥有的导弹技术（洲际弹道飞弹）可以覆盖到18,000公里外的目标，因此双方均可以从自己的国土打击对方国土内的目标。同时双方的战略轰炸机机队（B-52同温层堡垒轰炸机和图波列夫Tu-95）也能够打击对方领土内的目标。但是这些武器的短处在于它们的预警时间太长，因此对方有足够的时间采取反制措施。为了缩短这个预警时间，双方必须将其核导弹尽量部署到对方的领土附近。",
-          "breakBefore": false
-        },
-        {
-          "text": "1960年10月26日和27日美国首次从德克萨斯州的劳夫林空军基地起飞U-2侦察机飞越古巴。1961年9月5日美国侦察机首次拍摄到SA-2地对空导弹以及米格-21战斗机。",
-          "breakBefore": true
-        }
-      ]
+    "document": {
+      "link": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96",
+      "label": {
+        "en": "Robert Kennedy’s account of his meeting with Dobrynin",
+        "zh-HK": "羅拔・甘迺迪記述與多勃雷寧的會面",
+        "zh-CN": "罗伯特·肯尼迪记述与多勃雷宁的会面"
+      }
     }
   }
 ]

@@ -1,114 +1,50 @@
 [
   {
-    "en": {
-      "title": "Meiji Constitution",
-      "link": "https://en.wikipedia.org/wiki/Meiji_Constitution",
-      "revision": "1392861460",
-      "paragraphs": [
-        {
-          "text": "The constitution promulgated in 1889 gave the Imperial Diet a part in making laws and approving expenditure. A government seeking money for new warships had reason to bargain with parties in the elected House of Representatives. Only a small minority of male taxpayers could vote at first.",
-          "breakBefore": false
-        },
-        {
-          "text": "Ministers advised the emperor and were responsible to him. Article 11 vested supreme command in the emperor. Military leaders later invoked that provision to defend direct access to the throne and resist cabinet interference in operational decisions.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.ndl.go.jp/constitution/e/etc/c02.html",
-        "label": "Meiji Constitution, Articles 11 and 55"
+    "topic": "Meiji Constitution",
+    "paragraphs": [
+      {
+        "en": "The constitution promulgated in 1889 gave the Imperial Diet a part in making laws and approving expenditure. A government seeking money for new warships had reason to bargain with parties in the elected House of Representatives. Only a small minority of male taxpayers could vote at first.",
+        "zh-HK": "1889年頒布的《大日本帝國憲法》賦予帝國議會參與立法和審議預算的權力。政府要撥款添置軍艦，便有需要與民選眾議院內的政黨磋商。最初只有少數繳納足額稅款的男子有選舉權。",
+        "zh-CN": "1889年颁布的《大日本帝国宪法》赋予帝国议会参与立法和审议预算的权力。政府要拨款添置军舰，便有需要与民选众议院内的政党磋商。最初只有少数缴纳足额税款的男子有选举权。"
+      },
+      {
+        "en": "Ministers advised the emperor and were responsible to him. Article 11 vested supreme command in the emperor. Military leaders later invoked that provision to defend direct access to the throne and resist cabinet interference in operational decisions.",
+        "zh-HK": "國務大臣輔弼天皇，向天皇負責。憲法第十一條又規定天皇統帥陸海軍。軍方後來援引這項條文，主張可直接上奏天皇，抗拒內閣干預軍事指揮。",
+        "zh-CN": "国务大臣辅弼天皇，向天皇负责。宪法第十一条又规定天皇统帅陆海军。军方后来援引这项条文，主张可直接上奏天皇，抗拒内阁干预军事指挥。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Meiji_Constitution?oldid=1392861460",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%86%B2%E6%B3%95?oldid=93564098",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%86%B2%E6%B3%95?oldid=93564098"
     },
-    "zh-HK": {
-      "title": "大日本帝國憲法",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%86%B2%E6%B3%95",
-      "revision": "93564098",
-      "paragraphs": [
-        {
-          "text": "1889年頒布的《大日本帝國憲法》賦予帝國議會參與立法和審議預算的權力。政府要撥款添置軍艦，便有需要與民選眾議院內的政黨磋商。最初只有少數繳納足額稅款的男子有選舉權。",
-          "breakBefore": false
-        },
-        {
-          "text": "國務大臣輔弼天皇，向天皇負責。憲法第十一條又規定天皇統帥陸海軍。軍方後來援引這項條文，主張可直接上奏天皇，抗拒內閣干預軍事指揮。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.ndl.go.jp/constitution/e/etc/c02.html",
-        "label": "《大日本帝國憲法》第十一、五十五條"
-      }
-    },
-    "zh-CN": {
-      "title": "大日本帝国宪法",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%86%B2%E6%B3%95",
-      "revision": "93564098",
-      "paragraphs": [
-        {
-          "text": "1889年颁布的《大日本帝国宪法》赋予帝国议会参与立法和审议预算的权力。政府要拨款添置军舰，便有需要与民选众议院内的政党磋商。最初只有少数缴纳足额税款的男子有选举权。",
-          "breakBefore": false
-        },
-        {
-          "text": "国务大臣辅弼天皇，向天皇负责。宪法第十一条又规定天皇统帅陆海军。军方后来援引这项条文，主张可直接上奏天皇，抗拒内阁干预军事指挥。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.ndl.go.jp/constitution/e/etc/c02.html",
-        "label": "《大日本帝国宪法》第十一、五十五条"
+    "document": {
+      "link": "https://www.ndl.go.jp/constitution/e/etc/c02.html",
+      "label": {
+        "en": "Meiji Constitution, Articles 11 and 55",
+        "zh-HK": "《大日本帝國憲法》第十一、五十五條",
+        "zh-CN": "《大日本帝国宪法》第十一、五十五条"
       }
     }
   },
   {
-    "en": {
-      "title": "Taishō Democracy",
-      "link": "https://en.wikipedia.org/wiki/Taish%C5%8D_Democracy",
-      "revision": "1375261062",
-      "paragraphs": [
-        {
-          "text": "The rice riots of 1918 helped bring down the Terauchi cabinet. Hara Takashi, leader of the largest party in the lower house, became prime minister. Party leaders could now present themselves as better able to contain unrest by negotiating public demands in the Diet.",
-          "breakBefore": false
-        },
-        {
-          "text": "The 1925 electoral reform removed the tax qualification for men aged twenty-five and over. The enlarged electorate first voted in a general election in 1928. Women remained excluded, and the Peace Preservation Law of 1925 exposed advocates of radical social change to prosecution.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "大正民主",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E6%B0%91%E4%B8%BB",
-      "revision": "95771300",
-      "paragraphs": [
-        {
-          "text": "1918年米騷動促使寺內內閣下台，眾議院第一大黨的領袖原敬出任首相。政黨領袖可藉此強調，他們有能力在議會協商，回應民眾訴求，從而紓緩社會不安。",
-          "breakBefore": false
-        },
-        {
-          "text": "1925年《普通選舉法》撤銷年滿二十五歲男子的納稅資格限制，新選民於1928年首次參加眾議院大選。婦女仍無選舉權，同於1925年通過的《治安維持法》更令主張激進社會變革者面臨檢控。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "大正民主",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E6%B0%91%E4%B8%BB",
-      "revision": "95771300",
-      "paragraphs": [
-        {
-          "text": "1918年米骚动促使寺内内阁下台，众议院第一大党的领袖原敬出任首相。政党领袖可借此强调，他们有能力在议会协商，回应民众诉求，从而纾缓社会不安。",
-          "breakBefore": false
-        },
-        {
-          "text": "1925年《普通选举法》撤销年满二十五岁男子的纳税资格限制，新选民于1928年首次参加众议院大选。妇女仍无选举权，同于1925年通过的《治安维持法》更令主张激进社会变革者面临检控。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Taishō Democracy",
+    "paragraphs": [
+      {
+        "en": "The rice riots of 1918 helped bring down the Terauchi cabinet. Hara Takashi, leader of the largest party in the lower house, became prime minister. Party leaders could now present themselves as better able to contain unrest by negotiating public demands in the Diet.",
+        "zh-HK": "1918年米騷動促使寺內內閣下台，眾議院第一大黨的領袖原敬出任首相。政黨領袖可藉此強調，他們有能力在議會協商，回應民眾訴求，從而紓緩社會不安。",
+        "zh-CN": "1918年米骚动促使寺内内阁下台，众议院第一大党的领袖原敬出任首相。政党领袖可借此强调，他们有能力在议会协商，回应民众诉求，从而纾缓社会不安。"
+      },
+      {
+        "en": "The 1925 electoral reform removed the tax qualification for men aged twenty-five and over. The enlarged electorate first voted in a general election in 1928. Women remained excluded, and the Peace Preservation Law of 1925 exposed advocates of radical social change to prosecution.",
+        "zh-HK": "1925年《普通選舉法》撤銷年滿二十五歲男子的納稅資格限制，新選民於1928年首次參加眾議院大選。婦女仍無選舉權，同於1925年通過的《治安維持法》更令主張激進社會變革者面臨檢控。",
+        "zh-CN": "1925年《普通选举法》撤销年满二十五岁男子的纳税资格限制，新选民于1928年首次参加众议院大选。妇女仍无选举权，同于1925年通过的《治安维持法》更令主张激进社会变革者面临检控。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Taish%C5%8D_Democracy?oldid=1375261062",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E6%B0%91%E4%B8%BB?oldid=95771300",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E6%B0%91%E4%B8%BB?oldid=95771300"
     }
   }
 ]

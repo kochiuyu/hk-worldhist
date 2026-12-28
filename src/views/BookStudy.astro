@@ -54,11 +54,11 @@ const check=item.interpretation;
       <a href="#exercise">{t('bookExercise')} ↓</a>
     </nav>
     <div class="pair" id="comparison">
-      {readings.map((r,i)=>{
+      {item.topics.map((topic,i)=>{
         const pic=item.images[i];
         return <section id={'source-'+i} class="source">
           <div class="kicker">{letters[i]} · {item.dates[i]}</div>
-          <h2>{r.title}</h2>
+          <h2>{topic[locale]}</h2>
           <p>{item.notes[i][locale]}</p>
           <figure>
             <a href={base+pic.src} target="_blank" rel="noopener"><img src={base+pic.src} width={pic.width} height={pic.height} alt={pic.title[locale]}/></a>
@@ -83,16 +83,12 @@ const check=item.interpretation;
       <p class="note">{t('bookViews')}</p>
       {readings.map((r,i)=>
         <div class="reading" id={'reading-'+i}>
-          <h3>{letters[i]} · {r.title}</h3>
-          {!r.original && <p class="credit">{r.revision?<>
-            {t('bookEdition')} <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ·
-            <a href={r.link}>{t('bookRevision')}</a> · <a href={r.link+'?oldid='+r.revision}>{t('bookOriginal')} #{r.revision}</a>
-          </>:<a href={r.link}>{t('bookWho')} ↗</a>}</p>}
-          {r.paragraphs.map(p=><p>{p.breakBefore && <span class="ellipsis">[…] </span>}{p.text}</p>)}
-          {r.original && <div class="credit references">
+          <h3>{letters[i]} · {item.topics[i][locale]}</h3>
+          {r.paragraphs.map(text => <p>{text}</p>)}
+          <div class="credit references">
             {r.document && <a href={r.document.link}>{r.document.label} ↗</a>}
-            <a href={r.revision ? r.link+'?oldid='+r.revision : r.link}>{t('bookFurther')} · {r.revision ? t('bookWiki') : t('bookWHORef')} ↗</a>
-          </div>}
+            <a href={r.further}>{t('bookFurther')} · {r.further.startsWith('https://www.who.int/') ? t('bookWHORef') : t('bookWiki')} ↗</a>
+          </div>
           <nav class="jump no-print">
             <a href="#comparison">↑ {t('bookBack')}</a>
             <a href="#exercise">{t('bookExercise')} ↓</a>
@@ -256,7 +252,6 @@ img{max-height:18rem;object-fit:contain;background:#e5dfd4}
 figcaption,.credit{padding:.65rem;font-size:.94rem;line-height:1.55;overflow-wrap:anywhere}
 .credit{border-left:3px solid var(--brick);background:var(--sheet)}
 .reading,#exercise{max-width:48rem;margin:2rem auto;overflow-wrap:anywhere}
-.ellipsis{color:var(--brick)}
 .chart {margin:1rem auto}
 .series {break-inside:avoid;padding:.5rem 0}
 .bar {display:grid;grid-template-columns:3rem 1fr 5rem;align-items:center;font-variant-numeric:tabular-nums}

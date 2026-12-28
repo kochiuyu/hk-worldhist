@@ -1,192 +1,58 @@
 [
   {
-    "en": {
-      "title": "History of the euro",
-      "link": "https://en.wikipedia.org/wiki/History_of_the_euro",
-      "revision": "1386914774",
-      "paragraphs": [
-        {
-          "text": "The euro came into existence on 1 January 1999, although it had been a goal of the European Union (EU) and its predecessors since the 1960s. After tough negotiations, the Maastricht Treaty entered into force in 1993 with the goal of creating an economic and monetary union (EMU) by 1999 for all EU states except the UK and Denmark (even though Denmark has a fixed exchange rate policy with the euro).",
-          "breakBefore": false
-        },
-        {
-          "text": "The Delors report of 1989 set out a plan to introduce the EMU in three stages and it included the creation of institutions such as the European System of Central Banks (ESCB), which would become responsible for formulating and implementing monetary policy. It laid out monetary union being accomplished in three steps. Beginning the first of these steps, on 1 July 1990, exchange controls were abolished, thus capital movements were completely liberalised in the European Economic Community. Leaders reached agreement on currency union with the Maastricht Treaty, signed on 7 February 1992. It agreed to create a single currency, although without the participation of the United Kingdom, by January 1999.",
-          "breakBefore": true
-        },
-        {
-          "text": "Delors' second stage began in 1994 with creation of the European Monetary Institute, succeeding the EMCF, under Maastricht. It was created as the forerunner to the European Central Bank. It met for the first time on 12 January under its first president, Alexandre Lamfalussy. After much disagreement, in December 1995 the name euro was adopted for the new currency (replacing the name Ecu used for the previous accounting currency), on the suggestion of then-German finance minister Theo Waigel. They also agreed on the date 1 January 1999 for its launch.",
-          "breakBefore": false
-        },
-        {
-          "text": "On 17 June 1997 the European Council decided in Amsterdam to adopt the Stability and Growth Pact, designed to ensure budgetary discipline after creation of the euro, and a new exchange rate mechanism (ERM II) was set up to provide stability above the euro and the national currencies of countries that hadn't yet entered the eurozone. Then, on 3 May 1998, at the European Council in Brussels, the 11 initial countries that would participate in the third stage from 1 January 1999 were selected. To participate in the new currency, member states had to meet strict criteria such as a budget deficit of less than 3% of their GDP, a debt ratio of less than 60% of GDP, low inflation, and interest rates close to the EU average. Greece failed to meet the criteria and was excluded from participating on 1 January 1999.",
-          "breakBefore": false
-        }
-      ]
+    "topic": "The European single market",
+    "paragraphs": [
+      {
+        "en": "The single market launched in 1993 sought freer movement of goods, services, people and capital. Recognising another member’s product standards could save a manufacturer the cost of repeated testing. Rival firms could compete for customers formerly protected by national rules.",
+        "zh-HK": "1993年啟動的單一市場促進貨物、服務、人員和資本自由流動。各國互認產品標準，可讓廠商節省重複檢測的開支。以往受本國規例保護的市場也逐步開放競爭。",
+        "zh-CN": "1993年启动的单一市场促进货物、服务、人员和资本自由流动。各国互认产品标准，可让厂商节省重复检测的开支。以往受本国规例保护的市场也逐步开放竞争。"
+      },
+      {
+        "en": "A French exporter accepting payment in Italian lire still faced a risk that the lira would fall before the bill was paid. The currency turmoil of 1992–1993 illustrated how sharply exchange rates could move. A shared market strengthened the case for monetary union without settling who should determine interest rates.",
+        "zh-HK": "法國出口商若接受意大利里拉付款，收款前仍要承受里拉貶值的風險。1992至1993年的貨幣動盪顯示匯率可以大幅波動。共同市場令貨幣統一的理據更充分，卻未能解決應由誰釐定利率的問題。",
+        "zh-CN": "法国出口商若接受意大利里拉付款，收款前仍要承受里拉贬值的风险。1992至1993年的货币动荡显示汇率可以大幅波动。共同市场令货币统一的理据更充分，却未能解决应由谁厘定利率的问题。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/European_Union?oldid=1393558297",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%B4%B2%E8%81%94%E7%9B%9F?oldid=96102635",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%B4%B2%E8%81%94%E7%9B%9F?oldid=96102635"
     },
-    "zh-HK": {
-      "title": "歐元",
-      "link": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%85%83",
-      "revision": "96101906",
-      "paragraphs": [
-        {
-          "text": "1995年12月，歐洲聯盟正式將新貨幣命名為“euro”（歐元）。雖然此前有其它的候選名稱。例如：大流克、杜卡特、他連得、佛羅林、索維林、裏弗爾、法郎等。但新貨幣必須與現有貨幣的名字不產生聯繫，並儘量簡短，使人們容易記住它的名字。此外，由於歐洲各國的字母體系不同，每種語言的地位也要平等。歐元顯得簡潔，且能代表歐洲的含義。歐元符號的設計靈感來自希臘字母Epsilon，代表着歐洲文明的根基。E字母也是拉丁文歐洲的第一個字母。歐元符號中的兩個橫線象徵歐元的穩定性。",
-          "breakBefore": false
-        },
-        {
-          "text": "歐元是由1992年為建立歐洲經濟貨幣同盟而在馬斯特裏赫特簽訂的《馬斯特裏赫特條約》所確定的。成員國需要滿足一系列嚴格的標準，例如預算赤字不得超過國內生產總值的3％，負債率不超過國內生產總值60％，通貨膨脹率和利率接近歐盟國家的平均水平。",
-          "breakBefore": true
-        },
-        {
-          "text": "這些轉換比率是由歐洲議會根據歐洲委員會的建議，按1998年12月31日的市場匯率為基礎而確定的，1歐洲貨幣單位等於1歐元。因為歐洲貨幣單位的價值取決於非歐元貨幣（主要是英鎊）的當日收盤價，所以該匯率沒有更早確定。",
-          "breakBefore": false
-        },
-        {
-          "text": "芬蘭決定除了為收藏者而少量鑄造外，不鑄造1歐分和2歐分的硬幣，所以在芬蘭兑換歐元時，以1歐分或2歐分結尾的將捨去，以3歐分或4歐分結尾的將進位為5歐分。但是1歐分和2歐分在芬蘭依然是法定貨幣。",
-          "breakBefore": false
-        },
-        {
-          "text": "一些經濟學家認為在這樣一個大而不同的區域內使用單一貨幣是有害的。區域貨幣應當得到廣泛地使用。他們認為，由於歐元區的貨幣政策和利率水平由歐洲央行決定，各國將不能根據自身的情況調整其經濟。（但是在歐元實施以前，自從1990年代歐洲貨幣危機之後，各國利率水平的變化就十分接近同步了。）公共投資和財政政策將成為各個國家或地區的政府幹預經濟的唯一手段。",
-          "breakBefore": true
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "欧元",
-      "link": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%85%83",
-      "revision": "96101906",
-      "paragraphs": [
-        {
-          "text": "1995年12月，欧洲联盟正式将新货币命名为“euro”（欧元）。虽然此前有其它的候选名称。例如：大流克、杜卡特、他连得、佛罗林、索维林、里弗尔、法郎等。但新货币必须与现有货币的名字不产生联系，并尽量简短，使人们容易记住它的名字。此外，由于欧洲各国的字母体系不同，每种语言的地位也要平等。欧元显得简洁，且能代表欧洲的含义。欧元符号的设计灵感来自希腊字母Epsilon，代表着欧洲文明的根基。E字母也是拉丁文欧洲的第一个字母。欧元符号中的两个横线象征欧元的稳定性。",
-          "breakBefore": false
-        },
-        {
-          "text": "欧元是由1992年为建立欧洲经济货币同盟而在马斯特里赫特签订的《马斯特里赫特条约》所确定的。成员国需要满足一系列严格的标准，例如预算赤字不得超过国内生产总值的3％，负债率不超过国内生产总值60％，通货膨胀率和利率接近欧盟国家的平均水平。",
-          "breakBefore": true
-        },
-        {
-          "text": "这些转换比率是由欧洲议会根据欧洲委员会的建议，按1998年12月31日的市场汇率为基础而确定的，1欧洲货币单位等于1欧元。因为欧洲货币单位的价值取决于非欧元货币（主要是英镑）的当日收盘价，所以该汇率没有更早确定。",
-          "breakBefore": false
-        },
-        {
-          "text": "芬兰决定除了为收藏者而少量铸造外，不铸造1欧分和2欧分的硬币，所以在芬兰兑换欧元时，以1欧分或2欧分结尾的将舍去，以3欧分或4欧分结尾的将进位为5欧分。但是1欧分和2欧分在芬兰依然是法定货币。",
-          "breakBefore": false
-        },
-        {
-          "text": "一些经济学家认为在这样一个大而不同的区域内使用单一货币是有害的。区域货币应当得到广泛地使用。他们认为，由于欧元区的货币政策和利率水平由欧洲央行决定，各国将不能根据自身的情况调整其经济。（但是在欧元实施以前，自从1990年代欧洲货币危机之后，各国利率水平的变化就十分接近同步了。）公共投资和财政政策将成为各个国家或地区的政府干预经济的唯一手段。",
-          "breakBefore": true
-        }
-      ]
+    "document": {
+      "link": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
+      "label": {
+        "en": "EU chronology of the single market",
+        "zh-HK": "歐盟記述單一市場的發展",
+        "zh-CN": "欧盟记述单一市场的发展"
+      }
     }
   },
   {
-    "en": {
-      "title": "European Union",
-      "link": "https://en.wikipedia.org/wiki/European_Union",
-      "revision": "1393558297",
-      "paragraphs": [
-        {
-          "text": "Its cornerstone, the Customs Union, paved the way to establishing an internal single market based on standardised legal framework and legislation that apply in all member states in those matters, and only those matters, where the states have agreed to act as one. EU policies aim to ensure the free movement of people, goods, services and capital within the internal market; enact legislation in justice and home affairs; and maintain common policies on trade, agriculture, fisheries and regional development.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1973, the communities were enlarged to include Denmark (including Greenland), Ireland and the United Kingdom. Norway had negotiated to join at the same time, but Norwegian voters rejected membership in a referendum. The Ostpolitik and the ensuing détente led to establishment of a first truly pan-European body, the Conference on Security and Co-operation in Europe (CSCE), predecessor of the modern Organisation for Security and Co-operation in Europe (OSCE). In 1979, the first direct elections to the European Parliament were held. Greece joined in 1981. In 1985, Greenland left the Communities, following a dispute over fishing rights. During the same year, the Schengen Agreement paved the way for the creation of open borders without passport controls between most member states and some non-member states. In 1986, the Single European Act was signed. Portugal and Spain joined in 1986. In 1990, after the fall of the Eastern Bloc, the former East Germany became part of the communities as part of a reunified Germany.",
-          "breakBefore": true
-        },
-        {
-          "text": "The European Union was formally established when the Maastricht Treaty—whose main architects were Horst Köhler, Helmut Kohl and François Mitterrand—came into force on 1 November 1993. The treaty also gave the name European Community to the EEC, even if it was referred to as such before the treaty. With further enlargement planned to include the former communist states of Central and Eastern Europe, as well as Cyprus and Malta, the Copenhagen criteria for candidate members to join the EU were agreed upon in June 1993. The expansion of the EU introduced a new level of complexity and discord.",
-          "breakBefore": false
-        },
-        {
-          "text": "The euro is the official currency in 21 member states of the EU. The creation of a European single currency became an official objective of the European Economic Community in 1969. In 1992, having negotiated the structure and procedures of a currency union, the member states signed the Maastricht Treaty and were legally bound to fulfil the agreed-on rules including the convergence criteria if they wanted to join the monetary union. The states wanting to participate had first to join the European Exchange Rate Mechanism. To prevent the joining states from getting into financial trouble or crisis after entering the monetary union, they were obliged in the Maastricht treaty to fulfil important financial obligations and procedures, especially to show budgetary discipline and a high degree of sustainable economic convergence, as well as to avoid excessive government deficits and limit the government debt to a sustainable level, as agreed in the European Fiscal Pact.",
-          "breakBefore": true
-        }
-      ]
+    "topic": "The introduction of the euro",
+    "paragraphs": [
+      {
+        "en": "On 1 January 1999 eleven EU countries fixed their conversion rates irrevocably and adopted the euro for accounting and electronic payments. Existing notes and coins remained in daily use until euro cash appeared in 2002. A bank transfer could therefore be denominated in euros before a shopper could hold a euro coin.",
+        "zh-HK": "1999年一月一日，十一個歐盟國家永久固定兌換率，採用歐元記賬和電子支付。原有紙幣和硬幣仍在日常流通，至2002年歐元現金才面世。市民在拿到第一枚歐元硬幣前，已可用歐元辦理銀行轉賬。",
+        "zh-CN": "1999年一月一日，十一个欧盟国家永久固定兑换率，采用欧元记账和电子支付。原有纸币和硬币仍在日常流通，至2002年欧元现金才面世。市民在拿到第一枚欧元硬币前，已可用欧元办理银行转账。"
+      },
+      {
+        "en": "The European Central Bank set monetary policy for the currency area. Governments retained national budgets within agreed limits. A country facing recession could no longer cut its own interest rate or devalue its currency independently of its partners.",
+        "zh-HK": "歐洲中央銀行為歐元區制定貨幣政策，各國則在議定限制下保留財政預算權。個別國家遇上經濟衰退時，已不能自行減息或把本國貨幣貶值。",
+        "zh-CN": "欧洲中央银行为欧元区制定货币政策，各国则在议定限制下保留财政预算权。个别国家遇上经济衰退时，已不能自行减息或把本国货币贬值。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/History_of_the_euro?oldid=1386914774",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%85%83?oldid=96101906",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%85%83?oldid=96101906"
     },
-    "zh-HK": {
-      "title": "歐洲聯盟",
-      "link": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%B4%B2%E8%81%94%E7%9B%9F",
-      "revision": "96102635",
-      "paragraphs": [
-        {
-          "text": "歐洲聯盟，簡稱歐盟（EU、UE），是許多歐洲國家共同建立的政治、經濟及司法的超國家實體，現擁有27個成員國，正式官方語言有24種。",
-          "breakBefore": false
-        },
-        {
-          "text": "1776年，美國獨立戰爭爆發，當時就有歐洲人設想歐洲仿效美利堅合眾國，建立歐洲合眾國，支持此提議者包括拉法耶特侯爵、塔德烏什·柯斯丘什科等。19世紀初，拿破崙一世曾在大陸封鎖期間在歐洲大陸實行關税同盟。",
-          "breakBefore": true
-        },
-        {
-          "text": "1987年7月1日，歐洲單一法案生效。1990年6月，簽訂《申根條約》，消除過境關卡限制，使會員國間無國界，於1995年3月26日生效。",
-          "breakBefore": true
-        },
-        {
-          "text": "1992年2月7日，《馬斯垂克條約》簽訂，設立理事會、委員會、議會，逐步由區域性經濟共同開發轉型為區域政經整合的發展。並將歐洲經濟共同體更名為歐洲共同體。",
-          "breakBefore": false
-        },
-        {
-          "text": "1993年11月1日，《馬斯垂克條約》生效，歐洲聯盟正式成立，歐洲三大共同體納入歐洲聯盟，同時發展共同外交及安全政策，並加強司法及內政事務上的合作。",
-          "breakBefore": false
-        },
-        {
-          "text": "摩納哥不是歐盟的成員，但是通過與法國的關税聯盟使用與法國一樣的貨幣：歐元，摩納哥與歐盟有非常緊密的聯繫。摩納哥獲得了歐元硬幣的鑄造權，即有在硬幣的國家面上使用摩納哥自己的設計的權利。",
-          "breakBefore": true
-        },
-        {
-          "text": "聖馬力諾共和國不是歐盟國家，但是仍然可以通過歐盟理事會的許可而使用歐元作為國家貨幣。同時聖馬力諾也被授權在歐元硬幣的國家一側擁有自己進行設計的權力。自1999年1月1日起，聖馬利諾有權使用歐元作為其官方貨幣。",
-          "breakBefore": false
-        },
-        {
-          "text": "梵蒂岡在意大利使用歐元后與歐盟簽訂了特別協議，發行小量鑄造的屬於梵蒂岡的歐元硬幣。此前梵蒂岡使用意大利里拉和梵蒂岡里拉。",
-          "breakBefore": false
-        },
-        {
-          "text": "歐盟一部分成員國的海外領地，如格陵蘭（1985年退出）等，不是歐盟的一部分，不過南美洲的法屬圭亞那，因作為法國海外領土及法國領土的一部分，屬於例外。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "欧洲联盟",
-      "link": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%B4%B2%E8%81%94%E7%9B%9F",
-      "revision": "96102635",
-      "paragraphs": [
-        {
-          "text": "欧洲联盟，简称欧盟（EU、UE），是许多欧洲国家共同建立的政治、经济及司法的超国家实体，现拥有27个成员国，正式官方语言有24种。",
-          "breakBefore": false
-        },
-        {
-          "text": "1776年，美国独立战争爆发，当时就有欧洲人设想欧洲仿效美利坚合众国，建立欧洲合众国，支持此提议者包括拉法耶特侯爵、塔德乌什·柯斯丘什科等。19世纪初，拿破仑一世曾在大陆封锁期间在欧洲大陆实行关税同盟。",
-          "breakBefore": true
-        },
-        {
-          "text": "1987年7月1日，欧洲单一法案生效。1990年6月，签订《申根条约》，消除过境关卡限制，使会员国间无国界，于1995年3月26日生效。",
-          "breakBefore": true
-        },
-        {
-          "text": "1992年2月7日，《马斯垂克条约》签订，设立理事会、委员会、议会，逐步由区域性经济共同开发转型为区域政经整合的发展。并将欧洲经济共同体更名为欧洲共同体。",
-          "breakBefore": false
-        },
-        {
-          "text": "1993年11月1日，《马斯垂克条约》生效，欧洲联盟正式成立，欧洲三大共同体纳入欧洲联盟，同时发展共同外交及安全政策，并加强司法及内政事务上的合作。",
-          "breakBefore": false
-        },
-        {
-          "text": "摩纳哥不是欧盟的成员，但是通过与法国的关税联盟使用与法国一样的货币：欧元，摩纳哥与欧盟有非常紧密的联系。摩纳哥获得了欧元硬币的铸造权，即有在硬币的国家面上使用摩纳哥自己的设计的权利。",
-          "breakBefore": true
-        },
-        {
-          "text": "圣马力诺共和国不是欧盟国家，但是仍然可以通过欧盟理事会的许可而使用欧元作为国家货币。同时圣马力诺也被授权在欧元硬币的国家一侧拥有自己进行设计的权力。自1999年1月1日起，圣马利诺有权使用欧元作为其官方货币。",
-          "breakBefore": false
-        },
-        {
-          "text": "梵蒂冈在意大利使用欧元后与欧盟签订了特别协议，发行小量铸造的属于梵蒂冈的欧元硬币。此前梵蒂冈使用意大利里拉和梵蒂冈里拉。",
-          "breakBefore": false
-        },
-        {
-          "text": "欧盟一部分成员国的海外领地，如格陵兰（1985年退出）等，不是欧盟的一部分，不过南美洲的法属圭亚那，因作为法国海外领土及法国领土的一部分，属于例外。",
-          "breakBefore": false
-        }
-      ]
+    "document": {
+      "link": "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en",
+      "label": {
+        "en": "EU history of the euro",
+        "zh-HK": "歐盟記述歐元的發展",
+        "zh-CN": "欧盟记述欧元的发展"
+      }
     }
   }
 ]

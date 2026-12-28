@@ -1,114 +1,50 @@
 [
   {
-    "en": {
-      "title": "Minamata disease",
-      "link": "https://en.wikipedia.org/wiki/Minamata_disease",
-      "revision": "1390859498",
-      "paragraphs": [
-        {
-          "text": "In 1956 doctors in Minamata reported patients suffering severe neurological disorders. Fishing households were particularly exposed because they regularly ate seafood contaminated by methylmercury from industrial wastewater. The factory provided employment and municipal revenue, making demands to stop production politically difficult.",
-          "breakBefore": false
-        },
-        {
-          "text": "The national government formally identified the cause in 1968. In 1973 a court ordered Chisso to compensate plaintiffs. The gap between the first reports and the judgement helps explain why factory output alone overstated the gains from industrial development.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.env.go.jp/en/chemi/hs/minamata2002/ch2.html",
-        "label": "Japan’s Ministry of the Environment on Minamata disease"
+    "topic": "Minamata disease",
+    "paragraphs": [
+      {
+        "en": "In 1956 doctors in Minamata reported patients suffering severe neurological disorders. Fishing households were particularly exposed because they regularly ate seafood contaminated by methylmercury from industrial wastewater. The factory provided employment and municipal revenue, making demands to stop production politically difficult.",
+        "zh-HK": "1956年，水俁市醫生呈報病人出現嚴重神經系統症狀。漁民家庭經常進食受工業廢水中甲基汞污染的魚貝，受害尤深。工廠提供就業機會，亦是市政府稅收來源，要求停產面對政治阻力。",
+        "zh-CN": "1956年，水俣市医生呈报病人出现严重神经系统症状。渔民家庭经常进食受工业废水中甲基汞污染的鱼贝，受害尤深。工厂提供就业机会，亦是市政府税收来源，要求停产面对政治阻力。"
+      },
+      {
+        "en": "The national government formally identified the cause in 1968. In 1973 a court ordered Chisso to compensate plaintiffs. The gap between the first reports and the judgement helps explain why factory output alone overstated the gains from industrial development.",
+        "zh-HK": "日本政府至1968年才正式確認病因。1973年法院判決智索公司須向原告賠償。從首次呈報到判決相隔多年，期間工業生產數字未能反映居民長期承受的健康損失。",
+        "zh-CN": "日本政府至1968年才正式确认病因。1973年法院判决智索公司须向原告赔偿。从首次呈报到判决相隔多年，期间工业生产数字未能反映居民长期承受的健康损失。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Minamata_disease?oldid=1390859498",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E4%BF%81%E7%97%85?oldid=96139977",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E4%BF%81%E7%97%85?oldid=96139977"
     },
-    "zh-HK": {
-      "title": "水俁病",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E4%BF%81%E7%97%85",
-      "revision": "96139977",
-      "paragraphs": [
-        {
-          "text": "1956年，水俁市醫生呈報病人出現嚴重神經系統症狀。漁民家庭經常進食受工業廢水中甲基汞污染的魚貝，受害尤深。工廠提供就業機會，亦是市政府稅收來源，要求停產面對政治阻力。",
-          "breakBefore": false
-        },
-        {
-          "text": "日本政府至1968年才正式確認病因。1973年法院判決智索公司須向原告賠償。從首次呈報到判決相隔多年，期間工業生產數字未能反映居民長期承受的健康損失。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.env.go.jp/en/chemi/hs/minamata2002/ch2.html",
-        "label": "日本環境省記述水俁病的歷史"
-      }
-    },
-    "zh-CN": {
-      "title": "水俣病",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E4%BF%81%E7%97%85",
-      "revision": "96139977",
-      "paragraphs": [
-        {
-          "text": "1956年，水俣市医生呈报病人出现严重神经系统症状。渔民家庭经常进食受工业废水中甲基汞污染的鱼贝，受害尤深。工厂提供就业机会，亦是市政府税收来源，要求停产面对政治阻力。",
-          "breakBefore": false
-        },
-        {
-          "text": "日本政府至1968年才正式确认病因。1973年法院判决智索公司须向原告赔偿。从首次呈报到判决相隔多年，期间工业生产数字未能反映居民长期承受的健康损失。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.env.go.jp/en/chemi/hs/minamata2002/ch2.html",
-        "label": "日本环境省记述水俣病的历史"
+    "document": {
+      "link": "https://www.env.go.jp/en/chemi/hs/minamata2002/ch2.html",
+      "label": {
+        "en": "Japan’s Ministry of the Environment on Minamata disease",
+        "zh-HK": "日本環境省記述水俁病的歷史",
+        "zh-CN": "日本环境省记述水俣病的历史"
       }
     }
   },
   {
-    "en": {
-      "title": "Japanese asset price bubble",
-      "link": "https://en.wikipedia.org/wiki/Japanese_asset_price_bubble",
-      "revision": "1393499633",
-      "paragraphs": [
-        {
-          "text": "After the yen appreciated sharply from 1985, easier credit helped cushion exporters. Banks accepted land as collateral. Rising land prices then supported still larger loans, some of which financed further purchases of property and shares. Firms owning valuable sites could borrow even when sales grew slowly.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Nikkei share index peaked at the end of 1989. As shares and subsequently land prices fell, borrowers still owed the original sums. Banks burdened with doubtful loans became less willing to finance new investment, prolonging the effects of the collapse.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "日本泡沫經濟",
-      "link": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B3%A1%E6%B2%AB%E7%BB%8F%E6%B5%8E",
-      "revision": "95820187",
-      "paragraphs": [
-        {
-          "text": "1985年後日圓大幅升值，寬鬆信貸有助紓緩出口商的壓力。銀行接受土地作抵押，地價上升又讓業主借得更多款項，部分貸款再流入樓市和股市。有地產的企業即使銷售增長緩慢，仍可舉債。",
-          "breakBefore": false
-        },
-        {
-          "text": "1989年底日經平均指數見頂。股價、地價相繼下跌，借款人仍須按原額還款。銀行積存大量呆壞賬，放貸支持新投資的意欲下降，令泡沫爆破的影響持續多年。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "日本泡沫经济",
-      "link": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B3%A1%E6%B2%AB%E7%BB%8F%E6%B5%8E",
-      "revision": "95820187",
-      "paragraphs": [
-        {
-          "text": "1985年后日元大幅升值，宽松信贷有助纾缓出口商的压力。银行接受土地作抵押，地价上升又让业主借得更多款项，部分贷款再流入楼市和股市。有地产的企业即使销售增长缓慢，仍可举债。",
-          "breakBefore": false
-        },
-        {
-          "text": "1989年底日经平均指数见顶。股价、地价相继下跌，借款人仍须按原额还款。银行积存大量呆坏账，放贷支持新投资的意欲下降，令泡沫爆破的影响持续多年。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Japanese asset price bubble",
+    "paragraphs": [
+      {
+        "en": "After the yen appreciated sharply from 1985, easier credit helped cushion exporters. Banks accepted land as collateral. Rising land prices then supported still larger loans, some of which financed further purchases of property and shares. Firms owning valuable sites could borrow even when sales grew slowly.",
+        "zh-HK": "1985年後日圓大幅升值，寬鬆信貸有助紓緩出口商的壓力。銀行接受土地作抵押，地價上升又讓業主借得更多款項，部分貸款再流入樓市和股市。有地產的企業即使銷售增長緩慢，仍可舉債。",
+        "zh-CN": "1985年后日元大幅升值，宽松信贷有助纾缓出口商的压力。银行接受土地作抵押，地价上升又让业主借得更多款项，部分贷款再流入楼市和股市。有地产的企业即使销售增长缓慢，仍可举债。"
+      },
+      {
+        "en": "The Nikkei share index peaked at the end of 1989. As shares and subsequently land prices fell, borrowers still owed the original sums. Banks burdened with doubtful loans became less willing to finance new investment, prolonging the effects of the collapse.",
+        "zh-HK": "1989年底日經平均指數見頂。股價、地價相繼下跌，借款人仍須按原額還款。銀行積存大量呆壞賬，放貸支持新投資的意欲下降，令泡沫爆破的影響持續多年。",
+        "zh-CN": "1989年底日经平均指数见顶。股价、地价相继下跌，借款人仍须按原额还款。银行积存大量呆坏账，放贷支持新投资的意欲下降，令泡沫爆破的影响持续多年。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Japanese_asset_price_bubble?oldid=1393499633",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B3%A1%E6%B2%AB%E7%BB%8F%E6%B5%8E?oldid=95820187",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B3%A1%E6%B2%AB%E7%BB%8F%E6%B5%8E?oldid=95820187"
     }
   }
 ]

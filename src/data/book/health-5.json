@@ -1,152 +1,50 @@
 [
   {
-    "en": {
-      "title": "Space Race",
-      "link": "https://en.wikipedia.org/wiki/Space_Race",
-      "revision": "1391535440",
-      "paragraphs": [
-        {
-          "text": "The Space Race was a 20th-century competition between the Cold War rivals, the United States and the Soviet Union, to achieve superior spaceflight capability. It had its origins in the ballistic missile-based nuclear arms race between the two nations that followed World War II and the onset of the Cold War. The technological advantage demonstrated by spaceflight achievement was seen as necessary for national security, particularly in regard to intercontinental ballistic missile and satellite reconnaissance capability, but also became part of the cultural symbolism and ideology of the time. The Space Race brought pioneering launches of artificial satellites, robotic landers to the Moon, Venus, and Mars, and human spaceflight in low Earth orbit and ultimately to the Moon.",
-          "breakBefore": false
-        },
-        {
-          "text": "Public interest in space travel originated in the 1951 publication of a Soviet youth magazine and was promptly picked up by US magazines. The competition began on July 29, 1955, when the United States announced its intent to launch artificial satellites for the International Geophysical Year. Five days later, the Soviet Union responded by declaring they would also launch a satellite \"in the near future\". The launching of satellites was enabled by developments in ballistic missile capabilities since the end of World War II. The competition gained Western public attention with the \"Sputnik crisis\", when the USSR achieved the first successful satellite launch, Sputnik 1, on October 4, 1957. It gained momentum when the USSR sent the first human, Yuri Gagarin, into space with the orbital flight of Vostok 1 on April 12, 1961. These were followed by a string of other firsts achieved by the Soviets over the next few years.",
-          "breakBefore": false
-        },
-        {
-          "text": "Gagarin's flight led US president John F. Kennedy to raise the stakes on May 25, 1961, by asking the US Congress to commit to the goal of \"landing a man on the Moon and returning him safely to the Earth\" before the end of the decade. Both countries began developing super heavy-lift launch vehicles, with the US successfully deploying the Saturn V, which was large enough to send a three-person orbiter and two-person lander to the Moon. Kennedy's Moon landing goal was achieved in July 1969, with the flight of Apollo 11. The USSR continued to pursue crewed lunar programs to launch and land on the Moon before the US with its N1 rocket but did not succeed, and eventually canceled it to concentrate on Salyut, the first space station program, and the first landings on Venus and on Mars. Meanwhile, the US landed five more Apollo crews on the Moon, and continued exploration of other extraterrestrial bodies robotically.",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "太空競賽",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E7%A9%BA%E7%AB%B6%E8%B3%BD",
-      "revision": "95927539",
-      "paragraphs": [
-        {
-          "text": "太空競賽發生於20世紀（1955年－1975年），是美國和蘇聯這兩個冷戰對手為了爭奪航天實力的最高地位而展開的競賽。第二次世界大戰結束後，兩國的太空競賽就以導彈為主的核軍備競賽拉開了帷幕，德國火箭技術及人員的俘獲使其成為可能。技術優勢享有至高無上的地位，是保障國家安全的必然需要，也是意識形態先進的基本象徵。太空競賽展開開拓性的努力，向月球、金星、火星發射人造衞星，無人駕駛空間探測器，以及向近地軌道和月球發射載人飛船。",
-          "breakBefore": false
-        },
-        {
-          "text": "這項競賽開始於1955年8月2日，在這四天前，美國發表聲明，計劃在國際地球物理年發射人造衞星。蘇聯對此回應，聲稱在不久的將來蘇聯也將發射衞星。1957年10月4日，史普尼克1號的發射入軌使蘇聯贏得了競賽的首次勝利，隨後，1961年4月12日，尤里·加加林成為首次進入太空的人類成員，使蘇聯再次打敗美國。1969年7月20日，伴隨美國阿波羅11號完成人類第一次登月任務，太空競賽達到頂峯。1972年4月，阿波羅-聯盟測試計劃達成合作協議，並在1975年7月，美國航天人員與蘇聯航天人員在地球軌道相遇，雙方局面得到一定時期的緩和。",
-          "breakBefore": false
-        },
-        {
-          "text": "戰爭結束後，美國，英國和蘇聯的科學情報團隊競相逮捕德國火箭工程師，包括德國火箭及火箭的設計圖。同盟國的每個成員都獲得了德國火箭團隊的一部分份額，但是由於“迴紋針行動”，美國成為最大的受益者。它僱傭了馮•布萊恩和他絕大部分的工程團隊，後又協助美國開發導彈和太空探測項目。美國還獲得了很多完整版V2火箭。",
-          "breakBefore": true
-        },
-        {
-          "text": "伴隨着冷戰作為美國和蘇聯意識形態競爭轉變的引擎，在20世紀50年代晚期，美國一系列太空政策開始成形。科羅廖夫也從這次競賽中汲取很多靈感，成功完成了許多先例，阻止美國取得勝利的可能性。",
-          "breakBefore": true
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "太空竞赛",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E7%A9%BA%E7%AB%B6%E8%B3%BD",
-      "revision": "95927539",
-      "paragraphs": [
-        {
-          "text": "太空竞赛发生于20世纪（1955年－1975年），是美国和苏联这两个冷战对手为了争夺航天实力的最高地位而展开的竞赛。第二次世界大战结束后，两国的太空竞赛就以导弹为主的核军备竞赛拉开了帷幕，德国火箭技术及人员的俘获使其成为可能。技术优势享有至高无上的地位，是保障国家安全的必然需要，也是意识形态先进的基本象征。太空竞赛展开开拓性的努力，向月球、金星、火星发射人造衞星，无人驾驶空间探测器，以及向近地轨道和月球发射载人飞船。",
-          "breakBefore": false
-        },
-        {
-          "text": "这项竞赛开始于1955年8月2日，在这四天前，美国发表声明，计划在国际地球物理年发射人造衞星。苏联对此回应，声称在不久的将来苏联也将发射衞星。1957年10月4日，史普尼克1号的发射入轨使苏联赢得了竞赛的首次胜利，随后，1961年4月12日，尤里·加加林成为首次进入太空的人类成员，使苏联再次打败美国。1969年7月20日，伴随美国阿波罗11号完成人类第一次登月任务，太空竞赛达到顶峰。1972年4月，阿波罗-联盟测试计划达成合作协议，并在1975年7月，美国航天人员与苏联航天人员在地球轨道相遇，双方局面得到一定时期的缓和。",
-          "breakBefore": false
-        },
-        {
-          "text": "战争结束后，美国，英国和苏联的科学情报团队竞相逮捕德国火箭工程师，包括德国火箭及火箭的设计图。同盟国的每个成员都获得了德国火箭团队的一部分份额，但是由于“回纹针行动”，美国成为最大的受益者。它雇佣了冯•布莱恩和他绝大部分的工程团队，后又协助美国开发导弹和太空探测项目。美国还获得了很多完整版V2火箭。",
-          "breakBefore": true
-        },
-        {
-          "text": "伴随着冷战作为美国和苏联意识形态竞争转变的引擎，在20世纪50年代晚期，美国一系列太空政策开始成形。科罗廖夫也从这次竞赛中汲取很多灵感，成功完成了许多先例，阻止美国取得胜利的可能性。",
-          "breakBefore": true
-        }
-      ]
+    "topic": "Sputnik and the space race",
+    "paragraphs": [
+      {
+        "en": "On 4 October 1957 the Soviet Union launched Sputnik 1, the first artificial satellite to orbit Earth. Its signals could be heard far beyond Soviet territory. The achievement raised questions in the United States about the adequacy of science education and the country’s technological standing.",
+        "zh-HK": "1957年十月四日，蘇聯發射全球首顆環繞地球運行的「人造衞星一號」。遠在蘇聯境外也可接收到訊號。這項成就令美國社會重新檢討科學教育是否充足，以及本國的科技地位是否穩固。",
+        "zh-CN": "1957年十月四日，苏联发射全球首颗环绕地球运行的「人造卫星一号」。远在苏联境外也可接收到信号。这项成就令美国社会重新检讨科学教育是否充足，以及本国的科技地位是否稳固。"
+      },
+      {
+        "en": "In 1958 the United States established NASA and passed the National Defense Education Act. Public investment supported students and universities as well as space missions. The Apollo 11 landing in 1969 provided a highly visible measure of success in a competition that had reshaped civilian institutions.",
+        "zh-HK": "1958年美國成立太空總署，通過《國防教育法》。政府投資除了支援太空任務，也惠及學生和大學。1969年阿波羅十一號登月成功，成為競賽成果的鮮明標誌。這場競賽也改變了民用科研和教育機構。",
+        "zh-CN": "1958年美国成立太空总署，通过《国防教育法》。政府投资除了支援太空任务，也惠及学生和大学。1969年阿波罗十一号登月成功，成为竞赛成果的鲜明标志。这场竞赛也改变了民用科研和教育机构。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Space_Race?oldid=1391535440",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E7%A9%BA%E7%AB%B6%E8%B3%BD?oldid=95927539",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E7%A9%BA%E7%AB%B6%E8%B3%BD?oldid=95927539"
     }
   },
   {
-    "en": {
-      "title": "International Space Station",
-      "link": "https://en.wikipedia.org/wiki/International_Space_Station",
-      "revision": "1393486164",
-      "paragraphs": [
-        {
-          "text": "In 1984, U.S. President Ronald Reagan directed NASA to develop a permanently crewed space station. The project, later named Space Station Freedom, was intended to serve as a counterpart to the Soviet Salyut and Mir stations. NASA sought international participation in the project, and agreements with its partners took shape in 1985. In January, the European Space Agency (ESA) approved the Columbus laboratory. In March, Canada accepted an invitation to participate in the project, and contribute the Canadarm-2 robotic systems. In May, Japan's National Space Development Agency (NASDA) approved contributing the Kibō laboratory. However, by the early 1990s, rising costs and uncertainty over congressional funding threatened the Freedom project.",
-          "breakBefore": false
-        },
-        {
-          "text": "Meanwhile, the Soviet Union had been planning the Mir-2 station, with construction of some components beginning in the mid-1980s. However, following the dissolution of the Soviet Union, funding constraints threatened the project. With both the American and Russian station programs facing financial difficulties, officials from the two countries met to discuss combining them.",
-          "breakBefore": false
-        },
-        {
-          "text": "In September 1993, U.S. Vice President Al Gore and Russian Prime Minister Viktor Chernomyrdin announced an agreement to expand cooperation in space, including Russian participation in the planned station program. On 1 November 1993, an agreement formally merged the Freedom and Mir-2 projects into the International Space Station (ISS) program. They also agreed, in preparation for this new project, that the U.S. would send Space Shuttles to the Russian Mir station as part of the Shuttle–Mir program, and American astronauts would participate in long-duration missions aboard it.",
-          "breakBefore": false
-        },
-        {
-          "text": "Involving five space programs and fifteen countries, the International Space Station is the most politically and legally complex space exploration program in history. The 1998 Space Station Intergovernmental Agreement sets forth the primary framework for international cooperation among the parties. A series of subsequent agreements govern other aspects of the station, ranging from jurisdictional issues to a code of conduct among visiting astronauts.",
-          "breakBefore": true
-        },
-        {
-          "text": "The major components of the Russian Orbital Segment (ROS), including Zarya, Zvezda and Nauka, were built by Energia and Khrunichev. All three were originally built as flight spares for the Soviet space program, and outfitted for the ISS.",
-          "breakBefore": false
-        },
-        {
-          "text": "The assembly of the International Space Station, a major endeavor in space architecture, began in November 1998.",
-          "breakBefore": true
-        },
-        {
-          "text": "The beginning of the core of the ISS's tenure in orbit was the launch of the Russian-built Zarya module atop a Proton rocket on 20 November 1998. Zarya provided propulsion, attitude control, communications, and electrical power. Two weeks later on 4 December 1998, the American-made Unity was ferried aboard Space Shuttle Endeavour on STS-88 and joined with Zarya. Unity provided the connection between the Russian and US segments of the station and would provide ports to connect future modules and visiting spacecraft.",
-          "breakBefore": false
-        }
-      ]
+    "topic": "The International Space Station",
+    "paragraphs": [
+      {
+        "en": "American and Soviet spacecraft docked during the Apollo–Soyuz mission in 1975. The meeting demonstrated cooperation during détente. After the Cold War, American astronauts spent extended periods aboard Russia’s Mir station, gaining experience in operating a shared workplace in orbit.",
+        "zh-HK": "1975年，美蘇太空船在阿波羅與聯盟號聯合任務中對接，展示冷戰緩和時期的合作。冷戰結束後，美國太空人在俄羅斯的和平號太空站長期逗留，累積在軌道上共同工作的經驗。",
+        "zh-CN": "1975年，美苏太空船在阿波罗与联盟号联合任务中对接，展示冷战缓和时期的合作。冷战结束后，美国宇航员在俄罗斯的和平号空间站长期逗留，累积在轨道上共同工作的经验。"
+      },
+      {
+        "en": "In 1998 the Russian-built Zarya module and the American Unity module were joined in orbit, beginning assembly of the International Space Station. Continuous habitation began in November 2000. Partners shared expenses and responsibilities, making each dependent on funding decisions and deliveries made in other countries.",
+        "zh-HK": "1998年，俄羅斯製造的曙光號艙段與美國的團結號艙段在軌道上連接，國際太空站開始組裝。2000年十一月起，站上一直有人駐守。各國分擔經費和職責，一國的工作進度也受其他國家的撥款決定和交付時間影響。",
+        "zh-CN": "1998年，俄罗斯制造的曙光号舱段与美国的团结号舱段在轨道上连接，国际空间站开始组装。2000年十一月起，站上一直有人驻守。各国分担经费和职责，一国的工作进度也受其他国家的拨款决定和交付时间影响。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/International_Space_Station?oldid=1393486164",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99?oldid=96034453",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99?oldid=96034453"
     },
-    "zh-HK": {
-      "title": "國際空間站",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99",
-      "revision": "96034453",
-      "paragraphs": [
-        {
-          "text": "國際太空站計劃的前身是美國太空總署的自由號空間站，這個計劃是1980年代美國戰略防禦計劃的一個組成部分。在1987年12月1日美國太空總署宣佈波音公司、通用電氣公司、麥道飛機公司和洛迪恩推進動力公司獲得了參與建造自由太空站的訂單。老布什執政期間，星球大戰計劃被擱置，自由太空站也隨之陷入停頓，1993年時任美國總統的克林頓正式結束了自由太空站計劃。冷戰結束後在美國副總統戈爾的推動下，自由太空站重獲新生，美國太空總署開始與俄羅斯聯邦太空局接觸，商談合作建立太空站的構想。",
-          "breakBefore": false
-        },
-        {
-          "text": "國際太空站的各個組件大多由美國太空總署的太空梭進行運輸，由於各個組件大多在地面就已經完成建設任務，太空人在太空只需要進行很少的操作便可以將組件連接上太空站主體。國際太空站完全完成之後，根據其設計共可以提供7名太空人同時工作和生活。",
-          "breakBefore": false
-        },
-        {
-          "text": "按照計劃，建造整個國際空間站共需要超過50次太空飛行和組裝，其中的39次飛行需要由航天飛機完成，每次約15噸左右，有大約30次飛行和裝配任務需要進步號飛船上的貨物提供支持。整個建造工作完成後，國際空間站將會有1200立方米的內部空間，總重量420公噸，總輸出功率達到110千瓦，桁架長度108.4米，艙體長度74米，額定乘員6人。",
-          "breakBefore": false
-        },
-        {
-          "text": "下面是空間站主要組成部分的圖示。藍色區域是航天員不使用宇航服就可以進入的加壓部分。空間站的非增壓上層建築用紅色表示。計劃中的組件用白色顯示，以前的組件用灰色顯示。其他非增壓部件為黃色。團結號節點艙同命運號實驗艙直接相連。為了清晰起見，圖中二者被分開顯示。類似的情況在圖示中也可以被注意到。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "国际空间站",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99",
-      "revision": "96034453",
-      "paragraphs": [
-        {
-          "text": "国际太空站计划的前身是美国太空总署的自由号空间站，这个计划是1980年代美国战略防御计划的一个组成部分。在1987年12月1日美国太空总署宣布波音公司、通用电气公司、麦道飞机公司和洛迪恩推进动力公司获得了参与建造自由太空站的订单。老布什执政期间，星球大战计划被搁置，自由太空站也随之陷入停顿，1993年时任美国总统的克林顿正式结束了自由太空站计划。冷战结束后在美国副总统戈尔的推动下，自由太空站重获新生，美国太空总署开始与俄罗斯联邦太空局接触，商谈合作建立太空站的构想。",
-          "breakBefore": false
-        },
-        {
-          "text": "国际太空站的各个组件大多由美国太空总署的太空梭进行运输，由于各个组件大多在地面就已经完成建设任务，太空人在太空只需要进行很少的操作便可以将组件连接上太空站主体。国际太空站完全完成之后，根据其设计共可以提供7名太空人同时工作和生活。",
-          "breakBefore": false
-        },
-        {
-          "text": "按照计划，建造整个国际空间站共需要超过50次太空飞行和组装，其中的39次飞行需要由航天飞机完成，每次约15吨左右，有大约30次飞行和装配任务需要进步号飞船上的货物提供支持。整个建造工作完成后，国际空间站将会有1200立方米的内部空间，总重量420公吨，总输出功率达到110千瓦，桁架长度108.4米，舱体长度74米，额定乘员6人。",
-          "breakBefore": false
-        },
-        {
-          "text": "下面是空间站主要组成部分的图示。蓝色区域是航天员不使用宇航服就可以进入的加压部分。空间站的非增压上层建筑用红色表示。计划中的组件用白色显示，以前的组件用灰色显示。其他非增压部件为黄色。团结号节点舱同命运号实验舱直接相连。为了清晰起见，图中二者被分开显示。类似的情况在图示中也可以被注意到。",
-          "breakBefore": false
-        }
-      ]
+    "document": {
+      "link": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "label": {
+        "en": "NASA facts and dates on the space station",
+        "zh-HK": "美國太空總署的太空站資料",
+        "zh-CN": "美国国家航空航天局的空间站资料"
+      }
     }
   }
 ]

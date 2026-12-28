@@ -1,140 +1,42 @@
 [
   {
-    "en": {
-      "title": "Green Revolution",
-      "link": "https://en.wikipedia.org/wiki/Green_Revolution",
-      "revision": "1391602579",
-      "paragraphs": [
-        {
-          "text": "The Green Revolution, or the Third Agricultural Revolution, was a period during which technology transfer initiatives resulted in a significant increase in crop yields. These changes in agriculture initially emerged in developed countries in the early 20th century and subsequently spread globally until the late 1980s. In the late 1980s, farmers began incorporating new technologies, including high-yielding varieties of cereals, particularly dwarf wheat and rice, and the widespread use of chemical fertilizers (to produce their high yields, the new seeds require far more fertilizer than traditional varieties), pesticides, and controlled irrigation.",
-          "breakBefore": false
-        },
-        {
-          "text": "At the same time, newer methods of cultivation, including mechanization, were adopted, often as a package of practices to replace traditional agricultural technology. This was often in conjunction with loans conditional on policy changes being made by the developing nations adopting them, such as privatizing fertilizer manufacture and distribution.",
-          "breakBefore": false
-        },
-        {
-          "text": "Both the Ford Foundation and the Rockefeller Foundation were heavily involved in its initial development in Mexico. A key leader was agricultural scientist Norman Borlaug, the \"Father of the Green Revolution\", who received the Nobel Peace Prize in 1970. He is credited with saving over a billion people from starvation. Another important scientific figure was Yuan Longping, whose work on hybrid rice varieties is credited with saving at least as many lives. The basic approach was the development of high-yielding varieties of cereal grains, expansion of irrigation infrastructure, modernization of management techniques, distribution of hybridized seeds, synthetic fertilizers, and pesticides to farmers. As crops began to reach the maximum improvement possible through selective breeding, genetic modification technologies were developed to allow for continued efforts.",
-          "breakBefore": false
-        },
-        {
-          "text": "Mexico has been called the 'birthplace' and 'burial ground' of the Green Revolution. It began with great promise and it has been argued that \"during the twentieth century two 'revolutions' transformed rural Mexico: the Mexican Revolution (1910–1920) and the Green Revolution (1940–1970).\"",
-          "breakBefore": false
-        },
-        {
-          "text": "The genesis of the Green Revolution was a lengthy visit in 1940 by U.S. Vice President-elect Henry A. Wallace, who had served as U.S. Secretary of Agriculture during President Franklin Roosevelt's first two terms, and before government service, had founded a company, Pioneer Hi-Bred International, that had revolutionized the hybridization of seed corn to greatly increase crop yields. He became appalled at the meager corn yields in Mexico, where 80 percent of the people lived off the land, and a Mexican farmer had to work as much as 500 hours to produce a single bushel of corn, about 50 times longer than the typical Iowa farmer planting hybrid seed. Wallace persuaded the Rockefeller Foundation to fund an agricultural station in Mexico to hybridize corn and wheat for arid climates, and to lead it, he hired a young Iowa agronomist named Norman Borlaug.",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "綠色革命",
-      "link": "https://zh.wikipedia.org/wiki/%E7%BB%BF%E8%89%B2%E9%9D%A9%E5%91%BD",
-      "revision": "93288858",
-      "paragraphs": [
-        {
-          "text": "綠色革命，或稱為第三次農業革命，是一組1950年至1960年代末之間的一系列研究技術轉讓倡議，1960年代末開始極其顯著地提高了全世界的農業產量，特別是在發展中國家。這些舉措使新技術得到應用，其中包括穀物的高產品種，特別是矮化小麥和水稻、化肥和農用化學品結合、可控的供水（通常涉及灌溉）和新耕種方法，包括機械化。這些都被視為將取代“傳統”技術、被整體採用的“一攬子實踐”。",
-          "breakBefore": false
-        },
-        {
-          "text": "福特基金會和洛克菲勒基金會都參與了綠色革命在墨西哥的最初發展。其中一位主要領導人“綠色革命之父”諾曼·博勞格於1970年獲得諾貝爾和平獎。他因拯救了超過十億的飢餓人口而倍受讚譽。其基本方法是開發穀物高產品種，擴大灌溉基礎設施，現代化管理技術，向農民分發雜交種子、合成肥料和農藥。",
-          "breakBefore": false
-        },
-        {
-          "text": "美國國際開發署署長威廉·高德（William S. Gaud）在1968年3月8日的演講中首次使用了“綠色革命”一詞，他提到了新技術的傳播：“農業領域中這些及其他的進步包含着一場新的革命。這不是像蘇聯那樣的紅色革命，也不是像伊朗國王那樣的白色革命。我稱之為綠色革命。”",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "绿色革命",
-      "link": "https://zh.wikipedia.org/wiki/%E7%BB%BF%E8%89%B2%E9%9D%A9%E5%91%BD",
-      "revision": "93288858",
-      "paragraphs": [
-        {
-          "text": "绿色革命，或称为第三次农业革命，是一组1950年至1960年代末之间的一系列研究技术转让倡议，1960年代末开始极其显著地提高了全世界的农业产量，特别是在发展中国家。这些举措使新技术得到应用，其中包括谷物的高产品种，特别是矮化小麦和水稻、化肥和农用化学品结合、可控的供水（通常涉及灌溉）和新耕种方法，包括机械化。这些都被视为将取代“传统”技术、被整体采用的“一揽子实践”。",
-          "breakBefore": false
-        },
-        {
-          "text": "福特基金会和洛克菲勒基金会都参与了绿色革命在墨西哥的最初发展。其中一位主要领导人“绿色革命之父”诺曼·博劳格于1970年获得诺贝尔和平奖。他因拯救了超过十亿的饥饿人口而倍受赞誉。其基本方法是开发谷物高产品种，扩大灌溉基础设施，现代化管理技术，向农民分发杂交种子、合成肥料和农药。",
-          "breakBefore": false
-        },
-        {
-          "text": "美国国际开发署署长威廉·高德（William S. Gaud）在1968年3月8日的演讲中首次使用了“绿色革命”一词，他提到了新技术的传播：“农业领域中这些及其他的进步包含着一场新的革命。这不是像苏联那样的红色革命，也不是像伊朗国王那样的白色革命。我称之为绿色革命。”",
-          "breakBefore": false
-        }
-      ]
+    "topic": "Green Revolution",
+    "paragraphs": [
+      {
+        "en": "After two poor monsoons India faced a severe food shortage in the mid-1960s. From 1966 its government promoted high-yielding varieties and supported purchases of grain at assured prices. In Punjab, irrigation and access to credit enabled farmers to invest with greater confidence in future harvests.",
+        "zh-HK": "1960年代中期，印度連續兩年季風雨不足，糧食嚴重短缺。1966年起，政府推廣高產作物品種，並以保證價格收購糧食。旁遮普有灌溉設施，農民又較易借貸，因而較有信心為日後的收成投資。",
+        "zh-CN": "1960年代中期，印度连续两年季风雨不足，粮食严重短缺。1966年起，政府推广高产作物品种，并以保证价格收购粮食。旁遮普有灌溉设施，农民又较易借贷，因而较有信心为日后的收成投资。"
+      },
+      {
+        "en": "A household farming rain-fed land faced a different calculation. A failed monsoon could leave it with debts for equipment and supplies. Increased national grain production improved food security while the benefits differed sharply by region, landholding and access to electricity or fuel.",
+        "zh-HK": "依賴雨水耕作的農戶則有另一番考慮。季候雨一旦失期，購置設備和物資的債項便難以償還。全國糧產增加有助穩定糧食供應，農民受益多少卻因地區、土地規模和電力或燃料供應而有顯著差異。",
+        "zh-CN": "依赖雨水耕作的农户则有另一番考虑。季候雨一旦失期，购置设备和物资的债项便难以偿还。全国粮产增加有助稳定粮食供应，农民受益多少却因地区、土地规模和电力或燃料供应而有显著差异。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Green_Revolution?oldid=1391602579",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%BB%BF%E8%89%B2%E9%9D%A9%E5%91%BD?oldid=93288858",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%BB%BF%E8%89%B2%E9%9D%A9%E5%91%BD?oldid=93288858"
     }
   },
   {
-    "en": {
-      "title": "OPEC",
-      "link": "https://en.wikipedia.org/wiki/OPEC",
-      "revision": "1388623571",
-      "paragraphs": [
-        {
-          "text": "In a series of steps in the 1960s and 1970s, OPEC restructured the global system of oil production in favor of oil-producing states and away from an oligopoly of dominant Anglo-American oil firms, the \"Seven Sisters\". In the 1970s, restrictions in oil production led to a dramatic rise in oil prices with long-lasting and far-reaching consequences for the global economy. Since the 1980s, OPEC has had a limited impact on world oil-supply and oil-price stability, as there is frequent cheating by members on their commitments to one another, and as member commitments reflect what they would do even in the absence of OPEC.",
-          "breakBefore": false
-        },
-        {
-          "text": "The oil market was tight in the early 1970s, which reduced the risks for OPEC members in nationalising their oil production. One of the major fears for OPEC members was that nationalisation would cause a steep decline in the price of oil. This prompted a wave of nationalisations in countries such as Libya, Algeria, Iraq, Nigeria, Saudi Arabia and Venezuela. With greater control over oil production decisions and amid high oil prices, OPEC members unilaterally raised oil prices in 1973, prompting the 1973 oil crisis.",
-          "breakBefore": true
-        },
-        {
-          "text": "In October 1973, the Organization of Arab Petroleum Exporting Countries (OAPEC, consisting of the Arab majority of OPEC plus Egypt and Syria) declared significant production cuts and an oil embargo against the United States and other industrialized nations that supported Israel in the Yom Kippur War. A previous embargo attempt was largely ineffective in response to the Six-Day War in 1967. In 1973, the result was a sharp rise in oil prices and OPEC revenues, from US$3/bbl to US$12/bbl, and an emergency period of energy rationing, intensified by panic reactions, a declining trend in US oil production, currency devaluations, and a lengthy UK coal-miners dispute.",
-          "breakBefore": false
-        },
-        {
-          "text": "The 1973–1974 oil embargo had lasting effects on the United States and other industrialized nations, which established the International Energy Agency in response, as well as national emergency stockpiles designed to withstand months of future supply disruptions. Oil conservation efforts included lower speed limits on highways, smaller and more energy-efficient cars and appliances, year-round daylight saving time, reduced usage of heating and air-conditioning, better building insulation, increased support of mass transit, and greater emphasis on coal, natural gas, ethanol, nuclear and other alternative energy sources.",
-          "breakBefore": true
-        },
-        {
-          "text": "OPEC's international aid activities date from well before the 1973–1974 oil price surge. For example, the Kuwait Fund for Arab Economic Development has operated since 1961.",
-          "breakBefore": false
-        },
-        {
-          "text": "In the years after 1973, as an example of so-called \"checkbook diplomacy\", certain Arab nations have been among the world's largest providers of foreign aid, and OPEC added to its goals the selling of oil for the socio-economic growth of poorer nations. The OPEC Special Fund was conceived in Algiers, Algeria, in March 1975, and was established in January 1976.",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "石油輸出國組織",
-      "link": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87",
-      "revision": "96157239",
-      "paragraphs": [
-        {
-          "text": "歐佩克的既定使命是“協調統一成員國的石油政策與價格、確保石油市場的穩定，以確保為石油消費國提供有效、經濟而穩定的石油供應，為產油國提供適度的收益和穩定的收入，為石油業投資人提供公平的回報。”該組織也積極研究國際石油市場風向，參與發佈大量油市動向信息。",
-          "breakBefore": false
-        },
-        {
-          "text": "1973年10月，阿拉伯石油輸出國組織（包括大部分阿拉伯歐佩克國家，加上埃及和敍利亞）宣佈大幅減產、禁運石油，以對抗在贖罪日戰爭中支持以色列的美國等工業化國家。1967年歐佩克也曾因六日戰爭實施禁運，但收效甚微。然而，1973年的這次禁運，最終導致了石油價格大幅上漲（從3美元/桶上升到12美元/桶）、歐佩克收入激增。部分國家進入緊急狀態，實施能源配給制。公眾陷入恐慌，美國石油產量下降，貨幣貶值，英國曾一度緊急施行三天工作制，導致英國煤礦工人和鐵路司機罷工抗議。七個歐洲國家下令如非迫不得已，禁止週日駕車出行。美國加油站週日關閉，而且限制了汽油的購買額度，並根據車牌號限定可以購買汽油的日子。1974年3月禁運結束，可即使政府動用了大量的外交手段，石油價格卻依然繼續上漲。這次禁運使世界經歷了全球範圍的經濟衰退，失業和通貨膨脹同時上升，股票和債券價格急劇下跌，淨出口和石油美元的流動平衡被打破，戰後經濟繁榮自此終結。",
-          "breakBefore": true
-        },
-        {
-          "text": "歐佩克在1973年至1974年石油價格暴漲之前就已在進行國際援助活動，比如自1961年開始運作的科威特阿拉伯經濟發展基金。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "石油输出国组织",
-      "link": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87",
-      "revision": "96157239",
-      "paragraphs": [
-        {
-          "text": "欧佩克的既定使命是“协调统一成员国的石油政策与价格、确保石油市场的稳定，以确保为石油消费国提供有效、经济而稳定的石油供应，为产油国提供适度的收益和稳定的收入，为石油业投资人提供公平的回报。”该组织也积极研究国际石油市场风向，参与发布大量油市动向信息。",
-          "breakBefore": false
-        },
-        {
-          "text": "1973年10月，阿拉伯石油输出国组织（包括大部分阿拉伯欧佩克国家，加上埃及和敍利亚）宣布大幅减产、禁运石油，以对抗在赎罪日战争中支持以色列的美国等工业化国家。1967年欧佩克也曾因六日战争实施禁运，但收效甚微。然而，1973年的这次禁运，最终导致了石油价格大幅上涨（从3美元/桶上升到12美元/桶）、欧佩克收入激增。部分国家进入紧急状态，实施能源配给制。公众陷入恐慌，美国石油产量下降，货币贬值，英国曾一度紧急施行三天工作制，导致英国煤矿工人和铁路司机罢工抗议。七个欧洲国家下令如非迫不得已，禁止周日驾车出行。美国加油站周日关闭，而且限制了汽油的购买额度，并根据车牌号限定可以购买汽油的日子。1974年3月禁运结束，可即使政府动用了大量的外交手段，石油价格却依然继续上涨。这次禁运使世界经历了全球范围的经济衰退，失业和通货膨胀同时上升，股票和债券价格急剧下跌，净出口和石油美元的流动平衡被打破，战后经济繁荣自此终结。",
-          "breakBefore": true
-        },
-        {
-          "text": "欧佩克在1973年至1974年石油价格暴涨之前就已在进行国际援助活动，比如自1961年开始运作的科威特阿拉伯经济发展基金。",
-          "breakBefore": false
-        }
-      ]
+    "topic": "The Arab oil embargo and oil prices",
+    "paragraphs": [
+      {
+        "en": "During the October 1973 Arab–Israeli war, Arab oil exporters cut production and imposed an embargo on selected countries supporting Israel. The wider Organisation of the Petroleum Exporting Countries included non-Arab producers. Conflating the organisations obscures the difference between the selective embargo and the wider rise in prices.",
+        "zh-HK": "1973年十月中東戰爭期間，阿拉伯石油出口國減產，並對部分支持以色列的國家實施禁運。石油輸出國組織的成員還包括非阿拉伯產油國。分清兩個組織，才看得出針對個別國家的禁運和全球油價上升有何分別。",
+        "zh-CN": "1973年十月中东战争期间，阿拉伯石油出口国减产，并对部分支持以色列的国家实施禁运。石油输出国组织的成员还包括非阿拉伯产油国。分清两个组织，才看得出针对个别国家的禁运和全球油价上升有何分别。"
+      },
+      {
+        "en": "Oil-importing countries needed more foreign currency for the same volume of fuel. Dearer diesel raised costs for farmers using pumps and lorries. A rise in grain output could therefore coincide with a fall in a farming family’s disposable income.",
+        "zh-HK": "石油進口國要用更多外匯才買到同量燃料。柴油漲價，使用水泵和貨車的農戶成本隨之上升。即使糧食增產，農戶可支配的收入也可能減少。",
+        "zh-CN": "石油进口国要用更多外汇才买到同量燃料。柴油涨价，使用水泵和货车的农户成本随之上升。即使粮食增产，农户可支配的收入也可能减少。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/OPEC?oldid=1388623571",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87?oldid=96157239",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87?oldid=96157239"
     }
   }
 ]

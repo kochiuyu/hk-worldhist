@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Atlantic voyages and settlement",
-      "link": "https://en.wikipedia.org/wiki/Age_of_Discovery",
-      "revision": "1393276955",
-      "paragraphs": [
-        {
-          "text": "European merchants paid dearly for Asian spices that passed through several trading centres. Columbus underestimated the distance westwards to Asia. When his ships reached islands in the Caribbean in October 1492, he interpreted the unfamiliar lands in terms of that expectation.",
-          "breakBefore": false
-        },
-        {
-          "text": "The much larger expedition of 1493 carried settlers and livestock. On Hispaniola, Spanish demands for gold and food disrupted Taíno farming. Warfare, hunger and imported diseases combined to bring about a catastrophic fall in population.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "橫渡大西洋與殖民",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E5%A4%A7%E5%8F%91%E7%8E%B0",
-      "revision": "96073906",
-      "paragraphs": [
-        {
-          "text": "亞洲香料輾轉運抵歐洲，售價高昂，商人遂設法另闢航路。哥倫布低估了向西航行到亞洲的距離，故此在1492年10月抵達加勒比海島嶼時，仍以為自己已接近亞洲。",
-          "breakBefore": false
-        },
-        {
-          "text": "1493年再度出航時，船隊規模大增，載來移民和牲畜。在伊斯帕尼奧拉島，西班牙人向泰諾人徵收黃金和糧食，打亂了當地的農耕生活。戰亂、饑荒和外來疫病交相侵襲，人口銳減。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "横渡大西洋与殖民",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E5%A4%A7%E5%8F%91%E7%8E%B0",
-      "revision": "96073906",
-      "paragraphs": [
-        {
-          "text": "亚洲香料辗转运抵欧洲，售价高昂，商人遂设法另辟航路。哥伦布低估了向西航行到亚洲的距离，故此在1492年10月抵达加勒比海岛屿时，仍以为自己已接近亚洲。",
-          "breakBefore": false
-        },
-        {
-          "text": "1493年再度出航时，船队规模大增，载来移民和牲畜。在伊斯帕尼奥拉岛，西班牙人向泰诺人征收黄金和粮食，打乱了当地的农耕生活。战乱、饥荒和外来疫病交相侵袭，人口锐减。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Atlantic voyages and settlement",
+    "paragraphs": [
+      {
+        "en": "European merchants paid dearly for Asian spices that passed through several trading centres. Columbus underestimated the distance westwards to Asia. When his ships reached islands in the Caribbean in October 1492, he interpreted the unfamiliar lands in terms of that expectation.",
+        "zh-HK": "亞洲香料輾轉運抵歐洲，售價高昂，商人遂設法另闢航路。哥倫布低估了向西航行到亞洲的距離，故此在1492年10月抵達加勒比海島嶼時，仍以為自己已接近亞洲。",
+        "zh-CN": "亚洲香料辗转运抵欧洲，售价高昂，商人遂设法另辟航路。哥伦布低估了向西航行到亚洲的距离，故此在1492年10月抵达加勒比海岛屿时，仍以为自己已接近亚洲。"
+      },
+      {
+        "en": "The much larger expedition of 1493 carried settlers and livestock. On Hispaniola, Spanish demands for gold and food disrupted Taíno farming. Warfare, hunger and imported diseases combined to bring about a catastrophic fall in population.",
+        "zh-HK": "1493年再度出航時，船隊規模大增，載來移民和牲畜。在伊斯帕尼奧拉島，西班牙人向泰諾人徵收黃金和糧食，打亂了當地的農耕生活。戰亂、饑荒和外來疫病交相侵襲，人口銳減。",
+        "zh-CN": "1493年再度出航时，船队规模大增，载来移民和牲畜。在伊斯帕尼奥拉岛，西班牙人向泰诺人征收黄金和粮食，打乱了当地的农耕生活。战乱、饥荒和外来疫病交相侵袭，人口锐减。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Age_of_Discovery?oldid=1393276955",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E5%A4%A7%E5%8F%91%E7%8E%B0?oldid=96073906",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E5%A4%A7%E5%8F%91%E7%8E%B0?oldid=96073906"
     }
   },
   {
-    "en": {
-      "title": "Potosí and the global silver trade",
-      "link": "https://en.wikipedia.org/wiki/Columbian_exchange",
-      "revision": "1392449293",
-      "paragraphs": [
-        {
-          "text": "High in the Andes, the town that grew around the Potosí silver deposits from 1545 depended on distant valleys for maize and on mule trains for supplies. In the 1570s Viceroy Toledo reorganised an Andean labour levy, the mita. Designated communities had to send men to the mines in rotation.",
-          "breakBefore": false
-        },
-        {
-          "text": "Part of the silver crossed the Pacific from Acapulco to Manila in payment for Chinese silk. A change in demand across the ocean could thus affect the use of land and labour in the Andes.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "波托西與全球白銀貿易",
-      "link": "https://zh.wikipedia.org/wiki/%E5%93%A5%E5%80%AB%E5%B8%83%E5%A4%A7%E4%BA%A4%E6%8F%9B",
-      "revision": "95676375",
-      "paragraphs": [
-        {
-          "text": "1545年在安第斯山區發現銀礦後，波托西發展成礦業市鎮。當地海拔高，玉米要靠遠處河谷供應，物資由騾隊運送。1570年代，西班牙總督托萊多改造當地的輪役制度，指定村社須輪流派男子到礦場服役。",
-          "breakBefore": false
-        },
-        {
-          "text": "部分白銀經墨西哥的阿卡普爾科港運往馬尼拉，換取中國絲綢。遠在太平洋彼岸的市場需求，遂影響安第斯山區土地和人力的分配。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "波托西与全球白银贸易",
-      "link": "https://zh.wikipedia.org/wiki/%E5%93%A5%E5%80%AB%E5%B8%83%E5%A4%A7%E4%BA%A4%E6%8F%9B",
-      "revision": "95676375",
-      "paragraphs": [
-        {
-          "text": "1545年在安第斯山区发现银矿后，波托西发展成矿业市镇。当地海拔高，玉米要靠远处河谷供应，物资由骡队运送。1570年代，西班牙总督托莱多改造当地的轮役制度，指定村社须轮流派男子到矿场服役。",
-          "breakBefore": false
-        },
-        {
-          "text": "部分白银经墨西哥的阿卡普尔科港运往马尼拉，换取中国丝绸。远在太平洋彼岸的市场需求，遂影响安第斯山区土地和人力的分配。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Potosí and the global silver trade",
+    "paragraphs": [
+      {
+        "en": "High in the Andes, the town that grew around the Potosí silver deposits from 1545 depended on distant valleys for maize and on mule trains for supplies. In the 1570s Viceroy Toledo reorganised an Andean labour levy, the mita. Designated communities had to send men to the mines in rotation.",
+        "zh-HK": "1545年在安第斯山區發現銀礦後，波托西發展成礦業市鎮。當地海拔高，玉米要靠遠處河谷供應，物資由騾隊運送。1570年代，西班牙總督托萊多改造當地的輪役制度，指定村社須輪流派男子到礦場服役。",
+        "zh-CN": "1545年在安第斯山区发现银矿后，波托西发展成矿业市镇。当地海拔高，玉米要靠远处河谷供应，物资由骡队运送。1570年代，西班牙总督托莱多改造当地的轮役制度，指定村社须轮流派男子到矿场服役。"
+      },
+      {
+        "en": "Part of the silver crossed the Pacific from Acapulco to Manila in payment for Chinese silk. A change in demand across the ocean could thus affect the use of land and labour in the Andes.",
+        "zh-HK": "部分白銀經墨西哥的阿卡普爾科港運往馬尼拉，換取中國絲綢。遠在太平洋彼岸的市場需求，遂影響安第斯山區土地和人力的分配。",
+        "zh-CN": "部分白银经墨西哥的阿卡普尔科港运往马尼拉，换取中国丝绸。远在太平洋彼岸的市场需求，遂影响安第斯山区土地和人力的分配。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Columbian_exchange?oldid=1392449293",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%93%A5%E5%80%AB%E5%B8%83%E5%A4%A7%E4%BA%A4%E6%8F%9B?oldid=95676375",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%93%A5%E5%80%AB%E5%B8%83%E5%A4%A7%E4%BA%A4%E6%8F%9B?oldid=95676375"
     }
   }
 ]

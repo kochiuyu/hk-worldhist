@@ -95,3 +95,11 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Revised the study questions for use outside their chapter context. The 100 studies now pair the dated accounts before the extended readings. Each adds a question testing an interpretation and a worked explanation in English, Traditional Chinese and Simplified Chinese.
 - Added source review from the answer area, previous and next links within a chapter, an eight-mark question with four separate criteria and printable papers, marking keys and student responses.
 - Updated the content checks for distinct interpretation questions and explanations. Extended the Chromium checks to exercise the source viewer, focus restoration, retained drafts, answer disclosure and print modes.
+
+## Original S4–S6 readings and terminology
+
+- Published S4 in cfda5f7 and S5 in cddf59e. Replaced all 200 adapted accounts across S4–S6 with original explanations aligned paragraph by paragraph in three languages. Reworked all 100 Chinese study judgements and standardised terminology in the accompanying senior materials.
+- Distinguished the 1842 and 1843 treaty provisions, the scope of the 1922 naval limits, the 1993 and 1994 tribunals, the 1993 single market and the 1999 euro launch, and the founding dates of UNICEF and WHO. Corrected the matching of notes, images and readings in the economic reforms and UN studies.
+- Added 47 links to documents and institutional histories alongside the relevant explanations. Separate further reading links retain access to background articles. The classroom investigations continue to distinguish translated sources from summaries.
+- Updated the data checks and browser tests for matching subjects, localised paragraphs, supporting references and revision links. The earlier extract counts describe previous editions.
+- Compared years across the three versions of each paragraph. Chromium checks passed for all 300 study pages and the chapter, paper and essay exercises in all three languages.

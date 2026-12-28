@@ -1,113 +1,49 @@
 [
   {
-    "en": {
-      "title": "Land reform under Allied occupation",
-      "link": "https://en.wikipedia.org/wiki/Occupation_of_Japan",
-      "revision": "1390896816",
-      "paragraphs": [
-        {
-          "text": "The surrender of 1945 left Japan under an Allied occupation directed by General MacArthur. In many villages tenants had paid a large part of their harvest as rent. The land reform legislation of 1946 allowed the state to buy much of the rented land and resell it to cultivators on favourable terms.",
-          "breakBefore": false
-        },
-        {
-          "text": "Owner-farmers kept more of the benefit from improving a field. Absentee landlords lost income and local influence. Japanese officials and local land committees carried out the redistribution, giving domestic institutions a significant part in a reform backed by occupation power.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "盟軍佔領下的農地改革",
-      "link": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B%E8%BB%8D%E4%BA%8B%E4%BD%94%E9%A0%98%E6%97%A5%E6%9C%AC",
-      "revision": "94746218",
-      "paragraphs": [
-        {
-          "text": "1945年日本投降，盟軍在麥克阿瑟將軍領導下佔領日本。以往佃農須把大批收成交租。1946年通過的農地改革法例，讓政府收購大部分出租農地，再以優惠條件轉售給耕作者。",
-          "breakBefore": false
-        },
-        {
-          "text": "佃農成為自耕農後，改良農田所得的收益可保留較多。不在村內居住的地主則失去租金收入和部分地方影響力。改革獲佔領當局支持，實際執行土地分配的日本官員和地方農地委員會也發揮了重要作用。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "盟军占领下的农地改革",
-      "link": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B%E8%BB%8D%E4%BA%8B%E4%BD%94%E9%A0%98%E6%97%A5%E6%9C%AC",
-      "revision": "94746218",
-      "paragraphs": [
-        {
-          "text": "1945年日本投降，盟军在麦克阿瑟将军领导下占领日本。以往佃农须把大批收成交租。1946年通过的农地改革法例，让政府收购大部分出租农地，再以优惠条件转售给耕作者。",
-          "breakBefore": false
-        },
-        {
-          "text": "佃农成为自耕农后，改良农田所得的收益可保留较多。不在村内居住的地主则失去租金收入和部分地方影响力。改革获占领当局支持，实际执行土地分配的日本官员和地方农地委员会也发挥了重要作用。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Land reform under Allied occupation",
+    "paragraphs": [
+      {
+        "en": "The surrender of 1945 left Japan under an Allied occupation directed by General MacArthur. In many villages tenants had paid a large part of their harvest as rent. The land reform legislation of 1946 allowed the state to buy much of the rented land and resell it to cultivators on favourable terms.",
+        "zh-HK": "1945年日本投降，盟軍在麥克阿瑟將軍領導下佔領日本。以往佃農須把大批收成交租。1946年通過的農地改革法例，讓政府收購大部分出租農地，再以優惠條件轉售給耕作者。",
+        "zh-CN": "1945年日本投降，盟军在麦克阿瑟将军领导下占领日本。以往佃农须把大批收成交租。1946年通过的农地改革法例，让政府收购大部分出租农地，再以优惠条件转售给耕作者。"
+      },
+      {
+        "en": "Owner-farmers kept more of the benefit from improving a field. Absentee landlords lost income and local influence. Japanese officials and local land committees carried out the redistribution, giving domestic institutions a significant part in a reform backed by occupation power.",
+        "zh-HK": "佃農成為自耕農後，改良農田所得的收益可保留較多。不在村內居住的地主則失去租金收入和部分地方影響力。改革獲佔領當局支持，實際執行土地分配的日本官員和地方農地委員會也發揮了重要作用。",
+        "zh-CN": "佃农成为自耕农后，改良农田所得的收益可保留较多。不在村内居住的地主则失去租金收入和部分地方影响力。改革获占领当局支持，实际执行土地分配的日本官员和地方农地委员会也发挥了重要作用。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Occupation_of_Japan?oldid=1390896816",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B%E8%BB%8D%E4%BA%8B%E4%BD%94%E9%A0%98%E6%97%A5%E6%9C%AC?oldid=94746218",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B%E8%BB%8D%E4%BA%8B%E4%BD%94%E9%A0%98%E6%97%A5%E6%9C%AC?oldid=94746218"
     }
   },
   {
-    "en": {
-      "title": "Constitution of Japan",
-      "link": "https://en.wikipedia.org/wiki/Constitution_of_Japan",
-      "revision": "1390952052",
-      "paragraphs": [
-        {
-          "text": "In April 1946 Japanese women voted in a general election for the first time. The Diet elected that year debated the new constitution, drafted with decisive occupation involvement. It took effect on 3 May 1947. Sovereignty rested with the people and the emperor became a symbol of the state.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Diet designated the prime minister and the cabinet answered collectively to the Diet. Article 9 renounced war. When the Cold War led to renewed demands for Japanese defence, governments had to explain how new forces could serve that purpose within constitutional limits.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.ndl.go.jp/constitution/e/etc/c01.html",
-        "label": "Constitution of Japan, Articles 1, 9 and 67"
+    "topic": "Constitution of Japan",
+    "paragraphs": [
+      {
+        "en": "In April 1946 Japanese women voted in a general election for the first time. The Diet elected that year debated the new constitution, drafted with decisive occupation involvement. It took effect on 3 May 1947. Sovereignty rested with the people and the emperor became a symbol of the state.",
+        "zh-HK": "1946年四月，日本婦女首次在眾議院大選投票。新一屆議會審議新憲法，佔領當局在起草過程中起了決定性作用。1947年五月三日憲法生效，主權屬於國民，天皇成為國家的象徵。",
+        "zh-CN": "1946年四月，日本妇女首次在众议院大选投票。新一届议会审议新宪法，占领当局在起草过程中起了决定性作用。1947年五月三日宪法生效，主权属于国民，天皇成为国家的象征。"
+      },
+      {
+        "en": "The Diet designated the prime minister and the cabinet answered collectively to the Diet. Article 9 renounced war. When the Cold War led to renewed demands for Japanese defence, governments had to explain how new forces could serve that purpose within constitutional limits.",
+        "zh-HK": "國會指名首相，內閣向國會集體負責。憲法第九條宣布放棄戰爭。冷戰期間，日本再次面對加強防衞的要求，政府須解釋新建的武裝力量如何符合憲法規定。",
+        "zh-CN": "国会指名首相，内阁向国会集体负责。宪法第九条宣布放弃战争。冷战期间，日本再次面对加强防卫的要求，政府须解释新建的武装力量如何符合宪法规定。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Constitution_of_Japan?oldid=1390952052",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%9B%BD%E5%AE%AA%E6%B3%95?oldid=95816885",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%9B%BD%E5%AE%AA%E6%B3%95?oldid=95816885"
     },
-    "zh-HK": {
-      "title": "日本國憲法",
-      "link": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%9B%BD%E5%AE%AA%E6%B3%95",
-      "revision": "95816885",
-      "paragraphs": [
-        {
-          "text": "1946年四月，日本婦女首次在眾議院大選投票。新一屆議會審議新憲法，佔領當局在起草過程中起了決定性作用。1947年五月三日憲法生效，主權屬於國民，天皇成為國家的象徵。",
-          "breakBefore": false
-        },
-        {
-          "text": "國會指名首相，內閣向國會集體負責。憲法第九條宣布放棄戰爭。冷戰期間，日本再次面對加強防衞的要求，政府須解釋新建的武裝力量如何符合憲法規定。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.ndl.go.jp/constitution/e/etc/c01.html",
-        "label": "《日本國憲法》第一、九、六十七條"
-      }
-    },
-    "zh-CN": {
-      "title": "日本国宪法",
-      "link": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%9B%BD%E5%AE%AA%E6%B3%95",
-      "revision": "95816885",
-      "paragraphs": [
-        {
-          "text": "1946年四月，日本妇女首次在众议院大选投票。新一届议会审议新宪法，占领当局在起草过程中起了决定性作用。1947年五月三日宪法生效，主权属于国民，天皇成为国家的象征。",
-          "breakBefore": false
-        },
-        {
-          "text": "国会指名首相，内阁向国会集体负责。宪法第九条宣布放弃战争。冷战期间，日本再次面对加强防卫的要求，政府须解释新建的武装力量如何符合宪法规定。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.ndl.go.jp/constitution/e/etc/c01.html",
-        "label": "《日本国宪法》第一、九、六十七条"
+    "document": {
+      "link": "https://www.ndl.go.jp/constitution/e/etc/c01.html",
+      "label": {
+        "en": "Constitution of Japan, Articles 1, 9 and 67",
+        "zh-HK": "《日本國憲法》第一、九、六十七條",
+        "zh-CN": "《日本国宪法》第一、九、六十七条"
       }
     }
   }

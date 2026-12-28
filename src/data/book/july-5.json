@@ -1,125 +1,57 @@
 [
   {
-    "en": {
-      "title": "Assassination of Archduke Franz Ferdinand",
-      "link": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
-      "revision": "1389589562",
-      "paragraphs": [
-        {
-          "text": "On 28 June 1914 Gavrilo Princip, a Bosnian Serb associated with Young Bosnia, shot Archduke Franz Ferdinand and his wife Sophie in Sarajevo. The archduke was heir to the Habsburg throne. His death gave Austrian advocates of military action an opportunity to settle accounts with Serbia.",
-          "breakBefore": false
-        },
-        {
-          "text": "Individuals linked to Serbian military intelligence had assisted the conspirators. Evidence of those connections leaves open how much the Serbian civilian government knew. Vienna nevertheless treated the assassination as part of a wider threat to the empire from Serbian nationalism.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.iwm.org.uk/history/how-the-world-went-to-war-in-1914",
-        "label": "Imperial War Museums on the outbreak of war"
+    "topic": "Assassination of Archduke Franz Ferdinand",
+    "paragraphs": [
+      {
+        "en": "On 28 June 1914 Gavrilo Princip, a Bosnian Serb associated with Young Bosnia, shot Archduke Franz Ferdinand and his wife Sophie in Sarajevo. The archduke was heir to the Habsburg throne. His death gave Austrian advocates of military action an opportunity to settle accounts with Serbia.",
+        "zh-HK": "1914年六月二十八日，與「青年波斯尼亞」有聯繫的波斯尼亞塞族青年普林西普，在薩拉熱窩槍殺奧匈皇儲斐迪南大公及其妻蘇菲。皇儲之死給奧匈主戰派一個打擊塞爾維亞的機會。",
+        "zh-CN": "1914年六月二十八日，与「青年波斯尼亚」有联系的波斯尼亚塞族青年普林西普，在萨拉热窝枪杀奥匈皇储斐迪南大公及其妻苏菲。皇储之死给奥匈主战派一个打击塞尔维亚的机会。"
+      },
+      {
+        "en": "Individuals linked to Serbian military intelligence had assisted the conspirators. Evidence of those connections leaves open how much the Serbian civilian government knew. Vienna nevertheless treated the assassination as part of a wider threat to the empire from Serbian nationalism.",
+        "zh-HK": "與塞爾維亞軍事情報部門有關的人曾協助行刺者。單憑這些聯繫，仍難斷定塞國文官政府事前知道多少。奧匈政府則把刺殺視為塞爾維亞民族主義威脅帝國存亡的表現。",
+        "zh-CN": "与塞尔维亚军事情报部门有关的人曾协助行刺者。单凭这些联系，仍难断定塞国文官政府事前知道多少。奥匈政府则把刺杀视为塞尔维亚民族主义威胁帝国存亡的表现。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand?oldid=1389589562",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E8%90%A8%E6%8B%89%E7%83%AD%E7%AA%9D%E4%BA%8B%E4%BB%B6?oldid=94177894",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E8%90%A8%E6%8B%89%E7%83%AD%E7%AA%9D%E4%BA%8B%E4%BB%B6?oldid=94177894"
     },
-    "zh-HK": {
-      "title": "薩拉熱窩事件",
-      "link": "https://zh.wikipedia.org/wiki/%E8%90%A8%E6%8B%89%E7%83%AD%E7%AA%9D%E4%BA%8B%E4%BB%B6",
-      "revision": "94177894",
-      "paragraphs": [
-        {
-          "text": "1914年六月二十八日，與「青年波斯尼亞」有聯繫的波斯尼亞塞族青年普林西普，在薩拉熱窩槍殺奧匈皇儲斐迪南大公及其妻蘇菲。皇儲之死給奧匈主戰派一個打擊塞爾維亞的機會。",
-          "breakBefore": false
-        },
-        {
-          "text": "與塞爾維亞軍事情報部門有關的人曾協助行刺者。單憑這些聯繫，仍難斷定塞國文官政府事前知道多少。奧匈政府則把刺殺視為塞爾維亞民族主義威脅帝國存亡的表現。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.iwm.org.uk/history/how-the-world-went-to-war-in-1914",
-        "label": "帝國戰爭博物館論第一次世界大戰的爆發"
-      }
-    },
-    "zh-CN": {
-      "title": "萨拉热窝事件",
-      "link": "https://zh.wikipedia.org/wiki/%E8%90%A8%E6%8B%89%E7%83%AD%E7%AA%9D%E4%BA%8B%E4%BB%B6",
-      "revision": "94177894",
-      "paragraphs": [
-        {
-          "text": "1914年六月二十八日，与「青年波斯尼亚」有联系的波斯尼亚塞族青年普林西普，在萨拉热窝枪杀奥匈皇储斐迪南大公及其妻苏菲。皇储之死给奥匈主战派一个打击塞尔维亚的机会。",
-          "breakBefore": false
-        },
-        {
-          "text": "与塞尔维亚军事情报部门有关的人曾协助行刺者。单凭这些联系，仍难断定塞国文官政府事前知道多少。奥匈政府则把刺杀视为塞尔维亚民族主义威胁帝国存亡的表现。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.iwm.org.uk/history/how-the-world-went-to-war-in-1914",
-        "label": "帝国战争博物馆论第一次世界大战的爆发"
+    "document": {
+      "link": "https://www.iwm.org.uk/history/how-the-world-went-to-war-in-1914",
+      "label": {
+        "en": "Imperial War Museums on the outbreak of war",
+        "zh-HK": "帝國戰爭博物館論第一次世界大戰的爆發",
+        "zh-CN": "帝国战争博物馆论第一次世界大战的爆发"
       }
     }
   },
   {
-    "en": {
-      "title": "July Crisis",
-      "link": "https://en.wikipedia.org/wiki/July_Crisis",
-      "revision": "1389414074",
-      "paragraphs": [
-        {
-          "text": "Assured of German support, Austria-Hungary delivered an ultimatum on 23 July. Serbia accepted many demands but objected to Austrian participation in judicial proceedings on Serbian soil. Vienna declared war on 28 July. Russian general mobilisation on 30 July brought German planning for a two-front war into play.",
-          "breakBefore": false
-        },
-        {
-          "text": "Germany declared war on Russia on 1 August and France on 3 August. Its western offensive crossed neutral Belgium on 4 August. Defence of Belgian neutrality combined with fears for the Channel coast to bring Britain into the war that day.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://wwi.lib.byu.edu/index.php/The_Austro-Hungarian_Ultimatum_to_Serbia_(English_translation)",
-        "label": "Austria-Hungary’s ultimatum to Serbia, 23 July 1914"
+    "topic": "July Crisis",
+    "paragraphs": [
+      {
+        "en": "Assured of German support, Austria-Hungary delivered an ultimatum on 23 July. Serbia accepted many demands but objected to Austrian participation in judicial proceedings on Serbian soil. Vienna declared war on 28 July. Russian general mobilisation on 30 July brought German planning for a two-front war into play.",
+        "zh-HK": "奧匈得到德國保證支持，於七月二十三日發出最後通牒。塞爾維亞接受多項要求，但反對奧方人員在塞國境內參與司法調查。奧匈於二十八日宣戰。三十日俄國下令總動員，德國隨即按兩線作戰的設想部署。",
+        "zh-CN": "奥匈得到德国保证支持，于七月二十三日发出最后通牒。塞尔维亚接受多项要求，但反对奥方人员在塞国境内参与司法调查。奥匈于二十八日宣战。三十日俄国下令总动员，德国随即按两线作战的设想部署。"
+      },
+      {
+        "en": "Germany declared war on Russia on 1 August and France on 3 August. Its western offensive crossed neutral Belgium on 4 August. Defence of Belgian neutrality combined with fears for the Channel coast to bring Britain into the war that day.",
+        "zh-HK": "德國於八月一日向俄國宣戰，三日向法國宣戰，四日從西線進攻，入侵中立國比利時。英國既要維護比利時中立，又擔心英倫海峽沿岸落入德國手中，於同日參戰。",
+        "zh-CN": "德国于八月一日向俄国宣战，三日向法国宣战，四日从西线进攻，入侵中立国比利时。英国既要维护比利时中立，又担心英伦海峡沿岸落入德国手中，于同日参战。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/July_Crisis?oldid=1389414074",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%83%E6%9C%88%E5%8D%B1%E6%A9%9F?oldid=87404183",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%83%E6%9C%88%E5%8D%B1%E6%A9%9F?oldid=87404183"
     },
-    "zh-HK": {
-      "title": "七月危機",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%83%E6%9C%88%E5%8D%B1%E6%A9%9F",
-      "revision": "87404183",
-      "paragraphs": [
-        {
-          "text": "奧匈得到德國保證支持，於七月二十三日發出最後通牒。塞爾維亞接受多項要求，但反對奧方人員在塞國境內參與司法調查。奧匈於二十八日宣戰。三十日俄國下令總動員，德國隨即按兩線作戰的設想部署。",
-          "breakBefore": false
-        },
-        {
-          "text": "德國於八月一日向俄國宣戰，三日向法國宣戰，四日從西線進攻，入侵中立國比利時。英國既要維護比利時中立，又擔心英倫海峽沿岸落入德國手中，於同日參戰。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://wwi.lib.byu.edu/index.php/The_Austro-Hungarian_Ultimatum_to_Serbia_(English_translation)",
-        "label": "奧匈帝國致塞爾維亞的最後通牒（1914年七月二十三日）"
-      }
-    },
-    "zh-CN": {
-      "title": "七月危机",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%83%E6%9C%88%E5%8D%B1%E6%A9%9F",
-      "revision": "87404183",
-      "paragraphs": [
-        {
-          "text": "奥匈得到德国保证支持，于七月二十三日发出最后通牒。塞尔维亚接受多项要求，但反对奥方人员在塞国境内参与司法调查。奥匈于二十八日宣战。三十日俄国下令总动员，德国随即按两线作战的设想部署。",
-          "breakBefore": false
-        },
-        {
-          "text": "德国于八月一日向俄国宣战，三日向法国宣战，四日从西线进攻，入侵中立国比利时。英国既要维护比利时中立，又担心英伦海峡沿岸落入德国手中，于同日参战。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://wwi.lib.byu.edu/index.php/The_Austro-Hungarian_Ultimatum_to_Serbia_(English_translation)",
-        "label": "奥匈帝国致塞尔维亚的最后通牒（1914年七月二十三日）"
+    "document": {
+      "link": "https://wwi.lib.byu.edu/index.php/The_Austro-Hungarian_Ultimatum_to_Serbia_(English_translation)",
+      "label": {
+        "en": "Austria-Hungary’s ultimatum to Serbia, 23 July 1914",
+        "zh-HK": "奧匈帝國致塞爾維亞的最後通牒（1914年七月二十三日）",
+        "zh-CN": "奥匈帝国致塞尔维亚的最后通牒（1914年七月二十三日）"
       }
     }
   }

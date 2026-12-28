@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Paris Peace Conference (1919–1920)",
-      "link": "https://en.wikipedia.org/wiki/Paris_Peace_Conference_(1919%E2%80%931920)",
-      "revision": "1393406728",
-      "paragraphs": [
-        {
-          "text": "At Paris in 1919 President Wilson promoted a League of Nations and settlements reflecting national aspirations. Prime Minister Clemenceau faced voters who had seen north-eastern France invaded twice within living memory. He wanted guarantees that would work even if Britain and the United States hesitated to act.",
-          "breakBefore": false
-        },
-        {
-          "text": "Returning Alsace-Lorraine to France met a longstanding French demand. The Rhineland proved more difficult. Britain and the United States opposed permanent separation from Germany. Temporary Allied occupation and lasting restrictions on German forces there became the compromise.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "巴黎和會",
-      "link": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%92%8C%E4%BC%9A",
-      "revision": "95315822",
-      "paragraphs": [
-        {
-          "text": "1919年巴黎和會上，美國總統威爾遜倡議成立國際聯盟，並按民族意願處理領土問題。法國總理克里孟梭面對的選民，有些一生中已兩度目睹法國東北部遭入侵。他要求的保障，須在英美遲疑不決時仍能發揮作用。",
-          "breakBefore": false
-        },
-        {
-          "text": "法國收回阿爾薩斯和洛林，達成多年願望。萊茵河區的安排較棘手。英美反對把該區永久分離於德國之外，最後決定由協約國暫時佔領，並長期限制德軍在當地部署。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "巴黎和会",
-      "link": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%92%8C%E4%BC%9A",
-      "revision": "95315822",
-      "paragraphs": [
-        {
-          "text": "1919年巴黎和会上，美国总统威尔逊倡议成立国际联盟，并按民族意愿处理领土问题。法国总理克里孟梭面对的选民，有些一生中已两度目睹法国东北部遭入侵。他要求的保障，须在英美迟疑不决时仍能发挥作用。",
-          "breakBefore": false
-        },
-        {
-          "text": "法国收回阿尔萨斯和洛林，达成多年愿望。莱茵河区的安排较棘手。英美反对把该区永久分离于德国之外，最后决定由协约国暂时占领，并长期限制德军在当地部署。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Paris Peace Conference (1919–1920)",
+    "paragraphs": [
+      {
+        "en": "At Paris in 1919 President Wilson promoted a League of Nations and settlements reflecting national aspirations. Prime Minister Clemenceau faced voters who had seen north-eastern France invaded twice within living memory. He wanted guarantees that would work even if Britain and the United States hesitated to act.",
+        "zh-HK": "1919年巴黎和會上，美國總統威爾遜倡議成立國際聯盟，並按民族意願處理領土問題。法國總理克里孟梭面對的選民，有些一生中已兩度目睹法國東北部遭入侵。他要求的保障，須在英美遲疑不決時仍能發揮作用。",
+        "zh-CN": "1919年巴黎和会上，美国总统威尔逊倡议成立国际联盟，并按民族意愿处理领土问题。法国总理克列孟梭面对的选民，有些一生中已两度目睹法国东北部遭入侵。他要求的保障，须在英美迟疑不决时仍能发挥作用。"
+      },
+      {
+        "en": "Returning Alsace-Lorraine to France met a longstanding French demand. The Rhineland proved more difficult. Britain and the United States opposed permanent separation from Germany. Temporary Allied occupation and lasting restrictions on German forces there became the compromise.",
+        "zh-HK": "法國收回阿爾薩斯和洛林，達成多年願望。萊茵河區的安排較棘手。英美反對把該區永久分離於德國之外，最後決定由協約國暫時佔領，並長期限制德軍在當地部署。",
+        "zh-CN": "法国收回阿尔萨斯和洛林，达成多年愿望。莱茵河区的安排较棘手。英美反对把该区永久分离于德国之外，最后决定由协约国暂时占领，并长期限制德军在当地部署。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Paris_Peace_Conference_(1919%E2%80%931920)?oldid=1393406728",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%92%8C%E4%BC%9A?oldid=95315822",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%92%8C%E4%BC%9A?oldid=95315822"
     }
   },
   {
-    "en": {
-      "title": "Danzig and the Polish Corridor",
-      "link": "https://en.wikipedia.org/wiki/Treaty_of_Versailles",
-      "revision": "1392838493",
-      "paragraphs": [
-        {
-          "text": "An independent Poland needed access to overseas trade. The settlement gave Poland a corridor to the Baltic, separating East Prussia from the rest of Germany. Danzig’s largely German-speaking population lived at the mouth of the Vistula, the river serving much of Poland’s hinterland.",
-          "breakBefore": false
-        },
-        {
-          "text": "Under the Treaty of Versailles Danzig became a Free City under League protection. Poland received rights over customs and transport. The compromise recognised economic geography and language, but disagreements over a railway or a customs post could now become international disputes.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "但澤與波蘭走廊",
-      "link": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6",
-      "revision": "95149403",
-      "paragraphs": [
-        {
-          "text": "波蘭復國後需要出海口發展貿易。和約把通往波羅的海的一條走廊劃給波蘭，東普魯士遂與德國其他領土分隔。但澤位於維斯瓦河口，居民大多說德語，河道卻連繫波蘭廣大腹地。",
-          "breakBefore": false
-        },
-        {
-          "text": "根據《凡爾賽條約》，但澤成為受國聯保護的自由市，波蘭在關稅和交通方面享有權利。這項妥協兼顧經濟地理和語言分布，代價是鐵路或海關站的日常糾紛也可能演變成國際爭端。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "但泽与波兰走廊",
-      "link": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6",
-      "revision": "95149403",
-      "paragraphs": [
-        {
-          "text": "波兰复国后需要出海口发展贸易。和约把通往波罗的海的一条走廊划给波兰，东普鲁士遂与德国其他领土分隔。但泽位于维斯瓦河口，居民大多说德语，河道却连系波兰广大腹地。",
-          "breakBefore": false
-        },
-        {
-          "text": "根据《凡尔赛条约》，但泽成为受国联保护的自由市，波兰在关税和交通方面享有权利。这项妥协兼顾经济地理和语言分布，代价是铁路或海关站的日常纠纷也可能演变成国际争端。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Danzig and the Polish Corridor",
+    "paragraphs": [
+      {
+        "en": "An independent Poland needed access to overseas trade. The settlement gave Poland a corridor to the Baltic, separating East Prussia from the rest of Germany. Danzig’s largely German-speaking population lived at the mouth of the Vistula, the river serving much of Poland’s hinterland.",
+        "zh-HK": "波蘭復國後需要出海口發展貿易。和約把通往波羅的海的一條走廊劃給波蘭，東普魯士遂與德國其他領土分隔。但澤位於維斯瓦河口，居民大多說德語，河道卻連繫波蘭廣大腹地。",
+        "zh-CN": "波兰复国后需要出海口发展贸易。和约把通往波罗的海的一条走廊划给波兰，东普鲁士遂与德国其他领土分隔。但泽位于维斯瓦河口，居民大多说德语，河道却连系波兰广大腹地。"
+      },
+      {
+        "en": "Under the Treaty of Versailles Danzig became a Free City under League protection. Poland received rights over customs and transport. The compromise recognised economic geography and language, but disagreements over a railway or a customs post could now become international disputes.",
+        "zh-HK": "根據《凡爾賽條約》，但澤成為受國聯保護的自由市，波蘭在關稅和交通方面享有權利。這項妥協兼顧經濟地理和語言分布，代價是鐵路或海關站的日常糾紛也可能演變成國際爭端。",
+        "zh-CN": "根据《凡尔赛条约》，但泽成为受国联保护的自由市，波兰在关税和交通方面享有权利。这项妥协兼顾经济地理和语言分布，代价是铁路或海关站的日常纠纷也可能演变成国际争端。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Treaty_of_Versailles?oldid=1392838493",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6?oldid=95149403",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6?oldid=95149403"
     }
   }
 ]

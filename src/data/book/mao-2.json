@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Land Reform Movement",
-      "link": "https://en.wikipedia.org/wiki/Land_Reform_Movement",
-      "revision": "1393610720",
-      "paragraphs": [
-        {
-          "text": "Under the Agrarian Reform Law of 1950, work teams helped villagers classify households according to landholding and sources of income. Confiscating landlords’ property allowed poor peasants to acquire fields and implements. Public accusations also led to humiliation, violence and executions.",
-          "breakBefore": false
-        },
-        {
-          "text": "A household that acquired land could still lack the oxen and seed needed to cultivate it. Mutual aid teams pooled labour and equipment. The later move into advanced cooperatives changed the settlement again, as land passed into collective ownership and remuneration depended increasingly on work.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "土地改革運動",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9C%9F%E5%9C%B0%E6%94%B9%E9%9D%A9%E8%BF%90%E5%8A%A8",
-      "revision": "95810585",
-      "paragraphs": [
-        {
-          "text": "1950年《土地改革法》頒布後，工作隊協助村民按土地佔有情況和收入來源劃分階級成分。沒收地主財產後，貧農分得田地和農具。公開鬥爭亦伴隨侮辱、暴力和處決。",
-          "breakBefore": false
-        },
-        {
-          "text": "農戶即使分得土地，也可能缺乏耕牛和種子。互助組讓農民合用農具，互相出力。其後推行高級農業生產合作社，土地轉為集體所有，農民所得的報酬愈來愈取決於勞動量。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "土地改革运动",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9C%9F%E5%9C%B0%E6%94%B9%E9%9D%A9%E8%BF%90%E5%8A%A8",
-      "revision": "95810585",
-      "paragraphs": [
-        {
-          "text": "1950年《土地改革法》颁布后，工作队协助村民按土地占有情况和收入来源划分阶级成分。没收地主财产后，贫农分得田地和农具。公开斗争亦伴随侮辱、暴力和处决。",
-          "breakBefore": false
-        },
-        {
-          "text": "农户即使分得土地，也可能缺乏耕牛和种子。互助组让农民合用农具，互相出力。其后推行高级农业生产合作社，土地转为集体所有，农民所得的报酬愈来愈取决于劳动量。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Land Reform Movement",
+    "paragraphs": [
+      {
+        "en": "Under the Agrarian Reform Law of 1950, work teams helped villagers classify households according to landholding and sources of income. Confiscating landlords’ property allowed poor peasants to acquire fields and implements. Public accusations also led to humiliation, violence and executions.",
+        "zh-HK": "1950年《土地改革法》頒布後，工作隊協助村民按土地佔有情況和收入來源劃分階級成分。沒收地主財產後，貧農分得田地和農具。公開鬥爭亦伴隨侮辱、暴力和處決。",
+        "zh-CN": "1950年《土地改革法》颁布后，工作队协助村民按土地占有情况和收入来源划分阶级成分。没收地主财产后，贫农分得田地和农具。公开斗争亦伴随侮辱、暴力和处决。"
+      },
+      {
+        "en": "A household that acquired land could still lack the oxen and seed needed to cultivate it. Mutual aid teams pooled labour and equipment. The later move into advanced cooperatives changed the settlement again, as land passed into collective ownership and remuneration depended increasingly on work.",
+        "zh-HK": "農戶即使分得土地，也可能缺乏耕牛和種子。互助組讓農民合用農具，互相出力。其後推行高級農業生產合作社，土地轉為集體所有，農民所得的報酬愈來愈取決於勞動量。",
+        "zh-CN": "农户即使分得土地，也可能缺乏耕牛和种子。互助组让农民合用农具，互相出力。其后推行高级农业生产合作社，土地转为集体所有，农民所得的报酬愈来愈取决于劳动量。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Land_Reform_Movement?oldid=1393610720",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%9C%9F%E5%9C%B0%E6%94%B9%E9%9D%A9%E8%BF%90%E5%8A%A8?oldid=95810585",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%9C%9F%E5%9C%B0%E6%94%B9%E9%9D%A9%E8%BF%90%E5%8A%A8?oldid=95810585"
     }
   },
   {
-    "en": {
-      "title": "China’s First Five-Year Plan",
-      "link": "https://en.wikipedia.org/wiki/1st_Five-Year_Plan_(China)",
-      "revision": "1392835653",
-      "paragraphs": [
-        {
-          "text": "China’s First Five-Year Plan covered 1953–57. Soviet loans, designs and engineers helped build industrial plants such as the First Automobile Works in Changchun. A truck factory also required steel, electricity, trained technicians and transport, so planners coordinated investment across several industries.",
-          "breakBefore": false
-        },
-        {
-          "text": "The state purchased grain at controlled prices to supply an expanding urban workforce. Keeping food costs low helped contain industrial wage costs. Farmers had less freedom to seek higher prices, while investment in consumer goods took second place to heavy industry.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "中國第一個五年計劃",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%BA%94%E5%B9%B4%E8%AE%A1%E5%88%92_(%E4%B8%AD%E5%9B%BD)",
-      "revision": "95670185",
-      "paragraphs": [
-        {
-          "text": "中國第一個五年計劃為期五年（1953至1957年）。蘇聯提供貸款、設計和工程技術人員，協助興建長春第一汽車製造廠等企業。生產貨車需要鋼材、電力、技工和運輸配合，政府因而統籌多個行業的投資。",
-          "breakBefore": false
-        },
-        {
-          "text": "國家透過統購，以規定價格收購糧食，供應日益增多的城市工人。糧價偏低有助控制工業工資成本，農民卻較難另覓高價買家。消費品工業所得的投資也不及重工業。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "中国第一个五年计划",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%BA%94%E5%B9%B4%E8%AE%A1%E5%88%92_(%E4%B8%AD%E5%9B%BD)",
-      "revision": "95670185",
-      "paragraphs": [
-        {
-          "text": "中国第一个五年计划为期五年（1953至1957年）。苏联提供贷款、设计和工程技术人员，协助兴建长春第一汽车制造厂等企业。生产货车需要钢材、电力、技工和运输配合，政府因而统筹多个行业的投资。",
-          "breakBefore": false
-        },
-        {
-          "text": "国家透过统购，以规定价格收购粮食，供应日益增多的城市工人。粮价偏低有助控制工业工资成本，农民却较难另觅高价买家。消费品工业所得的投资也不及重工业。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "China’s First Five-Year Plan",
+    "paragraphs": [
+      {
+        "en": "China’s First Five-Year Plan covered 1953–1957. Soviet loans, designs and engineers helped build industrial plants such as the First Automobile Works in Changchun. A truck factory also required steel, electricity, trained technicians and transport, so planners coordinated investment across several industries.",
+        "zh-HK": "中國第一個五年計劃為期五年（1953至1957年）。蘇聯提供貸款、設計和工程技術人員，協助興建長春第一汽車製造廠等企業。生產貨車需要鋼材、電力、技工和運輸配合，政府因而統籌多個行業的投資。",
+        "zh-CN": "中国第一个五年计划为期五年（1953至1957年）。苏联提供贷款、设计和工程技术人员，协助兴建长春第一汽车制造厂等企业。生产货车需要钢材、电力、技工和运输配合，政府因而统筹多个行业的投资。"
+      },
+      {
+        "en": "The state purchased grain at controlled prices to supply an expanding urban workforce. Keeping food costs low helped contain industrial wage costs. Farmers had less freedom to seek higher prices, while investment in consumer goods took second place to heavy industry.",
+        "zh-HK": "國家透過統購，以規定價格收購糧食，供應日益增多的城市工人。糧價偏低有助控制工業工資成本，農民卻較難另覓高價買家。消費品工業所得的投資也不及重工業。",
+        "zh-CN": "国家透过统购，以规定价格收购粮食，供应日益增多的城市工人。粮价偏低有助控制工业工资成本，农民却较难另觅高价买家。消费品工业所得的投资也不及重工业。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/1st_Five-Year_Plan_(China)?oldid=1392835653",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%BA%94%E5%B9%B4%E8%AE%A1%E5%88%92_(%E4%B8%AD%E5%9B%BD)?oldid=95670185",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%BA%94%E5%B9%B4%E8%AE%A1%E5%88%92_(%E4%B8%AD%E5%9B%BD)?oldid=95670185"
     }
   }
 ]

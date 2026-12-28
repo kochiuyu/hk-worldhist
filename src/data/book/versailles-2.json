@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Occupation of the Ruhr",
-      "link": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr",
-      "revision": "1392983536",
-      "paragraphs": [
-        {
-          "text": "When Germany fell behind on deliveries of goods due as reparations, French and Belgian troops occupied the Ruhr in January 1923. Control of coal mines and railways seemed to offer a way of collecting directly. Berlin encouraged passive resistance, and workers refused to load or move coal.",
-          "breakBefore": false
-        },
-        {
-          "text": "The German government paid subsidies while tax receipts fell. Creating money to cover the gap accelerated inflation already severe after the war. Savings became almost worthless. In September Chancellor Stresemann ended resistance, opening the way to currency stabilisation and negotiation.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "佔領魯爾",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8D%A0%E9%A2%86%E9%B2%81%E5%B0%94",
-      "revision": "93910111",
-      "paragraphs": [
-        {
-          "text": "德國未能如期交付作為賠款的物資，法比兩國於1923年一月出兵佔領魯爾，希望控制煤礦和鐵路，直接收取實物賠款。德國政府鼓勵消極抵抗，工人拒絕裝運煤炭。",
-          "breakBefore": false
-        },
-        {
-          "text": "政府一面補貼工人，一面面對稅收下降，只好增發貨幣填補赤字。戰後已很嚴重的通貨膨脹進一步失控，居民積蓄幾乎化為烏有。九月，總理斯特萊斯曼結束消極抵抗，為穩定幣值和重開談判創造條件。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "占领鲁尔",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8D%A0%E9%A2%86%E9%B2%81%E5%B0%94",
-      "revision": "93910111",
-      "paragraphs": [
-        {
-          "text": "德国未能如期交付作为赔款的物资，法比两国于1923年一月出兵占领鲁尔，希望控制煤矿和铁路，直接收取实物赔款。德国政府鼓励消极抵抗，工人拒绝装运煤炭。",
-          "breakBefore": false
-        },
-        {
-          "text": "政府一面补贴工人，一面面对税收下降，只好增发货币填补赤字。战后已很严重的通货膨胀进一步失控，居民积蓄几乎化为乌有。九月，总理斯特莱斯曼结束消极抵抗，为稳定币值和重开谈判创造条件。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Occupation of the Ruhr",
+    "paragraphs": [
+      {
+        "en": "When Germany fell behind on deliveries of goods due as reparations, French and Belgian troops occupied the Ruhr in January 1923. Control of coal mines and railways seemed to offer a way of collecting directly. Berlin encouraged passive resistance, and workers refused to load or move coal.",
+        "zh-HK": "德國未能如期交付作為賠款的物資，法比兩國於1923年一月出兵佔領魯爾，希望控制煤礦和鐵路，直接收取實物賠款。德國政府鼓勵消極抵抗，工人拒絕裝運煤炭。",
+        "zh-CN": "德国未能如期交付作为赔款的物资，法比两国于1923年一月出兵占领鲁尔，希望控制煤矿和铁路，直接收取实物赔款。德国政府鼓励消极抵抗，工人拒绝装运煤炭。"
+      },
+      {
+        "en": "The German government paid subsidies while tax receipts fell. Creating money to cover the gap accelerated inflation already severe after the war. Savings became almost worthless. In September Chancellor Stresemann ended resistance, opening the way to currency stabilisation and negotiation.",
+        "zh-HK": "政府一面補貼工人，一面面對稅收下降，只好增發貨幣填補赤字。戰後已很嚴重的通貨膨脹進一步失控，居民積蓄幾乎化為烏有。九月，總理斯特萊斯曼結束消極抵抗，為穩定幣值和重開談判創造條件。",
+        "zh-CN": "政府一面补贴工人，一面面对税收下降，只好增发货币填补赤字。战后已很严重的通货膨胀进一步失控，居民积蓄几乎化为乌有。九月，总理施特雷泽曼结束消极抵抗，为稳定币值和重开谈判创造条件。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr?oldid=1392983536",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%8D%A0%E9%A2%86%E9%B2%81%E5%B0%94?oldid=93910111",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%8D%A0%E9%A2%86%E9%B2%81%E5%B0%94?oldid=93910111"
     }
   },
   {
-    "en": {
-      "title": "The Dawes Plan",
-      "link": "https://en.wikipedia.org/wiki/Dawes_Plan",
-      "revision": "1392676094",
-      "paragraphs": [
-        {
-          "text": "The Dawes Plan of 1924 lowered Germany’s initial annual instalments and scheduled increases as its economy recovered. An international loan helped stabilise finances. The total reparation debt remained unsettled. France and Belgium withdrew their remaining troops from the Ruhr in 1925.",
-          "breakBefore": false
-        },
-        {
-          "text": "American investors lent to German firms and towns. Germany paid reparations to the Allies, who in turn owed war debts to the United States. These were separate obligations linked by the flow of credit. A sudden refusal to renew short-term loans could upset the entire arrangement.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "多茲計劃",
-      "link": "https://zh.wikipedia.org/wiki/%E9%81%93%E5%A8%81%E6%96%AF%E8%A8%88%E5%8A%83",
-      "revision": "94683352",
-      "paragraphs": [
-        {
-          "text": "1924年多茲計劃降低德國初期每年應付的賠款，待經濟復元後逐步增加，另以國際貸款穩定財政。賠款總額問題仍未解決。法比軍隊於1925年撤出魯爾。",
-          "breakBefore": false
-        },
-        {
-          "text": "美國投資者貸款給德國企業和市政府，德國向協約國支付賠款，協約國則須向美國償還戰債。三者各有不同的債務責任，卻靠同一股資金流動維繫。若債權人突然拒絕續借短期貸款，整套安排便可能失效。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "多兹计划",
-      "link": "https://zh.wikipedia.org/wiki/%E9%81%93%E5%A8%81%E6%96%AF%E8%A8%88%E5%8A%83",
-      "revision": "94683352",
-      "paragraphs": [
-        {
-          "text": "1924年多兹计划降低德国初期每年应付的赔款，待经济复元后逐步增加，另以国际贷款稳定财政。赔款总额问题仍未解决。法比军队于1925年撤出鲁尔。",
-          "breakBefore": false
-        },
-        {
-          "text": "美国投资者贷款给德国企业和市政府，德国向协约国支付赔款，协约国则须向美国偿还战债。三者各有不同的债务责任，却靠同一股资金流动维系。若债权人突然拒绝续借短期贷款，整套安排便可能失效。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The Dawes Plan",
+    "paragraphs": [
+      {
+        "en": "The Dawes Plan of 1924 lowered Germany’s initial annual instalments and scheduled increases as its economy recovered. An international loan helped stabilise finances. The total reparation debt remained unsettled. France and Belgium withdrew their remaining troops from the Ruhr in 1925.",
+        "zh-HK": "1924年多茲計劃降低德國初期每年應付的賠款，待經濟復元後逐步增加，另以國際貸款穩定財政。賠款總額問題仍未解決。法比軍隊於1925年撤出魯爾。",
+        "zh-CN": "1924年道威斯计划降低德国初期每年应付的赔款，待经济复元后逐步增加，另以国际贷款稳定财政。赔款总额问题仍未解决。法比军队于1925年撤出鲁尔。"
+      },
+      {
+        "en": "American investors lent to German firms and towns. Germany paid reparations to the Allies, who in turn owed war debts to the United States. These were separate obligations linked by the flow of credit. A sudden refusal to renew short-term loans could upset the entire arrangement.",
+        "zh-HK": "美國投資者貸款給德國企業和市政府，德國向協約國支付賠款，協約國則須向美國償還戰債。三者各有不同的債務責任，卻靠同一股資金流動維繫。若債權人突然拒絕續借短期貸款，整套安排便可能失效。",
+        "zh-CN": "美国投资者贷款给德国企业和市政府，德国向协约国支付赔款，协约国则须向美国偿还战债。三者各有不同的债务责任，却靠同一股资金流动维系。若债权人突然拒绝续借短期贷款，整套安排便可能失效。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Dawes_Plan?oldid=1392676094",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%81%93%E5%A8%81%E6%96%AF%E8%A8%88%E5%8A%83?oldid=94683352",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%81%93%E5%A8%81%E6%96%AF%E8%A8%88%E5%8A%83?oldid=94683352"
     }
   }
 ]

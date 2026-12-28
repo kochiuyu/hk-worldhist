@@ -1,113 +1,49 @@
 [
   {
-    "en": {
-      "title": "Sino-British Joint Declaration",
-      "link": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration",
-      "revision": "1388843168",
-      "paragraphs": [
-        {
-          "text": "The lease of the New Territories would expire in 1997. Hong Kong Island and the southern part of Kowloon had been ceded under earlier treaties, yet their water supply, housing and transport networks extended across the lease boundary. Separate administration would be difficult in practice.",
-          "breakBefore": false
-        },
-        {
-          "text": "In December 1984 China and Britain signed the Joint Declaration covering the whole territory. Annex III provided arrangements for land leases extending beyond the transfer. This mattered immediately to households and banks negotiating long mortgages.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "中英聯合聲明",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8B%B1%E8%81%AF%E5%90%88%E8%81%B2%E6%98%8E",
-      "revision": "95490783",
-      "paragraphs": [
-        {
-          "text": "新界租約將於1997年屆滿。香港島和九龍半島南部雖按早期條約割讓予英國，但供水、房屋和交通網絡早已跨越租借地界線，實際上難以分治。",
-          "breakBefore": false
-        },
-        {
-          "text": "1984年十二月，中英兩國簽署《中英聯合聲明》，就整個香港的前途達成協議。附件三訂明跨越政權交接日期的土地契約安排，對當時洽談長期按揭貸款的家庭和銀行已有切身影響。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "中英联合声明",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8B%B1%E8%81%AF%E5%90%88%E8%81%B2%E6%98%8E",
-      "revision": "95490783",
-      "paragraphs": [
-        {
-          "text": "新界租约将于1997年届满。香港岛和九龙半岛南部虽按早期条约割让予英国，但供水、房屋和交通网络早已跨越租借地界线，实际上难以分治。",
-          "breakBefore": false
-        },
-        {
-          "text": "1984年十二月，中英两国签署《中英联合声明》，就整个香港的前途达成协议。附件三订明跨越政权交接日期的土地契约安排，对当时洽谈长期按揭贷款的家庭和银行已有切身影响。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Sino-British Joint Declaration",
+    "paragraphs": [
+      {
+        "en": "The lease of the New Territories would expire in 1997. Hong Kong Island and the southern part of Kowloon had been ceded under earlier treaties, yet their water supply, housing and transport networks extended across the lease boundary. Separate administration would be difficult in practice.",
+        "zh-HK": "新界租約將於1997年屆滿。香港島和九龍半島南部雖按早期條約割讓予英國，但供水、房屋和交通網絡早已跨越租借地界線，實際上難以分治。",
+        "zh-CN": "新界租约将于1997年届满。香港岛和九龙半岛南部虽按早期条约割让予英国，但供水、房屋和交通网络早已跨越租借地界线，实际上难以分治。"
+      },
+      {
+        "en": "In December 1984 China and Britain signed the Joint Declaration covering the whole territory. Annex III provided arrangements for land leases extending beyond the transfer. This mattered immediately to households and banks negotiating long mortgages.",
+        "zh-HK": "1984年十二月，中英兩國簽署《中英聯合聲明》，就整個香港的前途達成協議。附件三訂明跨越政權交接日期的土地契約安排，對當時洽談長期按揭貸款的家庭和銀行已有切身影響。",
+        "zh-CN": "1984年十二月，中英两国签署《中英联合声明》，就整个香港的前途达成协议。附件三订明跨越政权交接日期的土地契约安排，对当时洽谈长期按揭贷款的家庭和银行已有切身影响。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration?oldid=1388843168",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8B%B1%E8%81%AF%E5%90%88%E8%81%B2%E6%98%8E?oldid=95490783",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8B%B1%E8%81%AF%E5%90%88%E8%81%B2%E6%98%8E?oldid=95490783"
     }
   },
   {
-    "en": {
-      "title": "Handover of Hong Kong",
-      "link": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong",
-      "revision": "1392826453",
-      "paragraphs": [
-        {
-          "text": "On 1 July 1997 China resumed the exercise of sovereignty over Hong Kong. The Basic Law, adopted in 1990, came into force. Article 8 preserved existing law, including common law and equity, subject to consistency with the Basic Law and later amendment by the legislature.",
-          "breakBefore": false
-        },
-        {
-          "text": "The route of a final appeal changed. Hong Kong’s Court of Final Appeal succeeded the Judicial Committee of the Privy Council in London as the final appellate body. Earlier judicial decisions could still guide a court hearing a contract dispute.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html",
-        "label": "Basic Law, Article 8"
+    "topic": "Handover of Hong Kong",
+    "paragraphs": [
+      {
+        "en": "On 1 July 1997 China resumed the exercise of sovereignty over Hong Kong. The Basic Law, adopted in 1990, came into force. Article 8 preserved existing law, including common law and equity, subject to consistency with the Basic Law and later amendment by the legislature.",
+        "zh-HK": "1997年七月一日，中國恢復對香港行使主權，1990年通過的《基本法》同日生效。第八條規定，香港原有法律，包括普通法和衡平法，除同《基本法》抵觸或經立法機關修改者外，予以保留。",
+        "zh-CN": "1997年七月一日，中国恢复对香港行使主权，1990年通过的《基本法》同日生效。第八条规定，香港原有法律，包括普通法和衡平法，除同《基本法》抵触或经立法机关修改者外，予以保留。"
+      },
+      {
+        "en": "The route of a final appeal changed. Hong Kong’s Court of Final Appeal succeeded the Judicial Committee of the Privy Council in London as the final appellate body. Earlier judicial decisions could still guide a court hearing a contract dispute.",
+        "zh-HK": "終審的途徑則有改變。香港終審法院取代倫敦的英國樞密院司法委員會，行使終審權。法庭審理合約糾紛時，仍可參考以往的判例。",
+        "zh-CN": "终审的途径则有改变。香港终审法院取代伦敦的英国枢密院司法委员会，行使终审权。法庭审理合约纠纷时，仍可参考以往的判例。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong?oldid=1392826453",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9B%9E%E6%AD%B8?oldid=96193505",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9B%9E%E6%AD%B8?oldid=96193505"
     },
-    "zh-HK": {
-      "title": "香港回歸",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9B%9E%E6%AD%B8",
-      "revision": "96193505",
-      "paragraphs": [
-        {
-          "text": "1997年七月一日，中國恢復對香港行使主權，1990年通過的《基本法》同日生效。第八條規定，香港原有法律，包括普通法和衡平法，除同《基本法》抵觸或經立法機關修改者外，予以保留。",
-          "breakBefore": false
-        },
-        {
-          "text": "終審的途徑則有改變。香港終審法院取代倫敦的英國樞密院司法委員會，行使終審權。法庭審理合約糾紛時，仍可參考以往的判例。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html",
-        "label": "《基本法》第八條"
-      }
-    },
-    "zh-CN": {
-      "title": "香港回归",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9B%9E%E6%AD%B8",
-      "revision": "96193505",
-      "paragraphs": [
-        {
-          "text": "1997年七月一日，中国恢复对香港行使主权，1990年通过的《基本法》同日生效。第八条规定，香港原有法律，包括普通法和衡平法，除同《基本法》抵触或经立法机关修改者外，予以保留。",
-          "breakBefore": false
-        },
-        {
-          "text": "终审的途径则有改变。香港终审法院取代伦敦的英国枢密院司法委员会，行使终审权。法庭审理合约纠纷时，仍可参考以往的判例。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html",
-        "label": "《基本法》第八条"
+    "document": {
+      "link": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html",
+      "label": {
+        "en": "Basic Law, Article 8",
+        "zh-HK": "《基本法》第八條",
+        "zh-CN": "《基本法》第八条"
       }
     }
   }

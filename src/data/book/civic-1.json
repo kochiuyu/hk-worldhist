@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Chinese representation in the Legislative Council",
-      "link": "https://en.wikipedia.org/wiki/Legislative_Council_of_Hong_Kong",
-      "revision": "1388741985",
-      "paragraphs": [
-        {
-          "text": "In nineteenth-century Hong Kong the governor relied on a handful of officials to administer a growing port. Chinese charitable bodies such as Tung Wah Hospital conveyed petitions and organised relief. Their directors could influence policy without sitting on either colonial council.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1880 the barrister Ng Choy, also known as Wu Tingfang, became the first Chinese unofficial member of the Legislative Council. His legal training helped him raise objections to proposed laws. Residents had no vote with which to replace him if he failed to represent their interests.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "華人參與立法局事務",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%AB%8B%E6%B3%95%E6%9C%83",
-      "revision": "96118478",
-      "paragraphs": [
-        {
-          "text": "十九世紀香港港口日益繁忙，港督卻只有少數官員協助施政。東華醫院等華人慈善機構代居民請願，籌辦賑濟。董事即使沒有加入行政局或立法局，也有機會影響政策。",
-          "breakBefore": false
-        },
-        {
-          "text": "1880年，大律師伍才（伍廷芳）獲委任為立法局首位華人非官守議員。他能憑法律知識質疑法例草案，但若他未能反映民意，居民並無投票撤換他的權利。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "华人参与立法局事务",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%AB%8B%E6%B3%95%E6%9C%83",
-      "revision": "96118478",
-      "paragraphs": [
-        {
-          "text": "十九世纪香港港口日益繁忙，港督却只有少数官员协助施政。东华医院等华人慈善机构代居民请愿，筹办赈济。董事即使没有加入行政局或立法局，也有机会影响政策。",
-          "breakBefore": false
-        },
-        {
-          "text": "1880年，大律师伍才（伍廷芳）获委任为立法局首位华人非官守议员。他能凭法律知识质疑法例草案，但若他未能反映民意，居民并无投票撤换他的权利。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Chinese representation in the Legislative Council",
+    "paragraphs": [
+      {
+        "en": "In nineteenth-century Hong Kong the governor relied on a handful of officials to administer a growing port. Chinese charitable bodies such as Tung Wah Hospital conveyed petitions and organised relief. Their directors could influence policy without sitting on either colonial council.",
+        "zh-HK": "十九世紀香港港口日益繁忙，港督卻只有少數官員協助施政。東華醫院等華人慈善機構代居民請願，籌辦賑濟。董事即使沒有加入行政局或立法局，也有機會影響政策。",
+        "zh-CN": "十九世纪香港港口日益繁忙，港督却只有少数官员协助施政。东华医院等华人慈善机构代居民请愿，筹办赈济。董事即使没有加入行政局或立法局，也有机会影响政策。"
+      },
+      {
+        "en": "In 1880 the barrister Ng Choy, also known as Wu Tingfang, became the first Chinese unofficial member of the Legislative Council. His legal training helped him raise objections to proposed laws. Residents had no vote with which to replace him if he failed to represent their interests.",
+        "zh-HK": "1880年，大律師伍才（伍廷芳）獲委任為立法局首位華人非官守議員。他能憑法律知識質疑法例草案，但若他未能反映民意，居民並無投票撤換他的權利。",
+        "zh-CN": "1880年，大律师伍才（伍廷芳）获委任为立法局首位华人非官守议员。他能凭法律知识质疑法例草案，但若他未能反映民意，居民并无投票撤换他的权利。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Legislative_Council_of_Hong_Kong?oldid=1388741985",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%AB%8B%E6%B3%95%E6%9C%83?oldid=96118478",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%AB%8B%E6%B3%95%E6%9C%83?oldid=96118478"
     }
   },
   {
-    "en": {
-      "title": "From Sanitary Board to Urban Council",
-      "link": "https://en.wikipedia.org/wiki/Urban_Council",
-      "revision": "1391579672",
-      "paragraphs": [
-        {
-          "text": "A decision about where to put a market affected hawkers’ livelihoods as well as street cleanliness. The Sanitary Board, established in 1883, gradually acquired responsibilities that brought its members into regular contact with such disputes. Two seats became elective in 1888.",
-          "breakBefore": false
-        },
-        {
-          "text": "When the Urban Council succeeded the board in 1936, elected members still sat alongside officials and appointees. The limited franchise gave organised interests a useful forum. A hawker affected by a licensing decision might have little say in choosing the councillors responsible.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "從潔淨局到市政局",
-      "link": "https://zh.wikipedia.org/wiki/%E5%B8%82%E6%94%BF%E5%B1%80_(%E9%A6%99%E6%B8%AF)",
-      "revision": "95967126",
-      "paragraphs": [
-        {
-          "text": "街市設在哪裏，既關乎街道清潔，也影響小販生計。1883年成立的潔淨局職權逐漸擴大，委員經常要處理這類爭議。1888年起，局內有兩個民選議席。",
-          "breakBefore": false
-        },
-        {
-          "text": "1936年市政局取代潔淨局，民選議員仍須與官守及委任議員共議市政。有限度的選舉讓有組織的團體有機會表達訴求。受發牌決定影響的小販，卻未必有資格選出負責的議員。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "从洁净局到市政局",
-      "link": "https://zh.wikipedia.org/wiki/%E5%B8%82%E6%94%BF%E5%B1%80_(%E9%A6%99%E6%B8%AF)",
-      "revision": "95967126",
-      "paragraphs": [
-        {
-          "text": "街市设在哪里，既关乎街道清洁，也影响小贩生计。1883年成立的洁净局职权逐渐扩大，委员经常要处理这类争议。1888年起，局内有两个民选议席。",
-          "breakBefore": false
-        },
-        {
-          "text": "1936年市政局取代洁净局，民选议员仍须与官守及委任议员共议市政。有限度的选举让有组织的团体有机会表达诉求。受发牌决定影响的小贩，却未必有资格选出负责的议员。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "From Sanitary Board to Urban Council",
+    "paragraphs": [
+      {
+        "en": "A decision about where to put a market affected hawkers’ livelihoods as well as street cleanliness. The Sanitary Board, established in 1883, gradually acquired responsibilities that brought its members into regular contact with such disputes. Two seats became elective in 1888.",
+        "zh-HK": "街市設在哪裏，既關乎街道清潔，也影響小販生計。1883年成立的潔淨局職權逐漸擴大，委員經常要處理這類爭議。1888年起，局內有兩個民選議席。",
+        "zh-CN": "街市设在哪里，既关乎街道清洁，也影响小贩生计。1883年成立的洁净局职权逐渐扩大，委员经常要处理这类争议。1888年起，局内有两个民选议席。"
+      },
+      {
+        "en": "When the Urban Council succeeded the board in 1936, elected members still sat alongside officials and appointees. The limited franchise gave organised interests a useful forum. A hawker affected by a licensing decision might have little say in choosing the councillors responsible.",
+        "zh-HK": "1936年市政局取代潔淨局，民選議員仍須與官守及委任議員共議市政。有限度的選舉讓有組織的團體有機會表達訴求。受發牌決定影響的小販，卻未必有資格選出負責的議員。",
+        "zh-CN": "1936年市政局取代洁净局，民选议员仍须与官守及委任议员共议市政。有限度的选举让有组织的团体有机会表达诉求。受发牌决定影响的小贩，却未必有资格选出负责的议员。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Urban_Council?oldid=1391579672",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%B8%82%E6%94%BF%E5%B1%80_(%E9%A6%99%E6%B8%AF)?oldid=95967126",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%B8%82%E6%94%BF%E5%B1%80_(%E9%A6%99%E6%B8%AF)?oldid=95967126"
     }
   }
 ]

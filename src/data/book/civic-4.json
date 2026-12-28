@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "The first District Board elections",
-      "link": "https://en.wikipedia.org/wiki/District_councils_of_Hong_Kong",
-      "revision": "1334960433",
-      "paragraphs": [
-        {
-          "text": "New towns grew faster than many of their services. A resident might have a flat in a new estate yet need several buses to reach work. The district administration scheme gave residents a place to raise problems that crossed departmental boundaries.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1982 voters in the New Territories and urban areas elected district board members. Appointed and official members also served. Boards could use limited funds for local improvements, but changing a major road scheme still required cooperation from departments controlling much larger budgets.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "首次區議會選舉",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%8D%80%E8%AD%B0%E6%9C%83",
-      "revision": "96005649",
-      "paragraphs": [
-        {
-          "text": "新市鎮發展迅速，配套服務往往未能趕上。居民雖獲編配新屋邨單位，上班時卻可能要轉乘幾程巴士。地方行政計劃讓居民有途徑提出涉及多個部門的問題。",
-          "breakBefore": false
-        },
-        {
-          "text": "1982年，新界及市區選民分別選出區議員，區議會內亦有委任及官守議員。區議會可運用有限撥款改善社區設施，若要更改主要道路的規劃，仍須掌握大筆預算的政府部門配合。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "首次区议会选举",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%8D%80%E8%AD%B0%E6%9C%83",
-      "revision": "96005649",
-      "paragraphs": [
-        {
-          "text": "新市镇发展迅速，配套服务往往未能赶上。居民虽获编配新屋邨单位，上班时却可能要转乘几程巴士。地方行政计划让居民有途径提出涉及多个部门的问题。",
-          "breakBefore": false
-        },
-        {
-          "text": "1982年，新界及市区选民分别选出区议员，区议会内亦有委任及官守议员。区议会可运用有限拨款改善社区设施，若要更改主要道路的规划，仍须掌握大笔预算的政府部门配合。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The first District Board elections",
+    "paragraphs": [
+      {
+        "en": "New towns grew faster than many of their services. A resident might have a flat in a new estate yet need several buses to reach work. The district administration scheme gave residents a place to raise problems that crossed departmental boundaries.",
+        "zh-HK": "新市鎮發展迅速，配套服務往往未能趕上。居民雖獲編配新屋邨單位，上班時卻可能要轉乘幾程巴士。地方行政計劃讓居民有途徑提出涉及多個部門的問題。",
+        "zh-CN": "新市镇发展迅速，配套服务往往未能赶上。居民虽获编配新屋邨单位，上班时却可能要转乘几趟公交车。地方行政计划让居民有途径提出涉及多个部门的问题。"
+      },
+      {
+        "en": "In 1982 voters in the New Territories and urban areas elected district board members. Appointed and official members also served. Boards could use limited funds for local improvements, but changing a major road scheme still required cooperation from departments controlling much larger budgets.",
+        "zh-HK": "1982年，新界及市區選民分別選出區議員，區議會內亦有委任及官守議員。區議會可運用有限撥款改善社區設施，若要更改主要道路的規劃，仍須掌握大筆預算的政府部門配合。",
+        "zh-CN": "1982年，新界及市区选民分别选出区议员，区议会内亦有委任及官守议员。区议会可运用有限拨款改善社区设施，若要更改主要道路的规划，仍须掌握大笔预算的政府部门配合。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/District_councils_of_Hong_Kong?oldid=1334960433",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%8D%80%E8%AD%B0%E6%9C%83?oldid=96005649",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%8D%80%E8%AD%B0%E6%9C%83?oldid=96005649"
     }
   },
   {
-    "en": {
-      "title": "Direct elections to the Legislative Council",
-      "link": "https://en.wikipedia.org/wiki/1991_Hong_Kong_legislative_election",
-      "revision": "1374650691",
-      "paragraphs": [
-        {
-          "text": "The first Legislative Council elections in 1985 were indirect. Members of an electoral college and voters in functional constituencies chose legislators. A resident could help elect a district representative without ever receiving a ballot bearing the names of candidates for the legislature.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1991 nine geographical constituencies each returned two members by direct election. These eighteen members could question the government and vote on bills. With only eighteen of sixty seats, even a united group of directly elected members needed allies to win a vote.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "立法局引入直選",
-      "link": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4%E9%A6%99%E6%B8%AF%E7%AB%8B%E6%B3%95%E5%B1%80%E9%81%B8%E8%88%89",
-      "revision": "93628790",
-      "paragraphs": [
-        {
-          "text": "1985年立法局首次舉行間接選舉，由選舉團及功能組別選民選出議員。一般居民即使投票選出區議員，也未必能直接選擇立法局議員。",
-          "breakBefore": false
-        },
-        {
-          "text": "1991年，九個地方選區各直選兩名立法局議員。這十八名議員可質詢政府，並就法案表決。由於全局共有六十席，即使直選議員立場一致，仍須爭取其他議員支持才有望取得多數票。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "立法局引入直选",
-      "link": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4%E9%A6%99%E6%B8%AF%E7%AB%8B%E6%B3%95%E5%B1%80%E9%81%B8%E8%88%89",
-      "revision": "93628790",
-      "paragraphs": [
-        {
-          "text": "1985年立法局首次举行间接选举，由选举团及功能组别选民选出议员。一般居民即使投票选出区议员，也未必能直接选择立法局议员。",
-          "breakBefore": false
-        },
-        {
-          "text": "1991年，九个地方选区各直选两名立法局议员。这十八名议员可质询政府，并就法案表决。由于全局共有六十席，即使直选议员立场一致，仍须争取其他议员支持才有望取得多数票。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Direct elections to the Legislative Council",
+    "paragraphs": [
+      {
+        "en": "The first Legislative Council elections in 1985 were indirect. Members of an electoral college and voters in functional constituencies chose legislators. A resident could help elect a district representative without ever receiving a ballot bearing the names of candidates for the legislature.",
+        "zh-HK": "1985年立法局首次舉行間接選舉，由選舉團及功能組別選民選出議員。一般居民即使投票選出區議員，也未必能直接選擇立法局議員。",
+        "zh-CN": "1985年立法局首次举行间接选举，由选举团及功能组别选民选出议员。一般居民即使投票选出区议员，也未必能直接选择立法局议员。"
+      },
+      {
+        "en": "In 1991 nine geographical constituencies each returned two members by direct election. These eighteen members could question the government and vote on bills. With only eighteen of sixty seats, even a united group of directly elected members needed allies to win a vote.",
+        "zh-HK": "1991年，九個地方選區各直選兩名立法局議員。這十八名議員可質詢政府，並就法案表決。由於全局共有六十席，即使直選議員立場一致，仍須爭取其他議員支持才有望取得多數票。",
+        "zh-CN": "1991年，九个地方选区各直选两名立法局议员。这十八名议员可质询政府，并就法案表决。由于全局共有六十席，即使直选议员立场一致，仍须争取其他议员支持才有望取得多数票。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/1991_Hong_Kong_legislative_election?oldid=1374650691",
+      "zh-HK": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4%E9%A6%99%E6%B8%AF%E7%AB%8B%E6%B3%95%E5%B1%80%E9%81%B8%E8%88%89?oldid=93628790",
+      "zh-CN": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4%E9%A6%99%E6%B8%AF%E7%AB%8B%E6%B3%95%E5%B1%80%E9%81%B8%E8%88%89?oldid=93628790"
     }
   }
 ]

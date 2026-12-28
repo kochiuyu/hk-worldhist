@@ -1,113 +1,49 @@
 [
   {
-    "en": {
-      "title": "Yalta Conference",
-      "link": "https://en.wikipedia.org/wiki/Yalta_Conference",
-      "revision": "1390965428",
-      "paragraphs": [
-        {
-          "text": "At Yalta in February 1945 Roosevelt, Churchill and Stalin still needed one another to complete the war. The Soviet Union agreed to enter the war against Japan after Germany’s defeat in return for concessions in Asia. The leaders also agreed to provide a French occupation zone in Germany.",
-          "breakBefore": false
-        },
-        {
-          "text": "Poland proved harder to settle. The leaders promised a broader provisional government and free elections, but Soviet forces already controlled the ground. The agreement provided little practical guidance on who would decide which Polish politicians could compete freely.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "雅爾塔會議",
-      "link": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%B0%94%E5%A1%94%E4%BC%9A%E8%AE%AE",
-      "revision": "95698380",
-      "paragraphs": [
-        {
-          "text": "1945年二月羅斯福、邱吉爾和史太林在雅爾塔會面，三國仍須合作才能結束戰爭。蘇聯同意在德國戰敗後參加對日作戰，換取在亞洲的權益。三國也同意在德國劃出法國佔領區。",
-          "breakBefore": false
-        },
-        {
-          "text": "波蘭問題較難解決。三國承諾擴大臨時政府的代表性，並舉行自由選舉，但當地已由蘇軍控制。究竟由誰決定哪些波蘭政治人物可以自由參選，協議並無具體保障。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "雅尔塔会议",
-      "link": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%B0%94%E5%A1%94%E4%BC%9A%E8%AE%AE",
-      "revision": "95698380",
-      "paragraphs": [
-        {
-          "text": "1945年二月罗斯福、邱吉尔和史太林在雅尔塔会面，三国仍须合作才能结束战争。苏联同意在德国战败后参加对日作战，换取在亚洲的权益。三国也同意在德国划出法国占领区。",
-          "breakBefore": false
-        },
-        {
-          "text": "波兰问题较难解决。三国承诺扩大临时政府的代表性，并举行自由选举，但当地已由苏军控制。究竟由谁决定哪些波兰政治人物可以自由参选，协议并无具体保障。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Yalta Conference",
+    "paragraphs": [
+      {
+        "en": "At Yalta in February 1945 Roosevelt, Churchill and Stalin still needed one another to complete the war. The Soviet Union agreed to enter the war against Japan after Germany’s defeat in return for concessions in Asia. The leaders also agreed to provide a French occupation zone in Germany.",
+        "zh-HK": "1945年二月羅斯福、邱吉爾和史太林在雅爾塔會面，三國仍須合作才能結束戰爭。蘇聯同意在德國戰敗後參加對日作戰，換取在亞洲的權益。三國也同意在德國劃出法國佔領區。",
+        "zh-CN": "1945年二月罗斯福、丘吉尔和斯大林在雅尔塔会面，三国仍须合作才能结束战争。苏联同意在德国战败后参加对日作战，换取在亚洲的权益。三国也同意在德国划出法国占领区。"
+      },
+      {
+        "en": "Poland proved harder to settle. The leaders promised a broader provisional government and free elections, but Soviet forces already controlled the ground. The agreement provided little practical guidance on who would decide which Polish politicians could compete freely.",
+        "zh-HK": "波蘭問題較難解決。三國承諾擴大臨時政府的代表性，並舉行自由選舉，但當地已由蘇軍控制。究竟由誰決定哪些波蘭政治人物可以自由參選，協議並無具體保障。",
+        "zh-CN": "波兰问题较难解决。三国承诺扩大临时政府的代表性，并举行自由选举，但当地已由苏军控制。究竟由谁决定哪些波兰政治人物可以自由参选，协议并无具体保障。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Yalta_Conference?oldid=1390965428",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%B0%94%E5%A1%94%E4%BC%9A%E8%AE%AE?oldid=95698380",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%B0%94%E5%A1%94%E4%BC%9A%E8%AE%AE?oldid=95698380"
     }
   },
   {
-    "en": {
-      "title": "Potsdam Conference",
-      "link": "https://en.wikipedia.org/wiki/Potsdam_Conference",
-      "revision": "1386407566",
-      "paragraphs": [
-        {
-          "text": "At Potsdam in July and August 1945 Truman represented the United States. Attlee replaced Churchill during the conference following Britain’s election. The Allies agreed to disarm Germany, dismantle Nazi institutions and treat the country as an economic unit under occupation.",
-          "breakBefore": false
-        },
-        {
-          "text": "Reparations would come chiefly from each power’s own zone, with additional transfers from western zones to the Soviet Union. Soviet needs for reconstruction collided with western fears of having to finance German imports. Decisions about removing machinery soon affected prospects for a common economic policy.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://avalon.law.yale.edu/20th_century/decade17.asp",
-        "label": "Potsdam Agreement on Germany and reparations"
+    "topic": "Potsdam Conference",
+    "paragraphs": [
+      {
+        "en": "At Potsdam in July and August 1945 Truman represented the United States. Attlee replaced Churchill during the conference following Britain’s election. The Allies agreed to disarm Germany, dismantle Nazi institutions and treat the country as an economic unit under occupation.",
+        "zh-HK": "1945年七至八月波茨坦會議期間，美國由杜魯門代表，英國則因大選而中途改由艾德禮接替邱吉爾。盟國同意解除德國武裝，清除納粹組織，並在佔領期間把德國視為一個經濟整體。",
+        "zh-CN": "1945年七至八月波茨坦会议期间，美国由杜鲁门代表，英国则因大选而中途改由艾德礼接替丘吉尔。盟国同意解除德国武装，清除纳粹组织，并在占领期间把德国视为一个经济整体。"
+      },
+      {
+        "en": "Reparations would come chiefly from each power’s own zone, with additional transfers from western zones to the Soviet Union. Soviet needs for reconstruction collided with western fears of having to finance German imports. Decisions about removing machinery soon affected prospects for a common economic policy.",
+        "zh-HK": "各國主要從本身佔領區取得賠償，蘇聯另可從西部佔領區獲得部分物資。蘇聯急需重建，西方卻擔心日後須出資支付德國的進口費用。是否拆走工廠機器，遂影響各方能否推行共同經濟政策。",
+        "zh-CN": "各国主要从本身占领区取得赔偿，苏联另可从西部占领区获得部分物资。苏联急需重建，西方却担心日后须出资支付德国的进口费用。是否拆走工厂机器，遂影响各方能否推行共同经济政策。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Potsdam_Conference?oldid=1386407566",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8C%A8%E5%9D%A6%E4%BC%9A%E8%AE%AE?oldid=95739620",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8C%A8%E5%9D%A6%E4%BC%9A%E8%AE%AE?oldid=95739620"
     },
-    "zh-HK": {
-      "title": "波茨坦會議",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8C%A8%E5%9D%A6%E4%BC%9A%E8%AE%AE",
-      "revision": "95739620",
-      "paragraphs": [
-        {
-          "text": "1945年七至八月波茨坦會議期間，美國由杜魯門代表，英國則因大選而中途改由艾德禮接替邱吉爾。盟國同意解除德國武裝，清除納粹組織，並在佔領期間把德國視為一個經濟整體。",
-          "breakBefore": false
-        },
-        {
-          "text": "各國主要從本身佔領區取得賠償，蘇聯另可從西部佔領區獲得部分物資。蘇聯急需重建，西方卻擔心日後須出資支付德國的進口費用。是否拆走工廠機器，遂影響各方能否推行共同經濟政策。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://avalon.law.yale.edu/20th_century/decade17.asp",
-        "label": "《波茨坦協定》關於德國及賠償的條文"
-      }
-    },
-    "zh-CN": {
-      "title": "波茨坦会议",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8C%A8%E5%9D%A6%E4%BC%9A%E8%AE%AE",
-      "revision": "95739620",
-      "paragraphs": [
-        {
-          "text": "1945年七至八月波茨坦会议期间，美国由杜鲁门代表，英国则因大选而中途改由艾德礼接替邱吉尔。盟国同意解除德国武装，清除纳粹组织，并在占领期间把德国视为一个经济整体。",
-          "breakBefore": false
-        },
-        {
-          "text": "各国主要从本身占领区取得赔偿，苏联另可从西部占领区获得部分物资。苏联急需重建，西方却担心日后须出资支付德国的进口费用。是否拆走工厂机器，遂影响各方能否推行共同经济政策。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://avalon.law.yale.edu/20th_century/decade17.asp",
-        "label": "《波茨坦协定》关于德国及赔偿的条文"
+    "document": {
+      "link": "https://avalon.law.yale.edu/20th_century/decade17.asp",
+      "label": {
+        "en": "Potsdam Agreement on Germany and reparations",
+        "zh-HK": "《波茨坦協定》關於德國及賠償的條文",
+        "zh-CN": "《波茨坦协定》关于德国及赔偿的条文"
       }
     }
   }

@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Western Front (World War I)",
-      "link": "https://en.wikipedia.org/wiki/Western_Front_(World_War_I)",
-      "revision": "1393032758",
-      "paragraphs": [
-        {
-          "text": "Germany’s advance through Belgium aimed to defeat France before Russia could bring its full strength to bear. At the Marne in September 1914 French and British forces halted the advance. As each side tried to turn the other’s northern flank, trenches extended towards the Channel.",
-          "breakBefore": false
-        },
-        {
-          "text": "Railways could deliver reserves to threatened sectors behind the lines. Attackers beyond their own railheads had to cross broken ground under machine-gun and artillery fire. The same industrial capacity that assembled vast armies thus helped defenders repair a breach before it became a breakthrough.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "西方戰線 (第一次世界大戰)",
-      "link": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%96%B9%E6%88%B0%E7%B7%9A_(%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)",
-      "revision": "94706785",
-      "paragraphs": [
-        {
-          "text": "德軍取道比利時進攻，企圖在俄國充分調動兵力前擊敗法國。1914年九月，英法聯軍在馬恩河阻止德軍推進。雙方競相從北面迂迴包抄，戰壕遂向英倫海峽延伸。",
-          "breakBefore": false
-        },
-        {
-          "text": "守軍可利用後方鐵路把援兵調往告急的地段。攻方離開鐵路終點後，須冒着機關槍和炮火越過凹凸不平的戰地。工業力量既能迅速集結大軍，也能協助守方趁敵軍尚未深入前堵塞缺口。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "西方战线 (第一次世界大战)",
-      "link": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%96%B9%E6%88%B0%E7%B7%9A_(%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)",
-      "revision": "94706785",
-      "paragraphs": [
-        {
-          "text": "德军取道比利时进攻，企图在俄国充分调动兵力前击败法国。1914年九月，英法联军在马恩河阻止德军推进。双方竞相从北面迂回包抄，战壕遂向英伦海峡延伸。",
-          "breakBefore": false
-        },
-        {
-          "text": "守军可利用后方铁路把援兵调往告急的地段。攻方离开铁路终点后，须冒着机关枪和炮火越过凹凸不平的战地。工业力量既能迅速集结大军，也能协助守方趁敌军尚未深入前堵塞缺口。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Western Front (World War I)",
+    "paragraphs": [
+      {
+        "en": "Germany’s advance through Belgium aimed to defeat France before Russia could bring its full strength to bear. At the Marne in September 1914 French and British forces halted the advance. As each side tried to turn the other’s northern flank, trenches extended towards the Channel.",
+        "zh-HK": "德軍取道比利時進攻，企圖在俄國充分調動兵力前擊敗法國。1914年九月，英法聯軍在馬恩河阻止德軍推進。雙方競相從北面迂迴包抄，戰壕遂向英倫海峽延伸。",
+        "zh-CN": "德军取道比利时进攻，企图在俄国充分调动兵力前击败法国。1914年九月，英法联军在马恩河阻止德军推进。双方竞相从北面迂回包抄，战壕遂向英伦海峡延伸。"
+      },
+      {
+        "en": "Railways could deliver reserves to threatened sectors behind the lines. Attackers beyond their own railheads had to cross broken ground under machine-gun and artillery fire. The same industrial capacity that assembled vast armies thus helped defenders repair a breach before it became a breakthrough.",
+        "zh-HK": "守軍可利用後方鐵路把援兵調往告急的地段。攻方離開鐵路終點後，須冒着機關槍和炮火越過凹凸不平的戰地。工業力量既能迅速集結大軍，也能協助守方趁敵軍尚未深入前堵塞缺口。",
+        "zh-CN": "守军可利用后方铁路把援兵调往告急的地段。攻方离开铁路终点后，须冒着机关枪和炮火越过凹凸不平的战地。工业力量既能迅速集结大军，也能协助守方趁敌军尚未深入前堵塞缺口。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Western_Front_(World_War_I)?oldid=1393032758",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%96%B9%E6%88%B0%E7%B7%9A_(%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)?oldid=94706785",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%96%B9%E6%88%B0%E7%B7%9A_(%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)?oldid=94706785"
     }
   },
   {
-    "en": {
-      "title": "Battle of the Somme",
-      "link": "https://en.wikipedia.org/wiki/Battle_of_the_Somme",
-      "revision": "1393057126",
-      "paragraphs": [
-        {
-          "text": "The Allied offensive on the Somme in July 1916 aimed in part to relieve French forces under pressure at Verdun. Days of bombardment failed to destroy many deep German shelters or clear all the barbed wire. As infantry advanced on 1 July, surviving defenders returned to their guns.",
-          "breakBefore": false
-        },
-        {
-          "text": "The British army suffered about 57,000 casualties that day, including roughly 19,000 dead. Later attacks used closer coordination between artillery and infantry. By November limited territorial gains had cost both sides heavily and worn down German reserves.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "索姆河戰役",
-      "link": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E5%A7%86%E6%B2%B3%E6%88%98%E5%BD%B9",
-      "revision": "93800134",
-      "paragraphs": [
-        {
-          "text": "1916年七月協約國發動索姆河攻勢，目的之一是為在凡爾登苦戰的法軍解圍。連日炮轟未能摧毀許多德軍深層掩體，也未能清除所有鐵絲網。七月一日步兵推進時，倖存的守軍已返回射擊陣地。",
-          "breakBefore": false
-        },
-        {
-          "text": "英軍當天傷亡約五萬七千人，其中約一萬九千人陣亡。其後進攻時，炮兵與步兵的配合較為緊密。至十一月，雙方為有限的土地得失付出沉重代價，德軍的後備力量也遭削弱。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "索姆河战役",
-      "link": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E5%A7%86%E6%B2%B3%E6%88%98%E5%BD%B9",
-      "revision": "93800134",
-      "paragraphs": [
-        {
-          "text": "1916年七月协约国发动索姆河攻势，目的之一是为在凡尔登苦战的法军解围。连日炮轰未能摧毁许多德军深层掩体，也未能清除所有铁丝网。七月一日步兵推进时，幸存的守军已返回射击阵地。",
-          "breakBefore": false
-        },
-        {
-          "text": "英军当天伤亡约五万七千人，其中约一万九千人阵亡。其后进攻时，炮兵与步兵的配合较为紧密。至十一月，双方为有限的土地得失付出沉重代价，德军的后备力量也遭削弱。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Battle of the Somme",
+    "paragraphs": [
+      {
+        "en": "The Allied offensive on the Somme in July 1916 aimed in part to relieve French forces under pressure at Verdun. Days of bombardment failed to destroy many deep German shelters or clear all the barbed wire. As infantry advanced on 1 July, surviving defenders returned to their guns.",
+        "zh-HK": "1916年七月協約國發動索姆河攻勢，目的之一是為在凡爾登苦戰的法軍解圍。連日炮轟未能摧毀許多德軍深層掩體，也未能清除所有鐵絲網。七月一日步兵推進時，倖存的守軍已返回射擊陣地。",
+        "zh-CN": "1916年七月协约国发动索姆河攻势，目的之一是为在凡尔登苦战的法军解围。连日炮轰未能摧毁许多德军深层掩体，也未能清除所有铁丝网。七月一日步兵推进时，幸存的守军已返回射击阵地。"
+      },
+      {
+        "en": "The British army suffered about 57,000 casualties that day, including roughly 19,000 dead. Later attacks used closer coordination between artillery and infantry. By November limited territorial gains had cost both sides heavily and worn down German reserves.",
+        "zh-HK": "英軍當天傷亡約五萬七千人，其中約一萬九千人陣亡。其後進攻時，炮兵與步兵的配合較為緊密。至十一月，雙方為有限的土地得失付出沉重代價，德軍的後備力量也遭削弱。",
+        "zh-CN": "英军当天伤亡约五万七千人，其中约一万九千人阵亡。其后进攻时，炮兵与步兵的配合较为紧密。至十一月，双方为有限的土地得失付出沉重代价，德军的后备力量也遭削弱。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Battle_of_the_Somme?oldid=1393057126",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E5%A7%86%E6%B2%B3%E6%88%98%E5%BD%B9?oldid=93800134",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E5%A7%86%E6%B2%B3%E6%88%98%E5%BD%B9?oldid=93800134"
     }
   }
 ]

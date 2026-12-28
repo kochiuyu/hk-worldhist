@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Special economic zones of China",
-      "link": "https://en.wikipedia.org/wiki/Special_economic_zones_of_China",
-      "revision": "1392879345",
-      "paragraphs": [
-        {
-          "text": "In 1980 Shenzhen, Zhuhai, Shantou and Xiamen became China’s first four special economic zones. Preferential taxation and greater local discretion in approving projects lowered the costs and uncertainty facing an overseas investor. Limiting the experiments geographically allowed officials to observe their effects before extending them.",
-          "breakBefore": false
-        },
-        {
-          "text": "Shenzhen offered a further advantage. A Hong Kong buyer could visit a workshop, inspect a sample and negotiate changes with the manager. Repeated orders encouraged nearby firms to supply packaging, components and transport.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "經濟特區",
-      "link": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E6%B5%8E%E7%89%B9%E5%8C%BA#《中华人民共和国立法法》所规定的经济特区",
-      "revision": "96236211",
-      "paragraphs": [
-        {
-          "text": "1980年，深圳、珠海、汕頭和廈門成為首批經濟特區。稅務優惠和地方審批項目的自主權增加，降低了外商投資的成本和風險。中央把試驗限於指定地區，便於觀察成效，再考慮推廣。",
-          "breakBefore": false
-        },
-        {
-          "text": "深圳毗鄰香港，另有優勢。香港買家可親到工場驗看樣辦，與廠方商議修改。訂單接踵而來，帶動附近企業供應包裝材料、零部件和運輸服務。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "经济特区",
-      "link": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E6%B5%8E%E7%89%B9%E5%8C%BA#《中华人民共和国立法法》所规定的经济特区",
-      "revision": "96236211",
-      "paragraphs": [
-        {
-          "text": "1980年，深圳、珠海、汕头和厦门成为首批经济特区。税务优惠和地方审批项目的自主权增加，降低了外商投资的成本和风险。中央把试验限于指定地区，便于观察成效，再考虑推广。",
-          "breakBefore": false
-        },
-        {
-          "text": "深圳毗邻香港，另有优势。香港买家可亲到工场验看样品，与厂方商议修改。订单接踵而来，带动附近企业供应包装材料、零部件和运输服务。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Special economic zones of China",
+    "paragraphs": [
+      {
+        "en": "In 1980 Shenzhen, Zhuhai, Shantou and Xiamen became China’s first four special economic zones. Preferential taxation and greater local discretion in approving projects lowered the costs and uncertainty facing an overseas investor. Limiting the experiments geographically allowed officials to observe their effects before extending them.",
+        "zh-HK": "1980年，深圳、珠海、汕頭和廈門成為首批經濟特區。稅務優惠和地方審批項目的自主權增加，降低了外商投資的成本和風險。中央把試驗限於指定地區，便於觀察成效，再考慮推廣。",
+        "zh-CN": "1980年，深圳、珠海、汕头和厦门成为首批经济特区。税务优惠和地方审批项目的自主权增加，降低了外商投资的成本和风险。中央把试验限于指定地区，便于观察成效，再考虑推广。"
+      },
+      {
+        "en": "Shenzhen offered a further advantage. A Hong Kong buyer could visit a workshop, inspect a sample and negotiate changes with the manager. Repeated orders encouraged nearby firms to supply packaging, components and transport.",
+        "zh-HK": "深圳毗鄰香港，另有優勢。香港買家可親到工場驗看樣辦，與廠方商議修改。訂單接踵而來，帶動附近企業供應包裝材料、零部件和運輸服務。",
+        "zh-CN": "深圳毗邻香港，另有优势。香港买家可亲到工场验看样品，与厂方商议修改。订单接踵而来，带动附近企业供应包装材料、零部件和运输服务。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Special_economic_zones_of_China?oldid=1392879345",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E6%B5%8E%E7%89%B9%E5%8C%BA?oldid=96236211",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E6%B5%8E%E7%89%B9%E5%8C%BA?oldid=96236211"
     }
   },
   {
-    "en": {
-      "title": "The opening of Pudong",
-      "link": "https://en.wikipedia.org/wiki/Shenzhen",
-      "revision": "1392923962",
-      "paragraphs": [
-        {
-          "text": "Shanghai’s older commercial centre lay west of the Huangpu River. When the central government announced the development and opening of Pudong in 1990, factories and residents on the eastern bank still depended heavily on ferries. The Nanpu Bridge opened in 1991, reducing this barrier to investment.",
-          "breakBefore": false
-        },
-        {
-          "text": "Pudong could draw on Shanghai’s banks, skilled workforce and links with the Yangtze valley. Developing the Lujiazui financial district therefore served a much larger regional economy. Its prospects rested on investments made on both banks over many decades.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "浦東開發開放",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B7%B1%E5%9C%B3%E5%B8%82",
-      "revision": "96077173",
-      "paragraphs": [
-        {
-          "text": "上海舊商業中心位於黃浦江西岸。1990年中央宣布開發開放浦東時，東岸工廠和居民往來兩岸仍十分依賴渡輪。1991年南浦大橋通車，交通不便對投資的阻礙隨之減少。",
-          "breakBefore": false
-        },
-        {
-          "text": "浦東可借助上海原有的銀行、技術人才和長江流域商貿網絡。陸家嘴金融區的發展因而可服務廣大的腹地。浦東的發展條件，來自兩岸數十年累積的投資。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "浦东开发开放",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B7%B1%E5%9C%B3%E5%B8%82",
-      "revision": "96077173",
-      "paragraphs": [
-        {
-          "text": "上海旧商业中心位于黄浦江西岸。1990年中央宣布开发开放浦东时，东岸工厂和居民往来两岸仍十分依赖渡轮。1991年南浦大桥通车，交通不便对投资的阻碍随之减少。",
-          "breakBefore": false
-        },
-        {
-          "text": "浦东可借助上海原有的银行、技术人才和长江流域商贸网络。陆家嘴金融区的发展因而可服务广大的腹地。浦东的发展条件，来自两岸数十年累积的投资。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The opening of Pudong",
+    "paragraphs": [
+      {
+        "en": "Shanghai’s older commercial centre lay west of the Huangpu River. When the central government announced the development and opening of Pudong in 1990, factories and residents on the eastern bank still depended heavily on ferries. The Nanpu Bridge opened in 1991, reducing this barrier to investment.",
+        "zh-HK": "上海舊商業中心位於黃浦江西岸。1990年中央宣布開發開放浦東時，東岸工廠和居民往來兩岸仍十分依賴渡輪。1991年南浦大橋通車，交通不便對投資的阻礙隨之減少。",
+        "zh-CN": "上海旧商业中心位于黄浦江西岸。1990年中央宣布开发开放浦东时，东岸工厂和居民往来两岸仍十分依赖渡轮。1991年南浦大桥通车，交通不便对投资的阻碍随之减少。"
+      },
+      {
+        "en": "Pudong could draw on Shanghai’s banks, skilled workforce and links with the Yangtze valley. Developing the Lujiazui financial district therefore served a much larger regional economy. Its prospects rested on investments made on both banks over many decades.",
+        "zh-HK": "浦東可借助上海原有的銀行、技術人才和長江流域商貿網絡。陸家嘴金融區的發展因而可服務廣大的腹地。浦東的發展條件，來自兩岸數十年累積的投資。",
+        "zh-CN": "浦东可借助上海原有的银行、技术人才和长江流域商贸网络。陆家嘴金融区的发展因而可服务广大的腹地。浦东的发展条件，来自两岸数十年累积的投资。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Pudong?oldid=1391899352",
+      "zh-HK": "https://zh.wikipedia.org/zh-hk/浦东新区?oldid=96027968",
+      "zh-CN": "https://zh.wikipedia.org/zh-cn/浦东新区?oldid=96027968"
     }
   }
 ]

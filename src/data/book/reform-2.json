@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Household farming in Xiaogang",
-      "link": "https://en.wikipedia.org/wiki/Reform_and_opening_up",
-      "revision": "1393582825",
-      "paragraphs": [
-        {
-          "text": "In a production team the value of a work point depended partly on the harvest of the whole group. A family that spent extra hours weeding might receive only a small part of the extra crop. Poor harvests made the weaknesses of this arrangement especially painful in Anhui.",
-          "breakBefore": false
-        },
-        {
-          "text": "In late 1978 families in Xiaogang village secretly agreed to divide cultivation among households. Each would meet public obligations and retain the surplus. Local officials who protected the experiment took a political risk before the arrangement won wider approval.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "小崗村的包乾到戶",
-      "link": "https://zh.wikipedia.org/wiki/%E6%94%B9%E9%9D%A9%E5%BC%80%E6%94%BE",
-      "revision": "96027131",
-      "paragraphs": [
-        {
-          "text": "生產隊按工分分配收入，每個工分值多少，部分取決於全隊的收成。農戶即使多花時間除草，也只能分得少量增產的糧食。安徽一些地方連年歉收，這種分配辦法的弊端尤其明顯。",
-          "breakBefore": false
-        },
-        {
-          "text": "1978年底，小崗村農戶私下訂約，分田到戶耕種。各戶履行上繳義務後，可保留剩餘收成。這種做法尚未獲廣泛認可時，容許試驗繼續的地方幹部也承受政治風險。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "小岗村的包干到户",
-      "link": "https://zh.wikipedia.org/wiki/%E6%94%B9%E9%9D%A9%E5%BC%80%E6%94%BE",
-      "revision": "96027131",
-      "paragraphs": [
-        {
-          "text": "生产队按工分分配收入，每个工分值多少，部分取决于全队的收成。农户即使多花时间除草，也只能分得少量增产的粮食。安徽一些地方连年歉收，这种分配办法的弊端尤其明显。",
-          "breakBefore": false
-        },
-        {
-          "text": "1978年底，小岗村农户私下订约，分田到户耕种。各户履行上缴义务后，可保留剩余收成。这种做法尚未获广泛认可时，容许试验继续的地方干部也承受政治风险。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Household farming in Xiaogang",
+    "paragraphs": [
+      {
+        "en": "In a production team the value of a work point depended partly on the harvest of the whole group. A family that spent extra hours weeding might receive only a small part of the extra crop. Poor harvests made the weaknesses of this arrangement especially painful in Anhui.",
+        "zh-HK": "生產隊按工分分配收入，每個工分值多少，部分取決於全隊的收成。農戶即使多花時間除草，也只能分得少量增產的糧食。安徽一些地方連年歉收，這種分配辦法的弊端尤其明顯。",
+        "zh-CN": "生产队按工分分配收入，每个工分值多少，部分取决于全队的收成。农户即使多花时间除草，也只能分得少量增产的粮食。安徽一些地方连年歉收，这种分配办法的弊端尤其明显。"
+      },
+      {
+        "en": "In late 1978 families in Xiaogang village secretly agreed to divide cultivation among households. Each would meet public obligations and retain the surplus. Local officials who protected the experiment took a political risk before the arrangement won wider approval.",
+        "zh-HK": "1978年底，小崗村農戶私下訂約，分田到戶耕種。各戶履行上繳義務後，可保留剩餘收成。這種做法尚未獲廣泛認可時，容許試驗繼續的地方幹部也承受政治風險。",
+        "zh-CN": "1978年底，小岗村农户私下订约，分田到户耕种。各户履行上缴义务后，可保留剩余收成。这种做法尚未获广泛认可时，容许试验继续的地方干部也承受政治风险。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Reform_and_opening_up?oldid=1393582825",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%94%B9%E9%9D%A9%E5%BC%80%E6%94%BE?oldid=96027131",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%94%B9%E9%9D%A9%E5%BC%80%E6%94%BE?oldid=96027131"
     }
   },
   {
-    "en": {
-      "title": "Household responsibility system",
-      "link": "https://en.wikipedia.org/wiki/Household_responsibility_system",
-      "revision": "1354830852",
-      "paragraphs": [
-        {
-          "text": "By 1984 household contracting was widespread. Central policy encouraged contracts generally lasting at least fifteen years. A family expecting to farm the same plot for several seasons had stronger reasons to improve drainage and soil quality. Collective ownership still limited its power to sell the land.",
-          "breakBefore": false
-        },
-        {
-          "text": "As fewer hands were needed for some farm tasks, township and village enterprises absorbed labour. Where workshops had access to city markets they could pay wages and contribute to village funds. Remote villages had fewer such opportunities.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "家庭聯產承包責任制",
-      "link": "https://zh.wikipedia.org/wiki/%E5%AE%B6%E5%BA%AD%E8%81%94%E4%BA%A7%E6%89%BF%E5%8C%85%E8%B4%A3%E4%BB%BB%E5%88%B6",
-      "revision": "96148982",
-      "paragraphs": [
-        {
-          "text": "至1984年，家庭聯產承包責任制已廣泛推行。中央提出土地承包期一般應在十五年以上。農戶預計可長期耕種同一幅田，便較願意改善排水和土質。土地仍屬集體所有，農戶無權自行出售。",
-          "breakBefore": false
-        },
-        {
-          "text": "部分農務所需人手減少，鄉鎮企業吸納了農村剩餘勞動力。有門路把產品銷往城市的工場，既可支付工資，又可增加村集體收入。偏遠農村享有的機會相對有限。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "家庭联产承包责任制",
-      "link": "https://zh.wikipedia.org/wiki/%E5%AE%B6%E5%BA%AD%E8%81%94%E4%BA%A7%E6%89%BF%E5%8C%85%E8%B4%A3%E4%BB%BB%E5%88%B6",
-      "revision": "96148982",
-      "paragraphs": [
-        {
-          "text": "至1984年，家庭联产承包责任制已广泛推行。中央提出土地承包期一般应在十五年以上。农户预计可长期耕种同一幅田，便较愿意改善排水和土质。土地仍属集体所有，农户无权自行出售。",
-          "breakBefore": false
-        },
-        {
-          "text": "部分农务所需人手减少，乡镇企业吸纳了农村剩余劳动力。有门路把产品销往城市的工场，既可支付工资，又可增加村集体收入。偏远农村享有的机会相对有限。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Household responsibility system",
+    "paragraphs": [
+      {
+        "en": "By 1984 household contracting was widespread. Central policy encouraged contracts generally lasting at least fifteen years. A family expecting to farm the same plot for several seasons had stronger reasons to improve drainage and soil quality. Collective ownership still limited its power to sell the land.",
+        "zh-HK": "至1984年，家庭聯產承包責任制已廣泛推行。中央提出土地承包期一般應在十五年以上。農戶預計可長期耕種同一幅田，便較願意改善排水和土質。土地仍屬集體所有，農戶無權自行出售。",
+        "zh-CN": "至1984年，家庭联产承包责任制已广泛推行。中央提出土地承包期一般应在十五年以上。农户预计可长期耕种同一幅田，便较愿意改善排水和土质。土地仍属集体所有，农户无权自行出售。"
+      },
+      {
+        "en": "As fewer hands were needed for some farm tasks, township and village enterprises absorbed labour. Where workshops had access to city markets they could pay wages and contribute to village funds. Remote villages had fewer such opportunities.",
+        "zh-HK": "部分農務所需人手減少，鄉鎮企業吸納了農村剩餘勞動力。有門路把產品銷往城市的工場，既可支付工資，又可增加村集體收入。偏遠農村享有的機會相對有限。",
+        "zh-CN": "部分农务所需人手减少，乡镇企业吸纳了农村剩余劳动力。有门路把产品销往城市的工场，既可支付工资，又可增加村集体收入。偏远农村享有的机会相对有限。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Household_responsibility_system?oldid=1354830852",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%AE%B6%E5%BA%AD%E8%81%94%E4%BA%A7%E6%89%BF%E5%8C%85%E8%B4%A3%E4%BB%BB%E5%88%B6?oldid=96148982",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%AE%B6%E5%BA%AD%E8%81%94%E4%BA%A7%E6%89%BF%E5%8C%85%E8%B4%A3%E4%BB%BB%E5%88%B6?oldid=96148982"
     }
   }
 ]

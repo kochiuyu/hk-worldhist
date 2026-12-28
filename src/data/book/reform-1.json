@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Hua Guofeng",
-      "link": "https://en.wikipedia.org/wiki/Hua_Guofeng",
-      "revision": "1393470254",
-      "paragraphs": [
-        {
-          "text": "Mao died in September 1976. The following month Hua Guofeng, working with senior figures including Ye Jianying, secured the arrest of the Gang of Four. Hua could distance himself from the upheavals of the Cultural Revolution while claiming continuity with Mao’s choice of successor.",
-          "breakBefore": false
-        },
-        {
-          "text": "His government planned to import expensive industrial plants. Shortages of foreign exchange and supporting infrastructure raised doubts about the scale of the programme. Arguments about economic priorities became entwined with the question of whether decisions associated with Mao could be reconsidered.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "華國鋒",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B",
-      "revision": "96070976",
-      "paragraphs": [
-        {
-          "text": "1976年九月毛澤東逝世。十月，華國鋒與葉劍英等人合作，拘捕「四人幫」。華國鋒既可把文化大革命期間的動亂歸咎於「四人幫」，又能以毛澤東選定的接班人自居。",
-          "breakBefore": false
-        },
-        {
-          "text": "華國鋒政府計劃耗用巨款引進外國成套工業設備。外匯短缺、配套設施不足，令人質疑計劃的規模是否過大。經濟建設應以甚麼為先，遂與能否重新檢討毛澤東在世時的決定連在一起。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "华国锋",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B",
-      "revision": "96070976",
-      "paragraphs": [
-        {
-          "text": "1976年九月毛泽东逝世。十月，华国锋与叶剑英等人合作，拘捕「四人帮」。华国锋既可把文化大革命期间的动乱归咎于「四人帮」，又能以毛泽东选定的接班人自居。",
-          "breakBefore": false
-        },
-        {
-          "text": "华国锋政府计划耗用巨款引进外国成套工业设备。外汇短缺、配套设施不足，令人质疑计划的规模是否过大。经济建设应以甚么为先，遂与能否重新检讨毛泽东在世时的决定连在一起。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Hua Guofeng",
+    "paragraphs": [
+      {
+        "en": "Mao died in September 1976. The following month Hua Guofeng, working with senior figures including Ye Jianying, secured the arrest of the Gang of Four. Hua could distance himself from the upheavals of the Cultural Revolution while claiming continuity with Mao’s choice of successor.",
+        "zh-HK": "1976年九月毛澤東逝世。十月，華國鋒與葉劍英等人合作，拘捕「四人幫」。華國鋒既可把文化大革命期間的動亂歸咎於「四人幫」，又能以毛澤東選定的接班人自居。",
+        "zh-CN": "1976年九月毛泽东逝世。十月，华国锋与叶剑英等人合作，拘捕「四人帮」。华国锋既可把文化大革命期间的动乱归咎于「四人帮」，又能以毛泽东选定的接班人自居。"
+      },
+      {
+        "en": "His government planned to import expensive industrial plants. Shortages of foreign exchange and supporting infrastructure raised doubts about the scale of the programme. Arguments about economic priorities became entwined with the question of whether decisions associated with Mao could be reconsidered.",
+        "zh-HK": "華國鋒政府計劃耗用巨款引進外國成套工業設備。外匯短缺、配套設施不足，令人質疑計劃的規模是否過大。經濟建設應以甚麼為先，遂與能否重新檢討毛澤東在世時的決定連在一起。",
+        "zh-CN": "华国锋政府计划耗用巨款引进外国成套工业设备。外汇短缺、配套设施不足，令人质疑计划的规模是否过大。经济建设应以甚么为先，遂与能否重新检讨毛泽东在世时的决定连在一起。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Hua_Guofeng?oldid=1393470254",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B?oldid=96070976",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B?oldid=96070976"
     }
   },
   {
-    "en": {
-      "title": "Deng Xiaoping",
-      "link": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
-      "revision": "1393548575",
-      "paragraphs": [
-        {
-          "text": "Deng Xiaoping returned to office in 1977 and backed the restoration of competitive university entrance examinations. Candidates who had spent years in factories or villages could again seek qualifications through examination. Modernisation required a supply of trained specialists.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1978 the debate over practice as the criterion of truth strengthened those who wanted to judge policy by results. The Third Plenary Session of the Eleventh Central Committee in December shifted the party’s emphasis towards modernisation. Hua remained chairman while Deng’s influence over policy grew.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "鄧小平",
-      "link": "https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3",
-      "revision": "96180415",
-      "paragraphs": [
-        {
-          "text": "鄧小平於1977年復職，支持恢復高考。在工廠、農村工作多年的青年，再有機會憑考試升讀大學。推動現代化所需的專門人才，因而有了新的培訓途徑。",
-          "breakBefore": false
-        },
-        {
-          "text": "1978年關於真理標準問題的討論，令主張以實踐成效檢驗政策的一派取得更多支持。十二月，中共十一屆三中全會決定把工作重點轉移到現代化建設上。華國鋒仍任黨主席，鄧小平對政策的影響力則日漸增強。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "邓小平",
-      "link": "https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3",
-      "revision": "96180415",
-      "paragraphs": [
-        {
-          "text": "邓小平于1977年复职，支持恢复高考。在工厂、农村工作多年的青年，再有机会凭考试升读大学。推动现代化所需的专门人才，因而有了新的培训途径。",
-          "breakBefore": false
-        },
-        {
-          "text": "1978年关于真理标准问题的讨论，令主张以实践成效检验政策的一派取得更多支持。十二月，中共十一届三中全会决定把工作重点转移到现代化建设上。华国锋仍任党主席，邓小平对政策的影响力则日渐增强。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Deng Xiaoping",
+    "paragraphs": [
+      {
+        "en": "Deng Xiaoping returned to office in 1977 and backed the restoration of competitive university entrance examinations. Candidates who had spent years in factories or villages could again seek qualifications through examination. Modernisation required a supply of trained specialists.",
+        "zh-HK": "鄧小平於1977年復職，支持恢復高考。在工廠、農村工作多年的青年，再有機會憑考試升讀大學。推動現代化所需的專門人才，因而有了新的培訓途徑。",
+        "zh-CN": "邓小平于1977年复职，支持恢复高考。在工厂、农村工作多年的青年，再有机会凭考试升读大学。推动现代化所需的专门人才，因而有了新的培训途径。"
+      },
+      {
+        "en": "In 1978 the debate over practice as the criterion of truth strengthened those who wanted to judge policy by results. The Third Plenary Session of the Eleventh Central Committee in December shifted the party’s emphasis towards modernisation. Hua remained chairman while Deng’s influence over policy grew.",
+        "zh-HK": "1978年關於真理標準問題的討論，令主張以實踐成效檢驗政策的一派取得更多支持。十二月，中共十一屆三中全會決定把工作重點轉移到現代化建設上。華國鋒仍任黨主席，鄧小平對政策的影響力則日漸增強。",
+        "zh-CN": "1978年关于真理标准问题的讨论，令主张以实践成效检验政策的一派取得更多支持。十二月，中共十一届三中全会决定把工作重点转移到现代化建设上。华国锋仍任党主席，邓小平对政策的影响力则日渐增强。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Deng_Xiaoping?oldid=1393548575",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3?oldid=96180415",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3?oldid=96180415"
     }
   }
 ]

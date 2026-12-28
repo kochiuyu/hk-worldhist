@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "The end of Indonesia’s confrontation with Malaysia",
-      "link": "https://en.wikipedia.org/wiki/Konfrontasi",
-      "revision": "1393634883",
-      "paragraphs": [
-        {
-          "text": "Sukarno denounced the formation of Malaysia as a way of preserving British influence. Indonesian incursions into Borneo drew Commonwealth forces into the confrontation. Trade suffered, and Indonesia’s economic crisis made the costs of maintaining military pressure increasingly difficult to meet.",
-          "breakBefore": false
-        },
-        {
-          "text": "After the upheavals of 1965 Suharto and the army gained power in Jakarta. Foreign Minister Adam Malik helped negotiate an agreement with Malaysia in August 1966. Ending confrontation freed resources and opened regular channels of communication between governments that had recently exchanged fire.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "印尼與馬來西亞結束對抗",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E2%80%94%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E5%AF%B9%E6%8A%97",
-      "revision": "92016775",
-      "paragraphs": [
-        {
-          "text": "蘇加諾指馬來西亞的成立是英國維持勢力的手段。印尼軍隊越境進入婆羅洲，引來英聯邦軍隊介入對抗。貿易受損，加上印尼出現經濟危機，政府愈來愈難負擔軍費。",
-          "breakBefore": false
-        },
-        {
-          "text": "1965年政局劇變後，蘇哈圖和軍方在雅加達掌權。外長馬利克參與談判，促成印尼與馬來西亞於1966年八月達成協議。結束對抗既可節省資源，又讓剛交過火的兩國政府恢復日常聯繫。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "印尼与马来西亚结束对抗",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E2%80%94%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E5%AF%B9%E6%8A%97",
-      "revision": "92016775",
-      "paragraphs": [
-        {
-          "text": "苏加诺指马来西亚的成立是英国维持势力的手段。印尼军队越境进入婆罗洲，引来英联邦军队介入对抗。贸易受损，加上印尼出现经济危机，政府愈来愈难负担军费。",
-          "breakBefore": false
-        },
-        {
-          "text": "1965年政局剧变后，苏哈图和军方在雅加达掌权。外长马利克参与谈判，促成印尼与马来西亚于1966年八月达成协议。结束对抗既可节省资源，又让刚交过火的两国政府恢复日常联系。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The end of Indonesia’s confrontation with Malaysia",
+    "paragraphs": [
+      {
+        "en": "Sukarno denounced the formation of Malaysia as a way of preserving British influence. Indonesian incursions into Borneo drew Commonwealth forces into the confrontation. Trade suffered, and Indonesia’s economic crisis made the costs of maintaining military pressure increasingly difficult to meet.",
+        "zh-HK": "蘇加諾指馬來西亞的成立是英國維持勢力的手段。印尼軍隊越境進入婆羅洲，引來英聯邦軍隊介入對抗。貿易受損，加上印尼出現經濟危機，政府愈來愈難負擔軍費。",
+        "zh-CN": "苏加诺指马来西亚的成立是英国维持势力的手段。印尼军队越境进入婆罗洲，引来英联邦军队介入对抗。贸易受损，加上印尼出现经济危机，政府愈来愈难负担军费。"
+      },
+      {
+        "en": "After the upheavals of 1965 Suharto and the army gained power in Jakarta. Foreign Minister Adam Malik helped negotiate an agreement with Malaysia in August 1966. Ending confrontation freed resources and opened regular channels of communication between governments that had recently exchanged fire.",
+        "zh-HK": "1965年政局劇變後，蘇哈圖和軍方在雅加達掌權。外長馬利克參與談判，促成印尼與馬來西亞於1966年八月達成協議。結束對抗既可節省資源，又讓剛交過火的兩國政府恢復日常聯繫。",
+        "zh-CN": "1965年政局剧变后，苏哈托和军方在雅加达掌权。外长马利克参与谈判，促成印尼与马来西亚于1966年八月达成协议。结束对抗既可节省资源，又让刚交过火的两国政府恢复日常联系。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Konfrontasi?oldid=1393634883",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E2%80%94%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E5%AF%B9%E6%8A%97?oldid=92016775",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E2%80%94%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E5%AF%B9%E6%8A%97?oldid=92016775"
     }
   },
   {
-    "en": {
-      "title": "The founding of ASEAN",
-      "link": "https://en.wikipedia.org/wiki/ASEAN",
-      "revision": "1393640641",
-      "paragraphs": [
-        {
-          "text": "Indonesia, Malaysia, the Philippines, Singapore and Thailand signed the Bangkok Declaration on 8 August 1967. War in Vietnam and insurgencies at home made regional stability attractive. Cooperation on education, agriculture and transport offered ways to build trust despite continuing territorial disputes.",
-          "breakBefore": false
-        },
-        {
-          "text": "Regular ministerial meetings allowed governments to consult without surrendering control over foreign policy. In 1976 the Treaty of Amity and Cooperation affirmed peaceful settlement and non-interference. The members took a much larger step towards tariff reduction when they agreed to establish a free trade area in 1992.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "東南亞國家聯盟成立",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%9B%BD%E5%AE%B6%E8%81%94%E7%9B%9F",
-      "revision": "96107132",
-      "paragraphs": [
-        {
-          "text": "1967年八月八日，印尼、馬來西亞、菲律賓、新加坡和泰國簽署《曼谷宣言》。越戰和國內叛亂令各國重視區域穩定。領土爭議雖然持續，各國仍可透過教育、農業和運輸合作培養互信。",
-          "breakBefore": false
-        },
-        {
-          "text": "定期部長會議讓各國磋商，同時保留外交自主權。1976年《東南亞友好合作條約》確認和平解決爭端和互不干涉的原則。至1992年，各國同意設立東盟自由貿易區，在削減關稅方面跨出更大一步。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "东南亚国家联盟成立",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%9B%BD%E5%AE%B6%E8%81%94%E7%9B%9F",
-      "revision": "96107132",
-      "paragraphs": [
-        {
-          "text": "1967年八月八日，印尼、马来西亚、菲律宾、新加坡和泰国签署《曼谷宣言》。越战和国内叛乱令各国重视区域稳定。领土争议虽然持续，各国仍可透过教育、农业和运输合作培养互信。",
-          "breakBefore": false
-        },
-        {
-          "text": "定期部长会议让各国磋商，同时保留外交自主权。1976年《东南亚友好合作条约》确认和平解决争端和互不干涉的原则。至1992年，各国同意设立东盟自由贸易区，在削减关税方面跨出更大一步。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The founding of ASEAN",
+    "paragraphs": [
+      {
+        "en": "Indonesia, Malaysia, the Philippines, Singapore and Thailand signed the Bangkok Declaration on 8 August 1967. War in Vietnam and insurgencies at home made regional stability attractive. Cooperation on education, agriculture and transport offered ways to build trust despite continuing territorial disputes.",
+        "zh-HK": "1967年八月八日，印尼、馬來西亞、菲律賓、新加坡和泰國簽署《曼谷宣言》。越戰和國內叛亂令各國重視區域穩定。領土爭議雖然持續，各國仍可透過教育、農業和運輸合作培養互信。",
+        "zh-CN": "1967年八月八日，印尼、马来西亚、菲律宾、新加坡和泰国签署《曼谷宣言》。越战和国内叛乱令各国重视区域稳定。领土争议虽然持续，各国仍可透过教育、农业和运输合作培养互信。"
+      },
+      {
+        "en": "Regular ministerial meetings allowed governments to consult without surrendering control over foreign policy. In 1976 the Treaty of Amity and Cooperation affirmed peaceful settlement and non-interference. The members took a much larger step towards tariff reduction when they agreed to establish a free trade area in 1992.",
+        "zh-HK": "定期部長會議讓各國磋商，同時保留外交自主權。1976年《東南亞友好合作條約》確認和平解決爭端和互不干涉的原則。至1992年，各國同意設立東盟自由貿易區，在削減關稅方面跨出更大一步。",
+        "zh-CN": "定期部长会议让各国磋商，同时保留外交自主权。1976年《东南亚友好合作条约》确认和平解决争端和互不干涉的原则。至1992年，各国同意设立东盟自由贸易区，在削减关税方面跨出更大一步。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/ASEAN?oldid=1393640641",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%9B%BD%E5%AE%B6%E8%81%94%E7%9B%9F?oldid=96107132",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%9B%BD%E5%AE%B6%E8%81%94%E7%9B%9F?oldid=96107132"
     }
   }
 ]

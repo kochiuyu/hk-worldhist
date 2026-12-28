@@ -1,136 +1,42 @@
 [
   {
-    "en": {
-      "title": "First Intifada",
-      "link": "https://en.wikipedia.org/wiki/First_Intifada",
-      "revision": "1393345577",
-      "paragraphs": [
-        {
-          "text": "The First Intifada, also known as the First Palestinian Intifada, was a sustained uprising involving violent and non-violent protests, acts of civil disobedience, riots, and terrorist attacks carried out by Palestinian civilians and militants in the Israeli-occupied Palestinian territories and Israel. It was motivated by collective Palestinian frustration over Israel's military occupation of the West Bank and the Gaza Strip as it approached a twenty-year mark, having begun in the wake of the 1967 Arab–Israeli War. The uprising lasted from December 1987 until the Madrid Conference of 1991, though some date its conclusion to 1993, the year the Oslo Accords were signed.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Intifada began on 9 December 1987 in the Jabalia refugee camp after an Israeli truck driver collided with parked civilian vehicles, killing four Palestinian workers, three of whom were from the refugee camp. Palestinians charged that the collision was a deliberate response for the killing of an Israeli in Gaza days earlier. Israel denied that the crash, which came at time of heightened tensions, was intentional or coordinated. The Palestinian response was characterized by protests, civil disobedience, and strikes, with excessive violence in response from Israeli security forces. There was graffiti, barricading, and widespread throwing of stones and Molotov cocktails at the Israeli army and its infrastructure within the West Bank and Gaza Strip. These contrasted with civil efforts including general strikes, boycotts of Israeli Civil Administration institutions in the Gaza Strip and the West Bank, an economic boycott consisting of refusal to work in Israeli settlements on Israeli products, refusal to pay taxes, and refusal to drive Palestinian cars with Israeli licenses.",
-          "breakBefore": false
-        },
-        {
-          "text": "Israel deployed some 80,000 soldiers in response. Israeli countermeasures, which initially included the use of live rounds frequently in cases of riots, were criticized by Human Rights Watch as disproportionate, in addition to Israel's excessive use of lethal force. In the first 13 months, 332 Palestinians and 12 Israelis were killed. Images of soldiers beating adolescents with clubs then led to the adoption of firing semi-lethal plastic bullets. During the whole six-year intifada, the Israeli army killed at least 1,087 Palestinians, of which 240 were children.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Israeli Labor Party's Yitzhak Rabin, then Defense Minister, added deportations in August 1985 to Israel's \"Iron Fist\" policy of cracking down on Palestinian nationalism. This, which led to 50 deportations in the following four years, was accompanied by economic integration and increasing Israeli settlements, such that the Jewish settler population in the West Bank alone nearly doubled from 35,000 in 1984 to 64,000 in 1988, reaching 130,000 by the mid-nineties. Referring to the developments, Israeli minister of Economics and Finance, Gad Ya'acobi, stated that \"a creeping process of de facto annexation\" contributed to a growing militancy in Palestinian society.",
-          "breakBefore": true
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "第一次巴勒斯坦大起義",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%B7%B4%E5%8B%92%E6%96%AF%E5%9D%A6%E5%A4%A7%E8%B5%B7%E7%BE%A9",
-      "revision": "88096982",
-      "paragraphs": [
-        {
-          "text": "第一次巴勒斯坦大起義（英語：First Palestinian Intifada，亦作第一次大起義），指自1987年起由巴勒斯坦人發起的一系列反對以色列長期的軍事佔領的抗議，有時也包含暴動。起義大部分行動自1987年起到1991年馬德里會議截止，部分行動延續到1993年奧斯陸協議簽署前。",
-          "breakBefore": false
-        },
-        {
-          "text": "起因於1987年12月9日一輛猶太人的卡車闖入北加沙省的“加伯利亞難民營”，壓死4名巴勒斯坦人，之後暴動迅速漫延到加薩、約旦河西岸地區和東耶路撒冷等地。",
-          "breakBefore": false
-        },
-        {
-          "text": "加沙的巴勒斯坦人怒火中燒，走上街頭，展開與以色列當局持續數年的對抗。巴勒斯坦解放組織總部當時設在突尼斯（流亡政府），脱離巴解的“哈馬斯”組織被猜測為幕後指揮者。在那次起義中，巴勒斯坦人創造出以“冷兵器”向以色列示威的鬥爭方式，即以青少年在街頭投擲石塊、自制燃燒瓶與現代武裝的軍警對抗；採用遊行、罷工、抵制美國和以色列貨物等和平方式，不與佔領當局合作。1988年2月3日，以色列關閉了約旦河西岸的所有學校。",
-          "breakBefore": false
-        },
-        {
-          "text": "這次起義到1993年奧斯陸協議簽署，巴勒斯坦自治政府成立之後才告一段落，但巴勒斯坦人反抗以色列的統治並未結束。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "第一次巴勒斯坦大起义",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%B7%B4%E5%8B%92%E6%96%AF%E5%9D%A6%E5%A4%A7%E8%B5%B7%E7%BE%A9",
-      "revision": "88096982",
-      "paragraphs": [
-        {
-          "text": "第一次巴勒斯坦大起义（英语：First Palestinian Intifada，亦作第一次大起义），指自1987年起由巴勒斯坦人发起的一系列反对以色列长期的军事占领的抗议，有时也包含暴动。起义大部分行动自1987年起到1991年马德里会议截止，部分行动延续到1993年奥斯陆协议签署前。",
-          "breakBefore": false
-        },
-        {
-          "text": "起因于1987年12月9日一辆犹太人的卡车闯入北加沙省的“加伯利亚难民营”，压死4名巴勒斯坦人，之后暴动迅速漫延到加萨、约旦河西岸地区和东耶路撒冷等地。",
-          "breakBefore": false
-        },
-        {
-          "text": "加沙的巴勒斯坦人怒火中烧，走上街头，展开与以色列当局持续数年的对抗。巴勒斯坦解放组织总部当时设在突尼斯（流亡政府），脱离巴解的“哈马斯”组织被猜测为幕后指挥者。在那次起义中，巴勒斯坦人创造出以“冷兵器”向以色列示威的斗争方式，即以青少年在街头投掷石块、自制燃烧瓶与现代武装的军警对抗；采用游行、罢工、抵制美国和以色列货物等和平方式，不与占领当局合作。1988年2月3日，以色列关闭了约旦河西岸的所有学校。",
-          "breakBefore": false
-        },
-        {
-          "text": "这次起义到1993年奥斯陆协议签署，巴勒斯坦自治政府成立之后才告一段落，但巴勒斯坦人反抗以色列的统治并未结束。",
-          "breakBefore": false
-        }
-      ]
+    "topic": "First Intifada",
+    "paragraphs": [
+      {
+        "en": "In December 1987 protests spread from Gaza across the occupied territories. Local committees organised strikes, boycotts and alternative schooling during closures. Young demonstrators threw stones at soldiers. Israeli forces used curfews, arrests and lethal force. Daily civilian life became central to the contest over occupation.",
+        "zh-HK": "1987年十二月，抗議從加沙蔓延至其他被佔地區。地方委員會組織罷工、抵制貨物，並在學校關閉期間另行安排教學。青年向士兵投石，以軍實施宵禁、拘捕示威者，並使用致命武力。居民日常生活成為反抗佔領的重要一環。",
+        "zh-CN": "1987年十二月，抗议从加沙蔓延至其他被占地区。地方委员会组织罢工、抵制货物，并在学校关闭期间另行安排教学。青年向士兵投石，以军实施宵禁、拘捕示威者，并使用致命武力。居民日常生活成为反抗占领的重要一环。"
+      },
+      {
+        "en": "The uprising demonstrated that resistance could be organised inside the territories as well as by leaders in exile. It raised the costs of direct rule for Israel and pressed the PLO to show that diplomacy could secure tangible changes.",
+        "zh-HK": "起義顯示流亡領袖以外，佔領區內的居民也有組織抵抗的能力。以色列直接管治的代價上升，巴解組織也面對壓力，須證明外交途徑能改善居民處境。",
+        "zh-CN": "起义显示流亡领袖以外，占领区内的居民也有组织抵抗的能力。以色列直接管治的代价上升，巴解组织也面对压力，须证明外交途径能改善居民处境。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/First_Intifada?oldid=1393345577",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%B7%B4%E5%8B%92%E6%96%AF%E5%9D%A6%E5%A4%A7%E8%B5%B7%E7%BE%A9?oldid=88096982",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%B7%B4%E5%8B%92%E6%96%AF%E5%9D%A6%E5%A4%A7%E8%B5%B7%E7%BE%A9?oldid=88096982"
     }
   },
   {
-    "en": {
-      "title": "Oslo Accords",
-      "link": "https://en.wikipedia.org/wiki/Oslo_Accords",
-      "revision": "1390031876",
-      "paragraphs": [
-        {
-          "text": "The Oslo Accords are a pair of interim agreements between Israel and the Palestine Liberation Organization (PLO): the Oslo I Accord, signed in Washington, D.C., in 1993; and the Oslo II Accord, signed in Taba, Egypt, in 1995. They marked the start of the Oslo process, a peace process aimed at achieving a peace treaty based on Resolution 242 and Resolution 338 of the United Nations Security Council. The Oslo process began after secret negotiations in Oslo, Norway, resulting in both the recognition of Israel by the PLO and the recognition by Israel of the PLO as the representative of the Palestinian people and as a partner in bilateral negotiations.",
-          "breakBefore": false
-        },
-        {
-          "text": "Among the notable outcomes of the Oslo Accords was the creation of the Palestinian Authority, which was tasked with the responsibility of conducting limited Palestinian self-governance over parts of the West Bank and the Gaza Strip; and the international acknowledgement of the PLO as Israel's partner in permanent-status negotiations about any remaining issues revolving around the Israeli–Palestinian conflict. Bilateral dialogue stems from questions related to the international border between Israel and a future Palestinian state: negotiations for this subject are centered around Israeli settlements, the status of Jerusalem, Israel's maintenance of control over security following the establishment of Palestinian autonomy, and the Palestinian right of return. The Oslo Accords did not create a definite Palestinian state.",
-          "breakBefore": false
-        },
-        {
-          "text": "A large portion of the Palestinian population, including various Palestinian militant groups, staunchly opposed the Oslo Accords; Palestinian-American academic Edward Said described them as a \"Palestinian Versailles\". The peace process was strained by the Cave of the Patriarchs massacre as well as by Hamas and Palestinian Islamic Jihad suicide bombings and attacks. Far-right Israelis also opposed the Oslo Accords, and Israeli prime minister Yitzhak Rabin was assassinated in 1995 by a right-wing Israeli extremist for signing them.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Oslo Accords are based on the 1978 Camp David Accords and therefore show considerable similarity to those Accords. The Camp David's \"Framework for Peace in the Middle East\" envisioned autonomy for the local, and only for the local, (Palestinian) inhabitants of West Bank and Gaza. At the time, there lived some 7,400 settlers in the West Bank (excluding East Jerusalem), and 500 in Gaza, with the number in the West Bank, however, rapidly growing. As Israel regarded the PLO as a terrorist organization, it refused to talk with the sole representative of the Palestinian people. Instead, Israel preferred to negotiate with Egypt and Jordan, and \"elected representatives of the inhabitants of the West Bank and Gaza\".",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "奧斯陸協議",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%96%AF%E9%99%B8%E5%8D%94%E8%AD%B0",
-      "revision": "95087863",
-      "paragraphs": [
-        {
-          "text": "《奧斯陸協議》，指1993年8月20日以色列總理拉賓和巴勒斯坦解放組織主席阿拉法特在挪威首都奧斯陸秘密會面後，由美國促成的和平協議。此後的9月13日，雙方於美國白宮草坪簽署了《臨時自治安排原則宣言》，被認為是以巴衝突數十年後和平進程中的里程碑。",
-          "breakBefore": false
-        },
-        {
-          "text": "根據該協議，巴勒斯坦民族權力機構得以建立。巴勒斯坦民族權力機構負責管理巴勒斯坦的領土。協議還要求以色列國防軍從加沙地帶和約旦河西岸部分地區撤軍。巴解組織承認以色列國並承諾拒絕暴力，以色列承認巴解組織是巴勒斯坦人民的代表。阿拉法特被允許返回巴勒斯坦。過渡期為期五年，在此期間雙方計劃再談判解決剩下的問題並達成永久協議。",
-          "breakBefore": false
-        },
-        {
-          "text": "但在協議簽署後兩年，拉賓遭以色列右翼激進分子刺殺，其後巴解組織亦連續發動針對以色列的襲擊事件，街頭衝突逐漸演變成雙方武裝對抗，奧斯陸協議的執行遭無限期擱置，現已名存實亡。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "奥斯陆协议",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%96%AF%E9%99%B8%E5%8D%94%E8%AD%B0",
-      "revision": "95087863",
-      "paragraphs": [
-        {
-          "text": "《奥斯陆协议》，指1993年8月20日以色列总理拉宾和巴勒斯坦解放组织主席阿拉法特在挪威首都奥斯陆秘密会面后，由美国促成的和平协议。此后的9月13日，双方于美国白宫草坪签署了《临时自治安排原则宣言》，被认为是以巴冲突数十年后和平进程中的里程碑。",
-          "breakBefore": false
-        },
-        {
-          "text": "根据该协议，巴勒斯坦民族权力机构得以建立。巴勒斯坦民族权力机构负责管理巴勒斯坦的领土。协议还要求以色列国防军从加沙地带和约旦河西岸部分地区撤军。巴解组织承认以色列国并承诺拒绝暴力，以色列承认巴解组织是巴勒斯坦人民的代表。阿拉法特被允许返回巴勒斯坦。过渡期为期五年，在此期间双方计划再谈判解决剩下的问题并达成永久协议。",
-          "breakBefore": false
-        },
-        {
-          "text": "但在协议签署后两年，拉宾遭以色列右翼激进分子刺杀，其后巴解组织亦连续发动针对以色列的袭击事件，街头冲突逐渐演变成双方武装对抗，奥斯陆协议的执行遭无限期搁置，现已名存实亡。",
-          "breakBefore": false
-        }
-      ]
+    "topic": "The Oslo Accords",
+    "paragraphs": [
+      {
+        "en": "In September 1993 the PLO recognised Israel’s right to exist in peace and security. Israel recognised the PLO as the representative of the Palestinian people. The Oslo Declaration of Principles provided for interim self-government. Recognition of a representative left Palestinian statehood open.",
+        "zh-HK": "1993年九月，巴解組織承認以色列在和平與安全中生存的權利，以色列承認巴解組織代表巴勒斯坦人民。《奧斯陸原則宣言》訂出過渡自治安排。承認談判代表後，巴勒斯坦建國問題仍待解決。",
+        "zh-CN": "1993年九月，巴解组织承认以色列在和平与安全中生存的权利，以色列承认巴解组织代表巴勒斯坦人民。《奥斯陆原则宣言》订出过渡自治安排。承认谈判代表后，巴勒斯坦建国问题仍待解决。"
+      },
+      {
+        "en": "The Palestinian Authority assumed responsibilities in parts of Gaza and the West Bank. Borders, Jerusalem, settlements and refugees awaited final talks. Settlement expansion, attacks on civilians and the assassination of Israeli Prime Minister Rabin in 1995 eroded trust. Talks at Camp David in 2000 ended without agreement.",
+        "zh-HK": "巴勒斯坦民族權力機構接管加沙和約旦河西岸部分地區的行政事務。邊界、耶路撒冷、定居點和難民問題留待最終談判。定居點擴展、平民遇襲和1995年以色列總理拉賓遇刺削弱互信。2000年戴維營會談無果而終。",
+        "zh-CN": "巴勒斯坦民族权力机构接管加沙和约旦河西岸部分地区的行政事务。边界、耶路撒冷、定居点和难民问题留待最终谈判。定居点扩展、平民遇袭和1995年以色列总理拉宾遇刺削弱互信。2000年戴维营会谈无果而终。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Oslo_Accords?oldid=1390031876",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%96%AF%E9%99%B8%E5%8D%94%E8%AD%B0?oldid=95087863",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%96%AF%E9%99%B8%E5%8D%94%E8%AD%B0?oldid=95087863"
     }
   }
 ]

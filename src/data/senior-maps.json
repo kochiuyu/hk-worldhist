@@ -433,7 +433,7 @@
         "type": "site",
         "label": {
           "en": "Suez",
-          "zh-HK": "蘇伊士",
+          "zh-HK": "蘇彝士",
           "zh-CN": "苏伊士"
         },
         "x": 158.6,
@@ -713,7 +713,7 @@
     "title": {
       "en": "Science, health and international exchange",
       "zh-HK": "科學、衞生與國際交流",
-      "zh-CN": "科学、衞生与国际交流"
+      "zh-CN": "科学、卫生与国际交流"
     },
     "paths": [],
     "points": [
@@ -1713,7 +1713,7 @@
         "type": "site",
         "label": {
           "en": "Suez",
-          "zh-HK": "蘇伊士",
+          "zh-HK": "蘇彝士",
           "zh-CN": "苏伊士"
         },
         "x": 158.6,
@@ -2108,8 +2108,8 @@
     "id": "case-health",
     "title": {
       "en": "European research centres and CERN",
-      "zh-HK": "歐洲研究中心與歐洲核子研究中心",
-      "zh-CN": "欧洲研究中心与欧洲核子研究中心"
+      "zh-HK": "歐洲研究中心與歐洲核子研究組織",
+      "zh-CN": "欧洲研究中心与欧洲核子研究组织"
     },
     "base": "central",
     "points": [

@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Yuan Shikai",
-      "link": "https://en.wikipedia.org/wiki/Yuan_Shikai",
-      "revision": "1392817047",
-      "paragraphs": [
-        {
-          "text": "In the parliamentary elections of 1912–13 the Kuomintang emerged as the largest party. Song Jiaoren hoped a cabinet responsible to parliament would restrain the president. His assassination in March 1913 removed a leader capable of organising such a cabinet. Suspicion fell on Yuan’s circle, although his personal responsibility remains disputed.",
-          "breakBefore": false
-        },
-        {
-          "text": "Yuan secured a foreign reorganisation loan without parliamentary approval. With funds to pay troops he defeated the Second Revolution, expelled Kuomintang legislators and deprived parliament of a quorum.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "袁世凱",
-      "link": "https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%AF",
-      "revision": "96013490",
-      "paragraphs": [
-        {
-          "text": "1912至1913年的國會選舉中，國民黨成為第一大黨。宋教仁主張組成向國會負責的內閣，以制衡總統。1913年三月宋遇刺身亡，國民黨失去主持組閣的人選。輿論懷疑袁世凱身邊的人涉案，袁是否親自下令仍有爭議。",
-          "breakBefore": false
-        },
-        {
-          "text": "袁未經國會批准便向外國銀行團借取善後大借款。有了軍費，他得以鎮壓二次革命，繼而取消國民黨議員資格，使國會不足法定人數開會。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "袁世凯",
-      "link": "https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%AF",
-      "revision": "96013490",
-      "paragraphs": [
-        {
-          "text": "1912至1913年的国会选举中，国民党成为第一大党。宋教仁主张组成向国会负责的内阁，以制衡总统。1913年三月宋遇刺身亡，国民党失去主持组阁的人选。舆论怀疑袁世凯身边的人涉案，袁是否亲自下令仍有争议。",
-          "breakBefore": false
-        },
-        {
-          "text": "袁未经国会批准便向外国银行团借取善后大借款。有了军费，他得以镇压二次革命，继而取消国民党议员资格，使国会不足法定人数开会。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Yuan Shikai",
+    "paragraphs": [
+      {
+        "en": "In the parliamentary elections of 1912–13 the Kuomintang emerged as the largest party. Song Jiaoren hoped a cabinet responsible to parliament would restrain the president. His assassination in March 1913 removed a leader capable of organising such a cabinet. Suspicion fell on Yuan’s circle, although his personal responsibility remains disputed.",
+        "zh-HK": "1912至1913年的國會選舉中，國民黨成為第一大黨。宋教仁主張組成向國會負責的內閣，以制衡總統。1913年三月宋遇刺身亡，國民黨失去主持組閣的人選。輿論懷疑袁世凱身邊的人涉案，袁是否親自下令仍有爭議。",
+        "zh-CN": "1912至1913年的国会选举中，国民党成为第一大党。宋教仁主张组成向国会负责的内阁，以制衡总统。1913年三月宋遇刺身亡，国民党失去主持组阁的人选。舆论怀疑袁世凯身边的人涉案，袁是否亲自下令仍有争议。"
+      },
+      {
+        "en": "Yuan secured a foreign reorganisation loan without parliamentary approval. With funds to pay troops he defeated the Second Revolution, expelled Kuomintang legislators and deprived parliament of a quorum.",
+        "zh-HK": "袁未經國會批准便向外國銀行團借取善後大借款。有了軍費，他得以鎮壓二次革命，繼而取消國民黨議員資格，使國會不足法定人數開會。",
+        "zh-CN": "袁未经国会批准便向外国银行团借取善后大借款。有了军费，他得以镇压二次革命，继而取消国民党议员资格，使国会不足法定人数开会。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Yuan_Shikai?oldid=1392817047",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%AF?oldid=96013490",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%AF?oldid=96013490"
     }
   },
   {
-    "en": {
-      "title": "Warlord Era",
-      "link": "https://en.wikipedia.org/wiki/Warlord_Era",
-      "revision": "1389874471",
-      "paragraphs": [
-        {
-          "text": "Yuan’s attempt to become emperor provoked armed opposition in Yunnan in December 1915. He abandoned the monarchy shortly before his death in June 1916. Beiyang commanders then competed for control of the government in Beijing, whose international recognition helped its holders negotiate loans.",
-          "breakBefore": false
-        },
-        {
-          "text": "A provincial commander could collect taxes locally and use the proceeds to keep troops loyal. A cabinet in Beijing could issue orders more easily than it could deprive that commander of revenue. This helps explain why changes of president rarely restored national unity.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "北洋軍閥",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%86%9B%E9%98%80",
-      "revision": "94658176",
-      "paragraphs": [
-        {
-          "text": "袁世凱稱帝引起反對，雲南於1915年十二月起兵護國。袁被迫取消帝制，翌年六月病逝。北洋各派將領隨即爭奪北京政府的控制權，因為掌握獲國際承認的中央政府，有利於向外舉債。",
-          "breakBefore": false
-        },
-        {
-          "text": "地方軍事首領可以就地徵稅，用稅款發餉以維繫軍心。北京內閣容易發出命令，卻難以截斷地方軍隊的財源。總統雖然屢次更替，國家仍難以統一。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "北洋军阀",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%86%9B%E9%98%80",
-      "revision": "94658176",
-      "paragraphs": [
-        {
-          "text": "袁世凯称帝引起反对，云南于1915年十二月起兵护国。袁被迫取消帝制，翌年六月病逝。北洋各派将领随即争夺北京政府的控制权，因为掌握获国际承认的中央政府，有利于向外举债。",
-          "breakBefore": false
-        },
-        {
-          "text": "地方军事首领可以就地征税，用税款发饷以维系军心。北京内阁容易发出命令，却难以截断地方军队的财源。总统虽然屡次更替，国家仍难以统一。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Warlord Era",
+    "paragraphs": [
+      {
+        "en": "Yuan’s attempt to become emperor provoked armed opposition in Yunnan in December 1915. He abandoned the monarchy shortly before his death in June 1916. Beiyang commanders then competed for control of the government in Beijing, whose international recognition helped its holders negotiate loans.",
+        "zh-HK": "袁世凱稱帝引起反對，雲南於1915年十二月起兵護國。袁被迫取消帝制，1916年六月病逝。北洋各派將領隨即爭奪北京政府的控制權，因為掌握獲國際承認的中央政府，有利於向外舉債。",
+        "zh-CN": "袁世凯称帝引起反对，云南于1915年十二月起兵护国。袁被迫取消帝制，1916年六月病逝。北洋各派将领随即争夺北京政府的控制权，因为掌握获国际承认的中央政府，有利于向外举债。"
+      },
+      {
+        "en": "A provincial commander could collect taxes locally and use the proceeds to keep troops loyal. A cabinet in Beijing could issue orders more easily than it could deprive that commander of revenue. This helps explain why changes of president rarely restored national unity.",
+        "zh-HK": "地方軍事首領可以就地徵稅，用稅款發餉以維繫軍心。北京內閣容易發出命令，卻難以截斷地方軍隊的財源。總統雖然屢次更替，國家仍難以統一。",
+        "zh-CN": "地方军事首领可以就地征税，用税款发饷以维系军心。北京内阁容易发出命令，却难以截断地方军队的财源。总统虽然屡次更替，国家仍难以统一。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Warlord_Era?oldid=1389874471",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%86%9B%E9%98%80?oldid=94658176",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E5%86%9B%E9%98%80?oldid=94658176"
     }
   }
 ]

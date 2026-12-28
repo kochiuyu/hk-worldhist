@@ -1,200 +1,58 @@
 [
   {
-    "en": {
-      "title": "World Health Organization",
-      "link": "https://en.wikipedia.org/wiki/World_Health_Organization",
-      "revision": "1392707124",
-      "paragraphs": [
-        {
-          "text": "The World Health Organization (WHO) is a specialized agency of the United Nations (UN) which coordinates responses to international public health issues and emergencies. It is headquartered in Geneva, Switzerland, and has six regional offices and 150 field offices worldwide. Only sovereign states are eligible to join, and it is the largest intergovernmental health organization at the international level.",
-          "breakBefore": false
-        },
-        {
-          "text": "Arcot Ramaswamy Mudaliar, the first president of the UN Economic and Social Council (ECOSOC) in 1946, played a central role in founding the World Health Organization (WHO). Under his presidency, ECOSOC initiated the international conference that established the WHO as a specialized UN agency.",
-          "breakBefore": true
-        },
-        {
-          "text": "The International Sanitary Conferences (ISC), the first of which was held on 23 June 1851, were a series of conferences that took place until 1938, about 87 years. The first conference, in Paris, was almost solely concerned with cholera, which would remain the disease of major concern for the ISC for most of the 19th century. With the cause, origin, and communicability of many epidemic diseases still uncertain and a matter of scientific argument, international agreement on appropriate measures was difficult to reach. Seven of these international conferences, spanning 41 years, were convened before any resulted in a multi-state international agreement. The seventh conference, in Venice in 1892, finally resulted in a convention. It was concerned only with the sanitary control of shipping traversing the Suez Canal, and was an effort to guard against importation of cholera.",
-          "breakBefore": false
-        },
-        {
-          "text": "During the 1945 United Nations Conference on International Organization, Szeming Sze, a delegate from the Republic of China, conferred with Norwegian and Brazilian delegates on creating an international health organization under the auspices of the new United Nations. After failing to get a resolution passed on the subject, Alger Hiss, the secretary general of the conference, recommended using a declaration to establish such an organization. Sze and other delegates lobbied and a declaration passed calling for an international conference on health. The use of the word \"world\", rather than \"international\", emphasized the truly global nature of what the organization was seeking to achieve. The constitution of the World Health Organization was signed by all 51 countries of the United Nations, and by 10 other countries, on 22 July 1946. It thus became the first specialized agency of the United Nations to which every member subscribed. Its constitution formally came into force on the first World Health Day on 7 April 1948, when it was ratified by the 26th member state. The WHO formally began its work on 1 September 1948.",
-          "breakBefore": true
-        }
-      ]
+    "topic": "UNICEF",
+    "paragraphs": [
+      {
+        "en": "In December 1946 the General Assembly created an emergency fund for children facing hunger and illness after the Second World War. War damage had disrupted milk supplies, transport and local welfare offices. UNICEF could buy supplies internationally and distribute them through governments and relief organisations, including in former enemy countries.",
+        "zh-HK": "1946年十二月，聯合國大會設立兒童緊急救援基金，援助二戰後面對飢餓和疾病的兒童。戰爭破壞了牛奶供應、運輸和地方福利服務。基金可從各國採購物資，經政府和救援團體分發，援助範圍包括昔日敵國的兒童。",
+        "zh-CN": "1946年十二月，联合国大会设立儿童紧急救援基金，援助二战后面对饥饿和疾病的儿童。战争破坏了牛奶供应、运输和地方福利服务。基金可从各国采购物资，经政府和救援团体分发，援助范围包括昔日敌国的儿童。"
+      },
+      {
+        "en": "In 1953 the UN made UNICEF permanent. Assistance increasingly supported continuing services for mothers and children in poorer countries. The familiar initials survived the change of name, preserving a reminder of the fund’s emergency origins.",
+        "zh-HK": "1953年，聯合國把兒童基金會列為常設機構，逐漸加強支援貧困國家的長期婦幼服務。英文名稱雖有改動，仍沿用UNICEF這個簡稱，保留了戰後緊急救援的歷史痕跡。",
+        "zh-CN": "1953年，联合国把儿童基金会列为常设机构，逐渐加强支援贫困国家的长期妇幼服务。英文名称虽有改动，仍沿用UNICEF这个简称，保留了战后紧急救援的历史痕迹。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/UNICEF?oldid=1391472125",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%84%BF%E7%AB%A5%E5%9F%BA%E9%87%91%E4%BC%9A?oldid=95739474",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%84%BF%E7%AB%A5%E5%9F%BA%E9%87%91%E4%BC%9A?oldid=95739474"
     },
-    "zh-HK": {
-      "title": "世界衞生組織",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87",
-      "revision": "95997611",
-      "paragraphs": [
-        {
-          "text": "世界衞生組織是聯合國可持續發展集團中的一員，其前身為隸屬國際聯盟的衞生組織。",
-          "breakBefore": false
-        },
-        {
-          "text": "是指不具備主權和外交權的殖民地可以由負責其外交事務的會員國申請，成為它的副會員。二個副會員，分別是波多黎各及托克勞羣島。",
-          "breakBefore": false
-        },
-        {
-          "text": "指一個政治實體提出會籍申請以後，在這個申請沒有經過世界衞生組織的組織法、程序接納之前，由世界衞生組織的總幹事考慮工作實際需要，可以邀請這些提出申請的政治實體，作為世界衞生大會的觀察員參加會議。世界衞生組織中的觀察員資格包括主權國家、準主權國家及非政府組織，沒有投票權及人事分配權，每年僅可參與一週的世界衞生大會，無法取得關於世衞的重要文件。",
-          "breakBefore": false
-        },
-        {
-          "text": "聯合國的觀察組織紅十字國際委員會及紅十字會與紅新月會國際聯合會也和世界衞生組織有官方關係，為觀察員。在世界衞生大會中，其座位和其他非營利組織在一起。",
-          "breakBefore": false
-        },
-        {
-          "text": "世界衞生大會是世衞組織的最高權力機構，每年在5月在日內瓦總部召開。主要任務是審議世界衞生組織總幹事的工作報告、規劃預算、接納新會員國和討論其他重要議題。",
-          "breakBefore": false
-        },
-        {
-          "text": "執行委員會是世界衞生大會的執行機構，負責執行大會的決議、政策和委託的任務，它是由32位有資格的衞生領域的技術專家組成，每位成員均由其所在的成員國選派，由世界衞生大會批准，任期三年，每年改選三分之一。根據世界衞生組織的君子協定，聯合國安理會5個常任理事國是必然的執委成員國，但席位第三年後輪空一年。",
-          "breakBefore": false
-        },
-        {
-          "text": "常設機構秘書處，下設非洲、美洲、歐洲、東地中海、東南亞、西太平洋6個地區辦事處。",
-          "breakBefore": false
-        },
-        {
-          "text": "世衞組織主要有兩個資金來源：會員國繳納評定會費（國家會費）和會員國及其他夥伴自願捐款。",
-          "breakBefore": false
-        },
-        {
-          "text": "評定會費按一國國內生產總值的百分比（該百分比由聯合國大會商定）計算。會員國每兩年在世界衞生大會上批准一次。它們在總預算中所佔的比例不到20%。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "世界衞生组织",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87",
-      "revision": "95997611",
-      "paragraphs": [
-        {
-          "text": "世界衞生组织是联合国可持续发展集团中的一员，其前身为隶属国际联盟的衞生组织。",
-          "breakBefore": false
-        },
-        {
-          "text": "是指不具备主权和外交权的殖民地可以由负责其外交事务的会员国申请，成为它的副会员。二个副会员，分别是波多黎各及托克劳群岛。",
-          "breakBefore": false
-        },
-        {
-          "text": "指一个政治实体提出会籍申请以后，在这个申请没有经过世界衞生组织的组织法、程序接纳之前，由世界衞生组织的总干事考虑工作实际需要，可以邀请这些提出申请的政治实体，作为世界衞生大会的观察员参加会议。世界衞生组织中的观察员资格包括主权国家、准主权国家及非政府组织，没有投票权及人事分配权，每年仅可参与一周的世界衞生大会，无法取得关于世衞的重要文件。",
-          "breakBefore": false
-        },
-        {
-          "text": "联合国的观察组织红十字国际委员会及红十字会与红新月会国际联合会也和世界衞生组织有官方关系，为观察员。在世界衞生大会中，其座位和其他非营利组织在一起。",
-          "breakBefore": false
-        },
-        {
-          "text": "世界衞生大会是世衞组织的最高权力机构，每年在5月在日内瓦总部召开。主要任务是审议世界衞生组织总干事的工作报告、规划预算、接纳新会员国和讨论其他重要议题。",
-          "breakBefore": false
-        },
-        {
-          "text": "执行委员会是世界衞生大会的执行机构，负责执行大会的决议、政策和委托的任务，它是由32位有资格的衞生领域的技术专家组成，每位成员均由其所在的成员国选派，由世界衞生大会批准，任期三年，每年改选三分之一。根据世界衞生组织的君子协定，联合国安理会5个常任理事国是必然的执委成员国，但席位第三年后轮空一年。",
-          "breakBefore": false
-        },
-        {
-          "text": "常设机构秘书处，下设非洲、美洲、欧洲、东地中海、东南亚、西太平洋6个地区办事处。",
-          "breakBefore": false
-        },
-        {
-          "text": "世衞组织主要有两个资金来源：会员国缴纳评定会费（国家会费）和会员国及其他伙伴自愿捐款。",
-          "breakBefore": false
-        },
-        {
-          "text": "评定会费按一国国内生产总值的百分比（该百分比由联合国大会商定）计算。会员国每两年在世界衞生大会上批准一次。它们在总预算中所占的比例不到20%。",
-          "breakBefore": false
-        }
-      ]
+    "document": {
+      "link": "https://www.unicef.org/history",
+      "label": {
+        "en": "UNICEF’s institutional history",
+        "zh-HK": "聯合國兒童基金會的發展歷程",
+        "zh-CN": "联合国儿童基金会的发展历程"
+      }
     }
   },
   {
-    "en": {
-      "title": "UNICEF",
-      "link": "https://en.wikipedia.org/wiki/UNICEF",
-      "revision": "1391472125",
-      "paragraphs": [
-        {
-          "text": "The United Nations Children's Fund, commonly known as UNICEF and originally the United Nations International Children's Emergency Fund, is an agency of the United Nations responsible for providing humanitarian and developmental aid to children worldwide. The organization is one of the most widely known and visible social welfare entities globally, operating in 192 countries and territories. UNICEF's activities include providing immunizations and disease prevention, administering treatment for children and mothers with HIV, making childhood and maternal nutrition, improving sanitation, promoting education, and providing emergency relief in response to disasters.",
-          "breakBefore": false
-        },
-        {
-          "text": "UNICEF is the successor of the United Nations International Children's Emergency Fund, and was created on 11 December 1946, in New York, by the United Nations Relief Rehabilitation Administration to provide immediate relief to children and mothers affected by World War II. The same year, the United Nations General Assembly established UNICEF to further institutionalize post-war relief work. In 1950, its mandate was extended to address the long-term needs of children and women, particularly in developing countries. In 1953, the organization became a permanent part of the United Nations System, and its name was changed to United Nations Children's Fund, though it retains the UNICEF acronym.",
-          "breakBefore": false
-        },
-        {
-          "text": "At the 1948 dissolution of the United Nations Relief and Rehabilitation Administration (UNRRA), Rajchman proposed to use its residual funds for a child-feeding program beneficiary of US funding. The organization was created by resolution 57(I) of the United Nations General Assembly on 11 December 1946 and named United Nations International Children's Emergency Fund (UNICEF). As its first chairman, Rajchman chose Maurice Pate of the Commission for Relief in Belgium to direct the agency and \"to think about organizing an action, a fund for the benefit of children, war victims chiefly.\" Rajchman, as head of a special UN subcommittee and with the support of La Guardia, Herbert Hoover and Maurice Pate, presented the resolution to the General assembly. From a temporary emergency relief agency in 1946 providing food and clothing to children and mothers displaced by World War II, the agency became a permanent UN Organization in 1953, and extended its efforts toward general programs of children welfare.",
-          "breakBefore": true
-        },
-        {
-          "text": "Many people in developed countries first hear about UNICEF's work through the activities of one of the 36 national committees for UNICEF. These non-governmental organizations (NGOs) are primarily responsible for fundraising, selling UNICEF greeting cards and products, creating private and public partnerships, advocating for children's rights, and providing other support. The US Fund for UNICEF is the oldest of the national committees, founded in 1946.",
-          "breakBefore": true
-        }
-      ]
+    "topic": "World Health Organization",
+    "paragraphs": [
+      {
+        "en": "Governments signed the constitution of the World Health Organization in 1946. It came into force on 7 April 1948. Its broad understanding of health included physical, mental and social well-being. A permanent agency could help governments compare national statistics and agree on standards for international reporting.",
+        "zh-HK": "各國於1946年簽署《世界衞生組織憲章》，1948年四月七日生效。世界衞生組織（世衞）對健康的理解涵蓋身體、精神和社會生活各方面。常設機構可協助各國比較統計資料，議定國際通報標準。",
+        "zh-CN": "各国于1946年签署《世界卫生组织组织法》，1948年四月七日生效。世界卫生组织（世卫）对健康的理解涵盖身体、精神和社会生活各方面。常设机构可协助各国比较统计资料，议定国际通报标准。"
+      },
+      {
+        "en": "At Alma-Ata in 1978 WHO and UNICEF jointly convened a conference on primary health care. The declaration gave local participation and access to basic services a central place. Common standards had limited value to a family unable to reach a clinic.",
+        "zh-HK": "1978年，世衞和聯合國兒童基金會在阿拉木圖合辦基層醫療會議。會議宣言重視居民參與，強調人人都應享有基本服務。對無法前往診所的家庭而言，只有統一標準，實際幫助有限。",
+        "zh-CN": "1978年，世卫和联合国儿童基金会在阿拉木图合办基层医疗会议。会议宣言重视居民参与，强调人人都应享有基本服务。对无法前往诊所的家庭而言，只有统一标准，实际帮助有限。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/World_Health_Organization?oldid=1392707124",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87?oldid=95997611",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87?oldid=95997611"
     },
-    "zh-HK": {
-      "title": "聯合國兒童基金會",
-      "link": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%84%BF%E7%AB%A5%E5%9F%BA%E9%87%91%E4%BC%9A",
-      "revision": "95739474",
-      "paragraphs": [
-        {
-          "text": "聯合國兒童基金會是促進建立一個實現兒童權利世界的主要推動力。聯合國兒童基金會對全球決策者及基層各類合作伙伴的影響力可將一些富有創意的想法變為現實。這個特性使其有別於其他世界組織和從事兒童工作的組織。聯合國兒童基金會相信撫養和關愛兒童是人類發展的基石。聯合國兒童基金會就是為了實現這一目的而創立的—與其他機構協力克服貧困、暴力、疾病和歧視給兒童成長之路帶來的障礙。聯合國兒童基金會認為我們能夠攜手推進這一人道主義事業。",
-          "breakBefore": false
-        },
-        {
-          "text": "作為聯合國主管兒童問題的機構，聯合國兒童基金會在156個發展中和轉型中國家開展工作，保障兒童的生存和發展。聯合國兒童基金會是世界上最大的為貧窮國家提供疫苗的機構，為確保兒童的健康和達到營養標準，它通過為所有男女孩童提供高質量的基礎教育、安全淨水和衞生設施以及努力保護兒童免遭暴力、剝削和艾滋病的影響來推進千年發展目標的實現。",
-          "breakBefore": false
-        },
-        {
-          "text": "聯合國兒童基金會目前的工作重點主要包括五個方面：女童教育，注射疫苗，保護兒童，愛滋病防治和早期教育。其他的工作重點還包括救助兒童，兒童與家庭和發展體育。",
-          "breakBefore": false
-        },
-        {
-          "text": "教育被證明是一種能有效改善所有人的生活，尤其是兒童生活的途徑。教育年輕女性無論是對現在還是對將來一代人都具有特殊的意義。這也會影響到UNICEF所實行的其他一系列重點項目，如救助兒童，兒童與家庭，兒童免疫和保護兒童。",
-          "breakBefore": false
-        },
-        {
-          "text": "在近20年注射疫苗都是改善全球兒童健康的直接方式。但每年仍有超過兩百萬的兒童因為沒有接受價格低廉的疫苗注射而死於疾病。",
-          "breakBefore": false
-        },
-        {
-          "text": "附加項目是注射疫苗過程中可能實現的其他項目。從補充營養到分發未經殺蟲劑處理過的蚊帳。這些附加項目使注射疫苗成為保證兒童健康的強大工具。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "联合国儿童基金会",
-      "link": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%84%BF%E7%AB%A5%E5%9F%BA%E9%87%91%E4%BC%9A",
-      "revision": "95739474",
-      "paragraphs": [
-        {
-          "text": "联合国儿童基金会是促进建立一个实现儿童权利世界的主要推动力。联合国儿童基金会对全球决策者及基层各类合作伙伴的影响力可将一些富有创意的想法变为现实。这个特性使其有别于其他世界组织和从事儿童工作的组织。联合国儿童基金会相信抚养和关爱儿童是人类发展的基石。联合国儿童基金会就是为了实现这一目的而创立的—与其他机构协力克服贫困、暴力、疾病和歧视给儿童成长之路带来的障碍。联合国儿童基金会认为我们能够携手推进这一人道主义事业。",
-          "breakBefore": false
-        },
-        {
-          "text": "作为联合国主管儿童问题的机构，联合国儿童基金会在156个发展中和转型中国家开展工作，保障儿童的生存和发展。联合国儿童基金会是世界上最大的为贫穷国家提供疫苗的机构，为确保儿童的健康和达到营养标准，它通过为所有男女孩童提供高质量的基础教育、安全净水和衞生设施以及努力保护儿童免遭暴力、剥削和艾滋病的影响来推进千年发展目标的实现。",
-          "breakBefore": false
-        },
-        {
-          "text": "联合国儿童基金会目前的工作重点主要包括五个方面：女童教育，注射疫苗，保护儿童，爱滋病防治和早期教育。其他的工作重点还包括救助儿童，儿童与家庭和发展体育。",
-          "breakBefore": false
-        },
-        {
-          "text": "教育被证明是一种能有效改善所有人的生活，尤其是儿童生活的途径。教育年轻女性无论是对现在还是对将来一代人都具有特殊的意义。这也会影响到UNICEF所实行的其他一系列重点项目，如救助儿童，儿童与家庭，儿童免疫和保护儿童。",
-          "breakBefore": false
-        },
-        {
-          "text": "在近20年注射疫苗都是改善全球儿童健康的直接方式。但每年仍有超过两百万的儿童因为没有接受价格低廉的疫苗注射而死于疾病。",
-          "breakBefore": false
-        },
-        {
-          "text": "附加项目是注射疫苗过程中可能实现的其他项目。从补充营养到分发未经杀虫剂处理过的蚊帐。这些附加项目使注射疫苗成为保证儿童健康的强大工具。",
-          "breakBefore": false
-        }
-      ]
+    "document": {
+      "link": "https://www.who.int/about/history",
+      "label": {
+        "en": "WHO on the entry into force of its constitution",
+        "zh-HK": "世界衞生組織記述憲章生效的經過",
+        "zh-CN": "世界卫生组织介绍组织法生效的经过"
+      }
     }
   }
 ]

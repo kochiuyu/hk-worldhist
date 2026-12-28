@@ -37,8 +37,8 @@
     ],
     "judgement": {
       "en": "A merchant could profit from more frequent voyages while a village lost labour and land. Population estimates help locate the human cost, although they cannot separate epidemic mortality from displacement.",
-      "zh-HK": "航次增加可令商人獲利，村落卻流失人力和土地。人口估算有助追查人的代價，卻難分辨疫病死亡與遷徙的作用。",
-      "zh-CN": "航次增加可令商人获利，村落却流失人力和土地。人口估算有助追查人的代价，却难分辨疫病死亡与迁徙的作用。"
+      "zh-HK": "大西洋貿易愈頻繁，商人獲利的機會愈多，美洲原住民卻可能失去土地和勞動力。人口估算有助衡量社會付出的代價，但難以區分疫病和遷徙各佔多少。",
+      "zh-CN": "大西洋贸易愈频繁，商人获利的机会愈多，美洲原住民却可能失去土地和劳动力。人口估算有助衡量社会付出的代价，但难以区分疫病和迁徙各占多少。"
     },
     "images": [
       {
@@ -186,8 +186,8 @@
     ],
     "judgement": {
       "en": "Both revolutions changed the justification of authority faster than access to it. The strongest test is who could vote, hold office or challenge unequal treatment after the declaration.",
-      "zh-HK": "兩場革命改變權力理據的速度均快於普及權力。最有力的考驗是宣言後誰可投票、任官或挑戰不平等待遇。",
-      "zh-CN": "两场革命改变权力理据的速度均快于普及权力。最有力的考验是宣言后谁可投票、任官或挑战不平等待遇。"
+      "zh-HK": "兩場革命很快便改變了政府解釋權力來源的方式，政治權利卻只逐步擴大。要衡量民眾有多少發言權，須看宣言發表後，誰能投票、出任公職或申訴不公。",
+      "zh-CN": "两场革命很快便改变了政府解释权力来源的方式，政治权利却只逐步扩大。要衡量民众有多少发言权，须看宣言发表后，谁能投票、出任公职或申诉不公。"
     },
     "images": [
       {
@@ -339,8 +339,8 @@
     ],
     "judgement": {
       "en": "Technology explains why concentration paid. Finance and transport explain where it paid first. Output per person leaves working hours and urban housing conditions unresolved.",
-      "zh-HK": "技術解釋集中的效益，金融與運輸解釋何處率先得益。人均產出未能說明工時及城市住屋情況。",
-      "zh-CN": "技术解释集中的效益，金融与运输解释何处率先得益。人均产出未能说明工时及城市住屋情况。"
+      "zh-HK": "機器生產令集中勞工更有利可圖，資金和交通條件則影響哪些地方率先受惠。單憑人均產值，難以判斷工人的工時和居住環境有何改變。",
+      "zh-CN": "机器生产令集中劳工更有利可图，资金和交通条件则影响哪些地方率先受惠。单凭人均产值，难以判断工人的工时和居住环境有何改变。"
     },
     "images": [
       {
@@ -450,7 +450,7 @@
       "answer": {
         "en": "Arkwright opened his mill at Cromford in 1771 to exploit reliable water power. Workers moved to a village where the mill owner provided housing. As steam spread, manufacturers could give more weight to coal supplies, transport and urban labour markets. The source of power changed the advantages of particular sites.",
         "zh-HK": "1771年，阿克萊特利用穩定水力在克羅姆福德設廠。工人遷入廠主提供住屋的村莊。蒸汽動力普及後，廠商選址時更可重視煤炭供應、交通和城市勞動力。動力來源改變了各地的選址優勢。",
-        "zh-CN": "1771年，阿克莱特利用稳定水力在克罗姆福德设厂。工人迁入厂主提供住屋的村庄。蒸汽动力普及后，厂商选址时更可重视煤炭供应、交通和城市劳动力。动力来源改变了各地的选址优势。"
+        "zh-CN": "1771年，阿克莱特利用稳定水力在克罗姆福德设厂。工人迁入厂主提供住房的村庄。蒸汽动力普及后，厂商选址时更可重视煤炭供应、交通和城市劳动力。动力来源改变了各地的选址优势。"
       }
     }
   },
@@ -492,8 +492,8 @@
     ],
     "judgement": {
       "en": "Unequal treaties made reform urgent in both states. Control over revenue and appointments better explains why Japan could extend initiatives nationwide. Different population scales also affected administrative costs.",
-      "zh-HK": "不平等條約令兩國都急於改革。財政與任免權的控制更能解釋日本為何能全國推行。人口規模差異也影響行政成本。",
-      "zh-CN": "不平等条约令两国都急于改革。财政与任免权的控制更能解释日本为何能全国推行。人口规模差异也影响行政成本。"
+      "zh-HK": "不平等條約令中日兩國都急於改革。日本中央政府較能掌握稅收和官員任免權，因而較易在全國推行改革。兩國人口規模的差別也影響施政成本。",
+      "zh-CN": "不平等条约令中日两国都急于改革。日本中央政府较能掌握税收和官员任免权，因而较易在全国推行改革。两国人口规模的差别也影响施政成本。"
     },
     "images": [
       {
@@ -574,7 +574,7 @@
       "answer": {
         "en": "A victorious British view selects Chinese losses, while a formal portrait associates Japan’s monarch with command. Neither measures readiness. Fleet inspections could reveal equipment and training behind those impressions.",
         "zh-HK": "英方勝利圖選取中國損失，正式肖像則把日本君主與指揮相連。兩者不量度戰備，可查艦隊檢閱紀錄了解裝備和訓練。",
-        "zh-CN": "英方胜利图选取中国损失，正式肖像则把日本君主与指挥相连。两者不量度战备，可查舰队检阅纪录了解装备和训练。"
+        "zh-CN": "英方胜利图选取中国损失，正式肖像则把日本君主与指挥相连。两者不量度战备，可查舰队检阅记录了解装备和训练。"
       }
     },
     "comparison": "ratio",
@@ -629,8 +629,8 @@
     ],
     "judgement": {
       "en": "Conference diplomacy could reduce misunderstandings among participants while increasing pressure on excluded communities. Berlin set rules for competition. Many boundaries followed later military campaigns and bilateral deals.",
-      "zh-HK": "會議外交可減少與會者誤會，卻加重被排除社群的壓力。柏林訂競爭規則，許多邊界到後來軍事行動及雙邊協議才形成。",
-      "zh-CN": "会议外交可减少与会者误会，却加重被排除社群的压力。柏林订竞争规则，许多边界到后来军事行动及双边协议才形成。"
+      "zh-HK": "列強透過會議減少彼此的誤判，沒有代表出席的社群卻要承受決策的後果。柏林會議議定競爭規則後，非洲許多邊界仍須經戰爭和雙邊協議才逐步形成。",
+      "zh-CN": "列强透过会议减少彼此的误判，没有代表出席的社群却要承受决策的后果。柏林会议议定竞争规则后，非洲许多边界仍须经战争和双边协议才逐步形成。"
     },
     "images": [
       {
@@ -782,8 +782,8 @@
     ],
     "judgement": {
       "en": "Consultation and election existed together at different levels. A resident seeking a cleaner market had a clearer route to an elected representative than one challenging the colony’s budget.",
-      "zh-HK": "不同層級並存諮詢與選舉。要求改善街市衞生的居民，比質疑殖民地預算者更有途徑接觸民選代表。",
-      "zh-CN": "不同层级并存咨询与选举。要求改善街市卫生的居民，比质疑殖民地预算者更有途径接触民选代表。"
+      "zh-HK": "戰前香港只有部分市政議席由選舉產生。居民若要改善街市衞生，尚可向民選議員反映意見。若要質疑全港財政預算，立法局卻沒有民選議員代表他們。",
+      "zh-CN": "战前香港只有部分市政议席由选举产生。居民若要改善街市卫生，尚可向民选议员反映意见。若要质疑全港财政预算，立法局却没有民选议员代表他们。"
     },
     "images": [
       {
@@ -913,14 +913,14 @@
       },
       {
         "en": "Governor Young proposed a municipal council with a substantial elected element to encourage local responsibility. Opponents disputed its expense and powers, while the Chinese Civil War changed British security calculations.",
-        "zh-HK": "港督楊慕琦提出設有大量民選議席的市議會以鼓勵地方責任。反對者質疑開支及權力，國共內戰也改變英國的安全考慮。",
-        "zh-CN": "港督杨慕琦提出设有大量民选议席的市议会以鼓励地方责任。反对者质疑开支及权力，国共内战也改变英国的安全考虑。"
+        "zh-HK": "港督楊慕琦建議設立市議會，讓居民選出大部分議員，鼓勵市民參與地方事務。反對者質疑市議會的開支和職權，國共內戰也令英國重新評估香港的安全形勢。",
+        "zh-CN": "港督杨慕琦建议设立市议会，让居民选出大部分议员，鼓励市民参与地方事务。反对者质疑市议会的开支和职权，国共内战也令英国重新评估香港的安全形势。"
       }
     ],
     "judgement": {
       "en": "The occupation helps explain why legitimacy became urgent. Shelving wider changes in 1952 shows that restoring British authority could also reduce the incentive to share it.",
-      "zh-HK": "日佔解釋認受性何以迫切。1952年擱置廣泛改革，反映英國恢復權威也可減低分享權力的誘因。",
-      "zh-CN": "日占解释认受性何以迫切。1952年搁置广泛改革，反映英国恢复权威也可减低分享权力的诱因。"
+      "zh-HK": "經歷日佔後，港英政府急需重建管治的認受性。到1952年英國決定擱置改革時，管治權威已逐漸恢復，與居民分享權力的誘因也隨之減弱。",
+      "zh-CN": "经历日占后，港英政府急需重建管治的认受性。到1952年英国决定搁置改革时，管治权威已逐渐恢复，与居民分享权力的诱因也随之减弱。"
     },
     "images": [
       {
@@ -995,7 +995,7 @@
       "answer": {
         "en": "The detention singles out European bankers and the liberation view privileges a public occasion. Chinese households managing shortages are missing. Ration records and family diaries could fill that gap.",
         "zh-HK": "拘留圖聚焦歐洲銀行家，重光圖強調公開場合。未見華人家庭如何應付短缺。配給紀錄與家庭日記可補充。",
-        "zh-CN": "拘留图聚焦欧洲银行家，重光图强调公开场合。未见华人家庭如何应付短缺。配给纪录与家庭日记可补充。"
+        "zh-CN": "拘留图聚焦欧洲银行家，重光图强调公开场合。未见华人家庭如何应付短缺。配给记录与家庭日记可补充。"
       }
     },
     "comparison": "delta",
@@ -1044,14 +1044,14 @@
       },
       {
         "en": "Godber’s escape in 1973 exposed the weakness of police investigating colleagues. The ICAC combined investigation with prevention and public education, allowing complaints outside the force and changes to vulnerable procedures.",
-        "zh-HK": "葛柏1973年潛逃暴露警察自查弱點。廉署結合調查、防貪和教育，市民可在警隊外投訴，易生貪污的程序也可改革。",
-        "zh-CN": "葛柏1973年潜逃暴露警察自查弱点。廉署结合调查、防贪和教育，市民可在警队外投诉，易生贪污的程序也可改革。"
+        "zh-HK": "1973年葛柏潛逃，暴露由警方自行調查內部貪污的弊端。廉署成立後，市民可向警隊以外的機構舉報。廉署以執法、防貪和教育三管齊下，並檢討容易滋生貪污的程序。",
+        "zh-CN": "1973年葛柏潜逃，暴露由警方自行调查内部贪污的弊端。廉署成立后，市民可向警队以外的机构举报。廉署以执法、防贪和教育三管齐下，并检讨容易滋生贪污的程序。"
       }
     ],
     "judgement": {
       "en": "Unrest widened communication across departments. Scandal produced the sharper institutional break because an outside body could investigate powerful officials even when they resisted scrutiny.",
-      "zh-HK": "騷動擴闊跨部門溝通。醜聞令制度轉變更深，因為外部機構即使面對權勢官員抵抗仍能調查。",
-      "zh-CN": "骚动扩阔跨部门沟通。丑闻令制度转变更深，因为外部机构即使面对权势官员抵抗仍能调查。"
+      "zh-HK": "六七暴動後，居民多了向政府部門反映不滿的途徑。葛柏案帶來的制度改變更深遠，廉署可獨立於警方調查貪污，即使涉案高官不願受查也可追究。",
+      "zh-CN": "六七暴动后，居民多了向政府部门反映不满的途径。葛柏案带来的制度改变更深远，廉署可独立于警方调查贪污，即使涉案高官不愿受查也可追究。"
     },
     "images": [
       {
@@ -1180,15 +1180,15 @@
         "zh-CN": "区议会选举鼓励居民就交通与社区设施等议题组织起来。当选者可凭选民支持公开争取改善服务，建议能否落实仍取决于掌握资源的政府部门。"
       },
       {
-        "en": "Eighteen geographical seats brought direct election into the Legislative Council. Campaigns could now connect a local concern to lawmaking. Functional constituencies and appointed members limited the reach of the popular vote.",
-        "zh-HK": "立法局首次引入地區直選，設十八個直選議席。候選人可把地區問題帶進立法辯論。功能組別與委任議席仍佔相當比重，限制了地區選民的影響力。",
-        "zh-CN": "立法局首次引入地区直选，设十八个直选议席。候选人可把地区问题带进立法辩论。功能组别与委任议席仍占相当比重，限制了地区选民的影响力。"
+        "en": "Direct elections returned eighteen of the sixty members of the Legislative Council. Campaigns linked local concerns to lawmaking, while functional constituencies and appointed seats limited the influence of the geographical vote.",
+        "zh-HK": "立法局首次引入地區直選，六十個議席中有十八席由選民直選產生。議員可把地區問題帶進立法辯論。功能組別與委任議席仍佔相當比重，限制了地區選民的影響力。",
+        "zh-CN": "立法局首次引入地区直选，六十个议席中有十八席由选民直选产生。议员可把地区问题带进立法辩论。功能组别与委任议席仍占相当比重，限制了地区选民的影响力。"
       }
     ],
     "judgement": {
       "en": "The object of election changed more than control of government. Voters acquired a voice over some legislators, while the governor still headed an executive they could not replace at the ballot box.",
-      "zh-HK": "選舉對象的改變大於政權控制的改變。選民可選部分立法者，仍無法透過投票更換港督領導的行政機關。",
-      "zh-CN": "选举对象的改变大于政权控制的改变。选民可选部分立法者，仍无法透过投票更换港督领导的行政机关。"
+      "zh-HK": "選民從選出地區代表，進一步取得直選部分立法局議員的權利，但仍不能藉選票更換由港督領導的政府。選舉的範圍擴大了，行政權的歸屬變化較小。",
+      "zh-CN": "选民从选出地区代表，进一步取得直选部分立法局议员的权利，但仍不能藉选票更换由港督领导的政府。选举的范围扩大了，行政权的归属变化较小。"
     },
     "images": [
       {
@@ -1324,8 +1324,8 @@
     ],
     "judgement": {
       "en": "Ask separately who held ultimate authority and which rules governed a daily transaction. Sovereignty changed on a definite date, while much of the machinery for settling private disputes survived.",
-      "zh-HK": "須分別問最高權力誰屬及日常交易按甚麼規則進行。主權於指定日轉變，處理私人爭議的機制大致延續。",
-      "zh-CN": "须分别问最高权力谁属及日常交易按甚么规则进行。主权于指定日转变，处理私人争议的机制大致延续。"
+      "zh-HK": "判斷制度延續的程度，須分清誰行使主權，以及市民按哪些規則交易。1997年七月一日主權交接，解決私人合約糾紛的法律和程序則大致延續。",
+      "zh-CN": "判断制度延续的程度，须分清谁行使主权，以及市民按哪些规则交易。1997年七月一日主权交接，解决私人合约纠纷的法律和程序则大致延续。"
     },
     "images": [
       {
@@ -1451,7 +1451,7 @@
       {
         "en": "The plague exposed the connection between crowded housing and the port economy. Inspections in Tai Ping Shan alarmed residents. Families returning to Guangdong carried news of how the authorities treated them.",
         "zh-HK": "鼠疫暴露擠迫住屋與港口經濟的聯繫。太平山區搜查令居民不安，回廣東的家庭把政府如何對待他們的消息帶回鄉。",
-        "zh-CN": "鼠疫暴露挤迫住屋与港口经济的联系。太平山区搜查令居民不安，回广东的家庭把政府如何对待他们的消息带回乡。"
+        "zh-CN": "鼠疫暴露挤迫住房与港口经济的联系。太平山区搜查令居民不安，回广东的家庭把政府如何对待他们的消息带回乡。"
       },
       {
         "en": "Strikers left for Guangzhou and pickets enforced a boycott. Merchants could find alternative shipping more easily than they could replace the networks connecting labour, transport and customers across the border.",
@@ -1461,8 +1461,8 @@
     ],
     "judgement": {
       "en": "Legal separation offered a distinctive commercial environment. The strike showed that control of a harbour counted for little when workers and buyers elsewhere refused to use it.",
-      "zh-HK": "分治帶來獨特營商環境。罷工顯示外地工人和買家拒用港口時，控制港口的價值有限。",
-      "zh-CN": "分治带来独特营商环境。罢工显示外地工人和买家拒用港口时，控制港口的价值有限。"
+      "zh-HK": "香港與廣東分屬不同政府管治，形成獨特的營商環境。省港大罷工卻顯示，工人離港、買家抵制英貨，足以令港口的商業價值大減。",
+      "zh-CN": "香港与广东分属不同政府管治，形成独特的营商环境。省港大罢工却显示，工人离港、买家抵制英货，足以令港口的商业价值大减。"
     },
     "images": [
       {
@@ -1473,9 +1473,9 @@
         "height": 375,
         "src": "book/housing-1a.jpg",
         "title": {
-          "en": "Chai Wan Factory Estate, an example of industrial land use",
-          "zh-HK": "工業用地例子柴灣工廠邨",
-          "zh-CN": "工业用地例子柴湾工厂邨"
+          "en": "Chai Wan Factory Estate, an example of post-war industrial land use",
+          "zh-HK": "戰後工業用地的例子——柴灣工廠邨",
+          "zh-CN": "战后工业用地的例子——柴湾工厂邨"
         }
       },
       {
@@ -1543,7 +1543,7 @@
       "answer": {
         "en": "The strike participants directly document collective action. A factory estate shows a later concentration of workplaces. Check union membership and relief accounts before judging how widely the strike was supported.",
         "zh-HK": "罷工者直接反映集體行動。工廠大廈顯示後來工場集中。評估罷工支持度前須查工會會員與救濟帳目。",
-        "zh-CN": "罢工者直接反映集体行动。工厂大厦显示后来工场集中。评估罢工支持度前须查工会会员与救济帐目。"
+        "zh-CN": "罢工者直接反映集体行动。工厂大厦显示后来工场集中。评估罢工支持度前须查工会会员与救济账目。"
       }
     },
     "comparison": "percent",
@@ -1588,7 +1588,7 @@
       {
         "en": "Restrictions on trade with China during the Korean War narrowed entrepôt opportunities. Refugee entrepreneurs combined Shanghai spinning expertise with local finance. Small workshops could enter garments with less capital than a spinning mill required.",
         "zh-HK": "韓戰期間對華貿易限制收窄轉口機會。移港企業家結合上海紡紗技術及本地資金，小工場投身成衣業所需資本較紗廠少。",
-        "zh-CN": "韩战期间对华贸易限制收窄转口机会。移港企业家结合上海纺纱技术及本地资金，小工场投身成衣业所需资本较纱厂少。"
+        "zh-CN": "朝鲜战争期间对华贸易限制收窄转口机会。移港企业家结合上海纺纱技术及本地资金，小工场投身成衣业所需资本较纱厂少。"
       },
       {
         "en": "Reform across the border gave firms a new way to meet rising rent and wage costs. Managers could retain orders and marketing in Hong Kong while contracting assembly to workshops in the Pearl River Delta.",
@@ -1598,8 +1598,8 @@
     ],
     "judgement": {
       "en": "Access to overseas buyers remained valuable in both phases. The location of production changed because access to labour, equipment and industrial land changed relative to competing locations.",
-      "zh-HK": "兩期同樣重視海外買家。相對其他地點，取得勞工、設備及工業用地的條件改變，生產地點也隨之改變。",
-      "zh-CN": "两期同样重视海外买家。相对其他地点，取得劳工、设备及工业用地的条件改变，生产地点也随之改变。"
+      "zh-HK": "兩個時期的廠商都倚重海外訂單。香港與鄰近地區在招工、添置設備和取得廠房用地方面的相對優勢轉變，廠商選擇的生產地點也隨之改變。",
+      "zh-CN": "两个时期的厂商都倚重海外订单。香港与邻近地区在招工、添置设备和取得厂房用地方面的相对优势转变，厂商选择的生产地点也随之改变。"
     },
     "images": [
       {
@@ -1703,7 +1703,7 @@
     "question": {
       "en": "Was Hong Kong’s public housing programme chiefly an emergency measure?",
       "zh-HK": "香港發展公共房屋是否主要為了應付突發危機？",
-      "zh-CN": "香港发展公共房屋是否主要为了应付突发危机？"
+      "zh-CN": "香港发展公共住房是否主要为了应付突发危机？"
     },
     "dates": [
       "1953",
@@ -1724,19 +1724,19 @@
     "notes": [
       {
         "en": "The Shek Kip Mei disaster displaced over 50,000 people in one night. Multi-storey resettlement kept families near work and freed sites for clearance. Shared washing facilities show what speed and economy cost tenants.",
-        "zh-HK": "石硤尾大火一夜令逾五萬人失所。多層徙置大廈讓家庭近工作地居住，也便利清拆。共用洗滌設施顯示住戶為速度及節約付出的代價。",
-        "zh-CN": "石硖尾大火一夜令逾五万人失所。多层徙置大厦让家庭近工作地居住，也便利清拆。共用洗涤设施显示住户为速度及节约付出的代价。"
+        "zh-HK": "石硤尾大火一夜間令逾五萬人無家可歸。多層徙置大廈讓居民可在工作地點附近居住，也方便政府清拆木屋。為求盡快安置災民和節省建築開支，居民須共用洗滌設施。",
+        "zh-CN": "石硖尾大火一夜间令逾五万人无家可归。多层徙置大厦让居民可在工作地点附近居住，也方便政府清拆木屋。为求尽快安置灾民和节省建筑开支，居民须共用洗涤设施。"
       },
       {
         "en": "The ten-year programme aimed to house 1.8 million people. New towns required clinics, schools and transport as well as flats. Combining provision in the Housing Authority in 1973 made longer planning possible.",
-        "zh-HK": "十年計劃目標安置一百八十萬人。新市鎮除住宅也需要診所、學校及交通。1973年房委會統籌供應，有利長期規劃。",
-        "zh-CN": "十年计划目标安置一百八十万人。新市镇除住宅也需要诊所、学校及交通。1973年房委会统筹供应，有利长期规划。"
+        "zh-HK": "十年建屋計劃以安置一百八十萬人為目標。發展新市鎮除建屋外，還要興建診所、學校和改善交通。1973年房委會改組後統籌公屋事務，有利長遠規劃。",
+        "zh-CN": "十年建屋计划以安置一百八十万人为目标。发展新市镇除建屋外，还要兴建诊所、学校和改善交通。1973年房委会改组后统筹公屋事务，有利长远规划。"
       }
     ],
     "judgement": {
       "en": "An emergency explains the initial scale of resettlement. The commitment to building complete communities two decades later points to a broader aim of securing a stable urban workforce.",
-      "zh-HK": "救急解釋初期徙置規模。二十年後承諾建設完整社區，反映穩定城市勞動人口的更廣目的。",
-      "zh-CN": "救急解释初期徙置规模。二十年后承诺建设完整社区，反映稳定城市劳动人口的更广目的。"
+      "zh-HK": "安置災民的迫切需要，解釋了早期為何大規模興建徙置大廈。二十年後政府承諾建設設施齊全的社區，還希望讓城市勞動人口長期安居。",
+      "zh-CN": "安置灾民的迫切需要，解释了早期为何大规模兴建徙置大厦。二十年后政府承诺建设设施齐全的社区，还希望让城市劳动人口长期安居。"
     },
     "images": [
       {
@@ -1812,7 +1812,7 @@
       "question": {
         "en": "Does the estate photograph prove that the fire victims received better homes?",
         "zh-HK": "屋邨照片能否證明災民獲得更佳居所？",
-        "zh-CN": "屋邨照片能否证明灾民获得更佳居所？"
+        "zh-CN": "屋邨照片能否证明灾民获得更佳住所？"
       },
       "answer": {
         "en": "The fire documents an immediate loss and the estate shows a form of provision elsewhere. Neither follows a household. Rehousing lists and floor plans could identify recipients and space per person.",
@@ -1840,7 +1840,7 @@
     "question": {
       "en": "How far did transport determine where Hong Kong families could live?",
       "zh-HK": "交通條件在多大程度上影響香港家庭選擇居所？",
-      "zh-CN": "交通条件在多大程度上影响香港家庭选择居所？"
+      "zh-CN": "交通条件在多大程度上影响香港家庭选择住所？"
     },
     "dates": [
       "1966",
@@ -1855,7 +1855,7 @@
       {
         "en": "The opening of the MTR",
         "zh-HK": "地下鐵路通車",
-        "zh-CN": "地下铁路通车"
+        "zh-CN": "香港地铁通车"
       }
     ],
     "notes": [
@@ -1872,8 +1872,8 @@
     ],
     "judgement": {
       "en": "Transport changed the practical distance between home and work. Housing allocation and income still decided whether a family could afford a home near a convenient interchange.",
-      "zh-HK": "交通改變住所與工作的實際距離。房屋分配和收入仍決定家庭能否負擔轉車站附近的住所。",
-      "zh-CN": "交通改变住所与工作的实际距离。房屋分配和收入仍决定家庭能否负担转车站附近的住所。"
+      "zh-HK": "交通改善縮短了上下班時間，擴大了家庭選擇居所的範圍。能否住在交通方便的地點，仍取決於收入和公共房屋的編配。",
+      "zh-CN": "交通改善缩短了上下班时间，扩大了家庭选择住所的范围。能否住在交通方便的地点，仍取决于收入和公共住房的编配。"
     },
     "images": [
       {
@@ -2009,8 +2009,8 @@
     ],
     "judgement": {
       "en": "Markets rewarded recognisable local features. Film bills abroad and record sales at home measure different audiences, so neither alone establishes how viewers understood their identity.",
-      "zh-HK": "市場獎勵可辨認的本土特色。海外電影廣告及本地唱片銷量反映不同受眾，任何一方都難獨自證明觀眾如何理解身份。",
-      "zh-CN": "市场奖励可辨认的本土特色。海外电影广告及本地唱片销量反映不同受众，任何一方都难独自证明观众如何理解身份。"
+      "zh-HK": "鮮明的香港特色可以吸引海內外觀眾。海外電影廣告反映片商如何推銷作品，本地唱片銷量反映購買意欲，兩者都難以單獨證明受眾如何理解自己的身分。",
+      "zh-CN": "鲜明的香港特色可以吸引海内外观众。海外电影广告反映片商如何推销作品，本地唱片销量反映购买意欲，两者都难以单独证明受众如何理解自己的身份。"
     },
     "images": [
       {
@@ -2104,7 +2104,7 @@
       "answer": {
         "en": "Distributors could add subtitles or commission a dubbed version while keeping recognisable Hong Kong locations, physical comedy and action sequences. A distributor’s decision to translate a film is itself evidence of expected demand abroad. Actual demand needs a second check against ticket sales in the importing market.",
         "zh-HK": "發行商可加字幕或另配音，同時保留容易辨認的香港街景、肢體喜劇和動作場面。發行商願意付費翻譯，已反映他們預期海外有需求。實際需求仍須用輸入地的票房紀錄核實。",
-        "zh-CN": "发行商可加字幕或另配音，同时保留容易辨认的香港街景、肢体喜剧和动作场面。发行商愿意付费翻译，已反映他们预期海外有需求。实际需求仍须用输入地的票房纪录核实。"
+        "zh-CN": "发行商可加字幕或另配音，同时保留容易辨认的香港街景、肢体喜剧和动作场面。发行商愿意付费翻译，已反映他们预期海外有需求。实际需求仍须用输入地的票房记录核实。"
       }
     }
   },
@@ -2146,8 +2146,8 @@
     ],
     "judgement": {
       "en": "Reform created organisations able to challenge the court. Fiscal conflict and military decisions explain why that capacity turned into a successful revolt in October rather than a longer constitutional campaign.",
-      "zh-HK": "改革建立能挑戰朝廷的組織。財政衝突及軍事決策則解釋這股力量為何在十月變成成功起義而非長期立憲運動。",
-      "zh-CN": "改革建立能挑战朝廷的组织。财政冲突及军事决策则解释这股力量为何在十月变成成功起义而非长期立宪运动。"
+      "zh-HK": "新政培養了有能力挑戰清廷的群體。至於為何1911年十月爆發起義，立憲運動未能繼續主導政局，則須考察鐵路權益糾紛和清廷調兵的決定。",
+      "zh-CN": "新政培养了有能力挑战清廷的群体。至于为何1911年十月爆发起义，立宪运动未能继续主导政局，则须考察铁路权益纠纷和清廷调兵的决定。"
     },
     "images": [
       {
@@ -2283,8 +2283,8 @@
     ],
     "judgement": {
       "en": "Yuan chose confrontation and dismantled checks. The persistence of armed regional rule after his death makes control of revenue a stronger explanation of the republic’s lasting weakness.",
-      "zh-HK": "袁選擇對抗及拆除制衡。死後地方武力統治持續，說明財權更能解釋共和長期脆弱。",
-      "zh-CN": "袁选择对抗及拆除制衡。死后地方武力统治持续，说明财权更能解释共和长期脆弱。"
+      "zh-HK": "袁世凱壓制國會，主動拆除制衡總統的制度。袁死後各派軍閥仍能割據，說明地方將領掌握軍隊和財源，也是共和政制長期不穩的原因。",
+      "zh-CN": "袁世凯压制国会，主动拆除制衡总统的制度。袁死后各派军阀仍能割据，说明地方将领掌握军队和财源，也是共和政制长期不稳的原因。"
     },
     "images": [
       {
@@ -2414,14 +2414,14 @@
       },
       {
         "en": "The Shandong decision at Paris gave Beijing students a specific grievance. Arrests broadened sympathy. Shanghai merchants and workers used closure and strikes to raise the economic cost of ignoring the protests.",
-        "zh-HK": "巴黎和會山東決定給北京學生具體不滿。拘捕擴大同情，上海商人及工人以罷市罷工增加漠視抗議的經濟代價。",
-        "zh-CN": "巴黎和会山东决定给北京学生具体不满。拘捕扩大同情，上海商人及工人以罢市罢工增加漠视抗议的经济代价。"
+        "zh-HK": "巴黎和會決定把德國在山東的權益轉交日本，引發北京學生抗議。當局拘捕學生，反而引起更多人同情。上海商人罷市、工人罷工，令政府更難漠視訴求。",
+        "zh-CN": "巴黎和会决定把德国在山东的权益转交日本，引发北京学生抗议。当局拘捕学生，反而引起更多人同情。上海商人罢市、工人罢工，令政府更难漠视诉求。"
       }
     ],
     "judgement": {
       "en": "Cultural criticism provided language and networks. Diplomatic humiliation supplied the occasion. Participation by people able to interrupt commerce explains the pressure to dismiss officials.",
-      "zh-HK": "文化批判提供語言及網絡，外交受辱提供時機，能中斷商貿的人參與則解釋撤換官員的壓力。",
-      "zh-CN": "文化批判提供语言及网络，外交受辱提供时机，能中断商贸的人参与则解释撤换官员的压力。"
+      "zh-HK": "新文化運動讓青年學會批判權威，並建立聯絡網絡。山東問題觸發示威，工人和商人隨後加入，中斷生產和貿易，才令政府承受撤換官員的強大壓力。",
+      "zh-CN": "新文化运动让青年学会批判权威，并建立联络网络。山东问题触发示威，工人和商人随后加入，中断生产和贸易，才令政府承受撤换官员的强大压力。"
     },
     "images": [
       {
@@ -2502,7 +2502,7 @@
       "answer": {
         "en": "The cover identifies a possible channel for new ideas. Detention shows the cost of protest. Student diaries or society minutes could connect specific readings with the decision to demonstrate.",
         "zh-HK": "封面指出思想渠道，拘留顯示抗議代價。學生日記或社團會議紀錄可把指定讀物與示威決定連結。",
-        "zh-CN": "封面指出思想渠道，拘留显示抗议代价。学生日记或社团会议纪录可把指定读物与示威决定连结。"
+        "zh-CN": "封面指出思想渠道，拘留显示抗议代价。学生日记或社团会议记录可把指定读物与示威决定连结。"
       }
     },
     "comparison": "gap",
@@ -2557,8 +2557,8 @@
     ],
     "judgement": {
       "en": "The strongest achievements involved points the government could supervise, including banks and customs houses. Provincial armies and rural taxation still exposed the difference between national claims and local control.",
-      "zh-HK": "銀行及海關等政府能監管的節點成就最大。地方軍隊和農村稅收仍顯示全國主張與地方控制的差距。",
-      "zh-CN": "银行及海关等政府能监管的节点成就最大。地方军队和农村税收仍显示全国主张与地方控制的差距。"
+      "zh-HK": "南京政府在較能直接監管的銀行和海關取得較大成效。地方軍隊仍由各派將領掌握，農村稅收也未完全受中央控制，可見名義統一與實際管治仍有距離。",
+      "zh-CN": "南京政府在较能直接监管的银行和海关取得较大成效。地方军队仍由各派将领掌握，农村税收也未完全受中央控制，可见名义统一与实际管治仍有距离。"
     },
     "images": [
       {
@@ -2675,9 +2675,9 @@
         "zh-CN": "长征"
       },
       {
-        "en": "The Liaoshen Campaign",
-        "zh-HK": "遼瀋戰役",
-        "zh-CN": "辽沈战役"
+        "en": "The Liaoshen and Huaihai campaigns",
+        "zh-HK": "遼瀋戰役與淮海戰役",
+        "zh-CN": "辽沈战役与淮海战役"
       }
     ],
     "notes": [
@@ -2687,15 +2687,15 @@
         "zh-CN": "长征使中共损失大部分原有兵力。西北立足保存有经验的组织者，遵义会议提升毛的战略权威。撤退本身难保群众支持。"
       },
       {
-        "en": "During the Huaihai campaign civilians supplied food and transport to communist armies. Wartime rural organisation and land policies helped mobilise that support. Inflation eroded the pay and confidence of Nationalist troops.",
-        "zh-HK": "淮海戰役民眾為共軍提供糧運。戰時農村組織及土地政策有助動員，通脹則侵蝕國軍薪餉及信心。",
-        "zh-CN": "淮海战役民众为共军提供粮运。战时农村组织及土地政策有助动员，通胀则侵蚀国军薪饷及信心。"
+        "en": "The Liaoshen campaign secured the Northeast for the Communists. During the subsequent Huaihai campaign rural organisation and land policies helped mobilise civilians to transport grain. Inflation eroded Nationalist soldiers’ pay and morale.",
+        "zh-HK": "1948年遼瀋戰役結束後，解放軍控制東北。隨後在淮海戰役中，農村組織和土地政策有助動員民眾運送軍糧。通脹則令國民黨軍的薪餉貶值，動搖軍心。",
+        "zh-CN": "1948年辽沈战役结束后，解放军控制东北。随后在淮海战役中，农村组织和土地政策有助动员民众运送军粮。通胀则令国民党军的薪饷贬值，动摇军心。"
       }
     ],
     "judgement": {
       "en": "Survival was necessary. Victory required a later shift in the relative ability to supply large armies. This explains why social policies mattered on the battlefield as well as in villages.",
-      "zh-HK": "保存力量是必要條件。取勝還須日後雙方供應大軍的能力逆轉。這解釋社會政策為何既影響農村也影響戰場。",
-      "zh-CN": "保存力量是必要条件。取胜还须日后双方供应大军的能力逆转。这解释社会政策为何既影响农村也影响战场。"
+      "zh-HK": "長征保存了中共的骨幹力量。其後國共雙方動員農村人口和運送軍糧的能力此消彼長，才改變了戰場上的力量對比。土地政策因此也影響戰局。",
+      "zh-CN": "长征保存了中共的骨干力量。其后国共双方动员农村人口和运送军粮的能力此消彼长，才改变了战场上的力量对比。土地政策因此也影响战局。"
     },
     "images": [
       {
@@ -2831,8 +2831,8 @@
     ],
     "judgement": {
       "en": "The constitution clarified which body enacted law and which administered it. A chart of state offices alone hides the power of those selecting cadres and setting policy before a vote.",
-      "zh-HK": "憲法釐清立法及行政分工。只看國家機關圖會忽略表決前選拔幹部及制定方針者的權力。",
-      "zh-CN": "宪法厘清立法及行政分工。只看国家机关图会忽略表决前选拔干部及制定方针者的权力。"
+      "zh-HK": "1954年憲法釐清了立法和行政機關的分工。若只看國家機關的組織圖，便容易忽略中共在表決前透過選拔幹部和制定方針所發揮的作用。",
+      "zh-CN": "1954年宪法厘清了立法和行政机关的分工。若只看国家机关的组织图，便容易忽略中共在表决前透过选拔干部和制定方针所发挥的作用。"
     },
     "images": [
       {
@@ -2926,7 +2926,7 @@
       "answer": {
         "en": "The first National People’s Congress adopted the constitution in September 1954. The CPPCC continued to meet in a consultative capacity after losing its provisional legislative role. Following the same institution across the change reveals a real redistribution of formal duties while leaving open who determined the agenda inside each body.",
         "zh-HK": "1954年九月第一屆全國人大通過憲法。政協不再代行全國人大職權，卻繼續以諮詢機構身分開會。追蹤同一機構前後的職能，可見正式分工確有改變。至於誰在各機構內決定議程，仍須另查。",
-        "zh-CN": "1954年九月第一届全国人大通过宪法。政协不再代行全国人大职权，却继续以咨询机构身分开会。追踪同一机构前后的职能，可见正式分工确有改变。至于谁在各机构内决定议程，仍须另查。"
+        "zh-CN": "1954年九月第一届全国人大通过宪法。政协不再代行全国人大职权，却继续以咨询机构身份开会。追踪同一机构前后的职能，可见正式分工确有改变。至于谁在各机构内决定议程，仍须另查。"
       }
     }
   },
@@ -2968,8 +2968,8 @@
     ],
     "judgement": {
       "en": "Foreign assistance eased shortages of equipment. Domestic price policy transferred purchasing power from villages to industry. Growth of steel output therefore says little about how gains were shared.",
-      "zh-HK": "外援紓緩設備短缺，國內價格政策把農村購買力轉往工業。鋼產增長難說明利益如何分配。",
-      "zh-CN": "外援纾缓设备短缺，国内价格政策把农村购买力转往工业。钢产增长难说明利益如何分配。"
+      "zh-HK": "蘇聯援助紓緩了設備短缺，國內的價格政策則讓國家把更多資源投向工業，農民的購買力因而受限。鋼產量上升不能說明各階層如何分擔成本、分享成果。",
+      "zh-CN": "苏联援助纾缓了设备短缺，国内的价格政策则让国家把更多资源投向工业，农民的购买力因而受限。钢产量上升不能说明各阶层如何分担成本、分享成果。"
     },
     "images": [
       {
@@ -3105,8 +3105,8 @@
     ],
     "judgement": {
       "en": "A political explanation emphasises the leadership’s ability to silence rivals. An economic explanation traces a further cost. Officials expecting punishment had reason to withhold unwelcome production figures.",
-      "zh-HK": "政治解釋強調領袖壓制異議的能力。經濟角度則見另一代價，害怕受罰的官員有誘因隱瞞不利生產數字。",
-      "zh-CN": "政治解释强调领袖压制异议的能力。经济角度则见另一代价，害怕受罚的官员有诱因隐瞒不利生产数字。"
+      "zh-HK": "政治上，反右運動壓制了異議。經濟上，幹部若害怕如實報告會受懲罰，便可能隱瞞生產困難，令決策者更難及時糾正錯誤。",
+      "zh-CN": "政治上，反右运动压制了异议。经济上，干部若害怕如实报告会受惩罚，便可能隐瞒生产困难，令决策者更难及时纠正错误。"
     },
     "images": [
       {
@@ -3242,8 +3242,8 @@
     ],
     "judgement": {
       "en": "Weather could lower yields. It cannot explain why procurement continued amid shortages or why criticism after Lushan was dangerous. Policy magnified a shortfall into a crisis of food access.",
-      "zh-HK": "天氣可減產，卻難解釋短缺仍徵購及廬山會議後批評的危險。政策把減產放大為糧食分配危機。",
-      "zh-CN": "天气可减产，却难解释短缺仍征购及庐山会议后批评的危险。政策把减产放大为粮食分配危机。"
+      "zh-HK": "天氣惡劣可以造成失收，卻難以解釋為何糧食短缺時仍要徵購，以及廬山會議後幹部為何不敢進言。這些政策和政治壓力使減產演變為嚴重的糧食分配危機。",
+      "zh-CN": "天气恶劣可以造成失收，却难以解释为何粮食短缺时仍要征购，以及庐山会议后干部为何不敢进言。这些政策和政治压力使减产演变为严重的粮食分配危机。"
     },
     "images": [
       {
@@ -3379,8 +3379,8 @@
     ],
     "judgement": {
       "en": "Political visibility rose temporarily. Lost schooling, assigned destinations and the importance of recommendations for university places made control over a career less secure.",
-      "zh-HK": "政治能見度短期上升。失學、指定去向及上大學依賴推薦，令人更難掌握職業前途。",
-      "zh-CN": "政治能见度短期上升。失学、指定去向及上大学依赖推荐，令人更难掌握职业前途。"
+      "zh-HK": "部分青年一度取得批判師長和幹部的權力。可是學業中斷、工作地點由上級指定、入大學又要靠推薦，青年反而更難自主選擇前途。",
+      "zh-CN": "部分青年一度取得批判师长和干部的权力。可是学业中断、工作地点由上级指定、入大学又要靠推荐，青年反而更难自主选择前途。"
     },
     "images": [
       {
@@ -3440,7 +3440,7 @@
         "label": {
           "en": "South Korea",
           "zh-HK": "南韓",
-          "zh-CN": "南韩"
+          "zh-CN": "韩国"
         },
         "x": 331.58,
         "y": 147.65,
@@ -3516,8 +3516,8 @@
     ],
     "judgement": {
       "en": "The disagreement concerned how to judge a policy as much as who led the country. Both wanted modern equipment. Deng’s allies made revision of earlier choices politically defensible.",
-      "zh-HK": "爭議既關乎由誰領導，也關乎怎樣評價政策。兩者都要現代設備，鄧的盟友使修正舊政策在政治上可行。",
-      "zh-CN": "争议既关乎由谁领导，也关乎怎样评价政策。两者都要现代设备，邓的盟友使修正旧政策在政治上可行。"
+      "zh-HK": "華國鋒和鄧小平都希望引進先進設備，分歧在於誰主導改革、按甚麼準則評價政策。鄧小平及其支持者強調實踐成效，令修訂舊政策在政治上較易獲得支持。",
+      "zh-CN": "华国锋和邓小平都希望引进先进设备，分歧在于谁主导改革、按甚么准则评价政策。邓小平及其支持者强调实践成效，令修订旧政策在政治上较易获得支持。"
     },
     "images": [
       {
@@ -3598,7 +3598,7 @@
       "answer": {
         "en": "Hua’s youthful image and Deng’s official appearance reflect different ages and settings. Perceived authority could be an effect of selection. Compare leadership appointments and meeting records in the same years.",
         "zh-HK": "華國鋒年輕照片與鄧小平出訪照年齡和場合不同，權威感可能來自選圖。應比較同期任命與會議紀錄。",
-        "zh-CN": "华国锋年轻照片与邓小平出访照年龄和场合不同，权威感可能来自选图。应比较同期任命与会议纪录。"
+        "zh-CN": "华国锋年轻照片与邓小平出访照年龄和场合不同，权威感可能来自选图。应比较同期任命与会议记录。"
       }
     },
     "comparison": "percent",
@@ -3653,23 +3653,10 @@
     ],
     "judgement": {
       "en": "Separating use rights, income rights and ownership resolves the puzzle. Families gained the first two to a considerable extent, while public and collective institutions continued to shape investment.",
-      "zh-HK": "區分使用權、收益權與所有權即可解釋。家庭大幅取得首兩者，公共及集體機構仍影響投資。",
-      "zh-CN": "区分使用权、收益权与所有权即可解释。家庭大幅取得首两者，公共及集体机构仍影响投资。"
+      "zh-HK": "承包制擴大了農戶使用土地和保留收益的權利，土地所有權仍屬集體。地方政府和集體組織也繼續影響農村的投資方向。",
+      "zh-CN": "承包制扩大了农户使用土地和保留收益的权利，土地所有权仍属集体。地方政府和集体组织也继续影响农村的投资方向。"
     },
     "images": [
-      {
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_%E6%B7%B1%E5%9C%B3_%E8%8E%B2%E8%8A%B1%E5%B1%B1%E9%A1%B6%EF%BC%8D%E9%82%93%E5%B0%8F%E5%B9%B3%E5%A4%B4%E5%83%8F_-_panoramio.jpg",
-        "credit": "张元柏",
-        "licence": "CC BY-SA 3.0",
-        "width": 500,
-        "height": 750,
-        "src": "book/reform-2a.jpg",
-        "title": {
-          "en": "Commemoration of Deng in Shenzhen, 2011",
-          "zh-HK": "2011年深圳紀念鄧小平的雕像",
-          "zh-CN": "2011年深圳纪念邓小平的雕像"
-        }
-      },
       {
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%87%A4%E9%98%B3%E5%8E%BF%EF%BC%8D%E5%B0%8F%E5%B2%97%E6%9D%91%E6%99%AF%E8%89%B2_-_panoramio.jpg",
         "credit": "luchangjiang~鲁昌江",
@@ -3681,6 +3668,19 @@
           "en": "Memorial site in Xiaogang village, Anhui",
           "zh-HK": "安徽小崗村紀念地",
           "zh-CN": "安徽小岗村纪念地"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_%E6%B7%B1%E5%9C%B3_%E8%8E%B2%E8%8A%B1%E5%B1%B1%E9%A1%B6%EF%BC%8D%E9%82%93%E5%B0%8F%E5%B9%B3%E5%A4%B4%E5%83%8F_-_panoramio.jpg",
+        "credit": "张元柏",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 750,
+        "src": "book/reform-2a.jpg",
+        "title": {
+          "en": "Commemoration of Deng in Shenzhen, 2011",
+          "zh-HK": "2011年深圳紀念鄧小平的雕像",
+          "zh-CN": "2011年深圳纪念邓小平的雕像"
         }
       }
     ],
@@ -3728,14 +3728,14 @@
     ],
     "visual": {
       "question": {
-        "en": "What rival accounts of initiative could the two commemorative sites encourage?",
-        "zh-HK": "兩個紀念地可鼓勵哪兩種關於首倡者的解釋？",
-        "zh-CN": "两个纪念地可鼓励哪两种关于首倡者的解释？"
+        "en": "Who appears to have initiated rural reform at each of the two commemorative sites?",
+        "zh-HK": "兩個紀念地各自突出了誰在農村改革中的帶頭作用？",
+        "zh-CN": "两个纪念地各自突出了谁在农村改革中的带头作用？"
       },
       "answer": {
-        "en": "Shenzhen’s commemoration foregrounds national leadership. Xiaogang’s site directs attention to villagers. Both reflect later memory. Compare household contracts with the dates of provincial approval to establish sequence.",
-        "zh-HK": "深圳紀念突出國家領導，小崗遺址使人注意村民。兩者均反映後來記憶。比較農戶合約及省級批准日期可定先後。",
-        "zh-CN": "深圳纪念突出国家领导，小岗遗址使人注意村民。两者均反映后来记忆。比较农户合约及省级批准日期可定先后。"
+        "en": "The Xiaogang memorial emphasises villagers who tried household contracts. The Shenzhen statue honours Deng and highlights national leadership. Both were created after the reforms. Compare early household contracts with dated provincial approvals to establish who acted first.",
+        "zh-HK": "小崗村紀念地突出率先嘗試包乾到戶的村民。深圳的鄧小平塑像則強調中央領導的作用。兩處都是事後建立的紀念地。要確定先後，應把農戶最早訂約的日期與省政府批准的日期互相比較。",
+        "zh-CN": "小岗村纪念地突出率先尝试包干到户的村民。深圳的邓小平塑像则强调中央领导的作用。两处都是事后建立的纪念地。要确定先后，应把农户最早订约的日期与省政府批准的日期互相比较。"
       }
     },
     "comparison": "delta",
@@ -3790,23 +3790,10 @@
     ],
     "judgement": {
       "en": "Preferential rules changed the return on location. Established commercial links explain why copying the rules inland could not immediately reproduce a coastal supply network.",
-      "zh-HK": "優惠改變地點的投資回報。既有商貿聯繫解釋內陸照搬政策何以不能立即複製沿海供應網絡。",
-      "zh-CN": "优惠改变地点的投资回报。既有商贸联系解释内陆照搬政策何以不能立即复制沿海供应网络。"
+      "zh-HK": "稅務優惠提高投資回報，既有商貿聯繫則決定訂單、技術和物資能否迅速到位。因此內陸地區即使採用相同政策，也難以立即建立沿海的供應網絡。",
+      "zh-CN": "税务优惠提高投资回报，既有商贸联系则决定订单、技术和物资能否迅速到位。因此内陆地区即使采用相同政策，也难以立即建立沿海的供应网络。"
     },
     "images": [
-      {
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pudong_20045-Shanghai-Pano_%2832250787253%29.jpg",
-        "credit": "xiquinhosilva",
-        "licence": "CC BY 2.0",
-        "width": 500,
-        "height": 195,
-        "src": "book/reform-3a.jpg",
-        "title": {
-          "en": "Pudong’s financial district after development",
-          "zh-HK": "開發後的浦東金融區",
-          "zh-CN": "开发后的浦东金融区"
-        }
-      },
       {
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commercial_area_of_futian_to_east2020.jpg",
         "credit": "Charlie fong",
@@ -3818,6 +3805,19 @@
           "en": "A later view of Futian in Shenzhen",
           "zh-HK": "深圳福田後期市貌",
           "zh-CN": "深圳福田后期市貌"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pudong_20045-Shanghai-Pano_%2832250787253%29.jpg",
+        "credit": "xiquinhosilva",
+        "licence": "CC BY 2.0",
+        "width": 500,
+        "height": 195,
+        "src": "book/reform-3a.jpg",
+        "title": {
+          "en": "Pudong’s financial district after development",
+          "zh-HK": "開發後的浦東金融區",
+          "zh-CN": "开发后的浦东金融区"
         }
       }
     ],
@@ -3927,8 +3927,8 @@
     ],
     "judgement": {
       "en": "The state surrendered some routine pricing decisions but directed which sectors retained support. Rising national output could coexist with a sharp fall in security for particular industrial households.",
-      "zh-HK": "國家放下部分日常定價決定，仍主導哪些部門獲支持。全國產出上升可與部分工人家庭保障急跌並存。",
-      "zh-CN": "国家放下部分日常定价决定，仍主导哪些部门获支持。全国产出上升可与部分工人家庭保障急跌并存。"
+      "zh-HK": "國家把部分日常定價權交給企業，仍可決定重點扶持哪些行業。全國產值增長的同時，部分下崗工人家庭卻失去原有的生活保障。",
+      "zh-CN": "国家把部分日常定价权交给企业，仍可决定重点扶持哪些行业。全国产值增长的同时，部分下岗工人家庭却失去原有的生活保障。"
     },
     "images": [
       {
@@ -3988,7 +3988,7 @@
         "label": {
           "en": "South Korea",
           "zh-HK": "南韓",
-          "zh-CN": "南韩"
+          "zh-CN": "韩国"
         },
         "x": 331.58,
         "y": 147.65,
@@ -4022,7 +4022,7 @@
       "answer": {
         "en": "The late 1990s approach often described as retaining the large and releasing the small allowed local governments to restructure smaller firms while concentrating state resources in major enterprises. A count of firms leaving public ownership could rise even where the state retained control over a large share of industrial assets.",
         "zh-HK": "1990年代後期「抓大放小」的做法，容許地方政府重組較小企業，同時把國家資源集中於大型企業。即使退出公有制的企業數目增加，國家仍可控制很大部分工業資產。",
-        "zh-CN": "1990年代后期「抓大放小」的做法，容许地方政府重组较小企业，同时把国家资源集中于大型企业。即使退出公有制的企业数目增加，国家仍可控制很大部分工业资产。"
+        "zh-CN": "1990年代后期「抓大放小」的做法，容许地方政府重组较小企业，同时把国家资源集中于大型企业。即使退出公有制的企业数量增加，国家仍可控制很大部分工业资产。"
       }
     }
   },
@@ -4054,7 +4054,7 @@
       {
         "en": "Normalisation between Beijing and Tokyo enabled closer trade and later Japanese yen loans for infrastructure. Ending diplomatic isolation helped China modernise. Wartime memory continued to shape reactions to textbooks and official visits.",
         "zh-HK": "中日邦交正常化便利貿易及日後日圓基建貸款。打破外交孤立有利現代化。戰時記憶仍影響教科書及官方參拜爭議。",
-        "zh-CN": "中日邦交正常化便利贸易及日后日圆基建贷款。打破外交孤立有利现代化。战时记忆仍影响教科书及官方参拜争议。"
+        "zh-CN": "中日邦交正常化便利贸易及日后日元基建贷款。打破外交孤立有利现代化。战时记忆仍影响教科书及官方参拜争议。"
       },
       {
         "en": "Portuguese administration in Macau ended under the timetable agreed in 1987. Preserving the city’s economic system reassured traders, but sovereignty required an intergovernmental settlement with a definite date.",
@@ -4064,8 +4064,8 @@
     ],
     "judgement": {
       "en": "The contrast distinguishes cooperation made possible by a political decision from politics transformed by trade. Commercial interest encouraged accommodation in both cases without dictating its terms.",
-      "zh-HK": "對照可分辨政治決定促進合作與貿易改變政治。商業利益在兩例均鼓勵協調，卻不能決定條款。",
-      "zh-CN": "对照可分辨政治决定促进合作与贸易改变政治。商业利益在两例均鼓励协调，却不能决定条款。"
+      "zh-HK": "中日建交為日後經濟合作開路，澳門的商貿利益則促使中葡重視制度延續。兩例都顯示經貿利益有助協商，但主權和外交承認的條款仍須由政府議定。",
+      "zh-CN": "中日建交为日后经济合作开路，澳门的商贸利益则促使中葡重视制度延续。两例都显示经贸利益有助协商，但主权和外交承认的条款仍须由政府议定。"
     },
     "images": [
       {
@@ -4201,8 +4201,8 @@
     ],
     "judgement": {
       "en": "Hara’s party cabinet in 1918 showed what convention could achieve. Women lacked a national vote, dissent remained risky and military autonomy survived. Practice moved further towards democracy than the underlying constitution.",
-      "zh-HK": "1918年原敬政黨內閣顯示慣例的力量。女性無國會選票，異議仍有風險，軍權獨立依舊。實踐比憲制更接近民主。",
-      "zh-CN": "1918年原敬政党内阁显示惯例的力量。女性无国会选票，异议仍有风险，军权独立依旧。实践比宪制更接近民主。"
+      "zh-HK": "1918年原敬組成政黨內閣，顯示政治慣例可擴大民選議員的影響力。可是女性仍無國會選舉權，異議人士可能受罰，軍方也能抗拒內閣干預，民主化仍有限。",
+      "zh-CN": "1918年原敬组成政党内阁，显示政治惯例可扩大民选议员的影响力。可是女性仍无国会选举权，异议人士可能受罚，军方也能抗拒内阁干预，民主化仍有限。"
     },
     "images": [
       {
@@ -4328,7 +4328,7 @@
       {
         "en": "The Kantō earthquake destroyed warehouses, homes and commercial records. Emergency rediscounting of bills kept firms afloat, but banks could include weak debts incurred before the disaster. Relief postponed the recognition of losses.",
         "zh-HK": "關東地震摧毀貨倉、住宅及商業紀錄。緊急票據再貼現維持企業運作，銀行卻可混入災前壞帳，救濟延遲確認損失。",
-        "zh-CN": "关东地震摧毁货仓、住宅及商业纪录。紧急票据再贴现维持企业运作，银行却可混入灾前坏帐，救济延迟确认损失。"
+        "zh-CN": "关东地震摧毁货仓、住宅及商业记录。紧急票据再贴现维持企业运作，银行却可混入灾前坏账，救济延迟确认损失。"
       },
       {
         "en": "Debate over earthquake bills exposed fragile banks. A minister’s premature announcement helped trigger withdrawals. The Privy Council blocked emergency support for the Bank of Taiwan and Wakatsuki’s cabinet resigned.",
@@ -4338,8 +4338,8 @@
     ],
     "judgement": {
       "en": "The earthquake explains the immediate need for credit. Political handling explains why a delayed banking crisis damaged confidence in cabinets. Consolidation then appeared to favour large financial groups over small depositors.",
-      "zh-HK": "地震解釋信貸急需，政治處理解釋延後出現的銀行危機為何打擊內閣威信。銀行合併又令人覺得大財團比小存戶更受照顧。",
-      "zh-CN": "地震解释信贷急需，政治处理解释延后出现的银行危机为何打击内阁威信。银行合并又令人觉得大财团比小存户更受照顾。"
+      "zh-HK": "地震令工商界急需信貸，政府處理問題票據和銀行危機的手法，則解釋了內閣威信為何在數年後受挫。銀行合併也令部分存戶覺得政府偏袒大財團。",
+      "zh-CN": "地震令工商界急需信贷，政府处理问题票据和银行危机的手法，则解释了内阁威信为何在数年后受挫。银行合并也令部分存户觉得政府偏袒大财团。"
     },
     "images": [
       {
@@ -4463,20 +4463,20 @@
     ],
     "notes": [
       {
-        "en": "The Washington settlement saved expenditure but placed Japan below Britain and America in capital ships. Naval critics could present a technical compromise as an insult to national rank, recalling the failure of racial equality proposals at Paris.",
-        "zh-HK": "華盛頓協議節省開支，日本主力艦卻少於英美。海軍批評者聯想到巴黎和會種族平等提案失敗，把技術妥協說成國格受辱。",
-        "zh-CN": "华盛顿协议节省开支，日本主力舰却少于英美。海军批评者联想到巴黎和会种族平等提案失败，把技术妥协说成国格受辱。"
+        "en": "Washington limited replacement tonnage for capital ships in the ratio 5:5:3 for Britain, the United States and Japan. Critics presented an agreement that reduced expenditure as a slight to Japan’s status, recalling the fate of its racial equality proposal at Paris.",
+        "zh-HK": "《華盛頓海軍條約》規定英、美、日三國主力艦替換總噸位上限為五比五比三。協議雖可節省軍費，反對者卻聯想到巴黎和會否決種族平等提案，指日本的國際地位再受貶抑。",
+        "zh-CN": "《华盛顿海军条约》规定英、美、日三国主力舰替换总吨位上限为五比五比三。协议虽可节省军费，反对者却联想到巴黎和会否决种族平等提案，指日本的国际地位再受贬抑。"
       },
       {
         "en": "After the 1930 London dispute over supreme command, junior naval officers killed Prime Minister Inukai on 15 May 1932. His successor Saitō was an admiral. Leaders selecting cabinets now had to reckon with assassination.",
-        "zh-HK": "1930年倫敦條約引起統帥權爭議後，海軍少壯軍官於1932年5月15日刺殺犬養毅。繼任齋藤為海軍大將。選擇內閣者必須考慮暗殺威脅。",
-        "zh-CN": "1930年伦敦条约引起统帅权争议后，海军少壮军官于1932年5月15日刺杀犬养毅。继任斋藤为海军大将。选择内阁者必须考虑暗杀威胁。"
+        "zh-HK": "1930年《倫敦海軍條約》引起統帥權爭議。1932年五月十五日，海軍少壯軍官刺殺首相犬養毅，海軍大將齋藤實繼任。此後物色首相人選時，政界須顧慮暗殺的威脅。",
+        "zh-CN": "1930年《伦敦海军条约》引起统帅权争议。1932年五月十五日，海军少壮军官刺杀首相犬养毅，海军大将斋藤实继任。此后物色首相人选时，政界须顾虑暗杀的威胁。"
       }
     ],
     "judgement": {
       "en": "The ten-year interval weakens a direct causal claim. Depression, criticism of party links with zaibatsu and public sympathy for the killers helped turn nationalist grievance into a veto exercised through violence.",
-      "zh-HK": "相隔十年令直接因果說薄弱。蕭條、政黨與財閥關係受批評及公眾同情兇手，令民族不滿演變成暴力否決權。",
-      "zh-CN": "相隔十年令直接因果说薄弱。萧条、政党与财阀关系受批评及公众同情凶手，令民族不满演变成暴力否决权。"
+      "zh-HK": "華盛頓會議與犬養毅遇刺相隔十年，難以直接相提並論。經濟蕭條、政黨與財閥的關係受質疑，加上部分民眾同情兇手，才使民族主義者有機會以暴力左右組閣。",
+      "zh-CN": "华盛顿会议与犬养毅遇刺相隔十年，难以直接相提并论。经济萧条、政党与财阀的关系受质疑，加上部分民众同情凶手，才使民族主义者有机会以暴力左右组阁。"
     },
     "images": [
       {
@@ -4612,8 +4612,8 @@
     ],
     "judgement": {
       "en": "The outcomes for rebels were opposite. Both crises narrowed civilian choice, first through accepting accomplished facts abroad and then through a domestic rule governing appointments.",
-      "zh-HK": "兩批叛軍下場相反。危機都收窄文官選擇，先是被迫接受海外既成事實，後是國內任命規則受限。",
-      "zh-CN": "两批叛军下场相反。危机都收窄文官选择，先是被迫接受海外既成事实，后是国内任命规则受限。"
+      "zh-HK": "九一八事變的軍事行動獲政府追認，二二六事件的叛軍則遭鎮壓。兩次危機都收窄了文官政府的選擇，先是被迫接受海外的既成事實，後是組閣要受軍方人事規定制約。",
+      "zh-CN": "九一八事变的军事行动获政府追认，二二六事件的叛军则遭镇压。两次危机都收窄了文官政府的选择，先是被迫接受海外的既成事实，后是组阁要受军方人事规定制约。"
     },
     "images": [
       {
@@ -4749,8 +4749,8 @@
     ],
     "judgement": {
       "en": "Oil in occupied territory had to reach Japan by sea. Shipping losses converted conquest into shortage. Occupied communities meanwhile bore requisition, forced labour and violence regardless of whether Japan gained lasting security.",
-      "zh-HK": "佔領區石油須海運返日。船舶損失令征服變成短缺。無論日本能否長保安全，被佔社群已承受徵用、強迫勞動及暴力。",
-      "zh-CN": "占领区石油须海运返日。船舶损失令征服变成短缺。无论日本能否长保安全，被占社群已承受征用、强迫劳动及暴力。"
+      "zh-HK": "日本須靠海路把佔領區的石油運回本土。油輪接連損失，令奪取油田仍不足以解決燃料短缺。佔領區居民早已承受物資被徵用、強迫勞動和暴力的代價。",
+      "zh-CN": "日本须靠海路把占领区的石油运回本土。油轮接连损失，令夺取油田仍不足以解决燃料短缺。占领区居民早已承受物资被征用、强迫劳动和暴力的代价。"
     },
     "images": [
       {
@@ -4847,7 +4847,7 @@
       "answer": {
         "en": "Japanese troops landing in China contrast with US forces taking a position near Japan in 1945. The images skip the reversal at sea. Records of naval losses would help explain it.",
         "zh-HK": "日軍在華登陸與1945年美軍取得日本附近據點形成對照。兩圖略去海上逆轉。海軍損失紀錄有助解釋。",
-        "zh-CN": "日军在华登陆与1945年美军取得日本附近据点形成对照。两图略去海上逆转。海军损失纪录有助解释。"
+        "zh-CN": "日军在华登陆与1945年美军取得日本附近据点形成对照。两图略去海上逆转。海军损失记录有助解释。"
       }
     },
     "comparison": "range",
@@ -4902,8 +4902,8 @@
     ],
     "judgement": {
       "en": "Political rights acquired economic support through land reform. Their exercise was uneven while occupation continued, especially when labour demands conflicted with American recovery priorities.",
-      "zh-HK": "土改給政治權利經濟支持。佔領持續時權利行使不均，尤其勞工要求與美國重建優次衝突時。",
-      "zh-CN": "土改给政治权利经济支持。占领持续时权利行使不均，尤其劳工要求与美国重建优次冲突时。"
+      "zh-HK": "農地改革令佃農減少對地主的依賴，較有條件自主行使政治權利。不過，當工人的訴求與美國重建日本經濟的目標牴觸時，佔領當局仍可限制他們的行動。",
+      "zh-CN": "农地改革令佃农减少对地主的依赖，较有条件自主行使政治权利。不过，当工人的诉求与美国重建日本经济的目标抵触时，占领当局仍可限制他们的行动。"
     },
     "images": [
       {
@@ -4984,7 +4984,7 @@
       "answer": {
         "en": "Their presence indicates Commonwealth participation. It gives no measure of decision-making power over the constitution. Compare command arrangements and drafting records to separate deployment from political direction.",
         "zh-HK": "其存在反映英聯邦參與，未量度制憲決策權。比較指揮安排和起草紀錄可區分部署與政治主導。",
-        "zh-CN": "其存在反映英联邦参与，未量度制宪决策权。比较指挥安排和起草纪录可区分部署与政治主导。"
+        "zh-CN": "其存在反映英联邦参与，未量度制宪决策权。比较指挥安排和起草记录可区分部署与政治主导。"
       }
     },
     "comparison": "percent",
@@ -5006,7 +5006,7 @@
     "unit": "growth",
     "question": {
       "en": "How much independence did Japan regain after the San Francisco peace settlement?",
-      "zh-HK": "《舊金山和約》生效後，日本恢復了多大程度的自主權？",
+      "zh-HK": "《三藩市和約》生效後，日本恢復了多大程度的自主權？",
       "zh-CN": "《旧金山和约》生效后，日本恢复了多大程度的自主权？"
     },
     "dates": [
@@ -5017,7 +5017,7 @@
       {
         "en": "The San Francisco peace settlement",
         "zh-HK": "《三藩市和約》",
-        "zh-CN": "《三藩市和约》"
+        "zh-CN": "《旧金山和约》"
       },
       {
         "en": "Revision of the US–Japan security treaty",
@@ -5029,7 +5029,7 @@
       {
         "en": "San Francisco restored sovereignty when the treaty took effect in 1952. A separate security agreement retained American bases. Exclusion of both Chinese governments from the peace conference complicated regional reconciliation.",
         "zh-HK": "三藩市和約1952年生效恢復主權，另一安保條約保留美軍基地。兩個中國政府均未出席和會，區域和解更複雜。",
-        "zh-CN": "三藩市和约1952年生效恢复主权，另一安保条约保留美军基地。两个中国政府均未出席和会，区域和解更复杂。"
+        "zh-CN": "旧金山和约1952年生效恢复主权，另一安保条约保留美军基地。两个中国政府均未出席和会，区域和解更复杂。"
       },
       {
         "en": "Revision brought an American obligation to defend territories under Japanese administration. Opposition to Kishi’s handling of ratification brought mass protests, yet the treaty survived his resignation.",
@@ -5039,8 +5039,8 @@
     ],
     "judgement": {
       "en": "Japan bargained for better terms within a continuing alliance. The return of Okinawa to Japanese administration only in 1972 illustrates the uneven geographical reach of recovered sovereignty.",
-      "zh-HK": "日本在持續同盟中爭取改善條件。沖繩至1972年才回歸日本管治，反映恢復主權的地域差異。",
-      "zh-CN": "日本在持续同盟中争取改善条件。冲绳至1972年才回归日本管治，反映恢复主权的地域差异。"
+      "zh-HK": "日本恢復自主後，仍在同盟關係中爭取較有利的條件。沖繩至1972年才交還日本管治，說明各地結束美國管治的時間有先後。",
+      "zh-CN": "日本恢复自主后，仍在同盟关系中争取较有利的条件。冲绳至1972年才交还日本管治，说明各地结束美国管治的时间有先后。"
     },
     "images": [
       {
@@ -5053,7 +5053,7 @@
         "title": {
           "en": "Yoshida signs the San Francisco treaty",
           "zh-HK": "吉田茂簽署三藩市和約",
-          "zh-CN": "吉田茂签署三藩市和约"
+          "zh-CN": "吉田茂签署旧金山和约"
         }
       },
       {
@@ -5100,7 +5100,7 @@
         "label": {
           "en": "South Korea",
           "zh-HK": "南韓",
-          "zh-CN": "南韩"
+          "zh-CN": "韩国"
         },
         "x": 68.42,
         "y": 155.0,
@@ -5154,7 +5154,7 @@
       {
         "en": "Korean War procurement and industrial recovery",
         "zh-HK": "韓戰特需與工業復蘇",
-        "zh-CN": "朝鲜战争特需与工业复苏"
+        "zh-CN": "朝鲜战争带来的特殊需求与工业复苏"
       },
       {
         "en": "1973 oil crisis",
@@ -5166,7 +5166,7 @@
       {
         "en": "Korean War procurement filled spare factory capacity and earned dollars for equipment. Sustained investment depended on bank credit, household savings and a workforce moving from farming into urban employment.",
         "zh-HK": "韓戰特需善用工廠閒置產能，賺取美元添置設備。持續投資依靠銀行信貸、家庭儲蓄及從農業轉到城市工作的人力。",
-        "zh-CN": "韩战特需善用工厂闲置产能，赚取美元添置设备。持续投资依靠银行信贷、家庭储蓄及从农业转到城市工作的人力。"
+        "zh-CN": "朝鲜战争带来的特殊需求善用工厂闲置产能，赚取美元添置设备。持续投资依靠银行信贷、家庭储蓄及从农业转到城市工作的人力。"
       },
       {
         "en": "The oil shock raised input costs for steel and petrochemicals. Firms with efficient processes and products such as smaller cars had ways to adapt that a simple recovery of foreign orders could not supply.",
@@ -5176,8 +5176,8 @@
     ],
     "judgement": {
       "en": "External shocks explain turning points. Domestic reinvestment turned a temporary market into improved productivity and helped firms adjust when the price of energy changed.",
-      "zh-HK": "外部衝擊解釋轉折。國內再投資把短期市場化為生產力改善，並協助企業適應能源價格改變。",
-      "zh-CN": "外部冲击解释转折。国内再投资把短期市场化为生产力改善，并协助企业适应能源价格改变。"
+      "zh-HK": "韓戰訂單和石油危機解釋了經濟增長的兩次轉折。日本企業持續更新設備，才得以把短期需求轉化為長期生產力，並適應能源價格的變化。",
+      "zh-CN": "朝鲜战争订单和石油危机解释了经济增长的两次转折。日本企业持续更新设备，才得以把短期需求转化为长期生产力，并适应能源价格的变化。"
     },
     "images": [
       {
@@ -5307,14 +5307,14 @@
       },
       {
         "en": "Rising property values increased collateral for loans that financed further purchases. After the stock market peaked in December, falling asset prices exposed doubtful loans and constrained later investment.",
-        "zh-HK": "樓價上升增加抵押品價值，支持貸款再購。股市12月見頂後，資產價格下跌暴露壞帳，限制日後投資。",
-        "zh-CN": "楼价上升增加抵押品价值，支持贷款再购。股市12月见顶后，资产价格下跌暴露坏帐，限制日后投资。"
+        "zh-HK": "樓價上升令抵押品升值，業主可借更多款項再買物業。股市在1989年十二月見頂後，資產價格陸續下跌，銀行壞賬浮現，企業日後較難借款投資。",
+        "zh-CN": "楼价上升令抵押品升值，业主可借更多款项再买物业。股市在1989年十二月见顶后，资产价格陆续下跌，银行坏账浮现，企业日后较难借款投资。"
       }
     ],
     "judgement": {
       "en": "Both examples expose distribution and timing. A gain booked immediately by a producer or landowner could carry costs borne much later by a fishing household or a bank depositor.",
-      "zh-HK": "兩例揭示分配及時間問題。廠商或地主即時入帳的收益，代價可在多年後由漁戶或銀行存戶承擔。",
-      "zh-CN": "两例揭示分配及时间问题。厂商或地主即时入帐的收益，代价可在多年后由渔户或银行存户承担。"
+      "zh-HK": "兩例都說明獲利者與承擔代價者未必相同。工廠和業主可以即時獲利，污染對漁民的損害和壞賬對銀行體系的衝擊，卻可能多年後才充分顯現。",
+      "zh-CN": "两例都说明获利者与承担代价者未必相同。工厂和业主可以即时获利，污染对渔民的损害和坏账对银行体系的冲击，却可能多年后才充分显现。"
     },
     "images": [
       {
@@ -5374,7 +5374,7 @@
         "label": {
           "en": "South Korea",
           "zh-HK": "南韓",
-          "zh-CN": "南韩"
+          "zh-CN": "韩国"
         },
         "x": 68.42,
         "y": 155.0,
@@ -5428,7 +5428,7 @@
       {
         "en": "Japan and South Korea establish diplomatic relations",
         "zh-HK": "日本與南韓建交",
-        "zh-CN": "日本与南韩建交"
+        "zh-CN": "日本与韩国建交"
       },
       {
         "en": "Survivor testimony and the Kōno Statement",
@@ -5444,14 +5444,14 @@
       },
       {
         "en": "The Kōno Statement acknowledged military involvement in the comfort station system and expressed apology. Subsequent disputes over responsibility and compensation showed that an official declaration needed sustained domestic support.",
-        "zh-HK": "河野談話承認軍方涉及慰安所制度並致歉。其後責任及賠償爭議顯示官方聲明需要國內持續支持。",
-        "zh-CN": "河野谈话承认军方涉及慰安所制度并致歉。其后责任及赔偿争议显示官方声明需要国内持续支持。"
+        "zh-HK": "《河野談話》承認日軍參與設置和管理慰安所，並向受害婦女致歉。其後責任和賠償爭議持續，反映官方聲明仍需國內長期支持，才能取得互信。",
+        "zh-CN": "《河野谈话》承认日军参与设置和管理慰安所，并向受害妇女致歉。其后责任和赔偿争议持续，反映官方声明仍需国内长期支持，才能取得互信。"
       }
     ],
     "judgement": {
       "en": "Industrial cooperation produced benefits that governments could divide by negotiation. Memory involved survivors, schools and public ceremonies over which the two foreign ministries had much less control.",
-      "zh-HK": "工業合作利益可由政府談判分配。記憶牽涉倖存者、學校及公祭，兩國外交部較難掌控。",
-      "zh-CN": "工业合作利益可由政府谈判分配。记忆牵涉幸存者、学校及公祭，两国外交部较难掌控。"
+      "zh-HK": "兩國政府可以協商工業合作的利益如何分配。戰爭記憶涉及倖存者的經歷、學校教育和公開悼念活動，外交協議難以消除各方的分歧。",
+      "zh-CN": "两国政府可以协商工业合作的利益如何分配。战争记忆涉及幸存者的经历、学校教育和公开悼念活动，外交协议难以消除各方的分歧。"
     },
     "images": [
       {
@@ -5511,7 +5511,7 @@
         "label": {
           "en": "South Korea",
           "zh-HK": "南韓",
-          "zh-CN": "南韩"
+          "zh-CN": "韩国"
         },
         "x": 68.42,
         "y": 155.0,
@@ -5587,8 +5587,8 @@
     ],
     "judgement": {
       "en": "Administrative borders supplied a possible political unit. Different outcomes in Indochina and Indonesia show why turning it into a nation still required choices about language and leadership.",
-      "zh-HK": "行政邊界提供潛在政治單位。印度支那與印尼的不同結果顯示，成為民族國家還須選擇語言及領導。",
-      "zh-CN": "行政边界提供潜在政治单位。印度支那与印尼的不同结果显示，成为民族国家还须选择语言及领导。"
+      "zh-HK": "殖民地的行政邊界為建國提供了可能的範圍。法屬印度支那和印尼日後走上不同道路，反映各地能否建立共同語言和獲廣泛認同的領導，也影響國家統一。",
+      "zh-CN": "殖民地的行政边界为建国提供了可能的范围。法属印度支那和印尼日后走上不同道路，反映各地能否建立共同语言和获广泛认同的领导，也影响国家统一。"
     },
     "images": [
       {
@@ -5669,7 +5669,7 @@
       "answer": {
         "en": "The palace suggests concentrated administrative authority. Water transport suggests dependence on local routes to move goods and personnel. Shipping and taxation records would test how far official control reached beyond capitals.",
         "zh-HK": "宮殿反映行政權集中。水運反映貨物人員流動依靠地方路線。航運和稅務紀錄可檢驗首都以外管治範圍。",
-        "zh-CN": "宫殿反映行政权集中。水运反映货物人员流动依靠地方路线。航运和税务纪录可检验首都以外管治范围。"
+        "zh-CN": "宫殿反映行政权集中。水运反映货物人员流动依靠地方路线。航运和税务记录可检验首都以外管治范围。"
       }
     },
     "comparison": "percent",
@@ -5677,7 +5677,7 @@
       "question": {
         "en": "Did common colonial borders automatically create a common national identity?",
         "zh-HK": "共同殖民疆界會自動產生共同國民身分嗎？",
-        "zh-CN": "共同殖民疆界会自动产生共同国民身分吗？"
+        "zh-CN": "共同殖民疆界会自动产生共同国民身份吗？"
       },
       "answer": {
         "en": "Participants in the Indonesian Youth Congress of 1928 pledged allegiance to one homeland, one nation and a unifying language. Choosing Indonesian as that language helped organisers reach beyond the most populous island, Java. French Indochina, by contrast, eventually gave way to several independent states. A single administration could produce very different loyalties.",
@@ -5724,8 +5724,8 @@
     ],
     "judgement": {
       "en": "Both movements survived stronger opponents. Cold War alignments encouraged Washington to hasten Dutch compromise but subsidise continued French fighting. Recognition of sovereignty left different problems of territorial unity.",
-      "zh-HK": "兩運動均抵住強敵。冷戰陣營令美國催促荷蘭妥協，卻資助法國繼續作戰。承認主權留下不同領土統一難題。",
-      "zh-CN": "两运动均抵住强敌。冷战阵营令美国催促荷兰妥协，却资助法国继续作战。承认主权留下不同领土统一难题。"
+      "zh-HK": "兩地的民族運動都能持續抵抗殖民軍隊。冷戰形勢卻令美國一面催促荷蘭妥協，一面資助法國繼續作戰。兩地在殖民統治結束後，仍面對不同的領土和統一問題。",
+      "zh-CN": "两地的民族运动都能持续抵抗殖民军队。冷战形势却令美国一面催促荷兰妥协，一面资助法国继续作战。两地在殖民统治结束后，仍面对不同的领土和统一问题。"
     },
     "images": [
       {
@@ -5855,14 +5855,14 @@
       },
       {
         "en": "Singapore had joined Malaysia in 1963 for security and market access. Disputes about federal revenue, the common market and communal politics undermined cooperation. Separation made the city responsible for its own defence and employment.",
-        "zh-HK": "新加坡1963年為安全及市場加入馬來西亞。聯邦收入、共同市場及族群政治爭議破壞合作。分離令城市自行負責國防及就業。",
-        "zh-CN": "新加坡1963年为安全及市场加入马来西亚。联邦收入、共同市场及族群政治争议破坏合作。分离令城市自行负责国防及就业。"
+        "zh-HK": "1963年新加坡加入馬來西亞，希望加強防衞，擴大市場。聯邦政府與新加坡就稅收分配、共同市場和族群政治發生爭執。新加坡獨立後須自行籌劃國防和就業政策。",
+        "zh-CN": "1963年新加坡加入马来西亚，希望加强防卫，扩大市场。联邦政府与新加坡就税收分配、共同市场和族群政治发生争执。新加坡独立后须自行筹划国防和就业政策。"
       }
     ],
     "judgement": {
       "en": "Fear of insurgency encouraged cooperation during decolonisation. Once governments disputed how to distribute power and resources, the same concern could not hold the federation together in its original form.",
-      "zh-HK": "非殖民化時對叛亂的恐懼鼓勵合作。政府一旦爭議權力和資源分配，同一憂慮不足以維持原有聯邦。",
-      "zh-CN": "非殖民化时对叛乱的恐惧鼓励合作。政府一旦争议权力和资源分配，同一忧虑不足以维持原有联邦。"
+      "zh-HK": "對武裝叛亂的憂慮，曾促使各方在非殖民化過程中合作。當新加坡與聯邦政府就權力和資源分配發生衝突，這份共同憂慮已不足以維持聯合。",
+      "zh-CN": "对武装叛乱的忧虑，曾促使各方在非殖民化过程中合作。当新加坡与联邦政府就权力和资源分配发生冲突，这份共同忧虑已不足以维持联合。"
     },
     "images": [
       {
@@ -5981,25 +5981,25 @@
       {
         "en": "Martial law under Ferdinand Marcos",
         "zh-HK": "馬可斯治下的戒嚴統治",
-        "zh-CN": "马可斯治下的戒严统治"
+        "zh-CN": "马科斯治下的戒严统治"
       }
     ],
     "notes": [
       {
         "en": "Sukarno restored the 1945 Constitution by decree after constitutional deadlock. Guided Democracy gave him room to balance the army, nationalists and communists while weakening parliamentary control.",
-        "zh-HK": "蘇卡諾在制憲僵局後頒令恢復1945年憲法。「指導式民主」方便他平衡軍方、民族派及共產黨，同時削弱議會監督。",
-        "zh-CN": "苏卡诺在制宪僵局后颁令恢复1945年宪法。「指导式民主」方便他平衡军方、民族派及共产党，同时削弱议会监督。"
+        "zh-HK": "蘇加諾在制憲僵局後頒令恢復1945年憲法。「指導式民主」方便他平衡軍方、民族派及共產黨，同時削弱議會監督。",
+        "zh-CN": "苏加诺在制宪僵局后颁令恢复1945年宪法。「指导式民主」方便他平衡军方、民族派及共产党，同时削弱议会监督。"
       },
       {
         "en": "Marcos invoked disorder and insurgency to impose martial law. Arrests and media restrictions disabled opponents. Concentrated patronage benefited allies, making return to open competition costly for the governing circle.",
-        "zh-HK": "馬可斯以動亂及叛亂為由實施戒嚴。拘捕及限制傳媒令對手失勢。集中恩庇惠及盟友，令管治集團恢復公開競爭的代價高昂。",
-        "zh-CN": "马科斯以动乱及叛乱为由实施戒严。拘捕及限制传媒令对手失势。集中恩庇惠及盟友，令管治集团恢复公开竞争的代价高昂。"
+        "zh-HK": "馬可斯以社會動盪和武裝叛亂為由實施戒嚴，拘捕政敵，限制新聞自由。他利用政府合約等利益拉攏親信，既得利益者因而不願恢復公開的政治競爭。",
+        "zh-CN": "马科斯以社会动荡和武装叛乱为由实施戒严，拘捕政敌，限制新闻自由。他利用政府合约等利益拉拢亲信，既得利益者因而不愿恢复公开的政治竞争。"
       }
     ],
     "judgement": {
       "en": "Crisis arguments justified wider executive discretion. Sukarno depended on balancing organised rivals, whereas Marcos used security powers to exclude rivals and prolong an existing presidency.",
-      "zh-HK": "危機論證為擴大行政權辯護。蘇卡諾依靠平衡組織勢力，馬可斯則以保安權力排除對手及延長總統任期。",
-      "zh-CN": "危机论证为扩大行政权辩护。苏卡诺依靠平衡组织势力，马科斯则以保安权力排除对手及延长总统任期。"
+      "zh-HK": "兩位領袖都以國家面臨危機為由擴張行政權。蘇加諾主要利用不同政治勢力互相牽制，馬可斯則借戒嚴排除對手，延長個人統治。",
+      "zh-CN": "两位领袖都以国家面临危机为由扩张行政权。苏加诺主要利用不同政治势力互相牵制，马科斯则借戒严排除对手，延长个人统治。"
     },
     "images": [
       {
@@ -6011,8 +6011,8 @@
         "src": "book/asean-4a.jpg",
         "title": {
           "en": "President Sukarno",
-          "zh-HK": "蘇卡諾總統",
-          "zh-CN": "苏卡诺总统"
+          "zh-HK": "蘇加諾總統",
+          "zh-CN": "苏加诺总统"
         }
       },
       {
@@ -6025,7 +6025,7 @@
         "title": {
           "en": "Official portrait of Ferdinand Marcos",
           "zh-HK": "馬可斯官方肖像",
-          "zh-CN": "马可斯官方肖像"
+          "zh-CN": "马科斯官方肖像"
         }
       }
     ],
@@ -6135,8 +6135,8 @@
     ],
     "judgement": {
       "en": "Political reassurance explains the timing and preference for consensus. Economic objectives became easier to pursue once repeated meetings had lowered the risk of renewed confrontation.",
-      "zh-HK": "政治互信解釋時機和偏好共識。反覆會晤減低再度對抗風險，經濟目標遂較易推進。",
-      "zh-CN": "政治互信解释时机和偏好共识。反复会晤减低再度对抗风险，经济目标遂较易推进。"
+      "zh-HK": "結束對抗為東盟成立創造了條件。各國重視協商共識，透過定期會晤減低再度衝突的風險，才較容易逐步推進經濟合作。",
+      "zh-CN": "结束对抗为东盟成立创造了条件。各国重视协商共识，透过定期会晤减低再度冲突的风险，才较容易逐步推进经济合作。"
     },
     "images": [
       {
@@ -6288,8 +6288,8 @@
     ],
     "judgement": {
       "en": "Blocs increased expectations of support. Italy’s neutrality in 1914 and the British cabinet debate demonstrate how governments interpreted commitments according to circumstances.",
-      "zh-HK": "陣營提高獲援期望。1914年意大利中立及英國內閣辯論顯示各國按情勢詮釋承諾。",
-      "zh-CN": "阵营提高获援期望。1914年意大利中立及英国内阁辩论显示各国按情势诠释承诺。"
+      "zh-HK": "結盟令各國更有信心在危機中獲得支援。1914年意大利保持中立，英國內閣亦曾爭論是否參戰，反映政府仍會按當時形勢詮釋承諾。",
+      "zh-CN": "结盟令各国更有信心在危机中获得支援。1914年意大利保持中立，英国内阁亦曾争论是否参战，反映政府仍会按当时形势诠释承诺。"
     },
     "images": [
       {
@@ -6430,19 +6430,19 @@
     "notes": [
       {
         "en": "The second German naval law envisaged a fleet capable of inflicting unacceptable losses. Tirpitz calculated that even a victorious Britain would fear exposure to another naval power after a battle.",
-        "zh-HK": "德國第二次海軍法預期建成能重創敵人的艦隊。鐵必制計算英國即使勝出也怕戰後受另一海軍強國威脅。",
-        "zh-CN": "德国第二次海军法预期建成能重创敌人的舰队。铁必制计算英国即使胜出也怕战后受另一海军强国威胁。"
+        "zh-HK": "德國第二次海軍法擴大造艦計劃。海軍大臣替爾匹次估計，英國即使打勝仗，也會擔心艦隊受重創後無力應付另一海軍強國，因而不敢輕易開戰。",
+        "zh-CN": "德国第二次海军法扩大造舰计划。海军大臣替尔匹次估计，英国即使打胜仗，也会担心舰队受重创后无力应付另一海军强国，因而不敢轻易开战。"
       },
       {
         "en": "Dreadnought’s heavy guns and turbines changed the standard for comparing fleets. Britain could concentrate new ships in home waters as naval understandings helped distribute duties in Asia and the Mediterranean.",
-        "zh-HK": "無畏號重炮及渦輪機改變比較艦隊的標準。海軍諒解分擔亞洲及地中海任務，英國可集中新艦於本土。",
-        "zh-CN": "无畏号重炮及涡轮机改变比较舰队的标准。海军谅解分担亚洲及地中海任务，英国可集中新舰于本土。"
+        "zh-HK": "「無畏號」採用重炮和蒸汽渦輪機，改變了衡量艦隊實力的標準。英國與日本、法國合作，減輕在亞洲和地中海的防務負擔，可把新艦集中部署於本土附近。",
+        "zh-CN": "「无畏号」采用重炮和蒸汽涡轮机，改变了衡量舰队实力的标准。英国与日本、法国合作，减轻在亚洲和地中海的防务负担，可把新舰集中部署于本土附近。"
       }
     ],
     "judgement": {
       "en": "Britain responded by changing deployments and partners. Counting ships without asking where they served would miss why German construction increased British power in the North Sea.",
-      "zh-HK": "英國改變部署及伙伴。只數艦艇而忽略服役地點，便看不出德國造艦何以令北海英軍增強。",
-      "zh-CN": "英国改变部署及伙伴。只数舰艇而忽略服役地点，便看不出德国造舰何以令北海英军增强。"
+      "zh-HK": "德國擴軍促使英國調整外交關係，把更多軍艦調回本土。若只比較兩國艦艇總數，便會忽略北海一帶英軍實力增加的原因。",
+      "zh-CN": "德国扩军促使英国调整外交关系，把更多军舰调回本土。若只比较两国舰艇总数，便会忽略北海一带英军实力增加的原因。"
     },
     "images": [
       {
@@ -6454,8 +6454,8 @@
         "src": "book/july-2a.jpg",
         "title": {
           "en": "German admiral Alfred von Tirpitz",
-          "zh-HK": "德國海軍將領鐵必制",
-          "zh-CN": "德国海军将领铁必制"
+          "zh-HK": "德國海軍將領替爾匹次",
+          "zh-CN": "德国海军将领提尔皮茨"
         }
       },
       {
@@ -6531,7 +6531,7 @@
       "question": {
         "en": "Did Britain have to build a new ship for every German ship to improve its position?",
         "zh-HK": "英國是否須按德國造艦數目逐艘增建，才能改善海軍處境？",
-        "zh-CN": "英国是否须按德国造舰数目逐艘增建，才能改善海军处境？"
+        "zh-CN": "英国是否须按德国造舰数量逐艘增建，才能改善海军处境？"
       },
       "answer": {
         "en": "The 1902 Anglo-Japanese Alliance reduced the need to face possible threats in East Asia alone. Closer relations with France also allowed more British ships to concentrate near home waters. Britain could change the local balance by moving vessels between theatres, even before newly ordered battleships entered service.",
@@ -6578,8 +6578,8 @@
     ],
     "judgement": {
       "en": "Germany secured compensation in the second crisis but failed the larger diplomatic test twice. British willingness to incur risk for France increased as German pressure intensified.",
-      "zh-HK": "德國第二次取得補償，兩次較大的外交考驗卻均失敗。德國施壓愈大，英國愈願為法國冒險。",
-      "zh-CN": "德国第二次取得补偿，两次较大的外交考验却均失败。德国施压愈大，英国愈愿为法国冒险。"
+      "zh-HK": "德國在第二次危機中取得非洲領土作補償，卻兩次都未能離間英法。德國對法國施加的壓力愈大，英國愈願意冒險支持法國。",
+      "zh-CN": "德国在第二次危机中取得非洲领土作补偿，却两次都未能离间英法。德国对法国施加的压力愈大，英国愈愿意冒险支持法国。"
     },
     "images": [
       {
@@ -6731,8 +6731,8 @@
     ],
     "judgement": {
       "en": "The balance shifted in two ways. Vienna felt greater urgency to weaken Serbia, and its potential Russian opponent had less political room for compromise. National rivalry alone misses this change in timing.",
-      "zh-HK": "均勢有兩個改變。維也納更急於削弱塞國，潛在對手俄國的妥協空間則更小。只談民族矛盾難解釋時機。",
-      "zh-CN": "均势有两个改变。维也纳更急于削弱塞国，潜在对手俄国的妥协空间则更小。只谈民族矛盾难解释时机。"
+      "zh-HK": "巴爾幹戰爭後，奧匈帝國更急於削弱塞爾維亞，俄國再次退讓的餘地卻更小。單憑長期存在的民族矛盾，難以解釋此時危機為何加深。",
+      "zh-CN": "巴尔干战争后，奥匈帝国更急于削弱塞尔维亚，俄国再次退让的余地却更小。单凭长期存在的民族矛盾，难以解释此时危机为何加深。"
     },
     "images": [
       {
@@ -6884,8 +6884,8 @@
     ],
     "judgement": {
       "en": "The assurance best explains Austrian risk-taking. German deployment decisions did more to determine the geographical extent of war by carrying an eastern crisis into the Channel region.",
-      "zh-HK": "德國保證最能解釋奧方冒險。德軍部署把東方危機引到海峽地區，更能決定戰爭地域範圍。",
-      "zh-CN": "德国保证最能解释奥方冒险。德军部署把东方危机引到海峡地区，更能决定战争地域范围。"
+      "zh-HK": "德國保證支持，最能解釋奧匈為何敢於對塞爾維亞動武。至於戰爭為何從東歐擴大至英倫海峽一帶，德國從西線進攻的決定更為關鍵。",
+      "zh-CN": "德国保证支持，最能解释奥匈为何敢于对塞尔维亚动武。至于战争为何从东欧扩大至英伦海峡一带，德国从西线进攻的决定更为关键。"
     },
     "images": [
       {
@@ -6982,7 +6982,7 @@
       "answer": {
         "en": "The Sarajevo image locates the victims before the trigger event. Tisza and Conrad represent political and military advice in Vienna. Their positions differed. Council minutes could establish who argued for immediate action.",
         "zh-HK": "薩拉熱窩圖顯示導火線事件前的受害者。蒂薩及康拉德代表維也納政治與軍事意見。兩者立場有別，可查會議紀錄辨誰主張立即行動。",
-        "zh-CN": "萨拉热窝图显示导火线事件前的受害者。蒂萨及康拉德代表维也纳政治与军事意见。两者立场有别，可查会议纪录辨谁主张立即行动。"
+        "zh-CN": "萨拉热窝图显示导火线事件前的受害者。蒂萨及康拉德代表维也纳政治与军事意见。两者立场有别，可查会议记录辨谁主张立即行动。"
       }
     },
     "comparison": "range",
@@ -7027,7 +7027,7 @@
       {
         "en": "At Paris Wilson wanted a durable international organisation. Clemenceau faced voters whose factories and homes had been destroyed twice by German invasions within living memory. Security required a credible barrier to renewed attack.",
         "zh-HK": "巴黎會議上威爾遜要建立持久國際組織。克里孟梭面對一代人內兩度遭德國入侵的選民。安全需要可靠屏障防再受攻擊。",
-        "zh-CN": "巴黎会议上威尔逊要建立持久国际组织。克里孟梭面对一代人内两度遭德国入侵的选民。安全需要可靠屏障防再受攻击。"
+        "zh-CN": "巴黎会议上威尔逊要建立持久国际组织。克列孟梭面对一代人内两度遭德国入侵的选民。安全需要可靠屏障防再受攻击。"
       },
       {
         "en": "Versailles returned Alsace-Lorraine to France and demilitarised the Rhineland. Giving Poland access to the Baltic separated East Prussia from much of Germany. Danzig became a free city under League protection.",
@@ -7037,8 +7037,8 @@
     ],
     "judgement": {
       "en": "Some transfers satisfied national claims and security together. Mixed settlements and ports serving inland populations made a universal rule based on local majorities impossible without creating further minorities.",
-      "zh-HK": "部分移交兼顧民族及安全要求。混居及港口服務內陸人口，令一律按當地多數劃界必然產生更多少數族群問題。",
-      "zh-CN": "部分移交兼顾民族及安全要求。混居及港口服务内陆人口，令一律按当地多数划界必然产生更多少数族群问题。"
+      "zh-HK": "收回阿爾薩斯和洛林可兼顧法國的民族訴求和安全利益。遇上各族混居、港口又服務廣大腹地的地區，單按當地多數意願劃界，便可能造成新的少數族群問題。",
+      "zh-CN": "收回阿尔萨斯和洛林可兼顾法国的民族诉求和安全利益。遇上各族混居、港口又服务广大腹地的地区，单按当地多数意愿划界，便可能造成新的少数族群问题。"
     },
     "images": [
       {
@@ -7157,7 +7157,7 @@
     "unit": "versailles",
     "question": {
       "en": "Why did loans under the Dawes Plan secure more German cooperation than the Ruhr occupation?",
-      "zh-HK": "道威斯計劃的貸款為何比佔領魯爾區更能令德國合作？",
+      "zh-HK": "多茲計劃的貸款為何比佔領魯爾區更能令德國合作？",
       "zh-CN": "道威斯计划的贷款为何比占领鲁尔区更能令德国合作？"
     },
     "dates": [
@@ -7173,7 +7173,7 @@
       {
         "en": "The Dawes Plan",
         "zh-HK": "多茲計劃",
-        "zh-CN": "多兹计划"
+        "zh-CN": "道威斯计划"
       }
     ],
     "notes": [
@@ -7184,14 +7184,14 @@
       },
       {
         "en": "The Dawes Plan started with smaller payments and brought an international loan. A stabilised currency and capital imports aided production, enabling German payments to help Allied governments service American debts.",
-        "zh-HK": "道威斯計劃降低初期付款並引入國際貸款。貨幣穩定及資金流入促進生產，德國賠款也助協約國償還美債。",
+        "zh-HK": "多茲計劃降低初期付款並引入國際貸款。貨幣穩定及資金流入促進生產，德國賠款也助協約國償還美債。",
         "zh-CN": "道威斯计划降低初期付款并引入国际贷款。货币稳定及资金流入促进生产，德国赔款也助协约国偿还美债。"
       }
     ],
     "judgement": {
       "en": "A creditor needed German factories to produce as well as Germany to obey. The solution was vulnerable because the flow of American credit could stop before the obligations ended.",
-      "zh-HK": "債權人既要德國服從，也要德廠生產。解決辦法仍脆弱，美國信貸可在債務清償前中斷。",
-      "zh-CN": "债权人既要德国服从，也要德厂生产。解决办法仍脆弱，美国信贷可在债务清偿前中断。"
+      "zh-HK": "法比兩國若要收到賠款，還須讓德國工廠恢復生產。多茲計劃有助解決眼前困局，長遠卻倚重美國信貸。一旦美資撤走，還款安排便難以維持。",
+      "zh-CN": "法比两国若要收到赔款，还须让德国工厂恢复生产。道威斯计划有助解决眼前困局，长远却倚重美国信贷。一旦美资撤走，还款安排便难以维持。"
     },
     "images": [
       {
@@ -7216,7 +7216,7 @@
         "src": "book/versailles-2b.jpg",
         "title": {
           "en": "Charles G. Dawes",
-          "zh-HK": "道威斯",
+          "zh-HK": "多茲",
           "zh-CN": "道威斯"
         }
       }
@@ -7271,7 +7271,7 @@
       },
       "answer": {
         "en": "Troops show coercive capacity. Dawes represents a financial solution. Neither gives net receipts. Compare payments and occupation costs, allowing for the overseas loans that supported later transfers.",
-        "zh-HK": "軍人顯示強制能力，道威斯代表金融辦法。兩者未見淨收入。可比較付款與佔領成本，並考慮其後支持支付的海外貸款。",
+        "zh-HK": "軍人顯示強制能力，多茲代表金融辦法。兩者未見淨收入。可比較付款與佔領成本，並考慮其後支持支付的海外貸款。",
         "zh-CN": "军人显示强制能力，道威斯代表金融办法。两者未见净收入。可比较付款与占领成本，并考虑其后支持支付的海外贷款。"
       }
     },
@@ -7279,7 +7279,7 @@
     "interpretation": {
       "question": {
         "en": "Did the Dawes Plan remove the burden of reparations?",
-        "zh-HK": "道威斯計劃是否消除了賠款負擔？",
+        "zh-HK": "多茲計劃是否消除了賠款負擔？",
         "zh-CN": "道威斯计划是否消除了赔款负担？"
       },
       "answer": {
@@ -7310,7 +7310,7 @@
       {
         "en": "The Locarno agreements",
         "zh-HK": "羅加諾公約",
-        "zh-CN": "罗加诺公约"
+        "zh-CN": "洛迦诺公约"
       }
     ],
     "notes": [
@@ -7327,8 +7327,8 @@
     ],
     "judgement": {
       "en": "Germany’s entry into the League in 1926 showed the appeal of negotiated inclusion. Eastern governments still had reason to fear peaceful revision might give way to pressure without western intervention.",
-      "zh-HK": "德國1926年入國聯顯示協商接納的吸引力。東歐政府仍有理由憂慮和平修約演成施壓而西方袖手旁觀。",
-      "zh-CN": "德国1926年入国联显示协商接纳的吸引力。东欧政府仍有理由忧虑和平修约演成施压而西方袖手旁观。"
+      "zh-HK": "德國於1926年加入國聯，顯示協商有助戰敗國重返國際社會。東歐國家卻擔心，德國若由和平修約轉為武力施壓，西方未必會出手相助。",
+      "zh-CN": "德国于1926年加入国联，显示协商有助战败国重返国际社会。东欧国家却担心，德国若由和平修约转为武力施压，西方未必会出手相助。"
     },
     "images": [
       {
@@ -7341,7 +7341,7 @@
         "title": {
           "en": "German delegates at Locarno",
           "zh-HK": "羅加諾會議德國代表",
-          "zh-CN": "罗加诺会议德国代表"
+          "zh-CN": "洛迦诺会议德国代表"
         }
       },
       {
@@ -7354,7 +7354,7 @@
         "title": {
           "en": "The Locarno negotiations",
           "zh-HK": "羅加諾談判",
-          "zh-CN": "罗加诺谈判"
+          "zh-CN": "洛迦诺谈判"
         }
       }
     ],
@@ -7480,8 +7480,8 @@
     ],
     "judgement": {
       "en": "Depression enlarged the audience for radical promises. The downturn in Nazi votes before appointment makes elite miscalculation essential to explaining who obtained executive power.",
-      "zh-HK": "蕭條擴大激進承諾的受眾。任命前納粹票數下降，顯示精英誤判是解釋誰取得行政權的關鍵。",
-      "zh-CN": "萧条扩大激进承诺的受众。任命前纳粹票数下降，显示精英误判是解释谁取得行政权的关键。"
+      "zh-HK": "經濟大蕭條令更多選民接受納粹黨的激進主張。希特拉獲任命前，納粹黨得票已經下降，因此保守派誤以為可以控制他，是解釋他何以上台的關鍵。",
+      "zh-CN": "经济大萧条令更多选民接受纳粹党的激进主张。希特勒获任命前，纳粹党得票已经下降，因此保守派误以为可以控制他，是解释他何以上台的关键。"
     },
     "images": [
       {
@@ -7507,7 +7507,7 @@
         "title": {
           "en": "Hitler around 1923, before his appointment as chancellor",
           "zh-HK": "約1923年尚未任總理的希特拉",
-          "zh-CN": "约1923年尚未任总理的希特拉"
+          "zh-CN": "约1923年尚未任总理的希特勒"
         }
       }
     ],
@@ -7606,19 +7606,19 @@
     "notes": [
       {
         "en": "When Italy invaded Ethiopia the League imposed selective sanctions. Britain and France feared driving Mussolini towards Hitler. Leaving oil outside sanctions weakened the threat of sustained economic pressure.",
-        "zh-HK": "意大利侵埃後國聯選擇性制裁。英法怕把墨索里尼推向希特拉。石油不受制裁削弱持續經濟施壓的威脅。",
-        "zh-CN": "意大利侵埃后国联选择性制裁。英法怕把墨索里尼推向希特勒。石油不受制裁削弱持续经济施压的威胁。"
+        "zh-HK": "意大利入侵埃塞俄比亞後，國聯實施有限度的制裁。英法擔心把墨索里尼推向希特拉一方。石油未列入禁運範圍，削弱了經濟制裁的威力。",
+        "zh-CN": "意大利入侵埃塞俄比亚后，国联实施有限度的制裁。英法担心把墨索里尼推向希特勒一方。石油未列入禁运范围，削弱了经济制裁的威力。"
       },
       {
         "en": "Munich transferred defended borderlands without a Czech voice in the decisive bargaining. Supporters valued time for British rearmament. Germany also acquired stronger positions for its next advance.",
-        "zh-HK": "慕尼黑會議移交設防邊地，捷方無從參與關鍵談判。支持者重視英國重整軍備的時間，德國也取得下次進軍的有利位置。",
-        "zh-CN": "慕尼黑会议移交设防边地，捷方无从参与关键谈判。支持者重视英国重整军备的时间，德国也取得下次进军的有利位置。"
+        "zh-HK": "慕尼黑會議決定把設有防禦工事的蘇台德區割讓給德國，捷克斯洛伐克無從參與關鍵談判。支持者看重英國爭取到重整軍備的時間，德國卻也取得進一步擴張的有利位置。",
+        "zh-CN": "慕尼黑会议决定把设有防御工事的苏台德区割让给德国，捷克斯洛伐克无从参与关键谈判。支持者看重英国争取到重整军备的时间，德国却也取得进一步扩张的有利位置。"
       }
     ],
     "judgement": {
       "en": "The relationship ran both ways. Half-hearted enforcement reduced confidence in common action. Bargaining at smaller states’ expense then encouraged governments to rely less on guarantees.",
-      "zh-HK": "兩者互相影響。執行不力削弱集體行動信心，犧牲小國的談判又令各國更難信賴保證。",
-      "zh-CN": "两者互相影响。执行不力削弱集体行动信心，牺牲小国的谈判又令各国更难信赖保证。"
+      "zh-HK": "制裁意大利成效有限，削弱了各國對集體安全的信心。英法其後在慕尼黑犧牲小國利益求和，又令其他國家更難信賴國際保證。",
+      "zh-CN": "制裁意大利成效有限，削弱了各国对集体安全的信心。英法其后在慕尼黑牺牲小国利益求和，又令其他国家更难信赖国际保证。"
     },
     "images": [
       {
@@ -7727,8 +7727,8 @@
       },
       "answer": {
         "en": "Governments coordinated sanctions after the invasion of Ethiopia, yet oil remained outside the embargo and the Suez Canal remained open to Italian shipping. Italy could continue supplying its forces. Counting the number of governments voting for action would overstate the pressure on the particular supply lines the invasion required.",
-        "zh-HK": "意大利入侵埃塞俄比亞後，各國協調制裁，但禁運未包括石油，蘇伊士運河仍讓意大利船隻通過。意大利可以繼續補給軍隊。只計算投票支持行動的國家數目，會高估制裁對侵略所需補給線的壓力。",
-        "zh-CN": "意大利入侵埃塞俄比亚后，各国协调制裁，但禁运未包括石油，苏伊士运河仍让意大利船只通过。意大利可以继续补给军队。只计算投票支持行动的国家数目，会高估制裁对侵略所需补给线的压力。"
+        "zh-HK": "意大利入侵埃塞俄比亞後，各國協調制裁，但禁運未包括石油，蘇彝士運河仍讓意大利船隻通過。意大利可以繼續補給軍隊。只計算投票支持行動的國家數目，會高估制裁對侵略所需補給線的壓力。",
+        "zh-CN": "意大利入侵埃塞俄比亚后，各国协调制裁，但禁运未包括石油，苏伊士运河仍让意大利船只通过。意大利可以继续补给军队。只计算投票支持行动的国家数量，会高估制裁对侵略所需补给线的压力。"
       }
     }
   },
@@ -7770,8 +7770,8 @@
     ],
     "judgement": {
       "en": "Industry supplied both attack and defence. A tactical gain depended on local firepower, while a strategic breakthrough required moving support faster than the defender could reorganise.",
-      "zh-HK": "工業同時支持攻防。戰術得益靠局部火力，戰略突破須讓支援比守軍重組更快。",
-      "zh-CN": "工业同时支持攻防。战术得益靠局部火力，战略突破须让支援比守军重组更快。"
+      "zh-HK": "工業生產同時支援攻守雙方。集中火力可以攻下一段戰壕，要突破整道防線，卻須在守軍重新部署之前，把援兵和物資送到前線。",
+      "zh-CN": "工业生产同时支援攻守双方。集中火力可以攻下一段战壕，要突破整道防线，却须在守军重新部署之前，把援兵和物资送到前线。"
     },
     "images": [
       {
@@ -7923,8 +7923,8 @@
     ],
     "judgement": {
       "en": "Both centres lost the capacity to command soldiers. National organisations channelled collapse towards separate states in central Europe, while competing claims to class power drove Russian civil war.",
-      "zh-HK": "兩中央均失去指揮軍隊能力。民族組織使中歐瓦解走向分立國家，俄國則因階級政權競爭陷入內戰。",
-      "zh-CN": "两中央均失去指挥军队能力。民族组织使中欧瓦解走向分立国家，俄国则因阶级政权竞争陷入内战。"
+      "zh-HK": "兩國中央政府都逐漸失去調動軍隊的能力。奧匈帝國境內各民族組織乘勢建立新國家，俄國各派則為誰應掌權、代表哪些階級而爆發內戰。",
+      "zh-CN": "两国中央政府都逐渐失去调动军队的能力。奥匈帝国境内各民族组织乘势建立新国家，俄国各派则为谁应掌权、代表哪些阶级而爆发内战。"
     },
     "images": [
       {
@@ -8059,7 +8059,7 @@
       {
         "en": "The Battle of Stalingrad",
         "zh-HK": "史太林格勒戰役",
-        "zh-CN": "史太林格勒战役"
+        "zh-CN": "斯大林格勒战役"
       }
     ],
     "notes": [
@@ -8076,8 +8076,8 @@
     ],
     "judgement": {
       "en": "Survival in Britain prevented a German objective. In the Soviet Union defence pinned down forces that a counterattack could destroy. The criteria of denial and destruction give different answers.",
-      "zh-HK": "英國存續阻止德國達標。蘇聯防禦牽制敵軍，反攻方能殲滅。以阻止或消滅為準會有不同答案。",
-      "zh-CN": "英国存续阻止德国达标。苏联防御牵制敌军，反攻方能歼灭。以阻止或消灭为准会有不同答案。"
+      "zh-HK": "英國守住領空，挫敗德國渡海入侵的計劃。蘇軍在史太林格勒以防守牽制德軍，再靠反攻殲滅被圍部隊。若以阻止敵人達標或摧毀敵軍主力衡量，攻守的重要性便有不同。",
+      "zh-CN": "英国守住领空，挫败德国渡海入侵的计划。苏军在斯大林格勒以防守牵制德军，再靠反攻歼灭被围部队。若以阻止敌人达标或摧毁敌军主力衡量，攻守的重要性便有不同。"
     },
     "images": [
       {
@@ -8102,8 +8102,8 @@
         "src": "book/wars-3b.jpg",
         "title": {
           "en": "Soviet artillery crew at Stalingrad",
-          "zh-HK": "史達林格勒蘇聯炮兵",
-          "zh-CN": "史达林格勒苏联炮兵"
+          "zh-HK": "史太林格勒蘇聯炮兵",
+          "zh-CN": "斯大林格勒苏联炮兵"
         }
       }
     ],
@@ -8158,7 +8158,7 @@
       "answer": {
         "en": "Aircraft depended on warning systems, fuel and repair crews. An artillery team required ammunition deliveries. Sortie records and supply returns could show whether visible weapons remained usable over time.",
         "zh-HK": "軍機靠預警、燃料及維修，炮兵靠彈藥運送。出勤及補給紀錄可顯示可見武器能否長期運作。",
-        "zh-CN": "军机靠预警、燃料及维修，炮兵靠弹药运送。出勤及补给纪录可显示可见武器能否长期运作。"
+        "zh-CN": "军机靠预警、燃料及维修，炮兵靠弹药运送。出勤及补给记录可显示可见武器能否长期运作。"
       }
     },
     "comparison": "gap",
@@ -8202,8 +8202,8 @@
     "notes": [
       {
         "en": "At Wannsee officials coordinated deportation and murder already under way. Registration, confiscation and rail transport connected administrative offices across occupied Europe to the genocide of Jews.",
-        "zh-HK": "萬湖會議官員協調已開始的驅逐與屠殺。登記、沒收及鐵路運輸把歐洲佔領區行政機關連到對猶太人的種族滅絕。",
-        "zh-CN": "万湖会议官员协调已开始的驱逐与屠杀。登记、没收及铁路运输把欧洲占领区行政机关连到对犹太人的种族灭绝。"
+        "zh-HK": "萬湖會議上，納粹官員協調已經展開的驅逐和屠殺行動。各地行政機關透過人口登記、沒收財產和安排鐵路運輸，參與對猶太人的種族滅絕。",
+        "zh-CN": "万湖会议上，纳粹官员协调已经展开的驱逐和屠杀行动。各地行政机关透过人口登记、没收财产和安排铁路运输，参与对犹太人的种族灭绝。"
       },
       {
         "en": "Atomic bombing devastated Hiroshima and Nagasaki. American leaders sought rapid surrender. Historians debate alternatives and the weight of Soviet entry into the war. Civilian deaths and lasting injuries are central to evaluating the decision.",
@@ -8213,8 +8213,8 @@
     ],
     "judgement": {
       "en": "Modern administration and technology increased the reach of state violence. A responsible comparison distinguishes a programme to destroy a people from bombing intended to compel surrender while examining civilian harm in both.",
-      "zh-HK": "現代行政及科技擴大國家暴力範圍。比較須區分消滅族群的計劃與迫使投降的轟炸，同時研究兩者的平民傷害。",
-      "zh-CN": "现代行政及科技扩大国家暴力范围。比较须区分消灭族群的计划与迫使投降的轰炸，同时研究两者的平民伤害。"
+      "zh-HK": "現代行政和技術擴大了國家施行暴力的範圍。比較兩案時，既要考察平民的傷亡，也須分辨有計劃消滅一個民族與以轟炸迫使敵國投降這兩種目的。",
+      "zh-CN": "现代行政和技术扩大了国家施行暴力的范围。比较两案时，既要考察平民的伤亡，也须分辨有计划消灭一个民族与以轰炸迫使敌国投降这两种目的。"
     },
     "images": [
       {
@@ -8308,7 +8308,7 @@
       "answer": {
         "en": "The deportation of Jews from Hungary to Auschwitz in 1944 targeted people by identity, including children and the elderly. In August 1945 American leaders argued that atomic bombing would hasten Japanese surrender. Comparing the criteria for selecting victims and targets keeps evidence of intent distinct from the historian’s judgement about civilian suffering.",
         "zh-HK": "1944年匈牙利猶太人遭押往奧斯威辛，當局按身分選定受害者，兒童與長者也包括在內。1945年八月美國領袖則稱投下原子彈可加快日本投降。比較選定受害者和目標的準則，有助分辨意圖的證據與歷史研究者對平民苦難的評價。",
-        "zh-CN": "1944年匈牙利犹太人遭押往奥斯威辛，当局按身分选定受害者，儿童与长者也包括在内。1945年八月美国领袖则称投下原子弹可加快日本投降。比较选定受害者和目标的准则，有助分辨意图的证据与历史研究者对平民苦难的评价。"
+        "zh-CN": "1944年匈牙利犹太人遭押往奥斯威辛，当局按身份选定受害者，儿童与长者也包括在内。1945年八月美国领袖则称投下原子弹可加快日本投降。比较选定受害者和目标的准则，有助分辨意图的证据与历史研究者对平民苦难的评价。"
       }
     }
   },
@@ -8350,8 +8350,8 @@
     ],
     "judgement": {
       "en": "Military occupation supplied a way to implement negative aims such as removing weapons. Rebuilding economies and choosing legitimate governments required agreement about political authority that wartime strategy had postponed.",
-      "zh-HK": "軍事佔領能執行解除武裝等消極目標。經濟重建及選擇合法政府則須解決戰時戰略擱置的政治權威問題。",
-      "zh-CN": "军事占领能执行解除武装等消极目标。经济重建及选择合法政府则须解决战时战略搁置的政治权威问题。"
+      "zh-HK": "佔領軍可以直接解除德國武裝。要重建經濟和成立獲承認的政府，盟國卻須先解決戰時擱置的問題，即戰後由誰掌權、如何分配資源。",
+      "zh-CN": "占领军可以直接解除德国武装。要重建经济和成立获承认的政府，盟国却须先解决战时搁置的问题，即战后由谁掌权、如何分配资源。"
     },
     "images": [
       {
@@ -8363,8 +8363,8 @@
         "src": "book/wars-5a.jpg",
         "title": {
           "en": "Churchill, Roosevelt and Stalin at Yalta",
-          "zh-HK": "邱吉爾、羅斯福及史達林在雅爾塔",
-          "zh-CN": "邱吉尔、罗斯福及史达林在雅尔塔"
+          "zh-HK": "邱吉爾、羅斯福及史太林在雅爾塔",
+          "zh-CN": "丘吉尔、罗斯福及斯大林在雅尔塔"
         }
       },
       {
@@ -8487,8 +8487,8 @@
     ],
     "judgement": {
       "en": "Shortages created opportunities to influence governments. Rival ideas of security determined which recovery measures looked threatening and why decisions about currency produced a confrontation.",
-      "zh-HK": "短缺帶來影響政府的機會。對立安全觀決定哪些復興措施受視為威脅，以及貨幣決策何以引起對抗。",
-      "zh-CN": "短缺带来影响政府的机会。对立安全观决定哪些复兴措施受视为威胁，以及货币决策何以引起对抗。"
+      "zh-HK": "糧食和燃料短缺令援助國有機會影響受援國的政策。至於蘇聯為何把西方的復興措施視作威脅，以至貨幣改革引發柏林危機，還須考慮雙方對安全的不同理解。",
+      "zh-CN": "粮食和燃料短缺令援助国有机会影响受援国的政策。至于苏联为何把西方的复兴措施视作威胁，以至货币改革引发柏林危机，还须考虑双方对安全的不同理解。"
     },
     "images": [
       {
@@ -8501,7 +8501,7 @@
         "title": {
           "en": "President Truman at his desk during the Korean crisis",
           "zh-HK": "韓戰危機期間辦公的杜魯門",
-          "zh-CN": "韩战危机期间办公的杜鲁门"
+          "zh-CN": "朝鲜战争危机期间办公的杜鲁门"
         }
       },
       {
@@ -8569,7 +8569,7 @@
       "answer": {
         "en": "The aircraft at Tempelhof shows access by air. Truman’s desk photograph relates to Korea. Freight logs would show whether the air route carried enough supplies to sustain the city.",
         "zh-HK": "滕珀爾霍夫軍機顯示空中通道。杜魯門辦公照則關乎朝鮮。貨運紀錄可檢驗空運是否足以維持城市。",
-        "zh-CN": "滕珀尔霍夫军机显示空中通道。杜鲁门办公照则关乎朝鲜。货运纪录可检验空运是否足以维持城市。"
+        "zh-CN": "滕珀尔霍夫军机显示空中通道。杜鲁门办公照则关乎朝鲜。货运记录可检验空运是否足以维持城市。"
       }
     },
     "comparison": "percent",
@@ -8600,14 +8600,14 @@
     ],
     "topics": [
       {
-        "en": "Korean War",
-        "zh-HK": "朝鮮戰爭",
+        "en": "The Korean War",
+        "zh-HK": "韓戰",
         "zh-CN": "朝鲜战争"
       },
       {
-        "en": "Vietnam War",
-        "zh-HK": "越南戰爭",
-        "zh-CN": "越南战争"
+        "en": "Escalation in Vietnam",
+        "zh-HK": "越戰升級",
+        "zh-CN": "越战升级"
       }
     ],
     "notes": [
@@ -8624,8 +8624,8 @@
     ],
     "judgement": {
       "en": "Korea allowed containment through defence of a front. In Vietnam a secure capital and superior firepower could not ensure village allegiance or indefinite American backing. Saigon fell in 1975.",
-      "zh-HK": "朝鮮可守戰線實行圍堵。越南即使守住首都及火力佔優，也難保村民效忠或美援長久。西貢1975年陷落。",
-      "zh-CN": "朝鲜可守战线实行围堵。越南即使守住首都及火力占优，也难保村民效忠或美援长久。西贡1975年陷落。"
+      "zh-HK": "在朝鮮半島，美軍可以守住戰線遏止進攻。在越南，軍事優勢和保住首都一時的安全，卻不能確保村民支持南越政府，也不能令美國無限期參戰。西貢終於在1975年陷落。",
+      "zh-CN": "在朝鲜半岛，美军可以守住战线遏止进攻。在越南，军事优势和保住首都一时的安全，却不能确保村民支持南越政府，也不能令美国无限期参战。西贡终于在1975年陷落。"
     },
     "images": [
       {
@@ -8638,7 +8638,7 @@
         "title": {
           "en": "Bombing at Wonsan during the Korean War",
           "zh-HK": "韓戰期間元山遭轟炸",
-          "zh-CN": "韩战期间元山遭轰炸"
+          "zh-CN": "朝鲜战争期间元山遭轰炸"
         }
       },
       {
@@ -8669,7 +8669,7 @@
         "label": {
           "en": "South Korea",
           "zh-HK": "南韓",
-          "zh-CN": "南韩"
+          "zh-CN": "韩国"
         },
         "x": 278.38,
         "y": 63.82,
@@ -8755,14 +8755,14 @@
       },
       {
         "en": "In October Kennedy chose quarantine instead of immediate attack. Khrushchev withdrew missiles in exchange for an assurance against invasion and a private understanding about American missiles in Turkey.",
-        "zh-HK": "十月甘迺迪選海上封鎖而非即時攻擊。赫魯曉夫以撤彈換取不入侵保證及美國在土耳其導彈的秘密諒解。",
-        "zh-CN": "十月甘迺迪选海上封锁而非即时攻击。赫鲁晓夫以撤弹换取不入侵保证及美国在土耳其导弹的秘密谅解。"
+        "zh-HK": "十月，甘迺迪先採取海上隔離措施，爭取談判時間。赫魯曉夫同意撤走導彈，換取美國公開保證不入侵古巴。美方又私下表示會撤走部署在土耳其的導彈。",
+        "zh-CN": "十月，肯尼迪先采取海上隔离措施，争取谈判时间。赫鲁晓夫同意撤走导弹，换取美国公开保证不入侵古巴。美方又私下表示会撤走部署在土耳其的导弹。"
       }
     ],
     "judgement": {
       "en": "Both crises ended when leaders separated an essential interest from a public position. Cuba required reciprocal concessions, whereas restraint in Berlin largely accepted a unilateral action.",
-      "zh-HK": "兩次危機中領袖均區分核心利益與公開立場。古巴需要互讓，柏林克制主要是接受單方行動。",
-      "zh-CN": "两次危机中领袖均区分核心利益与公开立场。古巴需要互让，柏林克制主要是接受单方行动。"
+      "zh-HK": "兩次危機中，領袖都願意為保住核心利益而調整公開立場。古巴危機靠雙方互讓化解，柏林危機則主要靠西方克制，接受東德單方面築牆的事實。",
+      "zh-CN": "两次危机中，领袖都愿意为保住核心利益而调整公开立场。古巴危机靠双方互让化解，柏林危机则主要靠西方克制，接受东德单方面筑墙的事实。"
     },
     "images": [
       {
@@ -8856,7 +8856,7 @@
       "answer": {
         "en": "The public settlement included an American assurance against invading Cuba. A private exchange also covered the later removal of American Jupiter missiles from Turkey. Reading public announcements alone makes Washington’s success appear more one-sided. A historian needs the private record to assess what each government accepted to avoid a clash.",
         "zh-HK": "公開安排包括美國保證不入侵古巴。私下交涉還涉及美國其後從土耳其撤走朱庇特導彈。只讀公開聲明，容易把結果看成華府單方面勝利。要評估雙方為避免衝突接受了甚麼條件，還須查閱私下交涉紀錄。",
-        "zh-CN": "公开安排包括美国保证不入侵古巴。私下交涉还涉及美国其后从土耳其撤走朱庇特导弹。只读公开声明，容易把结果看成华府单方面胜利。要评估双方为避免冲突接受了甚么条件，还须查阅私下交涉纪录。"
+        "zh-CN": "公开安排包括美国保证不入侵古巴。私下交涉还涉及美国其后从土耳其撤走朱庇特导弹。只读公开声明，容易把结果看成华府单方面胜利。要评估双方为避免冲突接受了甚么条件，还须查阅私下交涉记录。"
       }
     }
   },
@@ -8874,14 +8874,14 @@
     ],
     "topics": [
       {
-        "en": "Détente",
-        "zh-HK": "緩和政策",
-        "zh-CN": "缓和政策"
+        "en": "Détente and arms control",
+        "zh-HK": "冷戰緩和與軍備管制",
+        "zh-CN": "冷战缓和与军备管制"
       },
       {
-        "en": "Soviet–Afghan War",
-        "zh-HK": "蘇阿戰爭",
-        "zh-CN": "苏阿战争"
+        "en": "Soviet intervention in Afghanistan",
+        "zh-HK": "蘇聯出兵阿富汗",
+        "zh-CN": "苏联出兵阿富汗"
       }
     ],
     "notes": [
@@ -8898,8 +8898,8 @@
     ],
     "judgement": {
       "en": "Shared fear of nuclear destruction was narrower than agreement over acceptable political intervention. Détente worked where each side could specify weapons to count and failed where intentions remained disputed.",
-      "zh-HK": "共同害怕核毀滅不等於同意何謂可接受的政治干預。緩和在武器可點算時較有效，在意圖存爭議時失靈。",
-      "zh-CN": "共同害怕核毁灭不等于同意何谓可接受的政治干预。缓和在武器可点算时较有效，在意图存争议时失灵。"
+      "zh-HK": "美蘇都害怕核戰，卻對何種政治干預可以接受缺乏共識。雙方較易議定可點算的武器數量，遇上難以判斷動機的地區衝突，緩和政策便難以發揮作用。",
+      "zh-CN": "美苏都害怕核战，却对何种政治干预可以接受缺乏共识。双方较易议定可点算的武器数量，遇上难以判断动机的地区冲突，缓和政策便难以发挥作用。"
     },
     "images": [
       {
@@ -8912,7 +8912,7 @@
         "title": {
           "en": "Nixon and Brezhnev meet American astronauts",
           "zh-HK": "尼克遜與勃列日涅夫會見美國太空人",
-          "zh-CN": "尼克逊与勃列日涅夫会见美国太空人"
+          "zh-CN": "尼克松与勃列日涅夫会见美国宇航员"
         }
       },
       {
@@ -8980,7 +8980,7 @@
       "answer": {
         "en": "Meeting astronauts publicly celebrated peaceful contact. Fighting in Afghanistan illustrates unresolved rivalry in another setting. Compare dates and treaty coverage before assuming that a scientific exchange guaranteed restraint everywhere.",
         "zh-HK": "公開接見太空人頌揚和平接觸。阿富汗戰鬥顯示別處對抗未解。應核對日期及條約範圍，科學交流未必保證各地克制。",
-        "zh-CN": "公开接见太空人颂扬和平接触。阿富汗战斗显示别处对抗未解。应核对日期及条约范围，科学交流未必保证各地克制。"
+        "zh-CN": "公开接见宇航员颂扬和平接触。阿富汗战斗显示别处对抗未解。应核对日期及条约范围，科学交流未必保证各地克制。"
       }
     },
     "comparison": "ratio",
@@ -9024,7 +9024,7 @@
     "notes": [
       {
         "en": "Solidarity’s electoral success in Poland and Hungary’s opening towards Austria tested Moscow. Gorbachev withheld military enforcement. East Germans could leave through neighbouring territory, accelerating pressure to open the Wall.",
-        "zh-HK": "波蘭團結工會選舉勝利及匈牙利向奧地利開放考驗莫斯科。戈爾巴喬夫沒有出兵。東德人可經鄰國離開，加速開牆壓力。",
+        "zh-HK": "波蘭團結工會選舉勝利及匈牙利向奧地利開放考驗莫斯科。戈巴卓夫沒有出兵。東德人可經鄰國離開，加速開牆壓力。",
         "zh-CN": "波兰团结工会选举胜利及匈牙利向奥地利开放考验莫斯科。戈尔巴乔夫没有出兵。东德人可经邻国离开，加速开墙压力。"
       },
       {
@@ -9035,8 +9035,8 @@
     ],
     "judgement": {
       "en": "Economic strain limited the resources available for coercion. Non-intervention explains the fall of satellite governments. Competition for authority inside the union explains the later collapse of the USSR itself.",
-      "zh-HK": "經濟壓力限制強制資源。不干預解釋衞星國政權倒台，聯盟內爭奪權力解釋其後蘇聯本身解體。",
-      "zh-CN": "经济压力限制强制资源。不干预解释卫星国政权倒台，联盟内争夺权力解释其后苏联本身解体。"
+      "zh-HK": "經濟困難令蘇聯較難負擔鎮壓的代價。蘇聯沒有出兵干預，有助解釋東歐政權先後倒台。其後蘇聯本身解體，則與各加盟共和國和中央爭奪權力密切相關。",
+      "zh-CN": "经济困难令苏联较难负担镇压的代价。苏联没有出兵干预，有助解释东欧政权先后倒台。其后苏联本身解体，则与各加盟共和国和中央争夺权力密切相关。"
     },
     "images": [
       {
@@ -9061,7 +9061,7 @@
         "src": "book/cuba-5b.jpg",
         "title": {
           "en": "Soviet leader Mikhail Gorbachev",
-          "zh-HK": "蘇聯領袖戈爾巴喬夫",
+          "zh-HK": "蘇聯領袖戈巴卓夫",
           "zh-CN": "苏联领袖戈尔巴乔夫"
         }
       }
@@ -9111,13 +9111,13 @@
     "visual": {
       "question": {
         "en": "What alternative to an explanation centred on Gorbachev does the Warsaw image suggest?",
-        "zh-HK": "華沙圖提出哪種有別於戈爾巴喬夫中心說的解釋？",
+        "zh-HK": "華沙圖提出哪種有別於戈巴卓夫中心說的解釋？",
         "zh-CN": "华沙图提出哪种有别于戈尔巴乔夫中心说的解释？"
       },
       "answer": {
         "en": "Solidarity publicity shows an organised appeal to Polish citizens. A leader’s portrait says little about that movement’s reach. Membership and electoral records could measure independent local mobilisation.",
         "zh-HK": "團結工會宣傳顯示有組織號召波蘭公民。領袖肖像未見運動規模。會員和選舉紀錄可衡量地方自主動員。",
-        "zh-CN": "团结工会宣传显示有组织号召波兰公民。领袖肖像未见运动规模。会员和选举纪录可衡量地方自主动员。"
+        "zh-CN": "团结工会宣传显示有组织号召波兰公民。领袖肖像未见运动规模。会员和选举记录可衡量地方自主动员。"
       }
     },
     "comparison": "range",
@@ -9153,9 +9153,9 @@
         "zh-CN": "贝尔福宣言"
       },
       {
-        "en": "United Nations Partition Plan for Palestine",
-        "zh-HK": "聯合國大會第181號決議",
-        "zh-CN": "联合国大会第181号决议"
+        "en": "The UN partition plan",
+        "zh-HK": "聯合國巴勒斯坦分治方案",
+        "zh-CN": "联合国巴勒斯坦分治方案"
       }
     ],
     "notes": [
@@ -9172,8 +9172,8 @@
     ],
     "judgement": {
       "en": "The second proposal was more precise about territory. Precision could not reconcile claims over mixed towns and land, especially after decades of migration, dispossession fears and political violence.",
-      "zh-HK": "第二項建議在領土方面較精確。數十年移民、失地恐懼及政治暴力後，精確仍難調和混居城鎮和土地訴求。",
-      "zh-CN": "第二项建议在领土方面较精确。数十年移民、失地恐惧及政治暴力后，精确仍难调和混居城镇和土地诉求。"
+      "zh-HK": "聯合國分治方案比《貝爾福宣言》更清楚劃定領土。經過數十年移民和暴力衝突，各族居民混居，又擔心失去土地，即使畫出明確界線也難以調和雙方訴求。",
+      "zh-CN": "联合国分治方案比《贝尔福宣言》更清楚划定领土。经过数十年移民和暴力冲突，各族居民混居，又担心失去土地，即使画出明确界线也难以调和双方诉求。"
     },
     "images": [
       {
@@ -9290,9 +9290,9 @@
         "zh-CN": "第一次中东战争"
       },
       {
-        "en": "Suez Crisis",
-        "zh-HK": "第二次中東戰爭",
-        "zh-CN": "第二次中东战争"
+        "en": "The Suez Crisis",
+        "zh-HK": "蘇彝士危機",
+        "zh-CN": "苏伊士危机"
       }
     ],
     "notes": [
@@ -9309,8 +9309,8 @@
     ],
     "judgement": {
       "en": "Armistice lines fixed military positions without an agreed political frontier. Security gains remained reversible while refugee claims and recognition of Israel were outstanding.",
-      "zh-HK": "停戰線固定軍事位置，未形成共同承認的政治邊界。難民及承認以色列問題未解決，安全改善仍可逆轉。",
-      "zh-CN": "停战线固定军事位置，未形成共同承认的政治边界。难民及承认以色列问题未解决，安全改善仍可逆转。"
+      "zh-HK": "1949年的停戰線反映雙方當時的軍事位置，並非共同承認的永久國界。難民安置和承認以色列等問題仍未解決，軍事勝利帶來的安全保障因而有限。",
+      "zh-CN": "1949年的停战线反映双方当时的军事位置，并非共同承认的永久国界。难民安置和承认以色列等问题仍未解决，军事胜利带来的安全保障因而有限。"
     },
     "images": [
       {
@@ -9398,7 +9398,7 @@
     "interpretation": {
       "question": {
         "en": "Was withdrawal from Sinai after the Suez War proof that Israel gained nothing?",
-        "zh-HK": "蘇伊士戰爭後撤出西奈，是否證明以色列毫無所得？",
+        "zh-HK": "蘇彝士戰爭後撤出西奈，是否證明以色列毫無所得？",
         "zh-CN": "苏伊士战争后撤出西奈，是否证明以色列毫无所得？"
       },
       "answer": {
@@ -9427,27 +9427,27 @@
         "zh-CN": "第三次中东战争"
       },
       {
-        "en": "Yom Kippur War",
-        "zh-HK": "贖罪日戰爭",
-        "zh-CN": "赎罪日战争"
+        "en": "The October War",
+        "zh-HK": "十月戰爭（第四次中東戰爭）",
+        "zh-CN": "十月战争（第四次中东战争）"
       }
     ],
     "notes": [
       {
-        "en": "Israel captured Sinai, Gaza, the West Bank including East Jerusalem, and the Golan Heights. Resolution 242 connected withdrawal from occupied territories with recognition and secure boundaries. The scope and sequence remained contested.",
-        "zh-HK": "以色列奪取西奈、加沙、西岸包括東耶路撒冷及戈蘭高地。第242號決議把撤離佔領地與承認及安全邊界聯繫起來，範圍及次序仍有爭議。",
-        "zh-CN": "以色列夺取西奈、加沙、西岸包括东耶路撒冷及戈兰高地。第242号决议把撤离占领地与承认及安全边界联系起来，范围及次序仍有争议。"
+        "en": "Israel captured Sinai, Gaza, the West Bank including East Jerusalem, and the Golan Heights. Resolution 242 linked withdrawal from occupied territory with secure, recognised boundaries. The extent and sequence of withdrawal remained disputed.",
+        "zh-HK": "以色列佔領西奈半島、加沙、包括東耶路撒冷在內的約旦河西岸，以及戈蘭高地。安理會第242號決議把撤軍與建立安全而獲承認的邊界聯繫起來。撤軍範圍和先後次序仍有爭議。",
+        "zh-CN": "以色列占领西奈半岛、加沙、包括东耶路撒冷在内的约旦河西岸，以及戈兰高地。安理会第242号决议把撤军与建立安全而获承认的边界联系起来。撤军范围和先后次序仍有争议。"
       },
       {
         "en": "Egyptian troops crossed the Suez Canal and Syria attacked on the Golan. Israeli recovery did not erase the shock. The cost of maintaining the status quo rose and American mediation gained importance.",
-        "zh-HK": "埃軍渡過蘇伊士運河，敘軍攻戈蘭。以軍扭轉戰局仍難消除震撼。維持現狀代價上升，美國調停更重要。",
+        "zh-HK": "埃軍渡過蘇彝士運河，敘軍攻戈蘭。以軍扭轉戰局仍難消除震撼。維持現狀代價上升，美國調停更重要。",
         "zh-CN": "埃军渡过苏伊士运河，叙军攻戈兰。以军扭转战局仍难消除震撼。维持现状代价上升，美国调停更重要。"
       }
     ],
     "judgement": {
       "en": "The first war gave Israel territory to exchange. The second increased the incentive to exchange it and gave Egypt a stronger domestic case for negotiating.",
-      "zh-HK": "第一戰給以色列交換土地的籌碼，第二戰增加交換誘因，也使埃及更能在國內為談判辯護。",
-      "zh-CN": "第一战给以色列交换土地的筹码，第二战增加交换诱因，也使埃及更能在国内为谈判辩护。"
+      "zh-HK": "1967年以色列佔領土地，取得日後談判的籌碼。1973年戰爭提高了繼續佔領的代價，令以方較願考慮撤軍，也讓埃及政府更有條件向國民解釋議和的好處。",
+      "zh-CN": "1967年以色列占领土地，取得日后谈判的筹码。1973年战争提高了继续占领的代价，令以方较愿考虑撤军，也让埃及政府更有条件向国民解释议和的好处。"
     },
     "images": [
       {
@@ -9472,7 +9472,7 @@
         "src": "book/middle-3b.jpg",
         "title": {
           "en": "Anwar Sadat, Egyptian president during the October war",
-          "zh-HK": "十月戰爭時埃及總統薩達特",
+          "zh-HK": "十月戰爭時埃及總統沙達",
           "zh-CN": "十月战争时埃及总统萨达特"
         }
       }
@@ -9527,7 +9527,7 @@
       },
       "answer": {
         "en": "The tank suggests military presence at a particular time. Sadat’s portrait identifies a later negotiator. Neither defines sovereignty. Examine agreed withdrawal clauses and the recognised boundary.",
-        "zh-HK": "坦克顯示一時軍事存在，薩達特肖像辨別日後談判者。兩圖未定主權。須查議定撤軍條款及獲承認邊界。",
+        "zh-HK": "坦克顯示一時軍事存在，沙達肖像辨別日後談判者。兩圖未定主權。須查議定撤軍條款及獲承認邊界。",
         "zh-CN": "坦克显示一时军事存在，萨达特肖像辨别日后谈判者。两图未定主权。须查议定撤军条款及获承认边界。"
       }
     },
@@ -9572,8 +9572,8 @@
     "notes": [
       {
         "en": "At Camp David Carter helped negotiate separate frameworks. Sadat and Begin could make commitments for their own governments. No equivalent Palestinian delegation could bind people living under occupation.",
-        "zh-HK": "大衞營會談卡特協助分開議定框架。薩達特及比金可代表各自政府承諾，卻沒有相應巴勒斯坦代表團可約束佔領下居民。",
-        "zh-CN": "大卫营会谈卡特协助分开议定框架。萨达特及比金可代表各自政府承诺，却没有相应巴勒斯坦代表团可约束占领下居民。"
+        "zh-HK": "戴維營會談卡特協助分開議定框架。沙達及比金可代表各自政府承諾，卻沒有相應巴勒斯坦代表團可約束佔領下居民。",
+        "zh-CN": "戴维营会谈卡特协助分开议定框架。萨达特及比金可代表各自政府承诺，却没有相应巴勒斯坦代表团可约束占领下居民。"
       },
       {
         "en": "The peace treaty linked recognition to phased Israeli withdrawal from Sinai, completed in 1982. Monitoring arrangements helped verify compliance. Palestinian sovereignty, settlements and Jerusalem lacked a comparable timetable for resolution.",
@@ -9583,8 +9583,8 @@
     ],
     "judgement": {
       "en": "A bilateral exchange had identifiable parties and measurable stages. Excluding a central claimant simplified one agreement while leaving the wider conflict unresolved.",
-      "zh-HK": "雙邊交換有明確締約方及可量度階段。排除核心聲索者簡化一份協議，卻留下更廣泛衝突。",
-      "zh-CN": "双边交换有明确缔约方及可量度阶段。排除核心声索者简化一份协议，却留下更广泛冲突。"
+      "zh-HK": "埃以兩國可直接議定承認和撤軍的條件，並逐步核實進度。巴勒斯坦人的主要代表未能參與磋商，兩國雖較易達成雙邊和約，卻無法代為解決自治和主權問題。",
+      "zh-CN": "埃以两国可直接议定承认和撤军的条件，并逐步核实进度。巴勒斯坦人的主要代表未能参与磋商，两国虽较易达成双边和约，却无法代为解决自治和主权问题。"
     },
     "images": [
       {
@@ -9596,8 +9596,8 @@
         "src": "book/middle-4a.jpg",
         "title": {
           "en": "Begin and Brzezinski at Camp David",
-          "zh-HK": "貝京與布熱津斯基在大衞營",
-          "zh-CN": "贝京与布热津斯基在大衞营"
+          "zh-HK": "貝京與布熱津斯基在戴維營",
+          "zh-CN": "贝京与布热津斯基在戴维营"
         }
       },
       {
@@ -9701,9 +9701,9 @@
         "zh-CN": "第一次巴勒斯坦大起义"
       },
       {
-        "en": "Oslo Accords",
-        "zh-HK": "奧斯陸協議",
-        "zh-CN": "奥斯陆协议"
+        "en": "The Oslo Accords",
+        "zh-HK": "奧斯陸協定",
+        "zh-CN": "奥斯陆协定"
       }
     ],
     "notes": [
@@ -9720,8 +9720,8 @@
     ],
     "judgement": {
       "en": "Deferral made initial agreement possible at the price of uncertainty. Continued settlement activity and attacks against civilians damaged confidence before final-status negotiations could resolve the hardest questions.",
-      "zh-HK": "延後爭議以不確定性換取初步協議。定居點持續發展及襲擊平民在最終談判解決難題前已破壞互信。",
-      "zh-CN": "延后争议以不确定性换取初步协议。定居点持续发展及袭击平民在最终谈判解决难题前已破坏互信。"
+      "zh-HK": "擱置爭議有助雙方先訂立過渡協議，最終安排卻長期未明。定居點擴展和襲擊平民的事件，在最終地位談判取得成果前已削弱互信。",
+      "zh-CN": "搁置争议有助双方先订立过渡协议，最终安排却长期未明。定居点扩展和袭击平民的事件，在最终地位谈判取得成果前已削弱互信。"
     },
     "images": [
       {
@@ -9833,32 +9833,32 @@
     ],
     "topics": [
       {
-        "en": "Socialist Federal Republic of Yugoslavia",
-        "zh-HK": "南斯拉夫社會主義聯邦共和國",
-        "zh-CN": "南斯拉夫社会主义联邦共和国"
+        "en": "The Yugoslav Constitution of 1974",
+        "zh-HK": "南斯拉夫1974年憲法",
+        "zh-CN": "南斯拉夫1974年宪法"
       },
       {
-        "en": "Breakup of Yugoslavia",
-        "zh-HK": "南斯拉夫解體",
-        "zh-CN": "南斯拉夫解体"
+        "en": "Republican elections and the federal crisis",
+        "zh-HK": "共和國選舉與聯邦危機",
+        "zh-CN": "共和国选举与联邦危机"
       }
     ],
     "notes": [
       {
         "en": "Constitutional change widened republican and provincial autonomy. Vetoes reassured smaller communities, while Tito and the League of Communists still supplied authority across republican borders.",
-        "zh-HK": "修憲擴大共和國及自治省權力。否決權安撫小社群，鐵托及共產主義者聯盟仍提供跨境權威。",
-        "zh-CN": "修宪扩大共和国及自治省权力。否决权安抚小社群，铁托及共产主义者联盟仍提供跨境权威。"
+        "zh-HK": "新憲法擴大各共和國及自治省的權力。較小的成員可藉否決權保障自身利益，鐵托和南斯拉夫共產主義者聯盟則有權威協調各地的分歧。",
+        "zh-CN": "新宪法扩大各共和国及自治省的权力。较小的成员可藉否决权保障自身利益，铁托和南斯拉夫共产主义者联盟则有权威协调各地的分歧。"
       },
       {
         "en": "Economic difficulties after Tito’s death sharpened disputes over transfers between richer and poorer regions. The federal party broke apart in 1990. Competitive elections rewarded leaders claiming to defend particular nations.",
-        "zh-HK": "鐵托死後經濟困難激化貧富地區間轉移資源爭議。聯邦執政黨1990年分裂。競爭選舉有利聲稱保護特定民族的領袖。",
-        "zh-CN": "铁托死后经济困难激化贫富地区间转移资源争议。联邦执政党1990年分裂。竞争选举有利声称保护特定民族的领袖。"
+        "zh-HK": "鐵托逝世後，經濟困難加深了富裕地區應否補助貧困地區的爭議。聯邦執政黨於1990年分裂。在多黨選舉中，自稱能保障本族利益的領袖因而有機會爭取支持。",
+        "zh-CN": "铁托逝世后，经济困难加深了富裕地区应否补助贫困地区的争议。联邦执政党于1990年分裂。在多党选举中，自称能保障本族利益的领袖因而有机会争取支持。"
       }
     ],
     "judgement": {
       "en": "Autonomy was sustainable with a centre able to broker compromise. Its institutions became resources for exit when central authority weakened and republican leaders preferred separate mandates.",
-      "zh-HK": "有中央調協時自治可以維持。中央弱化、共和國領袖追求各自授權，自治機構便成為脫離聯邦的資源。",
-      "zh-CN": "有中央调协时自治可以维持。中央弱化、共和国领袖追求各自授权，自治机构便成为脱离联邦的资源。"
+      "zh-HK": "中央有能力調解時，各共和國享有自治權仍可維持聯邦。中央衰弱後，各地領袖各自爭取選民授權，原有的自治機關也就成為推動獨立的工具。",
+      "zh-CN": "中央有能力调解时，各共和国享有自治权仍可维持联邦。中央衰弱后，各地领袖各自争取选民授权，原有的自治机关也就成为推动独立的工具。"
     },
     "images": [
       {
@@ -9970,14 +9970,14 @@
     ],
     "topics": [
       {
-        "en": "Ten-Day War",
-        "zh-HK": "十日戰爭 (斯洛文尼亞)",
-        "zh-CN": "十日战争 (斯洛文尼亚)"
+        "en": "Slovenia’s Ten-Day War",
+        "zh-HK": "斯洛文尼亞十日戰爭",
+        "zh-CN": "斯洛文尼亚十日战争"
       },
       {
-        "en": "Croatian War of Independence",
-        "zh-HK": "克羅埃西亞獨立戰爭",
-        "zh-CN": "克罗埃西亚独立战争"
+        "en": "The war in Croatia",
+        "zh-HK": "克羅地亞戰爭",
+        "zh-CN": "克罗地亚战争"
       }
     ],
     "notes": [
@@ -9994,8 +9994,8 @@
     ],
     "judgement": {
       "en": "Both faced the same constitutional crisis. Different territorial stakes and the support available to local armed groups explain why a brief conflict in Slovenia contrasted with fighting in Croatia until 1995.",
-      "zh-HK": "兩地面臨同一憲政危機。領土利害及地方武裝可獲支援不同，解釋斯國戰事短暫而克國延至1995年。",
-      "zh-CN": "两地面临同一宪政危机。领土利害及地方武装可获支援不同，解释斯国战事短暂而克国延至1995年。"
+      "zh-HK": "兩地面對同一場聯邦憲制危機。克羅地亞境內爭奪的土地較多，地方武裝又獲外援，因而比斯洛文尼亞更難停戰，戰事持續至1995年。",
+      "zh-CN": "两地面对同一场联邦宪制危机。克罗地亚境内争夺的土地较多，地方武装又获外援，因而比斯洛文尼亚更难停战，战事持续至1995年。"
     },
     "images": [
       {
@@ -10107,21 +10107,21 @@
     ],
     "topics": [
       {
-        "en": "Bosnian War",
-        "zh-HK": "波士尼亞戰爭",
-        "zh-CN": "波士尼亚战争"
+        "en": "War in Bosnia and Herzegovina",
+        "zh-HK": "波斯尼亞戰爭",
+        "zh-CN": "波斯尼亚战争"
       },
       {
-        "en": "Siege of Sarajevo",
-        "zh-HK": "塞拉耶佛圍城戰役",
-        "zh-CN": "塞拉耶佛围城战役"
+        "en": "The siege of Sarajevo",
+        "zh-HK": "薩拉熱窩圍城戰",
+        "zh-CN": "萨拉热窝围城战"
       }
     ],
     "notes": [
       {
         "en": "The independence referendum was boycotted by many Bosnian Serbs. Competing plans sought control over towns with mixed populations. Forced removal could turn a political claim into a demographic fact.",
-        "zh-HK": "許多波斯尼亞塞族人杯葛獨立公投。敵對方案都要控制混居城鎮。強迫遷移可把政治訴求化成人口分布事實。",
-        "zh-CN": "许多波斯尼亚塞族人杯葛独立公投。敌对方案都要控制混居城镇。强迫迁移可把政治诉求化成人口分布事实。"
+        "zh-HK": "大部分波斯尼亞塞族人杯葛獨立公投。各方爭相控制多個族群混居的城鎮，透過強迫居民遷走，改變人口分布，為日後聲索土地製造有利條件。",
+        "zh-CN": "大部分波斯尼亚塞族人杯葛独立公投。各方争相控制多个族群混居的城镇，透过强迫居民迁走，改变人口分布，为日后声索土地制造有利条件。"
       },
       {
         "en": "Bosnian Serb forces besieged Sarajevo. Shelling, snipers and disrupted utilities threatened residents collecting water or reaching work. Relief flights sustained life while leaving the forces controlling the heights largely in place.",
@@ -10131,8 +10131,8 @@
     ],
     "judgement": {
       "en": "One strategy removed communities from land. Another put pressure on a government by making urban life precarious. Both made the fate of civilians part of military planning.",
-      "zh-HK": "一種戰略把社群趕離土地，另一種以危及城市生活向政府施壓。兩者都把平民命運納入軍事盤算。",
-      "zh-CN": "一种战略把社群赶离土地，另一种以危及城市生活向政府施压。两者都把平民命运纳入军事盘算。"
+      "zh-HK": "驅逐居民可改變爭議地區的人口分布，圍攻城市則透過威脅居民生活向政府施壓。兩種策略都令平民直接成為軍事行動的目標。",
+      "zh-CN": "驱逐居民可改变争议地区的人口分布，围攻城市则透过威胁居民生活向政府施压。两种策略都令平民直接成为军事行动的目标。"
     },
     "images": [
       {
@@ -10244,14 +10244,14 @@
     ],
     "topics": [
       {
-        "en": "Srebrenica massacre",
-        "zh-HK": "斯雷布雷尼察大屠殺",
-        "zh-CN": "斯雷布雷尼察大屠杀"
+        "en": "Genocide at Srebrenica",
+        "zh-HK": "斯雷布雷尼察種族滅絕",
+        "zh-CN": "斯雷布雷尼察种族灭绝"
       },
       {
-        "en": "Dayton Agreement",
-        "zh-HK": "岱頓協定",
-        "zh-CN": "岱顿协定"
+        "en": "The Dayton peace agreement",
+        "zh-HK": "代頓和平協議",
+        "zh-CN": "代顿和平协议"
       }
     ],
     "notes": [
@@ -10262,14 +10262,14 @@
       },
       {
         "en": "NATO air strikes and changing front lines altered bargaining incentives. At Dayton negotiators preserved a single state with two entities. A heavily armed implementation force could supervise military separation under agreed terms.",
-        "zh-HK": "北約空襲及戰線改變影響談判誘因。代頓談判保留一國兩實體，重裝執行部隊按協議監督軍事分隔。",
-        "zh-CN": "北约空袭及战线改变影响谈判诱因。代顿谈判保留一国两实体，重装执行部队按协议监督军事分隔。"
+        "zh-HK": "北約空襲和地面戰況的轉變促使各方談判。代頓協議保留一個國家、兩個政治實體的架構，由配備重型武器的國際部隊監督交戰雙方分開。",
+        "zh-CN": "北约空袭和地面战况的转变促使各方谈判。代顿协议保留一个国家、两个政治实体的架构，由配备重型武器的国际部队监督交战双方分开。"
       }
     ],
     "judgement": {
       "en": "Consent and military capacity changed together. Enforcing agreed lines was easier than protecting isolated enclaves against active attack. The settlement still institutionalised ethnic divisions.",
-      "zh-HK": "同意及軍力同時改變。執行協定分界比保衞受襲孤立飛地容易，協議仍把族群分隔制度化。",
-      "zh-CN": "同意及军力同时改变。执行协定分界比保卫受袭孤立飞地容易，协议仍把族群分隔制度化。"
+      "zh-HK": "代頓談判時，各方已有停戰意願，國際部隊的兵力也較充足。監督各方遵守議定分界，較保衞正受攻擊的孤立飛地容易。和議也把部分族群分隔寫進政治制度。",
+      "zh-CN": "代顿谈判时，各方已有停战意愿，国际部队的兵力也较充足。监督各方遵守议定分界，较保卫正受攻击的孤立飞地容易。和议也把部分族群分隔写进政治制度。"
     },
     "images": [
       {
@@ -10405,8 +10405,8 @@
     ],
     "judgement": {
       "en": "Measured by ending a campaign of displacement, intervention mattered. Measured by common legal authority and safety for returning minorities, the result was more limited. Retaliatory violence continued.",
-      "zh-HK": "以制止驅逐衡量，干預作用重大。以共同法律權威及少數族群安全回歸衡量，成果較有限，報復暴力持續。",
-      "zh-CN": "以制止驱逐衡量，干预作用重大。以共同法律权威及少数族群安全回归衡量，成果较有限，报复暴力持续。"
+      "zh-HK": "若以制止大規模驅逐衡量，干預發揮了重要作用。若考慮安理會是否授權，以及少數族群能否安全回鄉，成效便有局限，報復襲擊也未停止。",
+      "zh-CN": "若以制止大规模驱逐衡量，干预发挥了重要作用。若考虑安理会是否授权，以及少数族群能否安全回乡，成效便有局限，报复袭击也未停止。"
     },
     "images": [
       {
@@ -10518,21 +10518,21 @@
     ],
     "topics": [
       {
-        "en": "Apartheid",
-        "zh-HK": "南非種族隔離",
-        "zh-CN": "南非种族隔离"
+        "en": "Apartheid and urban property",
+        "zh-HK": "種族隔離與城市物業",
+        "zh-CN": "种族隔离与城市物业"
       },
       {
-        "en": "Bantustan",
-        "zh-HK": "班圖斯坦",
-        "zh-CN": "班图斯坦"
+        "en": "The homeland system",
+        "zh-HK": "黑人家園制度",
+        "zh-CN": "黑人家园制度"
       }
     ],
     "notes": [
       {
         "en": "The Population Registration Act assigned racial categories. The Group Areas Act linked classification to where households could live and businesses could trade. Administrative decisions about identity acquired direct economic consequences.",
-        "zh-HK": "人口登記法劃分種族，集團住區法把分類連到住宅及經商地點。身份行政決定直接影響經濟利益。",
-        "zh-CN": "人口登记法划分种族，集团住区法把分类连到住宅及经商地点。身份行政决定直接影响经济利益。"
+        "zh-HK": "《人口登記法》按種族劃分居民，《集團住區法》則限制各族可以居住和經商的地區。政府把居民列入哪個族群，直接影響他們的經濟利益。",
+        "zh-CN": "《人口登记法》按种族划分居民，《集团住区法》则限制各族可以居住和经商的地区。政府把居民列入哪个族群，直接影响他们的经济利益。"
       },
       {
         "en": "The Promotion of Bantu Self-Government Act advanced separate political units. Assigning Africans a political home outside the main centres of employment helped deny them a national claim to power while preserving access to their labour.",
@@ -10542,8 +10542,8 @@
     ],
     "judgement": {
       "en": "Separation was selective. Employers continued to need workers crossing racial boundaries, while control over property and representation remained concentrated among whites.",
-      "zh-HK": "分隔有選擇性。僱主仍需工人跨越種族界線，財產控制及代表權卻集中於白人。",
-      "zh-CN": "分隔有选择性。雇主仍需工人跨越种族界线，财产控制及代表权却集中于白人。"
+      "zh-HK": "種族隔離有選擇地限制人口流動。白人僱主仍需要黑人工人跨區工作，財產控制權和政治代表權卻主要集中在白人手上。",
+      "zh-CN": "种族隔离有选择地限制人口流动。白人雇主仍需要黑人工人跨区工作，财产控制权和政治代表权却主要集中在白人手上。"
     },
     "images": [
       {
@@ -10637,7 +10637,7 @@
       "answer": {
         "en": "Transkei received nominal independence in 1976. South Africa used homeland citizenship to deny national political membership to people whose work and family lives often remained tied to South African cities. The useful test is whether a worker could influence the government that regulated employment and residence in the place where the worker actually lived.",
         "zh-HK": "特蘭斯凱於1976年名義上獨立。南非利用家園公民身分，剝奪不少仍在南非城市工作生活的人的全國政治權利。可檢驗工人能否影響在其實際居住地規管就業與居留的政府。",
-        "zh-CN": "特兰斯凯于1976年名义上独立。南非利用家园公民身分，剥夺不少仍在南非城市工作生活的人的全国政治权利。可检验工人能否影响在其实际居住地规管就业与居留的政府。"
+        "zh-CN": "特兰斯凯于1976年名义上独立。南非利用家园公民身份，剥夺不少仍在南非城市工作生活的人的全国政治权利。可检验工人能否影响在其实际居住地规管就业与居留的政府。"
       }
     }
   },
@@ -10655,9 +10655,9 @@
     ],
     "topics": [
       {
-        "en": "African National Congress",
-        "zh-HK": "非洲人國民大會",
-        "zh-CN": "非洲人国民大会"
+        "en": "The Defiance Campaign",
+        "zh-HK": "反抗不公法令運動",
+        "zh-CN": "反抗不公法令运动"
       },
       {
         "en": "Sharpeville massacre",
@@ -10668,8 +10668,8 @@
     "notes": [
       {
         "en": "The Defiance Campaign deliberately broke discriminatory restrictions. Volunteers willing to be arrested made everyday injustice visible, encouraged membership and challenged the cost of policing segregation.",
-        "zh-HK": "蔑視運動刻意違反歧視限制。志願者甘受拘捕，揭示日常不公，吸引入會並提高執行隔離的成本。",
-        "zh-CN": "蔑视运动刻意违反歧视限制。志愿者甘受拘捕，揭示日常不公，吸引入会并提高执行隔离的成本。"
+        "zh-HK": "反抗不公法令運動的志願者故意違反歧視性法令，公開接受拘捕，揭露日常生活中的不公。運動既吸引新成員加入非國大，也增加政府執行種族隔離法令的成本。",
+        "zh-CN": "反抗不公法令运动的志愿者故意违反歧视性法令，公开接受拘捕，揭露日常生活中的不公。运动既吸引新成员加入非国大，也增加政府执行种族隔离法令的成本。"
       },
       {
         "en": "The Pan Africanist Congress organised anti-pass action at Sharpeville. Police killed 69 people. Emergency measures and bans on the PAC and ANC closed legal channels even as international criticism increased.",
@@ -10679,8 +10679,8 @@
     ],
     "judgement": {
       "en": "Pass controls allocated labour as well as regulating movement. Open defiance threatened the state’s ability to operate the system, explaining the violent response without justifying it.",
-      "zh-HK": "通行證既分配勞工也限制流動。公開抗命威脅政府維持制度的能力，能解釋暴力回應，不能使之合理化。",
-      "zh-CN": "通行证既分配劳工也限制流动。公开抗命威胁政府维持制度的能力，能解释暴力回应，不能使之合理化。"
+      "zh-HK": "通行證制度既控制工人的去向，也限制日常出入。集體抗命威脅政府執行制度的能力，有助解釋當局為何加強鎮壓，卻不能證明使用暴力合理。",
+      "zh-CN": "通行证制度既控制工人的去向，也限制日常出入。集体抗命威胁政府执行制度的能力，有助解释当局为何加强镇压，却不能证明使用暴力合理。"
     },
     "images": [
       {
@@ -10792,14 +10792,14 @@
     ],
     "topics": [
       {
-        "en": "Nelson Mandela",
-        "zh-HK": "納爾遜·曼德拉",
-        "zh-CN": "纳尔逊·曼德拉"
+        "en": "Mandela and the Rivonia Trial",
+        "zh-HK": "曼德拉與里沃尼亞審訊",
+        "zh-CN": "曼德拉与里沃尼亚审讯"
       },
       {
-        "en": "Soweto uprising",
-        "zh-HK": "索維托起義",
-        "zh-CN": "索维托起义"
+        "en": "The Soweto uprising",
+        "zh-HK": "索韋托起義",
+        "zh-CN": "索韦托起义"
       }
     ],
     "notes": [
@@ -10811,13 +10811,13 @@
       {
         "en": "In Soweto students mobilised against compulsory use of Afrikaans in parts of secondary education. Police shooting spread protest across townships. Schools gave a younger generation organising spaces independent of the imprisoned leadership.",
         "zh-HK": "索韋托學生反對中學部分科目強制使用南非語。警察開槍使抗議擴散到多個城鎮。學校給年輕一代毋須依賴在囚領袖的組織空間。",
-        "zh-CN": "索韦托学生反对中学部分科目强制使用南非语。警察开枪使抗议扩散到多个城镇。学校给年轻一代毋须依赖在囚领袖的组织空间。"
+        "zh-CN": "索韦托学生反对中学部分科目强制使用南非荷兰语。警察开枪使抗议扩散到多个城镇。学校给年轻一代毋须依赖在囚领袖的组织空间。"
       }
     ],
     "judgement": {
       "en": "Repression weakened particular organisations. It left grievances built into education and employment, so resistance could revive through different networks and new leaders.",
-      "zh-HK": "鎮壓削弱特定組織，教育及就業制度內的不滿依然存在，抵抗能透過新領袖及網絡復興。",
-      "zh-CN": "镇压削弱特定组织，教育及就业制度内的不满依然存在，抵抗能透过新领袖及网络复兴。"
+      "zh-HK": "監禁領袖削弱了原有的反對組織，教育和就業制度引起的不滿卻依然存在。新一代學生和工人建立聯絡網絡，令抗爭得以延續。",
+      "zh-CN": "监禁领袖削弱了原有的反对组织，教育和就业制度引起的不满却依然存在。新一代学生和工人建立联络网络，令抗争得以延续。"
     },
     "images": [
       {
@@ -10898,7 +10898,7 @@
       "answer": {
         "en": "A 1937 portrait predates his activism. A house associates him with Soweto while he was imprisoned during the uprising. Student committee records would identify organisers present at the time.",
         "zh-HK": "1937年肖像早於其政治活動。住所連結索韋托，起義時他卻在囚。學生委員會紀錄可辨當時在場組織者。",
-        "zh-CN": "1937年肖像早于其政治活动。住所连结索韦托，起义时他却在囚。学生委员会纪录可辨当时在场组织者。"
+        "zh-CN": "1937年肖像早于其政治活动。住所连结索韦托，起义时他却在囚。学生委员会记录可辨当时在场组织者。"
       }
     },
     "comparison": "gap",
@@ -10929,14 +10929,14 @@
     ],
     "topics": [
       {
-        "en": "Desmond Tutu",
-        "zh-HK": "戴斯蒙·屠圖",
-        "zh-CN": "戴斯蒙·屠图"
+        "en": "Desmond Tutu and economic sanctions",
+        "zh-HK": "圖圖與經濟制裁",
+        "zh-CN": "图图与经济制裁"
       },
       {
-        "en": "F. W. de Klerk",
-        "zh-HK": "弗雷德裏克·威廉·戴克拉克",
-        "zh-CN": "弗雷德里克·威廉·戴克拉克"
+        "en": "De Klerk opens negotiations",
+        "zh-HK": "戴克拉克與政治談判",
+        "zh-CN": "德克勒克与政治谈判"
       }
     ],
     "notes": [
@@ -10948,13 +10948,13 @@
       {
         "en": "De Klerk legalised opposition movements and released Mandela. Foreign banks’ reluctance to renew loans after 1985 had increased financial pressure. The Cold War’s end weakened arguments portraying negotiation as Soviet victory.",
         "zh-HK": "戴克拉克解除反對組織禁令並釋放曼德拉。1985年起外國銀行不願續貸增加財政壓力。冷戰結束削弱把談判視為蘇聯勝利的論點。",
-        "zh-CN": "戴克拉克解除反对组织禁令并释放曼德拉。1985年起外国银行不愿续贷增加财政压力。冷战结束削弱把谈判视为苏联胜利的论点。"
+        "zh-CN": "德克勒克解除反对组织禁令并释放曼德拉。1985年起外国银行不愿续贷增加财政压力。冷战结束削弱把谈判视为苏联胜利的论点。"
       }
     ],
     "judgement": {
       "en": "Business faced both an unstable workforce and restricted credit. Their interaction made compromise increasingly attractive even to some who had gained materially from exclusion.",
-      "zh-HK": "企業同時面對勞動力不穩及信貸有限。兩者相互作用令部分曾受惠於排斥制度的人也逐漸傾向妥協。",
-      "zh-CN": "企业同时面对劳动力不稳及信贷有限。两者相互作用令部分曾受惠于排斥制度的人也逐渐倾向妥协。"
+      "zh-HK": "國內罷工和抵制運動令企業難以維持生產，外國銀行收緊信貸又加重財政壓力。兩者夾擊，令部分曾受惠於種族隔離的商人也逐漸支持談判。",
+      "zh-CN": "国内罢工和抵制运动令企业难以维持生产，外国银行收紧信贷又加重财政压力。两者夹击，令部分曾受惠于种族隔离的商人也逐渐支持谈判。"
     },
     "images": [
       {
@@ -10980,7 +10980,7 @@
         "title": {
           "en": "De Klerk and Mandela shaking hands",
           "zh-HK": "戴克拉克與曼德拉握手",
-          "zh-CN": "戴克拉克与曼德拉握手"
+          "zh-CN": "德克勒克与曼德拉握手"
         }
       }
     ],
@@ -11035,7 +11035,7 @@
       "answer": {
         "en": "Tutu represents moral pressure and the handshake signals public bargaining. Neither shows workplace action or sanctions. Strike records and changes in foreign lending could establish the economic pressure between them.",
         "zh-HK": "屠圖代表道德壓力，握手象徵公開談判。兩者未顯工場行動或制裁。罷工紀錄與外國貸款變化可查期間經濟壓力。",
-        "zh-CN": "屠图代表道德压力，握手象征公开谈判。两者未显工场行动或制裁。罢工纪录与外国贷款变化可查期间经济压力。"
+        "zh-CN": "屠图代表道德压力，握手象征公开谈判。两者未显工场行动或制裁。罢工记录与外国贷款变化可查期间经济压力。"
       }
     },
     "comparison": "ratio",
@@ -11071,9 +11071,9 @@
         "zh-CN": "1994年南非大选"
       },
       {
-        "en": "Truth and Reconciliation Commission (South Africa)",
-        "zh-HK": "真相與和解委員會 (南非)",
-        "zh-CN": "真相与和解委员会 (南非)"
+        "en": "The Truth and Reconciliation Commission",
+        "zh-HK": "真相與和解委員會",
+        "zh-CN": "真相与和解委员会"
       }
     ],
     "notes": [
@@ -11090,8 +11090,8 @@
     ],
     "judgement": {
       "en": "The new order achieved wider political membership and a public record of abuses. Persistent inequalities in land, income and housing make social reconciliation a harder claim to sustain.",
-      "zh-HK": "新秩序擴大政治成員資格，公開記錄侵害。土地、收入及住屋不平等持續，社會和解較難成立。",
-      "zh-CN": "新秩序扩大政治成员资格，公开记录侵害。土地、收入及住屋不平等持续，社会和解较难成立。"
+      "zh-HK": "新制度讓各族公民都能投票，又公開記錄昔日的侵害。土地、收入和住屋方面的不平等卻持續，政治和解較社會和解走得快。",
+      "zh-CN": "新制度让各族公民都能投票，又公开记录昔日的侵害。土地、收入和住房方面的不平等却持续，政治和解较社会和解走得快。"
     },
     "images": [
       {
@@ -11172,7 +11172,7 @@
       "answer": {
         "en": "The ballot records alternatives formally offered to voters. A rival leader’s portrait shows identity alone. District returns and observer reports would test whether voters could exercise that choice freely.",
         "zh-HK": "選票記錄正式提供的選擇。對手肖像只能辨認身分。分區結果及觀察報告可檢驗選民能否自由選擇。",
-        "zh-CN": "选票记录正式提供的选择。对手肖像只能辨认身分。分区结果及观察报告可检验选民能否自由选择。"
+        "zh-CN": "选票记录正式提供的选择。对手肖像只能辨认身份。分区结果及观察报告可检验选民能否自由选择。"
       }
     },
     "comparison": "range",
@@ -11203,14 +11203,14 @@
     ],
     "topics": [
       {
-        "en": "History of the United Nations",
-        "zh-HK": "聯合國歷史",
-        "zh-CN": "联合国历史"
+        "en": "The Security Council veto",
+        "zh-HK": "安理會否決權",
+        "zh-CN": "安理会否决权"
       },
       {
-        "en": "United Nations Security Council",
-        "zh-HK": "聯合國安全理事會",
-        "zh-CN": "联合国安全理事会"
+        "en": "The Security Council and Korea",
+        "zh-HK": "安理會與韓戰",
+        "zh-CN": "安理会与朝鲜战争"
       }
     ],
     "notes": [
@@ -11222,13 +11222,13 @@
       {
         "en": "The Soviet boycott over Chinese representation allowed decisions on Korea without a Soviet veto. The General Assembly’s Uniting for Peace procedure later offered recommendations during deadlock, without acquiring identical binding powers.",
         "zh-HK": "蘇聯因中國代表權杯葛，令韓戰決議免遭蘇聯否決。後來聯大聯合一致共策和平程序可在僵局提出建議，卻沒有同等約束力。",
-        "zh-CN": "苏联因中国代表权杯葛，令韩战决议免遭苏联否决。后来联大联合一致共策和平程序可在僵局提出建议，却没有同等约束力。"
+        "zh-CN": "苏联因中国代表权杯葛，令朝鲜战争决议免遭苏联否决。后来联大联合一致共策和平程序可在僵局提出建议，却没有同等约束力。"
       }
     ],
     "judgement": {
       "en": "The veto favoured survival of the organisation over consistent enforcement. Korea demonstrates how a change in attendance could alter action even when underlying rivalries persisted.",
-      "zh-HK": "否決權優先保障組織存續，犧牲執行一致性。韓戰顯示根本對立未變，出席情況也能改變行動。",
-      "zh-CN": "否决权优先保障组织存续，牺牲执行一致性。韩战显示根本对立未变，出席情况也能改变行动。"
+      "zh-HK": "否決權有助確保大國留在聯合國，代價是安理會未必能一視同仁地採取行動。韓戰顯示，即使大國立場不變，會議上有誰出席也足以改變結果。",
+      "zh-CN": "否决权有助确保大国留在联合国，代价是安理会未必能一视同仁地采取行动。朝鲜战争显示，即使大国立场不变，会议上有谁出席也足以改变结果。"
     },
     "images": [
       {
@@ -11322,7 +11322,7 @@
       "answer": {
         "en": "The Soviet representative was boycotting the Security Council over China’s representation when the June 1950 resolutions passed. Absence prevented a Soviet veto. Once the representative returned in August, the political disagreement became visible again. The record of attendance therefore changes what can be inferred from the recorded vote.",
         "zh-HK": "1950年六月安理會通過決議時，蘇聯代表正因中國代表權問題抵制會議。缺席使蘇聯未能行使否決權。八月代表復會，政治分歧再度浮現。查閱出席紀錄會改變從表決結果所得的推論。",
-        "zh-CN": "1950年六月安理会通过决议时，苏联代表正因中国代表权问题抵制会议。缺席使苏联未能行使否决权。八月代表复会，政治分歧再度浮现。查阅出席纪录会改变从表决结果所得的推论。"
+        "zh-CN": "1950年六月安理会通过决议时，苏联代表正因中国代表权问题抵制会议。缺席使苏联未能行使否决权。八月代表复会，政治分歧再度浮现。查阅出席记录会改变从表决结果所得的推论。"
       }
     }
   },
@@ -11331,7 +11331,7 @@
     "unit": "peacekeeping",
     "question": {
       "en": "Why did dependence on host-state consent both help and hinder UN peacekeeping at Suez?",
-      "zh-HK": "在蘇伊士運河地區，維和行動須獲駐在國同意，這項規定有何利弊？",
+      "zh-HK": "在蘇彝士運河地區，維和行動須獲駐在國同意，這項規定有何利弊？",
       "zh-CN": "在苏伊士运河地区，维和行动须获驻在国同意，这项规定有何利弊？"
     },
     "dates": [
@@ -11340,21 +11340,21 @@
     ],
     "topics": [
       {
-        "en": "United Nations peacekeeping",
-        "zh-HK": "聯合國維持和平行動列表",
-        "zh-CN": "联合国维持和平行动列表"
+        "en": "The first UN Emergency Force",
+        "zh-HK": "第一期聯合國緊急部隊",
+        "zh-CN": "第一期联合国紧急部队"
       },
       {
-        "en": "Dag Hammarskjöld",
-        "zh-HK": "達格·哈馬舍爾德",
-        "zh-CN": "达格·哈马舍尔德"
+        "en": "Withdrawal from Sinai",
+        "zh-HK": "聯合國部隊撤離西奈半島",
+        "zh-CN": "联合国部队撤离西奈半岛"
       }
     ],
     "notes": [
       {
         "en": "During Suez Hammarskjöld helped develop a force drawn from states outside the main confrontation. Egypt’s consent allowed deployment on Egyptian territory and offered the invaders a route to withdraw without renewed fighting.",
-        "zh-HK": "蘇伊士危機中夏馬紹協助組織由主要衝突方以外國家組成的部隊。埃及同意在境內部署，方便入侵者毋須再戰而撤退。",
-        "zh-CN": "苏伊士危机中夏马绍协助组织由主要冲突方以外国家组成的部队。埃及同意在境内部署，方便入侵者毋须再战而撤退。"
+        "zh-HK": "蘇彝士危機中夏馬紹協助組織由主要衝突方以外國家組成的部隊。埃及同意在境內部署，方便入侵者毋須再戰而撤退。",
+        "zh-CN": "苏伊士危机中哈马舍尔德协助组织由主要冲突方以外国家组成的部队。埃及同意在境内部署，方便入侵者毋须再战而撤退。"
       },
       {
         "en": "Egypt requested removal of the force. Its departure eliminated a buffer as troops gathered and shipping restrictions increased tension. Keeping troops in place against Egypt’s will would have required a different mandate.",
@@ -11364,23 +11364,10 @@
     ],
     "judgement": {
       "en": "The arrangement worked when both sides valued a pause. It could observe a truce but could not compel a government determined to change the conditions sustaining it.",
-      "zh-HK": "雙方珍惜停戰時安排有效。部隊可監察休戰，卻無力強迫決意改變休戰條件的政府。",
-      "zh-CN": "双方珍惜停战时安排有效。部队可监察休战，却无力强迫决意改变休战条件的政府。"
+      "zh-HK": "交戰雙方都希望維持停火時，聯合國部隊可有效監察前線。若駐在國決意改變安排，部隊卻無權強迫它繼續接受駐軍。",
+      "zh-CN": "交战双方都希望维持停火时，联合国部队可有效监察前线。若驻在国决意改变安排，部队却无权强迫它继续接受驻军。"
     },
     "images": [
-      {
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN-Marty.jpg",
-        "credit": "HoCComms",
-        "licence": "Public domain",
-        "width": 500,
-        "height": 571,
-        "src": "book/peacekeeping-2a.jpg",
-        "title": {
-          "en": "A Canadian peacekeeper wearing a UN helmet in 1976",
-          "zh-HK": "1976年佩戴聯合國頭盔的加拿大維和人員",
-          "zh-CN": "1976年佩戴联合国头盔的加拿大维和人员"
-        }
-      },
       {
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dag_Hammarskj%C3%B6ld.jpg",
         "credit": "Unknown author",
@@ -11389,9 +11376,22 @@
         "height": 709,
         "src": "book/peacekeeping-2b.jpg",
         "title": {
-          "en": "UN Secretary-General Dag Hammarskjöld",
-          "zh-HK": "聯合國秘書長夏馬紹",
-          "zh-CN": "联合国秘书长夏马绍"
+          "en": "Dag Hammarskjöld, UN Secretary-General from 1953 to 1961",
+          "zh-HK": "夏馬紹，1953至1961年擔任聯合國秘書長",
+          "zh-CN": "哈马舍尔德，1953至1961年担任联合国秘书长"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN-Marty.jpg",
+        "credit": "HoCComms",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 571,
+        "src": "book/peacekeeping-2a.jpg",
+        "title": {
+          "en": "Canadian peacekeeper in 1976, nine years after the first force left Sinai",
+          "zh-HK": "1976年戴着聯合國頭盔的加拿大維和人員，攝於首支緊急部隊撤出西奈半島九年後",
+          "zh-CN": "1976年戴着联合国头盔的加拿大维和人员，摄于首支紧急部队撤出西奈半岛九年后"
         }
       }
     ],
@@ -11439,14 +11439,14 @@
     ],
     "visual": {
       "question": {
-        "en": "Can an identifiable UN uniform establish a peacekeeper’s powers?",
-        "zh-HK": "可辨識的聯合國制服能否確立維和人員的權力？",
-        "zh-CN": "可辨识的联合国制服能否确立维和人员的权力？"
+        "en": "Can the portrait and the helmet tell us who could order the peacekeepers to stay in Sinai in 1967?",
+        "zh-HK": "單憑秘書長的肖像和維和人員的頭盔，能否判斷1967年誰有權命令部隊留守西奈半島？",
+        "zh-CN": "单凭秘书长的肖像和维和人员的头盔，能否判断1967年谁有权命令部队留守西奈半岛？"
       },
       "answer": {
-        "en": "The helmet identifies service under a common emblem. A Secretary-General’s portrait identifies political leadership. Neither specifies permissible force. Examine the mission mandate and rules in force in 1976.",
-        "zh-HK": "頭盔辨識共同標誌下服務，秘書長肖像辨識政治領導。兩者未訂可用武力。須查1976年適用的任務授權及規則。",
-        "zh-CN": "头盔辨识共同标志下服务，秘书长肖像辨识政治领导。两者未订可用武力。须查1976年适用的任务授权及规则。"
+        "en": "Hammarskjöld helped establish the force in 1956. U Thant held office when Egypt withdrew consent in 1967. The helmet identifies UN service in a later photograph. Neither image establishes a right to stay. Check the original mandate and Egypt’s correspondence with U Thant.",
+        "zh-HK": "夏馬紹協助組建1956年的部隊。1967年埃及撤回同意時，秘書長已是吳丹。較後期照片中的頭盔可辨認聯合國人員的身分。兩圖均不能證明部隊有權留守，還須查考原有授權和埃及與吳丹的往來文件。",
+        "zh-CN": "哈马舍尔德协助组建1956年的部队。1967年埃及撤回同意时，秘书长已是吴丹。较后期照片中的头盔可辨认联合国人员的身份。两图均不能证明部队有权留守，还须查考原有授权和埃及与吴丹的往来文件。"
       }
     },
     "comparison": "delta",
@@ -11458,7 +11458,7 @@
       },
       "answer": {
         "en": "Egypt accepted a force on its territory after Suez, while Israel declined to host it on the Israeli side. The mission could patrol and report while that arrangement lasted. When Egypt withdrew consent in May 1967 there was no agreed alternative position across the line. The original compromise explains both the useful interval and the abrupt ending.",
-        "zh-HK": "蘇伊士危機後埃及同意部隊駐境，以色列則拒絕部隊在以方駐紮。安排持續期間，部隊可巡邏和匯報。1967年五月埃及撤回同意，分界線另一邊沒有議定的替代駐地。原有妥協既使部隊能發揮作用，也解釋任務何以突然終止。",
+        "zh-HK": "蘇彝士危機後埃及同意部隊駐境，以色列則拒絕部隊在以方駐紮。安排持續期間，部隊可巡邏和匯報。1967年五月埃及撤回同意，分界線另一邊沒有議定的替代駐地。原有妥協既使部隊能發揮作用，也解釋任務何以突然終止。",
         "zh-CN": "苏伊士危机后埃及同意部队驻境，以色列则拒绝部队在以方驻扎。安排持续期间，部队可巡逻和汇报。1967年五月埃及撤回同意，分界线另一边没有议定的替代驻地。原有妥协既使部队能发挥作用，也解释任务何以突然终止。"
       }
     }
@@ -11501,8 +11501,8 @@
     ],
     "judgement": {
       "en": "Defending territorial unity proved more achievable than defending an individual leader or constitutional order. The return of central control cannot alone establish impartiality.",
-      "zh-HK": "維護領土完整比保護個別領袖或憲政秩序更能實現。單靠恢復中央控制無法證明公正。",
-      "zh-CN": "维护领土完整比保护个别领袖或宪政秩序更能实现。单靠恢复中央控制无法证明公正。"
+      "zh-HK": "聯合國較能維護剛果的領土完整，卻未能同樣有效地保障個別領袖的安全和憲政秩序。單憑中央恢復控制，難以斷定干預是否公正。",
+      "zh-CN": "联合国较能维护刚果的领土完整，却未能同样有效地保障个别领袖的安全和宪政秩序。单凭中央恢复控制，难以断定干预是否公正。"
     },
     "images": [
       {
@@ -11614,9 +11614,9 @@
     ],
     "topics": [
       {
-        "en": "Cyprus problem",
-        "zh-HK": "賽普勒斯問題",
-        "zh-CN": "赛普勒斯问题"
+        "en": "Peacekeeping in Cyprus",
+        "zh-HK": "塞浦路斯維和行動",
+        "zh-CN": "塞浦路斯维和行动"
       },
       {
         "en": "Turkish invasion of Cyprus",
@@ -11638,8 +11638,8 @@
     ],
     "judgement": {
       "en": "A ceasefire was a valuable achievement for communities at risk. It could also allow leaders to postpone compromise over property, security guarantees and the constitutional future.",
-      "zh-HK": "停火對受威脅社群是重要成就，也讓領袖延後就財產、安全保證及憲制前途妥協。",
-      "zh-CN": "停火对受威胁社群是重要成就，也让领袖延后就财产、安全保证及宪制前途妥协。"
+      "zh-HK": "維持停火保障了受威脅的居民，但也減輕了雙方領袖立即妥協的壓力，財產歸屬、安全保障和憲制前途因而長期懸而未決。",
+      "zh-CN": "维持停火保障了受威胁的居民，但也减轻了双方领袖立即妥协的压力，财产归属、安全保障和宪制前途因而长期悬而未决。"
     },
     "images": [
       {
@@ -11767,47 +11767,34 @@
     ],
     "topics": [
       {
-        "en": "Rwandan genocide",
-        "zh-HK": "盧旺達種族滅絕",
-        "zh-CN": "卢旺达种族灭绝"
-      },
-      {
-        "en": "International Criminal Tribunal for the former Yugoslavia",
+        "en": "The international tribunal for the former Yugoslavia",
         "zh-HK": "前南斯拉夫問題國際刑事法庭",
         "zh-CN": "前南斯拉夫问题国际刑事法庭"
+      },
+      {
+        "en": "The genocide against the Tutsi in Rwanda",
+        "zh-HK": "盧旺達針對圖西族人的種族滅絕",
+        "zh-CN": "卢旺达针对图西族人的种族灭绝"
       }
     ],
     "notes": [
       {
         "en": "The Security Council created a tribunal for the former Yugoslavia while fighting continued. Indictments individualised responsibility and created a record for later trials. Arrests depended on cooperation from states and military forces.",
-        "zh-HK": "安理會在戰事持續時設前南刑庭。起訴釐清個人責任並為日後審訊建立紀錄，拘捕則靠各國與軍隊合作。",
-        "zh-CN": "安理会在战事持续时设前南刑庭。起诉厘清个人责任并为日后审讯建立纪录，拘捕则靠各国与军队合作。"
+        "zh-HK": "安理會在戰事持續期間成立前南斯拉夫問題國際刑事法庭。檢察官以個人為起訴對象，蒐集證據供日後審訊，拘捕疑犯則有賴各國政府和軍隊合作。",
+        "zh-CN": "安理会在战事持续期间成立前南斯拉夫问题国际刑事法庭。检察官以个人为起诉对象，搜集证据供日后审讯，拘捕疑犯则有赖各国政府和军队合作。"
       },
       {
-        "en": "During the genocide against the Tutsi in Rwanda, the Security Council reduced the existing mission in April. Later reinforcement came too slowly for many victims. A separate tribunal was established in November.",
-        "zh-HK": "盧旺達圖西族遭種族滅絕期間，安理會四月縮減當地任務。增援對許多受害者來得太遲。十一月另設刑庭。",
-        "zh-CN": "卢旺达图西族遭种族灭绝期间，安理会四月缩减当地任务。增援对许多受害者来得太迟。十一月另设刑庭。"
+        "en": "During the genocide against the Tutsi in Rwanda, the Security Council cut the authorised UN force to about 270 in April 1994. Reinforcements came too late for many victims. A separate tribunal for Rwanda was established in November.",
+        "zh-HK": "盧旺達圖西族人遭受種族滅絕期間，安理會於1994年四月把駐當地部隊的核准兵力削減至約二百七十人。增援抵達時，許多受害者早已遇害。十一月安理會另設盧旺達問題國際刑事法庭。",
+        "zh-CN": "卢旺达图西族人遭受种族灭绝期间，安理会于1994年四月把驻当地部队的核准兵力削减至约二百七十人。增援抵达时，许多受害者早已遇害。十一月安理会另设卢旺达问题国际刑事法庭。"
       }
     ],
     "judgement": {
       "en": "Prosecution can challenge denial and establish individual guilt. Prevention requires political decisions while people remain in danger. Counting convictions measures a different outcome from lives protected.",
-      "zh-HK": "檢控能反駁否認及確定個人罪責。預防需要人民仍遇險時作政治決定。定罪數字與保住生命衡量不同結果。",
-      "zh-CN": "检控能反驳否认及确定个人罪责。预防需要人民仍遇险时作政治决定。定罪数字与保住生命衡量不同结果。"
+      "zh-HK": "審訊可用證據駁斥否認暴行的說法，並追究個人刑責。要預防暴行，卻須在平民仍身處險境時作出干預決定。定罪人數不能代替獲救人數來衡量成效。",
+      "zh-CN": "审讯可用证据驳斥否认暴行的说法，并追究个人刑责。要预防暴行，却须在平民仍身处险境时作出干预决定。定罪人数不能代替获救人数来衡量成效。"
     },
     "images": [
-      {
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juv%C3%A9nal_Habyarimana_%281980%29.jpg",
-        "credit": "DF-SC-83-02204.jpg: Templeton derivative work: César (talk)",
-        "licence": "Public domain",
-        "width": 500,
-        "height": 703,
-        "src": "book/peacekeeping-5a.jpg",
-        "title": {
-          "en": "Rwandan president Juvénal Habyarimana in 1980",
-          "zh-HK": "1980年盧旺達總統哈比亞利馬納",
-          "zh-CN": "1980年卢旺达总统哈比亚利马纳"
-        }
-      },
       {
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:ICTY.JPG",
         "credit": "Julian Nyča",
@@ -11819,6 +11806,19 @@
           "en": "The former Yugoslavia tribunal building in The Hague",
           "zh-HK": "海牙前南斯拉夫問題國際刑事法庭大樓",
           "zh-CN": "海牙前南斯拉夫问题国际刑事法庭大楼"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juv%C3%A9nal_Habyarimana_%281980%29.jpg",
+        "credit": "DF-SC-83-02204.jpg: Templeton derivative work: César (talk)",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 703,
+        "src": "book/peacekeeping-5a.jpg",
+        "title": {
+          "en": "Rwandan president Juvénal Habyarimana in 1980",
+          "zh-HK": "1980年盧旺達總統哈比亞利馬納",
+          "zh-CN": "1980年卢旺达总统哈比亚利马纳"
         }
       }
     ],
@@ -11871,9 +11871,9 @@
         "zh-CN": "为何把图中法院当成审判卢旺达总统的场所会误导？"
       },
       "answer": {
-        "en": "The building housed the former Yugoslavia tribunal. The Rwandan president died in 1994 before the separate Rwanda tribunal was established. Its statute and case list identify its jurisdiction and defendants.",
-        "zh-HK": "大樓屬前南斯拉夫法庭。盧旺達總統於1994年離世，早於另設盧旺達法庭。法庭規約及案件表可查司法範圍和被告。",
-        "zh-CN": "大楼属前南斯拉夫法庭。卢旺达总统于1994年离世，早于另设卢旺达法庭。法庭规约及案件表可查司法范围和被告。"
+        "en": "The Hague building housed the tribunal for the former Yugoslavia. The Rwandan president died in April 1994, before the separate Rwanda tribunal was established in November. Consult the two statutes and lists of defendants to check who could be tried and where.",
+        "zh-HK": "海牙這座大樓是前南斯拉夫問題國際刑事法庭的所在地。盧旺達總統於1994年四月遇難，盧旺達問題國際刑事法庭同年十一月才成立。查閱兩個法庭的規約和被告名單，可核實審訊對象和地點。",
+        "zh-CN": "海牙这座大楼是前南斯拉夫问题国际刑事法庭的所在地。卢旺达总统于1994年四月遇难，卢旺达问题国际刑事法庭同年十一月才成立。查阅两个法庭的规约和被告名单，可核实审讯对象和地点。"
       }
     },
     "comparison": "range",
@@ -11928,8 +11928,8 @@
     ],
     "judgement": {
       "en": "Both programmes reduced uncertainty by directing trade towards partners. Recovery itself could reinforce division as plants and payment arrangements became dependent on different systems.",
-      "zh-HK": "兩計劃都以伙伴貿易減少不確定。工廠與結算安排依靠不同體系，復興本身也可強化分裂。",
-      "zh-CN": "两计划都以伙伴贸易减少不确定。工厂与结算安排依靠不同体系，复兴本身也可强化分裂。"
+      "zh-HK": "兩套復興安排都鼓勵成員之間建立穩定的貿易關係。當工廠的原料供應和貨款結算分別依賴東西兩套制度，經濟復興本身也加深了歐洲的分裂。",
+      "zh-CN": "两套复兴安排都鼓励成员之间建立稳定的贸易关系。当工厂的原料供应和货款结算分别依赖东西两套制度，经济复兴本身也加深了欧洲的分裂。"
     },
     "images": [
       {
@@ -12065,8 +12065,8 @@
     ],
     "judgement": {
       "en": "A limited sector made security gains visible and supervision practical. Expansion required a further bargain because agriculture and consumer goods distributed costs among different groups.",
-      "zh-HK": "有限行業讓安全利益可見且便於監督。擴展涉及農業和消費品，不同群體分擔成本，須再協商。",
-      "zh-CN": "有限行业让安全利益可见且便于监督。扩展涉及农业和消费品，不同群体分担成本，须再协商。"
+      "zh-HK": "煤鋼直接關乎軍備，把合作限於兩個行業，既容易看出安全利益，也便於監管。合作擴展至農業和消費品後，誰來負擔成本便須重新協商。",
+      "zh-CN": "煤钢直接关乎军备，把合作限于两个行业，既容易看出安全利益，也便于监管。合作扩展至农业和消费品后，谁来负担成本便须重新协商。"
     },
     "images": [
       {
@@ -12218,8 +12218,8 @@
     ],
     "judgement": {
       "en": "Britain’s 1973 entry into the EEC suggests that market size could outweigh autonomy. Disputes over contributions show why joining did not settle who should pay for integration.",
-      "zh-HK": "英國1973年加入歐共體顯示市場規模可勝過自主。供款爭議則反映入會未解決誰應付整合成本。",
-      "zh-CN": "英国1973年加入欧共体显示市场规模可胜过自主。供款争议则反映入会未解决谁应付整合成本。"
+      "zh-HK": "英國於1973年加入歐共體，反映進入龐大市場的好處可以超過保留關稅自主權的好處。入會後的預算供款爭議，則顯示統合成本仍未分配妥當。",
+      "zh-CN": "英国于1973年加入欧共体，反映进入庞大市场的好处可以超过保留关税自主权的好处。入会后的预算供款争议，则显示统合成本仍未分配妥当。"
     },
     "images": [
       {
@@ -12331,32 +12331,32 @@
     ],
     "topics": [
       {
-        "en": "Schengen Agreement",
-        "zh-HK": "申根公約",
-        "zh-CN": "申根公约"
+        "en": "The Schengen Agreement",
+        "zh-HK": "申根協定",
+        "zh-CN": "申根协定"
       },
       {
-        "en": "Maastricht Treaty",
-        "zh-HK": "馬斯特裏赫特條約",
-        "zh-CN": "马斯特里赫特条约"
+        "en": "The Maastricht Treaty",
+        "zh-HK": "《馬城條約》（《馬斯垂克條約》）",
+        "zh-CN": "《马斯特里赫特条约》"
       }
     ],
     "notes": [
       {
-        "en": "Five governments signed Schengen. Implementation in 1995 reduced checks at internal frontiers while increasing the need for cooperation over external entry. Participation differed from membership of the European Community.",
-        "zh-HK": "五國簽署申根協定。1995年實施減少內部邊檢，同時增加外部入境合作需要。參加範圍與歐共體成員不同。",
-        "zh-CN": "五国签署申根协定。1995年实施减少内部边检，同时增加外部入境合作需要。参加范围与欧共体成员不同。"
+        "en": "Five states signed the Schengen Agreement. In 1995 seven countries ended routine passport checks at their common borders and coordinated controls at external frontiers. The area covered differed from the membership of the European Union.",
+        "zh-HK": "五國簽署《申根協定》，至1995年首批七國實施撤銷內部邊境例行護照檢查的安排，同時加強對外部邊境的共同管理。申根區的範圍與歐盟並不完全重合。",
+        "zh-CN": "五国签署《申根协定》，至1995年首批七国实施撤销内部边境例行护照检查的安排，同时加强对外部边境的共同管理。申根区的范围与欧盟并不完全重合。"
       },
       {
         "en": "Maastricht established Union citizenship through nationality of a member state. Eligible residents gained voting rights in municipal and European elections elsewhere in the Union. National authorities still controlled nationality.",
-        "zh-HK": "馬城條約透過成員國國籍建立聯盟公民身份。合資格居民可在其他成員國參與地方及歐洲選舉。國籍仍由各國決定。",
-        "zh-CN": "马城条约透过成员国国籍建立联盟公民身份。合资格居民可在其他成员国参与地方及欧洲选举。国籍仍由各国决定。"
+        "zh-HK": "《馬城條約》讓會員國國民取得歐盟公民身分。合資格公民可在居住的其他會員國參加市政和歐洲議會選舉。國籍的取得仍由各國自行規定。",
+        "zh-CN": "《马斯特里赫特条约》让会员国国民取得欧盟公民身份。合资格公民可在居住的其他会员国参加市政和欧洲议会选举。国籍的取得仍由各国自行规定。"
       }
     ],
     "judgement": {
       "en": "Border mobility and political rights grew through separate arrangements. A resident could enjoy new rights abroad while national elections and access to citizenship remained bounded by states.",
-      "zh-HK": "跨境流動與政治權利透過不同安排擴大。居民在外國享有新權利，全國選舉及取得國籍仍受國界限制。",
-      "zh-CN": "跨境流动与政治权利透过不同安排扩大。居民在外国享有新权利，全国选举及取得国籍仍受国界限制。"
+      "zh-HK": "跨境通行和參政權利分別透過不同協議擴大。歐盟公民在其他會員國取得部分新權利，各國仍自行規定國會選舉權和入籍條件。",
+      "zh-CN": "跨境通行和参政权利分别透过不同协议扩大。欧盟公民在其他会员国取得部分新权利，各国仍自行规定国会选举权和入籍条件。"
     },
     "images": [
       {
@@ -12382,7 +12382,7 @@
         "title": {
           "en": "Memorial to the Maastricht Treaty",
           "zh-HK": "馬城條約紀念碑",
-          "zh-CN": "马城条约纪念碑"
+          "zh-CN": "马斯特里赫特条约纪念碑"
         }
       }
     ],
@@ -12437,7 +12437,7 @@
       "answer": {
         "en": "Schengen was signed in 1985 while practical removal of checks began for an initial group in 1995. A Maastricht memorial adds no implementation timetable. Check border instructions for each country.",
         "zh-HK": "申根於1985年簽署，首批國家至1995年才實際撤查。馬城紀念物未提供實施時間。須查各國邊境指令。",
-        "zh-CN": "申根于1985年签署，首批国家至1995年才实际撤查。马城纪念物未提供实施时间。须查各国边境指令。"
+        "zh-CN": "申根于1985年签署，首批国家至1995年才实际撤查。马斯特里赫特纪念物未提供实施时间。须查各国边境指令。"
       }
     },
     "comparison": "ratio",
@@ -12450,7 +12450,7 @@
       "answer": {
         "en": "In the late 1990s an Irish citizen travelling to France held Union citizenship. Ireland remained outside Schengen’s system of open internal borders, so the traveller could still encounter identity checks. Citizenship arose from membership of the Union. The removal of routine checks depended on a second set of commitments.",
         "zh-HK": "1990年代末，前往法國的愛爾蘭公民具有歐盟公民身分。愛爾蘭仍在申根開放內部邊界制度以外，旅客仍可能遇到身分檢查。公民身分源於歐盟成員資格，取消例行檢查則取決於另一套承諾。",
-        "zh-CN": "1990年代末，前往法国的爱尔兰公民具有欧盟公民身分。爱尔兰仍在申根开放内部边界制度以外，旅客仍可能遇到身分检查。公民身分源于欧盟成员资格，取消例行检查则取决于另一套承诺。"
+        "zh-CN": "1990年代末，前往法国的爱尔兰公民具有欧盟公民身份。爱尔兰仍在申根开放内部边界制度以外，旅客仍可能遇到身份检查。公民身份源于欧盟成员资格，取消例行检查则取决于另一套承诺。"
       }
     }
   },
@@ -12468,14 +12468,14 @@
     ],
     "topics": [
       {
-        "en": "History of the euro",
-        "zh-HK": "歐元",
-        "zh-CN": "欧元"
+        "en": "The European single market",
+        "zh-HK": "歐洲單一市場",
+        "zh-CN": "欧洲单一市场"
       },
       {
-        "en": "European Union",
-        "zh-HK": "歐洲聯盟",
-        "zh-CN": "欧洲联盟"
+        "en": "The introduction of the euro",
+        "zh-HK": "歐元的推行",
+        "zh-CN": "欧元的推行"
       }
     ],
     "notes": [
@@ -12486,14 +12486,14 @@
       },
       {
         "en": "Eleven economies locked exchange rates and adopted the euro for accounts and electronic transactions. The European Central Bank set a common monetary policy. National budgets remained separate and Britain retained sterling.",
-        "zh-HK": "十一個經濟體鎖定匯率，以歐元記帳及電子交易。歐洲央行訂共同貨幣政策，各國預算仍分開，英國保留英鎊。",
-        "zh-CN": "十一个经济体锁定汇率，以欧元记帐及电子交易。欧洲央行订共同货币政策，各国预算仍分开，英国保留英镑。"
+        "zh-HK": "十一國固定貨幣兌換率後，以歐元記賬和進行電子交易。歐洲中央銀行制定共同貨幣政策，各國仍自行編訂財政預算。英國保留英鎊。",
+        "zh-CN": "十一国固定货币兑换率后，以欧元记账和进行电子交易。欧洲中央银行制定共同货币政策，各国仍自行编订财政预算。英国保留英镑。"
       }
     ],
     "judgement": {
       "en": "Common rules and an independent bank made a currency possible before a single government existed. Uneven economic conditions meant one interest rate could still impose differing adjustment costs.",
-      "zh-HK": "共同規則及獨立央行令單一政府出現前已有共同貨幣。經濟情況不一，同一利率仍會帶來不同調整成本。",
-      "zh-CN": "共同规则及独立央行令单一政府出现前已有共同货币。经济情况不一，同一利率仍会带来不同调整成本。"
+      "zh-HK": "各國透過共同規則和獨立的中央銀行，無須先組成單一政府也能使用共同貨幣。各地經濟情況有別，同一利率卻可能令部分國家承受較大調整壓力。",
+      "zh-CN": "各国透过共同规则和独立的中央银行，无须先组成单一政府也能使用共同货币。各地经济情况有别，同一利率却可能令部分国家承受较大调整压力。"
     },
     "images": [
       {
@@ -12645,8 +12645,8 @@
     ],
     "judgement": {
       "en": "Population can keep growing after fertility falls because a large generation reaches parenthood. Age-specific birth rates are better evidence of changing choices than total population alone.",
-      "zh-HK": "大批人口進入生育年齡，生育率下降後總人口仍可增長。分齡生育率比總人口更能顯示選擇改變。",
-      "zh-CN": "大批人口进入生育年龄，生育率下降后总人口仍可增长。分龄生育率比总人口更能显示选择改变。"
+      "zh-HK": "當大批人口進入生育年齡，即使平均生育子女數目下降，總人口仍可增長。要考察生育選擇的改變，分齡生育率比總人口更有參考價值。",
+      "zh-CN": "当大批人口进入生育年龄，即使平均生育子女数量下降，总人口仍可增长。要考察生育选择的改变，分龄生育率比总人口更有参考价值。"
     },
     "images": [
       {
@@ -12727,7 +12727,7 @@
       "answer": {
         "en": "One shows provision of services and the other public persuasion. They concern different populations. Compare local birth histories before and after each measure while allowing for education and urbanisation.",
         "zh-HK": "一圖顯示提供服務，另一圖顯示公開宣傳，涉及不同人口。應比較各地措施前後生育紀錄，並考慮教育及城市化。",
-        "zh-CN": "一图显示提供服务，另一图显示公开宣传，涉及不同人口。应比较各地措施前后生育纪录，并考虑教育及城市化。"
+        "zh-CN": "一图显示提供服务，另一图显示公开宣传，涉及不同人口。应比较各地措施前后生育记录，并考虑教育及城市化。"
       }
     },
     "comparison": "percent",
@@ -12763,9 +12763,9 @@
         "zh-CN": "绿色革命"
       },
       {
-        "en": "OPEC",
-        "zh-HK": "石油輸出國組織",
-        "zh-CN": "石油输出国组织"
+        "en": "The Arab oil embargo and oil prices",
+        "zh-HK": "阿拉伯國家石油禁運與油價",
+        "zh-CN": "阿拉伯国家石油禁运与油价"
       }
     ],
     "notes": [
@@ -12782,8 +12782,8 @@
     ],
     "judgement": {
       "en": "The Green Revolution relaxed a constraint on land while increasing demand for purchased inputs. Oil shocks could therefore affect food affordability even where harvests improved.",
-      "zh-HK": "綠色革命紓緩土地限制，卻增加外購投入需求。即使收成改善，石油衝擊仍可影響糧食負擔能力。",
-      "zh-CN": "绿色革命纾缓土地限制，却增加外购投入需求。即使收成改善，石油冲击仍可影响粮食负担能力。"
+      "zh-HK": "綠色革命提高了每幅農地的產量，農戶卻要購買更多燃料和生產物資。因此即使糧食增產，油價急升仍可推高糧價，削弱家庭的購買力。",
+      "zh-CN": "绿色革命提高了每幅农地的产量，农户却要购买更多燃料和生产物资。因此即使粮食增产，油价急升仍可推高粮价，削弱家庭的购买力。"
     },
     "images": [
       {
@@ -12864,7 +12864,7 @@
       "answer": {
         "en": "Higher yields often relied on pumping, fertiliser and transport. Fuel costs could reduce those gains, though an American shortage cannot prove effects elsewhere. Farm accounts could reveal local input costs.",
         "zh-HK": "增產常靠抽水、肥料及運輸。燃料成本可削減所得，美國短缺卻未能證明外地影響。農場帳目可查當地投入成本。",
-        "zh-CN": "增产常靠抽水、肥料及运输。燃料成本可削减所得，美国短缺却未能证明外地影响。农场帐目可查当地投入成本。"
+        "zh-CN": "增产常靠抽水、肥料及运输。燃料成本可削减所得，美国短缺却未能证明外地影响。农场账目可查当地投入成本。"
       }
     },
     "comparison": "delta",
@@ -12900,9 +12900,9 @@
         "zh-CN": "联合国人类环境会议"
       },
       {
-        "en": "Earth Summit",
-        "zh-HK": "地球高峯會",
-        "zh-CN": "地球高峰会"
+        "en": "The Rio Earth Summit",
+        "zh-HK": "里約地球高峰會",
+        "zh-CN": "里约地球峰会"
       }
     ],
     "notes": [
@@ -12919,8 +12919,8 @@
     ],
     "judgement": {
       "en": "Influence over language and institutional design was substantial. It was harder to obtain guaranteed finance. A declaration, an action plan and a ratified treaty create different expectations of compliance.",
-      "zh-HK": "對措辭及制度設計影響大，確保資金較難。宣言、行動計劃及獲批准條約帶來不同履約期望。",
-      "zh-CN": "对措辞及制度设计影响大，确保资金较难。宣言、行动计划及获批准条约带来不同履约期望。"
+      "zh-HK": "發展中國家成功影響宣言措辭和制度設計，爭取實際撥款則較困難。衡量成果時，應分清宣言的原則、行動計劃的建議和批准條約後須履行的義務。",
+      "zh-CN": "发展中国家成功影响宣言措辞和制度设计，争取实际拨款则较困难。衡量成果时，应分清宣言的原则、行动计划的建议和批准条约后须履行的义务。"
     },
     "images": [
       {
@@ -13032,32 +13032,32 @@
     ],
     "topics": [
       {
-        "en": "Ozone depletion",
-        "zh-HK": "臭氧層空洞",
-        "zh-CN": "臭氧层空洞"
+        "en": "Ozone loss over Antarctica",
+        "zh-HK": "南極臭氧層損耗",
+        "zh-CN": "南极臭氧层损耗"
       },
       {
-        "en": "Montreal Protocol",
-        "zh-HK": "蒙特利爾議定書",
-        "zh-CN": "蒙特利尔议定书"
+        "en": "The Montreal Protocol",
+        "zh-HK": "《蒙特利爾議定書》",
+        "zh-CN": "《蒙特利尔议定书》"
       }
     ],
     "notes": [
       {
-        "en": "Research on severe Antarctic ozone loss attracted attention to damage far from the sources of emissions. The Vienna Convention created a framework for research and exchange before governments fixed detailed controls.",
-        "zh-HK": "南極臭氧大量流失研究令各國關注遠離排放源的損害。維也納公約在詳細管制前建立研究交流框架。",
-        "zh-CN": "南极臭氧大量流失研究令各国关注远离排放源的损害。维也纳公约在详细管制前建立研究交流框架。"
+        "en": "The Vienna Convention of March 1985 set up research cooperation. In May, publication of evidence of severe Antarctic ozone loss drew attention to damage far from the source of emissions.",
+        "zh-HK": "1985年三月，《維也納公約》訂出國際合作研究的安排。五月，科學家公布南極臭氧大量流失的證據，令各國關注遠離排放源的地區所受的損害。",
+        "zh-CN": "1985年三月，《维也纳公约》订出国际合作研究的安排。五月，科学家公布南极臭氧大量流失的证据，令各国关注远离排放源的地区所受的损害。"
       },
       {
         "en": "Montreal specified controls on production and consumption of named chemicals. Transition periods and the Multilateral Fund agreed in 1990 helped poorer countries meet the extra costs of changing industrial processes.",
-        "zh-HK": "蒙特利爾議定書規管指定化學品生產消耗。過渡期及1990年議決多邊基金協助窮國應付轉變工業工序的額外成本。",
-        "zh-CN": "蒙特利尔议定书规管指定化学品生产消耗。过渡期及1990年议决多边基金协助穷国应付转变工业工序的额外成本。"
+        "zh-HK": "《蒙特利爾議定書》管制指定物質的生產和使用。較長的過渡期和1990年議決設立的多邊基金，協助發展中國家應付改變工業生產程序的額外成本。",
+        "zh-CN": "《蒙特利尔议定书》管制指定物质的生产和使用。较长的过渡期和1990年议决设立的多边基金，协助发展中国家应付改变工业生产程序的额外成本。"
       }
     ],
     "judgement": {
       "en": "Scientific agreement explained urgency. The ability to identify producers, develop substitutes and share costs made stricter targets politically feasible. Atmospheric recovery would take much longer than changing industrial rules.",
-      "zh-HK": "科學共識解釋迫切性。能識別生產商、開發替代品及分擔成本令收緊目標政治上可行。大氣恢復遠慢於更改工業規例。",
-      "zh-CN": "科学共识解释迫切性。能识别生产商、开发替代品及分担成本令收紧目标政治上可行。大气恢复远慢于更改工业规例。"
+      "zh-HK": "科學證據令各國認識到問題迫切。生產商可辨認、替代品可開發、轉型費用又可分擔，各國因而較願收緊管制。臭氧層復元所需的時間遠比修例長。",
+      "zh-CN": "科学证据令各国认识到问题迫切。生产商可辨认、替代品可开发、转型费用又可分担，各国因而较愿收紧管制。臭氧层复元所需的时间远比修例长。"
     },
     "images": [
       {
@@ -13070,7 +13070,7 @@
         "title": {
           "en": "Annual ozone minima measured by satellite instrumentation",
           "zh-HK": "衞星儀器量度的年度臭氧最低值",
-          "zh-CN": "衞星仪器量度的年度臭氧最低值"
+          "zh-CN": "卫星仪器量度的年度臭氧最低值"
         }
       },
       {
@@ -13186,15 +13186,15 @@
         "zh-CN": "气候公约推动各国报告，按能力及历史责任区分义务，具约束力的减排幅度及分配留待协商。"
       },
       {
-        "en": "Kyoto negotiated different quantified commitments for industrialised economies over 2008–12. The US Senate opposed an agreement it considered economically harmful or unequal. Signing in 1998 did not secure American ratification.",
-        "zh-HK": "京都議定工業化經濟體2008至12年不同量化承諾。美國參議院反對認為有損經濟或不平等的協議。1998年簽署未帶來美國批准。",
-        "zh-CN": "京都议定工业化经济体2008至12年不同量化承诺。美国参议院反对认为有损经济或不平等的协议。1998年签署未带来美国批准。"
+        "en": "The Kyoto Protocol adopted in 1997 assigned different targets to industrialised economies for 2008–12. The US Senate had objected to an agreement it considered unequal or economically damaging. The United States signed in 1998 but never ratified.",
+        "zh-HK": "1997年通過的《京都議定書》為工業化經濟體訂出2008至2012年各自須達到的指標。美國參議院反對它認為不公平或有損經濟的協議。美國於1998年簽署，卻未有批准。",
+        "zh-CN": "1997年通过的《京都议定书》为工业化经济体订出2008至2012年各自须达到的指标。美国参议院反对它认为不公平或有损经济的协议。美国于1998年签署，却未有批准。"
       }
     ],
     "judgement": {
       "en": "A diplomatic target was an advance on general promises. Neither rising income nor a figure in an annex measures actual emissions. A judgement ending in 2000 must leave implementation open.",
-      "zh-HK": "外交目標較一般承諾進步。收入上升及附件數字均不量度實際排放。評至2000年必須保留對執行的判斷。",
-      "zh-CN": "外交目标较一般承诺进步。收入上升及附件数字均不量度实际排放。评至2000年必须保留对执行的判断。"
+      "zh-HK": "《京都議定書》把一般承諾化為具體指標，是外交上的進展。國民收入和條約附件所列目標都不能代替實際排放數據。評至2000年，仍未到判斷履約成效的時候。",
+      "zh-CN": "《京都议定书》把一般承诺化为具体指标，是外交上的进展。国民收入和条约附件所列目标都不能代替实际排放数据。评至2000年，仍未到判断履约成效的时候。"
     },
     "images": [
       {
@@ -13304,7 +13304,7 @@
       "answer": {
         "en": "The 1997 agreement specified a first commitment period of 2008–12. By 2000 a historian could compare the negotiated percentages and check signatures and ratifications. The emissions accounts needed to establish performance over those five years lay in the future. A precise judgement must specify which achievement was observable by the closing date.",
         "zh-HK": "1997年協議把首個承諾期定在2008至12年。到2000年，歷史研究者可比較議定百分比並查核簽署及批准情況。要判斷五年間有否履約，所需排放紀錄當時尚未出現。判斷須指明截至限期能觀察到哪項成果。",
-        "zh-CN": "1997年协议把首个承诺期定在2008至12年。到2000年，历史研究者可比较议定百分比并查核签署及批准情况。要判断五年间有否履约，所需排放纪录当时尚未出现。判断须指明截至限期能观察到哪项成果。"
+        "zh-CN": "1997年协议把首个承诺期定在2008至12年。到2000年，历史研究者可比较议定百分比并查核签署及批准情况。要判断五年间有否履约，所需排放记录当时尚未出现。判断须指明截至限期能观察到哪项成果。"
       }
     }
   },
@@ -13322,14 +13322,14 @@
     ],
     "topics": [
       {
-        "en": "World Health Organization",
-        "zh-HK": "世界衞生組織",
-        "zh-CN": "世界衞生组织"
-      },
-      {
         "en": "UNICEF",
         "zh-HK": "聯合國兒童基金會",
         "zh-CN": "联合国儿童基金会"
+      },
+      {
+        "en": "World Health Organization",
+        "zh-HK": "世界衞生組織",
+        "zh-CN": "世界卫生组织"
       }
     ],
     "notes": [
@@ -13340,14 +13340,14 @@
       },
       {
         "en": "The WHO constitution took effect with a broad understanding of health. Governments could agree on common reporting and professional standards. The 1978 Alma-Ata declaration with UNICEF emphasised access to primary care.",
-        "zh-HK": "世衞憲章生效，採廣義健康觀。各國可協定共同報告及專業標準。1978年與兒童基金會的阿拉木圖宣言重視基層醫療的可及性。",
-        "zh-CN": "世卫宪章生效，采广义健康观。各国可协定共同报告及专业标准。1978年与儿童基金会的阿拉木图宣言重视基层医疗的可及性。"
+        "zh-HK": "1948年世界衞生組織憲章生效，採用廣義的健康定義。各國可就衞生統計和專業標準達成共識。1978年世衞與兒童基金會合辦的會議通過《阿拉木圖宣言》，強調人人可獲得基層醫療服務。",
+        "zh-CN": "1948年世界卫生组织组织法生效，采用广义的健康定义。各国可就卫生统计和专业标准达成共识。1978年世卫与儿童基金会合办的会议通过《阿拉木图宣言》，强调人人可获得基层医疗服务。"
       }
     ],
     "judgement": {
       "en": "A supply agency could answer an immediate shortage while a specialist body coordinated national institutions. Neither could ensure access without teachers, clinics and reliable local funding.",
-      "zh-HK": "物資機構應付眼前短缺，專門機構協調國家制度。沒有教師、診所及穩定地方財政，兩者都難確保普及。",
-      "zh-CN": "物资机构应付眼前短缺，专门机构协调国家制度。没有教师、诊所及稳定地方财政，两者都难确保普及。"
+      "zh-HK": "兒童基金會可調配物資應付眼前短缺，世衞則協調各國的衞生制度。地方若缺乏教師、診所和穩定經費，兩個機構都難以確保人人獲得服務。",
+      "zh-CN": "儿童基金会可调配物资应付眼前短缺，世卫则协调各国的卫生制度。地方若缺乏教师、诊所和稳定经费，两个机构都难以确保人人获得服务。"
     },
     "images": [
       {
@@ -13373,7 +13373,7 @@
         "title": {
           "en": "WHO headquarters in Geneva",
           "zh-HK": "日內瓦世衞總部",
-          "zh-CN": "日内瓦世衞总部"
+          "zh-CN": "日内瓦世卫总部"
         }
       }
     ],
@@ -13459,14 +13459,14 @@
     ],
     "topics": [
       {
-        "en": "A brief history of vaccination and the eradication of smallpox",
-        "zh-HK": "天花",
-        "zh-CN": "天花"
+        "en": "The eradication of smallpox",
+        "zh-HK": "消滅天花",
+        "zh-CN": "消灭天花"
       },
       {
-        "en": "Polio eradication",
-        "zh-HK": "根除脊髓灰質炎計劃",
-        "zh-CN": "根除脊髓灰质炎计划"
+        "en": "The global campaign against polio",
+        "zh-HK": "全球消滅脊髓灰質炎運動",
+        "zh-CN": "全球消灭脊髓灰质炎运动"
       }
     ],
     "notes": [
@@ -13477,14 +13477,14 @@
       },
       {
         "en": "The global polio effort brought together governments, Rotary, WHO and UNICEF with an aim of eradication by 2000. Certification in the Americas in 1994 was a regional achievement. Worldwide eradication remained unfinished at the deadline.",
-        "zh-HK": "全球消滅小兒麻痺運動集合各國、扶輪社、世衞及兒童基金會，目標在2000年前完成。1994年美洲獲確認是區域成就，限期屆滿全球仍未完成。",
+        "zh-HK": "全球消滅小兒麻痺症運動集合各國、扶輪社、世衞及兒童基金會，目標在2000年前完成。1994年美洲獲確認是區域成就，限期屆滿全球仍未完成。",
         "zh-CN": "全球消灭小儿麻痺运动集合各国、扶轮社、世卫及儿童基金会，目标在2000年前完成。1994年美洲获确认是区域成就，限期届满全球仍未完成。"
       }
     ],
     "judgement": {
       "en": "The earlier achievement supplied political confidence and a model of shared responsibility. Differences in public services and conflict made the ability to sustain work across every country the critical test.",
-      "zh-HK": "早期成就提供政治信心及共同責任模式。公共服務差異及衝突令能否在每個國家維持工作成為關鍵考驗。",
-      "zh-CN": "早期成就提供政治信心及共同责任模式。公共服务差异及冲突令能否在每个国家维持工作成为关键考验。"
+      "zh-HK": "消滅天花的經驗令各國有信心分擔責任。各地公共服務水平有別，又有戰亂阻礙工作，能否在每個國家持續推行計劃，才是消滅脊髓灰質炎的關鍵。",
+      "zh-CN": "消灭天花的经验令各国有信心分担责任。各地公共服务水平有别，又有战乱阻碍工作，能否在每个国家持续推行计划，才是消灭脊髓灰质炎的关键。"
     },
     "images": [
       {
@@ -13496,8 +13496,8 @@
         "src": "book/health-2a.jpg",
         "title": {
           "en": "A historical image of Shitala, associated with protection from smallpox in South Asia",
-          "zh-HK": "南亞與保護人免受天花相關的希塔拉神歷史圖像",
-          "zh-CN": "南亚与保护人免受天花相关的希塔拉神历史图像"
+          "zh-HK": "南亞歷史圖像中的希塔拉女神，民間相傳她能保佑人們免受天花侵害",
+          "zh-CN": "南亚历史图像中的希塔拉女神，民间相传她能保佑人们免受天花侵害"
         }
       },
       {
@@ -13510,7 +13510,7 @@
         "title": {
           "en": "A public health campaign in India",
           "zh-HK": "印度的公共衞生運動",
-          "zh-CN": "印度的公共衞生运动"
+          "zh-CN": "印度的公共卫生运动"
         }
       }
     ],
@@ -13620,8 +13620,8 @@
     ],
     "judgement": {
       "en": "An institution could distribute expertise more widely while treaty rules preserved differences of status. Participation in technical cooperation therefore did not guarantee agreement about the politics of security.",
-      "zh-HK": "機構可擴散知識，條約卻保留地位差別。參與技術合作不保證認同安全政治安排。",
-      "zh-CN": "机构可扩散知识，条约却保留地位差别。参与技术合作不保证认同安全政治安排。"
+      "zh-HK": "國際原子能機構促進知識交流，《不擴散核武器條約》卻保留各國地位的差別。願意參與技術合作的國家，未必接受條約對權利和義務的劃分。",
+      "zh-CN": "国际原子能机构促进知识交流，《不扩散核武器条约》却保留各国地位的差别。愿意参与技术合作的国家，未必接受条约对权利和义务的划分。"
     },
     "images": [
       {
@@ -13702,7 +13702,7 @@
       "answer": {
         "en": "A treaty text can specify commitments while an office building shows administrative presence. Each state’s ratification record and official reports would still be needed to assess participation and compliance.",
         "zh-HK": "條約文本可列明承諾，辦公樓顯示行政存在。仍須各國批准紀錄及官方報告才可評估參與及履約。",
-        "zh-CN": "条约文本可列明承诺，办公楼显示行政存在。仍须各国批准纪录及官方报告才可评估参与及履约。"
+        "zh-CN": "条约文本可列明承诺，办公楼显示行政存在。仍须各国批准记录及官方报告才可评估参与及履约。"
       }
     },
     "comparison": "gap",
@@ -13733,32 +13733,32 @@
     ],
     "topics": [
       {
-        "en": "CERN",
-        "zh-HK": "歐洲核子研究組織",
-        "zh-CN": "欧洲核子研究组织"
+        "en": "The founding of CERN",
+        "zh-HK": "歐洲核子研究組織成立",
+        "zh-CN": "欧洲核子研究组织成立"
       },
       {
-        "en": "History of the World Wide Web",
-        "zh-HK": "萬維網",
-        "zh-CN": "万维网"
+        "en": "The World Wide Web",
+        "zh-HK": "萬維網的誕生",
+        "zh-CN": "万维网的诞生"
       }
     ],
     "notes": [
       {
         "en": "European governments founded CERN to share the costs of facilities beyond many national budgets. Researchers moved between universities and a common laboratory, creating demand for compatible systems of recording work.",
-        "zh-HK": "歐洲各國創立歐洲核子研究中心，共擔多國預算難以負擔的設施。學者往返大學及共同實驗室，產生兼容紀錄系統的需要。",
-        "zh-CN": "欧洲各国创立欧洲核子研究中心，共担多国预算难以负担的设施。学者往返大学及共同实验室，产生兼容纪录系统的需要。"
+        "zh-HK": "歐洲各國創立歐洲核子研究組織，共擔多國預算難以負擔的設施。學者往返大學及共同實驗室，產生兼容紀錄系統的需要。",
+        "zh-CN": "欧洲各国创立欧洲核子研究组织，共担多国预算难以负担的设施。学者往返大学及共同实验室，产生兼容记录系统的需要。"
       },
       {
         "en": "Berners-Lee proposed linked information at CERN. The institute’s decision to release Web software into the public domain in 1993 allowed developers elsewhere to build compatible tools without negotiating a licence fee.",
         "zh-HK": "伯納斯李在中心提出連結資訊。1993年中心把萬維網軟件置於公有領域，其他開發者毋須協商授權費便能建立兼容工具。",
-        "zh-CN": "伯纳斯李在中心提出连结资讯。1993年中心把万维网软件置于公有领域，其他开发者毋须协商授权费便能建立兼容工具。"
+        "zh-CN": "伯纳斯-李在中心提出连结信息。1993年中心把万维网软件置于公有领域，其他开发者毋须协商授权费便能建立兼容工具。"
       }
     ],
     "judgement": {
       "en": "The individual recognised a problem and demonstrated an answer. Public cooperation explains why the problem arose on this scale and why the solution could travel so widely.",
-      "zh-HK": "個人辨認問題及示範解法。公共合作解釋問題何以達到這規模，也說明解決方法為何能廣傳。",
-      "zh-CN": "个人辨认问题及示范解法。公共合作解释问题何以达到这规模，也说明解决方法为何能广传。"
+      "zh-HK": "伯納斯李發現問題，並示範如何解決。多國公營機構合作的規模，解釋了分享資訊的需要為何如此迫切。公開軟件的決定則有助解釋萬維網何以迅速普及。",
+      "zh-CN": "伯纳斯-李发现问题，并示范如何解决。多国公营机构合作的规模，解释了分享信息的需要为何如此迫切。公开软件的决定则有助解释万维网何以迅速普及。"
     },
     "images": [
       {
@@ -13770,8 +13770,8 @@
         "src": "book/health-4a.jpg",
         "title": {
           "en": "Aerial view of the CERN site",
-          "zh-HK": "歐洲核子研究中心鳥瞰",
-          "zh-CN": "欧洲核子研究中心鸟瞰"
+          "zh-HK": "歐洲核子研究組織鳥瞰",
+          "zh-CN": "欧洲核子研究组织鸟瞰"
         }
       },
       {
@@ -13852,7 +13852,7 @@
       "answer": {
         "en": "The proposal identified a difficulty in sharing information among researchers. On 30 April 1993 CERN placed its Web software in the public domain. This institutional decision removed a potential licensing expense for people wishing to adopt it. Explaining the invention needs an inventor’s insight. Explaining its spread also needs a history of access.",
         "zh-HK": "建議書指出研究員分享資訊的困難。1993年四月三十日，歐洲核子研究組織把萬維網軟件置於公有領域，讓有意採用者免去潛在授權費。發明過程涉及發明者的洞見，解釋普及過程則也須追溯使用條件的變化。",
-        "zh-CN": "建议书指出研究员分享资讯的困难。1993年四月三十日，欧洲核子研究组织把万维网软件置于公有领域，让有意采用者免去潜在授权费。发明过程涉及发明者的洞见，解释普及过程则也须追溯使用条件的变化。"
+        "zh-CN": "建议书指出研究员分享信息的困难。1993年四月三十日，欧洲核子研究组织把万维网软件置于公有领域，让有意采用者免去潜在授权费。发明过程涉及发明者的洞见，解释普及过程则也须追溯使用条件的变化。"
       }
     }
   },
@@ -13870,13 +13870,13 @@
     ],
     "topics": [
       {
-        "en": "Space Race",
-        "zh-HK": "太空競賽",
-        "zh-CN": "太空竞赛"
+        "en": "Sputnik and the space race",
+        "zh-HK": "人造衞星一號與太空競賽",
+        "zh-CN": "人造卫星一号与太空竞赛"
       },
       {
-        "en": "International Space Station",
-        "zh-HK": "國際空間站",
+        "en": "The International Space Station",
+        "zh-HK": "國際太空站",
         "zh-CN": "国际空间站"
       }
     ],
@@ -13894,8 +13894,8 @@
     ],
     "judgement": {
       "en": "The end of bipolar rivalry widened the scope for lasting projects. Cooperation had already occurred during détente, while governments still sought prestige and retained control of their financial contributions.",
-      "zh-HK": "兩極對立結束擴大長期項目空間。緩和時期早有合作，政府仍追求威望並控制財政供款。",
-      "zh-CN": "两极对立结束扩大长期项目空间。缓和时期早有合作，政府仍追求威望并控制财政供款。"
+      "zh-HK": "冷戰結束為長期合作創造了更多機會，但美蘇在關係緩和時期已有合作先例。即使共同建造太空站，各國政府仍追求國際聲望，也保留撥款決定權。",
+      "zh-CN": "冷战结束为长期合作创造了更多机会，但美苏在关系缓和时期已有合作先例。即使共同建造空间站，各国政府仍追求国际声望，也保留拨款决定权。"
     },
     "images": [
       {
@@ -13908,7 +13908,7 @@
         "title": {
           "en": "Sputnik model displayed at a museum",
           "zh-HK": "博物館展示的人造衞星一號模型",
-          "zh-CN": "博物馆展示的人造衞星一号模型"
+          "zh-CN": "博物馆展出的人造地球卫星一号模型"
         }
       },
       {
@@ -13921,7 +13921,7 @@
         "title": {
           "en": "The International Space Station after expansion",
           "zh-HK": "擴建後的國際太空站",
-          "zh-CN": "扩建后的国际太空站"
+          "zh-CN": "扩建后的国际空间站"
         }
       }
     ],
@@ -13976,7 +13976,7 @@
       "answer": {
         "en": "Sputnik is represented by a museum model. The station appears after later expansion. Different scales and dates distort the comparison. Launch records and assembly schedules would establish the configurations at comparable stages.",
         "zh-HK": "史普尼克由博物館模型代表，太空站則在後來擴建後展示。比例和日期不同扭曲比較。發射紀錄及組裝時間表可確定相近階段的構造。",
-        "zh-CN": "史普尼克由博物馆模型代表，空间站则在后来扩建后展示。比例和日期不同扭曲比较。发射纪录及组装时间表可确定相近阶段的构造。"
+        "zh-CN": "史普尼克由博物馆模型代表，空间站则在后来扩建后展示。比例和日期不同扭曲比较。发射记录及组装时间表可确定相近阶段的构造。"
       }
     },
     "comparison": "range",
@@ -13989,7 +13989,7 @@
       "answer": {
         "en": "In July 1975 Soviet and American crews met in orbit during the Apollo–Soyuz mission. This temporary encounter required technical agreement even while the two governments remained rivals. The International Space Station added a longer commitment to shared facilities, maintenance and funding. The duration of dependence on partners changed substantially after the Cold War.",
         "zh-HK": "1975年七月蘇美太空人在阿波羅與聯盟號任務中於軌道會合。兩國政府仍在競爭，短暫會合也須取得技術共識。國際太空站則帶來長期共用設施、維修及出資的承諾。冷戰後，對夥伴的依賴在持續時間上有明顯變化。",
-        "zh-CN": "1975年七月苏美太空人在阿波罗与联盟号任务中于轨道会合。两国政府仍在竞争，短暂会合也须取得技术共识。国际空间站则带来长期共用设施、维修及出资的承诺。冷战后，对伙伴的依赖在持续时间上有明显变化。"
+        "zh-CN": "1975年七月苏美宇航员在阿波罗与联盟号任务中于轨道会合。两国政府仍在竞争，短暂会合也须取得技术共识。国际空间站则带来长期共用设施、维修及出资的承诺。冷战后，对伙伴的依赖在持续时间上有明显变化。"
       }
     }
   }

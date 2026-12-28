@@ -1,114 +1,50 @@
 [
   {
-    "en": {
-      "title": "The normalisation of China–Japan relations",
-      "link": "https://en.wikipedia.org/wiki/China%E2%80%93Japan_relations",
-      "revision": "1392636086",
-      "paragraphs": [
-        {
-          "text": "The transfer of China’s seat at the United Nations to the People’s Republic in 1971 and Nixon’s visit to Beijing in 1972 altered Japan’s diplomatic calculations. In September Prime Minister Tanaka Kakuei visited Beijing. Japan recognised the government of the People’s Republic as the sole legal government of China. Beijing renounced its demand for war reparations from Japan.",
-          "breakBefore": false
-        },
-        {
-          "text": "The settlement enabled official agreements on trade and transport. Japanese yen loans began in 1979. Later controversies over accounts of wartime invasion show the limits of what diplomatic recognition had settled.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.mofa.go.jp/region/asia-paci/china/joint72.html",
-        "label": "China–Japan Joint Communiqué, paragraphs 2 and 5"
+    "topic": "The normalisation of China–Japan relations",
+    "paragraphs": [
+      {
+        "en": "The transfer of China’s seat at the United Nations to the People’s Republic in 1971 and Nixon’s visit to Beijing in 1972 altered Japan’s diplomatic calculations. In September Prime Minister Tanaka Kakuei visited Beijing. Japan recognised the government of the People’s Republic as the sole legal government of China. Beijing renounced its demand for war reparations from Japan.",
+        "zh-HK": "1971年中華人民共和國恢復在聯合國的合法席位，1972年美國總統尼克遜訪華，日本因而重新考慮對華政策。九月，首相田中角榮訪問北京。日本承認中華人民共和國政府是中國唯一合法政府，中方宣布放棄對日本國的戰爭賠償要求。",
+        "zh-CN": "1971年中华人民共和国恢复在联合国的合法席位，1972年美国总统尼克松访华，日本因而重新考虑对华政策。九月，首相田中角荣访问北京。日本承认中华人民共和国政府是中国唯一合法政府，中方宣布放弃对日本国的战争赔偿要求。"
+      },
+      {
+        "en": "The settlement enabled official agreements on trade and transport. Japanese yen loans began in 1979. Later controversies over accounts of wartime invasion show the limits of what diplomatic recognition had settled.",
+        "zh-HK": "兩國建交後得以簽訂貿易和運輸協定。1979年日本開始向中國提供日圓貸款。日後兩國就侵華歷史的記述屢起爭議，可見建交未能化解所有歷史分歧。",
+        "zh-CN": "两国建交后得以签订贸易和运输协定。1979年日本开始向中国提供日元贷款。日后两国就侵华历史的记述屡起争议，可见建交未能化解所有历史分歧。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/China%E2%80%93Japan_relations?oldid=1392636086",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E5%85%B3%E7%B3%BB?oldid=96234871",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E5%85%B3%E7%B3%BB?oldid=96234871"
     },
-    "zh-HK": {
-      "title": "中日邦交正常化",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E5%85%B3%E7%B3%BB",
-      "revision": "96234871",
-      "paragraphs": [
-        {
-          "text": "1971年中華人民共和國恢復在聯合國的合法席位，翌年美國總統尼克遜訪華，日本因而重新考慮對華政策。九月，首相田中角榮訪問北京。日本承認中華人民共和國政府是中國唯一合法政府，中方宣布放棄對日本國的戰爭賠償要求。",
-          "breakBefore": false
-        },
-        {
-          "text": "兩國建交後得以簽訂貿易和運輸協定。1979年日本開始向中國提供日圓貸款。日後兩國就侵華歷史的記述屢起爭議，可見建交未能化解所有歷史分歧。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.mofa.go.jp/region/asia-paci/china/joint72.html",
-        "label": "《中日聯合聲明》第二、五項"
-      }
-    },
-    "zh-CN": {
-      "title": "中日邦交正常化",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E5%85%B3%E7%B3%BB",
-      "revision": "96234871",
-      "paragraphs": [
-        {
-          "text": "1971年中华人民共和国恢复在联合国的合法席位，翌年美国总统尼克松访华，日本因而重新考虑对华政策。九月，首相田中角荣访问北京。日本承认中华人民共和国政府是中国唯一合法政府，中方宣布放弃对日本国的战争赔偿要求。",
-          "breakBefore": false
-        },
-        {
-          "text": "两国建交后得以签订贸易和运输协定。1979年日本开始向中国提供日元贷款。日后两国就侵华历史的记述屡起争议，可见建交未能化解所有历史分歧。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.mofa.go.jp/region/asia-paci/china/joint72.html",
-        "label": "《中日联合声明》第二、五项"
+    "document": {
+      "link": "https://www.mofa.go.jp/region/asia-paci/china/joint72.html",
+      "label": {
+        "en": "China–Japan Joint Communiqué, paragraphs 2 and 5",
+        "zh-HK": "《中日聯合聲明》第二、五項",
+        "zh-CN": "《中日联合声明》第二、五项"
       }
     }
   },
   {
-    "en": {
-      "title": "Handover of Macau",
-      "link": "https://en.wikipedia.org/wiki/Handover_of_Macau",
-      "revision": "1390022721",
-      "paragraphs": [
-        {
-          "text": "Portugal’s 1974 revolution brought a government willing to end overseas colonial rule. Portugal and the People’s Republic established diplomatic relations in 1979. Formal negotiations on Macau followed the agreement over Hong Kong, giving both sides a recent example of how to arrange a transition.",
-          "breakBefore": false
-        },
-        {
-          "text": "The 1987 Joint Declaration set 20 December 1999 for China to resume the exercise of sovereignty. Macau retained its own currency and a legal tradition derived from Portuguese law. Businesses could continue to operate under familiar rules despite the change of administration.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "澳門回歸",
-      "link": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E9%96%80%E5%9B%9E%E6%AD%B8",
-      "revision": "96198170",
-      "paragraphs": [
-        {
-          "text": "1974年葡萄牙革命後，新政府願意結束海外殖民統治。1979年葡萄牙與中華人民共和國建交。中英就香港前途達成協議後，中葡展開澳門問題的正式談判，雙方已有過渡安排的先例可供參考。",
-          "breakBefore": false
-        },
-        {
-          "text": "1987年《中葡聯合聲明》訂明，中國於1999年十二月二十日恢復對澳門行使主權。澳門保留本身的貨幣和源自葡萄牙的法律傳統，商戶在政權交接後仍可按熟悉的規則經營。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "澳门回归",
-      "link": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E9%96%80%E5%9B%9E%E6%AD%B8",
-      "revision": "96198170",
-      "paragraphs": [
-        {
-          "text": "1974年葡萄牙革命后，新政府愿意结束海外殖民统治。1979年葡萄牙与中华人民共和国建交。中英就香港前途达成协议后，中葡展开澳门问题的正式谈判，双方已有过渡安排的先例可供参考。",
-          "breakBefore": false
-        },
-        {
-          "text": "1987年《中葡联合声明》订明，中国于1999年十二月二十日恢复对澳门行使主权。澳门保留本身的货币和源自葡萄牙的法律传统，商户在政权交接后仍可按熟悉的规则经营。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Handover of Macau",
+    "paragraphs": [
+      {
+        "en": "Portugal’s 1974 revolution brought a government willing to end overseas colonial rule. Portugal and the People’s Republic established diplomatic relations in 1979. Formal negotiations on Macau followed the agreement over Hong Kong, giving both sides a recent example of how to arrange a transition.",
+        "zh-HK": "1974年葡萄牙革命後，新政府願意結束海外殖民統治。1979年葡萄牙與中華人民共和國建交。中英就香港前途達成協議後，中葡展開澳門問題的正式談判，雙方已有過渡安排的先例可供參考。",
+        "zh-CN": "1974年葡萄牙革命后，新政府愿意结束海外殖民统治。1979年葡萄牙与中华人民共和国建交。中英就香港前途达成协议后，中葡展开澳门问题的正式谈判，双方已有过渡安排的先例可供参考。"
+      },
+      {
+        "en": "The 1987 Joint Declaration set 20 December 1999 for China to resume the exercise of sovereignty. Macau retained its own currency and a legal tradition derived from Portuguese law. Businesses could continue to operate under familiar rules despite the change of administration.",
+        "zh-HK": "1987年《中葡聯合聲明》訂明，中國於1999年十二月二十日恢復對澳門行使主權。澳門保留本身的貨幣和源自葡萄牙的法律傳統，商戶在政權交接後仍可按熟悉的規則經營。",
+        "zh-CN": "1987年《中葡联合声明》订明，中国于1999年十二月二十日恢复对澳门行使主权。澳门保留本身的货币和源自葡萄牙的法律传统，商户在政权交接后仍可按熟悉的规则经营。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Handover_of_Macau?oldid=1390022721",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E9%96%80%E5%9B%9E%E6%AD%B8?oldid=96198170",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E9%96%80%E5%9B%9E%E6%AD%B8?oldid=96198170"
     }
   }
 ]

@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Russian Revolution",
-      "link": "https://en.wikipedia.org/wiki/Russian_Revolution",
-      "revision": "1392555343",
-      "paragraphs": [
-        {
-          "text": "By early 1917 railway congestion and military demand disrupted bread supplies to Petrograd. Women workers joined demonstrations that grew into mass strikes. When soldiers refused to fire on crowds and mutinied, Nicholas II lost the means to restore order and abdicated in March by the modern calendar.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Provisional Government shared authority with workers’ and soldiers’ councils, known as soviets. Continuing the war weakened its claim to represent exhausted soldiers and peasants. The Bolsheviks’ promises of peace and land helped them win support before seizing power in November.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "1917年俄國革命",
-      "link": "https://zh.wikipedia.org/wiki/1917%E5%B9%B4%E4%BF%84%E5%9B%BD%E9%9D%A9%E5%91%BD",
-      "revision": "95544385",
-      "paragraphs": [
-        {
-          "text": "1917年初，鐵路擠塞，加上軍需龐大，彼得格勒的麵包供應受阻。女工參與示威，抗議擴大為大罷工。士兵拒絕向群眾開槍，繼而兵變。沙皇尼古拉二世無力恢復秩序，於公曆三月退位，史稱二月革命。",
-          "breakBefore": false
-        },
-        {
-          "text": "臨時政府與工兵代表會議（蘇維埃）並存。政府堅持參戰，逐漸失去厭戰士兵和農民的信任。布爾什維克以和平和土地為號召，爭取到支持，於公曆十一月奪權，史稱十月革命。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "1917年俄国革命",
-      "link": "https://zh.wikipedia.org/wiki/1917%E5%B9%B4%E4%BF%84%E5%9B%BD%E9%9D%A9%E5%91%BD",
-      "revision": "95544385",
-      "paragraphs": [
-        {
-          "text": "1917年初，铁路挤塞，加上军需庞大，彼得格勒的面包供应受阻。女工参与示威，抗议扩大为大罢工。士兵拒绝向群众开枪，继而兵变。沙皇尼古拉二世无力恢复秩序，于公历三月退位，史称二月革命。",
-          "breakBefore": false
-        },
-        {
-          "text": "临时政府与工兵代表会议（苏维埃）并存。政府坚持参战，逐渐失去厌战士兵和农民的信任。布尔什维克以和平和土地为号召，争取到支持，于公历十一月夺权，史称十月革命。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Russian Revolution",
+    "paragraphs": [
+      {
+        "en": "By early 1917 railway congestion and military demand disrupted bread supplies to Petrograd. Women workers joined demonstrations that grew into mass strikes. When soldiers refused to fire on crowds and mutinied, Nicholas II lost the means to restore order and abdicated in March by the modern calendar.",
+        "zh-HK": "1917年初，鐵路擠塞，加上軍需龐大，彼得格勒的麵包供應受阻。女工參與示威，抗議擴大為大罷工。士兵拒絕向群眾開槍，繼而兵變。沙皇尼古拉二世無力恢復秩序，於公曆三月退位，史稱二月革命。",
+        "zh-CN": "1917年初，铁路挤塞，加上军需庞大，彼得格勒的面包供应受阻。女工参与示威，抗议扩大为大罢工。士兵拒绝向群众开枪，继而兵变。沙皇尼古拉二世无力恢复秩序，于公历三月退位，史称二月革命。"
+      },
+      {
+        "en": "The Provisional Government shared authority with workers’ and soldiers’ councils, known as soviets. Continuing the war weakened its claim to represent exhausted soldiers and peasants. The Bolsheviks’ promises of peace and land helped them win support before seizing power in November.",
+        "zh-HK": "臨時政府與工兵代表會議（蘇維埃）並存。政府堅持參戰，逐漸失去厭戰士兵和農民的信任。布爾什維克以和平和土地為號召，爭取到支持，於公曆十一月奪權，史稱十月革命。",
+        "zh-CN": "临时政府与工兵代表会议（苏维埃）并存。政府坚持参战，逐渐失去厌战士兵和农民的信任。布尔什维克以和平和土地为号召，争取到支持，于公历十一月夺权，史称十月革命。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Russian_Revolution?oldid=1392555343",
+      "zh-HK": "https://zh.wikipedia.org/wiki/1917%E5%B9%B4%E4%BF%84%E5%9B%BD%E9%9D%A9%E5%91%BD?oldid=95544385",
+      "zh-CN": "https://zh.wikipedia.org/wiki/1917%E5%B9%B4%E4%BF%84%E5%9B%BD%E9%9D%A9%E5%91%BD?oldid=95544385"
     }
   },
   {
-    "en": {
-      "title": "Dissolution of Austria-Hungary",
-      "link": "https://en.wikipedia.org/wiki/Dissolution_of_Austria-Hungary",
-      "revision": "1380797380",
-      "paragraphs": [
-        {
-          "text": "The Habsburg monarchy relied on food from Hungary to supply Austrian cities and on conscripts who spoke many languages. Wartime requisitioning, transport failures and arguments over grain deliveries undermined cooperation. Soldiers returning to hungry homes had less reason to obey distant authorities.",
-          "breakBefore": false
-        },
-        {
-          "text": "As military defeat approached in autumn 1918, national councils offered alternative centres of government. Czech leaders proclaimed independence in Prague and South Slav representatives broke ties with Vienna and Budapest. Emperor Charles’s late offer of federal reform could no longer hold the monarchy together.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "奧匈帝國解體",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E5%8C%88%E5%B8%9D%E5%9C%8B%E8%A7%A3%E9%AB%94",
-      "revision": "95250833",
-      "paragraphs": [
-        {
-          "text": "哈布斯堡王朝依靠匈牙利供糧給奧地利城市，軍中則有說不同語言的士兵。戰時徵用物資、運輸失靈和糧食分配爭議破壞各地合作。士兵返鄉目睹家人捱餓，更不願服從遠方政府的命令。",
-          "breakBefore": false
-        },
-        {
-          "text": "1918年秋敗局已定，各民族委員會成為新的權力中心。捷克領袖在布拉格宣布獨立，南斯拉夫人代表亦宣布脫離維也納和布達佩斯的統治。皇帝卡爾提出聯邦改革時，已無力挽救帝國。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "奥匈帝国解体",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E5%8C%88%E5%B8%9D%E5%9C%8B%E8%A7%A3%E9%AB%94",
-      "revision": "95250833",
-      "paragraphs": [
-        {
-          "text": "哈布斯堡王朝依靠匈牙利供粮给奥地利城市，军中则有说不同语言的士兵。战时征用物资、运输失灵和粮食分配争议破坏各地合作。士兵返乡目睹家人挨饿，更不愿服从远方政府的命令。",
-          "breakBefore": false
-        },
-        {
-          "text": "1918年秋败局已定，各民族委员会成为新的权力中心。捷克领袖在布拉格宣布独立，南斯拉夫人代表亦宣布脱离维也纳和布达佩斯的统治。皇帝卡尔提出联邦改革时，已无力挽救帝国。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Dissolution of Austria-Hungary",
+    "paragraphs": [
+      {
+        "en": "The Habsburg monarchy relied on food from Hungary to supply Austrian cities and on conscripts who spoke many languages. Wartime requisitioning, transport failures and arguments over grain deliveries undermined cooperation. Soldiers returning to hungry homes had less reason to obey distant authorities.",
+        "zh-HK": "哈布斯堡王朝依靠匈牙利供糧給奧地利城市，軍中則有說不同語言的士兵。戰時徵用物資、運輸失靈和糧食分配爭議破壞各地合作。士兵返鄉目睹家人捱餓，更不願服從遠方政府的命令。",
+        "zh-CN": "哈布斯堡王朝依靠匈牙利供粮给奥地利城市，军中则有说不同语言的士兵。战时征用物资、运输失灵和粮食分配争议破坏各地合作。士兵返乡目睹家人挨饿，更不愿服从远方政府的命令。"
+      },
+      {
+        "en": "As military defeat approached in autumn 1918, national councils offered alternative centres of government. Czech leaders proclaimed independence in Prague and South Slav representatives broke ties with Vienna and Budapest. Emperor Charles’s late offer of federal reform could no longer hold the monarchy together.",
+        "zh-HK": "1918年秋敗局已定，各民族委員會成為新的權力中心。捷克領袖在布拉格宣布獨立，南斯拉夫人代表亦宣布脫離維也納和布達佩斯的統治。皇帝卡爾提出聯邦改革時，已無力挽救帝國。",
+        "zh-CN": "1918年秋败局已定，各民族委员会成为新的权力中心。捷克领袖在布拉格宣布独立，南斯拉夫人代表亦宣布脱离维也纳和布达佩斯的统治。皇帝卡尔提出联邦改革时，已无力挽救帝国。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Dissolution_of_Austria-Hungary?oldid=1380797380",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E5%8C%88%E5%B8%9D%E5%9C%8B%E8%A7%A3%E9%AB%94?oldid=95250833",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E5%8C%88%E5%B8%9D%E5%9C%8B%E8%A7%A3%E9%AB%94?oldid=95250833"
     }
   }
 ]

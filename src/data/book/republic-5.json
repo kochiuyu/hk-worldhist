@@ -1,113 +1,54 @@
 [
   {
-    "en": {
-      "title": "Long March",
-      "link": "https://en.wikipedia.org/wiki/Long_March",
-      "revision": "1392497545",
-      "paragraphs": [
-        {
-          "text": "Blockhouses and a tightening Nationalist blockade made the Communist base in Jiangxi increasingly difficult to supply. The Central Red Army broke out in October 1934. Heavy losses at the Xiang River prompted criticism of the military leadership at the Zunyi Conference in January 1935.",
-          "breakBefore": false
-        },
-        {
-          "text": "Mao Zedong gained influence over strategy. Survivors reached northern Shaanxi that October, while other Red Army forces completed their marches in 1936. The retreat preserved experienced organisers, but their new base lacked the resources for an immediate national offensive.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "長征",
-      "link": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%BE%81",
-      "revision": "96183155",
-      "paragraphs": [
-        {
-          "text": "國民黨軍構築碉堡，逐步收緊封鎖，江西中央蘇區的補給日益困難。1934年十月中央紅軍突圍，在湘江損失慘重。1935年一月召開遵義會議，原有軍事指揮受到批評。",
-          "breakBefore": false
-        },
-        {
-          "text": "毛澤東對軍事決策的影響力上升。中央紅軍餘部於同年十月抵達陝北，其他紅軍主力至1936年才完成長征。撤退保存了富有組織經驗的幹部，新根據地的物資卻不足以支持即時發動全國攻勢。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "长征",
-      "link": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%BE%81",
-      "revision": "96183155",
-      "paragraphs": [
-        {
-          "text": "国民党军构筑碉堡，逐步收紧封锁，江西中央苏区的补给日益困难。1934年十月中央红军突围，在湘江损失惨重。1935年一月召开遵义会议，原有军事指挥受到批评。",
-          "breakBefore": false
-        },
-        {
-          "text": "毛泽东对军事决策的影响力上升。中央红军余部于同年十月抵达陕北，其他红军主力至1936年才完成长征。撤退保存了富有组织经验的干部，新根据地的物资却不足以支持即时发动全国攻势。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Long March",
+    "paragraphs": [
+      {
+        "en": "Blockhouses and a tightening Nationalist blockade made the Communist base in Jiangxi increasingly difficult to supply. The Central Red Army broke out in October 1934. Heavy losses at the Xiang River prompted criticism of the military leadership at the Zunyi Conference in January 1935.",
+        "zh-HK": "國民黨軍構築碉堡，逐步收緊封鎖，江西中央蘇區的補給日益困難。1934年十月中央紅軍突圍，在湘江損失慘重。1935年一月召開遵義會議，原有軍事指揮受到批評。",
+        "zh-CN": "国民党军构筑碉堡，逐步收紧封锁，江西中央苏区的补给日益困难。1934年十月中央红军突围，在湘江损失惨重。1935年一月召开遵义会议，原有军事指挥受到批评。"
+      },
+      {
+        "en": "Mao Zedong gained influence over strategy. Survivors reached northern Shaanxi that October, while other Red Army forces completed their marches in 1936. The retreat preserved experienced organisers, but their new base lacked the resources for an immediate national offensive.",
+        "zh-HK": "毛澤東對軍事決策的影響力上升。中央紅軍餘部於同年十月抵達陝北，其他紅軍主力至1936年才完成長征。撤退保存了富有組織經驗的幹部，新根據地的物資卻不足以支持即時發動全國攻勢。",
+        "zh-CN": "毛泽东对军事决策的影响力上升。中央红军余部于同年十月抵达陕北，其他红军主力至1936年才完成长征。撤退保存了富有组织经验的干部，新根据地的物资却不足以支持即时发动全国攻势。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Long_March?oldid=1392497545",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%BE%81?oldid=96183155",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%BE%81?oldid=96183155"
     }
   },
   {
-    "en": {
-      "title": "The Liaoshen Campaign",
-      "link": "https://en.wikipedia.org/wiki/Chinese_Civil_War",
-      "revision": "1393207580",
-      "paragraphs": [
-        {
-          "text": "After Japan’s surrender, Nationalist forces held major cities and railways in the Northeast. Defending scattered garrisons tied down troops. Communist forces expanded rural control through organisation and land redistribution, sometimes accompanied by violent coercion. Villagers supplied grain, porters and recruits.",
-          "breakBefore": false
-        },
-        {
-          "text": "In October 1948 the capture of Jinzhou cut a principal overland escape route for Nationalist armies in the Northeast. Victory in the Liaoshen Campaign freed Communist forces to fight further south. The balance had shifted from preserving rural bases to capturing entire regions.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/milestones/1945-1952/chinese-rev",
-        "label": "US Office of the Historian on the Chinese Civil War"
+    "topic": "The Liaoshen and Huaihai campaigns",
+    "paragraphs": [
+      {
+        "en": "After Japan’s surrender, Nationalist forces held major cities and railways in the Northeast. Defending scattered garrisons tied down troops. Communist forces expanded rural control through organisation and land redistribution, sometimes accompanied by violent coercion. Villagers supplied grain, porters and recruits.",
+        "zh-HK": "日本投降後，國民黨軍控制東北主要城市和鐵路，卻要分兵駐守各個據點。中共透過組織農民和重新分配土地，擴大在農村的勢力，過程中也有暴力和強迫行為。村民提供糧食、人力及兵員。",
+        "zh-CN": "日本投降后，国民党军控制东北主要城市和铁路，却要分兵驻守各个据点。中共透过组织农民和重新分配土地，扩大在农村的势力，过程中也有暴力和强迫行为。村民提供粮食、人力及兵员。"
+      },
+      {
+        "en": "In October 1948 the capture of Jinzhou cut a principal overland escape route for Nationalist armies in the Northeast. Victory in the Liaoshen Campaign freed Communist forces to fight further south. The balance had shifted from preserving rural bases to capturing entire regions.",
+        "zh-HK": "1948年十月，解放軍攻佔錦州，截斷東北國民黨軍撤往關內的一條主要陸路。遼瀋戰役勝利後，解放軍可調兵南下，作戰規模由保衞農村根據地發展至奪取整個地區。",
+        "zh-CN": "1948年十月，解放军攻占锦州，截断东北国民党军撤往关内的一条主要陆路。辽沈战役胜利后，解放军可调兵南下，作战规模由保卫农村根据地发展至夺取整个地区。"
+      },
+      {
+        "en": "Further south, the Huaihai campaign lasted from November 1948 to January 1949. Civilians pushed carts of grain and carried wounded men back from the front. This transport network allowed the Communists to maintain pressure on Nationalist forces cut off from the railway around Xuzhou.",
+        "zh-HK": "南面的淮海戰役由1948年十一月持續至1949年一月。民眾用手推車運送軍糧，從前線抬走傷員。有了這個運輸網絡，解放軍得以持續進攻徐州附近鐵路交通受阻的國民黨軍。",
+        "zh-CN": "南面的淮海战役由1948年十一月持续至1949年一月。民众用手推车运送军粮，从前线抬走伤员。有了这个运输网络，解放军得以持续进攻徐州附近铁路交通受阻的国民党军。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Chinese_Civil_War?oldid=1393207580",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98?oldid=96073573",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98?oldid=96073573"
     },
-    "zh-HK": {
-      "title": "遼瀋戰役",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98",
-      "revision": "96073573",
-      "paragraphs": [
-        {
-          "text": "日本投降後，國民黨軍控制東北主要城市和鐵路，卻要分兵駐守各個據點。中共透過組織農民和重新分配土地，擴大在農村的勢力，過程中也有暴力和強迫行為。村民提供糧食、人力及兵員。",
-          "breakBefore": false
-        },
-        {
-          "text": "1948年十月，解放軍攻佔錦州，截斷東北國民黨軍撤往關內的一條主要陸路。遼瀋戰役勝利後，解放軍可調兵南下，作戰規模由保衞農村根據地發展至奪取整個地區。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/milestones/1945-1952/chinese-rev",
-        "label": "美國國務院歷史辦公室論國共內戰"
-      }
-    },
-    "zh-CN": {
-      "title": "辽沈战役",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98",
-      "revision": "96073573",
-      "paragraphs": [
-        {
-          "text": "日本投降后，国民党军控制东北主要城市和铁路，却要分兵驻守各个据点。中共透过组织农民和重新分配土地，扩大在农村的势力，过程中也有暴力和强迫行为。村民提供粮食、人力及兵员。",
-          "breakBefore": false
-        },
-        {
-          "text": "1948年十月，解放军攻占锦州，截断东北国民党军撤往关内的一条主要陆路。辽沈战役胜利后，解放军可调兵南下，作战规模由保卫农村根据地发展至夺取整个地区。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/milestones/1945-1952/chinese-rev",
-        "label": "美国国务院历史办公室论国共内战"
+    "document": {
+      "link": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+      "label": {
+        "en": "US Office of the Historian on the Chinese Civil War",
+        "zh-HK": "美國國務院歷史辦公室論國共內戰",
+        "zh-CN": "美国国务院历史办公室论国共内战"
       }
     }
   }

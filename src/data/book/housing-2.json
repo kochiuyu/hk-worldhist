@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "The rise of export manufacturing",
-      "link": "https://en.wikipedia.org/wiki/Manufacturing_in_Hong_Kong",
-      "revision": "1387569275",
-      "paragraphs": [
-        {
-          "text": "Shanghai industrialists had begun moving machinery and capital to Hong Kong before the Korean War. In 1951 the UN General Assembly recommended an embargo on strategic goods to China and North Korea. Export controls narrowed the opportunities for merchants who re-exported goods to the mainland.",
-          "breakBefore": false
-        },
-        {
-          "text": "A merchant with overseas buyers could instead arrange for local workshops to make shirts from Hong Kong yarn and cloth. Refugees supplied skilled and unskilled labour. The timing of investment helps explain why manufacturing could expand so quickly when entrepôt trade contracted.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "出口製造業的興起",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%A3%BD%E9%80%A0%E6%A5%AD",
-      "revision": "93237705",
-      "paragraphs": [
-        {
-          "text": "韓戰爆發前，已有上海工業家把機器和資金遷到香港。1951年聯合國大會建議對中國和北韓實施戰略物資禁運。出口管制令商人轉口貨物往內地的機會減少。",
-          "breakBefore": false
-        },
-        {
-          "text": "掌握海外銷路的商人可向本地工場訂製恤衫，採用香港生產的紗和布。來港難民當中既有熟練技工，也有普通工人。由於部分投資早已到位，轉口貿易收縮時，製造業得以迅速擴張。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "出口制造业的兴起",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%A3%BD%E9%80%A0%E6%A5%AD",
-      "revision": "93237705",
-      "paragraphs": [
-        {
-          "text": "朝鲜战争爆发前，已有上海工业家把机器和资金迁到香港。1951年联合国大会建议对中国和朝鲜实施战略物资禁运。出口管制令商人转口货物往内地的机会减少。",
-          "breakBefore": false
-        },
-        {
-          "text": "掌握海外销路的商人可向本地工场订制衬衫，采用香港生产的纱和布。来港难民当中既有熟练技工，也有普通工人。由于部分投资早已到位，转口贸易收缩时，制造业得以迅速扩张。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The rise of export manufacturing",
+    "paragraphs": [
+      {
+        "en": "Shanghai industrialists had begun moving machinery and capital to Hong Kong before the Korean War. In 1951 the UN General Assembly recommended an embargo on strategic goods to China and North Korea. Export controls narrowed the opportunities for merchants who re-exported goods to the mainland.",
+        "zh-HK": "韓戰爆發前，已有上海工業家把機器和資金遷到香港。1951年聯合國大會建議對中國和北韓實施戰略物資禁運。出口管制令商人轉口貨物往內地的機會減少。",
+        "zh-CN": "朝鲜战争爆发前，已有上海工业家把机器和资金迁到香港。1951年联合国大会建议对中国和朝鲜实施战略物资禁运。出口管制令商人转口货物往内地的机会减少。"
+      },
+      {
+        "en": "A merchant with overseas buyers could instead arrange for local workshops to make shirts from Hong Kong yarn and cloth. Refugees supplied skilled and unskilled labour. The timing of investment helps explain why manufacturing could expand so quickly when entrepôt trade contracted.",
+        "zh-HK": "掌握海外銷路的商人可向本地工場訂製恤衫，採用香港生產的紗和布。來港難民當中既有熟練技工，也有普通工人。由於部分投資早已到位，轉口貿易收縮時，製造業得以迅速擴張。",
+        "zh-CN": "掌握海外销路的商人可向本地工场订制衬衫，采用香港生产的纱和布。来港难民当中既有熟练技工，也有普通工人。由于部分投资早已到位，转口贸易收缩时，制造业得以迅速扩张。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Manufacturing_in_Hong_Kong?oldid=1387569275",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%A3%BD%E9%80%A0%E6%A5%AD?oldid=93237705",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%A3%BD%E9%80%A0%E6%A5%AD?oldid=93237705"
     }
   },
   {
-    "en": {
-      "title": "Processing in the Pearl River Delta",
-      "link": "https://en.wikipedia.org/wiki/Economy_of_Hong_Kong",
-      "revision": "1393373242",
-      "paragraphs": [
-        {
-          "text": "After 1978 Guangdong allowed more processing arrangements with Hong Kong businesses. A firm could send patterns, cloth and cutting equipment to a factory across the border, pay a processing fee and take delivery of finished garments. This reduced the capital that the mainland partner needed to find.",
-          "breakBefore": false
-        },
-        {
-          "text": "Production moved in stages as roads, customs arrangements and supplier networks improved. Hong Kong lost many factory jobs while demand grew for freight forwarding, finance and quality control. A displaced sewing machinist could seldom move straight into these occupations.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "珠江三角洲的來料加工",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%B6%93%E6%BF%9F",
-      "revision": "95527252",
-      "paragraphs": [
-        {
-          "text": "1978年後，廣東逐步擴大與港商的加工業務。港商可把紙樣、布料和裁剪設備運到內地工廠，支付加工費後收回成衣。這種來料加工安排減少了內地廠方所需的本錢。",
-          "breakBefore": false
-        },
-        {
-          "text": "道路、通關安排和供應網絡逐步改善，生產工序陸續北移。香港工廠職位流失，貨運代理、金融和品質管理的人手需求卻增加。失去工作的製衣車工往往難以直接轉入這些行業。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "珠江三角洲的来料加工",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%B6%93%E6%BF%9F",
-      "revision": "95527252",
-      "paragraphs": [
-        {
-          "text": "1978年后，广东逐步扩大与港商的加工业务。港商可把纸样、布料和裁剪设备运到内地工厂，支付加工费后收回成衣。这种来料加工安排减少了内地厂方所需的本钱。",
-          "breakBefore": false
-        },
-        {
-          "text": "道路、通关安排和供应网络逐步改善，生产工序陆续北移。香港工厂职位流失，货运代理、金融和品质管理的人手需求却增加。失去工作的制衣车工往往难以直接转入这些行业。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Processing in the Pearl River Delta",
+    "paragraphs": [
+      {
+        "en": "After 1978 Guangdong allowed more processing arrangements with Hong Kong businesses. A firm could send patterns, cloth and cutting equipment to a factory across the border, pay a processing fee and take delivery of finished garments. This reduced the capital that the mainland partner needed to find.",
+        "zh-HK": "1978年後，廣東逐步擴大與港商的加工業務。港商可把紙樣、布料和裁剪設備運到內地工廠，支付加工費後收回成衣。這種來料加工安排減少了內地廠方所需的本錢。",
+        "zh-CN": "1978年后，广东逐步扩大与港商的加工业务。港商可把纸样、布料和裁剪设备运到内地工厂，支付加工费后收回成衣。这种来料加工安排减少了内地厂方所需的本钱。"
+      },
+      {
+        "en": "Production moved in stages as roads, customs arrangements and supplier networks improved. Hong Kong lost many factory jobs while demand grew for freight forwarding, finance and quality control. A displaced sewing machinist could seldom move straight into these occupations.",
+        "zh-HK": "道路、通關安排和供應網絡逐步改善，生產工序陸續北移。香港工廠職位流失，貨運代理、金融和品質管理的人手需求卻增加。失去工作的製衣車工往往難以直接轉入這些行業。",
+        "zh-CN": "道路、通关安排和供应网络逐步改善，生产工序陆续北移。香港工厂职位流失，货运代理、金融和品质管理的人手需求却增加。失去工作的制衣车工往往难以直接转入这些行业。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Economy_of_Hong_Kong?oldid=1393373242",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%B6%93%E6%BF%9F?oldid=95527252",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%B6%93%E6%BF%9F?oldid=95527252"
     }
   }
 ]

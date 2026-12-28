@@ -1,113 +1,49 @@
 [
   {
-    "en": {
-      "title": "New Culture Movement",
-      "link": "https://en.wikipedia.org/wiki/New_Culture_Movement",
-      "revision": "1369774246",
-      "paragraphs": [
-        {
-          "text": "Chen Duxiu launched Youth Magazine in Shanghai in 1915 and renamed it New Youth the following year. Its contributors asked why a republic continued to produce citizens expected to obey fathers and officials without question. Family authority thus became a political issue.",
-          "breakBefore": false
-        },
-        {
-          "text": "Hu Shi advocated writing in the vernacular. Lu Xun’s 1918 story A Madman’s Diary used the voice of an anxious narrator to challenge accepted morality. Such experiments gave educated young readers ways to discuss authority beyond the classroom, although illiteracy limited their immediate reach.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "新文化運動",
-      "link": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%96%87%E5%8C%96%E8%BF%90%E5%8A%A8",
-      "revision": "95770050",
-      "paragraphs": [
-        {
-          "text": "陳獨秀於1915年在上海創辦《青年雜誌》，翌年改名《新青年》。作者追問，共和國成立後，為何青年仍要對父親和官長唯命是從？家庭中的權威遂成為政治議題。",
-          "breakBefore": false
-        },
-        {
-          "text": "胡適提倡白話文。1918年魯迅發表《狂人日記》，借敘事者疑懼的口吻質疑傳統道德。這些嘗試使青年知識分子得以在課堂以外討論權威問題，惟當時文盲甚多，刊物的直接影響仍有限。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "新文化运动",
-      "link": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%96%87%E5%8C%96%E8%BF%90%E5%8A%A8",
-      "revision": "95770050",
-      "paragraphs": [
-        {
-          "text": "陈独秀于1915年在上海创办《青年杂志》，翌年改名《新青年》。作者追问，共和国成立后，为何青年仍要对父亲和官长唯命是从？家庭中的权威遂成为政治议题。",
-          "breakBefore": false
-        },
-        {
-          "text": "胡适提倡白话文。1918年鲁迅发表《狂人日记》，借叙事者疑惧的口吻质疑传统道德。这些尝试使青年知识分子得以在课堂以外讨论权威问题，惟当时文盲甚多，刊物的直接影响仍有限。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "New Culture Movement",
+    "paragraphs": [
+      {
+        "en": "Chen Duxiu launched Youth Magazine in Shanghai in 1915 and renamed it New Youth the following year. Its contributors asked why a republic continued to produce citizens expected to obey fathers and officials without question. Family authority thus became a political issue.",
+        "zh-HK": "陳獨秀於1915年在上海創辦《青年雜誌》，翌年改名《新青年》。作者追問，共和國成立後，為何青年仍要對父親和官長唯命是從？家庭中的權威遂成為政治議題。",
+        "zh-CN": "陈独秀于1915年在上海创办《青年杂志》，翌年改名《新青年》。作者追问，共和国成立后，为何青年仍要对父亲和官长唯命是从？家庭中的权威遂成为政治议题。"
+      },
+      {
+        "en": "Hu Shi advocated writing in the vernacular. Lu Xun’s 1918 story A Madman’s Diary used the voice of an anxious narrator to challenge accepted morality. Such experiments gave educated young readers ways to discuss authority beyond the classroom, although illiteracy limited their immediate reach.",
+        "zh-HK": "胡適提倡白話文。1918年魯迅發表《狂人日記》，借敘事者疑懼的口吻質疑傳統道德。這些嘗試使青年知識分子得以在課堂以外討論權威問題，惟當時文盲甚多，刊物的直接影響仍有限。",
+        "zh-CN": "胡适提倡白话文。1918年鲁迅发表《狂人日记》，借叙事者疑惧的口吻质疑传统道德。这些尝试使青年知识分子得以在课堂以外讨论权威问题，惟当时文盲甚多，刊物的直接影响仍有限。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/New_Culture_Movement?oldid=1369774246",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%96%87%E5%8C%96%E8%BF%90%E5%8A%A8?oldid=95770050",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%96%87%E5%8C%96%E8%BF%90%E5%8A%A8?oldid=95770050"
     }
   },
   {
-    "en": {
-      "title": "The May Fourth Movement",
-      "link": "https://en.wikipedia.org/wiki/May_Fourth_Movement",
-      "revision": "1389887101",
-      "paragraphs": [
-        {
-          "text": "China entered the First World War on the Allied side in 1917. At Paris its delegates expected the recovery of German rights in Shandong. The decision to transfer those rights to Japan, later recorded in Article 156 of the Versailles treaty, prompted students to march in Beijing on 4 May 1919.",
-          "breakBefore": false
-        },
-        {
-          "text": "Arrests widened the movement. Shanghai workers struck and merchants closed shops in June, raising the cost of repression. The government dismissed three controversial officials. China’s delegates withheld their signatures from the treaty.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://avalon.law.yale.edu/imt/partiv.asp",
-        "label": "Treaty of Versailles, Article 156"
+    "topic": "The May Fourth Movement",
+    "paragraphs": [
+      {
+        "en": "China entered the First World War on the Allied side in 1917. At Paris its delegates expected the recovery of German rights in Shandong. The decision to transfer those rights to Japan, later recorded in Article 156 of the Versailles treaty, prompted students to march in Beijing on 4 May 1919.",
+        "zh-HK": "中國於1917年加入協約國一方參戰，代表到巴黎和會時，期望收回德國在山東的權益。列強決定把這些權益轉交日本，消息傳來，北京學生於1919年五月四日遊行。這項決定後來寫入《凡爾賽條約》第一百五十六條。",
+        "zh-CN": "中国于1917年加入协约国一方参战，代表到巴黎和会时，期望收回德国在山东的权益。列强决定把这些权益转交日本，消息传来，北京学生于1919年五月四日游行。这项决定后来写入《凡尔赛条约》第一百五十六条。"
+      },
+      {
+        "en": "Arrests widened the movement. Shanghai workers struck and merchants closed shops in June, raising the cost of repression. The government dismissed three controversial officials. China’s delegates withheld their signatures from the treaty.",
+        "zh-HK": "政府拘捕學生，反令運動擴大。六月上海工人罷工、商人罷市，政府承受更大壓力，終於罷免三名備受批評的官員。中國代表拒絕在和約上簽字。",
+        "zh-CN": "政府拘捕学生，反令运动扩大。六月上海工人罢工、商人罢市，政府承受更大压力，终于罢免三名备受批评的官员。中国代表拒绝在和约上签字。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/May_Fourth_Movement?oldid=1389887101",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%BA%94%E5%9B%9B%E8%BF%90%E5%8A%A8?oldid=95999990",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%BA%94%E5%9B%9B%E8%BF%90%E5%8A%A8?oldid=95999990"
     },
-    "zh-HK": {
-      "title": "五四運動",
-      "link": "https://zh.wikipedia.org/wiki/%E4%BA%94%E5%9B%9B%E8%BF%90%E5%8A%A8",
-      "revision": "95999990",
-      "paragraphs": [
-        {
-          "text": "中國於1917年加入協約國一方參戰，代表到巴黎和會時，期望收回德國在山東的權益。列強決定把這些權益轉交日本，消息傳來，北京學生於1919年五月四日遊行。這項決定後來寫入《凡爾賽條約》第一百五十六條。",
-          "breakBefore": false
-        },
-        {
-          "text": "政府拘捕學生，反令運動擴大。六月上海工人罷工、商人罷市，政府承受更大壓力，終於罷免三名備受批評的官員。中國代表拒絕在和約上簽字。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://avalon.law.yale.edu/imt/partiv.asp",
-        "label": "《凡爾賽條約》第一百五十六條"
-      }
-    },
-    "zh-CN": {
-      "title": "五四运动",
-      "link": "https://zh.wikipedia.org/wiki/%E4%BA%94%E5%9B%9B%E8%BF%90%E5%8A%A8",
-      "revision": "95999990",
-      "paragraphs": [
-        {
-          "text": "中国于1917年加入协约国一方参战，代表到巴黎和会时，期望收回德国在山东的权益。列强决定把这些权益转交日本，消息传来，北京学生于1919年五月四日游行。这项决定后来写入《凡尔赛条约》第一百五十六条。",
-          "breakBefore": false
-        },
-        {
-          "text": "政府拘捕学生，反令运动扩大。六月上海工人罢工、商人罢市，政府承受更大压力，终于罢免三名备受批评的官员。中国代表拒绝在和约上签字。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://avalon.law.yale.edu/imt/partiv.asp",
-        "label": "《凡尔赛条约》第一百五十六条"
+    "document": {
+      "link": "https://avalon.law.yale.edu/imt/partiv.asp",
+      "label": {
+        "en": "Treaty of Versailles, Article 156",
+        "zh-HK": "《凡爾賽條約》第一百五十六條",
+        "zh-CN": "《凡尔赛条约》第一百五十六条"
       }
     }
   }

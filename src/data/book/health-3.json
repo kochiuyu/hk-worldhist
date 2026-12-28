@@ -1,192 +1,50 @@
 [
   {
-    "en": {
-      "title": "International Atomic Energy Agency",
-      "link": "https://en.wikipedia.org/wiki/International_Atomic_Energy_Agency",
-      "revision": "1391891208",
-      "paragraphs": [
-        {
-          "text": "The International Atomic Energy Agency (IAEA) is an intergovernmental organization that seeks to promote the peaceful use of nuclear energy and to inhibit its use for any military purpose, including nuclear weapons. It was established in 1957 as an autonomous organization within the United Nations System; though governed by its own founding treaty, the organization reports to both the General Assembly and the Security Council of the United Nations, and is headquartered at the UN Office at Vienna, Austria.",
-          "breakBefore": false
-        },
-        {
-          "text": "The IAEA was created in response to growing international concern toward nuclear weapons, especially amid rising tensions between the foremost nuclear powers, the United States and the Soviet Union. U.S. president Dwight D. Eisenhower's \"Atoms for Peace\" speech, which called for the creation of an international organization to monitor the global proliferation of nuclear resources and technology, is credited with catalyzing the formation of the IAEA, whose treaty came into force on 29 July 1957 upon U.S. ratification.",
-          "breakBefore": false
-        },
-        {
-          "text": "The IAEA serves as an intergovernmental forum for scientific and technical cooperation on the peaceful use of nuclear technology and nuclear power worldwide. It maintains several programs that encourage the development of peaceful applications of nuclear energy, science, and technology; provide international safeguards against misuse of nuclear technology and nuclear materials; and promote and implement nuclear safety (including radiation protection) and nuclear security standards. The organization also conducts research in nuclear science and provides technical support and training in nuclear technology to countries worldwide, particularly in the developing world.",
-          "breakBefore": false
-        },
-        {
-          "text": "The IAEA itself says that, beginning in 1986, in response to the nuclear reactor explosion and disaster near Chernobyl, Ukraine, the IAEA redoubled its efforts in the field of nuclear safety. The IAEA says that the same happened after the Fukushima disaster in Fukushima, Japan.",
-          "breakBefore": true
-        },
-        {
-          "text": "In 1946 United Nations Atomic Energy Commission was founded, but stopped working in 1949 and was disbanded in 1952. In 1953, U.S. President Dwight D. Eisenhower proposed the creation of an international body to both regulate and promote the peaceful use of atomic power (nuclear power), in his Atoms for Peace address to the UN General Assembly. In September 1954, the United States proposed to the General Assembly the creation of an international agency to take control of fissile material, which could be used either for nuclear power or for nuclear weapons. This agency would establish a kind of \"nuclear bank\".",
-          "breakBefore": false
-        },
-        {
-          "text": "During the Russian invasion of Ukraine, Grossi visited Ukraine multiple times as part of the ongoing efforts to help prevent a nuclear accident during the war. He warned against any complacency towards the dangers that the Zaporizhzhia Nuclear Power Plant, Europe's largest nuclear power plant, was facing. The plant has come under fire multiple times during the war.",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "國際原子能機構",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E5%8E%9F%E5%AD%90%E8%83%BD%E6%9C%BA%E6%9E%84",
-      "revision": "94631345",
-      "paragraphs": [
-        {
-          "text": "國際原子能機構是致力於和平發展原子能的獨立政府間國際組織，成立於1957年7月29日，總部位於中立國奧地利首都維也納。國際原子能機構是與聯合國系統相關的獨立國際組織，其與聯合國的關係由特殊協議監管，每年需向聯合國大會進行報告。",
-          "breakBefore": false
-        },
-        {
-          "text": "1953年12月8日，美國總統德懷特·艾森豪威爾在聯合國大會上發表了關於“原子用於和平”的演講，並於之後提出“和平利用原子能計劃”，該計劃的重要組成部分便是建立一個國際機構，以規範和促進原子能的和平利用。",
-          "breakBefore": false
-        },
-        {
-          "text": "1954年9月23日，美國國務卿約翰·福斯特·杜勒斯在第九屆聯合國大會上發表講話，決定推進國際原子能機構的建立，歡迎各國加入，並同時向聯大提交報告，要求在會議日程中增加有關推進和平利用原子能的國際合作項目。次日，蘇聯和英國對美國提出的要求表示支持，並決定於同年11月5日在聯大第一委員會中進行推進討論。同年12月，第九屆聯合國大會通過決議，要求成立一個專門致力於和平利用原子能的國際機構。",
-          "breakBefore": false
-        },
-        {
-          "text": "1956年10月，來自世界82個國家的代表在聯合國總部舉行國際原子能機構規約會議，並於23日通過了《國際原子能機構規約》，該規約於1957年7月29日正式生效。1957年10月，國際原子能機構召開首次全體會議，宣佈機構正式成立，總部設在奧地利的維也納。",
-          "breakBefore": false
-        },
-        {
-          "text": "大會由全體成員國組成，每年召開一次會議；大會下設行政預算委員會和技術援助與合作委員會等，職權有選舉理事國、新加盟會員國的申請案同意、預算案的通過等。",
-          "breakBefore": false
-        },
-        {
-          "text": "IAEA理事會是機構的決策機構，共有35個理事國所構成、執行機構的各項任務。",
-          "breakBefore": false
-        },
-        {
-          "text": "秘書處是執行機構，由總幹事領導，根據大會和理事會決議或決定履行職責，內設有1室6司。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "国际原子能机构",
-      "link": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E5%8E%9F%E5%AD%90%E8%83%BD%E6%9C%BA%E6%9E%84",
-      "revision": "94631345",
-      "paragraphs": [
-        {
-          "text": "国际原子能机构是致力于和平发展原子能的独立政府间国际组织，成立于1957年7月29日，总部位于中立国奥地利首都维也纳。国际原子能机构是与联合国系统相关的独立国际组织，其与联合国的关系由特殊协议监管，每年需向联合国大会进行报告。",
-          "breakBefore": false
-        },
-        {
-          "text": "1953年12月8日，美国总统德怀特·艾森豪威尔在联合国大会上发表了关于“原子用于和平”的演讲，并于之后提出“和平利用原子能计划”，该计划的重要组成部分便是建立一个国际机构，以规范和促进原子能的和平利用。",
-          "breakBefore": false
-        },
-        {
-          "text": "1954年9月23日，美国国务卿约翰·福斯特·杜勒斯在第九届联合国大会上发表讲话，决定推进国际原子能机构的建立，欢迎各国加入，并同时向联大提交报告，要求在会议日程中增加有关推进和平利用原子能的国际合作项目。次日，苏联和英国对美国提出的要求表示支持，并决定于同年11月5日在联大第一委员会中进行推进讨论。同年12月，第九届联合国大会通过决议，要求成立一个专门致力于和平利用原子能的国际机构。",
-          "breakBefore": false
-        },
-        {
-          "text": "1956年10月，来自世界82个国家的代表在联合国总部举行国际原子能机构规约会议，并于23日通过了《国际原子能机构规约》，该规约于1957年7月29日正式生效。1957年10月，国际原子能机构召开首次全体会议，宣布机构正式成立，总部设在奥地利的维也纳。",
-          "breakBefore": false
-        },
-        {
-          "text": "大会由全体成员国组成，每年召开一次会议；大会下设行政预算委员会和技术援助与合作委员会等，职权有选举理事国、新加盟会员国的申请案同意、预算案的通过等。",
-          "breakBefore": false
-        },
-        {
-          "text": "IAEA理事会是机构的决策机构，共有35个理事国所构成、执行机构的各项任务。",
-          "breakBefore": false
-        },
-        {
-          "text": "秘书处是执行机构，由总干事领导，根据大会和理事会决议或决定履行职责，内设有1室6司。",
-          "breakBefore": false
-        }
-      ]
+    "topic": "International Atomic Energy Agency",
+    "paragraphs": [
+      {
+        "en": "In his 1953 Atoms for Peace address, US President Eisenhower proposed international cooperation on peaceful uses of atomic energy. The International Atomic Energy Agency began work in 1957, based in Vienna. Governments interested in medical, agricultural and energy applications could seek assistance through an international body.",
+        "zh-HK": "1953年美國總統艾森豪威爾發表「原子能和平用途」演說，倡議國際合作。1957年國際原子能機構成立，總部設於維也納。希望把原子能應用於醫療、農業和能源的國家，可透過國際機構尋求協助。",
+        "zh-CN": "1953年美国总统艾森豪威尔发表「原子能和平用途」演说，倡议国际合作。1957年国际原子能机构成立，总部设于维也纳。希望把原子能应用于医疗、农业和能源的国家，可透过国际机构寻求协助。"
+      },
+      {
+        "en": "The agency also had a safeguards role. Receiving assistance could bring obligations to account for materials under international agreements. Countries valued the opportunity to share knowledge but differed over how far international oversight should reach and whether powerful states accepted comparable scrutiny.",
+        "zh-HK": "該機構也負責保障監督。受援國可能須按國際協議交代有關物料的用途。各國重視分享知識的機會，對監督權限應有多大、強國是否也接受同等監察，卻各有看法。",
+        "zh-CN": "该机构也负责保障监督。受援国可能须按国际协议交代有关物料的用途。各国重视分享知识的机会，对监督权限应有多大、强国是否也接受同等监察，却各有看法。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/International_Atomic_Energy_Agency?oldid=1391891208",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E5%8E%9F%E5%AD%90%E8%83%BD%E6%9C%BA%E6%9E%84?oldid=94631345",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E5%8E%9F%E5%AD%90%E8%83%BD%E6%9C%BA%E6%9E%84?oldid=94631345"
     }
   },
   {
-    "en": {
-      "title": "Treaty on the Non-Proliferation of Nuclear Weapons",
-      "link": "https://en.wikipedia.org/wiki/Treaty_on_the_Non-Proliferation_of_Nuclear_Weapons",
-      "revision": "1392194814",
-      "paragraphs": [
-        {
-          "text": "The Treaty on the Non-Proliferation of Nuclear Weapons, commonly known as the Non-Proliferation Treaty or NPT, is an international treaty, the objective of which is to prevent the spread of nuclear weapons and weapons technology, to promote cooperation in the peaceful uses of nuclear energy, and to further the goal of achieving nuclear disarmament and general and complete disarmament. Between 1965 and 1968, the treaty was negotiated by the Eighteen Nation Committee on Disarmament, a United Nations-sponsored organization based in Geneva, Switzerland.",
-          "breakBefore": false
-        },
-        {
-          "text": "Opened for signature in 1968, the treaty entered into force in 1970. As required by the text, after twenty-five years, NPT parties met in May 1995 and agreed to extend the treaty indefinitely. The treaty defines nuclear-weapon states as those that have built and tested a nuclear explosive device before 1967; these are the United States (1945), Russia (1949), the United Kingdom (1952), France (1960), and China (1964).",
-          "breakBefore": false
-        },
-        {
-          "text": "Five states are recognized by the NPT as nuclear weapon states (NWS): China (signed 1992), France (1992), the Soviet Union (1968; obligations and rights now assumed by the Russian Federation), the United Kingdom (1968), and the United States (1968), which also happen to be the five permanent members of the United Nations Security Council.",
-          "breakBefore": true
-        },
-        {
-          "text": "Within the framework of the United Nations, the principle of nuclear non-proliferation was addressed in negotiations as early as 1957. The NPT process was launched by Frank Aiken, Irish Minister for External Affairs, in 1958. The NPT gained significant momentum in the early 1960s. The structure of a treaty to uphold nuclear non-proliferation as a norm of international behaviour had become clear by the mid-1960s, and by 1968 final agreement had been reached on a Treaty that would prevent the proliferation of nuclear weapons, enable cooperation for the peaceful use of nuclear energy, and further the goal of achieving nuclear disarmament. It was opened for signature in 1968, with Finland the first State to sign. Accession became nearly universal after the end of the Cold War and of South African apartheid. In 1992, The People's Republic of China and France acceded to the NPT, the last of the five nuclear powers recognized by the treaty to do so.",
-          "breakBefore": true
-        },
-        {
-          "text": "Several NPT states parties have given up nuclear weapons or nuclear weapons programs. South Africa undertook a nuclear weapons program, but has since renounced it and acceded to the treaty in 1991 after destroying its small nuclear arsenal; after this, the remaining African countries signed the treaty.",
-          "breakBefore": false
-        },
-        {
-          "text": "The former Soviet Republics where nuclear weapons had been based, namely Ukraine, Belarus and Kazakhstan, transferred those weapons to Russia and joined the NPT by 1994 following the signature of the Budapest Memorandum on Security Assurances.",
-          "breakBefore": false
-        }
-      ]
+    "topic": "Treaty on the Non-Proliferation of Nuclear Weapons",
+    "paragraphs": [
+      {
+        "en": "The Treaty on the Non-Proliferation of Nuclear Weapons opened for signature in 1968 and entered into force in 1970. Its definition of nuclear-weapon states used a cut-off date of 1 January 1967. Five states qualified. Other parties undertook to forgo nuclear weapons and accept safeguards.",
+        "zh-HK": "《不擴散核武器條約》於1968年開放簽署，1970年生效。條約以1967年一月一日為劃分核武器國家資格的時限，五國符合定義。其他締約國承諾不取得核武器，並接受保障監督。",
+        "zh-CN": "《不扩散核武器条约》于1968年开放签署，1970年生效。条约以1967年一月一日为划分核武器国家资格的时限，五国符合定义。其他缔约国承诺不取得核武器，并接受保障监督。"
+      },
+      {
+        "en": "The treaty also recognised peaceful uses and required negotiations in good faith towards disarmament. India objected to the unequal division of states and remained outside. Indefinite extension in 1995 demonstrated broad support for the framework while leaving disagreement over the pace of disarmament.",
+        "zh-HK": "條約亦確認和平利用核能的權利，要求各方真誠進行裁軍談判。印度反對這種不平等的國家分類，沒有加入。1995年條約獲無限期延長，反映制度得到廣泛支持，各國對裁軍步伐仍有分歧。",
+        "zh-CN": "条约亦确认和平利用核能的权利，要求各方真诚进行裁军谈判。印度反对这种不平等的国家分类，没有加入。1995年条约获无限期延长，反映制度得到广泛支持，各国对裁军步伐仍有分歧。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Treaty_on_the_Non-Proliferation_of_Nuclear_Weapons?oldid=1392194814",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E6%89%A9%E6%95%A3%E6%A0%B8%E6%AD%A6%E5%99%A8%E6%9D%A1%E7%BA%A6?oldid=94876849",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E6%89%A9%E6%95%A3%E6%A0%B8%E6%AD%A6%E5%99%A8%E6%9D%A1%E7%BA%A6?oldid=94876849"
     },
-    "zh-HK": {
-      "title": "不擴散核武器條約",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E6%89%A9%E6%95%A3%E6%A0%B8%E6%AD%A6%E5%99%A8%E6%9D%A1%E7%BA%A6",
-      "revision": "94876849",
-      "paragraphs": [
-        {
-          "text": "《不擴散核武器條約》，普遍稱為《核不擴散條約》或NPT，也稱作《防止核擴散條約》，是一項國際條約，目標是防止核武器和技術擴散，促進和平利用核能的合作，並進一步實現核裁軍的目標。1965年至1968年間，該條約是由十八國裁軍委員會談判達成的，該委員會是一個由聯合國資助的組織，總部設在瑞士日內瓦。",
-          "breakBefore": false
-        },
-        {
-          "text": "NPT承認五個國家為核武器國家：中國（1992年簽署）、法國（1992年）、蘇聯（1968年；義務和權利現由俄羅斯聯邦承擔）、英國（1968年）和 美國（1968年），它們也是聯合國安理會的五個常任理事國。",
-          "breakBefore": true
-        },
-        {
-          "text": "早在1957年，聯合國就開始有關核不擴散原則進行談判。《不擴散核武器條約》進程由愛爾蘭外交部長弗蘭克·艾肯於1958年啓動。《不擴散核武器條約》在早期獲得了巨大的推動力。到20世紀60年代中期，維護核不擴散的國際行為規範條約結構已經變得清晰，到1968年，一項防止核武器擴散、促進核能合作的條約達成了最終協議。包括和平利用核能，進一步實現核裁軍目標。該協議於1968年開放供簽署，芬蘭是第一個簽署的國家。冷戰結束和南非種族隔離結束後，加入條約成為了普遍現象。1992年，中華人民共和國和法國加入了《不擴散核武器條約》，成為該條約承認的五個擁核國家中最後加入該條約的國家。",
-          "breakBefore": true
-        },
-        {
-          "text": "一些締約國已經放棄了核武器或核計劃。南非曾實施了一項核武器計劃，但在銷燬小型核武庫後放棄了核武計劃並於1991年加入了條約；此後，其餘非洲國家也陸續簽署條約。",
-          "breakBefore": false
-        },
-        {
-          "text": "擁有核武器的蘇聯加盟國，即烏克蘭、白俄羅斯和哈薩克斯坦，在簽署《布達佩斯安全保障備忘錄》後，於1994年將核武器轉讓給俄羅斯銷燬並加入了《不擴散核武器條約》。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "不扩散核武器条约",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E6%89%A9%E6%95%A3%E6%A0%B8%E6%AD%A6%E5%99%A8%E6%9D%A1%E7%BA%A6",
-      "revision": "94876849",
-      "paragraphs": [
-        {
-          "text": "《不扩散核武器条约》，普遍称为《核不扩散条约》或NPT，也称作《防止核扩散条约》，是一项国际条约，目标是防止核武器和技术扩散，促进和平利用核能的合作，并进一步实现核裁军的目标。1965年至1968年间，该条约是由十八国裁军委员会谈判达成的，该委员会是一个由联合国资助的组织，总部设在瑞士日内瓦。",
-          "breakBefore": false
-        },
-        {
-          "text": "NPT承认五个国家为核武器国家：中国（1992年签署）、法国（1992年）、苏联（1968年；义务和权利现由俄罗斯联邦承担）、英国（1968年）和 美国（1968年），它们也是联合国安理会的五个常任理事国。",
-          "breakBefore": true
-        },
-        {
-          "text": "早在1957年，联合国就开始有关核不扩散原则进行谈判。《不扩散核武器条约》进程由爱尔兰外交部长弗兰克·艾肯于1958年启动。《不扩散核武器条约》在早期获得了巨大的推动力。到20世纪60年代中期，维护核不扩散的国际行为规范条约结构已经变得清晰，到1968年，一项防止核武器扩散、促进核能合作的条约达成了最终协议。包括和平利用核能，进一步实现核裁军目标。该协议于1968年开放供签署，芬兰是第一个签署的国家。冷战结束和南非种族隔离结束后，加入条约成为了普遍现象。1992年，中华人民共和国和法国加入了《不扩散核武器条约》，成为该条约承认的五个拥核国家中最后加入该条约的国家。",
-          "breakBefore": true
-        },
-        {
-          "text": "一些缔约国已经放弃了核武器或核计划。南非曾实施了一项核武器计划，但在销毁小型核武库后放弃了核武计划并于1991年加入了条约；此后，其余非洲国家也陆续签署条约。",
-          "breakBefore": false
-        },
-        {
-          "text": "拥有核武器的苏联加盟国，即乌克兰、白俄罗斯和哈萨克斯坦，在签署《布达佩斯安全保障备忘录》后，于1994年将核武器转让给俄罗斯销毁并加入了《不扩散核武器条约》。",
-          "breakBefore": false
-        }
-      ]
+    "document": {
+      "link": "https://www.iaea.org/topics/non-proliferation-treaty",
+      "label": {
+        "en": "IAEA treaty history",
+        "zh-HK": "國際原子能機構介紹條約沿革",
+        "zh-CN": "国际原子能机构介绍条约沿革"
+      }
     }
   }
 ]

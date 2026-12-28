@@ -93,7 +93,17 @@ with sync_playwright() as playwright:
             assert page.locator('h1').inner_text() == row['question'][lang]
             assert page.locator('figure img').evaluate_all('imgs => imgs.length === 2 && imgs.every(i=>i.naturalWidth)')
             assert page.locator('tbody tr').count() == len(row['years'])
+            readings = json.loads(Path('src/data/book', row['id'] + '.json').read_text())
             assert page.locator('.reading').count() == 2
+            for i, reading in enumerate(readings):
+                section = page.locator(f'#reading-{i}')
+                assert row['topics'][i][lang] in section.locator('h3').text_content()
+                assert section.locator('p').all_text_contents() == [p[lang] for p in reading['paragraphs']]
+                refs = section.locator('.references a')
+                assert refs.last.get_attribute('href') == reading['further'][lang]
+                if 'document' in reading:
+                    assert refs.first.get_attribute('href') == reading['document']['link']
+                    assert reading['document']['label'][lang] in refs.first.text_content()
             assert page.locator('details[open]').count() == 0
             assert row['interpretation']['question'][lang] in page.locator('#weigh').inner_text()
             if row['id'] in ['origins-1', 'civic-4', 'japan-4', 'health-5']:

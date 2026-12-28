@@ -1,114 +1,50 @@
 [
   {
-    "en": {
-      "title": "Mukden incident",
-      "link": "https://en.wikipedia.org/wiki/Mukden_incident",
-      "revision": "1391069368",
-      "paragraphs": [
-        {
-          "text": "On 18 September 1931 officers of Japan’s Kwantung Army engineered an explosion on the South Manchuria Railway near Mukden and blamed Chinese troops. The army rapidly occupied strategic centres. By the time Tokyo could debate further action, withdrawal appeared to many Japanese observers to sacrifice victories already won.",
-          "breakBefore": false
-        },
-        {
-          "text": "The occupation led to the creation of Manchukuo in 1932. Japan recognised the new regime, but the League of Nations rejected the claim that it represented a spontaneous independence movement. Japan announced its withdrawal from the League in 1933.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/milestones/1921-1936/mukden-incident",
-        "label": "US Office of the Historian on the Mukden Incident"
+    "topic": "Mukden incident",
+    "paragraphs": [
+      {
+        "en": "On 18 September 1931 officers of Japan’s Kwantung Army engineered an explosion on the South Manchuria Railway near Mukden and blamed Chinese troops. The army rapidly occupied strategic centres. By the time Tokyo could debate further action, withdrawal appeared to many Japanese observers to sacrifice victories already won.",
+        "zh-HK": "1931年九月十八日，日本關東軍軍官在瀋陽附近的柳條湖炸毀一小段南滿鐵路，嫁禍中國軍隊，隨即攻佔多處要地。東京政府商議對策時，日軍已取得戰果，國內不少人認為撤軍等於放棄既得利益。",
+        "zh-CN": "1931年九月十八日，日本关东军军官在沈阳附近的柳条湖炸毁一小段南满铁路，嫁祸中国军队，随即攻占多处要地。东京政府商议对策时，日军已取得战果，国内不少人认为撤军等于放弃既得利益。"
+      },
+      {
+        "en": "The occupation led to the creation of Manchukuo in 1932. Japan recognised the new regime, but the League of Nations rejected the claim that it represented a spontaneous independence movement. Japan announced its withdrawal from the League in 1933.",
+        "zh-HK": "日軍佔領東北後，扶植「滿洲國」於1932年成立。日本承認這個政權，國際聯盟卻否定當地自發獨立的說法。日本於1933年宣布退出國聯。",
+        "zh-CN": "日军占领东北后，扶植「满洲国」于1932年成立。日本承认这个政权，国际联盟却否定当地自发独立的说法。日本于1933年宣布退出国联。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Mukden_incident?oldid=1391069368",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E4%B8%80%E5%85%AB%E4%BA%8B%E8%AE%8A?oldid=95522250",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E4%B8%80%E5%85%AB%E4%BA%8B%E8%AE%8A?oldid=95522250"
     },
-    "zh-HK": {
-      "title": "九一八事變",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E4%B8%80%E5%85%AB%E4%BA%8B%E8%AE%8A",
-      "revision": "95522250",
-      "paragraphs": [
-        {
-          "text": "1931年九月十八日，日本關東軍軍官在瀋陽附近的柳條湖炸毀一小段南滿鐵路，嫁禍中國軍隊，隨即攻佔多處要地。東京政府商議對策時，日軍已取得戰果，國內不少人認為撤軍等於放棄既得利益。",
-          "breakBefore": false
-        },
-        {
-          "text": "日軍佔領東北後，扶植「滿洲國」於1932年成立。日本承認這個政權，國際聯盟卻否定當地自發獨立的說法。日本於1933年宣布退出國聯。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/milestones/1921-1936/mukden-incident",
-        "label": "美國國務院歷史辦公室論九一八事變"
-      }
-    },
-    "zh-CN": {
-      "title": "九一八事变",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E4%B8%80%E5%85%AB%E4%BA%8B%E8%AE%8A",
-      "revision": "95522250",
-      "paragraphs": [
-        {
-          "text": "1931年九月十八日，日本关东军军官在沈阳附近的柳条湖炸毁一小段南满铁路，嫁祸中国军队，随即攻占多处要地。东京政府商议对策时，日军已取得战果，国内不少人认为撤军等于放弃既得利益。",
-          "breakBefore": false
-        },
-        {
-          "text": "日军占领东北后，扶植「满洲国」于1932年成立。日本承认这个政权，国际联盟却否定当地自发独立的说法。日本于1933年宣布退出国联。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/milestones/1921-1936/mukden-incident",
-        "label": "美国国务院历史办公室论九一八事变"
+    "document": {
+      "link": "https://history.state.gov/milestones/1921-1936/mukden-incident",
+      "label": {
+        "en": "US Office of the Historian on the Mukden Incident",
+        "zh-HK": "美國國務院歷史辦公室論九一八事變",
+        "zh-CN": "美国国务院历史办公室论九一八事变"
       }
     }
   },
   {
-    "en": {
-      "title": "February 26 incident",
-      "link": "https://en.wikipedia.org/wiki/February_26_incident",
-      "revision": "1393343664",
-      "paragraphs": [
-        {
-          "text": "On 26 February 1936 young army officers led troops into central Tokyo and murdered senior figures including Finance Minister Takahashi Korekiyo. The rebels claimed to act for the emperor. Hirohito demanded their suppression, depriving them of the authority they sought to invoke.",
-          "breakBefore": false
-        },
-        {
-          "text": "Senior officers purged rivals in the army. The government restored the rule requiring serving officers to hold the army and navy portfolios. In 1937 the army demonstrated the effect by withholding a minister, frustrating Ugaki Kazushige’s attempt to form a cabinet.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "二二六事件",
-      "link": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E4%BA%8C%E5%85%AD%E4%BA%8B%E4%BB%B6",
-      "revision": "94442160",
-      "paragraphs": [
-        {
-          "text": "1936年二月二十六日，少壯陸軍軍官率兵佔據東京市中心部分地區，殺害大藏大臣高橋是清等要員。叛軍自稱效忠天皇，裕仁天皇卻下令鎮壓，使他們失去號召軍民的依據。",
-          "breakBefore": false
-        },
-        {
-          "text": "陸軍高層乘機清除軍中異己。政府恢復軍部大臣現役武官制，規定陸、海軍大臣須由現役武官出任。1937年陸軍拒絕推薦人選，令宇垣一成組閣失敗，足見這項制度的影響。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "二二六事件",
-      "link": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E4%BA%8C%E5%85%AD%E4%BA%8B%E4%BB%B6",
-      "revision": "94442160",
-      "paragraphs": [
-        {
-          "text": "1936年二月二十六日，少壮陆军军官率兵占据东京市中心部分地区，杀害大藏大臣高桥是清等要员。叛军自称效忠天皇，裕仁天皇却下令镇压，使他们失去号召军民的依据。",
-          "breakBefore": false
-        },
-        {
-          "text": "陆军高层乘机清除军中异己。政府恢复军部大臣现役武官制，规定陆、海军大臣须由现役武官出任。1937年陆军拒绝推荐人选，令宇垣一成组阁失败，足见这项制度的影响。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "February 26 incident",
+    "paragraphs": [
+      {
+        "en": "On 26 February 1936 young army officers led troops into central Tokyo and murdered senior figures including Finance Minister Takahashi Korekiyo. The rebels claimed to act for the emperor. Hirohito demanded their suppression, depriving them of the authority they sought to invoke.",
+        "zh-HK": "1936年二月二十六日，少壯陸軍軍官率兵佔據東京市中心部分地區，殺害大藏大臣高橋是清等要員。叛軍自稱效忠天皇，裕仁天皇卻下令鎮壓，使他們失去號召軍民的依據。",
+        "zh-CN": "1936年二月二十六日，少壮陆军军官率兵占据东京市中心部分地区，杀害大藏大臣高桥是清等要员。叛军自称效忠天皇，裕仁天皇却下令镇压，使他们失去号召军民的依据。"
+      },
+      {
+        "en": "Senior officers purged rivals in the army. The government restored the rule requiring serving officers to hold the army and navy portfolios. In 1937 the army demonstrated the effect by withholding a minister, frustrating Ugaki Kazushige’s attempt to form a cabinet.",
+        "zh-HK": "陸軍高層乘機清除軍中異己。政府恢復軍部大臣現役武官制，規定陸、海軍大臣須由現役武官出任。1937年陸軍拒絕推薦人選，令宇垣一成組閣失敗，足見這項制度的影響。",
+        "zh-CN": "陆军高层乘机清除军中异己。政府恢复军部大臣现役武官制，规定陆、海军大臣须由现役武官出任。1937年陆军拒绝推荐人选，令宇垣一成组阁失败，足见这项制度的影响。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/February_26_incident?oldid=1393343664",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E4%BA%8C%E5%85%AD%E4%BA%8B%E4%BB%B6?oldid=94442160",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E4%BA%8C%E5%85%AD%E4%BA%8B%E4%BB%B6?oldid=94442160"
     }
   }
 ]

@@ -1,114 +1,50 @@
 [
   {
-    "en": {
-      "title": "Cultural Revolution",
-      "link": "https://en.wikipedia.org/wiki/Cultural_Revolution",
-      "revision": "1393404936",
-      "paragraphs": [
-        {
-          "text": "In 1966 Mao encouraged young people to challenge those he accused of steering China towards capitalism. Red Guard groups used wall posters and mass meetings to denounce school authorities. Free rail travel enabled students to exchange experiences and carry disputes across provincial boundaries.",
-          "breakBefore": false
-        },
-        {
-          "text": "The ability to accuse a head teacher gave some students extraordinary power. Family background could exclude others from favoured groups or make them targets of persecution. Rival organisations fought over who could speak for Mao, and normal teaching and university admissions were disrupted.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.marxists.org/subject/china/peking-review/1966/PR1966-33g.htm",
-        "label": "CPC Central Committee decision of August 1966"
+    "topic": "Cultural Revolution",
+    "paragraphs": [
+      {
+        "en": "In 1966 Mao encouraged young people to challenge those he accused of steering China towards capitalism. Red Guard groups used wall posters and mass meetings to denounce school authorities. Free rail travel enabled students to exchange experiences and carry disputes across provincial boundaries.",
+        "zh-HK": "1966年，毛澤東號召青年批判被指為「走資派」的幹部。紅衞兵以大字報和群眾大會批鬥學校領導。學生免費乘火車到各地串連，交流經驗，也把派別紛爭帶到外省。",
+        "zh-CN": "1966年，毛泽东号召青年批判被指为「走资派」的干部。红卫兵以大字报和群众大会批斗学校领导。学生免费乘火车到各地串连，交流经验，也把派别纷争带到外省。"
+      },
+      {
+        "en": "The ability to accuse a head teacher gave some students extraordinary power. Family background could exclude others from favoured groups or make them targets of persecution. Rival organisations fought over who could speak for Mao, and normal teaching and university admissions were disrupted.",
+        "zh-HK": "有些學生一時有權批鬥校長，另一些卻因家庭出身而被排斥，甚至受到迫害。敵對組織爭相聲稱自己最能代表毛澤東的意旨，派系間爆發武鬥，正常教學和大學招生均受干擾。",
+        "zh-CN": "有些学生一时有权批斗校长，另一些却因家庭出身而被排斥，甚至受到迫害。敌对组织争相声称自己最能代表毛泽东的意旨，派系间爆发武斗，正常教学和大学招生均受干扰。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Cultural_Revolution?oldid=1393404936",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD?oldid=96089444",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD?oldid=96089444"
     },
-    "zh-HK": {
-      "title": "文化大革命",
-      "link": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD",
-      "revision": "96089444",
-      "paragraphs": [
-        {
-          "text": "1966年，毛澤東號召青年批判被指為「走資派」的幹部。紅衞兵以大字報和群眾大會批鬥學校領導。學生免費乘火車到各地串連，交流經驗，也把派別紛爭帶到外省。",
-          "breakBefore": false
-        },
-        {
-          "text": "有些學生一時有權批鬥校長，另一些卻因家庭出身而被排斥，甚至受到迫害。敵對組織爭相聲稱自己最能代表毛澤東的意旨，派系間爆發武鬥，正常教學和大學招生均受干擾。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.marxists.org/subject/china/peking-review/1966/PR1966-33g.htm",
-        "label": "1966年八月中共中央關於文化大革命的決定"
-      }
-    },
-    "zh-CN": {
-      "title": "文化大革命",
-      "link": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD",
-      "revision": "96089444",
-      "paragraphs": [
-        {
-          "text": "1966年，毛泽东号召青年批判被指为「走资派」的干部。红卫兵以大字报和群众大会批斗学校领导。学生免费乘火车到各地串连，交流经验，也把派别纷争带到外省。",
-          "breakBefore": false
-        },
-        {
-          "text": "有些学生一时有权批斗校长，另一些却因家庭出身而被排斥，甚至受到迫害。敌对组织争相声称自己最能代表毛泽东的意旨，派系间爆发武斗，正常教学和大学招生均受干扰。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.marxists.org/subject/china/peking-review/1966/PR1966-33g.htm",
-        "label": "1966年八月中共中央关于文化大革命的决定"
+    "document": {
+      "link": "https://www.marxists.org/subject/china/peking-review/1966/PR1966-33g.htm",
+      "label": {
+        "en": "CPC Central Committee decision of August 1966",
+        "zh-HK": "1966年八月中共中央關於文化大革命的決定",
+        "zh-CN": "1966年八月中共中央关于文化大革命的决定"
       }
     }
   },
   {
-    "en": {
-      "title": "Down to the Countryside Movement",
-      "link": "https://en.wikipedia.org/wiki/Down_to_the_Countryside_Movement",
-      "revision": "1392987125",
-      "paragraphs": [
-        {
-          "text": "By late 1968 several cohorts of urban school leavers faced a shortage of places in further education and paid employment. Mao called on educated youth to learn from poor and lower-middle peasants. Sending young people to villages also helped disperse urban Red Guard groups.",
-          "breakBefore": false
-        },
-        {
-          "text": "Many worked far from their families for years. Access to a factory post or a university recommendation could depend on local cadres. Some acquired practical skills and knowledge of village poverty, but rural labour rarely supplied the academic training they had missed.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "上山下鄉運動",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E4%B8%8B%E4%B9%A1%E8%BF%90%E5%8A%A8",
-      "revision": "96033778",
-      "paragraphs": [
-        {
-          "text": "至1968年底，城市裏累積了數屆中學畢業生，升學和就業機會不足。毛澤東號召知識青年到農村接受貧下中農的再教育。安排青年上山下鄉，也有助分散城市裏的紅衞兵組織。",
-          "breakBefore": false
-        },
-        {
-          "text": "許多知青離家多年，在農村勞動。能否獲招工回城或獲推薦上大學，往往取決於基層幹部。有些人學會農務，認識農村的貧困狀況，卻難以補回失去的課堂教育。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "上山下乡运动",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E4%B8%8B%E4%B9%A1%E8%BF%90%E5%8A%A8",
-      "revision": "96033778",
-      "paragraphs": [
-        {
-          "text": "至1968年底，城市里累积了数届中学毕业生，升学和就业机会不足。毛泽东号召知识青年到农村接受贫下中农的再教育。安排青年上山下乡，也有助分散城市里的红卫兵组织。",
-          "breakBefore": false
-        },
-        {
-          "text": "许多知青离家多年，在农村劳动。能否获招工回城或获推荐上大学，往往取决于基层干部。有些人学会农务，认识农村的贫困状况，却难以补回失去的课堂教育。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Down to the Countryside Movement",
+    "paragraphs": [
+      {
+        "en": "By late 1968 several cohorts of urban school leavers faced a shortage of places in further education and paid employment. Mao called on educated youth to learn from poor and lower-middle peasants. Sending young people to villages also helped disperse urban Red Guard groups.",
+        "zh-HK": "至1968年底，城市裏累積了數屆中學畢業生，升學和就業機會不足。毛澤東號召知識青年到農村接受貧下中農的再教育。安排青年上山下鄉，也有助分散城市裏的紅衞兵組織。",
+        "zh-CN": "至1968年底，城市里累积了数届中学毕业生，升学和就业机会不足。毛泽东号召知识青年到农村接受贫下中农的再教育。安排青年上山下乡，也有助分散城市里的红卫兵组织。"
+      },
+      {
+        "en": "Many worked far from their families for years. Access to a factory post or a university recommendation could depend on local cadres. Some acquired practical skills and knowledge of village poverty, but rural labour rarely supplied the academic training they had missed.",
+        "zh-HK": "許多知青離家多年，在農村勞動。能否獲招工回城或獲推薦上大學，往往取決於基層幹部。有些人學會農務，認識農村的貧困狀況，卻難以補回失去的課堂教育。",
+        "zh-CN": "许多知青离家多年，在农村劳动。能否获招工回城或获推荐上大学，往往取决于基层干部。有些人学会农务，认识农村的贫困状况，却难以补回失去的课堂教育。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Down_to_the_Countryside_Movement?oldid=1392987125",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E4%B8%8B%E4%B9%A1%E8%BF%90%E5%8A%A8?oldid=96033778",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E4%B8%8B%E4%B9%A1%E8%BF%90%E5%8A%A8?oldid=96033778"
     }
   }
 ]

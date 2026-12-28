@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Deng Xiaoping's southern tour",
-      "link": "https://en.wikipedia.org/wiki/Deng_Xiaoping%27s_southern_tour",
-      "revision": "1393573655",
-      "paragraphs": [
-        {
-          "text": "Inflation in the late 1980s, the suppression of the 1989 protests and the collapse of Communist governments in Europe sharpened arguments over the dangers of reform. Local leaders were uncertain whether approving a foreign venture would earn praise or criticism.",
-          "breakBefore": false
-        },
-        {
-          "text": "Visiting southern cities including Shenzhen in early 1992, Deng defended the use of markets to develop productive capacity. In October the Fourteenth Party Congress adopted the objective of a socialist market economy. Project approvals now carried less political risk for local officials.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "鄧小平南巡",
-      "link": "https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3%E5%8D%97%E5%B7%A1",
-      "revision": "96180422",
-      "paragraphs": [
-        {
-          "text": "1980年代末的通貨膨脹、1989年示威遭鎮壓，以及歐洲多個共產黨政權相繼倒台，令改革風險之爭加劇。地方官員難以判斷，批准外商投資究竟會獲嘉許還是招來批評。",
-          "breakBefore": false
-        },
-        {
-          "text": "1992年初鄧小平南巡，走訪深圳等地，指出可以運用市場機制發展生產力。十月，中共十四大確立建立社會主義市場經濟體制的目標。地方幹部審批投資項目所承受的政治風險因而下降。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "邓小平南巡",
-      "link": "https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3%E5%8D%97%E5%B7%A1",
-      "revision": "96180422",
-      "paragraphs": [
-        {
-          "text": "1980年代末的通货膨胀、1989年示威遭镇压，以及欧洲多个共产党政权相继倒台，令改革风险之争加剧。地方官员难以判断，批准外商投资究竟会获嘉许还是招来批评。",
-          "breakBefore": false
-        },
-        {
-          "text": "1992年初邓小平南巡，走访深圳等地，指出可以运用市场机制发展生产力。十月，中共十四大确立建立社会主义市场经济体制的目标。地方干部审批投资项目所承受的政治风险因而下降。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Deng Xiaoping's southern tour",
+    "paragraphs": [
+      {
+        "en": "Inflation in the late 1980s, the suppression of the 1989 protests and the collapse of Communist governments in Europe sharpened arguments over the dangers of reform. Local leaders were uncertain whether approving a foreign venture would earn praise or criticism.",
+        "zh-HK": "1980年代末的通貨膨脹、1989年示威遭鎮壓，以及歐洲多個共產黨政權相繼倒台，令改革風險之爭加劇。地方官員難以判斷，批准外商投資究竟會獲嘉許還是招來批評。",
+        "zh-CN": "1980年代末的通货膨胀、1989年示威遭镇压，以及欧洲多个共产党政权相继倒台，令改革风险之争加剧。地方官员难以判断，批准外商投资究竟会获嘉许还是招来批评。"
+      },
+      {
+        "en": "Visiting southern cities including Shenzhen in early 1992, Deng defended the use of markets to develop productive capacity. In October the Fourteenth Party Congress adopted the objective of a socialist market economy. Project approvals now carried less political risk for local officials.",
+        "zh-HK": "1992年初鄧小平南巡，走訪深圳等地，指出可以運用市場機制發展生產力。十月，中共十四大確立建立社會主義市場經濟體制的目標。地方幹部審批投資項目所承受的政治風險因而下降。",
+        "zh-CN": "1992年初邓小平南巡，走访深圳等地，指出可以运用市场机制发展生产力。十月，中共十四大确立建立社会主义市场经济体制的目标。地方干部审批投资项目所承受的政治风险因而下降。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Deng_Xiaoping%27s_southern_tour?oldid=1393573655",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3%E5%8D%97%E5%B7%A1?oldid=96180422",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3%E5%8D%97%E5%B7%A1?oldid=96180422"
     }
   },
   {
-    "en": {
-      "title": "Restructuring state enterprises",
-      "link": "https://en.wikipedia.org/wiki/Socialist_market_economy",
-      "revision": "1392075842",
-      "paragraphs": [
-        {
-          "text": "A state factory often provided housing, medical care and pensions as well as wages. Keeping an unprofitable plant open protected workers and their dependants, but repeated bank loans to cover losses tied up funds that other firms might have used.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Fifteenth Party Congress in 1997 endorsed restructuring public ownership in varied forms. Under the policy of retaining the large and releasing the small, the state concentrated resources on major enterprises. Smaller firms could be sold, merged or closed. The burden of supporting laid-off workers shifted towards families and emerging social insurance schemes.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "國有企業改革",
-      "link": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E",
-      "revision": "95229941",
-      "paragraphs": [
-        {
-          "text": "國營工廠除發放工資外，往往還提供住房、醫療和退休保障。讓虧損工廠繼續營業，可維持工人及家屬的生計，但銀行不斷貸款填補虧損，其他企業可借用的資金便減少。",
-          "breakBefore": false
-        },
-        {
-          "text": "1997年中共十五大肯定公有制可有多種實現形式。按照「抓大放小」方針，國家集中資源扶持大型企業，小型企業則可出售、合併或關閉。下崗工人的生活保障愈來愈依靠家庭和逐步建立的社會保險制度。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "国有企业改革",
-      "link": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E",
-      "revision": "95229941",
-      "paragraphs": [
-        {
-          "text": "国营工厂除发放工资外，往往还提供住房、医疗和退休保障。让亏损工厂继续营业，可维持工人及家属的生计，但银行不断贷款填补亏损，其他企业可借用的资金便减少。",
-          "breakBefore": false
-        },
-        {
-          "text": "1997年中共十五大肯定公有制可有多种实现形式。按照「抓大放小」方针，国家集中资源扶持大型企业，小型企业则可出售、合并或关闭。下岗工人的生活保障愈来愈依靠家庭和逐步建立的社会保险制度。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Restructuring state enterprises",
+    "paragraphs": [
+      {
+        "en": "A state factory often provided housing, medical care and pensions as well as wages. Keeping an unprofitable plant open protected workers and their dependants, but repeated bank loans to cover losses tied up funds that other firms might have used.",
+        "zh-HK": "國營工廠除發放工資外，往往還提供住房、醫療和退休保障。讓虧損工廠繼續營業，可維持工人及家屬的生計，但銀行不斷貸款填補虧損，其他企業可借用的資金便減少。",
+        "zh-CN": "国营工厂除发放工资外，往往还提供住房、医疗和退休保障。让亏损工厂继续营业，可维持工人及家属的生计，但银行不断贷款填补亏损，其他企业可借用的资金便减少。"
+      },
+      {
+        "en": "The Fifteenth Party Congress in 1997 endorsed restructuring public ownership in varied forms. Under the policy of retaining the large and releasing the small, the state concentrated resources on major enterprises. Smaller firms could be sold, merged or closed. The burden of supporting laid-off workers shifted towards families and emerging social insurance schemes.",
+        "zh-HK": "1997年中共十五大肯定公有制可有多種實現形式。按照「抓大放小」方針，國家集中資源扶持大型企業，小型企業則可出售、合併或關閉。下崗工人的生活保障愈來愈依靠家庭和逐步建立的社會保險制度。",
+        "zh-CN": "1997年中共十五大肯定公有制可有多种实现形式。按照「抓大放小」方针，国家集中资源扶持大型企业，小型企业则可出售、合并或关闭。下岗工人的生活保障愈来愈依靠家庭和逐步建立的社会保险制度。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Socialist_market_economy?oldid=1392075842",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E?oldid=95229941",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E?oldid=95229941"
     }
   }
 ]

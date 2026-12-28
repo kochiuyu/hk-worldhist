@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "The Star Ferry fare dispute",
-      "link": "https://en.wikipedia.org/wiki/Star_Ferry",
-      "revision": "1390407889",
-      "paragraphs": [
-        {
-          "text": "Before the Cross-Harbour Tunnel opened in 1972, ferries carried passengers and vehicles between Kowloon and Hong Kong Island. The Star Ferry’s short crossing from Tsim Sha Tsui to Central made it particularly useful to office workers.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1966 a proposed increase of five cents in the first-class fare prompted So Sau-chung to begin a hunger strike. His arrest was followed by demonstrations and disorder. The protests attracted young people with wider grievances about living conditions and their limited influence on public decisions.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "天星小輪加價風波",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA",
-      "revision": "95864205",
-      "paragraphs": [
-        {
-          "text": "1972年海底隧道通車前，乘客和車輛靠渡輪往來港九。天星小輪由尖沙咀直達中環，航程短，尤其方便上班一族。",
-          "breakBefore": false
-        },
-        {
-          "text": "1966年，天星小輪擬把頭等船費調高五仙，蘇守忠絕食抗議。他被捕後，先後發生示威和騷亂。一些參與抗議的青年還關注更廣泛的問題，包括生活環境欠佳，以及市民難以影響與切身利益有關的公共決策。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "天星小轮加价风波",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA",
-      "revision": "95864205",
-      "paragraphs": [
-        {
-          "text": "1972年海底隧道通车前，乘客和车辆靠渡轮往来港九。天星小轮由尖沙咀直达中环，航程短，尤其方便上班一族。",
-          "breakBefore": false
-        },
-        {
-          "text": "1966年，天星小轮拟把头等船费调高五仙，苏守忠绝食抗议。他被捕后，先后发生示威和骚乱。一些参与抗议的青年还关注更广泛的问题，包括生活环境欠佳，以及市民难以影响与切身利益有关的公共决策。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The Star Ferry fare dispute",
+    "paragraphs": [
+      {
+        "en": "Before the Cross-Harbour Tunnel opened in 1972, ferries carried passengers and vehicles between Kowloon and Hong Kong Island. The Star Ferry’s short crossing from Tsim Sha Tsui to Central made it particularly useful to office workers.",
+        "zh-HK": "1972年海底隧道通車前，乘客和車輛靠渡輪往來港九。天星小輪由尖沙咀直達中環，航程短，尤其方便上班一族。",
+        "zh-CN": "1972年海底隧道通车前，乘客和车辆靠渡轮往来港九。天星小轮由尖沙咀直达中环，航程短，尤其方便上班一族。"
+      },
+      {
+        "en": "In 1966 a proposed increase of five cents in the first-class fare prompted So Sau-chung to begin a hunger strike. His arrest was followed by demonstrations and disorder. The protests attracted young people with wider grievances about living conditions and their limited influence on public decisions.",
+        "zh-HK": "1966年，天星小輪擬把頭等船費調高五仙，蘇守忠絕食抗議。他被捕後，先後發生示威和騷亂。一些參與抗議的青年還關注更廣泛的問題，包括生活環境欠佳，以及市民難以影響與切身利益有關的公共決策。",
+        "zh-CN": "1966年，天星小轮拟把头等船费调高五仙，苏守忠绝食抗议。他被捕后，先后发生示威和骚乱。一些参与抗议的青年还关注更广泛的问题，包括生活环境欠佳，以及市民难以影响与切身利益有关的公共决策。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Star_Ferry?oldid=1390407889",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA?oldid=95864205",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA?oldid=95864205"
     }
   },
   {
-    "en": {
-      "title": "The opening of the MTR",
-      "link": "https://en.wikipedia.org/wiki/MTR",
-      "revision": "1392637757",
-      "paragraphs": [
-        {
-          "text": "Kwun Tong’s factories and housing estates generated heavy demand for journeys along crowded Kowloon roads. In October 1979 the first section of the Mass Transit Railway opened between Kwun Tong and Shek Kip Mei. Passengers could plan journeys with less allowance for road congestion.",
-          "breakBefore": false
-        },
-        {
-          "text": "Trains reached Central in February 1980. The value of convenient access could be reflected in the price of a nearby flat. Developing land above stations and depots helped finance the railway, while households on low incomes still had to weigh rent against travelling time.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "地下鐵路通車",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9C%B0%E9%90%B5",
-      "revision": "94637490",
-      "paragraphs": [
-        {
-          "text": "觀塘工廠和屋邨林立，往來九龍各區的道路不勝負荷。1979年十月，地下鐵路首段由觀塘至石硤尾通車，乘客安排行程時可減少為塞車預留的時間。",
-          "breakBefore": false
-        },
-        {
-          "text": "1980年二月，列車直達中環。交通便利的好處可反映在車站附近的樓價上。發展車站及車廠上蓋物業有助籌措鐵路經費，低收入家庭選擇居所時，仍須在租金和車程之間作出取捨。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "地下铁路通车",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9C%B0%E9%90%B5",
-      "revision": "94637490",
-      "paragraphs": [
-        {
-          "text": "观塘工厂和屋邨林立，往来九龙各区的道路不胜负荷。1979年十月，地下铁路首段由观塘至石硖尾通车，乘客安排行程时可减少为塞车预留的时间。",
-          "breakBefore": false
-        },
-        {
-          "text": "1980年二月，列车直达中环。交通便利的好处可反映在车站附近的楼价上。发展车站及车厂上盖物业有助筹措铁路经费，低收入家庭选择居所时，仍须在租金和车程之间作出取舍。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The opening of the MTR",
+    "paragraphs": [
+      {
+        "en": "Kwun Tong’s factories and housing estates generated heavy demand for journeys along crowded Kowloon roads. In October 1979 the first section of the Mass Transit Railway opened between Kwun Tong and Shek Kip Mei. Passengers could plan journeys with less allowance for road congestion.",
+        "zh-HK": "觀塘工廠和屋邨林立，往來九龍各區的道路不勝負荷。1979年十月，地下鐵路首段由觀塘至石硤尾通車，乘客安排行程時可減少為塞車預留的時間。",
+        "zh-CN": "观塘工厂和屋邨林立，往来九龙各区的道路不胜负荷。1979年十月，地下铁路首段由观塘至石硖尾通车，乘客安排行程时可减少为塞车预留的时间。"
+      },
+      {
+        "en": "Trains reached Central in February 1980. The value of convenient access could be reflected in the price of a nearby flat. Developing land above stations and depots helped finance the railway, while households on low incomes still had to weigh rent against travelling time.",
+        "zh-HK": "1980年二月，列車直達中環。交通便利的好處可反映在車站附近的樓價上。發展車站及車廠上蓋物業有助籌措鐵路經費，低收入家庭選擇居所時，仍須在租金和車程之間作出取捨。",
+        "zh-CN": "1980年二月，列车直达中环。交通便利的好处可反映在车站附近的楼价上。发展车站及车厂上盖物业有助筹措铁路经费，低收入家庭选择住所时，仍须在租金和车程之间作出取舍。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/MTR?oldid=1392637757",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9C%B0%E9%90%B5?oldid=94637490",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%9C%B0%E9%90%B5?oldid=94637490"
     }
   }
 ]

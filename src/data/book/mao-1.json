@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Chinese People's Political Consultative Conference",
-      "link": "https://en.wikipedia.org/wiki/Chinese_People%27s_Political_Consultative_Conference",
-      "revision": "1390085075",
-      "paragraphs": [
-        {
-          "text": "When the Chinese People’s Political Consultative Conference met in September 1949, fighting continued and nationwide elections had yet to take place. Delegates included representatives of the Communist Party, other parties, mass organisations and the armed forces. They adopted the Common Programme as a provisional constitutional framework.",
-          "breakBefore": false
-        },
-        {
-          "text": "The programme permitted several forms of ownership, including private business. Reopening factories and stabilising urban supplies required the cooperation of managers and merchants. The Communist Party’s control of the victorious army gave it decisive influence within this broad coalition.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "中國人民政治協商會議",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E6%94%BF%E6%B2%BB%E5%8D%8F%E5%95%86%E4%BC%9A%E8%AE%AE",
-      "revision": "95631792",
-      "paragraphs": [
-        {
-          "text": "1949年九月，中國人民政治協商會議召開時，戰事未息，全國選舉尚未舉行。與會者包括中共、各民主黨派、人民團體和軍隊的代表。會議通過《共同綱領》，起臨時憲法的作用。",
-          "breakBefore": false
-        },
-        {
-          "text": "《共同綱領》容許多種所有制並存，包括私營工商業。工廠復工和穩定城市物資供應，都有賴工商界合作。中共掌握取得軍事勝利的軍隊，在這個廣泛的聯盟中有決定性的影響力。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "中国人民政治协商会议",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E6%94%BF%E6%B2%BB%E5%8D%8F%E5%95%86%E4%BC%9A%E8%AE%AE",
-      "revision": "95631792",
-      "paragraphs": [
-        {
-          "text": "1949年九月，中国人民政治协商会议召开时，战事未息，全国选举尚未举行。与会者包括中共、各民主党派、人民团体和军队的代表。会议通过《共同纲领》，起临时宪法的作用。",
-          "breakBefore": false
-        },
-        {
-          "text": "《共同纲领》容许多种所有制并存，包括私营工商业。工厂复工和稳定城市物资供应，都有赖工商界合作。中共掌握取得军事胜利的军队，在这个广泛的联盟中有决定性的影响力。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Chinese People's Political Consultative Conference",
+    "paragraphs": [
+      {
+        "en": "When the Chinese People’s Political Consultative Conference met in September 1949, fighting continued and nationwide elections had yet to take place. Delegates included representatives of the Communist Party, other parties, mass organisations and the armed forces. They adopted the Common Programme as a provisional constitutional framework.",
+        "zh-HK": "1949年九月，中國人民政治協商會議召開時，戰事未息，全國選舉尚未舉行。與會者包括中共、各民主黨派、人民團體和軍隊的代表。會議通過《共同綱領》，起臨時憲法的作用。",
+        "zh-CN": "1949年九月，中国人民政治协商会议召开时，战事未息，全国选举尚未举行。与会者包括中共、各民主党派、人民团体和军队的代表。会议通过《共同纲领》，起临时宪法的作用。"
+      },
+      {
+        "en": "The programme permitted several forms of ownership, including private business. Reopening factories and stabilising urban supplies required the cooperation of managers and merchants. The Communist Party’s control of the victorious army gave it decisive influence within this broad coalition.",
+        "zh-HK": "《共同綱領》容許多種所有制並存，包括私營工商業。工廠復工和穩定城市物資供應，都有賴工商界合作。中共掌握取得軍事勝利的軍隊，在這個廣泛的聯盟中有決定性的影響力。",
+        "zh-CN": "《共同纲领》容许多种所有制并存，包括私营工商业。工厂复工和稳定城市物资供应，都有赖工商界合作。中共掌握取得军事胜利的军队，在这个广泛的联盟中有决定性的影响力。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Chinese_People%27s_Political_Consultative_Conference?oldid=1390085075",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E6%94%BF%E6%B2%BB%E5%8D%8F%E5%95%86%E4%BC%9A%E8%AE%AE?oldid=95631792",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E6%94%BF%E6%B2%BB%E5%8D%8F%E5%95%86%E4%BC%9A%E8%AE%AE?oldid=95631792"
     }
   },
   {
-    "en": {
-      "title": "China’s first national constitution under the PRC",
-      "link": "https://en.wikipedia.org/wiki/1954_Constitution_of_China",
-      "revision": "1382245681",
-      "paragraphs": [
-        {
-          "text": "Local elections beginning in 1953 formed the base of a system of people’s congresses. Deputies at higher levels were chosen indirectly. In September 1954 the first National People’s Congress met in Beijing and adopted the constitution. It elected Mao Zedong Chairman of the People’s Republic.",
-          "breakBefore": false
-        },
-        {
-          "text": "The National People’s Congress exercised national legislative power and the State Council directed administration. The political consultative conference continued in an advisory role. Party bodies influenced nominations and policy before proposals reached the state institutions for formal decision.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "中華人民共和國第一部憲法",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95_(1954%E5%B9%B4)",
-      "revision": "94452051",
-      "paragraphs": [
-        {
-          "text": "1953年起舉行的基層選舉，為人民代表大會制度奠定基礎。較高層級的代表由間接選舉產生。1954年九月，第一屆全國人民代表大會在北京召開，通過憲法，選出毛澤東為國家主席。",
-          "breakBefore": false
-        },
-        {
-          "text": "全國人大行使國家立法權，國務院領導行政工作，政協繼續發揮協商作用。議案交由國家機關正式決定前，中共各級組織已可透過人選提名和制定方針影響決策。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "中华人民共和国第一部宪法",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95_(1954%E5%B9%B4)",
-      "revision": "94452051",
-      "paragraphs": [
-        {
-          "text": "1953年起举行的基层选举，为人民代表大会制度奠定基础。较高层级的代表由间接选举产生。1954年九月，第一届全国人民代表大会在北京召开，通过宪法，选出毛泽东为国家主席。",
-          "breakBefore": false
-        },
-        {
-          "text": "全国人大行使国家立法权，国务院领导行政工作，政协继续发挥协商作用。议案交由国家机关正式决定前，中共各级组织已可透过人选提名和制定方针影响决策。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "China’s first national constitution under the PRC",
+    "paragraphs": [
+      {
+        "en": "Local elections beginning in 1953 formed the base of a system of people’s congresses. Deputies at higher levels were chosen indirectly. In September 1954 the first National People’s Congress met in Beijing and adopted the constitution. It elected Mao Zedong Chairman of the People’s Republic.",
+        "zh-HK": "1953年起舉行的基層選舉，為人民代表大會制度奠定基礎。較高層級的代表由間接選舉產生。1954年九月，第一屆全國人民代表大會在北京召開，通過憲法，選出毛澤東為國家主席。",
+        "zh-CN": "1953年起举行的基层选举，为人民代表大会制度奠定基础。较高层级的代表由间接选举产生。1954年九月，第一届全国人民代表大会在北京召开，通过宪法，选出毛泽东为国家主席。"
+      },
+      {
+        "en": "The National People’s Congress exercised national legislative power and the State Council directed administration. The political consultative conference continued in an advisory role. Party bodies influenced nominations and policy before proposals reached the state institutions for formal decision.",
+        "zh-HK": "全國人大行使國家立法權，國務院領導行政工作，政協繼續發揮協商作用。議案交由國家機關正式決定前，中共各級組織已可透過人選提名和制定方針影響決策。",
+        "zh-CN": "全国人大行使国家立法权，国务院领导行政工作，政协继续发挥协商作用。议案交由国家机关正式决定前，中共各级组织已可透过人选提名和制定方针影响决策。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/1954_Constitution_of_China?oldid=1382245681",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95_(1954%E5%B9%B4)?oldid=94452051",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95_(1954%E5%B9%B4)?oldid=94452051"
     }
   }
 ]

@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Congress of Vienna",
-      "link": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
-      "revision": "1390305633",
-      "paragraphs": [
-        {
-          "text": "After years of French expansion, the victors wanted neighbours strong enough to contain a resurgent France. In 1815 they joined the former Austrian Netherlands to the Dutch north and gave Prussia extensive lands along the Rhine. Admitting defeated France to negotiations also helped check Russian and Prussian ambitions.",
-          "breakBefore": false
-        },
-        {
-          "text": "The new Dutch kingdom illustrates the cost of this diplomacy. Disputes about religion, representation and language helped provoke the Belgian Revolution of 1830. A defensible frontier had proved easier to draw than a durable political union.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "維也納會議",
-      "link": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E4%B9%9F%E7%BA%B3%E4%BC%9A%E8%AE%AE",
-      "revision": "90107838",
-      "paragraphs": [
-        {
-          "text": "法國多年向外擴張，戰勝國希望加強鄰國的實力，以防法國捲土重來。1815年列強把原屬奧地利的尼德蘭南部併入北部的荷蘭，又把萊茵河沿岸大片土地劃歸普魯士。讓戰敗的法國參與談判，亦有助牽制俄、普兩國。",
-          "breakBefore": false
-        },
-        {
-          "text": "新王國內部因宗教、議席分配和語言問題屢生爭執，終於爆發1830年比利時革命。列強劃定的防線，難以維繫南北雙方的政治聯合。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "维也纳会议",
-      "link": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E4%B9%9F%E7%BA%B3%E4%BC%9A%E8%AE%AE",
-      "revision": "90107838",
-      "paragraphs": [
-        {
-          "text": "法国多年向外扩张，战胜国希望加强邻国的实力，以防法国卷土重来。1815年列强把原属奥地利的尼德兰南部并入北部的荷兰，又把莱茵河沿岸大片土地划归普鲁士。让战败的法国参与谈判，亦有助牵制俄、普两国。",
-          "breakBefore": false
-        },
-        {
-          "text": "新王国内部因宗教、议席分配和语言问题屡生争执，终于爆发1830年比利时革命。列强划定的防线，难以维系南北双方的政治联合。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Congress of Vienna",
+    "paragraphs": [
+      {
+        "en": "After years of French expansion, the victors wanted neighbours strong enough to contain a resurgent France. In 1815 they joined the former Austrian Netherlands to the Dutch north and gave Prussia extensive lands along the Rhine. Admitting defeated France to negotiations also helped check Russian and Prussian ambitions.",
+        "zh-HK": "法國多年向外擴張，戰勝國希望加強鄰國的實力，以防法國捲土重來。1815年列強把原屬奧地利的尼德蘭南部併入北部的荷蘭，又把萊茵河沿岸大片土地劃歸普魯士。讓戰敗的法國參與談判，亦有助牽制俄、普兩國。",
+        "zh-CN": "法国多年向外扩张，战胜国希望加强邻国的实力，以防法国卷土重来。1815年列强把原属奥地利的尼德兰南部并入北部的荷兰，又把莱茵河沿岸大片土地划归普鲁士。让战败的法国参与谈判，亦有助牵制俄、普两国。"
+      },
+      {
+        "en": "The new Dutch kingdom illustrates the cost of this diplomacy. Disputes about religion, representation and language helped provoke the Belgian Revolution of 1830. A defensible frontier had proved easier to draw than a durable political union.",
+        "zh-HK": "新王國內部因宗教、議席分配和語言問題屢生爭執，終於爆發1830年比利時革命。列強劃定的防線，難以維繫南北雙方的政治聯合。",
+        "zh-CN": "新王国内部因宗教、议席分配和语言问题屡生争执，终于爆发1830年比利时革命。列强划定的防线，难以维系南北双方的政治联合。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Congress_of_Vienna?oldid=1390305633",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E4%B9%9F%E7%BA%B3%E4%BC%9A%E8%AE%AE?oldid=90107838",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E4%B9%9F%E7%BA%B3%E4%BC%9A%E8%AE%AE?oldid=90107838"
     }
   },
   {
-    "en": {
-      "title": "Scramble for Africa",
-      "link": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
-      "revision": "1393025758",
-      "paragraphs": [
-        {
-          "text": "Competition over the Congo basin alarmed merchants who feared a rival might close river routes. The Berlin General Act of 1885 provided for freedom of navigation on the Congo and Niger. Articles 34 and 35 dealt specifically with new claims and authority on the African coast.",
-          "breakBefore": false
-        },
-        {
-          "text": "African rulers had no seat at the conference. Many inland boundaries took shape later through bilateral bargains and military conquest. Ethiopia’s victory over Italy at Adwa in 1896 shows how far an imperial claim could exceed a state’s actual power.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "瓜分非洲",
-      "link": "https://zh.wikipedia.org/wiki/%E7%93%9C%E5%88%86%E9%9D%9E%E6%B4%B2",
-      "revision": "96120915",
-      "paragraphs": [
-        {
-          "text": "列強爭奪剛果盆地，商人擔心對手會封鎖河道。1885年《柏林會議總議定書》規定剛果河和尼日爾河自由通航。第三十四、三十五條特別處理非洲沿岸新增領地的通報及行使管治權等問題。",
-          "breakBefore": false
-        },
-        {
-          "text": "非洲統治者未獲邀與會。內陸許多邊界後來才經列強雙邊協議和武力征服逐漸形成。1896年埃塞俄比亞在阿杜瓦擊敗意大利，說明列強聲稱擁有的權利，有時遠超其實際控制能力。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "瓜分非洲",
-      "link": "https://zh.wikipedia.org/wiki/%E7%93%9C%E5%88%86%E9%9D%9E%E6%B4%B2",
-      "revision": "96120915",
-      "paragraphs": [
-        {
-          "text": "列强争夺刚果盆地，商人担心对手会封锁河道。1885年《柏林会议总议定书》规定刚果河和尼日尔河自由通航。第三十四、三十五条特别处理非洲沿岸新增领地的通报及行使管治权等问题。",
-          "breakBefore": false
-        },
-        {
-          "text": "非洲统治者未获邀与会。内陆许多边界后来才经列强双边协议和武力征服逐渐形成。1896年埃塞俄比亚在阿杜瓦击败意大利，说明列强声称拥有的权利，有时远超其实际控制能力。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Scramble for Africa",
+    "paragraphs": [
+      {
+        "en": "Competition over the Congo basin alarmed merchants who feared a rival might close river routes. The Berlin General Act of 1885 provided for freedom of navigation on the Congo and Niger. Articles 34 and 35 dealt specifically with new claims and authority on the African coast.",
+        "zh-HK": "列強爭奪剛果盆地，商人擔心對手會封鎖河道。1885年《柏林會議總議定書》規定剛果河和尼日爾河自由通航。第三十四、三十五條特別處理非洲沿岸新增領地的通報及行使管治權等問題。",
+        "zh-CN": "列强争夺刚果盆地，商人担心对手会封锁河道。1885年《柏林会议总议定书》规定刚果河和尼日尔河自由通航。第三十四、三十五条特别处理非洲沿岸新增领地的通报及行使管治权等问题。"
+      },
+      {
+        "en": "African rulers had no seat at the conference. Many inland boundaries took shape later through bilateral bargains and military conquest. Ethiopia’s victory over Italy at Adwa in 1896 shows how far an imperial claim could exceed a state’s actual power.",
+        "zh-HK": "非洲統治者未獲邀與會。內陸許多邊界後來才經列強雙邊協議和武力征服逐漸形成。1896年埃塞俄比亞在阿杜瓦擊敗意大利，說明列強聲稱擁有的權利，有時遠超其實際控制能力。",
+        "zh-CN": "非洲统治者未获邀与会。内陆许多边界后来才经列强双边协议和武力征服逐渐形成。1896年埃塞俄比亚在阿杜瓦击败意大利，说明列强声称拥有的权利，有时远超其实际控制能力。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Scramble_for_Africa?oldid=1393025758",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%93%9C%E5%88%86%E9%9D%9E%E6%B4%B2?oldid=96120915",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%93%9C%E5%88%86%E9%9D%9E%E6%B4%B2?oldid=96120915"
     }
   }
 ]

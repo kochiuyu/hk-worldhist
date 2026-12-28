@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Plague in Tai Ping Shan",
-      "link": "https://en.wikipedia.org/wiki/History_of_Hong_Kong",
-      "revision": "1392275165",
-      "paragraphs": [
-        {
-          "text": "Steamships brought passengers, goods and news of plague from southern China. When plague struck Hong Kong in 1894, officials sent search parties into crowded houses in Tai Ping Shan. Removing sick relatives to isolation facilities alarmed families who feared separation and distrusted unfamiliar medical practices.",
-          "breakBefore": false
-        },
-        {
-          "text": "Many residents left for Guangdong. Employers lost workers and shipping faced quarantine restrictions. The government acquired and cleared much of the affected neighbourhood. Its ability to demolish buildings exceeded its ability to secure the cooperation of tenants.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "太平山區的鼠疫",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%AD%B7%E5%8F%B2",
-      "revision": "95259308",
-      "paragraphs": [
-        {
-          "text": "汽船從華南運來旅客和貨物，也帶來鼠疫流行的消息。1894年香港爆發鼠疫，政府派人到太平山區擠迫的民居逐戶搜查，把病人送往隔離設施。居民既怕骨肉分離，又不熟悉西醫的診治方法，因而惶恐。",
-          "breakBefore": false
-        },
-        {
-          "text": "大批居民返回廣東，僱主流失工人，航運亦受檢疫措施影響。政府收回疫區大片土地，拆卸樓房。要取得住戶合作，遠比下令清拆困難。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "太平山区的鼠疫",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%AD%B7%E5%8F%B2",
-      "revision": "95259308",
-      "paragraphs": [
-        {
-          "text": "汽船从华南运来旅客和货物，也带来鼠疫流行的消息。1894年香港爆发鼠疫，政府派人到太平山区挤迫的民居逐户搜查，把病人送往隔离设施。居民既怕骨肉分离，又不熟悉西医的诊治方法，因而惶恐。",
-          "breakBefore": false
-        },
-        {
-          "text": "大批居民返回广东，雇主流失工人，航运亦受检疫措施影响。政府收回疫区大片土地，拆卸楼房。要取得住户合作，远比下令清拆困难。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Plague in Tai Ping Shan",
+    "paragraphs": [
+      {
+        "en": "Steamships brought passengers, goods and news of plague from southern China. When plague struck Hong Kong in 1894, officials sent search parties into crowded houses in Tai Ping Shan. Removing sick relatives to isolation facilities alarmed families who feared separation and distrusted unfamiliar medical practices.",
+        "zh-HK": "汽船從華南運來旅客和貨物，也帶來鼠疫流行的消息。1894年香港爆發鼠疫，政府派人到太平山區擠迫的民居逐戶搜查，把病人送往隔離設施。居民既怕骨肉分離，又不熟悉西醫的診治方法，因而惶恐。",
+        "zh-CN": "汽船从华南运来旅客和货物，也带来鼠疫流行的消息。1894年香港爆发鼠疫，政府派人到太平山区挤迫的民居逐户搜查，把病人送往隔离设施。居民既怕骨肉分离，又不熟悉西医的诊治方法，因而惶恐。"
+      },
+      {
+        "en": "Many residents left for Guangdong. Employers lost workers and shipping faced quarantine restrictions. The government acquired and cleared much of the affected neighbourhood. Its ability to demolish buildings exceeded its ability to secure the cooperation of tenants.",
+        "zh-HK": "大批居民返回廣東，僱主流失工人，航運亦受檢疫措施影響。政府收回疫區大片土地，拆卸樓房。要取得住戶合作，遠比下令清拆困難。",
+        "zh-CN": "大批居民返回广东，雇主流失工人，航运亦受检疫措施影响。政府收回疫区大片土地，拆卸楼房。要取得住户合作，远比下令清拆困难。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/History_of_Hong_Kong?oldid=1392275165",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%AD%B7%E5%8F%B2?oldid=95259308",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%AD%B7%E5%8F%B2?oldid=95259308"
     }
   },
   {
-    "en": {
-      "title": "The Canton–Hong Kong General Strike and boycott",
-      "link": "https://en.wikipedia.org/wiki/Canton%E2%80%93Hong_Kong_strike",
-      "revision": "1381120781",
-      "paragraphs": [
-        {
-          "text": "After police shot demonstrators in Shanghai on 30 May 1925, unions in Hong Kong organised a walkout. The shooting at Shaji in Guangzhou on 23 June intensified anti-British feeling. A strike committee based in Guangzhou helped feed workers who left Hong Kong.",
-          "breakBefore": false
-        },
-        {
-          "text": "Pickets obstructed the movement of British goods. Dock labour, credit and deliveries all depended on cooperation across the border. The boycott also hurt Guangdong traders. As the Nationalist government turned to the Northern Expedition, pressure to end the strike grew. It ended in October 1926.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "省港大罷工及抵制英貨運動",
-      "link": "https://zh.wikipedia.org/wiki/%E7%9C%81%E6%B8%AF%E5%A4%A7%E7%BD%B7%E5%B7%A5",
-      "revision": "96025455",
-      "paragraphs": [
-        {
-          "text": "1925年上海發生五卅慘案，香港工會響應罷工。六月二十三日廣州沙基慘案進一步激起反英情緒。設於廣州的省港罷工委員會為離港工人安排膳食。",
-          "breakBefore": false
-        },
-        {
-          "text": "糾察隊阻截英貨，碼頭裝卸、賒賬和交貨都受影響，反映兩地經貿關係密切。抵制英貨也令廣東商人蒙受損失。國民政府轉而集中力量北伐，要求結束罷工的壓力日增。罷工於1926年十月結束。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "省港大罢工及抵制英货运动",
-      "link": "https://zh.wikipedia.org/wiki/%E7%9C%81%E6%B8%AF%E5%A4%A7%E7%BD%B7%E5%B7%A5",
-      "revision": "96025455",
-      "paragraphs": [
-        {
-          "text": "1925年上海发生五卅惨案，香港工会响应罢工。六月二十三日广州沙基惨案进一步激起反英情绪。设于广州的省港罢工委员会为离港工人安排膳食。",
-          "breakBefore": false
-        },
-        {
-          "text": "纠察队阻截英货，码头装卸、赊账和交货都受影响，反映两地经贸关系密切。抵制英货也令广东商人蒙受损失。国民政府转而集中力量北伐，要求结束罢工的压力日增。罢工于1926年十月结束。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The Canton–Hong Kong General Strike and boycott",
+    "paragraphs": [
+      {
+        "en": "After police shot demonstrators in Shanghai on 30 May 1925, unions in Hong Kong organised a walkout. The shooting at Shaji in Guangzhou on 23 June intensified anti-British feeling. A strike committee based in Guangzhou helped feed workers who left Hong Kong.",
+        "zh-HK": "1925年上海發生五卅慘案，香港工會響應罷工。六月二十三日廣州沙基慘案進一步激起反英情緒。設於廣州的省港罷工委員會為離港工人安排膳食。",
+        "zh-CN": "1925年上海发生五卅惨案，香港工会响应罢工。六月二十三日广州沙基惨案进一步激起反英情绪。设于广州的省港罢工委员会为离港工人安排膳食。"
+      },
+      {
+        "en": "Pickets obstructed the movement of British goods. Dock labour, credit and deliveries all depended on cooperation across the border. The boycott also hurt Guangdong traders. As the Nationalist government turned to the Northern Expedition, pressure to end the strike grew. It ended in October 1926.",
+        "zh-HK": "糾察隊阻截英貨，碼頭裝卸、賒賬和交貨都受影響，反映兩地經貿關係密切。抵制英貨也令廣東商人蒙受損失。國民政府轉而集中力量北伐，要求結束罷工的壓力日增。罷工於1926年十月結束。",
+        "zh-CN": "纠察队阻截英货，码头装卸、赊账和交货都受影响，反映两地经贸关系密切。抵制英货也令广东商人蒙受损失。国民政府转而集中力量北伐，要求结束罢工的压力日增。罢工于1926年十月结束。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Canton%E2%80%93Hong_Kong_strike?oldid=1381120781",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%9C%81%E6%B8%AF%E5%A4%A7%E7%BD%B7%E5%B7%A5?oldid=96025455",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%9C%81%E6%B8%AF%E5%A4%A7%E7%BD%B7%E5%B7%A5?oldid=96025455"
     }
   }
 ]

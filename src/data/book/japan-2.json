@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Great Kantō Earthquake",
-      "link": "https://en.wikipedia.org/wiki/Great_Kant%C5%8D_Earthquake",
-      "revision": "1392354719",
-      "paragraphs": [
-        {
-          "text": "The earthquake and fires of 1 September 1923 devastated Tokyo and Yokohama. A merchant whose stock had burned could scarcely pay bills falling due. The Bank of Japan helped banks turn such bills into cash so that other firms could continue trading.",
-          "breakBefore": false
-        },
-        {
-          "text": "Relief also allowed banks to conceal earlier bad debts. Reconstruction left a financial problem for future cabinets. Meanwhile false rumours accusing Koreans of sabotage led vigilantes and members of the security forces to kill Koreans and other residents, exposing a grave failure of public protection.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "關東大地震",
-      "link": "https://zh.wikipedia.org/wiki/%E9%97%9C%E6%9D%B1%E5%A4%A7%E5%9C%B0%E9%9C%87",
-      "revision": "96197062",
-      "paragraphs": [
-        {
-          "text": "1923年九月一日，地震和大火重創東京、橫濱。商人貨物焚毀，難以支付到期票據。日本銀行讓銀行把這些票據辦理再貼現，換取現金，免得資金周轉困難波及其他企業。",
-          "breakBefore": false
-        },
-        {
-          "text": "救濟措施也讓部分銀行掩飾震前壞賬，把金融問題留給日後的內閣。震後又流傳朝鮮人蓄意破壞的謠言，自衞團及部分軍警殺害朝鮮人和其他居民，暴露政府在保障居民安全方面的嚴重失職。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "关东大地震",
-      "link": "https://zh.wikipedia.org/wiki/%E9%97%9C%E6%9D%B1%E5%A4%A7%E5%9C%B0%E9%9C%87",
-      "revision": "96197062",
-      "paragraphs": [
-        {
-          "text": "1923年九月一日，地震和大火重创东京、横滨。商人货物焚毁，难以支付到期票据。日本银行让银行把这些票据办理再贴现，换取现金，免得资金周转困难波及其他企业。",
-          "breakBefore": false
-        },
-        {
-          "text": "救济措施也让部分银行掩饰震前坏账，把金融问题留给日后的内阁。震后又流传朝鲜人蓄意破坏的谣言，自卫团及部分军警杀害朝鲜人和其他居民，暴露政府在保障居民安全方面的严重失职。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Great Kantō Earthquake",
+    "paragraphs": [
+      {
+        "en": "The earthquake and fires of 1 September 1923 devastated Tokyo and Yokohama. A merchant whose stock had burned could scarcely pay bills falling due. The Bank of Japan helped banks turn such bills into cash so that other firms could continue trading.",
+        "zh-HK": "1923年九月一日，地震和大火重創東京、橫濱。商人貨物焚毀，難以支付到期票據。日本銀行讓銀行把這些票據辦理再貼現，換取現金，免得資金周轉困難波及其他企業。",
+        "zh-CN": "1923年九月一日，地震和大火重创东京、横滨。商人货物焚毁，难以支付到期票据。日本银行让银行把这些票据办理再贴现，换取现金，免得资金周转困难波及其他企业。"
+      },
+      {
+        "en": "Relief also allowed banks to conceal earlier bad debts. Reconstruction left a financial problem for future cabinets. Meanwhile false rumours accusing Koreans of sabotage led vigilantes and members of the security forces to kill Koreans and other residents, exposing a grave failure of public protection.",
+        "zh-HK": "救濟措施也讓部分銀行掩飾震前壞賬，把金融問題留給日後的內閣。震後又流傳朝鮮人蓄意破壞的謠言，自衞團及部分軍警殺害朝鮮人和其他居民，暴露政府在保障居民安全方面的嚴重失職。",
+        "zh-CN": "救济措施也让部分银行掩饰震前坏账，把金融问题留给日后的内阁。震后又流传朝鲜人蓄意破坏的谣言，自卫团及部分军警杀害朝鲜人和其他居民，暴露政府在保障居民安全方面的严重失职。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Great_Kant%C5%8D_Earthquake?oldid=1392354719",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%97%9C%E6%9D%B1%E5%A4%A7%E5%9C%B0%E9%9C%87?oldid=96197062",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%97%9C%E6%9D%B1%E5%A4%A7%E5%9C%B0%E9%9C%87?oldid=96197062"
     }
   },
   {
-    "en": {
-      "title": "Shōwa financial crisis",
-      "link": "https://en.wikipedia.org/wiki/Sh%C5%8Dwa_financial_crisis",
-      "revision": "1350786238",
-      "paragraphs": [
-        {
-          "text": "In March 1927 the finance minister told the Diet that a Tokyo bank had failed before it had actually suspended payments. Depositors hurried to withdraw savings. Even a bank with sound long-term loans could run out of ready cash if too many customers arrived together.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Bank of Taiwan was heavily exposed to the Suzuki trading firm. When the Privy Council rejected an emergency measure to support the bank, Wakatsuki’s cabinet resigned. Its successor declared a payment moratorium, buying time to restore confidence.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "昭和金融恐慌",
-      "link": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%92%8C%E9%87%91%E8%9E%8D%E6%81%90%E6%85%8C",
-      "revision": "96163098",
-      "paragraphs": [
-        {
-          "text": "1927年三月，東京一間銀行尚未停止付款，大藏大臣已在議會聲稱該行倒閉。存戶爭相提款。即使銀行的長期貸款可以收回，存戶若同時擠提，銀行也可能出現現金短缺。",
-          "breakBefore": false
-        },
-        {
-          "text": "台灣銀行曾向鈴木商店貸出巨款，因而陷入危機。樞密院否決援助該行的緊急措施後，若槻內閣辭職。繼任內閣頒布延期付款令，爭取時間恢復存戶信心。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "昭和金融恐慌",
-      "link": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%92%8C%E9%87%91%E8%9E%8D%E6%81%90%E6%85%8C",
-      "revision": "96163098",
-      "paragraphs": [
-        {
-          "text": "1927年三月，东京一间银行尚未停止付款，大藏大臣已在议会声称该行倒闭。存户争相提款。即使银行的长期贷款可以收回，存户若同时挤提，银行也可能出现现金短缺。",
-          "breakBefore": false
-        },
-        {
-          "text": "台湾银行曾向铃木商店贷出巨款，因而陷入危机。枢密院否决援助该行的紧急措施后，若槻内阁辞职。继任内阁颁布延期付款令，争取时间恢复存户信心。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Shōwa financial crisis",
+    "paragraphs": [
+      {
+        "en": "In March 1927 the finance minister told the Diet that a Tokyo bank had failed before it had actually suspended payments. Depositors hurried to withdraw savings. Even a bank with sound long-term loans could run out of ready cash if too many customers arrived together.",
+        "zh-HK": "1927年三月，東京一間銀行尚未停止付款，大藏大臣已在議會聲稱該行倒閉。存戶爭相提款。即使銀行的長期貸款可以收回，存戶若同時擠提，銀行也可能出現現金短缺。",
+        "zh-CN": "1927年三月，东京一间银行尚未停止付款，大藏大臣已在议会声称该行倒闭。存户争相提款。即使银行的长期贷款可以收回，存户若同时挤提，银行也可能出现现金短缺。"
+      },
+      {
+        "en": "The Bank of Taiwan was heavily exposed to the Suzuki trading firm. When the Privy Council rejected an emergency measure to support the bank, Wakatsuki’s cabinet resigned. Its successor declared a payment moratorium, buying time to restore confidence.",
+        "zh-HK": "台灣銀行曾向鈴木商店貸出巨款，因而陷入危機。樞密院否決援助該行的緊急措施後，若槻內閣辭職。繼任內閣頒布延期付款令，爭取時間恢復存戶信心。",
+        "zh-CN": "台湾银行曾向铃木商店贷出巨款，因而陷入危机。枢密院否决援助该行的紧急措施后，若槻内阁辞职。继任内阁颁布延期付款令，争取时间恢复存户信心。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Sh%C5%8Dwa_financial_crisis?oldid=1350786238",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%92%8C%E9%87%91%E8%9E%8D%E6%81%90%E6%85%8C?oldid=96163098",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%92%8C%E9%87%91%E8%9E%8D%E6%81%90%E6%85%8C?oldid=96163098"
     }
   }
 ]

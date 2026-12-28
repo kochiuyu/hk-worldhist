@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "First Moroccan Crisis",
-      "link": "https://en.wikipedia.org/wiki/First_Moroccan_Crisis",
-      "revision": "1370619540",
-      "paragraphs": [
-        {
-          "text": "France gained British support for its ambitions in Morocco in return for accepting Britain’s position in Egypt. In March 1905 Kaiser Wilhelm II visited Tangier and proclaimed support for Moroccan independence. By insisting on an international conference Germany hoped to demonstrate that Britain would abandon France under pressure.",
-          "breakBefore": false
-        },
-        {
-          "text": "At Algeciras in 1906 the powers upheld formal Moroccan sovereignty but gave France and Spain important policing roles. Britain supported France. Germany had secured a conference at the cost of demonstrating how few powers shared its aims.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "第一次摩洛哥危機",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%91%A9%E6%B4%9B%E5%93%A5%E5%8D%B1%E6%A9%9F",
-      "revision": "95949904",
-      "paragraphs": [
-        {
-          "text": "法國承認英國在埃及的地位，換取英國支持法國在摩洛哥擴展勢力。1905年三月，德皇威廉二世到訪丹吉爾，表示支持摩洛哥獨立。德國堅持召開國際會議，希望證明英國受壓便會放棄法國。",
-          "breakBefore": false
-        },
-        {
-          "text": "1906年列強在阿爾赫西拉斯開會，名義上維護摩洛哥主權，實際上讓法國和西班牙在警務方面擔當要角。英國支持法國。德國雖促成會議，卻暴露了自己缺乏外交支持的處境。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "第一次摩洛哥危机",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%91%A9%E6%B4%9B%E5%93%A5%E5%8D%B1%E6%A9%9F",
-      "revision": "95949904",
-      "paragraphs": [
-        {
-          "text": "法国承认英国在埃及的地位，换取英国支持法国在摩洛哥扩展势力。1905年三月，德皇威廉二世到访丹吉尔，表示支持摩洛哥独立。德国坚持召开国际会议，希望证明英国受压便会放弃法国。",
-          "breakBefore": false
-        },
-        {
-          "text": "1906年列强在阿尔赫西拉斯开会，名义上维护摩洛哥主权，实际上让法国和西班牙在警务方面担当要角。英国支持法国。德国虽促成会议，却暴露了自己缺乏外交支持的处境。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "First Moroccan Crisis",
+    "paragraphs": [
+      {
+        "en": "France gained British support for its ambitions in Morocco in return for accepting Britain’s position in Egypt. In March 1905 Kaiser Wilhelm II visited Tangier and proclaimed support for Moroccan independence. By insisting on an international conference Germany hoped to demonstrate that Britain would abandon France under pressure.",
+        "zh-HK": "法國承認英國在埃及的地位，換取英國支持法國在摩洛哥擴展勢力。1905年三月，德皇威廉二世到訪丹吉爾，表示支持摩洛哥獨立。德國堅持召開國際會議，希望證明英國受壓便會放棄法國。",
+        "zh-CN": "法国承认英国在埃及的地位，换取英国支持法国在摩洛哥扩展势力。1905年三月，德皇威廉二世到访丹吉尔，表示支持摩洛哥独立。德国坚持召开国际会议，希望证明英国受压便会放弃法国。"
+      },
+      {
+        "en": "At Algeciras in 1906 the powers upheld formal Moroccan sovereignty but gave France and Spain important policing roles. Britain supported France. Germany had secured a conference at the cost of demonstrating how few powers shared its aims.",
+        "zh-HK": "1906年列強在阿爾赫西拉斯開會，名義上維護摩洛哥主權，實際上讓法國和西班牙在警務方面擔當要角。英國支持法國。德國雖促成會議，卻暴露了自己缺乏外交支持的處境。",
+        "zh-CN": "1906年列强在阿尔赫西拉斯开会，名义上维护摩洛哥主权，实际上让法国和西班牙在警务方面担当要角。英国支持法国。德国虽促成会议，却暴露了自己缺乏外交支持的处境。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/First_Moroccan_Crisis?oldid=1370619540",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%91%A9%E6%B4%9B%E5%93%A5%E5%8D%B1%E6%A9%9F?oldid=95949904",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%91%A9%E6%B4%9B%E5%93%A5%E5%8D%B1%E6%A9%9F?oldid=95949904"
     }
   },
   {
-    "en": {
-      "title": "Agadir Crisis",
-      "link": "https://en.wikipedia.org/wiki/Agadir_Crisis",
-      "revision": "1378824776",
-      "paragraphs": [
-        {
-          "text": "In 1911 French troops entered Fez during a revolt. Germany sent the gunboat Panther to Agadir, ostensibly to protect German interests. British ministers feared that Germany might obtain an Atlantic naval base near routes to the Mediterranean. Lloyd George publicly warned that Britain expected to be consulted.",
-          "breakBefore": false
-        },
-        {
-          "text": "Germany accepted French predominance in Morocco in exchange for territory in French Equatorial Africa. France established a protectorate in 1912. The bargain enlarged German possessions in central Africa, but the gunboat threat reinforced British fears about German intentions.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "第二次摩洛哥危機",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%91%A9%E6%B4%9B%E5%93%A5%E5%8D%B1%E6%A9%9F",
-      "revision": "95949905",
-      "paragraphs": [
-        {
-          "text": "1911年摩洛哥發生叛亂，法軍開入非斯。德國以保護本國利益為由，派遣炮艦「豹號」前往阿加迪爾。英國大臣擔心德國在通往地中海的航線附近取得大西洋海軍基地，財相勞合佐治公開警告各國須先諮詢英國。",
-          "breakBefore": false
-        },
-        {
-          "text": "德國接受法國在摩洛哥的優勢，換取法屬赤道非洲部分土地。1912年摩洛哥成為法國的保護國。德國雖擴大了在非洲中部的領地，炮艦威嚇卻加深了英國的疑慮。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "第二次摩洛哥危机",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%91%A9%E6%B4%9B%E5%93%A5%E5%8D%B1%E6%A9%9F",
-      "revision": "95949905",
-      "paragraphs": [
-        {
-          "text": "1911年摩洛哥发生叛乱，法军开入非斯。德国以保护本国利益为由，派遣炮舰「豹号」前往阿加迪尔。英国大臣担心德国在通往地中海的航线附近取得大西洋海军基地，财相劳合佐治公开警告各国须先咨询英国。",
-          "breakBefore": false
-        },
-        {
-          "text": "德国接受法国在摩洛哥的优势，换取法属赤道非洲部分土地。1912年摩洛哥成为法国的保护国。德国虽扩大了在非洲中部的领地，炮舰威吓却加深了英国的疑虑。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Agadir Crisis",
+    "paragraphs": [
+      {
+        "en": "In 1911 French troops entered Fez during a revolt. Germany sent the gunboat Panther to Agadir, ostensibly to protect German interests. British ministers feared that Germany might obtain an Atlantic naval base near routes to the Mediterranean. Lloyd George publicly warned that Britain expected to be consulted.",
+        "zh-HK": "1911年摩洛哥發生叛亂，法軍開入非斯。德國以保護本國利益為由，派遣炮艦「豹號」前往阿加迪爾。英國大臣擔心德國在通往地中海的航線附近取得大西洋海軍基地，財相勞合佐治公開警告各國須先諮詢英國。",
+        "zh-CN": "1911年摩洛哥发生叛乱，法军开入非斯。德国以保护本国利益为由，派遣炮舰「豹号」前往阿加迪尔。英国大臣担心德国在通往地中海的航线附近取得大西洋海军基地，财相劳合佐治公开警告各国须先咨询英国。"
+      },
+      {
+        "en": "Germany accepted French predominance in Morocco in exchange for territory in French Equatorial Africa. France established a protectorate in 1912. The bargain enlarged German possessions in central Africa, but the gunboat threat reinforced British fears about German intentions.",
+        "zh-HK": "德國接受法國在摩洛哥的優勢，換取法屬赤道非洲部分土地。1912年摩洛哥成為法國的保護國。德國雖擴大了在非洲中部的領地，炮艦威嚇卻加深了英國的疑慮。",
+        "zh-CN": "德国接受法国在摩洛哥的优势，换取法属赤道非洲部分土地。1912年摩洛哥成为法国的保护国。德国虽扩大了在非洲中部的领地，炮舰威吓却加深了英国的疑虑。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Agadir_Crisis?oldid=1378824776",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%91%A9%E6%B4%9B%E5%93%A5%E5%8D%B1%E6%A9%9F?oldid=95949905",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%91%A9%E6%B4%9B%E5%93%A5%E5%8D%B1%E6%A9%9F?oldid=95949905"
     }
   }
 ]

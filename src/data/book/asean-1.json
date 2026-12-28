@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "French Indochina",
-      "link": "https://en.wikipedia.org/wiki/French_Indochina",
-      "revision": "1393311947",
-      "paragraphs": [
-        {
-          "text": "In 1887 France grouped Cochinchina, Annam, Tonkin and Cambodia in the Indochinese Union. Laos followed in 1893. The administration could coordinate customs and revenue while retaining different arrangements for each territory. The Vietnamese emperor in Huế remained on the throne under French supervision.",
-          "breakBefore": false
-        },
-        {
-          "text": "Monopolies over salt, alcohol and opium raised revenue for the colonial state. A limited school system trained clerks who could compare French claims about liberty with the restrictions they experienced. Newspapers and study associations helped turn such comparisons into political arguments.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "法屬印度支那",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%B1%AC%E5%8D%B0%E5%BA%A6%E6%94%AF%E9%82%A3",
-      "revision": "96240303",
-      "paragraphs": [
-        {
-          "text": "1887年法國把交趾支那、安南、東京（越南北部）和柬埔寨組成印度支那聯邦，老撾於1893年加入。法國統籌關稅和財政，各地管治方式仍有區別。順化的越南皇帝在法國監督下保留帝位。",
-          "breakBefore": false
-        },
-        {
-          "text": "殖民政府靠食鹽、酒和鴉片專賣增加收入。受教育的機會有限，但學校培養的文員可以把法國提倡的自由與親身受到的限制相比較。他們透過報刊和學會，把這種反思化為政治主張。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "法属印度支那",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%B1%AC%E5%8D%B0%E5%BA%A6%E6%94%AF%E9%82%A3",
-      "revision": "96240303",
-      "paragraphs": [
-        {
-          "text": "1887年法国把交趾支那、安南、东京（越南北部）和柬埔寨组成印度支那联邦，老挝于1893年加入。法国统筹关税和财政，各地管治方式仍有区别。顺化的越南皇帝在法国监督下保留帝位。",
-          "breakBefore": false
-        },
-        {
-          "text": "殖民政府靠食盐、酒和鸦片专卖增加收入。受教育的机会有限，但学校培养的文员可以把法国提倡的自由与亲身受到的限制相比较。他们透过报刊和学会，把这种反思化为政治主张。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "French Indochina",
+    "paragraphs": [
+      {
+        "en": "In 1887 France grouped Cochinchina, Annam, Tonkin and Cambodia in the Indochinese Union. Laos followed in 1893. The administration could coordinate customs and revenue while retaining different arrangements for each territory. The Vietnamese emperor in Huế remained on the throne under French supervision.",
+        "zh-HK": "1887年法國把交趾支那、安南、東京（越南北部）和柬埔寨組成印度支那聯邦，老撾於1893年加入。法國統籌關稅和財政，各地管治方式仍有區別。順化的越南皇帝在法國監督下保留帝位。",
+        "zh-CN": "1887年法国把交趾支那、安南、东京（越南北部）和柬埔寨组成印度支那联邦，老挝于1893年加入。法国统筹关税和财政，各地管治方式仍有区别。顺化的越南皇帝在法国监督下保留帝位。"
+      },
+      {
+        "en": "Monopolies over salt, alcohol and opium raised revenue for the colonial state. A limited school system trained clerks who could compare French claims about liberty with the restrictions they experienced. Newspapers and study associations helped turn such comparisons into political arguments.",
+        "zh-HK": "殖民政府靠食鹽、酒和鴉片專賣增加收入。受教育的機會有限，但學校培養的文員可以把法國提倡的自由與親身受到的限制相比較。他們透過報刊和學會，把這種反思化為政治主張。",
+        "zh-CN": "殖民政府靠食盐、酒和鸦片专卖增加收入。受教育的机会有限，但学校培养的文员可以把法国提倡的自由与亲身受到的限制相比较。他们透过报刊和学会，把这种反思化为政治主张。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/French_Indochina?oldid=1393311947",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%B1%AC%E5%8D%B0%E5%BA%A6%E6%94%AF%E9%82%A3?oldid=96240303",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%B1%AC%E5%8D%B0%E5%BA%A6%E6%94%AF%E9%82%A3?oldid=96240303"
     }
   },
   {
-    "en": {
-      "title": "Dutch East Indies",
-      "link": "https://en.wikipedia.org/wiki/Dutch_East_Indies",
-      "revision": "1393159721",
-      "paragraphs": [
-        {
-          "text": "The Dutch East Indies contained hundreds of language communities. Steamship routes serving plantations and mines moved workers between islands. Malay, already widely used in trade, allowed a newspaper printed in one port to find readers in another. Students from different regions met in colonial schools.",
-          "breakBefore": false
-        },
-        {
-          "text": "In the Youth Pledge of 1928 activists affirmed a common Indonesian homeland, nation and language. The colonial census of 1930 still classified inhabitants in separate categories. The political achievement of the movement lay in persuading people to imagine a shared future across those divisions.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "荷屬東印度",
-      "link": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6",
-      "revision": "95418957",
-      "paragraphs": [
-        {
-          "text": "荷屬東印度境內語言繁多。服務種植園和礦場的汽船航線，也把工人送往不同島嶼。馬來語早已通行於商界，一地出版的報章可在別處找到讀者。殖民地學校又讓各區學生相識。",
-          "breakBefore": false
-        },
-        {
-          "text": "1928年青年代表發表《青年誓言》，認同一個祖國、一個民族和共同的印尼語。1930年殖民政府的人口普查仍把居民分列為不同群體。民族運動的成就在於說服人們跨越這些界別，共同建設印尼。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "荷属东印度",
-      "link": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6",
-      "revision": "95418957",
-      "paragraphs": [
-        {
-          "text": "荷属东印度境内语言繁多。服务种植园和矿场的汽船航线，也把工人送往不同岛屿。马来语早已通行于商界，一地出版的报章可在别处找到读者。殖民地学校又让各区学生相识。",
-          "breakBefore": false
-        },
-        {
-          "text": "1928年青年代表发表《青年誓言》，认同一个祖国、一个民族和共同的印尼语。1930年殖民政府的人口普查仍把居民分列为不同群体。民族运动的成就在于说服人们跨越这些界别，共同建设印尼。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Dutch East Indies",
+    "paragraphs": [
+      {
+        "en": "The Dutch East Indies contained hundreds of language communities. Steamship routes serving plantations and mines moved workers between islands. Malay, already widely used in trade, allowed a newspaper printed in one port to find readers in another. Students from different regions met in colonial schools.",
+        "zh-HK": "荷屬東印度境內語言繁多。服務種植園和礦場的汽船航線，也把工人送往不同島嶼。馬來語早已通行於商界，一地出版的報章可在別處找到讀者。殖民地學校又讓各區學生相識。",
+        "zh-CN": "荷属东印度境内语言繁多。服务种植园和矿场的汽船航线，也把工人送往不同岛屿。马来语早已通行于商界，一地出版的报章可在别处找到读者。殖民地学校又让各区学生相识。"
+      },
+      {
+        "en": "In the Youth Pledge of 1928 activists affirmed a common Indonesian homeland, nation and language. The colonial census of 1930 still classified inhabitants in separate categories. The political achievement of the movement lay in persuading people to imagine a shared future across those divisions.",
+        "zh-HK": "1928年青年代表發表《青年誓言》，認同一個祖國、一個民族和共同的印尼語。1930年殖民政府的人口普查仍把居民分列為不同群體。民族運動的成就在於說服人們跨越這些界別，共同建設印尼。",
+        "zh-CN": "1928年青年代表发表《青年誓言》，认同一个祖国、一个民族和共同的印尼语。1930年殖民政府的人口普查仍把居民分列为不同群体。民族运动的成就在于说服人们跨越这些界别，共同建设印尼。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Dutch_East_Indies?oldid=1393159721",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6?oldid=95418957",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6?oldid=95418957"
     }
   }
 ]

@@ -126,7 +126,7 @@
     },
     "alt": {
       "en": "Sadat and Begin shake hands with Carter standing between them.",
-      "zh-HK": "薩達特與貝京握手，卡特站在兩人之間。",
+      "zh-HK": "沙達與貝京握手，卡特站在兩人之間。",
       "zh-CN": "萨达特与贝京握手，卡特站在两人之间。"
     },
     "licence": "Public domain",
@@ -331,8 +331,8 @@
     },
     "alt": {
       "en": "Sukarno reads from a sheet at a microphone with Hatta and others beside him.",
-      "zh-HK": "蘇卡諾向咪高峰宣讀文件，哈達等人站在身旁。",
-      "zh-CN": "苏卡诺向咪高峰宣读文件，哈达等人站在身旁。"
+      "zh-HK": "蘇加諾向咪高峰宣讀文件，哈達等人站在身旁。",
+      "zh-CN": "苏加诺向咪高峰宣读文件，哈达等人站在身旁。"
     },
     "credit": "Frans Mendur",
     "licence": "Public domain",
@@ -370,7 +370,7 @@
     "alt": {
       "en": "Chamberlain, Daladier, Hitler, Mussolini and Ciano pose together in a line.",
       "zh-HK": "張伯倫、達拉第、希特拉、墨索里尼和齊亞諾並排合照。",
-      "zh-CN": "张伯伦、达拉第、希特拉、墨索里尼和齐亚诺并排合照。"
+      "zh-CN": "张伯伦、达拉第、希特勒、墨索里尼和齐亚诺并排合照。"
     },
     "credit": "Bundesarchiv, Bild 183-R69173",
     "licence": "CC BY-SA 3.0 DE",
@@ -388,8 +388,8 @@
     },
     "alt": {
       "en": "Attlee, Truman and Stalin sit in a row in front of the cameras.",
-      "zh-HK": "艾德禮、杜魯門及史達林在鏡頭前並排就座。",
-      "zh-CN": "艾德礼、杜鲁门及史达林在镜头前并排就座。"
+      "zh-HK": "艾德禮、杜魯門及史太林在鏡頭前並排就座。",
+      "zh-CN": "艾德礼、杜鲁门及斯大林在镜头前并排就座。"
     },
     "credit": "Official photographer, US Department of Energy collection",
     "licence": "Public domain",
@@ -402,8 +402,8 @@
     "id": "case-cuba",
     "title": {
       "en": "Stalin’s monument in Budapest after 23 October 1956",
-      "zh-HK": "1956年10月23日後布達佩斯的史達林紀念像",
-      "zh-CN": "1956年10月23日后布达佩斯的史达林纪念像"
+      "zh-HK": "1956年10月23日後布達佩斯的史太林紀念像",
+      "zh-CN": "1956年10月23日后布达佩斯的斯大林纪念像"
     },
     "alt": {
       "en": "Only the boots remain on a high plinth. A ladder leans against it.",
@@ -484,7 +484,7 @@
     "alt": {
       "en": "An aerial view shows tightly packed shelters for displaced Baluba families.",
       "zh-HK": "航拍照顯示流離失所的巴盧巴家庭居所密集排列。",
-      "zh-CN": "航拍照显示流离失所的巴卢巴家庭居所密集排列。"
+      "zh-CN": "航拍照显示流离失所的巴卢巴家庭住所密集排列。"
     },
     "credit": "Unknown photographer",
     "licence": "Public domain",
@@ -535,13 +535,13 @@
     "id": "case-health",
     "title": {
       "en": "The first Web server on display at CERN, 2005",
-      "zh-HK": "2005年歐洲核子研究中心展出的首部萬維網伺服器",
-      "zh-CN": "2005年欧洲核子研究中心展出的首部万维网伺服器"
+      "zh-HK": "2005年歐洲核子研究組織展出的首部萬維網伺服器",
+      "zh-CN": "2005年欧洲核子研究组织展出的首部万维网伺服器"
     },
     "alt": {
       "en": "A black NeXT computer on display beside documents and a keyboard.",
       "zh-HK": "展出的黑色NeXT電腦旁有文件及鍵盤。",
-      "zh-CN": "展出的黑色NeXT电脑旁有文件及键盘。"
+      "zh-CN": "展出的黑色NeXT计算机旁有文件及键盘。"
     },
     "credit": "Coolcaesar",
     "licence": "CC BY-SA 3.0",

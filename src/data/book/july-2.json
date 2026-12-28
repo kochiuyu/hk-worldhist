@@ -1,113 +1,49 @@
 [
   {
-    "en": {
-      "title": "Anglo-German naval arms race",
-      "link": "https://en.wikipedia.org/wiki/Anglo-German_naval_arms_race",
-      "revision": "1392558016",
-      "paragraphs": [
-        {
-          "text": "Admiral Tirpitz argued that Germany could deter a stronger enemy by building a fleet capable of inflicting unacceptable losses. The second German Navy Law of 1900 enlarged the projected battle fleet. Its bases lay close to Britain across the North Sea.",
-          "breakBefore": false
-        },
-        {
-          "text": "Britain depended on imported food and overseas trade. Even a smaller fleet concentrated near British waters could threaten those routes while British ships were scattered worldwide. Agreements with Japan and France made it easier for Britain to shift warships towards home waters, frustrating German hopes of diplomatic leverage.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "英德海軍造艦競賽",
-      "link": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%BE%B7%E6%B5%B7%E8%BB%8D%E9%80%A0%E8%89%A6%E7%AB%B6%E8%B3%BD",
-      "revision": "95985173",
-      "paragraphs": [
-        {
-          "text": "德國海軍大臣提爾皮茨認為，只要艦隊足以令強敵付出難以承受的代價，便可嚇阻對方。1900年德國通過第二次海軍法，擴大造艦計劃。德國海軍基地與英國僅隔北海。",
-          "breakBefore": false
-        },
-        {
-          "text": "英國倚賴糧食進口和海外貿易，軍艦卻分散全球。較小的艦隊若集中在英國近海，也足以威脅航線。英國與日本和法國達成協議後，較易調動軍艦回防，德國藉擴軍爭取外交優勢的打算因而受挫。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "英德海军造舰竞赛",
-      "link": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%BE%B7%E6%B5%B7%E8%BB%8D%E9%80%A0%E8%89%A6%E7%AB%B6%E8%B3%BD",
-      "revision": "95985173",
-      "paragraphs": [
-        {
-          "text": "德国海军大臣提尔皮茨认为，只要舰队足以令强敌付出难以承受的代价，便可吓阻对方。1900年德国通过第二次海军法，扩大造舰计划。德国海军基地与英国仅隔北海。",
-          "breakBefore": false
-        },
-        {
-          "text": "英国倚赖粮食进口和海外贸易，军舰却分散全球。较小的舰队若集中在英国近海，也足以威胁航线。英国与日本和法国达成协议后，较易调动军舰回防，德国藉扩军争取外交优势的打算因而受挫。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Anglo-German naval arms race",
+    "paragraphs": [
+      {
+        "en": "Admiral Tirpitz argued that Germany could deter a stronger enemy by building a fleet capable of inflicting unacceptable losses. The second German Navy Law of 1900 enlarged the projected battle fleet. Its bases lay close to Britain across the North Sea.",
+        "zh-HK": "德國海軍大臣替爾匹次認為，只要艦隊足以令強敵付出難以承受的代價，便可嚇阻對方。1900年德國通過第二次海軍法，擴大造艦計劃。德國海軍基地與英國僅隔北海。",
+        "zh-CN": "德国海军大臣提尔皮茨认为，只要舰队足以令强敌付出难以承受的代价，便可吓阻对方。1900年德国通过第二次海军法，扩大造舰计划。德国海军基地与英国仅隔北海。"
+      },
+      {
+        "en": "Britain depended on imported food and overseas trade. Even a smaller fleet concentrated near British waters could threaten those routes while British ships were scattered worldwide. Agreements with Japan and France made it easier for Britain to shift warships towards home waters, frustrating German hopes of diplomatic leverage.",
+        "zh-HK": "英國倚賴糧食進口和海外貿易，軍艦卻分散全球。較小的艦隊若集中在英國近海，也足以威脅航線。英國與日本和法國達成協議後，較易調動軍艦回防，德國藉擴軍爭取外交優勢的打算因而受挫。",
+        "zh-CN": "英国倚赖粮食进口和海外贸易，军舰却分散全球。较小的舰队若集中在英国近海，也足以威胁航线。英国与日本和法国达成协议后，较易调动军舰回防，德国藉扩军争取外交优势的打算因而受挫。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Anglo-German_naval_arms_race?oldid=1392558016",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%BE%B7%E6%B5%B7%E8%BB%8D%E9%80%A0%E8%89%A6%E7%AB%B6%E8%B3%BD?oldid=95985173",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%BE%B7%E6%B5%B7%E8%BB%8D%E9%80%A0%E8%89%A6%E7%AB%B6%E8%B3%BD?oldid=95985173"
     }
   },
   {
-    "en": {
-      "title": "HMS Dreadnought (1906)",
-      "link": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)",
-      "revision": "1388854430",
-      "paragraphs": [
-        {
-          "text": "Britain launched HMS Dreadnought in 1906. A uniform battery of heavy guns made long-range fire easier to direct, and steam turbines increased speed. Earlier battleships retained military uses, but admirals now compared fleets increasingly by counting ships of the new type.",
-          "breakBefore": false
-        },
-        {
-          "text": "Germany could compete from a starting point at which Britain possessed only a small lead in modern ships. Britain responded by ordering more. During the naval scare of 1909 campaigners pressed the government to spend money on vessels that would take years to complete.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.iwm.org.uk/history/the-naval-race-between-britain-and-germany-before-the-first-world-war",
-        "label": "Imperial War Museums on the naval race"
+    "topic": "HMS Dreadnought (1906)",
+    "paragraphs": [
+      {
+        "en": "Britain launched HMS Dreadnought in 1906. A uniform battery of heavy guns made long-range fire easier to direct, and steam turbines increased speed. Earlier battleships retained military uses, but admirals now compared fleets increasingly by counting ships of the new type.",
+        "zh-HK": "1906年英國「無畏號」戰艦下水。主炮口徑統一，便於指揮遠距離射擊，蒸汽渦輪機則提高航速。舊式戰艦仍有用途，但各國海軍將領愈來愈重視以新式戰艦數量衡量實力。",
+        "zh-CN": "1906年英国「无畏号」战舰下水。主炮口径统一，便于指挥远距离射击，蒸汽涡轮机则提高航速。旧式战舰仍有用途，但各国海军将领愈来愈重视以新式战舰数量衡量实力。"
+      },
+      {
+        "en": "Germany could compete from a starting point at which Britain possessed only a small lead in modern ships. Britain responded by ordering more. During the naval scare of 1909 campaigners pressed the government to spend money on vessels that would take years to complete.",
+        "zh-HK": "英國在新式軍艦數目上僅稍為領先，德國有機會迎頭趕上。英國於是增訂戰艦。1909年英國出現海軍恐慌，民間團體促請政府立即撥款，以免數年後新艦落成時已落後於人。",
+        "zh-CN": "英国在新式军舰数量上仅稍为领先，德国有机会迎头赶上。英国于是增订战舰。1909年英国出现海军恐慌，民间团体促请政府立即拨款，以免数年后新舰落成时已落后于人。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)?oldid=1388854430",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%97%A0%E7%95%8F%E5%8F%B7%E6%88%98%E5%88%97%E8%88%B0?oldid=91418040",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%97%A0%E7%95%8F%E5%8F%B7%E6%88%98%E5%88%97%E8%88%B0?oldid=91418040"
     },
-    "zh-HK": {
-      "title": "無畏號戰艦",
-      "link": "https://zh.wikipedia.org/wiki/%E6%97%A0%E7%95%8F%E5%8F%B7%E6%88%98%E5%88%97%E8%88%B0",
-      "revision": "91418040",
-      "paragraphs": [
-        {
-          "text": "1906年英國「無畏號」戰艦下水。主炮口徑統一，便於指揮遠距離射擊，蒸汽渦輪機則提高航速。舊式戰艦仍有用途，但各國海軍將領愈來愈重視以新式戰艦數量衡量實力。",
-          "breakBefore": false
-        },
-        {
-          "text": "英國在新式軍艦數目上僅稍為領先，德國有機會迎頭趕上。英國於是增訂戰艦。1909年英國出現海軍恐慌，民間團體促請政府立即撥款，以免數年後新艦落成時已落後於人。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.iwm.org.uk/history/the-naval-race-between-britain-and-germany-before-the-first-world-war",
-        "label": "帝國戰爭博物館論英德海軍競賽"
-      }
-    },
-    "zh-CN": {
-      "title": "无畏号战舰",
-      "link": "https://zh.wikipedia.org/wiki/%E6%97%A0%E7%95%8F%E5%8F%B7%E6%88%98%E5%88%97%E8%88%B0",
-      "revision": "91418040",
-      "paragraphs": [
-        {
-          "text": "1906年英国「无畏号」战舰下水。主炮口径统一，便于指挥远距离射击，蒸汽涡轮机则提高航速。旧式战舰仍有用途，但各国海军将领愈来愈重视以新式战舰数量衡量实力。",
-          "breakBefore": false
-        },
-        {
-          "text": "英国在新式军舰数目上仅稍为领先，德国有机会迎头赶上。英国于是增订战舰。1909年英国出现海军恐慌，民间团体促请政府立即拨款，以免数年后新舰落成时已落后于人。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.iwm.org.uk/history/the-naval-race-between-britain-and-germany-before-the-first-world-war",
-        "label": "帝国战争博物馆论英德海军竞赛"
+    "document": {
+      "link": "https://www.iwm.org.uk/history/the-naval-race-between-britain-and-germany-before-the-first-world-war",
+      "label": {
+        "en": "Imperial War Museums on the naval race",
+        "zh-HK": "帝國戰爭博物館論英德海軍競賽",
+        "zh-CN": "帝国战争博物馆论英德海军竞赛"
       }
     }
   }

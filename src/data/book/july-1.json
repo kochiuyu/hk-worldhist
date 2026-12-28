@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Triple Alliance (1882)",
-      "link": "https://en.wikipedia.org/wiki/Triple_Alliance_(1882)",
-      "revision": "1392956208",
-      "paragraphs": [
-        {
-          "text": "Bismarck feared that France would find allies to help recover Alsace and part of Lorraine, lost to Germany in 1871. The Dual Alliance with Austria-Hungary in 1879 provided support against a Russian attack. Italy, angered by France’s occupation of Tunisia, joined the two powers in the Triple Alliance of 1882.",
-          "breakBefore": false
-        },
-        {
-          "text": "Italy also disputed Austrian rule over Italian-speaking territories. In 1914 Rome argued that the defensive obligations of the alliance did not apply to Austria-Hungary’s attack on Serbia. It remained neutral until joining the opposing side in 1915.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "三國同盟",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F",
-      "revision": "95951010",
-      "paragraphs": [
-        {
-          "text": "法國於1871年割讓阿爾薩斯和洛林部分地區予德國。俾斯麥擔心法國結交盟友，伺機收復失地。1879年德奧同盟規定一方受俄國攻擊時，另一方須支援。意大利不滿法國佔領突尼斯，於1882年與德奧締結三國同盟。",
-          "breakBefore": false
-        },
-        {
-          "text": "意大利同時不滿奧匈帝國管治部分意大利語地區。1914年奧匈進攻塞爾維亞，意大利認為行動超出防禦性同盟的義務，先保持中立，至1915年加入敵方陣營。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "三国同盟",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F",
-      "revision": "95951010",
-      "paragraphs": [
-        {
-          "text": "法国于1871年割让阿尔萨斯和洛林部分地区予德国。俾斯麦担心法国结交盟友，伺机收复失地。1879年德奥同盟规定一方受俄国攻击时，另一方须支援。意大利不满法国占领突尼斯，于1882年与德奥缔结三国同盟。",
-          "breakBefore": false
-        },
-        {
-          "text": "意大利同时不满奥匈帝国管治部分意大利语地区。1914年奥匈进攻塞尔维亚，意大利认为行动超出防御性同盟的义务，先保持中立，至1915年加入敌方阵营。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Triple Alliance (1882)",
+    "paragraphs": [
+      {
+        "en": "Bismarck feared that France would find allies to help recover Alsace and part of Lorraine, lost to Germany in 1871. The Dual Alliance with Austria-Hungary in 1879 provided support against a Russian attack. Italy, angered by France’s occupation of Tunisia, joined the two powers in the Triple Alliance of 1882.",
+        "zh-HK": "法國於1871年割讓阿爾薩斯和洛林部分地區予德國。俾斯麥擔心法國結交盟友，伺機收復失地。1879年德奧同盟規定一方受俄國攻擊時，另一方須支援。意大利不滿法國佔領突尼斯，於1882年與德奧締結三國同盟。",
+        "zh-CN": "法国于1871年割让阿尔萨斯和洛林部分地区予德国。俾斯麦担心法国结交盟友，伺机收复失地。1879年德奥同盟规定一方受俄国攻击时，另一方须支援。意大利不满法国占领突尼斯，于1882年与德奥缔结三国同盟。"
+      },
+      {
+        "en": "Italy also disputed Austrian rule over Italian-speaking territories. In 1914 Rome argued that the defensive obligations of the alliance did not apply to Austria-Hungary’s attack on Serbia. It remained neutral until joining the opposing side in 1915.",
+        "zh-HK": "意大利同時不滿奧匈帝國管治部分意大利語地區。1914年奧匈進攻塞爾維亞，意大利認為行動超出防禦性同盟的義務，先保持中立，至1915年加入敵方陣營。",
+        "zh-CN": "意大利同时不满奥匈帝国管治部分意大利语地区。1914年奥匈进攻塞尔维亚，意大利认为行动超出防御性同盟的义务，先保持中立，至1915年加入敌方阵营。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Triple_Alliance_(1882)?oldid=1392956208",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F?oldid=95951010",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F?oldid=95951010"
     }
   },
   {
-    "en": {
-      "title": "Triple Entente",
-      "link": "https://en.wikipedia.org/wiki/Triple_Entente",
-      "revision": "1386281004",
-      "paragraphs": [
-        {
-          "text": "After Germany let its Reinsurance Treaty with Russia lapse in 1890, France and Russia drew closer and formed a military alliance. Britain settled colonial disputes with France in 1904 and with Russia in 1907. These arrangements together became known as the Triple Entente.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Anglo-Russian agreement dealt with Persia, Afghanistan and Tibet. It contained no automatic British promise to fight Germany. Yet cooperation allowed British and French officers to plan together. By 1914 staying out of war risked disappointing a partner whose strategy relied increasingly on British support.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "三國協約",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%8D%94%E7%B4%84",
-      "revision": "95950142",
-      "paragraphs": [
-        {
-          "text": "1890年德國沒有與俄國續訂《再保險條約》，法俄遂逐漸接近，結成軍事同盟。英國先後於1904及1907年與法、俄解決殖民地爭端。這些安排合稱「三國協約」。",
-          "breakBefore": false
-        },
-        {
-          "text": "英俄協約處理波斯、阿富汗和西藏問題，英國並無承諾一旦開戰便自動對德作戰。不過英法軍官已可共同籌劃軍事部署。至1914年，法國的戰略愈來愈倚重英國支援，英國若置身事外，便可能失信於夥伴。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "三国协约",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%8D%94%E7%B4%84",
-      "revision": "95950142",
-      "paragraphs": [
-        {
-          "text": "1890年德国没有与俄国续订《再保险条约》，法俄遂逐渐接近，结成军事同盟。英国先后于1904及1907年与法、俄解决殖民地争端。这些安排合称「三国协约」。",
-          "breakBefore": false
-        },
-        {
-          "text": "英俄协约处理波斯、阿富汗和西藏问题，英国并无承诺一旦开战便自动对德作战。不过英法军官已可共同筹划军事部署。至1914年，法国的战略愈来愈倚重英国支援，英国若置身事外，便可能失信于伙伴。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Triple Entente",
+    "paragraphs": [
+      {
+        "en": "After Germany let its Reinsurance Treaty with Russia lapse in 1890, France and Russia drew closer and formed a military alliance. Britain settled colonial disputes with France in 1904 and with Russia in 1907. These arrangements together became known as the Triple Entente.",
+        "zh-HK": "1890年德國沒有與俄國續訂《再保險條約》，法俄遂逐漸接近，結成軍事同盟。英國先後於1904及1907年與法、俄解決殖民地爭端。這些安排合稱「三國協約」。",
+        "zh-CN": "1890年德国没有与俄国续订《再保险条约》，法俄遂逐渐接近，结成军事同盟。英国先后于1904及1907年与法、俄解决殖民地争端。这些安排合称「三国协约」。"
+      },
+      {
+        "en": "The Anglo-Russian agreement dealt with Persia, Afghanistan and Tibet. It contained no automatic British promise to fight Germany. Yet cooperation allowed British and French officers to plan together. By 1914 staying out of war risked disappointing a partner whose strategy relied increasingly on British support.",
+        "zh-HK": "英俄協約處理波斯、阿富汗和西藏問題，英國並無承諾一旦開戰便自動對德作戰。不過英法軍官已可共同籌劃軍事部署。至1914年，法國的戰略愈來愈倚重英國支援，英國若置身事外，便可能失信於夥伴。",
+        "zh-CN": "英俄协约处理波斯、阿富汗和西藏问题，英国并无承诺一旦开战便自动对德作战。不过英法军官已可共同筹划军事部署。至1914年，法国的战略愈来愈倚重英国支援，英国若置身事外，便可能失信于伙伴。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Triple_Entente?oldid=1386281004",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%8D%94%E7%B4%84?oldid=95950142",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%8D%94%E7%B4%84?oldid=95950142"
     }
   }
 ]

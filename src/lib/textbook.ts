@@ -1,22 +1,24 @@
 import chapters from '../data/textbook.json';
-import type { Locale } from './types';
+import type { Locale, Localized } from './types';
 
 export const lessons = chapters;
 export type Lesson = typeof lessons[number];
 export const pathFor = (item: Lesson) => 'senior/'+item.unit+'/'+item.id.split('-')[1];
 export const lessonPaths = () => lessons.map(item=>({params:{unit:item.unit,part:item.id.split('-')[1]},props:{item}}));
-type Reading = Record<Locale, {
-  original?:boolean;
-  document?:{label:string;link:string};
-  title:string;
-  link:string;
-  revision:string;
-  paragraphs:{text:string; breakBefore:boolean}[];
-}>;
-const sources = import.meta.glob<Reading[]>('../data/book/*.json',{import:'default'});
-export async function getReadings(id:string,locale:Locale) {
+type Reading = {
+  topic: string;
+  paragraphs: Localized[];
+  further: Localized;
+  document?: {label: Localized; link: string};
+};
+const sources = import.meta.glob<Reading[]>('../data/book/*.json', {import:'default'});
+export async function getReadings(id: string, locale: Locale) {
   const data = await sources['../data/book/'+id+'.json']();
-  return data.map(item=>item[locale]);
+  return data.map(({paragraphs, further, document}) => ({
+    paragraphs: paragraphs.map(text => text[locale]),
+    further: further[locale],
+    document: document && {label: document.label[locale], link: document.link}
+  }));
 }
 
 export const measures:Record<string,[string,string]>={

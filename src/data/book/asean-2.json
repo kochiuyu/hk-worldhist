@@ -1,125 +1,57 @@
 [
   {
-    "en": {
-      "title": "Indonesian National Revolution",
-      "link": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution",
-      "revision": "1393619361",
-      "paragraphs": [
-        {
-          "text": "On 17 August 1945 Sukarno and Mohammad Hatta proclaimed Indonesian independence. Republican authorities organised ministries and armed units before the Dutch could fully restore their administration. Dutch offensives in 1947 and 1948 captured towns, but guerrillas and local officials sustained resistance beyond them.",
-          "breakBefore": false
-        },
-        {
-          "text": "The seizure of the republican capital at Yogyakarta brought mounting international pressure. American leverage over post-war aid mattered to the Netherlands. The Hague negotiations led to a transfer of sovereignty in December 1949 to a federal Indonesian state, with western New Guinea left unresolved.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/countries/indonesia",
-        "label": "US recognition of Indonesian independence"
+    "topic": "Indonesian National Revolution",
+    "paragraphs": [
+      {
+        "en": "On 17 August 1945 Sukarno and Mohammad Hatta proclaimed Indonesian independence. Republican authorities organised ministries and armed units before the Dutch could fully restore their administration. Dutch offensives in 1947 and 1948 captured towns, but guerrillas and local officials sustained resistance beyond them.",
+        "zh-HK": "1945年八月十七日，蘇加諾和哈達宣布印尼獨立。荷蘭尚未全面恢復管治，共和國已設立政府部門和武裝部隊。荷軍在1947及1948年攻佔多個城鎮，游擊隊和地方官員仍在城外抵抗。",
+        "zh-CN": "1945年八月十七日，苏加诺和哈达宣布印尼独立。荷兰尚未全面恢复管治，共和国已设立政府部门和武装部队。荷军在1947及1948年攻占多个城镇，游击队和地方官员仍在城外抵抗。"
+      },
+      {
+        "en": "The seizure of the republican capital at Yogyakarta brought mounting international pressure. American leverage over post-war aid mattered to the Netherlands. The Hague negotiations led to a transfer of sovereignty in December 1949 to a federal Indonesian state, with western New Guinea left unresolved.",
+        "zh-HK": "荷軍攻佔共和國首都日惹後，國際壓力加劇。荷蘭戰後重建有賴美援，美國因而有力施壓。經海牙談判，荷蘭於1949年十二月向印度尼西亞聯邦共和國移交主權，西新幾內亞問題則留待日後解決。",
+        "zh-CN": "荷军攻占共和国首都日惹后，国际压力加剧。荷兰战后重建有赖美援，美国因而有力施压。经海牙谈判，荷兰于1949年十二月向印度尼西亚联邦共和国移交主权，西新几内亚问题则留待日后解决。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution?oldid=1393619361",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E6%B0%91%E6%97%8F%E9%9D%A9%E5%91%BD?oldid=94274716",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E6%B0%91%E6%97%8F%E9%9D%A9%E5%91%BD?oldid=94274716"
     },
-    "zh-HK": {
-      "title": "印度尼西亞民族革命",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E6%B0%91%E6%97%8F%E9%9D%A9%E5%91%BD",
-      "revision": "94274716",
-      "paragraphs": [
-        {
-          "text": "1945年八月十七日，蘇加諾和哈達宣布印尼獨立。荷蘭尚未全面恢復管治，共和國已設立政府部門和武裝部隊。荷軍在1947及1948年攻佔多個城鎮，游擊隊和地方官員仍在城外抵抗。",
-          "breakBefore": false
-        },
-        {
-          "text": "荷軍攻佔共和國首都日惹後，國際壓力加劇。荷蘭戰後重建有賴美援，美國因而有力施壓。經海牙談判，荷蘭於1949年十二月向印度尼西亞聯邦共和國移交主權，西新幾內亞問題則留待日後解決。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/countries/indonesia",
-        "label": "美國承認印尼獨立的記錄"
-      }
-    },
-    "zh-CN": {
-      "title": "印度尼西亚民族革命",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E6%B0%91%E6%97%8F%E9%9D%A9%E5%91%BD",
-      "revision": "94274716",
-      "paragraphs": [
-        {
-          "text": "1945年八月十七日，苏加诺和哈达宣布印尼独立。荷兰尚未全面恢复管治，共和国已设立政府部门和武装部队。荷军在1947及1948年攻占多个城镇，游击队和地方官员仍在城外抵抗。",
-          "breakBefore": false
-        },
-        {
-          "text": "荷军攻占共和国首都日惹后，国际压力加剧。荷兰战后重建有赖美援，美国因而有力施压。经海牙谈判，荷兰于1949年十二月向印度尼西亚联邦共和国移交主权，西新几内亚问题则留待日后解决。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/countries/indonesia",
-        "label": "美国承认印尼独立的记录"
+    "document": {
+      "link": "https://history.state.gov/countries/indonesia",
+      "label": {
+        "en": "US recognition of Indonesian independence",
+        "zh-HK": "美國承認印尼獨立的記錄",
+        "zh-CN": "美国承认印尼独立的记录"
       }
     }
   },
   {
-    "en": {
-      "title": "First Indochina War",
-      "link": "https://en.wikipedia.org/wiki/First_Indochina_War",
-      "revision": "1391055624",
-      "paragraphs": [
-        {
-          "text": "France built a fortified base at Dien Bien Phu to obstruct Viet Minh operations towards Laos. General Võ Nguyên Giáp’s forces moved artillery and supplies through difficult terrain with the help of large numbers of civilian porters. Bombardment made French resupply by air increasingly precarious. The garrison surrendered in May 1954.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Geneva settlement provided for a temporary military demarcation line near the seventeenth parallel. The final declaration envisaged countrywide elections in 1956. They never took place, and rival governments consolidated control in the two zones.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
-        "label": "US Office of the Historian on Dien Bien Phu and Geneva"
+    "topic": "First Indochina War",
+    "paragraphs": [
+      {
+        "en": "France built a fortified base at Dien Bien Phu to obstruct Viet Minh operations towards Laos. General Võ Nguyên Giáp’s forces moved artillery and supplies through difficult terrain with the help of large numbers of civilian porters. Bombardment made French resupply by air increasingly precarious. The garrison surrendered in May 1954.",
+        "zh-HK": "法國在奠邊府設立據點，阻截越盟向老撾推進。武元甲指揮的部隊靠大批民夫協助，越過險峻山地運來大炮和補給。炮火令法軍空運補給愈來愈困難，守軍於1954年五月投降。",
+        "zh-CN": "法国在奠边府设立据点，阻截越盟向老挝推进。武元甲指挥的部队靠大批民夫协助，越过险峻山地运来大炮和补给。炮火令法军空运补给愈来愈困难，守军于1954年五月投降。"
+      },
+      {
+        "en": "The Geneva settlement provided for a temporary military demarcation line near the seventeenth parallel. The final declaration envisaged countrywide elections in 1956. They never took place, and rival governments consolidated control in the two zones.",
+        "zh-HK": "日內瓦會議的安排以北緯十七度線附近為臨時軍事分界線。會議最後宣言提出於1956年舉行全國選舉。選舉終未舉行，南北兩地的政府各自鞏固統治。",
+        "zh-CN": "日内瓦会议的安排以北纬十七度线附近为临时军事分界线。会议最后宣言提出于1956年举行全国选举。选举终未举行，南北两地的政府各自巩固统治。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/First_Indochina_War?oldid=1391055624",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%B0%E5%BA%A6%E6%94%AF%E9%82%A3%E6%88%B0%E7%88%AD?oldid=95805366",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%B0%E5%BA%A6%E6%94%AF%E9%82%A3%E6%88%B0%E7%88%AD?oldid=95805366"
     },
-    "zh-HK": {
-      "title": "第一次印度支那戰爭",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%B0%E5%BA%A6%E6%94%AF%E9%82%A3%E6%88%B0%E7%88%AD",
-      "revision": "95805366",
-      "paragraphs": [
-        {
-          "text": "法國在奠邊府設立據點，阻截越盟向老撾推進。武元甲指揮的部隊靠大批民夫協助，越過險峻山地運來大炮和補給。炮火令法軍空運補給愈來愈困難，守軍於1954年五月投降。",
-          "breakBefore": false
-        },
-        {
-          "text": "日內瓦會議的安排以北緯十七度線附近為臨時軍事分界線。會議最後宣言提出於1956年舉行全國選舉。選舉終未舉行，南北兩地的政府各自鞏固統治。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
-        "label": "美國國務院歷史辦公室論奠邊府戰役和日內瓦會議"
-      }
-    },
-    "zh-CN": {
-      "title": "第一次印度支那战争",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%B0%E5%BA%A6%E6%94%AF%E9%82%A3%E6%88%B0%E7%88%AD",
-      "revision": "95805366",
-      "paragraphs": [
-        {
-          "text": "法国在奠边府设立据点，阻截越盟向老挝推进。武元甲指挥的部队靠大批民夫协助，越过险峻山地运来大炮和补给。炮火令法军空运补给愈来愈困难，守军于1954年五月投降。",
-          "breakBefore": false
-        },
-        {
-          "text": "日内瓦会议的安排以北纬十七度线附近为临时军事分界线。会议最后宣言提出于1956年举行全国选举。选举终未举行，南北两地的政府各自巩固统治。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
-        "label": "美国国务院历史办公室论奠边府战役和日内瓦会议"
+    "document": {
+      "link": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
+      "label": {
+        "en": "US Office of the Historian on Dien Bien Phu and Geneva",
+        "zh-HK": "美國國務院歷史辦公室論奠邊府戰役和日內瓦會議",
+        "zh-CN": "美国国务院历史办公室论奠边府战役和日内瓦会议"
       }
     }
   }

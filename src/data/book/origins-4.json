@@ -1,114 +1,50 @@
 [
   {
-    "en": {
-      "title": "First Opium War",
-      "link": "https://en.wikipedia.org/wiki/First_Opium_War",
-      "revision": "1391629050",
-      "paragraphs": [
-        {
-          "text": "Under the Canton system, licensed Chinese merchants handled Western maritime trade at Guangzhou. British demands for wider access grew as the illegal opium trade expanded. Lin Zexu’s confiscation and destruction of opium in 1839 precipitated a confrontation in which British warships could threaten coastal cities and the lower Yangzi.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Treaty of Nanjing opened five ports and ceded Hong Kong Island. Further privileges, including British consular jurisdiction, followed in 1843. The sequence matters because the limits on Qing sovereignty accumulated through several agreements.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://en.wikisource.org/wiki/Treaty_of_Nanking",
-        "label": "Treaty of Nanjing, Articles II–III"
+    "topic": "First Opium War",
+    "paragraphs": [
+      {
+        "en": "Under the Canton system, licensed Chinese merchants handled Western maritime trade at Guangzhou. British demands for wider access grew as the illegal opium trade expanded. Lin Zexu’s confiscation and destruction of opium in 1839 precipitated a confrontation in which British warships could threaten coastal cities and the lower Yangzi.",
+        "zh-HK": "在廣州一口通商制度下，西方商人須經特許的行商進行海上貿易。隨着鴉片走私日盛，英商要求開放更多口岸。1839年林則徐收繳並銷毀鴉片，衝突激化。英艦先後威脅沿海城市及長江下游。",
+        "zh-CN": "在广州一口通商制度下，西方商人须经特许的行商进行海上贸易。随着鸦片走私日盛，英商要求开放更多口岸。1839年林则徐收缴并销毁鸦片，冲突激化。英舰先后威胁沿海城市及长江下游。"
+      },
+      {
+        "en": "The Treaty of Nanjing opened five ports and ceded Hong Kong Island. Further privileges, including British consular jurisdiction, followed in 1843. The sequence matters because the limits on Qing sovereignty accumulated through several agreements.",
+        "zh-HK": "《南京條約》規定五口通商，割讓香港島。英國其後於1843年再取得領事裁判權等特權。由此可見，清朝主權所受的限制，是隨多項協議逐步增加的。",
+        "zh-CN": "《南京条约》规定五口通商，割让香港岛。英国其后于1843年再取得领事裁判权等特权。由此可见，清朝主权所受的限制，是随多项协议逐步增加的。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/First_Opium_War?oldid=1391629050",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89?oldid=96231432",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89?oldid=96231432"
     },
-    "zh-HK": {
-      "title": "第一次鴉片戰爭",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89",
-      "revision": "96231432",
-      "paragraphs": [
-        {
-          "text": "在廣州一口通商制度下，西方商人須經特許的行商進行海上貿易。隨着鴉片走私日盛，英商要求開放更多口岸。1839年林則徐收繳並銷毀鴉片，衝突激化。英艦先後威脅沿海城市及長江下游。",
-          "breakBefore": false
-        },
-        {
-          "text": "《南京條約》規定五口通商，割讓香港島。英國其後於1843年再取得領事裁判權等特權。由此可見，清朝主權所受的限制，是隨多項協議逐步增加的。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://en.wikisource.org/wiki/Treaty_of_Nanking",
-        "label": "《南京條約》第二、三條"
-      }
-    },
-    "zh-CN": {
-      "title": "第一次鸦片战争",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89",
-      "revision": "96231432",
-      "paragraphs": [
-        {
-          "text": "在广州一口通商制度下，西方商人须经特许的行商进行海上贸易。随着鸦片走私日盛，英商要求开放更多口岸。1839年林则徐收缴并销毁鸦片，冲突激化。英舰先后威胁沿海城市及长江下游。",
-          "breakBefore": false
-        },
-        {
-          "text": "《南京条约》规定五口通商，割让香港岛。英国其后于1843年再取得领事裁判权等特权。由此可见，清朝主权所受的限制，是随多项协议逐步增加的。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://en.wikisource.org/wiki/Treaty_of_Nanking",
-        "label": "《南京条约》第二、三条"
+    "document": {
+      "link": "https://en.wikisource.org/wiki/Treaty_of_Nanking",
+      "label": {
+        "en": "Treaty of Nanjing, Articles II–III",
+        "zh-HK": "《南京條約》第二、三條",
+        "zh-CN": "《南京条约》第二、三条"
       }
     }
   },
   {
-    "en": {
-      "title": "Meiji Restoration",
-      "link": "https://en.wikipedia.org/wiki/Meiji_Restoration",
-      "revision": "1393337276",
-      "paragraphs": [
-        {
-          "text": "The leaders who restored imperial rule in 1868 had relied on armies raised by powerful domains such as Satsuma and Chōshū. Leaving those armies and tax revenues under regional control would make a national defence policy difficult to sustain.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1871 the government replaced domains with prefectures and recalled the former lords to Tokyo. The land tax reform of 1873 required cash payments based on assessed land value. This gave Tokyo a more predictable income while making farmers vulnerable to a fall in rice prices.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "明治維新",
-      "link": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%BB%B4%E6%96%B0",
-      "revision": "95844512",
-      "paragraphs": [
-        {
-          "text": "1868年推動王政復古的領袖，原來依靠薩摩、長州等強藩的軍隊。若兵權和稅收仍由各藩掌握，中央便難以長期推行統一的國防政策。",
-          "breakBefore": false
-        },
-        {
-          "text": "1871年政府廢藩置縣，命原藩主移居東京。1873年實行地稅改革，按核定地價徵收貨幣稅。中央收入較穩定，農民卻要承受米價下跌的風險，因為他們要賣出更多稻米才夠繳稅。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "明治维新",
-      "link": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%BB%B4%E6%96%B0",
-      "revision": "95844512",
-      "paragraphs": [
-        {
-          "text": "1868年推动王政复古的领袖，原来依靠萨摩、长州等强藩的军队。若兵权和税收仍由各藩掌握，中央便难以长期推行统一的国防政策。",
-          "breakBefore": false
-        },
-        {
-          "text": "1871年政府废藩置县，命原藩主移居东京。1873年实行地税改革，按核定地价征收货币税。中央收入较稳定，农民却要承受米价下跌的风险，因为他们要卖出更多稻米才够缴税。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Meiji Restoration",
+    "paragraphs": [
+      {
+        "en": "The leaders who restored imperial rule in 1868 had relied on armies raised by powerful domains such as Satsuma and Chōshū. Leaving those armies and tax revenues under regional control would make a national defence policy difficult to sustain.",
+        "zh-HK": "1868年推動王政復古的領袖，原來依靠薩摩、長州等強藩的軍隊。若兵權和稅收仍由各藩掌握，中央便難以長期推行統一的國防政策。",
+        "zh-CN": "1868年推动王政复古的领袖，原来依靠萨摩、长州等强藩的军队。若兵权和税收仍由各藩掌握，中央便难以长期推行统一的国防政策。"
+      },
+      {
+        "en": "In 1871 the government replaced domains with prefectures and recalled the former lords to Tokyo. The land tax reform of 1873 required cash payments based on assessed land value. This gave Tokyo a more predictable income while making farmers vulnerable to a fall in rice prices.",
+        "zh-HK": "1871年政府廢藩置縣，命原藩主移居東京。1873年實行地稅改革，按核定地價徵收貨幣稅。中央收入較穩定，農民卻要承受米價下跌的風險，因為他們要賣出更多稻米才夠繳稅。",
+        "zh-CN": "1871年政府废藩置县，命原藩主移居东京。1873年实行地税改革，按核定地价征收货币税。中央收入较稳定，农民却要承受米价下跌的风险，因为他们要卖出更多稻米才够缴税。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Meiji_Restoration?oldid=1393337276",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%BB%B4%E6%96%B0?oldid=95844512",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%BB%B4%E6%96%B0?oldid=95844512"
     }
   }
 ]

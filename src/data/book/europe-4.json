@@ -1,184 +1,42 @@
 [
   {
-    "en": {
-      "title": "Schengen Agreement",
-      "link": "https://en.wikipedia.org/wiki/Schengen_Agreement",
-      "revision": "1370029483",
-      "paragraphs": [
-        {
-          "text": "Free movement of people was a core part of the original Treaty of Rome and, from the early days of the European Economic Community, nationals of EEC member states could travel freely from one member state to another on production of their passports or national identity cards. However, systematic identity controls were still in place at the border between most member states.",
-          "breakBefore": false
-        },
-        {
-          "text": "Disagreement between member states led to an impasse on the abolition of border controls within the Community, but in 1985 five of the then ten member states – Belgium, France, Luxembourg, the Netherlands, and West Germany – signed an agreement on the gradual abolition of common border controls. The agreement was signed aboard the MS Princesse Marie-Astrid on the river Moselle near the town of Schengen, Luxembourg, at the tripoint between France, Germany and Luxembourg. Three of the signatories, Belgium, Luxembourg, and the Netherlands, had already abolished common border controls in 1970 as part of the Benelux Economic Union.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Schengen Agreement was signed independently of the European Union, in part owing to the lack of consensus amongst EU member states over whether or not the EU had the jurisdiction to abolish border controls, and in part because those ready to implement the idea did not wish to wait for others (at this time there was no enhanced co-operation mechanism). The Agreement provided for harmonisation of visa policies, allowing residents in border areas the freedom to cross borders away from fixed checkpoints, the replacement of passport checks with visual surveillance of vehicles at reduced speed, and vehicle checks that allowed vehicles to cross borders without stopping.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1990, the Agreement was supplemented by the Schengen Convention which proposed the abolition of internal border controls and a common visa policy. It was this Convention that created the Schengen Area through the complete abolition of border controls between Schengen member states, common rules on visas, and police and judicial cooperation.",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "申根公約",
-      "link": "https://zh.wikipedia.org/wiki/%E7%94%B3%E6%A0%B9%E5%85%AC%E7%BA%A6",
-      "revision": "95608522",
-      "paragraphs": [
-        {
-          "text": "《申根協議》，是一項歐洲大陸國家間的條約協定，其簽約目的是取消相互之間的邊境檢查點，並協調對申根區之外的邊境控制。即在成員國相互之間取消邊境管制，持有任一成員國有效身份證或申根簽證的人可以在所有成員國境內自由流動。根據該協定，旅遊者如果持有其中一國的旅遊簽證即可合法地到所有其他申根國家。",
-          "breakBefore": false
-        },
-        {
-          "text": "《申根公約》的成員國亦稱“申根國家”或者“申根公約國”，成員國的整體又稱“申根區”。",
-          "breakBefore": false
-        },
-        {
-          "text": "《申根公約》於1985年6月14日，由5個歐洲共同體國家（西德、法國、荷蘭、比利時、盧森堡）在盧森堡的一個小城市申根簽署。由於歐盟成立的影響，進入1990年代初，又有5個歐洲國家陸續加入申根，分別為義大利、西班牙、葡萄牙、希臘、奧地利。",
-          "breakBefore": false
-        },
-        {
-          "text": "1995年3月26日，申根公約正式生效，首先簽約的5個國家，取消邊境檢查。",
-          "breakBefore": false
-        },
-        {
-          "text": "北歐5國於1996年12月19日加入申根，分別為丹麥、冰島、瑞典、挪威、芬蘭。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "申根公约",
-      "link": "https://zh.wikipedia.org/wiki/%E7%94%B3%E6%A0%B9%E5%85%AC%E7%BA%A6",
-      "revision": "95608522",
-      "paragraphs": [
-        {
-          "text": "《申根协议》，是一项欧洲大陆国家间的条约协定，其签约目的是取消相互之间的边境检查点，并协调对申根区之外的边境控制。即在成员国相互之间取消边境管制，持有任一成员国有效身份证或申根签证的人可以在所有成员国境内自由流动。根据该协定，旅游者如果持有其中一国的旅游签证即可合法地到所有其他申根国家。",
-          "breakBefore": false
-        },
-        {
-          "text": "《申根公约》的成员国亦称“申根国家”或者“申根公约国”，成员国的整体又称“申根区”。",
-          "breakBefore": false
-        },
-        {
-          "text": "《申根公约》于1985年6月14日，由5个欧洲共同体国家（西德、法国、荷兰、比利时、卢森堡）在卢森堡的一个小城市申根签署。由于欧盟成立的影响，进入1990年代初，又有5个欧洲国家陆续加入申根，分别为义大利、西班牙、葡萄牙、希腊、奥地利。",
-          "breakBefore": false
-        },
-        {
-          "text": "1995年3月26日，申根公约正式生效，首先签约的5个国家，取消边境检查。",
-          "breakBefore": false
-        },
-        {
-          "text": "北欧5国于1996年12月19日加入申根，分别为丹麦、冰岛、瑞典、挪威、芬兰。",
-          "breakBefore": false
-        }
-      ]
+    "topic": "The Schengen Agreement",
+    "paragraphs": [
+      {
+        "en": "In 1985 five countries signed an agreement at Schengen in Luxembourg to remove checks gradually at their common borders. Implementing it required arrangements for policing, visas and control of external frontiers. Passport checks at internal borders ended for the first seven participating countries in March 1995.",
+        "zh-HK": "1985年，五國在盧森堡申根簽約，逐步撤銷共同邊界的檢查。各國須先協調警務合作、簽證和外部邊境管制。1995年三月，首批七個實施協定的國家取消內部邊境的例行護照檢查。",
+        "zh-CN": "1985年，五国在卢森堡申根签约，逐步撤销共同边界的检查。各国须先协调警务合作、签证和外部边境管制。1995年三月，首批七个实施协定的国家取消内部边境的例行护照检查。"
+      },
+      {
+        "en": "A commuter crossing from France to Luxembourg experienced a visible change. Britain and Ireland remained outside the passport-free area despite belonging to the EU at the time. Permission to work in another member state and freedom from routine passport checks had separate legal histories.",
+        "zh-HK": "每天從法國到盧森堡上班的居民，最能體會這項改變。當時英國和愛爾蘭雖是歐盟成員，仍未加入免查護照區。到另一會員國工作的權利和過境免受例行檢查，分別源自不同的法律安排。",
+        "zh-CN": "每天从法国到卢森堡上班的居民，最能体会这项改变。当时英国和爱尔兰虽是欧盟成员，仍未加入免查护照区。到另一会员国工作的权利和过境免受例行检查，分别源自不同的法律安排。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Schengen_Agreement?oldid=1370029483",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%94%B3%E6%A0%B9%E5%85%AC%E7%BA%A6?oldid=95608522",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%94%B3%E6%A0%B9%E5%85%AC%E7%BA%A6?oldid=95608522"
     }
   },
   {
-    "en": {
-      "title": "Maastricht Treaty",
-      "link": "https://en.wikipedia.org/wiki/Maastricht_Treaty",
-      "revision": "1391459337",
-      "paragraphs": [
-        {
-          "text": "Against the background of the end of the Cold War and the re-unification of Germany, and in anticipation of accelerated globalisation, the treaty negotiated tensions between member states seeking deeper integration and those wishing to retain greater national control. The resulting compromise faced what was to be the first in a series of EU treaty ratification crises.",
-          "breakBefore": false
-        },
-        {
-          "text": "Having \"resolved to continue the process of creating an ever closer union among the people of Europe\", the Treaty proposes \"further steps to be taken in order to advance European integration\" under seven titles.",
-          "breakBefore": false
-        },
-        {
-          "text": "Title I, Common Provisions, establishes the European Union (EU) on the foundation of the three, already partially merged, European Communities: the European Economic Community (EEC), the European Coal and Steel Community (ECSC) and the European Atomic Energy Community (Euratom). It confirms among its objectives are \"the introduction of a citizenship of the Union\" common to the nationals of the Member States; \"economic and monetary union, ultimately including a single currency\"; and \"a common foreign and security policy including the eventual framing of a common defence\".",
-          "breakBefore": false
-        },
-        {
-          "text": "Title II, Provisions Amending the Treaty Establishing the European Economic Community, reformulates the EEC as the central \"pillar\" of the Union. It amends the EEC's Treaty of Rome constitution, renaming it the European Community to reflect the Union's broader ambition. Amendments incorporate (as detailed in attached protocols) a staged progression toward monetary union including the price-stability-first criteria for adoption of the single currency and for the operations of the prospective European Central Bank (ECB).",
-          "breakBefore": false
-        },
-        {
-          "text": "Other amendments create the office of European Ombudsman, expand the Structural Fund assistance to the poorer EU regions; and broaden Community competencies in education, culture, public health, consumer protection, trans-European networks, industry and the environment.",
-          "breakBefore": false
-        },
-        {
-          "text": "In these and other areas which do not fall within Community's \"exclusive competence\", in accordance with \"the principle of subsidiarity\" action is to be taken only if, \"by reason of the scale or effects\", the objectives cannot be more \"efficiently\" achieved by the Member States themselves.",
-          "breakBefore": false
-        },
-        {
-          "text": "In several of these areas, the Treaty seeks to enhance the \"democratic functioning\" of the institutions by conceding the directly elected European Parliament rights not only of consultation but also of co-decision on some categories of European legislation. It also grants the Parliament the power to confirm (and therefore to veto) the Council's nominations for the European Commission, the Community's executive.",
-          "breakBefore": false
-        },
-        {
-          "text": "Titles III and IV amend the treaties establishing the ECSC and Euratom to complete their absorption into the structure of European Community.",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-HK": {
-      "title": "馬斯特裏赫特條約",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%AF%E7%89%B9%E9%87%8C%E8%B5%AB%E7%89%B9%E6%9D%A1%E7%BA%A6",
-      "revision": "89990395",
-      "paragraphs": [
-        {
-          "text": "《馬斯特裏赫特條約》，即《歐洲聯盟條約》，於1991年12月9日至10日在荷蘭的馬斯特裏赫特舉行的第46屆歐洲共同體首腦會議中經過兩天的辯論，最終通過並草簽了《歐洲經濟與貨幣聯盟條約》和《政治聯盟條約》，合稱《歐洲聯盟條約》，正式條約於1992年2月7日籤訂。這一條約是對《羅馬條約》的修訂，它為歐共體建立政治聯盟和經濟與貨幣聯盟確立了目標與步驟，是《羅馬條約》成立的基礎。該條約於1993年11月1日生效。",
-          "breakBefore": false
-        },
-        {
-          "text": "《貨幣聯盟條約》是1992年2月7日由歐共體12國外長和財政部長所正式簽訂的。",
-          "breakBefore": false
-        },
-        {
-          "text": "該條約規定，在歐盟內部要求實現資本的自由流通，真正實現統一市場，並使經濟政策完美地協調起來。條約規定：最遲於1999年1月18日在歐共體內發行統一貨幣，實行共同的對外與防務政策，擴大歐洲議會的權力。",
-          "breakBefore": false
-        },
-        {
-          "text": "要在密切協調成員國經濟政策和實現歐洲內部統一市場的基礎上，形成共同的經濟政策。具體內容是：統一貨幣，制定統一的貨幣兑換率，建立一個制定和執行歐共體政策的歐洲中央銀行體系。",
-          "breakBefore": false
-        },
-        {
-          "text": "《政治聯盟條約》最早在1990年4月由法國總統密特朗與德國總理科爾共同提出。",
-          "breakBefore": false
-        },
-        {
-          "text": "其目標為：實行共同的外交、防務。大會政策，進一步擴大歐共體超國家機構的權力，擴大歐洲議會的權力，使其由原來的諮詢和監督機構變成部分的權力機構。",
-          "breakBefore": false
-        }
-      ]
-    },
-    "zh-CN": {
-      "title": "马斯特里赫特条约",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%AF%E7%89%B9%E9%87%8C%E8%B5%AB%E7%89%B9%E6%9D%A1%E7%BA%A6",
-      "revision": "89990395",
-      "paragraphs": [
-        {
-          "text": "《马斯特里赫特条约》，即《欧洲联盟条约》，于1991年12月9日至10日在荷兰的马斯特里赫特举行的第46届欧洲共同体首脑会议中经过两天的辩论，最终通过并草签了《欧洲经济与货币联盟条约》和《政治联盟条约》，合称《欧洲联盟条约》，正式条约于1992年2月7日签订。这一条约是对《罗马条约》的修订，它为欧共体建立政治联盟和经济与货币联盟确立了目标与步骤，是《罗马条约》成立的基础。该条约于1993年11月1日生效。",
-          "breakBefore": false
-        },
-        {
-          "text": "《货币联盟条约》是1992年2月7日由欧共体12国外长和财政部长所正式签订的。",
-          "breakBefore": false
-        },
-        {
-          "text": "该条约规定，在欧盟内部要求实现资本的自由流通，真正实现统一市场，并使经济政策完美地协调起来。条约规定：最迟于1999年1月18日在欧共体内发行统一货币，实行共同的对外与防务政策，扩大欧洲议会的权力。",
-          "breakBefore": false
-        },
-        {
-          "text": "要在密切协调成员国经济政策和实现欧洲内部统一市场的基础上，形成共同的经济政策。具体内容是：统一货币，制定统一的货币兑换率，建立一个制定和执行欧共体政策的欧洲中央银行体系。",
-          "breakBefore": false
-        },
-        {
-          "text": "《政治联盟条约》最早在1990年4月由法国总统密特朗与德国总理科尔共同提出。",
-          "breakBefore": false
-        },
-        {
-          "text": "其目标为：实行共同的外交、防务。大会政策，进一步扩大欧共体超国家机构的权力，扩大欧洲议会的权力，使其由原来的咨询和监督机构变成部分的权力机构。",
-          "breakBefore": false
-        }
-      ]
+    "topic": "The Maastricht Treaty",
+    "paragraphs": [
+      {
+        "en": "Signed in 1992 and in force from November 1993, the Maastricht Treaty established the European Union and introduced EU citizenship for nationals of member states. A Portuguese citizen living in France could gain the right to vote and stand in local and European Parliament elections there under the same conditions as French nationals.",
+        "zh-HK": "1992年簽署、1993年十一月生效的《馬城條約》成立歐洲聯盟，並賦予會員國國民歐盟公民身分。居於法國的葡萄牙公民，可按與法國公民相同的條件，在當地參加市政和歐洲議會選舉，享有投票及參選權。",
+        "zh-CN": "1992年签署、1993年十一月生效的《马斯特里赫特条约》成立欧洲联盟，并赋予会员国国民欧盟公民身份。居于法国的葡萄牙公民，可按与法国公民相同的条件，在当地参加市政和欧洲议会选举，享有投票及参选权。"
+      },
+      {
+        "en": "National parliamentary elections remained subject to national rules. Long-term residents without a member state’s nationality did not acquire EU citizenship simply by living there. The new rights thus differed according to both the election and the resident’s legal status.",
+        "zh-HK": "國家議會選舉仍由各國自行規定。沒有會員國國籍的人，單憑長期居留不會自動成為歐盟公民。居民享有甚麼權利，因選舉種類和法律身分而異。",
+        "zh-CN": "国家议会选举仍由各国自行规定。没有会员国国籍的人，单凭长期居留不会自动成为欧盟公民。居民享有甚么权利，因选举种类和法律身份而异。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Maastricht_Treaty?oldid=1391459337",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%AF%E7%89%B9%E9%87%8C%E8%B5%AB%E7%89%B9%E6%9D%A1%E7%BA%A6?oldid=89990395",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%AF%E7%89%B9%E9%87%8C%E8%B5%AB%E7%89%B9%E6%9D%A1%E7%BA%A6?oldid=89990395"
     }
   }
 ]

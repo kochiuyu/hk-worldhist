@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Malayan Emergency",
-      "link": "https://en.wikipedia.org/wiki/Malayan_Emergency",
-      "revision": "1390735789",
-      "paragraphs": [
-        {
-          "text": "Britain declared an emergency in Malaya in 1948 as the communist insurgency intensified. Under the Briggs Plan from 1950 the authorities moved large numbers of rural residents, mainly ethnic Chinese, into guarded New Villages. Restricting movement and food supplies isolated guerrillas at considerable cost to villagers’ freedom.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Alliance brought Malay, Chinese and Indian parties into electoral cooperation. Its sweeping victory in the 1955 federal elections gave Tunku Abdul Rahman authority to negotiate independence. The Federation of Malaya became independent in 1957 while the Emergency continued until 1960.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "馬來亞緊急狀態",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%BE%86%E4%BA%9E%E7%B7%8A%E6%80%A5%E7%8B%80%E6%85%8B",
-      "revision": "96189454",
-      "paragraphs": [
-        {
-          "text": "1948年馬來亞共產黨武裝活動加劇，英國宣布當地進入緊急狀態。1950年起當局推行布里格斯計劃，把大批以華人為主的鄉村居民遷入設有守衞的「新村」。限制出入和糧食供應雖能孤立游擊隊，村民也失去不少自由。",
-          "breakBefore": false
-        },
-        {
-          "text": "代表馬來人、華人和印度人的政黨組成聯盟，在1955年聯邦選舉大勝。東姑阿都拉曼因而有民意基礎與英國談判。馬來亞聯合邦於1957年獨立，緊急狀態至1960年才結束。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "马来亚紧急状态",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%BE%86%E4%BA%9E%E7%B7%8A%E6%80%A5%E7%8B%80%E6%85%8B",
-      "revision": "96189454",
-      "paragraphs": [
-        {
-          "text": "1948年马来亚共产党武装活动加剧，英国宣布当地进入紧急状态。1950年起当局推行布里格斯计划，把大批以华人为主的乡村居民迁入设有守卫的「新村」。限制出入和粮食供应虽能孤立游击队，村民也失去不少自由。",
-          "breakBefore": false
-        },
-        {
-          "text": "代表马来人、华人和印度人的政党组成联盟，在1955年联邦选举大胜。东姑阿都拉曼因而有民意基础与英国谈判。马来亚联合邦于1957年独立，紧急状态至1960年才结束。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Malayan Emergency",
+    "paragraphs": [
+      {
+        "en": "Britain declared an emergency in Malaya in 1948 as the communist insurgency intensified. Under the Briggs Plan from 1950 the authorities moved large numbers of rural residents, mainly ethnic Chinese, into guarded New Villages. Restricting movement and food supplies isolated guerrillas at considerable cost to villagers’ freedom.",
+        "zh-HK": "1948年馬來亞共產黨武裝活動加劇，英國宣布當地進入緊急狀態。1950年起當局推行布里格斯計劃，把大批以華人為主的鄉村居民遷入設有守衞的「新村」。限制出入和糧食供應雖能孤立游擊隊，村民也失去不少自由。",
+        "zh-CN": "1948年马来亚共产党武装活动加剧，英国宣布当地进入紧急状态。1950年起当局推行布里格斯计划，把大批以华人为主的乡村居民迁入设有守卫的「新村」。限制出入和粮食供应虽能孤立游击队，村民也失去不少自由。"
+      },
+      {
+        "en": "The Alliance brought Malay, Chinese and Indian parties into electoral cooperation. Its sweeping victory in the 1955 federal elections gave Tunku Abdul Rahman authority to negotiate independence. The Federation of Malaya became independent in 1957 while the Emergency continued until 1960.",
+        "zh-HK": "代表馬來人、華人和印度人的政黨組成聯盟，在1955年聯邦選舉大勝。東姑阿都拉曼因而有民意基礎與英國談判。馬來亞聯合邦於1957年獨立，緊急狀態至1960年才結束。",
+        "zh-CN": "代表马来人、华人和印度人的政党组成联盟，在1955年联邦选举大胜。东姑阿都拉曼因而有民意基础与英国谈判。马来亚联合邦于1957年独立，紧急状态至1960年才结束。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Malayan_Emergency?oldid=1390735789",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%BE%86%E4%BA%9E%E7%B7%8A%E6%80%A5%E7%8B%80%E6%85%8B?oldid=96189454",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%BE%86%E4%BA%9E%E7%B7%8A%E6%80%A5%E7%8B%80%E6%85%8B?oldid=96189454"
     }
   },
   {
-    "en": {
-      "title": "Singapore’s separation from Malaysia",
-      "link": "https://en.wikipedia.org/wiki/Independence_of_Singapore_Agreement_1965",
-      "revision": "1393402744",
-      "paragraphs": [
-        {
-          "text": "In 1963 Singapore joined Malaya, Sabah and Sarawak to form Malaysia. Singapore’s leaders expected a common market to attract factories and create jobs for a rapidly growing population. Disagreement over tax receipts and the pace of tariff removal weakened this expectation.",
-          "breakBefore": false
-        },
-        {
-          "text": "Competition between the People’s Action Party and the federal Alliance over political representation intensified. Communal violence in Singapore in 1964 raised the cost of further confrontation. Negotiations between the leaders resulted in separation on 9 August 1965, leaving Singapore to seek export markets beyond the federation.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "新加坡脫離馬來西亞",
-      "link": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%8E%86%E5%8F%B2#新加坡独立",
-      "revision": "96121074",
-      "paragraphs": [
-        {
-          "text": "1963年新加坡與馬來亞、沙巴和砂拉越組成馬來西亞。新加坡領導人希望共同市場能吸引廠商投資，為迅速增加的人口創造職位。雙方卻在稅收分配和撤銷關稅的進度上意見不合。",
-          "breakBefore": false
-        },
-        {
-          "text": "人民行動黨和聯邦執政聯盟爭奪政治代表權。1964年新加坡爆發族群衝突，繼續對抗的代價上升。雙方領袖經談判後於1965年八月九日分家，新加坡須向聯邦以外尋找出口市場。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "新加坡脱离马来西亚",
-      "link": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%8E%86%E5%8F%B2#新加坡独立",
-      "revision": "96121074",
-      "paragraphs": [
-        {
-          "text": "1963年新加坡与马来亚、沙巴和砂拉越组成马来西亚。新加坡领导人希望共同市场能吸引厂商投资，为迅速增加的人口创造职位。双方却在税收分配和撤销关税的进度上意见不合。",
-          "breakBefore": false
-        },
-        {
-          "text": "人民行动党和联邦执政联盟争夺政治代表权。1964年新加坡爆发族群冲突，继续对抗的代价上升。双方领袖经谈判后于1965年八月九日分家，新加坡须向联邦以外寻找出口市场。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Singapore’s separation from Malaysia",
+    "paragraphs": [
+      {
+        "en": "In 1963 Singapore joined Malaya, Sabah and Sarawak to form Malaysia. Singapore’s leaders expected a common market to attract factories and create jobs for a rapidly growing population. Disagreement over tax receipts and the pace of tariff removal weakened this expectation.",
+        "zh-HK": "1963年新加坡與馬來亞、沙巴和砂拉越組成馬來西亞。新加坡領導人希望共同市場能吸引廠商投資，為迅速增加的人口創造職位。雙方卻在稅收分配和撤銷關稅的進度上意見不合。",
+        "zh-CN": "1963年新加坡与马来亚、沙巴和砂拉越组成马来西亚。新加坡领导人希望共同市场能吸引厂商投资，为迅速增加的人口创造职位。双方却在税收分配和撤销关税的进度上意见不合。"
+      },
+      {
+        "en": "Competition between the People’s Action Party and the federal Alliance over political representation intensified. Communal violence in Singapore in 1964 raised the cost of further confrontation. Negotiations between the leaders resulted in separation on 9 August 1965, leaving Singapore to seek export markets beyond the federation.",
+        "zh-HK": "人民行動黨和聯邦執政聯盟爭奪政治代表權。1964年新加坡爆發族群衝突，繼續對抗的代價上升。雙方領袖經談判後於1965年八月九日分家，新加坡須向聯邦以外尋找出口市場。",
+        "zh-CN": "人民行动党和联邦执政联盟争夺政治代表权。1964年新加坡爆发族群冲突，继续对抗的代价上升。双方领袖经谈判后于1965年八月九日分家，新加坡须向联邦以外寻找出口市场。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Independence_of_Singapore_Agreement_1965?oldid=1393402744",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%8E%86%E5%8F%B2?oldid=96121074#新加坡独立",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%8E%86%E5%8F%B2?oldid=96121074#新加坡独立"
     }
   }
 ]

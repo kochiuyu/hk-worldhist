@@ -1,114 +1,50 @@
 [
   {
-    "en": {
-      "title": "Hundred Flowers Campaign",
-      "link": "https://en.wikipedia.org/wiki/Hundred_Flowers_Campaign",
-      "revision": "1391235368",
-      "paragraphs": [
-        {
-          "text": "Rapid industrialisation increased demand for scientists, teachers and engineers. In 1956 the leadership promoted the slogan of letting a hundred flowers bloom and a hundred schools of thought contend. Specialists were encouraged to debate academic and artistic questions on which party officials might lack expertise.",
-          "breakBefore": false
-        },
-        {
-          "text": "During the rectification campaign in spring 1957 invitations to criticise bureaucratic behaviour widened the discussion. Some speakers questioned the privileges of party members and the treatment of intellectuals. Officials and critics differed sharply over where professional advice ended and political opposition began.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_58.htm",
-        "label": "Mao’s revised 1957 speech, section VIII"
+    "topic": "Hundred Flowers Campaign",
+    "paragraphs": [
+      {
+        "en": "Rapid industrialisation increased demand for scientists, teachers and engineers. In 1956 the leadership promoted the slogan of letting a hundred flowers bloom and a hundred schools of thought contend. Specialists were encouraged to debate academic and artistic questions on which party officials might lack expertise.",
+        "zh-HK": "工業化加快，國家對科學家、教師和工程師的需求大增。1956年中央提出「百花齊放、百家爭鳴」的方針，鼓勵專家就文藝和學術問題展開討論，讓他們在幹部未必熟悉的領域發揮所長。",
+        "zh-CN": "工业化加快，国家对科学家、教师和工程师的需求大增。1956年中央提出「百花齐放、百家争鸣」的方针，鼓励专家就文艺和学术问题展开讨论，让他们在干部未必熟悉的领域发挥所长。"
+      },
+      {
+        "en": "During the rectification campaign in spring 1957 invitations to criticise bureaucratic behaviour widened the discussion. Some speakers questioned the privileges of party members and the treatment of intellectuals. Officials and critics differed sharply over where professional advice ended and political opposition began.",
+        "zh-HK": "1957年春整風運動期間，黨外人士獲邀批評官僚主義。有人質疑黨員享有特權，並批評知識分子的待遇。提出專業意見與反對黨的領導之間，界線何在？發言者和官員的理解相距甚遠。",
+        "zh-CN": "1957年春整风运动期间，党外人士获邀批评官僚主义。有人质疑党员享有特权，并批评知识分子的待遇。提出专业意见与反对党的领导之间，界线何在？发言者和官员的理解相距甚远。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Hundred_Flowers_Campaign?oldid=1391235368",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%99%BE%E8%8A%B1%E9%BD%90%E6%94%BE%E3%80%81%E7%99%BE%E5%AE%B6%E4%BA%89%E9%B8%A3?oldid=95442352",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%99%BE%E8%8A%B1%E9%BD%90%E6%94%BE%E3%80%81%E7%99%BE%E5%AE%B6%E4%BA%89%E9%B8%A3?oldid=95442352"
     },
-    "zh-HK": {
-      "title": "百花齊放、百家爭鳴",
-      "link": "https://zh.wikipedia.org/wiki/%E7%99%BE%E8%8A%B1%E9%BD%90%E6%94%BE%E3%80%81%E7%99%BE%E5%AE%B6%E4%BA%89%E9%B8%A3",
-      "revision": "95442352",
-      "paragraphs": [
-        {
-          "text": "工業化加快，國家對科學家、教師和工程師的需求大增。1956年中央提出「百花齊放、百家爭鳴」的方針，鼓勵專家就文藝和學術問題展開討論，讓他們在幹部未必熟悉的領域發揮所長。",
-          "breakBefore": false
-        },
-        {
-          "text": "1957年春整風運動期間，黨外人士獲邀批評官僚主義。有人質疑黨員享有特權，並批評知識分子的待遇。提出專業意見與反對黨的領導之間，界線何在？發言者和官員的理解相距甚遠。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_58.htm",
-        "label": "毛澤東1957年講話修訂稿第八節"
-      }
-    },
-    "zh-CN": {
-      "title": "百花齐放、百家争鸣",
-      "link": "https://zh.wikipedia.org/wiki/%E7%99%BE%E8%8A%B1%E9%BD%90%E6%94%BE%E3%80%81%E7%99%BE%E5%AE%B6%E4%BA%89%E9%B8%A3",
-      "revision": "95442352",
-      "paragraphs": [
-        {
-          "text": "工业化加快，国家对科学家、教师和工程师的需求大增。1956年中央提出「百花齐放、百家争鸣」的方针，鼓励专家就文艺和学术问题展开讨论，让他们在干部未必熟悉的领域发挥所长。",
-          "breakBefore": false
-        },
-        {
-          "text": "1957年春整风运动期间，党外人士获邀批评官僚主义。有人质疑党员享有特权，并批评知识分子的待遇。提出专业意见与反对党的领导之间，界线何在？发言者和官员的理解相距甚远。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_58.htm",
-        "label": "毛泽东1957年讲话修订稿第八节"
+    "document": {
+      "link": "https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_58.htm",
+      "label": {
+        "en": "Mao’s revised 1957 speech, section VIII",
+        "zh-HK": "毛澤東1957年講話修訂稿第八節",
+        "zh-CN": "毛泽东1957年讲话修订稿第八节"
       }
     }
   },
   {
-    "en": {
-      "title": "Anti-Rightist Campaign",
-      "link": "https://en.wikipedia.org/wiki/Anti-Rightist_Campaign",
-      "revision": "1386874309",
-      "paragraphs": [
-        {
-          "text": "In June 1957 the tone of official commentary changed. Statements made in response to invitations to speak were used to identify supposed opponents of socialism. Work units held meetings at which colleagues had to take positions on one another’s remarks.",
-          "breakBefore": false
-        },
-        {
-          "text": "Those labelled rightists could lose their posts, face labour re-education or be separated from their families. Colleagues who kept their jobs learned a lesson too. When authorities later demanded ambitious production figures, reporting an unwelcome result could appear personally dangerous even to a loyal official.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "反右運動",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8F%8D%E5%8F%B3%E8%BF%90%E5%8A%A8",
-      "revision": "96033772",
-      "paragraphs": [
-        {
-          "text": "1957年六月，官方輿論轉向。當局以早前應邀提出的意見為據，指部分發言者反對社會主義。各工作單位召開會議，要求同事就彼此的言論表態。",
-          "breakBefore": false
-        },
-        {
-          "text": "被劃為「右派」的人可能遭撤職、被送往勞動教養或被迫與家人分離。保住職位的人也引以為戒。日後上級要求達到很高的生產指標時，即使認同政策的幹部，也可能因害怕受牽連而不敢如實報告差劣的收成。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "反右运动",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8F%8D%E5%8F%B3%E8%BF%90%E5%8A%A8",
-      "revision": "96033772",
-      "paragraphs": [
-        {
-          "text": "1957年六月，官方舆论转向。当局以早前应邀提出的意见为据，指部分发言者反对社会主义。各工作单位召开会议，要求同事就彼此的言论表态。",
-          "breakBefore": false
-        },
-        {
-          "text": "被划为「右派」的人可能遭撤职、被送往劳动教养或被迫与家人分离。保住职位的人也引以为戒。日后上级要求达到很高的生产指标时，即使认同政策的干部，也可能因害怕受牵连而不敢如实报告差劣的收成。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Anti-Rightist Campaign",
+    "paragraphs": [
+      {
+        "en": "In June 1957 the tone of official commentary changed. Statements made in response to invitations to speak were used to identify supposed opponents of socialism. Work units held meetings at which colleagues had to take positions on one another’s remarks.",
+        "zh-HK": "1957年六月，官方輿論轉向。當局以早前應邀提出的意見為據，指部分發言者反對社會主義。各工作單位召開會議，要求同事就彼此的言論表態。",
+        "zh-CN": "1957年六月，官方舆论转向。当局以早前应邀提出的意见为据，指部分发言者反对社会主义。各工作单位召开会议，要求同事就彼此的言论表态。"
+      },
+      {
+        "en": "Those labelled rightists could lose their posts, face labour re-education or be separated from their families. Colleagues who kept their jobs learned a lesson too. When authorities later demanded ambitious production figures, reporting an unwelcome result could appear personally dangerous even to a loyal official.",
+        "zh-HK": "被劃為「右派」的人可能遭撤職、被送往勞動教養或被迫與家人分離。保住職位的人也引以為戒。日後上級要求達到很高的生產指標時，即使認同政策的幹部，也可能因害怕受牽連而不敢如實報告差劣的收成。",
+        "zh-CN": "被划为「右派」的人可能遭撤职、被送往劳动教养或被迫与家人分离。保住职位的人也引以为戒。日后上级要求达到很高的生产指标时，即使认同政策的干部，也可能因害怕受牵连而不敢如实报告差劣的收成。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Anti-Rightist_Campaign?oldid=1386874309",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%8F%8D%E5%8F%B3%E8%BF%90%E5%8A%A8?oldid=96033772",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%8F%8D%E5%8F%B3%E8%BF%90%E5%8A%A8?oldid=96033772"
     }
   }
 ]

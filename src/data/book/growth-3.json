@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Korean War procurement and industrial recovery",
-      "link": "https://en.wikipedia.org/wiki/Japanese_economic_miracle",
-      "revision": "1393605894",
-      "paragraphs": [
-        {
-          "text": "When war broke out in Korea in June 1950, American forces placed orders in nearby Japan for textiles, vehicles and repairs. Factories used idle equipment again. Payment in dollars enabled firms to buy imported machinery and raw materials scarce since defeat.",
-          "breakBefore": false
-        },
-        {
-          "text": "Special procurement declined after the armistice. Growth continued as banks channelled savings into newer plants and households bought refrigerators, washing machines and televisions. A factory could now spread the cost of expensive machinery across long production runs for domestic as well as overseas customers.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "韓戰特需與工業復蘇",
-      "link": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%88%98%E5%90%8E%E7%BB%8F%E6%B5%8E%E5%A5%87%E8%BF%B9",
-      "revision": "95819153",
-      "paragraphs": [
-        {
-          "text": "1950年六月韓戰爆發，美軍就近向日本採購紡織品、車輛和維修服務。工廠重新使用閒置設備，賺取的美元可用來進口戰敗後短缺的機器和原料。",
-          "breakBefore": false
-        },
-        {
-          "text": "停戰後，戰爭帶來的特別採購需求逐漸減少。銀行把儲蓄轉為貸款，支持企業更新廠房，家庭則添置雪櫃、洗衣機和電視機。內外市場同時擴大，工廠可大量生產，攤薄每件產品的機器成本，經濟得以繼續增長。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "朝鲜战争特需与工业复苏",
-      "link": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%88%98%E5%90%8E%E7%BB%8F%E6%B5%8E%E5%A5%87%E8%BF%B9",
-      "revision": "95819153",
-      "paragraphs": [
-        {
-          "text": "1950年六月朝鲜战争爆发，美军就近向日本采购纺织品、车辆和维修服务。工厂重新使用闲置设备，赚取的美元可用来进口战败后短缺的机器和原料。",
-          "breakBefore": false
-        },
-        {
-          "text": "停战后，战争带来的特别采购需求逐渐减少。银行把储蓄转为贷款，支持企业更新厂房，家庭则添置雪柜、洗衣机和电视机。内外市场同时扩大，工厂可大量生产，摊薄每件产品的机器成本，经济得以继续增长。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Korean War procurement and industrial recovery",
+    "paragraphs": [
+      {
+        "en": "When war broke out in Korea in June 1950, American forces placed orders in nearby Japan for textiles, vehicles and repairs. Factories used idle equipment again. Payment in dollars enabled firms to buy imported machinery and raw materials scarce since defeat.",
+        "zh-HK": "1950年六月韓戰爆發，美軍就近向日本採購紡織品、車輛和維修服務。工廠重新使用閒置設備，賺取的美元可用來進口戰敗後短缺的機器和原料。",
+        "zh-CN": "1950年六月朝鲜战争爆发，美军就近向日本采购纺织品、车辆和维修服务。工厂重新使用闲置设备，赚取的美元可用来进口战败后短缺的机器和原料。"
+      },
+      {
+        "en": "Special procurement declined after the armistice. Growth continued as banks channelled savings into newer plants and households bought refrigerators, washing machines and televisions. A factory could now spread the cost of expensive machinery across long production runs for domestic as well as overseas customers.",
+        "zh-HK": "停戰後，戰爭帶來的特別採購需求逐漸減少。銀行把儲蓄轉為貸款，支持企業更新廠房，家庭則添置雪櫃、洗衣機和電視機。內外市場同時擴大，工廠可大量生產，攤薄每件產品的機器成本，經濟得以繼續增長。",
+        "zh-CN": "停战后，战争带来的特别采购需求逐渐减少。银行把储蓄转为贷款，支持企业更新厂房，家庭则添置冰箱、洗衣机和电视机。内外市场同时扩大，工厂可大量生产，摊薄每件产品的机器成本，经济得以继续增长。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Japanese_economic_miracle?oldid=1393605894",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%88%98%E5%90%8E%E7%BB%8F%E6%B5%8E%E5%A5%87%E8%BF%B9?oldid=95819153",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%88%98%E5%90%8E%E7%BB%8F%E6%B5%8E%E5%A5%87%E8%BF%B9?oldid=95819153"
     }
   },
   {
-    "en": {
-      "title": "1973 oil crisis",
-      "link": "https://en.wikipedia.org/wiki/1973_oil_crisis",
-      "revision": "1389311779",
-      "paragraphs": [
-        {
-          "text": "Cheap imported oil had sustained Japan’s shift from coal towards petrochemicals, road haulage and oil-fired power. After the October 1973 Middle East war, oil price increases raised costs at several stages of production. Fear of shortages led shoppers to hoard everyday goods, including toilet paper.",
-          "breakBefore": false
-        },
-        {
-          "text": "The economy contracted in 1974. Firms invested in energy efficiency and developed products that earned more per unit of fuel. Rising wages and the earlier completion of much industrial rebuilding also help explain why the previous pace of growth never returned.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "第一次石油危機",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9F%B3%E6%B2%B9%E5%8D%B1%E6%9C%BA",
-      "revision": "94266842",
-      "paragraphs": [
-        {
-          "text": "進口石油價格低廉，促使日本減少用煤，發展石油化工、公路運輸和燃油發電。1973年十月中東戰爭爆發後，油價急升，多道生產工序的成本同時上漲。消費者擔心缺貨，搶購廁紙等日用品。",
-          "breakBefore": false
-        },
-        {
-          "text": "1974年經濟收縮。企業投資節能設備，轉而生產耗能較少、價值較高的產品。工資上升，加上工業重建大致完成，也有助解釋日本經濟為何未能恢復往日的增長速度。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "第一次石油危机",
-      "link": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9F%B3%E6%B2%B9%E5%8D%B1%E6%9C%BA",
-      "revision": "94266842",
-      "paragraphs": [
-        {
-          "text": "进口石油价格低廉，促使日本减少用煤，发展石油化工、公路运输和燃油发电。1973年十月中东战争爆发后，油价急升，多道生产工序的成本同时上涨。消费者担心缺货，抢购厕纸等日用品。",
-          "breakBefore": false
-        },
-        {
-          "text": "1974年经济收缩。企业投资节能设备，转而生产耗能较少、价值较高的产品。工资上升，加上工业重建大致完成，也有助解释日本经济为何未能恢复往日的增长速度。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "1973 oil crisis",
+    "paragraphs": [
+      {
+        "en": "Cheap imported oil had sustained Japan’s shift from coal towards petrochemicals, road haulage and oil-fired power. After the October 1973 Middle East war, oil price increases raised costs at several stages of production. Fear of shortages led shoppers to hoard everyday goods, including toilet paper.",
+        "zh-HK": "進口石油價格低廉，促使日本減少用煤，發展石油化工、公路運輸和燃油發電。1973年十月中東戰爭爆發後，油價急升，多道生產工序的成本同時上漲。消費者擔心缺貨，搶購廁紙等日用品。",
+        "zh-CN": "进口石油价格低廉，促使日本减少用煤，发展石油化工、公路运输和燃油发电。1973年十月中东战争爆发后，油价急升，多道生产工序的成本同时上涨。消费者担心缺货，抢购厕纸等日用品。"
+      },
+      {
+        "en": "The economy contracted in 1974. Firms invested in energy efficiency and developed products that earned more per unit of fuel. Rising wages and the earlier completion of much industrial rebuilding also help explain why the previous pace of growth never returned.",
+        "zh-HK": "1974年經濟收縮。企業投資節能設備，轉而生產耗能較少、價值較高的產品。工資上升，加上工業重建大致完成，也有助解釋日本經濟為何未能恢復往日的增長速度。",
+        "zh-CN": "1974年经济收缩。企业投资节能设备，转而生产耗能较少、价值较高的产品。工资上升，加上工业重建大致完成，也有助解释日本经济为何未能恢复往日的增长速度。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/1973_oil_crisis?oldid=1389311779",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9F%B3%E6%B2%B9%E5%8D%B1%E6%9C%BA?oldid=94266842",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9F%B3%E6%B2%B9%E5%8D%B1%E6%9C%BA?oldid=94266842"
     }
   }
 ]

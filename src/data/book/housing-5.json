@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Cinema of Hong Kong",
-      "link": "https://en.wikipedia.org/wiki/Cinema_of_Hong_Kong",
-      "revision": "1390790355",
-      "paragraphs": [
-        {
-          "text": "A Hong Kong film company had to recover production costs from a relatively small home market. Distributors in Southeast Asia and Chinese communities overseas helped sustain larger productions. Dubbing allowed the same images to reach audiences who spoke different languages.",
-          "breakBefore": false
-        },
-        {
-          "text": "Bruce Lee wrote, directed and starred in The Way of the Dragon in 1972. A visitor defending a Chinese restaurant in Rome used martial skills that needed little translation. The contrast between his initial bewilderment and eventual mastery gave emigrant audiences a distinctive hero.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "香港電影",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1",
-      "revision": "96189406",
-      "paragraphs": [
-        {
-          "text": "香港本地市場規模有限，電影公司要收回大型製作的成本，有賴東南亞片商和海外華人觀眾支持。透過配音，同一部電影可在不同語言的地區上映。",
-          "breakBefore": false
-        },
-        {
-          "text": "1972年，李小龍自編、自導、自演《猛龍過江》。主角初到羅馬時處處碰壁，後來憑武術保護當地的中餐館。功夫動作毋須多作翻譯，觀眾便能看懂。這位在異鄉由徬徨到自信的英雄，尤其容易引起移民共鳴。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "香港电影",
-      "link": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1",
-      "revision": "96189406",
-      "paragraphs": [
-        {
-          "text": "香港本地市场规模有限，电影公司要收回大型制作的成本，有赖东南亚片商和海外华人观众支持。透过配音，同一部电影可在不同语言的地区上映。",
-          "breakBefore": false
-        },
-        {
-          "text": "1972年，李小龙自编、自导、自演《猛龙过江》。主角初到罗马时处处碰壁，后来凭武术保护当地的中餐馆。功夫动作毋须多作翻译，观众便能看懂。这位在异乡由徬徨到自信的英雄，尤其容易引起移民共鸣。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Cinema of Hong Kong",
+    "paragraphs": [
+      {
+        "en": "A Hong Kong film company had to recover production costs from a relatively small home market. Distributors in Southeast Asia and Chinese communities overseas helped sustain larger productions. Dubbing allowed the same images to reach audiences who spoke different languages.",
+        "zh-HK": "香港本地市場規模有限，電影公司要收回大型製作的成本，有賴東南亞片商和海外華人觀眾支持。透過配音，同一部電影可在不同語言的地區上映。",
+        "zh-CN": "香港本地市场规模有限，电影公司要收回大型制作的成本，有赖东南亚片商和海外华人观众支持。透过配音，同一部电影可在不同语言的地区上映。"
+      },
+      {
+        "en": "Bruce Lee wrote, directed and starred in The Way of the Dragon in 1972. A visitor defending a Chinese restaurant in Rome used martial skills that needed little translation. The contrast between his initial bewilderment and eventual mastery gave emigrant audiences a distinctive hero.",
+        "zh-HK": "1972年，李小龍自編、自導、自演《猛龍過江》。主角初到羅馬時處處碰壁，後來憑武術保護當地的中餐館。功夫動作毋須多作翻譯，觀眾便能看懂。這位在異鄉由徬徨到自信的英雄，尤其容易引起移民共鳴。",
+        "zh-CN": "1972年，李小龙自编、自导、自演《猛龙过江》。主角初到罗马时处处碰壁，后来凭武术保护当地的中餐馆。功夫动作毋须多作翻译，观众便能看懂。这位在异乡由徬徨到自信的英雄，尤其容易引起移民共鸣。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Cinema_of_Hong_Kong?oldid=1390790355",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1?oldid=96189406",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1?oldid=96189406"
     }
   },
   {
-    "en": {
-      "title": "Cantopop",
-      "link": "https://en.wikipedia.org/wiki/Cantopop",
-      "revision": "1392094034",
-      "paragraphs": [
-        {
-          "text": "English pop records and Mandarin songs competed for listeners in post-war Hong Kong. Free television gave Cantonese a new commercial advantage. A serial brought the same theme into thousands of homes repeatedly, and viewers associated its sound with familiar characters.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1974 Sandra Lang sang the theme of the television drama The Story of Three Loves. That year Sam Hui also won audiences with Cantonese songs about the pressures of working life. The contrasting styles widened the range of emotions and experiences a local record company could market.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "粵語流行音樂",
-      "link": "https://zh.wikipedia.org/wiki/%E7%B2%B5%E8%AA%9E%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82",
-      "revision": "95205180",
-      "paragraphs": [
-        {
-          "text": "戰後香港的英語流行曲與國語歌曲各有聽眾。免費電視普及後，粵語有了新的商業優勢。連續劇每晚把同一首主題曲送入千家萬戶，觀眾聽到歌聲便會想起熟悉的劇中人物。",
-          "breakBefore": false
-        },
-        {
-          "text": "1974年，仙杜拉主唱電視劇《啼笑因緣》的主題曲。同年，許冠傑以描寫打工生活壓力的粵語歌曲吸引聽眾。兩種風格各異的作品同受歡迎，讓唱片公司看到粵語歌可以表達更廣泛的生活體驗。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "粤语流行音乐",
-      "link": "https://zh.wikipedia.org/wiki/%E7%B2%B5%E8%AA%9E%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82",
-      "revision": "95205180",
-      "paragraphs": [
-        {
-          "text": "战后香港的英语流行曲与国语歌曲各有听众。免费电视普及后，粤语有了新的商业优势。连续剧每晚把同一首主题曲送入千家万户，观众听到歌声便会想起熟悉的剧中人物。",
-          "breakBefore": false
-        },
-        {
-          "text": "1974年，仙杜拉主唱电视剧《啼笑因缘》的主题曲。同年，许冠杰以描写打工生活压力的粤语歌曲吸引听众。两种风格各异的作品同受欢迎，让唱片公司看到粤语歌可以表达更广泛的生活体验。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Cantopop",
+    "paragraphs": [
+      {
+        "en": "English pop records and Mandarin songs competed for listeners in post-war Hong Kong. Free television gave Cantonese a new commercial advantage. A serial brought the same theme into thousands of homes repeatedly, and viewers associated its sound with familiar characters.",
+        "zh-HK": "戰後香港的英語流行曲與國語歌曲各有聽眾。免費電視普及後，粵語有了新的商業優勢。連續劇每晚把同一首主題曲送入千家萬戶，觀眾聽到歌聲便會想起熟悉的劇中人物。",
+        "zh-CN": "战后香港的英语流行曲与国语歌曲各有听众。免费电视普及后，粤语有了新的商业优势。连续剧每晚把同一首主题曲送入千家万户，观众听到歌声便会想起熟悉的剧中人物。"
+      },
+      {
+        "en": "In 1974 Sandra Lang sang the theme of the television drama The Story of Three Loves. That year Sam Hui also won audiences with Cantonese songs about the pressures of working life. The contrasting styles widened the range of emotions and experiences a local record company could market.",
+        "zh-HK": "1974年，仙杜拉主唱電視劇《啼笑因緣》的主題曲。同年，許冠傑以描寫打工生活壓力的粵語歌曲吸引聽眾。兩種風格各異的作品同受歡迎，讓唱片公司看到粵語歌可以表達更廣泛的生活體驗。",
+        "zh-CN": "1974年，仙杜拉主唱电视剧《啼笑因缘》的主题曲。同年，许冠杰以描写打工生活压力的粤语歌曲吸引听众。两种风格各异的作品同受欢迎，让唱片公司看到粤语歌可以表达更广泛的生活体验。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Cantopop?oldid=1392094034",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%B2%B5%E8%AA%9E%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82?oldid=95205180",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%B2%B5%E8%AA%9E%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82?oldid=95205180"
     }
   }
 ]

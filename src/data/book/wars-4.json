@@ -1,114 +1,50 @@
 [
   {
-    "en": {
-      "title": "The Holocaust and the Wannsee Conference",
-      "link": "https://en.wikipedia.org/wiki/The_Holocaust",
-      "revision": "1392333695",
-      "paragraphs": [
-        {
-          "text": "After Germany invaded the Soviet Union in June 1941, mobile killing units, police and local collaborators shot entire Jewish communities. Killing operations at Chełmno began in December. Mass murder was already under way when senior officials met at Wannsee in January 1942 to coordinate the deportation and murder of European Jews.",
-          "breakBefore": false
-        },
-        {
-          "text": "Civil servants identified victims through records, rail authorities organised transports and guards prevented escape. Nazi Germany and its allies and collaborators murdered about six million Jews. Victims resisted through flight, hiding, clandestine documentation and armed uprisings.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://encyclopedia.ushmm.org/content/en/article/the-holocaust-and-world-war-ii-key-dates",
-        "label": "US Holocaust Memorial Museum chronology"
+    "topic": "The Holocaust and the Wannsee Conference",
+    "paragraphs": [
+      {
+        "en": "After Germany invaded the Soviet Union in June 1941, mobile killing units, police and local collaborators shot entire Jewish communities. Killing operations at Chełmno began in December. Mass murder was already under way when senior officials met at Wannsee in January 1942 to coordinate the deportation and murder of European Jews.",
+        "zh-HK": "1941年六月德軍入侵蘇聯後，流動屠殺隊、警察和當地合作者槍殺整個社區的猶太人。海烏姆諾滅絕營於十二月開始殺人。1942年一月高級官員在萬湖會議上協調驅逐和殺害歐洲猶太人的工作時，大規模屠殺早已展開。",
+        "zh-CN": "1941年六月德军入侵苏联后，流动屠杀队、警察和当地合作者枪杀整个社区的犹太人。海乌姆诺灭绝营于十二月开始杀人。1942年一月高级官员在万湖会议上协调驱逐和杀害欧洲犹太人的工作时，大规模屠杀早已展开。"
+      },
+      {
+        "en": "Civil servants identified victims through records, rail authorities organised transports and guards prevented escape. Nazi Germany and its allies and collaborators murdered about six million Jews. Victims resisted through flight, hiding, clandestine documentation and armed uprisings.",
+        "zh-HK": "公務員查閱檔案識別受害者，鐵路部門調度列車，守衞阻止逃走。納粹德國及其盟友和合作者共殺害約六百萬猶太人。受迫害者以逃亡、藏匿、秘密保存記錄和武裝起義等方式反抗。",
+        "zh-CN": "公务员查阅档案识别受害者，铁路部门调度列车，守卫阻止逃走。纳粹德国及其盟友和合作者共杀害约六百万犹太人。受迫害者以逃亡、藏匿、秘密保存记录和武装起义等方式反抗。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/The_Holocaust?oldid=1392333695",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%A4%A7%E5%B1%A0%E6%AE%BA?oldid=96200513",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%A4%A7%E5%B1%A0%E6%AE%BA?oldid=96200513"
     },
-    "zh-HK": {
-      "title": "猶太人大屠殺與萬湖會議",
-      "link": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%A4%A7%E5%B1%A0%E6%AE%BA",
-      "revision": "96200513",
-      "paragraphs": [
-        {
-          "text": "1941年六月德軍入侵蘇聯後，流動屠殺隊、警察和當地合作者槍殺整個社區的猶太人。海烏姆諾滅絕營於十二月開始殺人。1942年一月高級官員在萬湖會議上協調驅逐和殺害歐洲猶太人的工作時，大規模屠殺早已展開。",
-          "breakBefore": false
-        },
-        {
-          "text": "公務員查閱檔案識別受害者，鐵路部門調度列車，守衞阻止逃走。納粹德國及其盟友和合作者共殺害約六百萬猶太人。受迫害者以逃亡、藏匿、秘密保存記錄和武裝起義等方式反抗。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://encyclopedia.ushmm.org/content/en/article/the-holocaust-and-world-war-ii-key-dates",
-        "label": "美國大屠殺紀念博物館大事年表"
-      }
-    },
-    "zh-CN": {
-      "title": "犹太人大屠杀与万湖会议",
-      "link": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%A4%A7%E5%B1%A0%E6%AE%BA",
-      "revision": "96200513",
-      "paragraphs": [
-        {
-          "text": "1941年六月德军入侵苏联后，流动屠杀队、警察和当地合作者枪杀整个社区的犹太人。海乌姆诺灭绝营于十二月开始杀人。1942年一月高级官员在万湖会议上协调驱逐和杀害欧洲犹太人的工作时，大规模屠杀早已展开。",
-          "breakBefore": false
-        },
-        {
-          "text": "公务员查阅档案识别受害者，铁路部门调度列车，守卫阻止逃走。纳粹德国及其盟友和合作者共杀害约六百万犹太人。受迫害者以逃亡、藏匿、秘密保存记录和武装起义等方式反抗。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://encyclopedia.ushmm.org/content/en/article/the-holocaust-and-world-war-ii-key-dates",
-        "label": "美国大屠杀纪念博物馆大事年表"
+    "document": {
+      "link": "https://encyclopedia.ushmm.org/content/en/article/the-holocaust-and-world-war-ii-key-dates",
+      "label": {
+        "en": "US Holocaust Memorial Museum chronology",
+        "zh-HK": "美國大屠殺紀念博物館大事年表",
+        "zh-CN": "美国大屠杀纪念博物馆大事年表"
       }
     }
   },
   {
-    "en": {
-      "title": "Atomic bombings of Hiroshima and Nagasaki",
-      "link": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
-      "revision": "1391477594",
-      "paragraphs": [
-        {
-          "text": "By summer 1945 blockade and incendiary raids had devastated Japanese cities. The United States dropped atomic bombs on Hiroshima on 6 August and Nagasaki on 9 August. Blast, heat and radiation killed civilians on a vast scale. Survivors faced illness and discrimination long after the war.",
-          "breakBefore": false
-        },
-        {
-          "text": "Between the bombings the Soviet Union declared war on Japan and then attacked Japanese forces in Manchuria. Japanese hopes of Soviet mediation collapsed. The emperor announced surrender on 15 August. The proximity of these shocks complicates attempts to isolate the effect of either bomb.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "廣島與長崎原子彈爆炸",
-      "link": "https://zh.wikipedia.org/wiki/%E5%BB%A3%E5%B3%B6%E8%88%87%E9%95%B7%E5%B4%8E%E5%8E%9F%E5%AD%90%E5%BD%88%E7%88%86%E7%82%B8",
-      "revision": "95424621",
-      "paragraphs": [
-        {
-          "text": "至1945年夏，封鎖和燃燒彈空襲已重創日本城市。美國於八月六日和九日分別向廣島和長崎投下原子彈。衝擊波、高溫和輻射奪去大批平民性命，倖存者戰後長期面對疾病和歧視。",
-          "breakBefore": false
-        },
-        {
-          "text": "兩次轟炸之間，蘇聯對日宣戰，隨即進攻中國東北的日軍。日本寄望蘇聯居中調停的打算落空。八月十五日天皇廣播宣布投降。多項打擊接踵而來，難以單獨衡量每枚原子彈對投降決定的影響。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "广岛与长崎原子弹爆炸",
-      "link": "https://zh.wikipedia.org/wiki/%E5%BB%A3%E5%B3%B6%E8%88%87%E9%95%B7%E5%B4%8E%E5%8E%9F%E5%AD%90%E5%BD%88%E7%88%86%E7%82%B8",
-      "revision": "95424621",
-      "paragraphs": [
-        {
-          "text": "至1945年夏，封锁和燃烧弹空袭已重创日本城市。美国于八月六日和九日分别向广岛和长崎投下原子弹。冲击波、高温和辐射夺去大批平民性命，幸存者战后长期面对疾病和歧视。",
-          "breakBefore": false
-        },
-        {
-          "text": "两次轰炸之间，苏联对日宣战，随即进攻中国东北的日军。日本寄望苏联居中调停的打算落空。八月十五日天皇广播宣布投降。多项打击接踵而来，难以单独衡量每枚原子弹对投降决定的影响。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Atomic bombings of Hiroshima and Nagasaki",
+    "paragraphs": [
+      {
+        "en": "By summer 1945 blockade and incendiary raids had devastated Japanese cities. The United States dropped atomic bombs on Hiroshima on 6 August and Nagasaki on 9 August. Blast, heat and radiation killed civilians on a vast scale. Survivors faced illness and discrimination long after the war.",
+        "zh-HK": "至1945年夏，封鎖和燃燒彈空襲已重創日本城市。美國於八月六日和九日分別向廣島和長崎投下原子彈。衝擊波、高溫和輻射奪去大批平民性命，倖存者戰後長期面對疾病和歧視。",
+        "zh-CN": "至1945年夏，封锁和燃烧弹空袭已重创日本城市。美国于八月六日和九日分别向广岛和长崎投下原子弹。冲击波、高温和辐射夺去大批平民性命，幸存者战后长期面对疾病和歧视。"
+      },
+      {
+        "en": "Between the bombings the Soviet Union declared war on Japan and then attacked Japanese forces in Manchuria. Japanese hopes of Soviet mediation collapsed. The emperor announced surrender on 15 August. The proximity of these shocks complicates attempts to isolate the effect of either bomb.",
+        "zh-HK": "兩次轟炸之間，蘇聯對日宣戰，隨即進攻中國東北的日軍。日本寄望蘇聯居中調停的打算落空。八月十五日天皇廣播宣布投降。多項打擊接踵而來，難以單獨衡量每枚原子彈對投降決定的影響。",
+        "zh-CN": "两次轰炸之间，苏联对日宣战，随即进攻中国东北的日军。日本寄望苏联居中调停的打算落空。八月十五日天皇广播宣布投降。多项打击接踵而来，难以单独衡量每枚原子弹对投降决定的影响。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki?oldid=1391477594",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%BB%A3%E5%B3%B6%E8%88%87%E9%95%B7%E5%B4%8E%E5%8E%9F%E5%AD%90%E5%BD%88%E7%88%86%E7%82%B8?oldid=95424621",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%BB%A3%E5%B3%B6%E8%88%87%E9%95%B7%E5%B4%8E%E5%8E%9F%E5%AD%90%E5%BD%88%E7%88%86%E7%82%B8?oldid=95424621"
     }
   }
 ]

@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Bosnian Crisis",
-      "link": "https://en.wikipedia.org/wiki/Bosnian_Crisis",
-      "revision": "1385870159",
-      "paragraphs": [
-        {
-          "text": "Austria-Hungary had administered Bosnia and Herzegovina since 1878, although the Ottoman sultan retained formal sovereignty. Annexation in 1908 turned a long occupation into a permanent claim. Serbian nationalists who hoped to unite South Slavs saw access to a large South Slav population slipping away.",
-          "breakBefore": false
-        },
-        {
-          "text": "Russia, weakened by defeat against Japan and revolution in 1905, backed down when Germany supported Vienna in 1909. Serbia accepted the settlement under pressure. Russian leaders had reason to fear that another retreat would undermine their influence throughout the Balkans.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "波斯尼亞危機",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E5%B0%BC%E4%BA%9A%E5%8D%B1%E6%9C%BA",
-      "revision": "94882591",
-      "paragraphs": [
-        {
-          "text": "奧匈帝國自1878年起管治波斯尼亞和黑塞哥維那，主權名義上仍屬鄂圖曼蘇丹。1908年奧匈宣布吞併兩地，把長期佔領變為永久領土要求。希望統一南斯拉夫人的塞爾維亞民族主義者深受打擊。",
-          "breakBefore": false
-        },
-        {
-          "text": "俄國在日俄戰爭戰敗，又經歷1905年革命，國力受損。1909年德國支持奧匈，俄國被迫退讓，塞爾維亞亦受壓接受安排。俄國領袖擔心再度退讓會動搖俄國在整個巴爾幹半島的影響力。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "波斯尼亚危机",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E5%B0%BC%E4%BA%9A%E5%8D%B1%E6%9C%BA",
-      "revision": "94882591",
-      "paragraphs": [
-        {
-          "text": "奥匈帝国自1878年起管治波斯尼亚和黑塞哥维那，主权名义上仍属鄂图曼苏丹。1908年奥匈宣布吞并两地，把长期占领变为永久领土要求。希望统一南斯拉夫人的塞尔维亚民族主义者深受打击。",
-          "breakBefore": false
-        },
-        {
-          "text": "俄国在日俄战争战败，又经历1905年革命，国力受损。1909年德国支持奥匈，俄国被迫退让，塞尔维亚亦受压接受安排。俄国领袖担心再度退让会动摇俄国在整个巴尔干半岛的影响力。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Bosnian Crisis",
+    "paragraphs": [
+      {
+        "en": "Austria-Hungary had administered Bosnia and Herzegovina since 1878, although the Ottoman sultan retained formal sovereignty. Annexation in 1908 turned a long occupation into a permanent claim. Serbian nationalists who hoped to unite South Slavs saw access to a large South Slav population slipping away.",
+        "zh-HK": "奧匈帝國自1878年起管治波斯尼亞和黑塞哥維那，主權名義上仍屬鄂圖曼蘇丹。1908年奧匈宣布吞併兩地，把長期佔領變為永久領土要求。希望統一南斯拉夫人的塞爾維亞民族主義者深受打擊。",
+        "zh-CN": "奥匈帝国自1878年起管治波斯尼亚和黑塞哥维那，主权名义上仍属鄂图曼苏丹。1908年奥匈宣布吞并两地，把长期占领变为永久领土要求。希望统一南斯拉夫人的塞尔维亚民族主义者深受打击。"
+      },
+      {
+        "en": "Russia, weakened by defeat against Japan and revolution in 1905, backed down when Germany supported Vienna in 1909. Serbia accepted the settlement under pressure. Russian leaders had reason to fear that another retreat would undermine their influence throughout the Balkans.",
+        "zh-HK": "俄國在日俄戰爭戰敗，又經歷1905年革命，國力受損。1909年德國支持奧匈，俄國被迫退讓，塞爾維亞亦受壓接受安排。俄國領袖擔心再度退讓會動搖俄國在整個巴爾幹半島的影響力。",
+        "zh-CN": "俄国在日俄战争战败，又经历1905年革命，国力受损。1909年德国支持奥匈，俄国被迫退让，塞尔维亚亦受压接受安排。俄国领袖担心再度退让会动摇俄国在整个巴尔干半岛的影响力。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Bosnian_Crisis?oldid=1385870159",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E5%B0%BC%E4%BA%9A%E5%8D%B1%E6%9C%BA?oldid=94882591",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E5%B0%BC%E4%BA%9A%E5%8D%B1%E6%9C%BA?oldid=94882591"
     }
   },
   {
-    "en": {
-      "title": "Balkan Wars",
-      "link": "https://en.wikipedia.org/wiki/Balkan_Wars",
-      "revision": "1384962252",
-      "paragraphs": [
-        {
-          "text": "In 1912 Serbia, Bulgaria, Greece and Montenegro attacked the Ottoman Empire. Their victories left the allies disputing the division of Macedonia. Bulgaria attacked its former allies in 1913 and lost ground when Romania and the Ottoman Empire also intervened.",
-          "breakBefore": false
-        },
-        {
-          "text": "Serbia emerged with more territory and people. The creation of Albania, supported by Austria-Hungary, frustrated Serbian hopes of a port on the Adriatic. Vienna now faced a stronger neighbour whose national ambitions attracted some of the empire’s own subjects. Neither side regarded the settlement as secure.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "巴爾幹戰爭",
-      "link": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%B0%94%E5%B9%B2%E6%88%98%E4%BA%89",
-      "revision": "87404185",
-      "paragraphs": [
-        {
-          "text": "1912年塞爾維亞、保加利亞、希臘和黑山進攻鄂圖曼帝國。各國獲勝後爭奪馬其頓。1913年保加利亞進攻昔日盟友，羅馬尼亞和鄂圖曼帝國相繼介入，保加利亞戰敗失地。",
-          "breakBefore": false
-        },
-        {
-          "text": "塞爾維亞的領土和人口均有增加，但奧匈支持建立阿爾巴尼亞，令塞國無法在亞得里亞海取得港口。奧匈面對實力增強的鄰國，境內部分臣民又認同塞國的民族主張。雙方都缺乏安全感。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "巴尔干战争",
-      "link": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%B0%94%E5%B9%B2%E6%88%98%E4%BA%89",
-      "revision": "87404185",
-      "paragraphs": [
-        {
-          "text": "1912年塞尔维亚、保加利亚、希腊和黑山进攻鄂图曼帝国。各国获胜后争夺马其顿。1913年保加利亚进攻昔日盟友，罗马尼亚和鄂图曼帝国相继介入，保加利亚战败失地。",
-          "breakBefore": false
-        },
-        {
-          "text": "塞尔维亚的领土和人口均有增加，但奥匈支持建立阿尔巴尼亚，令塞国无法在亚得里亚海取得港口。奥匈面对实力增强的邻国，境内部分臣民又认同塞国的民族主张。双方都缺乏安全感。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Balkan Wars",
+    "paragraphs": [
+      {
+        "en": "In 1912 Serbia, Bulgaria, Greece and Montenegro attacked the Ottoman Empire. Their victories left the allies disputing the division of Macedonia. Bulgaria attacked its former allies in 1913 and lost ground when Romania and the Ottoman Empire also intervened.",
+        "zh-HK": "1912年塞爾維亞、保加利亞、希臘和黑山進攻鄂圖曼帝國。各國獲勝後爭奪馬其頓。1913年保加利亞進攻昔日盟友，羅馬尼亞和鄂圖曼帝國相繼介入，保加利亞戰敗失地。",
+        "zh-CN": "1912年塞尔维亚、保加利亚、希腊和黑山进攻鄂图曼帝国。各国获胜后争夺马其顿。1913年保加利亚进攻昔日盟友，罗马尼亚和鄂图曼帝国相继介入，保加利亚战败失地。"
+      },
+      {
+        "en": "Serbia emerged with more territory and people. The creation of Albania, supported by Austria-Hungary, frustrated Serbian hopes of a port on the Adriatic. Vienna now faced a stronger neighbour whose national ambitions attracted some of the empire’s own subjects. Neither side regarded the settlement as secure.",
+        "zh-HK": "塞爾維亞的領土和人口均有增加，但奧匈支持建立阿爾巴尼亞，令塞國無法在亞得里亞海取得港口。奧匈面對實力增強的鄰國，境內部分臣民又認同塞國的民族主張。雙方都缺乏安全感。",
+        "zh-CN": "塞尔维亚的领土和人口均有增加，但奥匈支持建立阿尔巴尼亚，令塞国无法在亚得里亚海取得港口。奥匈面对实力增强的邻国，境内部分臣民又认同塞国的民族主张。双方都缺乏安全感。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Balkan_Wars?oldid=1384962252",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%B0%94%E5%B9%B2%E6%88%98%E4%BA%89?oldid=87404185",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%B0%94%E5%B9%B2%E6%88%98%E4%BA%89?oldid=87404185"
     }
   }
 ]

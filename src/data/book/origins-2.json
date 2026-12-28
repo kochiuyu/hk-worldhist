@@ -1,125 +1,57 @@
 [
   {
-    "en": {
-      "title": "American Revolution",
-      "link": "https://en.wikipedia.org/wiki/American_Revolution",
-      "revision": "1393428931",
-      "paragraphs": [
-        {
-          "text": "Britain ended the Seven Years’ War in 1763 with debts and a larger empire to defend. The Stamp Act of 1765 made colonists pay a duty on items including newspapers and legal documents. Opposition brought printers, lawyers and merchants into common action across colonial boundaries.",
-          "breakBefore": false
-        },
-        {
-          "text": "In 1776 the Declaration of Independence made the consent of the governed a test of legitimate power. State constitutions still determined who voted. Property qualifications varied, and the persistence of slavery exposed a profound division over whose consent counted.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.archives.gov/founding-docs/declaration-transcript",
-        "label": "US Declaration of Independence (1776)"
+    "topic": "American Revolution",
+    "paragraphs": [
+      {
+        "en": "Britain ended the Seven Years’ War in 1763 with debts and a larger empire to defend. The Stamp Act of 1765 made colonists pay a duty on items including newspapers and legal documents. Opposition brought printers, lawyers and merchants into common action across colonial boundaries.",
+        "zh-HK": "1763年七年戰爭結束，英國負債纍纍，還要防守擴大了的帝國。1765年《印花稅法》規定報章、法律文書等須繳稅，促使各殖民地的印刷商、律師和商人聯手抗議。",
+        "zh-CN": "1763年七年战争结束，英国负债累累，还要防守扩大了的帝国。1765年《印花税法》规定报章、法律文书等须缴税，促使各殖民地的印刷商、律师和商人联手抗议。"
+      },
+      {
+        "en": "In 1776 the Declaration of Independence made the consent of the governed a test of legitimate power. State constitutions still determined who voted. Property qualifications varied, and the persistence of slavery exposed a profound division over whose consent counted.",
+        "zh-HK": "1776年《獨立宣言》提出，政府的正當權力來自人民的同意。選民資格仍由各州決定，財產限制因州而異。奴隸制度繼續存在，顯示各方對哪些人有權表示同意，分歧甚深。",
+        "zh-CN": "1776年《独立宣言》提出，政府的正当权力来自人民的同意。选民资格仍由各州决定，财产限制因州而异。奴隶制度继续存在，显示各方对哪些人有权表示同意，分歧甚深。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/American_Revolution?oldid=1393428931",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD?oldid=95501837",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD?oldid=95501837"
     },
-    "zh-HK": {
-      "title": "美國革命",
-      "link": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD",
-      "revision": "95501837",
-      "paragraphs": [
-        {
-          "text": "1763年七年戰爭結束，英國負債纍纍，還要防守擴大了的帝國。1765年《印花稅法》規定報章、法律文書等須繳稅，促使各殖民地的印刷商、律師和商人聯手抗議。",
-          "breakBefore": false
-        },
-        {
-          "text": "1776年《獨立宣言》提出，政府的正當權力來自人民的同意。選民資格仍由各州決定，財產限制因州而異。奴隸制度繼續存在，顯示各方對哪些人有權表示同意，分歧甚深。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.archives.gov/founding-docs/declaration-transcript",
-        "label": "美國《獨立宣言》（1776年）"
-      }
-    },
-    "zh-CN": {
-      "title": "美国革命",
-      "link": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD",
-      "revision": "95501837",
-      "paragraphs": [
-        {
-          "text": "1763年七年战争结束，英国负债累累，还要防守扩大了的帝国。1765年《印花税法》规定报章、法律文书等须缴税，促使各殖民地的印刷商、律师和商人联手抗议。",
-          "breakBefore": false
-        },
-        {
-          "text": "1776年《独立宣言》提出，政府的正当权力来自人民的同意。选民资格仍由各州决定，财产限制因州而异。奴隶制度继续存在，显示各方对哪些人有权表示同意，分歧甚深。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.archives.gov/founding-docs/declaration-transcript",
-        "label": "美国《独立宣言》（1776年）"
+    "document": {
+      "link": "https://www.archives.gov/founding-docs/declaration-transcript",
+      "label": {
+        "en": "US Declaration of Independence (1776)",
+        "zh-HK": "美國《獨立宣言》（1776年）",
+        "zh-CN": "美国《独立宣言》（1776年）"
       }
     }
   },
   {
-    "en": {
-      "title": "French Revolution",
-      "link": "https://en.wikipedia.org/wiki/French_Revolution",
-      "revision": "1389203205",
-      "paragraphs": [
-        {
-          "text": "Facing a financial crisis in 1789, Louis XVI summoned the Estates-General. Voting by estate would allow clergy and nobles together to outvote the Third Estate whatever its size. The dispute over voting became a struggle over who represented France when the Third Estate declared itself the National Assembly.",
-          "breakBefore": false
-        },
-        {
-          "text": "Article 3 of the Declaration of the Rights of Man and of the Citizen located sovereignty in the nation. Women who marched to Versailles in October helped force the king back to Paris, yet the constitution of 1791 excluded them from elections.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
-        "label": "Declaration of the Rights of Man and of the Citizen, Article 3"
+    "topic": "French Revolution",
+    "paragraphs": [
+      {
+        "en": "Facing a financial crisis in 1789, Louis XVI summoned the Estates-General. Voting by estate would allow clergy and nobles together to outvote the Third Estate whatever its size. The dispute over voting became a struggle over who represented France when the Third Estate declared itself the National Assembly.",
+        "zh-HK": "1789年路易十六為解決財政危機，召開三級會議。若每個等級各投一票，教士和貴族聯手便可壓倒人數眾多的第三等級。第三等級自組國民議會，表決方式之爭遂演變為誰有權代表法國的爭議。",
+        "zh-CN": "1789年路易十六为解决财政危机，召开三级会议。若每个等级各投一票，教士和贵族联手便可压倒人数众多的第三等级。第三等级自组国民议会，表决方式之争遂演变为谁有权代表法国的争议。"
+      },
+      {
+        "en": "Article 3 of the Declaration of the Rights of Man and of the Citizen located sovereignty in the nation. Women who marched to Versailles in October helped force the king back to Paris, yet the constitution of 1791 excluded them from elections.",
+        "zh-HK": "《人權宣言》第三條訂明主權屬於國民。十月，婦女遊行至凡爾賽宮，迫使國王遷回巴黎。她們雖能左右政局，按1791年憲法卻無權投票。",
+        "zh-CN": "《人权宣言》第三条订明主权属于国民。十月，妇女游行至凡尔赛宫，迫使国王迁回巴黎。她们虽能左右政局，按1791年宪法却无权投票。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/French_Revolution?oldid=1389203205",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD?oldid=96235148",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD?oldid=96235148"
     },
-    "zh-HK": {
-      "title": "法國大革命",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD",
-      "revision": "96235148",
-      "paragraphs": [
-        {
-          "text": "1789年路易十六為解決財政危機，召開三級會議。若每個等級各投一票，教士和貴族聯手便可壓倒人數眾多的第三等級。第三等級自組國民議會，表決方式之爭遂演變為誰有權代表法國的爭議。",
-          "breakBefore": false
-        },
-        {
-          "text": "《人權宣言》第三條訂明主權屬於國民。十月，婦女遊行至凡爾賽宮，迫使國王遷回巴黎。她們雖能左右政局，按1791年憲法卻無權投票。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
-        "label": "《人權宣言》第三條"
-      }
-    },
-    "zh-CN": {
-      "title": "法国大革命",
-      "link": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD",
-      "revision": "96235148",
-      "paragraphs": [
-        {
-          "text": "1789年路易十六为解决财政危机，召开三级会议。若每个等级各投一票，教士和贵族联手便可压倒人数众多的第三等级。第三等级自组国民议会，表决方式之争遂演变为谁有权代表法国的争议。",
-          "breakBefore": false
-        },
-        {
-          "text": "《人权宣言》第三条订明主权属于国民。十月，妇女游行至凡尔赛宫，迫使国王迁回巴黎。她们虽能左右政局，按1791年宪法却无权投票。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
-        "label": "《人权宣言》第三条"
+    "document": {
+      "link": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
+      "label": {
+        "en": "Declaration of the Rights of Man and of the Citizen, Article 3",
+        "zh-HK": "《人權宣言》第三條",
+        "zh-CN": "《人权宣言》第三条"
       }
     }
   }

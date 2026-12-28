@@ -1,114 +1,50 @@
 [
   {
-    "en": {
-      "title": "Washington Naval Treaty",
-      "link": "https://en.wikipedia.org/wiki/Washington_Naval_Treaty",
-      "revision": "1388796187",
-      "paragraphs": [
-        {
-          "text": "The Washington Naval Treaty of 1922 limited replacement capital ship tonnage to 525,000 tons each for the United States and the British Empire and 315,000 for Japan. The familiar 5:5:3 ratio applied to this category. Japan could concentrate its fleet in the Pacific while Britain had worldwide commitments.",
-          "breakBefore": false
-        },
-        {
-          "text": "Restrictions on new fortifications in parts of the Pacific offered Japan additional reassurance. Advocates stressed the savings from avoiding an arms race. Critics could more easily publicise the unequal numbers than explain the geography behind the bargain.",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.ibiblio.org/pha/pre-war/1922/nav_lim.html",
-        "label": "Washington Naval Treaty, Articles IV and XIX"
+    "topic": "Washington Naval Treaty",
+    "paragraphs": [
+      {
+        "en": "The Washington Naval Treaty of 1922 limited replacement capital ship tonnage to 525,000 tons each for the United States and the British Empire and 315,000 for Japan. The familiar 5:5:3 ratio applied to this category. Japan could concentrate its fleet in the Pacific while Britain had worldwide commitments.",
+        "zh-HK": "1922年《華盛頓海軍條約》規定，主力艦替換總噸位上限，美國和英帝國各為五十二萬五千噸，日本為三十一萬五千噸。常說的五比五比三，適用於這類艦隻。日本艦隊可集中於太平洋，英國卻須兼顧全球。",
+        "zh-CN": "1922年《华盛顿海军条约》规定，主力舰替换总吨位上限，美国和英帝国各为五十二万五千吨，日本为三十一万五千吨。常说的五比五比三，适用于这类舰只。日本舰队可集中于太平洋，英国却须兼顾全球。"
+      },
+      {
+        "en": "Restrictions on new fortifications in parts of the Pacific offered Japan additional reassurance. Advocates stressed the savings from avoiding an arms race. Critics could more easily publicise the unequal numbers than explain the geography behind the bargain.",
+        "zh-HK": "條約限制在太平洋部分地區增建防禦工事，也有利日本安全。贊成者着眼於避免軍備競賽所節省的經費，反對者則較容易借懸殊的數字激起不滿，地理上的考慮反而較少受注意。",
+        "zh-CN": "条约限制在太平洋部分地区增建防御工事，也有利日本安全。赞成者着眼于避免军备竞赛所节省的经费，反对者则较容易借悬殊的数字激起不满，地理上的考虑反而较少受注意。"
       }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Washington_Naval_Treaty?oldid=1388796187",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E7%9B%9B%E9%A1%BF%E6%B5%B7%E5%86%9B%E6%9D%A1%E7%BA%A6?oldid=95985353",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E7%9B%9B%E9%A1%BF%E6%B5%B7%E5%86%9B%E6%9D%A1%E7%BA%A6?oldid=95985353"
     },
-    "zh-HK": {
-      "title": "華盛頓海軍條約",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E7%9B%9B%E9%A1%BF%E6%B5%B7%E5%86%9B%E6%9D%A1%E7%BA%A6",
-      "revision": "95985353",
-      "paragraphs": [
-        {
-          "text": "1922年《華盛頓海軍條約》規定，主力艦替換總噸位上限，美國和英帝國各為五十二萬五千噸，日本為三十一萬五千噸。常說的五比五比三，適用於這類艦隻。日本艦隊可集中於太平洋，英國卻須兼顧全球。",
-          "breakBefore": false
-        },
-        {
-          "text": "條約限制在太平洋部分地區增建防禦工事，也有利日本安全。贊成者着眼於避免軍備競賽所節省的經費，反對者則較容易借懸殊的數字激起不滿，地理上的考慮反而較少受注意。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.ibiblio.org/pha/pre-war/1922/nav_lim.html",
-        "label": "《華盛頓海軍條約》第四、十九條"
-      }
-    },
-    "zh-CN": {
-      "title": "华盛顿海军条约",
-      "link": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E7%9B%9B%E9%A1%BF%E6%B5%B7%E5%86%9B%E6%9D%A1%E7%BA%A6",
-      "revision": "95985353",
-      "paragraphs": [
-        {
-          "text": "1922年《华盛顿海军条约》规定，主力舰替换总吨位上限，美国和英帝国各为五十二万五千吨，日本为三十一万五千吨。常说的五比五比三，适用于这类舰只。日本舰队可集中于太平洋，英国却须兼顾全球。",
-          "breakBefore": false
-        },
-        {
-          "text": "条约限制在太平洋部分地区增建防御工事，也有利日本安全。赞成者着眼于避免军备竞赛所节省的经费，反对者则较容易借悬殊的数字激起不满，地理上的考虑反而较少受注意。",
-          "breakBefore": false
-        }
-      ],
-      "original": true,
-      "document": {
-        "link": "https://www.ibiblio.org/pha/pre-war/1922/nav_lim.html",
-        "label": "《华盛顿海军条约》第四、十九条"
+    "document": {
+      "link": "https://www.ibiblio.org/pha/pre-war/1922/nav_lim.html",
+      "label": {
+        "en": "Washington Naval Treaty, Articles IV and XIX",
+        "zh-HK": "《華盛頓海軍條約》第四、十九條",
+        "zh-CN": "《华盛顿海军条约》第四、十九条"
       }
     }
   },
   {
-    "en": {
-      "title": "The assassination of Inukai Tsuyoshi",
-      "link": "https://en.wikipedia.org/wiki/May_15_incident",
-      "revision": "1392802672",
-      "paragraphs": [
-        {
-          "text": "The London Naval Treaty of 1930 extended restrictions to auxiliary vessels. Opponents accused the Hamaguchi cabinet of infringing the emperor’s supreme command by accepting terms against objections from the naval general staff. Party rivals helped carry a dispute within the navy into national politics.",
-          "breakBefore": false
-        },
-        {
-          "text": "On 15 May 1932 young naval officers assassinated Prime Minister Inukai Tsuyoshi. Admiral Saitō Makoto formed a cabinet drawing on several groups. Parties retained seats in the Diet, but the convention that a party leader should head the cabinet had broken down.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "五一五事件與犬養毅遇刺",
-      "link": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%80%E4%BA%94%E4%BA%8B%E4%BB%B6",
-      "revision": "89687745",
-      "paragraphs": [
-        {
-          "text": "1930年《倫敦海軍條約》把限制擴展至輔助艦艇。濱口內閣不顧海軍軍令部反對而接受條款，被指干犯天皇統帥權。在野黨借題發揮，使海軍內部的爭議演變為全國政治問題。",
-          "breakBefore": false
-        },
-        {
-          "text": "1932年五月十五日，少壯海軍軍官刺殺首相犬養毅。海軍大將齋藤實集合多方人物組閣。政黨仍在議會佔有議席，由政黨領袖出任首相的慣例卻告中斷。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "五一五事件与犬养毅遇刺",
-      "link": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%80%E4%BA%94%E4%BA%8B%E4%BB%B6",
-      "revision": "89687745",
-      "paragraphs": [
-        {
-          "text": "1930年《伦敦海军条约》把限制扩展至辅助舰艇。滨口内阁不顾海军军令部反对而接受条款，被指干犯天皇统帅权。在野党借题发挥，使海军内部的争议演变为全国政治问题。",
-          "breakBefore": false
-        },
-        {
-          "text": "1932年五月十五日，少壮海军军官刺杀首相犬养毅。海军大将斋藤实集合多方人物组阁。政党仍在议会占有议席，由政党领袖出任首相的惯例却告中断。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "The assassination of Inukai Tsuyoshi",
+    "paragraphs": [
+      {
+        "en": "The London Naval Treaty of 1930 extended restrictions to auxiliary vessels. Opponents accused the Hamaguchi cabinet of infringing the emperor’s supreme command by accepting terms against objections from the naval general staff. Party rivals helped carry a dispute within the navy into national politics.",
+        "zh-HK": "1930年《倫敦海軍條約》把限制擴展至輔助艦艇。濱口內閣不顧海軍軍令部反對而接受條款，被指干犯天皇統帥權。在野黨借題發揮，使海軍內部的爭議演變為全國政治問題。",
+        "zh-CN": "1930年《伦敦海军条约》把限制扩展至辅助舰艇。滨口内阁不顾海军军令部反对而接受条款，被指干犯天皇统帅权。在野党借题发挥，使海军内部的争议演变为全国政治问题。"
+      },
+      {
+        "en": "On 15 May 1932 young naval officers assassinated Prime Minister Inukai Tsuyoshi. Admiral Saitō Makoto formed a cabinet drawing on several groups. Parties retained seats in the Diet, but the convention that a party leader should head the cabinet had broken down.",
+        "zh-HK": "1932年五月十五日，少壯海軍軍官刺殺首相犬養毅。海軍大將齋藤實集合多方人物組閣。政黨仍在議會佔有議席，由政黨領袖出任首相的慣例卻告中斷。",
+        "zh-CN": "1932年五月十五日，少壮海军军官刺杀首相犬养毅。海军大将斋藤实集合多方人物组阁。政党仍在议会占有议席，由政党领袖出任首相的惯例却告中断。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/May_15_incident?oldid=1392802672",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%80%E4%BA%94%E4%BA%8B%E4%BB%B6?oldid=89687745",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%80%E4%BA%94%E4%BA%8B%E4%BB%B6?oldid=89687745"
     }
   }
 ]

@@ -1,102 +1,42 @@
 [
   {
-    "en": {
-      "title": "Full-scale war in China",
-      "link": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
-      "revision": "1393495555",
-      "paragraphs": [
-        {
-          "text": "A clash near the Marco Polo Bridge on 7 July 1937 developed into full-scale war. Japan committed large forces to Shanghai. After Nanjing fell in December, Japanese troops massacred civilians and disarmed soldiers and committed widespread sexual violence. Terror and occupation displaced families far beyond the battlefield.",
-          "breakBefore": false
-        },
-        {
-          "text": "The Nationalist government continued resistance from inland China, with Chongqing as its wartime capital. Holding rail junctions and cities required permanent garrisons. Every extension of the front increased demand for fuel and transport, deepening Japan’s dependence on imports.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "全面抗日戰爭",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89",
-      "revision": "96186495",
-      "paragraphs": [
-        {
-          "text": "1937年七月七日盧溝橋事變後，中日全面戰爭爆發。日軍投入重兵進攻上海。十二月南京失陷，日軍屠殺平民和已放下武器的軍人，大規模施行性暴力。戰禍遠及前線以外，大批家庭流離失所。",
-          "breakBefore": false
-        },
-        {
-          "text": "國民政府遷往內地，以重慶為戰時首都，繼續抗戰。日軍須長期派兵駐守鐵路樞紐和城市。戰線愈長，燃料和運輸需求愈大，日本對進口物資的依賴也愈深。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "全面抗日战争",
-      "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89",
-      "revision": "96186495",
-      "paragraphs": [
-        {
-          "text": "1937年七月七日卢沟桥事变后，中日全面战争爆发。日军投入重兵进攻上海。十二月南京失陷，日军屠杀平民和已放下武器的军人，大规模施行性暴力。战祸远及前线以外，大批家庭流离失所。",
-          "breakBefore": false
-        },
-        {
-          "text": "国民政府迁往内地，以重庆为战时首都，继续抗战。日军须长期派兵驻守铁路枢纽和城市。战线愈长，燃料和运输需求愈大，日本对进口物资的依赖也愈深。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Full-scale war in China",
+    "paragraphs": [
+      {
+        "en": "A clash near the Marco Polo Bridge on 7 July 1937 developed into full-scale war. Japan committed large forces to Shanghai. After Nanjing fell in December, Japanese troops massacred civilians and disarmed soldiers and committed widespread sexual violence. Terror and occupation displaced families far beyond the battlefield.",
+        "zh-HK": "1937年七月七日盧溝橋事變後，中日全面戰爭爆發。日軍投入重兵進攻上海。十二月南京失陷，日軍屠殺平民和已放下武器的軍人，大規模施行性暴力。戰禍遠及前線以外，大批家庭流離失所。",
+        "zh-CN": "1937年七月七日卢沟桥事变后，中日全面战争爆发。日军投入重兵进攻上海。十二月南京失陷，日军屠杀平民和已放下武器的军人，大规模施行性暴力。战祸远及前线以外，大批家庭流离失所。"
+      },
+      {
+        "en": "The Nationalist government continued resistance from inland China, with Chongqing as its wartime capital. Holding rail junctions and cities required permanent garrisons. Every extension of the front increased demand for fuel and transport, deepening Japan’s dependence on imports.",
+        "zh-HK": "國民政府遷往內地，以重慶為戰時首都，繼續抗戰。日軍須長期派兵駐守鐵路樞紐和城市。戰線愈長，燃料和運輸需求愈大，日本對進口物資的依賴也愈深。",
+        "zh-CN": "国民政府迁往内地，以重庆为战时首都，继续抗战。日军须长期派兵驻守铁路枢纽和城市。战线愈长，燃料和运输需求愈大，日本对进口物资的依赖也愈深。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War?oldid=1393495555",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89?oldid=96186495",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89?oldid=96186495"
     }
   },
   {
-    "en": {
-      "title": "Pacific War",
-      "link": "https://en.wikipedia.org/wiki/Pacific_War",
-      "revision": "1393607236",
-      "paragraphs": [
-        {
-          "text": "Japan’s move into southern French Indochina in July 1941 threatened routes to Malaya and the Dutch East Indies. The United States froze Japanese assets. The refusal of licences for oil exports left Japanese planners calculating how long their reserves would last.",
-          "breakBefore": false
-        },
-        {
-          "text": "In December Japan attacked Pearl Harbor and invaded territories across Southeast Asia. Capturing oilfields in the Dutch East Indies in 1942 gave access to crude oil. American submarines later sank tankers faster than Japan could protect its supply routes, separating control of the wells from delivery to refineries.",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-HK": {
-      "title": "太平洋戰爭",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E6%B4%8B%E6%88%98%E4%BA%89",
-      "revision": "95997645",
-      "paragraphs": [
-        {
-          "text": "1941年七月日軍進駐法屬印度支那南部，威脅通往馬來亞和荷屬東印度的航線。美國凍結日本資產，又拒發石油出口許可證。日方決策者不得不估算存油還能維持多久。",
-          "breakBefore": false
-        },
-        {
-          "text": "十二月日軍偷襲珍珠港，並大舉進侵東南亞。1942年日本奪取荷屬東印度油田，取得原油來源。其後美軍潛艇接連擊沉油輪，日本無力保障航線，縱使控制油田，也難把原油運到煉油廠。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
-    },
-    "zh-CN": {
-      "title": "太平洋战争",
-      "link": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E6%B4%8B%E6%88%98%E4%BA%89",
-      "revision": "95997645",
-      "paragraphs": [
-        {
-          "text": "1941年七月日军进驻法属印度支那南部，威胁通往马来亚和荷属东印度的航线。美国冻结日本资产，又拒发石油出口许可证。日方决策者不得不估算存油还能维持多久。",
-          "breakBefore": false
-        },
-        {
-          "text": "十二月日军偷袭珍珠港，并大举进侵东南亚。1942年日本夺取荷属东印度油田，取得原油来源。其后美军潜艇接连击沉油轮，日本无力保障航线，纵使控制油田，也难把原油运到炼油厂。",
-          "breakBefore": false
-        }
-      ],
-      "original": true
+    "topic": "Pacific War",
+    "paragraphs": [
+      {
+        "en": "Japan’s move into southern French Indochina in July 1941 threatened routes to Malaya and the Dutch East Indies. The United States froze Japanese assets. The refusal of licences for oil exports left Japanese planners calculating how long their reserves would last.",
+        "zh-HK": "1941年七月日軍進駐法屬印度支那南部，威脅通往馬來亞和荷屬東印度的航線。美國凍結日本資產，又拒發石油出口許可證。日方決策者不得不估算存油還能維持多久。",
+        "zh-CN": "1941年七月日军进驻法属印度支那南部，威胁通往马来亚和荷属东印度的航线。美国冻结日本资产，又拒发石油出口许可证。日方决策者不得不估算存油还能维持多久。"
+      },
+      {
+        "en": "In December Japan attacked Pearl Harbor and invaded territories across Southeast Asia. Capturing oilfields in the Dutch East Indies in 1942 gave access to crude oil. American submarines later sank tankers faster than Japan could protect its supply routes, separating control of the wells from delivery to refineries.",
+        "zh-HK": "十二月日軍偷襲珍珠港，並大舉進侵東南亞。1942年日本奪取荷屬東印度油田，取得原油來源。其後美軍潛艇接連擊沉油輪，日本無力保障航線，縱使控制油田，也難把原油運到煉油廠。",
+        "zh-CN": "十二月日军偷袭珍珠港，并大举进侵东南亚。1942年日本夺取荷属东印度油田，取得原油来源。其后美军潜艇接连击沉油轮，日本无力保障航线，纵使控制油田，也难把原油运到炼油厂。"
+      }
+    ],
+    "further": {
+      "en": "https://en.wikipedia.org/wiki/Pacific_War?oldid=1393607236",
+      "zh-HK": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E6%B4%8B%E6%88%98%E4%BA%89?oldid=95997645",
+      "zh-CN": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E6%B4%8B%E6%88%98%E4%BA%89?oldid=95997645"
     }
   }
 ]
