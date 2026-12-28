@@ -1,0 +1,2987 @@
+[
+  {
+    "id": "human-needs",
+    "grade": "s1",
+    "title": {
+      "en": "Who set the weights of the Indus towns?",
+      "zh-HK": "誰制定印度河城鎮的重量標準？",
+      "zh-CN": "谁制定印度河城镇的重量标准？"
+    },
+    "picture": "t1-source-329",
+    "map": "t1-study-3",
+    "citation": {
+      "en": "Harappa archaeological collection, Weights. Relative units in a series of small weights.",
+      "zh-HK": "哈拉帕考古資料庫《砝碼》。一組小砝碼的相對單位。",
+      "zh-CN": "哈拉帕考古资料库《砝码》。一组小砝码的相对单位。"
+    },
+    "url": "https://www.harappa.com/slide/weights",
+    "document": {
+      "en": "1, 2, 4, 8, 16, 32. Excavators also recovered very small weights in a jeweller’s workshop at Chanhudaro.",
+      "zh-HK": "1、2、4、8、16、32。考古人員還在昌胡達羅一間珠寶工場發現極小的砝碼。",
+      "zh-CN": "1、2、4、8、16、32。考古人员还在昌胡达罗一间珠宝工场发现极小的砝码。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Using A and C, explain how a trader could weigh 13 units with three weights.",
+          "zh-HK": "根據A及C，解釋商人如何用三枚砝碼量出13個單位。",
+          "zh-CN": "根据A及C，解释商人如何用三枚砝码量出13个单位。"
+        },
+        "model": {
+          "en": "Put the goods in one pan and weights of 8, 4 and 1 in the other. When the beam is level, the goods weigh 13 units.",
+          "zh-HK": "貨品放在一個秤盤，另一盤放8、4和1單位的砝碼。橫桿平衡時，貨品重13單位。",
+          "zh-CN": "货品放在一个秤盘，另一盘放8、4和1单位的砝码。横杆平衡时，货品重13单位。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify the two pans.",
+              "zh-HK": "指出兩個秤盤。",
+              "zh-CN": "指出两个秤盘。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Select 8, 4 and 1.",
+              "zh-HK": "選出8、4和1。",
+              "zh-CN": "选出8、4和1。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the balance point.",
+              "zh-HK": "解釋平衡的意義。",
+              "zh-CN": "解释平衡的意义。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B and C, explain two reasons for using standard weights.",
+          "zh-HK": "用B及C解釋使用標準砝碼的兩個原因。",
+          "zh-CN": "用B及C解释使用标准砝码的两个原因。"
+        },
+        "model": {
+          "en": "Harappa and Lothal were far apart. Shared units would let buyers check distant sellers’ deliveries. Tiny weights in a jeweller’s workshop suggest that even small errors mattered for valuable goods.",
+          "zh-HK": "哈拉帕和洛塔爾相距甚遠，統一單位方便買家核對遠方來貨。珠寶工場的小砝碼顯示貴重貨品即使重量稍差也重要。",
+          "zh-CN": "哈拉帕和洛塔尔相距甚远，统一单位方便买家核对远方来货。珠宝工场的小砝码显示贵重货品即使重量稍差也重要。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Relate two mapped towns to checking quantities over distance.",
+              "zh-HK": "以圖中兩城解釋如何核對遠方來貨。",
+              "zh-CN": "以图中两城解释如何核对远方来货。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Connect the workshop find to precision.",
+              "zh-HK": "以工場發現解釋精確量度的需要。",
+              "zh-CN": "以工场发现解释精确量度的需要。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Does the evidence prove that one king controlled all Indus trade? Use two sources and your own knowledge.",
+          "zh-HK": "資料能否證明一位國王控制所有印度河貿易？用兩項資料及所學作答。",
+          "zh-CN": "资料能否证明一位国王控制所有印度河贸易？用两项资料及所学作答。"
+        },
+        "model": {
+          "en": "No. The regular doubling in C would suit a common authority, but merchants could also agree on units. A shows equipment without naming whoever required its use. Indus writing remains undeciphered, so seals cannot yet confirm a royal monopoly.",
+          "zh-HK": "不能。C的倍增規律符合統一管理，但商人也可協議單位。A展示器具，沒有指出誰規定使用。印度河文字尚未解讀，印章仍無法證實王室壟斷。",
+          "zh-CN": "不能。C的倍增规律符合统一管理，但商人也可协议单位。A展示器具，没有指出谁规定使用。印度河文字尚未解读，印章仍无法证实王室垄断。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Give a clear verdict.",
+              "zh-HK": "明確判斷。",
+              "zh-CN": "明确判断。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use two sources to distinguish a standard from a ruler.",
+              "zh-HK": "以兩項資料區分統一標準與統治者。",
+              "zh-CN": "以两项资料区分统一标准与统治者。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain an alternative using knowledge of trade or writing.",
+              "zh-HK": "運用貿易或文字知識解釋另一可能。",
+              "zh-CN": "运用贸易或文字知识解释另一可能。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "europe",
+    "description": {
+      "en": "Two pans hang from opposite ends of a beam. Five blocks of different sizes lie in a row below.",
+      "zh-HK": "橫桿兩端各吊着一個秤盤，下方並排放着五塊大小不一的砝碼。",
+      "zh-CN": "横杆两端各吊着一个秤盘，下方并排放着五块大小不一的砝码。"
+    },
+    "bridge": {
+      "en": "Compare the use of shared weights in the Indus towns with European cooperation over coal and steel. What evidence would show who enforced the rules?",
+      "zh-HK": "比較印度河城鎮採用共同重量標準和歐洲各國在煤鋼方面的合作。甚麼證據能說明誰負責執行規則？",
+      "zh-CN": "比较印度河城镇采用共同重量标准和欧洲各国在煤钢方面的合作。甚么证据能说明谁负责执行规则？"
+    }
+  },
+  {
+    "id": "european-civilisation",
+    "grade": "s1",
+    "title": {
+      "en": "Did all Roman towns have equal access to water?",
+      "zh-HK": "羅馬各城鎮享有同等供水嗎？",
+      "zh-CN": "罗马各城镇享有同等供水吗？"
+    },
+    "picture": "pont-du-gard",
+    "map": "roman-empire",
+    "citation": {
+      "en": "Frontinus, On the Water Supply of Rome, sections 1–3, around AD 97. Summary of the water commissioner’s account.",
+      "zh-HK": "約公元97年羅馬水務官弗龍提努斯《羅馬供水》第一至三節，內容撮述。",
+      "zh-CN": "约公元97年罗马水务官弗龙提努斯《罗马供水》第一至三节，内容撮述。"
+    },
+    "url": "",
+    "document": {
+      "en": "On taking office Frontinus sought information on the sources, routes and capacity of the aqueducts serving Rome, and how the water was distributed.",
+      "zh-HK": "弗龍提努斯上任後搜集羅馬城引水道的水源、路線、輸水能力及分配資料。",
+      "zh-CN": "弗龙提努斯上任后搜集罗马城引水道的水源、路线、输水能力及分配资料。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "A shows the Pont du Gard in southern Gaul. Infer one construction difficulty and explain the solution using two details.",
+          "zh-HK": "A為高盧南部的加爾橋。以兩項細節推斷一個施工難題並解釋解決方法。",
+          "zh-CN": "A为高卢南部的加尔桥。以两项细节推断一个施工难题并解释解决方法。"
+        },
+        "model": {
+          "en": "The channel had to cross a low river valley without dropping to river level. Several tiers support it high up, while repeated arches span the gap in smaller sections.",
+          "zh-HK": "渠道須橫越低谷而不降至河面。多層結構把渠道托高，一連串拱門把跨度分成較短的部分。",
+          "zh-CN": "渠道须横越低谷而不降至河面。多层结构把渠道托高，一连串拱门把跨度分成较短的部分。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify the valley crossing.",
+              "zh-HK": "指出跨越河谷的難題。",
+              "zh-CN": "指出跨越河谷的难题。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the tiers.",
+              "zh-HK": "解釋多層結構。",
+              "zh-CN": "解释多层结构。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the repeated spans.",
+              "zh-HK": "解釋連續拱門。",
+              "zh-CN": "解释连续拱门。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B, compare what A and C reveal about the geographical reach of Roman water management.",
+          "zh-HK": "參考B，比較A與C如何反映羅馬水務管理的地域範圍。",
+          "zh-CN": "参考B，比较A与C如何反映罗马水务管理的地域范围。"
+        },
+        "model": {
+          "en": "A places major engineering in Gaul, across the Alps from Rome. C describes systematic oversight in the capital. B separates those locations, so the official’s account cannot establish who managed the bridge in Gaul.",
+          "zh-HK": "A顯示阿爾卑斯山另一邊的高盧有大型工程。C記述首都的系統監管。B顯示兩地相隔，故官員的記述未能確定誰管理高盧的橋。",
+          "zh-CN": "A显示阿尔卑斯山另一边的高卢有大型工程。C记述首都的系统监管。B显示两地相隔，故官员的记述未能确定谁管理高卢的桥。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Locate the provincial structure relative to Rome.",
+              "zh-HK": "說明行省建築相對羅馬的位置。",
+              "zh-CN": "说明行省建筑相对罗马的位置。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Contrast the account’s scope with the bridge’s location.",
+              "zh-HK": "比較文獻的適用範圍與橋的位置。",
+              "zh-CN": "比较文献的适用范围与桥的位置。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Can impressive public works establish equal living standards across the empire? Use A–C and your knowledge.",
+          "zh-HK": "大型公共工程能否證明帝國各地生活水平相等？用A至C和所學作答。",
+          "zh-CN": "大型公共工程能否证明帝国各地生活水平相等？用A至C和所学作答。"
+        },
+        "model": {
+          "en": "They show capacity, not equality. A required considerable labour and C shows that officials monitored supply. Yet B includes distant Britain and Alexandria, for which neither gives household figures. Public baths could serve many people while private connections varied. Compare pipes and access to fountains across several towns.",
+          "zh-HK": "工程反映建設能力，難以證明平等。A需要大量人力，C反映官員監察供水。但B還包括遠方的不列顛和亞歷山大港，兩項資料均沒有當地住戶數據。公共浴場服務多人，私人接駁卻可有別。應比較多城的水管和使用噴泉的便利程度。",
+          "zh-CN": "工程反映建设能力，难以证明平等。A需要大量人力，C反映官员监察供水。但B还包括远方的不列颠和亚历山大港，两项资料均没有当地住户数据。公共浴场服务多人，私人接驳却可有别。应比较多城的水管和使用喷泉的便利程度。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Judge the equality claim.",
+              "zh-HK": "判斷是否平等。",
+              "zh-CN": "判断是否平等。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use engineering and administrative evidence with their limits.",
+              "zh-HK": "運用工程與行政證據並說明局限。",
+              "zh-CN": "运用工程与行政证据并说明局限。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Apply knowledge of urban services to a wider comparison.",
+              "zh-HK": "以城市設施知識作跨地比較。",
+              "zh-CN": "以城市设施知识作跨地比较。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "housing",
+    "description": {
+      "en": "Stone arches in three tiers carry a level channel high above a river between wooded slopes.",
+      "zh-HK": "三層石拱承托着高架水道，橫跨兩岸林木茂密的河谷。",
+      "zh-CN": "三层石拱承托着高架水道，横跨两岸林木茂密的河谷。"
+    },
+    "bridge": {
+      "en": "Compare Roman aqueducts with Hong Kong’s resettlement blocks. How would you tell whether public works improved everyday life for all families?",
+      "zh-HK": "比較羅馬引水道和香港徙置大廈。怎樣判斷公共工程是否改善了所有家庭的日常生活？",
+      "zh-CN": "比较罗马引水道和香港徙置大厦。怎样判断公共工程是否改善了所有家庭的日常生活？"
+    }
+  },
+  {
+    "id": "islamic-civilisation-eurasia",
+    "grade": "s1",
+    "title": {
+      "en": "How did ideas travel without a single long journey?",
+      "zh-HK": "思想如何分段傳播？",
+      "zh-CN": "思想如何分段传播？"
+    },
+    "picture": "caravanserai",
+    "map": "islamic-eurasia",
+    "citation": {
+      "en": "Ibn Battuta, Travels, account of the journey towards China, dictated in the 1350s. Summary.",
+      "zh-HK": "伊本・白圖泰於1350年代口述的《遊記》，前往中國一段撮述。",
+      "zh-CN": "伊本・白图泰于1350年代口述的《游记》，前往中国一段撮述。"
+    },
+    "url": "",
+    "document": {
+      "en": "At Calicut the traveller arranged passage on a Chinese ship. A storm disrupted the expedition and his belongings went on without him.",
+      "zh-HK": "旅人在卡利卡特安排乘搭中國船隻。風暴打亂行程，他的行李卻隨船離去。",
+      "zh-CN": "旅人在卡利卡特安排乘搭中国船只。风暴打乱行程，他的行李却随船离去。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "A shows a surviving caravanserai in Iran. Infer a need of travellers from the landscape and building.",
+          "zh-HK": "A展示伊朗一座現存商旅驛站。從地貌及建築推斷旅客的一項需要。",
+          "zh-CN": "A展示伊朗一座现存商旅驿站。从地貌及建筑推断旅客的一项需要。"
+        },
+        "model": {
+          "en": "Travellers needed shelter. The surrounding land is open and sparsely settled, while the long outer walls enclose a protected stopping place.",
+          "zh-HK": "旅客需要庇護。四周空曠，聚落稀少，長外牆圍出受保護的歇腳處。",
+          "zh-CN": "旅客需要庇护。四周空旷，聚落稀少，长外墙围出受保护的歇脚处。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify a need.",
+              "zh-HK": "指出需要。",
+              "zh-CN": "指出需要。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Cite the terrain.",
+              "zh-HK": "引述地貌。",
+              "zh-CN": "引述地貌。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Connect an architectural feature to the need.",
+              "zh-HK": "連繫建築特色與需要。",
+              "zh-CN": "连系建筑特色与需要。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Use B and C to explain why drawing a single overland line from Europe to China would be misleading.",
+          "zh-HK": "用B及C解釋為何只畫一條歐洲通往中國的陸路會誤導讀者。",
+          "zh-CN": "用B及C解释为何只画一条欧洲通往中国的陆路会误导读者。"
+        },
+        "model": {
+          "en": "B places inland Samarkand and coastal Quanzhou in different settings, suggesting more than one possible route. C describes changing to a ship in India and shows that goods could continue separately from their owner.",
+          "zh-HK": "B的撒馬爾罕在內陸，泉州在沿海，顯示路線選擇多樣。C記述在印度改乘船隻，貨物還可離開主人繼續運送。",
+          "zh-CN": "B的撒马尔罕在内陆，泉州在沿海，显示路线选择多样。C记述在印度改乘船只，货物还可离开主人继续运送。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Contrast two mapped settings and infer a route choice.",
+              "zh-HK": "比較兩個地點並推論路線選擇。",
+              "zh-CN": "比较两个地点并推论路线选择。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use the sea passage to challenge a single land route.",
+              "zh-HK": "用海程質疑單一陸路的說法。",
+              "zh-CN": "用海程质疑单一陆路的说法。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Do A–C prove that a particular scientific idea passed from Baghdad to Europe? Use an example you know.",
+          "zh-HK": "A至C能否證明某個科學觀念從巴格達傳到歐洲？舉所學例子說明。",
+          "zh-CN": "A至C能否证明某个科学观念从巴格达传到欧洲？举所学例子说明。"
+        },
+        "model": {
+          "en": "They establish opportunities only. A offered a meeting place and B shows possible links, but C concerns a disrupted voyage. To trace algebra, compare al-Khwarizmi’s work in Arabic with a medieval Latin translation and date both texts. Matching methods would give stronger evidence of transmission.",
+          "zh-HK": "資料只反映交流機會。A提供聚腳處，B展示可能的聯繫，C卻只關乎受阻的航程。追溯代數傳播可對照花拉子米的阿拉伯文著作和中世紀拉丁譯本並確定年代。相同算法是更有力的傳播證據。",
+          "zh-CN": "资料只反映交流机会。A提供聚脚处，B展示可能的联系，C却只关乎受阻的航程。追溯代数传播可对照花拉子米的阿拉伯文著作和中世纪拉丁译本并确定年代。相同算法是更有力的传播证据。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Judge the strength of the proof.",
+              "zh-HK": "評估證明力。",
+              "zh-CN": "评估证明力。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain what routes and journeys can establish.",
+              "zh-HK": "解釋路線與行程可證明甚麼。",
+              "zh-CN": "解释路线与行程可证明甚么。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use a specific example to propose stronger evidence.",
+              "zh-HK": "以具體例子建議更有力的證據。",
+              "zh-CN": "以具体例子建议更有力的证据。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "asean",
+    "description": {
+      "en": "A long walled compound with a gateway stands on open ground below bare cliffs.",
+      "zh-HK": "光禿的崖壁下是一片空地，長長的圍牆環繞建築群，牆上設有大門。",
+      "zh-CN": "光秃的崖壁下是一片空地，长长的围墙环绕建筑群，墙上设有大门。"
+    },
+    "bridge": {
+      "en": "Merchants linked ports across Asia for centuries. Why did governments in Southeast Asia need new institutions to cooperate after independence?",
+      "zh-HK": "商人數百年來把亞洲各港口連繫起來。東南亞各國獨立後，為何需要成立新機構來推動合作？",
+      "zh-CN": "商人数百年来把亚洲各港口连系起来。东南亚各国独立后，为何需要成立新机构来推动合作？"
+    }
+  },
+  {
+    "id": "early-hong-kong",
+    "grade": "s1",
+    "title": {
+      "en": "Dating the Lei Cheng Uk tomb",
+      "zh-HK": "李鄭屋古墓的年代",
+      "zh-CN": "李郑屋古墓的年代"
+    },
+    "picture": "t4-source-500",
+    "map": "t4-study-3",
+    "citation": {
+      "en": "Hong Kong Museum of History, Lei Cheng Uk Han Tomb Museum. Curatorial summary.",
+      "zh-HK": "香港歷史博物館「李鄭屋漢墓博物館」館方資料撮述。",
+      "zh-CN": "香港历史博物馆「李郑屋汉墓博物馆」馆方资料撮述。"
+    },
+    "url": "https://hk.history.museum/en/web/mh/about-us/lei-cheng-uk-han-tomb-museum.html",
+    "document": {
+      "en": "Workers levelling a hillside for resettlement buildings in 1955 exposed a tomb. Curators attribute it to the Eastern Han (AD 25–220) using its structure, brick inscriptions and objects found inside.",
+      "zh-HK": "1955年工人為興建徙置大廈平整山坡時發現古墓。館方按墓室結構、墓磚銘文和隨葬物推斷屬東漢（公元25至220年）。",
+      "zh-CN": "1955年工人为兴建徙置大厦平整山坡时发现古墓。馆方按墓室结构、墓砖铭文和随葬物推断属东汉（公元25至220年）。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What does A suggest about public interest in the discovery? Support your inference with two details.",
+          "zh-HK": "A如何反映發現古墓時的公眾興趣？以兩項細節支持推論。",
+          "zh-CN": "A如何反映发现古墓时的公众兴趣？以两项细节支持推论。"
+        },
+        "model": {
+          "en": "The discovery drew considerable attention. A large group has gathered below the slope, and many face the opening in the exposed earth.",
+          "zh-HK": "發現引起相當大關注。坡下聚集大批人，許多人面向泥坡上的洞口。",
+          "zh-CN": "发现引起相当大关注。坡下聚集大批人，许多人面向泥坡上的洞口。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Infer interest.",
+              "zh-HK": "推斷關注程度。",
+              "zh-CN": "推断关注程度。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Note the size of the gathering.",
+              "zh-HK": "指出聚集規模。",
+              "zh-CN": "指出聚集规模。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Describe where people face.",
+              "zh-HK": "描述人群面向。",
+              "zh-CN": "描述人群面向。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Why is C more useful than A for dating the tomb, but A more useful for one other purpose?",
+          "zh-HK": "為何C較A適合判斷古墓年代，A在另一用途上卻更有價值？",
+          "zh-CN": "为何C较A适合判断古墓年代，A在另一用途上却更有价值？"
+        },
+        "model": {
+          "en": "C identifies physical clues such as inscriptions which can be compared with dated Han bricks. A records the scene in 1955, so the crowd helps study contemporary reactions that the museum summary omits.",
+          "zh-HK": "C指出銘文等實物線索，可與已知年代的漢磚比較。A記錄1955年的現場，人群有助研究館方撮述未提及的公眾反應。",
+          "zh-CN": "C指出铭文等实物线索，可与已知年代的汉砖比较。A记录1955年的现场，人群有助研究馆方撮述未提及的公众反应。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain a dating method from C.",
+              "zh-HK": "解釋C中的斷代方法。",
+              "zh-CN": "解释C中的断代方法。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Identify another use of A and justify it.",
+              "zh-HK": "指出並解釋A的另一用途。",
+              "zh-CN": "指出并解释A的另一用途。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "A pupil dates all three places on B to the Eastern Han. Evaluate the claim using C and your knowledge.",
+          "zh-HK": "同學把B的三處遺跡都定為東漢。用C及所學評價。",
+          "zh-CN": "同学把B的三处遗迹都定为东汉。用C及所学评价。"
+        },
+        "model": {
+          "en": "The claim extends one finding too far. C dates the tomb at Lei Cheng Uk. B locates Ping Shan and Sung Wong Toi but gives no construction dates. The tradition of the fleeing Southern Song court at Sung Wong Toi concerns the thirteenth century, much later than Eastern Han.",
+          "zh-HK": "說法過度推論。C只推斷李鄭屋漢墓的年代。B標出屏山和宋皇臺的位置，沒有標示建造年份。宋皇臺與南宋朝廷逃難的傳說關乎十三世紀，遠遲於東漢。",
+          "zh-CN": "说法过度推论。C只推断李郑屋汉墓的年代。B标出屏山和宋皇台的位置，没有标示建造年份。宋皇台与南宋朝廷逃难的传说关乎十三世纪，远迟于东汉。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Give a verdict.",
+              "zh-HK": "明確判斷。",
+              "zh-CN": "明确判断。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Separate location on B from dating evidence in C.",
+              "zh-HK": "區分B的地點和C的年代證據。",
+              "zh-CN": "区分B的地点和C的年代证据。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a dated counterexample.",
+              "zh-HK": "以有年代的反例解釋。",
+              "zh-CN": "以有年代的反例解释。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "housing",
+    "description": {
+      "en": "A crowd at the foot of a cut slope faces a dark opening in the earth.",
+      "zh-HK": "大批市民聚集在削平的山坡下，面向泥土中的洞口。",
+      "zh-CN": "大批市民聚集在削平的山坡下，面向泥土中的洞口。"
+    },
+    "bridge": {
+      "en": "Workers uncovered the tomb in 1955 while preparing land for resettlement. Why was Hong Kong building so much housing at that time?",
+      "zh-HK": "1955年，工人在平整土地興建徙置大廈時發現古墓。為甚麼香港當時需要大量興建房屋？",
+      "zh-CN": "1955年，工人在平整土地兴建徙置大厦时发现古墓。为甚么香港当时需要大量兴建房屋？"
+    }
+  },
+  {
+    "id": "rise-of-modern-europe",
+    "grade": "s2",
+    "title": {
+      "en": "A shorter working week in the textile mill?",
+      "zh-HK": "紡織廠工時縮短了嗎？",
+      "zh-CN": "纺织厂工时缩短了吗？"
+    },
+    "picture": "t5-source-570",
+    "map": "t5-study-3",
+    "citation": {
+      "en": "UK Parliament, The 1833 Factory Act. Summary of selected provisions for covered textile mills.",
+      "zh-HK": "英國國會《1833年工廠法》資料，節錄受規管紡織廠的部分條文大意。",
+      "zh-CN": "英国国会《1833年工厂法》资料，节录受规管纺织厂的部分条文大意。"
+    },
+    "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/",
+    "document": {
+      "en": "Children aged ten could work up to 48 hours a week and had to receive two hours of schooling each working day. Four inspectors were initially appointed to supervise thousands of mills.",
+      "zh-HK": "十歲童工每週工時上限為48小時，每個工作天須接受兩小時教育。最初有四名督察負責監管數千間工廠。",
+      "zh-CN": "十岁童工每周工时上限为48小时，每个工作天须接受两小时教育。最初有四名督察负责监管数千间工厂。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "In A, identify two connected features and infer how a worker’s job changed.",
+          "zh-HK": "從A指出兩項相連的機件，推斷工人的職務如何改變。",
+          "zh-CN": "从A指出两项相连的机件，推断工人的职务如何改变。"
+        },
+        "model": {
+          "en": "A large wheel is linked to smaller moving parts by a belt. A worker now had to monitor connected machinery and keep clear of moving parts while tending the thread.",
+          "zh-HK": "大輪以皮帶連接較小的活動部件。工人照料紗線時須監察連動機械並避開活動部件。",
+          "zh-CN": "大轮以皮带连接较小的活动部件。工人照料纱线时须监察连动机械并避开活动部件。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify a wheel.",
+              "zh-HK": "指出轉輪。",
+              "zh-CN": "指出转轮。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Identify a connecting belt or shaft.",
+              "zh-HK": "指出連接皮帶或軸。",
+              "zh-CN": "指出连接皮带或轴。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Infer a change in supervision or risk.",
+              "zh-HK": "推斷監察工作或風險的轉變。",
+              "zh-CN": "推断监察工作或风险的转变。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "A hypothetical Manchester mill employs a ten-year-old for six ten-hour shifts and gives no lessons. Using C, calculate the breach and a remedy.",
+          "zh-HK": "假設曼徹斯特一間工廠安排十歲童工每週六天、每天十小時工作，不設課堂。用C計算違規情況及補救措施。",
+          "zh-CN": "假设曼彻斯特一间工厂安排十岁童工每周六天、每天十小时工作，不设课堂。用C计算违规情况及补救措施。"
+        },
+        "model": {
+          "en": "Sixty hours exceeds 48 by 12. Six eight-hour shifts would meet the weekly limit. The mill must also allow two hours of education per working day, or 12 hours across six days.",
+          "zh-HK": "60小時超出48小時上限12小時。改為每天八小時可符合週限。此外每天須安排兩小時教育，六天共12小時。",
+          "zh-CN": "60小时超出48小时上限12小时。改为每天八小时可符合周限。此外每天须安排两小时教育，六天共12小时。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Calculate 60 hours and the excess of 12.",
+              "zh-HK": "算出60小時及超時12小時。",
+              "zh-CN": "算出60小时及超时12小时。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Give a compliant work schedule and schooling provision.",
+              "zh-HK": "提出合規的工時及上課安排。",
+              "zh-CN": "提出合规的工时及上课安排。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was passing this law enough to ensure safer childhoods? Use A–C and one further type of evidence.",
+          "zh-HK": "通過此法是否足以保障兒童安全？用A至C並提出另一種證據。",
+          "zh-CN": "通过此法是否足以保障儿童安全？用A至C并提出另一种证据。"
+        },
+        "model": {
+          "en": "It offered protection, but its effect depended on enforcement. Shorter shifts reduced exposure to moving parts in A. Four inspectors in C had to travel between industrial centres such as those in B. Unannounced inspection reports could show whether owners actually shortened shifts.",
+          "zh-HK": "法例提供保障，成效仍取決於執行。縮短工時減少接觸A活動部件的時間。C的四名督察要往來B所示各工業中心。突擊巡查報告可顯示廠主有否真正縮短工時。",
+          "zh-CN": "法例提供保障，成效仍取决于执行。缩短工时减少接触A活动部件的时间。C的四名督察要往来B所示各工业中心。突击巡查报告可显示厂主有否真正缩短工时。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Judge sufficiency.",
+              "zh-HK": "判斷是否足夠。",
+              "zh-CN": "判断是否足够。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Relate the protection to a risk visible in A.",
+              "zh-HK": "連繫法律保障與A的風險。",
+              "zh-CN": "连系法律保障与A的风险。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B and C to explain an enforcement gap and a way to test it.",
+              "zh-HK": "用B及C解釋執法困難並提出驗證方法。",
+              "zh-CN": "用B及C解释执法困难并提出验证方法。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "japan",
+    "description": {
+      "en": "A belt runs from a large wheel towards smaller components beside a long frame.",
+      "zh-HK": "皮帶從大輪連到長機架旁較小的機件。",
+      "zh-CN": "皮带从大轮连到长机架旁较小的机件。"
+    },
+    "bridge": {
+      "en": "Industrialisation changed the lives of British workers. How did Japan’s industrial resources affect the balance of power between civilian and military leaders?",
+      "zh-HK": "工業化改變了英國工人的生活。日本的工業資源又怎樣影響文人政府與軍方的權力平衡？",
+      "zh-CN": "工业化改变了英国工人的生活。日本的工业资源又怎样影响文人政府与军方的权力平衡？"
+    }
+  },
+  {
+    "id": "european-colonial-expansion",
+    "grade": "s2",
+    "title": {
+      "en": "Whose experience does a ship plan record?",
+      "zh-HK": "船艙圖記下了誰的經歷？",
+      "zh-CN": "船舱图记下了谁的经历？"
+    },
+    "picture": "t6-source-633",
+    "map": "t6-study-2",
+    "citation": {
+      "en": "SlaveVoyages, Trans-Atlantic Slave Trade estimates, 1501–1866. Rounded estimates in millions of people.",
+      "zh-HK": "SlaveVoyages跨大西洋奴隸貿易估算，1501至1866年。以百萬人為單位的約數。",
+      "zh-CN": "SlaveVoyages跨大西洋奴隶贸易估算，1501至1866年。以百万人为单位的约数。"
+    },
+    "url": "https://www.slavevoyages.org/assessment/estimates",
+    "document": {
+      "en": "Embarked in Africa ≈ 12.5 million. Disembarked in the Americas ≈ 10.7 million. These are estimates across voyages, not a count aboard the ship in A.",
+      "zh-HK": "在非洲登船約1,250萬人，在美洲下船約1,070萬人。這是綜合多航次的估算，並非A船上的人數。",
+      "zh-CN": "在非洲登船约1,250万人，在美洲下船约1,070万人。这是综合多航次的估算，并非A船上的人数。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Infer the planner’s priority from two details in A.",
+          "zh-HK": "從A兩項細節推斷繪圖者的首要考慮。",
+          "zh-CN": "从A两项细节推断绘图者的首要考虑。"
+        },
+        "model": {
+          "en": "The repeated outlines of decks and tightly arranged rows of human figures suggest that fitting captives into limited space took priority over their comfort.",
+          "zh-HK": "重複的船層輪廓及密排列的人形顯示，首要考慮是在有限空間容納被擄者，舒適程度居次。",
+          "zh-CN": "重复的船层轮廓及密排列的人形显示，首要考虑是在有限空间容纳被掳者，舒适程度居次。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Infer a priority.",
+              "zh-HK": "推斷首要考慮。",
+              "zh-CN": "推断首要考虑。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Refer to multiple deck plans.",
+              "zh-HK": "指出多層船艙圖。",
+              "zh-CN": "指出多层船舱图。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use the arrangement of figures.",
+              "zh-HK": "運用人形排列。",
+              "zh-CN": "运用人形排列。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B and C, name a possible Atlantic crossing and estimate the percentage of those embarked who did not disembark in the Americas.",
+          "zh-HK": "用B及C舉出一條可能的跨大西洋航程，估計登船者中未在美洲下船的百分比。",
+          "zh-CN": "用B及C举出一条可能的跨大西洋航程，估计登船者中未在美洲下船的百分比。"
+        },
+        "model": {
+          "en": "Luanda on the African side to Salvador in Brazil is geographically possible. The gap is about 1.8 million. Dividing 1.8 by 12.5 and multiplying by 100 gives about 14.4%.",
+          "zh-HK": "由非洲的羅安達到巴西的薩爾瓦多在地理上可行。差額約180萬，180除以1,250再乘100，約為14.4%。",
+          "zh-CN": "由非洲的罗安达到巴西的萨尔瓦多在地理上可行。差额约180万，180除以1,250再乘100，约为14.4%。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify a plausible African departure and American destination.",
+              "zh-HK": "指出合適的非洲起點及美洲終點。",
+              "zh-CN": "指出合适的非洲起点及美洲终点。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use the embarkation total as denominator and give a reasonable estimate.",
+              "zh-HK": "以登船人數為分母並給出合理估算。",
+              "zh-CN": "以登船人数为分母并给出合理估算。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Can the plan explain the whole numerical gap in C? Use your knowledge of the Middle Passage.",
+          "zh-HK": "船艙圖能否解釋C的全部數字差距？運用所學的中程航運知識回答。",
+          "zh-CN": "船舱图能否解释C的全部数字差距？运用所学的中程航运知识回答。"
+        },
+        "model": {
+          "en": "Only partly. Overcrowding in A could speed the spread of disease, a danger during long crossings. Water shortages also caused deaths. C covers centuries and the conditions on one vessel cannot explain every voyage. Compare ship logs with survivors’ accounts to test the causes.",
+          "zh-HK": "只能部分解釋。A的擠迫環境可令疾病在長途航程中加速傳播。缺水也會致命。C涵蓋數百年，一艘船的環境無法解釋所有航次。可對照航海日誌和倖存者記述查考成因。",
+          "zh-CN": "只能部分解释。A的挤迫环境可令疾病在长途航程中加速传播。缺水也会致命。C涵盖数百年，一艘船的环境无法解释所有航次。可对照航海日志和幸存者记述查考成因。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "State how far.",
+              "zh-HK": "表明程度。",
+              "zh-CN": "表明程度。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Link crowding to a known cause of suffering or death.",
+              "zh-HK": "連繫擠迫與已知苦難或死亡原因。",
+              "zh-CN": "连系挤迫与已知苦难或死亡原因。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain the sample limit and identify another cause or check.",
+              "zh-HK": "解釋樣本局限，提出其他原因或查證方法。",
+              "zh-CN": "解释样本局限，提出其他原因或查证方法。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "asean",
+    "description": {
+      "en": "Four narrow deck plans above a side view of a ship. Rows of small human figures lie close together in the plans.",
+      "zh-HK": "船隻側面圖上方有四幅狹長的甲板平面圖，圖中一排排人形緊靠在一起。",
+      "zh-CN": "船只侧面图上方有四幅狭长的甲板平面图，图中一排排人形紧靠在一起。"
+    },
+    "bridge": {
+      "en": "Follow the story of colonial rule into the twentieth century. Why did former colonies in Southeast Asia take different paths to independence and regional cooperation?",
+      "zh-HK": "追溯殖民統治在二十世紀的發展。東南亞各前殖民地爭取獨立和參與區域合作的歷程為何各有不同？",
+      "zh-CN": "追溯殖民统治在二十世纪的发展。东南亚各前殖民地争取独立和参与区域合作的历程为何各有不同？"
+    }
+  },
+  {
+    "id": "united-states",
+    "grade": "s2",
+    "title": {
+      "en": "Railway workers and the limits of inclusion",
+      "zh-HK": "鐵路工人與融入社會的限制",
+      "zh-CN": "铁路工人与融入社会的限制"
+    },
+    "picture": "chinese-railroad-workers",
+    "map": "t7-study-3",
+    "citation": {
+      "en": "US Chinese Exclusion Act, 1882. Summary of section 1 and extract from section 14 on naturalisation.",
+      "zh-HK": "美國1882年《排華法案》第一條撮述及第十四條有關歸化的節錄（中譯）。",
+      "zh-CN": "美国1882年《排华法案》第一条撮述及第十四条有关归化的节录（中译）。"
+    },
+    "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+    "document": {
+      "en": "Section 1 suspended the entry of Chinese labourers for ten years, subject to exceptions. Section 14 stipulated that “no State court or court of the United States shall admit Chinese to citizenship”.",
+      "zh-HK": "第一條暫停華工入境十年，另設例外。第十四條規定「任何州法院或美國法院均不得准許華人加入美國國籍」。",
+      "zh-CN": "第一条暂停华工入境十年，另设例外。第十四条规定「任何州法院或美国法院均不得准许华人加入美国国籍」。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Use two details in A to infer a physical demand of railway work.",
+          "zh-HK": "用A兩項細節推斷鐵路工程對體力的要求。",
+          "zh-CN": "用A两项细节推断铁路工程对体力的要求。"
+        },
+        "model": {
+          "en": "The workers stand among large rocks on an uneven slope. Several bend towards the ground. Clearing or moving material in that position would demand strength and balance.",
+          "zh-HK": "工人在崎嶇石坡的大石之間，數人俯身向地。在此姿勢清理或搬移物料需要力氣和平衡。",
+          "zh-CN": "工人在崎岖石坡的大石之间，数人俯身向地。在此姿势清理或搬移物料需要力气和平衡。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Describe the terrain.",
+              "zh-HK": "描述地形。",
+              "zh-CN": "描述地形。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Describe the workers’ posture.",
+              "zh-HK": "描述姿勢。",
+              "zh-CN": "描述姿势。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Infer a physical demand.",
+              "zh-HK": "推斷體力要求。",
+              "zh-CN": "推断体力要求。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "The Central Pacific built east from Sacramento towards Promontory. Use B and A to explain two difficulties of construction.",
+          "zh-HK": "中太平洋鐵路從薩克拉門托向東修至普羅蒙特里。用B及A解釋兩項施工困難。",
+          "zh-CN": "中太平洋铁路从萨克拉门托向东修至普罗蒙特里。用B及A解释两项施工困难。"
+        },
+        "model": {
+          "en": "B shows the inland distance from coastal San Francisco towards Promontory, making supplies harder to deliver as work advanced. A shows rocky ground near Summit Tunnel where clearing a path required strenuous labour.",
+          "zh-HK": "B顯示從沿海三藩市至內陸普羅蒙特里的距離，工程推進令運送補給更困難。A顯示山頂隧道附近多石，開路費力。",
+          "zh-CN": "B显示从沿海三藩市至内陆普罗蒙特里的距离，工程推进令运送补给更困难。A显示山顶隧道附近多石，开路费力。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use mapped separation to explain supply problems.",
+              "zh-HK": "以圖上距離解釋補給問題。",
+              "zh-CN": "以图上距离解释补给问题。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use the photograph to explain a terrain problem.",
+              "zh-HK": "以照片解釋地形困難。",
+              "zh-CN": "以照片解释地形困难。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Did participation in national expansion secure equal rights for Chinese migrants by 1882? Use two sources and your own knowledge.",
+          "zh-HK": "到1882年，參與國土開發是否為華人移民帶來平等權利？用兩項資料及所學回答。",
+          "zh-CN": "到1882年，参与国土开发是否为华人移民带来平等权利？用两项资料及所学回答。"
+        },
+        "model": {
+          "en": "No. A shows Chinese labour on the line completed in 1869, linking western communities to wider markets. Yet C restricted new labour migration and blocked naturalisation. The 1867 railway strike over pay and conditions also shows that an important economic role did not remove unequal treatment.",
+          "zh-HK": "沒有。A展示華工參與修建1869年接通的鐵路，連接西部社區與廣大市場。C卻限制新華工入境和歸化。1867年工人為薪酬及待遇罷工，亦見經濟貢獻未消除不平等待遇。",
+          "zh-CN": "没有。A展示华工参与修建1869年接通的铁路，连接西部社区与广大市场。C却限制新华工入境和归化。1867年工人为薪酬及待遇罢工，亦见经济贡献未消除不平等待遇。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Reach a judgement.",
+              "zh-HK": "作出判斷。",
+              "zh-CN": "作出判断。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Contrast employment in A with a precise restriction in C.",
+              "zh-HK": "對比A的工作與C的一項具體限制。",
+              "zh-CN": "对比A的工作与C的一项具体限制。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use a dated example to distinguish contribution from rights.",
+              "zh-HK": "以有年代的事例區分貢獻與權利。",
+              "zh-CN": "以有年代的事例区分贡献与权利。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "july",
+    "description": {
+      "en": "Workers stand or bend over among large rocks on sloping ground.",
+      "zh-HK": "工人在斜坡的巨石之間站立或彎腰工作。",
+      "zh-CN": "工人在斜坡的巨石之间站立或弯腰工作。"
+    },
+    "bridge": {
+      "en": "French intervention widened the American War of Independence. Compare this with 1914. How could support for an ally widen a local conflict?",
+      "zh-HK": "法國介入令美國獨立戰爭擴大。試與1914年比較，支援盟友如何令局部衝突擴大？",
+      "zh-CN": "法国介入令美国独立战争扩大。试与1914年比较，支援盟友如何令局部冲突扩大？"
+    },
+    "extract": true
+  },
+  {
+    "id": "hong-kong-late-19th",
+    "grade": "s2",
+    "title": {
+      "en": "Public health and trust in 1894",
+      "zh-HK": "1894年的公共衞生與信任",
+      "zh-CN": "1894年的公共衞生与信任"
+    },
+    "picture": "t8-source-43",
+    "map": "t8-study-2",
+    "citation": {
+      "en": "Hong Kong, Public Health and Buildings Ordinance, 1903. Summary of selected provisions.",
+      "zh-HK": "香港1903年《公共衞生及建築物條例》部分條文撮述。",
+      "zh-CN": "香港1903年《公共衞生及建筑物条例》部分条文撮述。"
+    },
+    "url": "",
+    "document": {
+      "en": "The ordinance regulated buildings and sanitation. Its provisions dealt with ventilation, open spaces and drainage. It was enacted nine years after the plague outbreak depicted in A.",
+      "zh-HK": "條例規管建築與環境衞生，涉及通風、空地和排水。立法時間在A所示鼠疫爆發九年之後。",
+      "zh-CN": "条例规管建筑与环境衞生，涉及通风、空地和排水。立法时间在A所示鼠疫爆发九年之后。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Using two details of the street in A, infer a difficulty facing the cleaning team.",
+          "zh-HK": "從A的街道找出兩項細節，推斷清潔隊的一項困難。",
+          "zh-CN": "从A的街道找出两项细节，推断清洁队的一项困难。"
+        },
+        "model": {
+          "en": "Rows of buildings enclose a narrow lane. Debris occupies much of the remaining space. Workers would have little room to remove material while allowing others through.",
+          "zh-HK": "兩旁樓宇夾着狹窄街道，雜物佔去大部分空間。工人清走物件時難以同時讓行人通過。",
+          "zh-CN": "两旁楼宇夹着狭窄街道，杂物占去大部分空间。工人清走物件时难以同时让行人通过。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Describe the lane.",
+              "zh-HK": "描述街道。",
+              "zh-CN": "描述街道。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Note the obstructions.",
+              "zh-HK": "指出障礙。",
+              "zh-CN": "指出障碍。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Relate both to the task.",
+              "zh-HK": "連繫兩者與工作。",
+              "zh-CN": "连系两者与工作。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "B places Tung Wah Hospital close to Tai Ping Shan. Explain one advantage of this location and one change in approach from A to C.",
+          "zh-HK": "B顯示東華醫院接近太平山區。解釋位置的一項優勢，並比較A至C防疫方式的一項轉變。",
+          "zh-CN": "B显示东华医院接近太平山区。解释位置的一项优势，并比较A至C防疫方式的一项转变。"
+        },
+        "model": {
+          "en": "Nearby residents could reach hospital staff or trusted local intermediaries quickly. A shows an emergency response in an existing street. C aimed to improve living conditions in advance through rules on ventilation and drainage.",
+          "zh-HK": "附近居民能迅速接觸醫院人員或信任的地方中介。A顯示在現有街道緊急應變，C則藉通風和排水規例預先改善居住環境。",
+          "zh-CN": "附近居民能迅速接触医院人员或信任的地方中介。A显示在现有街道紧急应变，C则藉通风和排水规例预先改善居住环境。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain how proximity could help residents.",
+              "zh-HK": "解釋位置接近如何幫助居民。",
+              "zh-CN": "解释位置接近如何帮助居民。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a contrast between immediate action and prevention.",
+              "zh-HK": "解釋即時行動與預防的分別。",
+              "zh-CN": "解释即时行动与预防的分别。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "A student says residents welcomed official intervention. How convincing is this claim? Use A–C and your knowledge.",
+          "zh-HK": "有同學說居民歡迎官方干預。此說多大程度可信？用A至C及所學回答。",
+          "zh-CN": "有同学说居民欢迎官方干预。此说多大程度可信？用A至C及所学回答。"
+        },
+        "model": {
+          "en": "The sources cannot establish general approval. A shows a cleaning team, not the views of families. B shows possible access to local help. C records later rules, not opinion in 1894. Intrusive house searches could alarm families. Residents’ petitions would help distinguish approval of cleaning from objections to entry.",
+          "zh-HK": "資料不足以證明普遍支持。A拍到清潔隊，沒有記下各戶意見。B顯示求助途徑。C是後來的規例，不能代表1894年民意。入屋搜查可令家庭恐慌。居民請願書有助分辨支持清潔與反對入屋的態度。",
+          "zh-CN": "资料不足以证明普遍支持。A拍到清洁队，没有记下各户意见。B显示求助途径。C是后来的规例，不能代表1894年民意。入屋搜查可令家庭恐慌。居民请愿书有助分辨支持清洁与反对入屋的态度。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Judge the claim.",
+              "zh-HK": "判斷說法。",
+              "zh-CN": "判断说法。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use the scope and dates of the sources to identify limits.",
+              "zh-HK": "按資料範圍與年代指出局限。",
+              "zh-CN": "按资料范围与年代指出局限。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Apply knowledge of house searches and suggest evidence of opinion.",
+              "zh-HK": "運用搜屋史實並提出民意證據。",
+              "zh-CN": "运用搜屋史实并提出民意证据。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "housing",
+    "description": {
+      "en": "Buildings line both sides of a narrow street. Men work around heaps of material in the road.",
+      "zh-HK": "狹街兩旁樓宇林立，工人在路上堆積的雜物旁工作。",
+      "zh-CN": "狭街两旁楼宇林立，工人在路上堆积的杂物旁工作。"
+    },
+    "bridge": {
+      "en": "From the plague in Tai Ping Shan to the fire at Shek Kip Mei, when did an emergency lead to lasting changes in housing conditions?",
+      "zh-HK": "由太平山區鼠疫到石硤尾大火，危機在甚麼情況下會令居住環境出現長遠改變？",
+      "zh-CN": "由太平山区鼠疫到石硖尾大火，危机在甚么情况下会令居住环境出现长远改变？"
+    }
+  },
+  {
+    "id": "two-world-wars",
+    "grade": "s3",
+    "title": {
+      "en": "What is missing from an aerial view of war?",
+      "zh-HK": "空中戰地照遺漏了甚麼？",
+      "zh-CN": "空中战地照遗漏了甚么？"
+    },
+    "picture": "t9-source-244",
+    "map": "t9-locate-4",
+    "citation": {
+      "en": "Imperial War Museums, Photographs of Life in the Trenches, items on daily life. Summary.",
+      "zh-HK": "帝國戰爭博物館戰壕生活照片集，日常生活部分撮述。",
+      "zh-CN": "帝国战争博物馆战壕生活照片集，日常生活部分撮述。"
+    },
+    "url": "https://www.iwm.org.uk/history/10-photos-of-life-in-the-trenches",
+    "document": {
+      "en": "Men rotated through front-line duties. Darkness provided cover for repairing wire, moving supplies and raiding. Soldiers tried to sleep in daylight when conditions allowed.",
+      "zh-HK": "士兵輪流到前線當值，利用夜色掩護修補鐵絲網、運送補給和突襲。環境許可時士兵趁日間睡覺。",
+      "zh-CN": "士兵轮流到前线当值，利用夜色掩护修补铁丝网、运送补给和突袭。环境许可时士兵趁日间睡觉。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Infer one reason why taking a front trench might fail to produce a breakthrough. Use two details from A.",
+          "zh-HK": "從A兩項細節推斷為何攻佔前線戰壕仍可能無法突破。",
+          "zh-CN": "从A两项细节推断为何攻占前线战壕仍可能无法突破。"
+        },
+        "model": {
+          "en": "Several lines run alongside one another and shorter trenches connect them. Defenders could fall back to another line and bring up reinforcements through the links.",
+          "zh-HK": "多道壕溝大致並排，短壕連接其間。守軍可退到另一防線並沿連接壕增援。",
+          "zh-CN": "多道壕沟大致并排，短壕连接其间。守军可退到另一防线并沿连接壕增援。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify successive lines.",
+              "zh-HK": "辨認多道防線。",
+              "zh-CN": "辨认多道防线。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Identify connecting trenches.",
+              "zh-HK": "辨認連接壕。",
+              "zh-CN": "辨认连接壕。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the defensive consequence.",
+              "zh-HK": "解釋防守效果。",
+              "zh-CN": "解释防守效果。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B, infer the direction of a march from Cologne through Brussels towards Paris. Why can A alone tell us little about that movement?",
+          "zh-HK": "從B推斷由科隆經布魯塞爾前往巴黎的行進方向。為何單靠A難以了解這次行動？",
+          "zh-CN": "从B推断由科隆经布鲁塞尔前往巴黎的行进方向。为何单靠A难以了解这次行动？"
+        },
+        "model": {
+          "en": "From Cologne the march would run west to Brussels and then south-west towards Paris. A is a local photograph from 1917. Fixed positions three years later cannot trace the movements of armies in 1914.",
+          "zh-HK": "從科隆向西到布魯塞爾，再往西南方的巴黎。A是1917年的局部照片，三年後的固定陣地無法追溯1914年的大軍調動。",
+          "zh-CN": "从科隆向西到布鲁塞尔，再往西南方的巴黎。A是1917年的局部照片，三年后的固定阵地无法追溯1914年的大军调动。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use the route and direction on B.",
+              "zh-HK": "運用B的路線與方向。",
+              "zh-CN": "运用B的路线与方向。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a time or scale limit of A.",
+              "zh-HK": "解釋A的時間或比例局限。",
+              "zh-CN": "解释A的时间或比例局限。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Does a largely static front mean soldiers were usually inactive? Use A, C and your knowledge.",
+          "zh-HK": "戰線大致不動是否代表士兵通常無事可做？用A、C及所學回答。",
+          "zh-CN": "战线大致不动是否代表士兵通常无事可做？用A、C及所学回答。"
+        },
+        "model": {
+          "en": "No. The network in A needed constant repair after shelling. C records movement and raids at night, which an aerial photograph could miss. At the Somme in 1916 repeated attacks caused heavy losses for limited gains. Movement of the front is a poor measure of effort.",
+          "zh-HK": "不是。A的壕網遭炮擊後須不斷修補。C記載夜間行動及突襲，空照未必拍到。1916年索姆河戰役反覆進攻，傷亡慘重而推進有限。戰線移動不足以量度士兵的付出。",
+          "zh-CN": "不是。A的壕网遭炮击后须不断修补。C记载夜间行动及突袭，空照未必拍到。1916年索姆河战役反复进攻，伤亡惨重而推进有限。战线移动不足以量度士兵的付出。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Distinguish effort from territorial change.",
+              "zh-HK": "區分付出與領土變化。",
+              "zh-CN": "区分付出与领土变化。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Combine a physical feature with a daily activity.",
+              "zh-HK": "結合地貌設施及日常活動。",
+              "zh-CN": "结合地貌设施及日常活动。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Apply a battle example to the claim.",
+              "zh-HK": "運用戰役例子回應。",
+              "zh-CN": "运用战役例子回应。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "versailles",
+    "description": {
+      "en": "Several rough lines run alongside one another, joined in places by shorter zigzag lines.",
+      "zh-HK": "幾條不規則的線大致平行，部分以較短的曲折線相連。",
+      "zh-CN": "几条不规则的线大致平行，部分以较短的曲折线相连。"
+    },
+    "bridge": {
+      "en": "After tracing the two world wars, test a claim about the years in between. How much did the peace terms of 1919 contribute to war in 1939?",
+      "zh-HK": "認識兩次世界大戰後，試檢視兩戰之間的因果關係。1919年的和約條款在多大程度上導致1939年戰爭爆發？",
+      "zh-CN": "认识两次世界大战后，试检视两战之间的因果关系。1919年的和约条款在多大程度上导致1939年战争爆发？"
+    }
+  },
+  {
+    "id": "cold-war",
+    "grade": "s3",
+    "title": {
+      "en": "How did an airlift challenge a blockade?",
+      "zh-HK": "空運如何對抗封鎖？",
+      "zh-CN": "空运如何对抗封锁？"
+    },
+    "picture": "t10-source-733",
+    "map": "t10-study-0",
+    "citation": {
+      "en": "US Office of the Historian, The Berlin Airlift, 1948–1949. Summary of a later American account.",
+      "zh-HK": "美國國務院史學辦公室《柏林空運，1948至1949年》，後來的美方記述撮述。",
+      "zh-CN": "美国国务院史学办公室《柏林空运，1948至1949年》，后来的美方记述撮述。"
+    },
+    "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
+    "document": {
+      "en": "The western powers had agreed air corridors. US officials calculated that attacking unarmed supply flights would put responsibility for escalating the confrontation on the attackers.",
+      "zh-HK": "西方各國有協議認可的空中走廊。美方官員估計，若有人攻擊非武裝補給機，便須承擔令對峙升級的責任。",
+      "zh-CN": "西方各国有协议认可的空中走廊。美方官员估计，若有人攻击非武装补给机，便须承担令对峙升级的责任。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Using two features of A, explain one problem of maintaining the airlift.",
+          "zh-HK": "以A兩項特徵解釋持續空運的一項難題。",
+          "zh-CN": "以A两项特征解释持续空运的一项难题。"
+        },
+        "model": {
+          "en": "The long row of aircraft occupies much of the airfield beside the runway. Delays unloading one flight could leave too little parking space for later arrivals.",
+          "zh-HK": "大批飛機排成長列，佔去跑道旁大片場地。一班機卸貨延誤，後來的飛機便可能缺乏停泊空間。",
+          "zh-CN": "大批飞机排成长列，占去跑道旁大片场地。一班机卸货延误，后来的飞机便可能缺乏停泊空间。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Note the number of aircraft.",
+              "zh-HK": "指出飛機數量。",
+              "zh-CN": "指出飞机数量。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Describe their arrangement.",
+              "zh-HK": "描述排列。",
+              "zh-CN": "描述排列。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain congestion.",
+              "zh-HK": "解釋擠塞風險。",
+              "zh-CN": "解释挤塞风险。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Use B and C to distinguish the geographical problem from the diplomatic opportunity.",
+          "zh-HK": "以B及C區分地理難題與外交機會。",
+          "zh-CN": "以B及C区分地理难题与外交机会。"
+        },
+        "model": {
+          "en": "Berlin lies well east of Frankfurt and Bonn. Ground supply from the west depended on crossing Soviet-controlled territory. C shows that established corridors gave flights a diplomatic safeguard because an attack could be blamed on the side firing first.",
+          "zh-HK": "柏林遠在法蘭克福和波恩以東。西方陸路補給須穿過蘇控區。C顯示已有協議的空中走廊帶來外交保障，先開火一方可能受譴責。",
+          "zh-CN": "柏林远在法兰克福和波恩以东。西方陆路补给须穿过苏控区。C显示已有协议的空中走廊带来外交保障，先开火一方可能受谴责。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Relate mapped separation to land access.",
+              "zh-HK": "連繫地圖位置與陸路通行。",
+              "zh-CN": "连系地图位置与陆路通行。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain how agreed corridors affected responsibility.",
+              "zh-HK": "解釋協議如何影響責任歸屬。",
+              "zh-CN": "解释协议如何影响责任归属。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was the airlift a political victory as well as a supply operation? Refer to A, C and events up to 1949.",
+          "zh-HK": "空運除了運送物資，是否亦是政治勝利？參考A、C及截至1949年的事件回答。",
+          "zh-CN": "空运除了运送物资，是否亦是政治胜利？参考A、C及截至1949年的事件回答。"
+        },
+        "model": {
+          "en": "It was a limited victory. The aircraft in A enabled the West to sustain its presence without forcing a convoy through. C explains the calculation behind this choice, although it favours the American perspective. The blockade ended in May 1949, yet two German states emerged that year. The wider division remained.",
+          "zh-HK": "是有限度的勝利。A的飛機讓西方毋須強闖封鎖便可維持駐守。C解釋決策考量，但側重美方觀點。封鎖於1949年五月結束，同年卻出現兩個德國，整體分裂延續。",
+          "zh-CN": "是有限度的胜利。A的飞机让西方毋须强闯封锁便可维持驻守。C解释决策考量，但侧重美方观点。封锁于1949年五月结束，同年却出现两个德国，整体分裂延续。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Give a qualified judgement.",
+              "zh-HK": "作有保留的判斷。",
+              "zh-CN": "作有保留的判断。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use both sources to explain political strategy.",
+              "zh-HK": "用兩項資料解釋政治策略。",
+              "zh-CN": "用两项资料解释政治策略。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh a success against a continuing division in 1949.",
+              "zh-HK": "衡量1949年的成果與持續分裂。",
+              "zh-CN": "衡量1949年的成果与持续分裂。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "cuba",
+    "description": {
+      "en": "A row of parked aircraft extends along the edge of the open airfield, their wings close together.",
+      "zh-HK": "多架飛機沿空曠機場邊緣排成一行，機翼相距不遠。",
+      "zh-CN": "多架飞机沿空旷机场边缘排成一行，机翼相距不远。"
+    },
+    "bridge": {
+      "en": "Compare the risks of the Berlin Airlift with the Cuban Missile Crisis. Which concessions were visible to the public, and which came to light later?",
+      "zh-HK": "比較柏林空運和古巴導彈危機的風險。哪些讓步當時已公開，哪些後來才曝光？",
+      "zh-CN": "比较柏林空运和古巴导弹危机的风险。哪些让步当时已公开，哪些后来才曝光？"
+    }
+  },
+  {
+    "id": "international-cooperation",
+    "grade": "s3",
+    "title": {
+      "en": "One flag, one vote, equal power?",
+      "zh-HK": "一國一旗一票，權力相等嗎？",
+      "zh-CN": "一国一旗一票，权力相等吗？"
+    },
+    "picture": "t11-source-813",
+    "map": "t11-study-0",
+    "citation": {
+      "en": "United Nations Charter, Articles 18 and 27, current voting rules. Summary.",
+      "zh-HK": "《聯合國憲章》第十八及二十七條，現行表決規則撮述。",
+      "zh-CN": "《联合国宪章》第十八及二十七条，现行表决规则撮述。"
+    },
+    "url": "",
+    "document": {
+      "en": "Each General Assembly member has one vote. A substantive Security Council decision requires at least nine affirmative votes and no negative vote from a permanent member. A permanent member may abstain without blocking adoption.",
+      "zh-HK": "大會每個會員國有一票。安理會實質決定至少須九票贊成，且常任理事國沒有反對票。常任理事國棄權不會直接否決議案。",
+      "zh-CN": "大会每个会员国有一票。安理会实质决定至少须九票赞成，且常任理事国没有反对票。常任理事国弃权不会直接否决议案。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What principle does the display in A suggest? Use two visual details.",
+          "zh-HK": "A的陳列方式表達甚麼原則？用兩項視覺細節說明。",
+          "zh-CN": "A的陈列方式表达甚么原则？用两项视觉细节说明。"
+        },
+        "model": {
+          "en": "It suggests equality among states. Flags of comparable dimensions hang from similar poles arranged in a line, giving each country a comparable visual presence.",
+          "zh-HK": "陳列象徵國家平等。大小相若的國旗懸掛於成列的同類旗桿上，各國同樣顯眼。",
+          "zh-CN": "陈列象征国家平等。大小相若的国旗悬挂于成列的同类旗杆上，各国同样显眼。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "State a principle.",
+              "zh-HK": "提出原則。",
+              "zh-CN": "提出原则。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Refer to flag size.",
+              "zh-HK": "引述旗幟大小。",
+              "zh-CN": "引述旗帜大小。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Refer to pole arrangement.",
+              "zh-HK": "引述旗桿排列。",
+              "zh-CN": "引述旗杆排列。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "In the Security Council in New York on B, a substantive motion has nine votes in favour. Five elected members abstain. What happens if the remaining permanent member votes against, or abstains? Use C.",
+          "zh-HK": "B中紐約的安理會有一項實質議案獲九票贊成，五名非常任理事國棄權。餘下一名常任理事國若反對或棄權，結果各如何？用C回答。",
+          "zh-CN": "B中纽约的安理会有一项实质议案获九票赞成，五名非常任理事国弃权。余下一名常任理事国若反对或弃权，结果各如何？用C回答。"
+        },
+        "model": {
+          "en": "A vote against defeats the motion by veto despite nine affirmative votes. An abstention lets it pass because the threshold is met and no permanent member opposes it.",
+          "zh-HK": "反對票行使否決權，即使九票贊成也遭否決。棄權則可通過，因已達門檻且常任理事國無人反對。",
+          "zh-CN": "反对票行使否决权，即使九票赞成也遭否决。弃权则可通过，因已达门槛且常任理事国无人反对。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Give and explain the veto result.",
+              "zh-HK": "說明否決結果及原因。",
+              "zh-CN": "说明否决结果及原因。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Give and explain the abstention result.",
+              "zh-HK": "說明棄權結果及原因。",
+              "zh-CN": "说明弃权结果及原因。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How far does A represent actual power in the UN? Use C and a historical example.",
+          "zh-HK": "A在多大程度上反映聯合國內的實際權力？用C及一個史例。",
+          "zh-CN": "A在多大程度上反映联合国内的实际权力？用C及一个史例。"
+        },
+        "model": {
+          "en": "It reflects equal Assembly votes in C. Yet a permanent member can block a substantive Council decision alone. In the Suez Crisis of 1956 Britain and France used vetoes, and the issue went to the General Assembly. Equal status gave smaller countries a forum but less control over Council action.",
+          "zh-HK": "A反映C中大會各國票數相等。然而一名常任理事國就可否決安理會實質決定。1956年蘇彝士危機中英法行使否決權，問題轉交大會。平等地位讓小國發言，但它們左右安理會行動的能力較小。",
+          "zh-CN": "A反映C中大会各国票数相等。然而一名常任理事国就可否决安理会实质决定。1956年苏彝士危机中英法行使否决权，问题转交大会。平等地位让小国发言，但它们左右安理会行动的能力较小。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Distinguish status and influence.",
+              "zh-HK": "區分地位與影響力。",
+              "zh-CN": "区分地位与影响力。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Contrast the two voting systems with the display.",
+              "zh-HK": "把兩種表決制度與陳列比較。",
+              "zh-CN": "把两种表决制度与陈列比较。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain the example’s significance.",
+              "zh-HK": "解釋史例的意義。",
+              "zh-CN": "解释史例的意义。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "peacekeeping",
+    "description": {
+      "en": "Flags of similar size fly from a row of matching poles outside a large building.",
+      "zh-HK": "大樓外一排相似的旗桿上，飄揚着大小相若的國旗。",
+      "zh-CN": "大楼外一排相似的旗杆上，飘扬着大小相若的国旗。"
+    },
+    "bridge": {
+      "en": "What happens after the Security Council votes? Test how far UN resolutions protected civilians in Cyprus and Rwanda.",
+      "zh-HK": "安理會表決後會發生甚麼事？試評估聯合國決議在多大程度上保障了塞浦路斯和盧旺達的平民。",
+      "zh-CN": "安理会表决后会发生甚么事？试评估联合国决议在多大程度上保障了塞浦路斯和卢旺达的平民。"
+    }
+  },
+  {
+    "id": "hong-kong-20th-century",
+    "grade": "s3",
+    "title": {
+      "en": "Who carried the cost of water rationing?",
+      "zh-HK": "誰承擔制水的代價？",
+      "zh-CN": "谁承担制水的代价？"
+    },
+    "picture": "t12-source-492",
+    "map": "t12-study-2",
+    "citation": {
+      "en": "Hong Kong water restrictions, 1963. Teaching summary of the supply timetable.",
+      "zh-HK": "香港1963年制水，供水時間表教學摘要。",
+      "zh-CN": "香港1963年制水，供水时间表教学摘要。"
+    },
+    "url": "",
+    "document": {
+      "en": "At the most restrictive stage, households received piped water for four hours once every four days. This describes the supply schedule, not the amount collected by each household.",
+      "zh-HK": "制水最嚴厲時，每四天供應自來水四小時。這是供水時間表，沒有記錄各戶取得的水量。",
+      "zh-CN": "制水最严厉时，每四天供应自来水四小时。这是供水时间表，没有记录各户取得的水量。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Use A to infer a cost of water collection that a household bill would miss.",
+          "zh-HK": "用A推斷水費單沒有反映的一項取水代價。",
+          "zh-CN": "用A推断水费单没有反映的一项取水代价。"
+        },
+        "model": {
+          "en": "People wait in a long queue with containers. Time spent waiting and carrying water could take them away from paid work or household duties.",
+          "zh-HK": "居民帶着盛水容器排長龍。等候和搬水耗費時間，可能妨礙工作或家務。",
+          "zh-CN": "居民带着盛水容器排长龙。等候和搬水耗费时间，可能妨碍工作或家务。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Describe waiting.",
+              "zh-HK": "描述等候情況。",
+              "zh-CN": "描述等候情况。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Refer to containers.",
+              "zh-HK": "引述容器。",
+              "zh-CN": "引述容器。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain a hidden cost.",
+              "zh-HK": "解釋隱藏代價。",
+              "zh-CN": "解释隐藏代价。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Use C to calculate supply hours over twelve complete days. Why might two families receive different quantities under that schedule? Use A.",
+          "zh-HK": "用C計算完整十二天的供水時數。參考A解釋為何相同時間表下兩戶取水量仍可不同。",
+          "zh-CN": "用C计算完整十二天的供水时数。参考A解释为何相同时间表下两户取水量仍可不同。"
+        },
+        "model": {
+          "en": "Twelve days contain three cycles, giving twelve hours. A shows the need for containers. A family with larger vessels or someone available to queue could take home more water.",
+          "zh-HK": "十二天有三個周期，合共十二小時。A顯示需要容器。容器較大或有人可排隊的家庭能取得更多水。",
+          "zh-CN": "十二天有三个周期，合共十二小时。A显示需要容器。容器较大或有人可排队的家庭能取得更多水。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Show three cycles and twelve hours.",
+              "zh-HK": "列出三個周期及十二小時。",
+              "zh-CN": "列出三个周期及十二小时。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use a visible detail to explain unequal collection.",
+              "zh-HK": "以可見細節解釋取水量差別。",
+              "zh-CN": "以可见细节解释取水量差别。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Did a new reservoir alone solve the problem? Use B, C and post-war developments.",
+          "zh-HK": "單靠新水塘能否解決問題？運用B、C和戰後史實作答。",
+          "zh-CN": "单靠新水塘能否解决问题？运用B、C和战后史实作答。"
+        },
+        "model": {
+          "en": "No. Plover Cove on B increased storage in 1968, helping bridge dry spells such as that in C. Yet households at Shek Kip Mei needed distribution pipes, and growth around Tsuen Wan increased demand. Supplies from Guangdong from 1965 diversified the sources of water.",
+          "zh-HK": "不能。B的船灣淡水湖於1968年增加儲水量，有助渡過C所示旱期。然而石硤尾家庭需要輸水管網，荃灣的發展也增加需求。1965年起廣東的東江水使水源更多元。",
+          "zh-CN": "不能。B的船湾淡水湖于1968年增加储水量，有助渡过C所示旱期。然而石硖尾家庭需要输水管网，荃湾的发展也增加需求。1965年起广东的东江水使水源更多元。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Judge sufficiency.",
+              "zh-HK": "判斷是否足夠。",
+              "zh-CN": "判断是否足够。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use B and C to explain storage and distribution needs.",
+              "zh-HK": "用B及C解釋儲水和配送需要。",
+              "zh-CN": "用B及C解释储水和配送需要。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain an additional historical measure.",
+              "zh-HK": "解釋另一項歷史措施。",
+              "zh-CN": "解释另一项历史措施。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "further": "reform",
+    "description": {
+      "en": "A line of people with containers stretches along a building beside the road.",
+      "zh-HK": "帶着盛水器皿的人沿路旁建築物排成長龍。",
+      "zh-CN": "带着盛水器皿的人沿路旁建筑物排成长龙。"
+    },
+    "bridge": {
+      "en": "Hong Kong’s factories expanded after the war. Why did some firms later move production across the border while keeping offices in Hong Kong?",
+      "zh-HK": "戰後香港工業蓬勃發展。為何部分企業其後把生產線遷往內地，卻把辦事處留在香港？",
+      "zh-CN": "战后香港工业蓬勃发展。为何部分企业其后把生产线迁往内地，却把办事处留在香港？"
+    }
+  },
+  {
+    "id": "housing",
+    "grade": "s4",
+    "title": {
+      "en": "Was the Shek Kip Mei fire the turning point in housing policy?",
+      "zh-HK": "石硤尾大火是房屋政策的轉捩點嗎？",
+      "zh-CN": "石硖尾大火是房屋政策的转捩点吗？"
+    },
+    "picture": "t12-source-935",
+    "map": "t12-study-2",
+    "citation": {
+      "en": "Hong Kong Housing Authority, Public Housing Development. Selected milestones summarised.",
+      "zh-HK": "香港房屋委員會「公營房屋發展」，選錄大事撮述。",
+      "zh-CN": "香港房屋委员会「公营房屋发展」，选录大事撮述。"
+    },
+    "url": "https://www.housingauthority.gov.hk/en/about-us/public-housing-heritage/public-housing-development/index.html",
+    "document": {
+      "en": "1953 — over 50,000 homeless after the fire. 1965 — one million public housing residents. New Mark IV flats included a private lavatory and balcony. 1972 — a programme aimed to house 1.8 million people in self-contained accommodation over ten years.",
+      "zh-HK": "1953年：大火令逾五萬人無家可歸。1965年：公屋居民達一百萬，第四型新單位設獨立廁所及露台。1972年：政府訂下十年內為180萬人提供設備獨立居所的目標。",
+      "zh-CN": "1953年：大火令逾五万人无家可归。1965年：公屋居民达一百万，第四型新单位设独立厕所及露台。1972年：政府订下十年内为180万人提供设备独立居所的目标。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What priority might an official infer from A? Justify it with two details.",
+          "zh-HK": "官員可能從A推斷有甚麼當務之急？以兩項細節論證。",
+          "zh-CN": "官员可能从A推断有甚么当务之急？以两项细节论证。"
+        },
+        "model": {
+          "en": "Emergency shelter was urgent. The exposed slope stretches well beyond the people in the foreground and very few intact roofs are visible within the burnt area. Rehousing one street would hardly meet the apparent need.",
+          "zh-HK": "急需臨時居所。前景人物身後大片山坡外露，焚毀範圍內幾乎看不到完整屋頂，僅安置一街居民恐怕不足。",
+          "zh-CN": "急需临时居所。前景人物身后大片山坡外露，焚毁范围内几乎看不到完整屋顶，仅安置一街居民恐怕不足。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Infer an immediate priority.",
+              "zh-HK": "推斷當務之急。",
+              "zh-CN": "推断当务之急。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Establish scale by comparison.",
+              "zh-HK": "透過比較說明規模。",
+              "zh-CN": "透过比较说明规模。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Identify evidence of lost shelter.",
+              "zh-HK": "指出住所損失的證據。",
+              "zh-CN": "指出住所损失的证据。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Why would it be misleading to subtract the 1965 figure from the 1972 figure to calculate actual growth? Identify two problems in C.",
+          "zh-HK": "為何把C的1972年數字減去1965年數字來計算實際增長會誤導？指出兩點。",
+          "zh-CN": "为何把C的1972年数字减去1965年数字来计算实际增长会误导？指出两点。"
+        },
+        "model": {
+          "en": "One million counts residents at a point in time. The later number was a target whose achievement needs checking. It also covered provision over a decade, potentially including people moving from existing estates. A flow of rehousing cannot simply be added to a stock of residents.",
+          "zh-HK": "一百萬是某時點的居民數；後者是尚待核實成效的目標。此外後者涵蓋十年安置人次，可能包括由原有屋邨遷入的人。不能把一段時間的安置量當作某一刻的居民存量。",
+          "zh-CN": "一百万是某时点的居民数；后者是尚待核实成效的目标。此外后者涵盖十年安置人次，可能包括由原有屋邨迁入的人。不能把一段时间的安置量当作某一刻的居民存量。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Distinguish an observed result from a target and explain why it matters.",
+              "zh-HK": "分辨實績與目標並說明影響。",
+              "zh-CN": "分辨实绩与目标并说明影响。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Distinguish a resident count from provision over time and explain potential overlap.",
+              "zh-HK": "區分居民數與多年安置量並說明可能重疊。",
+              "zh-CN": "区分居民数与多年安置量并说明可能重叠。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was the fire the main reason for the transformation of housing policy from 1953 to the early 1980s? Use A–C and your own knowledge.",
+          "zh-HK": "1953年至1980年代初，火災是否房屋政策轉型的主因？運用A至C及所學。",
+          "zh-CN": "1953年至1980年代初，火灾是否房屋政策转型的主因？运用A至C及所学。"
+        },
+        "model": {
+          "en": "The fire best explains the speed of the first response. A shows destruction on a hillside and C puts displacement above 50,000. Standardised blocks in 1954 allowed rapid rehousing. But mass migration had strained accommodation before the fire. A decade later private toilets in C signal concern with living standards, while its 1972 target addressed citywide needs. B places Tsuen Wan beyond Shek Kip Mei. Building new towns and extending the railway there in 1982 integrated housing with employment. The fire was a catalyst, but sustained population pressure and planning better explain the later geographical spread and higher standards.",
+          "zh-HK": "大火最能解釋初期應變的速度。A顯示大片山坡受災，C指逾五萬人失去家園。1954年的標準化徙置大廈有助迅速安置。然而大火前移民潮已加劇住屋壓力。十多年後C的獨立廁所反映重視生活質素，1972年目標更回應全港需要。B顯示荃灣遠離石硤尾。建設新市鎮及1982年鐵路通達荃灣，把住屋與就業連繫。火災是催化劑，長期人口壓力及規劃更能解釋其後地域擴展和標準提高。",
+          "zh-CN": "大火最能解释初期应变的速度。A显示大片山坡受灾，C指逾五万人失去家园。1954年的标准化徙置大厦有助迅速安置。然而大火前移民潮已加剧住屋压力。十多年后C的独立厕所反映重视生活质素，1972年目标更回应全港需要。B显示荃湾远离石硖尾。建设新市镇及1982年铁路通达荃湾，把住屋与就业连系。火灾是催化剂，长期人口压力及规划更能解释其后地域扩展和标准提高。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Link evidence of destruction and scale to the early response.",
+              "zh-HK": "結合破壞與災民規模解釋早期應變。",
+              "zh-CN": "结合破坏与灾民规模解释早期应变。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Interpret later changes in provision or standards in C.",
+              "zh-HK": "解釋C後期供應或標準的轉變。",
+              "zh-CN": "解释C后期供应或标准的转变。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B with a dated development beyond the fire district.",
+              "zh-HK": "結合B與災區外有年代的發展。",
+              "zh-CN": "结合B与灾区外有年代的发展。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh the trigger against a sustained cause across the period.",
+              "zh-HK": "跨時段衡量導火線和持續因素。",
+              "zh-CN": "跨时段衡量导火线和持续因素。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "People cross a broad hillside strewn with debris. Few roofs remain in the foreground.",
+      "zh-HK": "人們走過滿佈瓦礫的大片山坡，前景只剩下少數屋頂。",
+      "zh-CN": "人们走过满布瓦砾的大片山坡，前景只剩下少数屋顶。"
+    }
+  },
+  {
+    "id": "reform",
+    "grade": "s4",
+    "title": {
+      "en": "Did geography make opening up inevitable?",
+      "zh-HK": "地理位置令開放成為必然嗎？",
+      "zh-CN": "地理位置令开放成为必然吗？"
+    },
+    "picture": "t12-source-942",
+    "map": "pearl-river-delta-links",
+    "citation": {
+      "en": "Constitution of the People’s Republic of China, 1982, Article 18. Summary.",
+      "zh-HK": "1982年《中華人民共和國憲法》第十八條撮述。",
+      "zh-CN": "1982年《中华人民共和国宪法》第十八条撮述。"
+    },
+    "url": "",
+    "document": {
+      "en": "Foreign enterprises and individuals may invest or cooperate economically with Chinese enterprises under Chinese law. Foreign enterprises and joint ventures must observe Chinese law, which protects their lawful rights and interests.",
+      "zh-HK": "國家容許外國企業及個人依中國法律投資或與中國企業合作。外資企業和合資企業須遵守中國法律，其合法權益受法律保護。",
+      "zh-CN": "国家容许外国企业及个人依中国法律投资或与中国企业合作。外资企业和合资企业须遵守中国法律，其合法权益受法律保护。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Use A to infer an advantage Hong Kong could offer exporters before the 1978 reforms. Identify two features.",
+          "zh-HK": "據A兩項特徵推論香港在1978年改革前已可為出口商提供甚麼優勢。",
+          "zh-CN": "据A两项特征推论香港在1978年改革前已可为出口商提供甚么优势。"
+        },
+        "model": {
+          "en": "The long runway beside an urban shoreline and ships in the harbour indicate access to both air and sea transport. Exporters could match urgent consignments to air services and heavier loads to ships.",
+          "zh-HK": "市區海岸旁的長跑道和港內船隻顯示海空運輸兼備。出口商可選空運急件，用船運送重貨。",
+          "zh-CN": "市区海岸旁的长跑道和港内船只显示海空运输兼备。出口商可选空运急件，用船运送重货。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify the runway.",
+              "zh-HK": "指出跑道。",
+              "zh-CN": "指出跑道。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Identify harbour traffic.",
+              "zh-HK": "指出港內船運。",
+              "zh-CN": "指出港内船运。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Infer a commercial advantage.",
+              "zh-HK": "推論商業優勢。",
+              "zh-CN": "推论商业优势。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How does C change an explanation based only on B? Explain one opportunity and one constraint.",
+          "zh-HK": "C如何修正只根據B的解釋？說明一項機會及一項限制。",
+          "zh-CN": "C如何修正只根据B的解释？说明一项机会及一项限制。"
+        },
+        "model": {
+          "en": "B places Shenzhen next to Hong Kong, reducing travel distances. C supplied a legal basis for foreign investment that proximity alone could not confer. Investors still had to comply with national law. The links drawn on B imply neither unrestricted entry nor identical local rules.",
+          "zh-HK": "B顯示深圳毗鄰香港，距離短。C提供單憑鄰近無法取得的外商投資法律基礎。投資者仍須遵守國家法律，B的連線不代表自由進入或各地規則相同。",
+          "zh-CN": "B显示深圳毗邻香港，距离短。C提供单凭邻近无法取得的外商投资法律基础。投资者仍须遵守国家法律，B的连线不代表自由进入或各地规则相同。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain how law enabled use of proximity.",
+              "zh-HK": "解釋法律如何使鄰近優勢得以發揮。",
+              "zh-CN": "解释法律如何使邻近优势得以发挥。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Identify a legal constraint and a limit of the map.",
+              "zh-HK": "指出法律限制及地圖局限。",
+              "zh-CN": "指出法律限制及地图局限。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Which better explains the growth of cross-border manufacturing from 1978 to 1997, location or institutional change? Use all three sources and your knowledge.",
+          "zh-HK": "1978至1997年間跨境製造業增長，地理位置還是制度轉變更重要？用三項資料和所學回答。",
+          "zh-CN": "1978至1997年间跨境制造业增长，地理位置还是制度转变更重要？用三项资料和所学回答。"
+        },
+        "model": {
+          "en": "Institutional change better explains the timing. The airport and shipping in A already existed in 1971 and the proximity in B long predated reform. Neither explains the new opportunities around 1980. The creation of the Shenzhen special economic zone in 1980 and protection for lawful investment in C reduced barriers to organising production. Hong Kong firms could coordinate design and orders while factories across the border assembled goods. Yet transport and short journeys made this arrangement especially attractive in the delta. Policy explains when expansion accelerated, geography helps explain where. Factory and investment records would be needed to measure their relative effects.",
+          "zh-HK": "制度轉變較能解釋時機。A的機場和航運在1971年已存在，B的地理鄰近亦早於改革，兩者未能解釋1980年前後的新機會。1980年深圳經濟特區成立，配合C保障合法投資，減少組織生產的障礙。香港企業可統籌設計及訂單，內地工廠負責裝配。然而交通和短距離使珠三角特別適合此分工。政策解釋何時加速，地理解釋在哪裏發展。量度兩者影響仍要參考工廠和投資紀錄。",
+          "zh-CN": "制度转变较能解释时机。A的机场和航运在1971年已存在，B的地理邻近亦早于改革，两者未能解释1980年前后的新机会。1980年深圳经济特区成立，配合C保障合法投资，减少组织生产的障碍。香港企业可统筹设计及订单，内地工厂负责装配。然而交通和短距离使珠三角特别适合此分工。政策解释何时加速，地理解释在哪里发展。量度两者影响仍要参考工厂和投资纪录。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use A and B to test whether geography explains timing.",
+              "zh-HK": "用A和B檢驗地理能否解釋時機。",
+              "zh-CN": "用A和B检验地理能否解释时机。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain the mechanism of Article 18.",
+              "zh-HK": "解釋第十八條的作用。",
+              "zh-CN": "解释第十八条的作用。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Apply a specific reform and a production example.",
+              "zh-HK": "運用具體改革和生產例子。",
+              "zh-CN": "运用具体改革和生产例子。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh both causes using a consistent criterion.",
+              "zh-HK": "按一致準則衡量兩個原因。",
+              "zh-CN": "按一致准则衡量两个原因。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "A runway projects into the harbour. Ships lie offshore and buildings cluster along the coast.",
+      "zh-HK": "跑道伸入海港，船隻停在海上，沿岸樓宇密集。",
+      "zh-CN": "跑道伸入海港，船只停在海上，沿岸楼宇密集。"
+    }
+  },
+  {
+    "id": "japan",
+    "grade": "s4",
+    "title": {
+      "en": "Japan and the limits of military power",
+      "zh-HK": "日本與軍事權力的界限",
+      "zh-CN": "日本与军事权力的界限"
+    },
+    "picture": "t9-source-164",
+    "map": "t9-locate-5",
+    "citation": {
+      "en": "Constitution of Japan, promulgated in 1946 and effective in 1947. Article 1 summarised and Article 9 excerpted from the government’s English edition.",
+      "zh-HK": "《日本國憲法》，1946年公布，1947年生效。第一條撮述及第九條節錄（據政府英文版中譯）。",
+      "zh-CN": "《日本国宪法》，1946年公布，1947年生效。第一条撮述及第九条节录（据政府英文版中译）。"
+    },
+    "url": "https://www.ndl.go.jp/constitution/e/etc/c01.html",
+    "document": {
+      "en": "Article 1 makes the emperor a symbol whose position derives from the will of the sovereign people. Article 9 states that “the Japanese people forever renounce war as a sovereign right of the nation and the threat or use of force as means of settling international disputes”.",
+      "zh-HK": "第一條訂明天皇的象徵地位來自主權所屬的國民意志。第九條規定「日本國民永遠放棄作為國家主權的戰爭，以及以武力威脅或使用武力作為解決國際爭端的手段」。",
+      "zh-CN": "第一条订明天皇的象征地位来自主权所属的国民意志。第九条规定「日本国民永远放弃作为国家主权的战争，以及以武力威胁或使用武力作为解决国际争端的手段」。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What impression of Japanese power could A convey? Explain how the composition creates it.",
+          "zh-HK": "A可能營造何種日本權力形象？解釋構圖的作用。",
+          "zh-CN": "A可能营造何种日本权力形象？解释构图的作用。"
+        },
+        "model": {
+          "en": "The mounted soldiers occupy the centre of a built-up street. A line of riders extends into the distance. This orderly movement through civilian space could project control, although the camera leaves resistance elsewhere unseen.",
+          "zh-HK": "騎兵佔據市區街道中心，隊列伸向遠方。有秩序地通過民用空間可營造控制局勢的形象，鏡頭卻沒有反映別處的抵抗。",
+          "zh-CN": "骑兵占据市区街道中心，队列伸向远方。有秩序地通过民用空间可营造控制局势的形象，镜头却没有反映别处的抵抗。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify the impression.",
+              "zh-HK": "指出印象。",
+              "zh-CN": "指出印象。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use the street setting.",
+              "zh-HK": "運用街道背景。",
+              "zh-CN": "运用街道背景。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the effect of the formation.",
+              "zh-HK": "解釋隊列的效果。",
+              "zh-CN": "解释队列的效果。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using A and B, explain one conclusion and one limit when reconstructing the scale of the war by 1938.",
+          "zh-HK": "用A和B重構截至1938年的戰爭規模，解釋一項結論和一項局限。",
+          "zh-CN": "用A和B重构截至1938年的战争规模，解释一项结论和一项局限。"
+        },
+        "model": {
+          "en": "A concerns Mukden in the northeast. B also marks Shanghai and Wuhan far to the south and inland, indicating a much wider theatre than the single photograph suggests. Dots alone give neither garrison sizes nor proof of continuous control between them.",
+          "zh-HK": "A關乎東北奉天，B還標出南面的上海和內陸武漢，說明戰區遠比一張照片廣。單靠地點既無法得知駐軍人數，也不能證明沿途均受控制。",
+          "zh-CN": "A关乎东北奉天，B还标出南面的上海和内陆武汉，说明战区远比一张照片广。单靠地点既无法得知驻军人数，也不能证明沿途均受控制。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Connect Mukden to at least one distant location and infer scale.",
+              "zh-HK": "連繫奉天與一個遠方地點以推論規模。",
+              "zh-CN": "连系奉天与一个远方地点以推论规模。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a limit of location evidence.",
+              "zh-HK": "解釋地點證據的局限。",
+              "zh-CN": "解释地点证据的局限。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How far did Japan break with pre-war militarism by the mid-1950s? Use A–C and your own knowledge.",
+          "zh-HK": "至1950年代中，日本在多大程度上擺脫戰前軍國主義？用A至C和所學回答。",
+          "zh-CN": "至1950年代中，日本在多大程度上摆脱战前军国主义？用A至C和所学回答。"
+        },
+        "model": {
+          "en": "The break was profound in constitutional authority and foreign policy. A and the expanding theatre in B illustrate the army’s reach after the Kwantung Army initiated the 1931 incident. Defeat and occupation brought demobilisation. C located sovereignty in the people and rejected force to settle disputes. Yet the Korean War and US security priorities encouraged a National Police Reserve in 1950 and Self-Defense Forces in 1954. Armed capacity returned under new institutions. That qualification matters, but a defensive force under civilian government differed from officers initiating territorial expansion. By political control and purpose the break was greater than the continuity.",
+          "zh-HK": "憲制權力及外交政策方面轉變深遠。關東軍策動1931年事變後，A與B擴大的戰區顯示軍隊影響。戰敗和佔領帶來復員。C確立主權在民並放棄以武力解決爭端。然而韓戰及美國的安全考慮促成1950年警察預備隊和1954年自衞隊。武裝能力在新制度下重現。這是重要保留，但文人政府下的防衞力量與軍官主動擴張領土有別。按政治控制和目的衡量，轉變大於延續。",
+          "zh-CN": "宪制权力及外交政策方面转变深远。关东军策动1931年事变后，A与B扩大的战区显示军队影响。战败和占领带来复员。C确立主权在民并放弃以武力解决争端。然而韩战及美国的安全考虑促成1950年警察预备队和1954年自衞队。武装能力在新制度下重现。这是重要保留，但文人政府下的防衞力量与军官主动扩张领土有别。按政治控制和目的衡量，转变大于延续。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use A and B with pre-war military initiative.",
+              "zh-HK": "結合A、B和戰前軍方主動行動。",
+              "zh-CN": "结合A、B和战前军方主动行动。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain constitutional change using C.",
+              "zh-HK": "用C解釋憲制轉變。",
+              "zh-CN": "用C解释宪制转变。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a post-war qualification with a date.",
+              "zh-HK": "以有年份的戰後事例說明保留。",
+              "zh-CN": "以有年份的战后事例说明保留。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh military capacity against political purpose and control.",
+              "zh-HK": "衡量軍力、政治目的與控制權。",
+              "zh-CN": "衡量军力、政治目的与控制权。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Mounted soldiers fill the middle of a street lined with buildings, with more riders behind them.",
+      "zh-HK": "騎兵佔據兩旁滿是樓房的街道中央，後面還有一列騎兵。",
+      "zh-CN": "骑兵占据两旁满是楼房的街道中央，后面还有一列骑兵。"
+    },
+    "extract": true
+  },
+  {
+    "id": "asean",
+    "grade": "s5",
+    "title": {
+      "en": "Could regional institutions overcome rivalry?",
+      "zh-HK": "區域組織能否克服對立？",
+      "zh-CN": "区域组织能否克服对立？"
+    },
+    "picture": "asean-hq",
+    "map": "t11-study-3",
+    "citation": {
+      "en": "Bangkok Declaration, 8 August 1967, aims and machinery. Summary.",
+      "zh-HK": "1967年8月8日《曼谷宣言》，宗旨及組織機制撮述。",
+      "zh-CN": "1967年8月8日《曼谷宣言》，宗旨及组织机制撮述。"
+    },
+    "url": "",
+    "document": {
+      "en": "Five founding governments agreed to promote economic growth, social progress and regional stability. They provided for annual ministerial meetings, a standing committee and national secretariats.",
+      "zh-HK": "五個創始國政府同意促進經濟增長、社會進步及區域穩定，設立年度部長會議、常務委員會及各國秘書處。",
+      "zh-CN": "五个创始国政府同意促进经济增长、社会进步及区域稳定，设立年度部长会议、常务委员会及各国秘书处。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What can the modern photograph in A establish about ASEAN, and what would be unsafe to infer about 1967?",
+          "zh-HK": "A的現代照片能確定東盟的甚麼情況？對1967年作何推論並不穩妥？",
+          "zh-CN": "A的现代照片能确定东盟的甚么情况？对1967年作何推论并不稳妥？"
+        },
+        "model": {
+          "en": "The marked entrance and substantial premises identify a permanent institutional presence in Jakarta. A later photograph cannot date this building to the founding meeting in Bangkok.",
+          "zh-HK": "入口標誌和大型辦公樓顯示雅加達有常設機構。後來的照片不能把建築物追溯至曼谷創立會議。",
+          "zh-CN": "入口标志和大型办公楼显示雅加达有常设机构。后来的照片不能把建筑物追溯至曼谷创立会议。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify physical premises.",
+              "zh-HK": "指出實體辦公場所。",
+              "zh-CN": "指出实体办公场所。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Infer institutional continuity cautiously.",
+              "zh-HK": "審慎推斷制度延續。",
+              "zh-CN": "审慎推断制度延续。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the date limit.",
+              "zh-HK": "解釋年代局限。",
+              "zh-CN": "解释年代局限。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "B marks Bangkok, Jakarta and Hanoi. Using C and your own knowledge, distinguish the roles of these cities in ASEAN’s development.",
+          "zh-HK": "B標示曼谷、雅加達與河內。用C及所學區分三城在東盟發展中的角色。",
+          "zh-CN": "B标示曼谷、雅加达与河内。用C及所学区分三城在东盟发展中的角色。"
+        },
+        "model": {
+          "en": "Bangkok hosted the 1967 declaration in C. Jakarta became home to the central Secretariat established in 1976, distinct from national offices. Hanoi represents Vietnam, a later entrant in 1995. The places correspond to founding, administration and expansion.",
+          "zh-HK": "曼谷是C的1967年宣言簽署地。雅加達設有1976年成立的中央秘書處，與各國辦事處有別。河內代表1995年後來加入的越南。三地分別關乎創立、行政和擴展。",
+          "zh-CN": "曼谷是C的1967年宣言签署地。雅加达设有1976年成立的中央秘书处，与各国办事处有别。河内代表1995年后来加入的越南。三地分别关乎创立、行政和扩展。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Distinguish the founding venue and later central office.",
+              "zh-HK": "區分創立地與後來中央辦事處。",
+              "zh-CN": "区分创立地与后来中央办事处。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain Hanoi’s role in later enlargement with a date.",
+              "zh-HK": "以年份解釋河內與後期擴展的關係。",
+              "zh-CN": "以年份解释河内与后期扩展的关系。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was institutional design more important than changes in regional politics in widening ASEAN membership by 1999? Use A–C and your knowledge.",
+          "zh-HK": "至1999年東盟擴展會籍，制度設計比區內政治轉變更重要嗎？用A至C及所學。",
+          "zh-CN": "至1999年东盟扩展会籍，制度设计比区内政治转变更重要吗？用A至C及所学。"
+        },
+        "model": {
+          "en": "Institutions made cooperation easier. C offered predictable meetings and broad goals, while the later Jakarta office in A could maintain contacts. But political reconciliation made entry feasible. Indonesia and Malaysia ended confrontation in 1966 before joining as founders. The close of the Cold War and the Cambodian peace process reduced divisions in mainland Southeast Asia. Vietnam, represented by Hanoi on B, entered in 1995, followed by Laos and Myanmar in 1997 and Cambodia in 1999. Rules explain the appeal of participation, but the long delay before enlargement suggests that political change better explains its timing.",
+          "zh-HK": "制度使合作更方便。C提供定期會議和廣泛目標，A後來的雅加達辦事處可維持聯繫。然而政治和解使加入成為可能。印尼和馬來西亞於1966年結束對抗，其後同為創始國。冷戰結束及柬埔寨和平進程減少東南亞大陸的分歧。B河內代表的越南於1995年加入，老撾和緬甸於1997年、柬埔寨於1999年加入。規則解釋參與的吸引力，但擴展相隔多年，政治轉變更能解釋時機。",
+          "zh-CN": "制度使合作更方便。C提供定期会议和广泛目标，A后来的雅加达办事处可维持联系。然而政治和解使加入成为可能。印尼和马来西亚于1966年结束对抗，其后同为创始国。冷战结束及柬埔寨和平进程减少东南亚大陆的分歧。B河内代表的越南于1995年加入，老挝和缅甸于1997年、柬埔寨于1999年加入。规则解释参与的吸引力，但扩展相隔多年，政治转变更能解释时机。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use A and C to explain an institutional mechanism.",
+              "zh-HK": "運用A和C解釋制度作用。",
+              "zh-CN": "运用A和C解释制度作用。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Develop an example of political reconciliation.",
+              "zh-HK": "詳述政治和解例子。",
+              "zh-CN": "详述政治和解例子。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B and dated accessions to show enlargement.",
+              "zh-HK": "運用B及加入年份說明擴展。",
+              "zh-CN": "运用B及加入年份说明扩展。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Compare the factors against the timing of enlargement.",
+              "zh-HK": "以擴展時機比較因素。",
+              "zh-CN": "以扩展时机比较因素。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Trees frame a large building marked Association of Southeast Asian Nations at the entrance.",
+      "zh-HK": "樹木環繞一座大樓，入口上方有東南亞國家聯盟的英文名稱。",
+      "zh-CN": "树木环绕一座大楼，入口上方有东南亚国家联盟的英文名称。"
+    }
+  },
+  {
+    "id": "july",
+    "grade": "s5",
+    "title": {
+      "en": "Who turned a Balkan crisis into a European war?",
+      "zh-HK": "誰令巴爾幹危機演變成歐洲戰爭？",
+      "zh-CN": "谁令巴尔干危机演变成欧洲战争？"
+    },
+    "picture": "t9-source-147",
+    "map": "t9-locate-0",
+    "citation": {
+      "en": "Austria-Hungary’s ultimatum to Serbia, 23 July 1914. Summary of demand 5 and extract from demand 6 in English translation. A’s German slogan calls for Serbia’s destruction.",
+      "zh-HK": "1914年7月23日奧匈帝國對塞爾維亞的最後通牒，第五項撮述及第六項節錄（據英譯本中譯）。A的德文口號呼籲消滅塞爾維亞。",
+      "zh-CN": "1914年7月23日奥匈帝国对塞尔维亚的最后通牒，第五项撮述及第六项节录（据英译本中译）。A的德文口号呼吁消灭塞尔维亚。"
+    },
+    "url": "https://wwi.lib.byu.edu/index.php/The_Austro-Hungarian_Ultimatum_to_Serbia_(English_translation)",
+    "document": {
+      "en": "Vienna demanded cooperation in suppressing subversion. For the judicial inquiry into the assassination on Serbian soil, it stipulated that “the organs of the Imperial and Royal Government delegated for this purpose will take part in the proceedings held for this purpose”.",
+      "zh-HK": "維也納要求塞爾維亞接受奧匈協助鎮壓顛覆活動。就塞爾維亞境內有關刺殺案的司法調查，通牒規定「帝國及王國政府為此委派的機關將參與為此而進行的程序」。",
+      "zh-CN": "维也纳要求塞尔维亚接受奥匈协助镇压颠覆活动。就塞尔维亚境内有关刺杀案的司法调查，通牒规定「帝国及王国政府为此委派的机关将参与为此而进行的程序」。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Infer the cartoonist’s attitude to Serbia from the relative size and action of the figures in A.",
+          "zh-HK": "從A人物的大小比例和動作推論漫畫作者對塞爾維亞的態度。",
+          "zh-CN": "从A人物的大小比例和动作推论漫画作者对塞尔维亚的态度。"
+        },
+        "model": {
+          "en": "The cartoonist treats Serbia with contempt. A huge fist bears down on a tumbling figure, presenting a state as a helpless child deserving punishment and inviting approval of force.",
+          "zh-HK": "作者蔑視塞爾維亞。巨拳壓向翻倒的小人物，把國家畫成應受懲罰而無力反抗的孩子，引導觀者認同武力。",
+          "zh-CN": "作者蔑视塞尔维亚。巨拳压向翻倒的小人物，把国家画成应受惩罚而无力反抗的孩子，引导观者认同武力。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify contempt or hostility.",
+              "zh-HK": "指出蔑視或敵意。",
+              "zh-CN": "指出蔑视或敌意。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Interpret disproportionate scale.",
+              "zh-HK": "解讀大小懸殊。",
+              "zh-CN": "解读大小悬殊。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Interpret the gesture.",
+              "zh-HK": "解讀動作。",
+              "zh-CN": "解读动作。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Compare the pressure on Serbia in A and C. Why does their difference in purpose matter?",
+          "zh-HK": "比較A和C對塞爾維亞施加的壓力。兩者目的有別為何重要？",
+          "zh-CN": "比较A和C对塞尔维亚施加的压力。两者目的有别为何重要？"
+        },
+        "model": {
+          "en": "Both subordinate Serbia, through physical humiliation in A and foreign participation in a domestic inquiry in C. A seeks public assent through exaggeration. C sets terms another government had to answer, making it stronger evidence of official demands but limited evidence of private motives.",
+          "zh-HK": "兩者均把塞國置於從屬地位，A以身體羞辱表達，C則要求外國參與國內調查。A誇張地爭取輿論支持。C列出另一國政府須回應的條件，較能反映官方要求，卻難以揭示內心動機。",
+          "zh-CN": "两者均把塞国置于从属地位，A以身体羞辱表达，C则要求外国参与国内调查。A夸张地争取舆论支持。C列出另一国政府须回应的条件，较能反映官方要求，却难以揭示内心动机。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Support a common message with details from both.",
+              "zh-HK": "引用兩者細節說明共同訊息。",
+              "zh-CN": "引用两者细节说明共同讯息。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a difference in purpose and evidential value.",
+              "zh-HK": "解釋目的和證據價值的分別。",
+              "zh-CN": "解释目的和证据价值的分别。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Did the ultimatum make a general European war inevitable? Use A–C and your knowledge of the July Crisis.",
+          "zh-HK": "最後通牒是否令歐洲全面戰爭無可避免？運用A至C及七月危機史實。",
+          "zh-CN": "最后通牒是否令欧洲全面战争无可避免？运用A至C及七月危机史实。"
+        },
+        "model": {
+          "en": "The intrusion into Serbian sovereignty in C made full acceptance unlikely. Hostility like A could punish compromise politically, although a wartime image cannot establish opinion before the ultimatum. B shows how Berlin lay between Paris and St Petersburg, making German leaders fear a two-front war. But a local conflict still required decisions to spread. Germany had backed Vienna, Serbia accepted many demands, Russia ordered general mobilisation and Germany invaded neutral Belgium, drawing Britain in. The ultimatum heightened danger. Diplomatic and military decisions explain why that danger became a general war.",
+          "zh-HK": "C干預塞國主權，令全盤接受的機會很低。A式敵意可使妥協付出政治代價，但戰時圖像不能證明通牒前民意。B顯示柏林位於巴黎與聖彼得堡之間，德國領袖因而擔心兩線作戰。然而局部衝突擴大仍有賴各國抉擇。德國支持維也納，塞國接受多項要求，俄國下令總動員，德國入侵中立的比利時，英國遂參戰。通牒增加危險，外交及軍事決定才解釋危險如何變成全面戰爭。",
+          "zh-CN": "C干预塞国主权，令全盘接受的机会很低。A式敌意可使妥协付出政治代价，但战时图像不能证明通牒前民意。B显示柏林位于巴黎与圣彼得堡之间，德国领袖因而担心两线作战。然而局部冲突扩大仍有赖各国抉择。德国支持维也纳，塞国接受多项要求，俄国下令总动员，德国入侵中立的比利时，英国遂参战。通牒增加危险，外交及军事决定才解释危险如何变成全面战争。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use the terms of C to explain a sovereignty issue.",
+              "zh-HK": "從C條款解釋主權問題。",
+              "zh-CN": "从C条款解释主权问题。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Assess the dating or representativeness of A.",
+              "zh-HK": "評估A的年代或代表性。",
+              "zh-CN": "评估A的年代或代表性。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B with alliance or mobilisation decisions.",
+              "zh-HK": "結合B與同盟或動員決定。",
+              "zh-CN": "结合B与同盟或动员决定。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Distinguish increased risk from inevitability using choices made.",
+              "zh-HK": "運用具體選擇區分風險增加與必然性。",
+              "zh-CN": "运用具体选择区分风险增加与必然性。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "A large fist strikes a much smaller figure, sending it tumbling. A German slogan appears beside it.",
+      "zh-HK": "巨大的拳頭擊向一個細小的人物，令他翻倒，旁邊印有德文標語。",
+      "zh-CN": "巨大的拳头击向一个细小的人物，令他翻倒，旁边印有德文标语。"
+    },
+    "extract": true
+  },
+  {
+    "id": "versailles",
+    "grade": "s5",
+    "title": {
+      "en": "The peace settlement and the next war",
+      "zh-HK": "和約安排與下一場戰爭",
+      "zh-CN": "和约安排与下一场战争"
+    },
+    "picture": "t9-source-143",
+    "map": "t9-locate-1",
+    "citation": {
+      "en": "Treaty of Versailles, 1919. Extract from Article 231 with context and a summary of Article 232.",
+      "zh-HK": "1919年《凡爾賽條約》第二百三十一條節錄（中譯）及背景說明，另附第二百三十二條撮述。",
+      "zh-CN": "1919年《凡尔赛条约》第二百三十一条节录（中译）及背景说明，另附第二百三十二条撮述。"
+    },
+    "url": "https://avalon.law.yale.edu/imt/partviii.asp",
+    "document": {
+      "en": "Article 231 states that “Germany accepts the responsibility of Germany and her allies for causing all the loss and damage” arising from the war imposed by their aggression. Article 232 recognises that German resources cannot cover all losses and requires compensation for specified civilian damage.",
+      "zh-HK": "第二百三十一條指出「德國承認德國及其盟國對造成一切損失和損害所負的責任」，所指的是各國因德國及其盟國侵略而被迫參戰所蒙受的損失。第二百三十二條承認德國資源不足以彌補所有損失，並規定須賠償指定平民損失。",
+      "zh-CN": "第二百三十一条指出「德国承认德国及其盟国对造成一切损失和损害所负的责任」，所指的是各国因德国及其盟国侵略而被迫参战所蒙受的损失。第二百三十二条承认德国资源不足以弥补所有损失，并规定须赔偿指定平民损失。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Using A and its date, explain why the photograph is valuable but incomplete evidence of German reactions.",
+          "zh-HK": "按A及其日期解釋照片對研究德國人反應的價值和不足。",
+          "zh-CN": "按A及其日期解释照片对研究德国人反应的价值和不足。"
+        },
+        "model": {
+          "en": "A dense crowd outside the Reichstag in May 1919 shows public mobilisation against the proposed terms before the June signature. It captures Berlin protesters and cannot measure opinion among non-participants elsewhere.",
+          "zh-HK": "1919年五月國會大廈外人群密集，反映六月簽約前已有人動員反對草案。照片只記錄柏林示威者，無法量度外地未參與者的意見。",
+          "zh-CN": "1919年五月国会大厦外人群密集，反映六月签约前已有人动员反对草案。照片只记录柏林示威者，无法量度外地未参与者的意见。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Cite the crowd or setting.",
+              "zh-HK": "引用人群或場景。",
+              "zh-CN": "引用人群或场景。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Relate May to the signature.",
+              "zh-HK": "連繫五月與簽署日期。",
+              "zh-CN": "连系五月与签署日期。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain selection bias.",
+              "zh-HK": "解釋選取偏差。",
+              "zh-CN": "解释选取偏差。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "A speaker claims the treaty assigned Germany alone unlimited liability. Test both parts of the claim against C.",
+          "zh-HK": "有人說和約要德國單獨承擔無限賠償。根據C檢驗說法的兩部分。",
+          "zh-CN": "有人说和约要德国单独承担无限赔偿。根据C检验说法的两部分。"
+        },
+        "model": {
+          "en": "The reference to allies contradicts sole responsibility. C also recognises resource limits and specifies civilian losses. It imposed a real obligation, but these clauses cannot establish an unlimited sum or the amount fixed in 1921.",
+          "zh-HK": "條文提到盟國，反駁單獨負責的說法。C亦承認資源限制及列明平民損失。賠償責任確實存在，但這些條文不能證明金額無限或確定1921年的數額。",
+          "zh-CN": "条文提到盟国，反驳单独负责的说法。C亦承认资源限制及列明平民损失。赔偿责任确实存在，但这些条文不能证明金额无限或确定1921年的数额。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain why responsibility was shared.",
+              "zh-HK": "解釋為何責任由多國承擔。",
+              "zh-CN": "解释为何责任由多国承担。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Distinguish the obligation and its scope from the eventual sum.",
+              "zh-HK": "區分責任、範圍與最後金額。",
+              "zh-CN": "区分责任、范围与最后金额。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was resentment over the peace settlement sufficient to explain the outbreak of war in Europe in 1939? Use A–C and your knowledge.",
+          "zh-HK": "對和約的不滿是否足以解釋1939年歐戰爆發？用A至C和所學回答。",
+          "zh-CN": "对和约的不满是否足以解释1939年欧战爆发？用A至C和所学回答。"
+        },
+        "model": {
+          "en": "Resentment supplied a grievance. A shows protest even before signature and the language in C could be used to portray compensation as humiliation. B locates Prague and Warsaw, capitals of states whose borders revisionists challenged. Yet the settlements included several treaties, and the map itself proves no intention to invade. Cooperation at Locarno in 1925 shows that renewed war was avoidable. The Depression weakened political moderation, Hitler pursued territorial expansion, and concessions at Munich failed to prevent further demands. Germany’s invasion of Poland triggered war. Resentment helped mobilisation but later choices explain the timing and scale.",
+          "zh-HK": "不滿提供了動員理由。A顯示簽約前已有示威，C的措辭可被用來把賠償描述成羞辱。B標出的布拉格和華沙是邊界受修約派挑戰的國家首都。然而戰後安排涉及多份條約，地圖本身亦無法證明入侵意圖。1925年羅加諾合作說明戰爭可以避免。經濟大蕭條削弱溫和政治，希特拉追求擴張，慕尼黑讓步未能制止進一步要求。德國入侵波蘭引發戰爭。不滿有助動員，後來的選擇更能解釋時機和規模。",
+          "zh-CN": "不满提供了动员理由。A显示签约前已有示威，C的措辞可被用来把赔偿描述成羞辱。B标出的布拉格和华沙是边界受修约派挑战的国家首都。然而战后安排涉及多份条约，地图本身亦无法证明入侵意图。1925年罗加诺合作说明战争可以避免。经济大萧条削弱温和政治，希特拉追求扩张，慕尼黑让步未能制止进一步要求。德国入侵波兰引发战争。不满有助动员，后来的选择更能解释时机和规模。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Connect public reaction in A with wording in C.",
+              "zh-HK": "連繫A的公眾反應與C措辭。",
+              "zh-CN": "连系A的公众反应与C措辞。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B critically to locate territorial disputes.",
+              "zh-HK": "審慎運用B定位領土爭端。",
+              "zh-CN": "审慎运用B定位领土争端。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain later developments including a counterexample to inevitability.",
+              "zh-HK": "解釋後續發展並提出反駁必然性的例子。",
+              "zh-CN": "解释后续发展并提出反驳必然性的例子。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh background grievance against a direct trigger.",
+              "zh-HK": "衡量背景不滿與直接導火線。",
+              "zh-CN": "衡量背景不满与直接导火线。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "A tightly packed crowd fills the space in front of the domed Reichstag building.",
+      "zh-HK": "密集的人群聚集在圓頂的國會大廈前。",
+      "zh-CN": "密集的人群聚集在圆顶的国会大厦前。"
+    },
+    "extract": true
+  },
+  {
+    "id": "cuba",
+    "grade": "s6",
+    "title": {
+      "en": "Who won the Cuban Missile Crisis?",
+      "zh-HK": "誰在古巴導彈危機中獲勝？",
+      "zh-CN": "谁在古巴导弹危机中获胜？"
+    },
+    "picture": "t10-source-757",
+    "map": "t10-study-2",
+    "citation": {
+      "en": "Robert Kennedy to Secretary of State Dean Rusk, 30 October 1962, on the meeting with Soviet ambassador Dobrynin on 27 October. Extracts and context from FRUS, vol. XI, document 96 and editorial note 2.",
+      "zh-HK": "羅拔・甘迺迪1962年10月30日致國務卿魯斯克的備忘錄，記述27日與蘇聯大使多勃雷寧會面。《美國對外關係文件》第十一卷第96份文件及編註二，節錄（中譯）及背景說明。",
+      "zh-CN": "罗拔・甘迺迪1962年10月30日致国务卿鲁斯克的备忘录，记述27日与苏联大使多勃雷宁会面。《美国对外关系文件》第十一卷第96份文件及编注二，节录（中译）及背景说明。"
+    },
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96",
+    "document": {
+      "en": "On removing US missiles from Turkey, Kennedy wrote, “I replied that there could be no quid pro quo—no deal of this kind could be made.” He said NATO must decide. The editors identify a crossed-out sentence which included the words “per your instructions, I mentioned four or five months”.",
+      "zh-HK": "關於撤走美國在土耳其的導彈，甘迺迪寫道：「我回答說，不能作任何交換，這類交易是不可行的。」他表示須由北約決定。編者指出，被劃去的一句話中有「按照你的指示，我提及四至五個月」的字眼。",
+      "zh-CN": "关于撤走美国在土耳其的导弹，甘迺迪写道：「我回答说，不能作任何交换，这类交易是不可行的。」他表示须由北约决定。编者指出，被划去的一句话中有「按照你的指示，我提及四至五个月」的字眼。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Infer the US purpose in staging the presentation shown in A. Support your answer visually.",
+          "zh-HK": "推論美方在A安排展示的目的，並用視覺證據支持。",
+          "zh-CN": "推论美方在A安排展示的目的，并用视觉证据支持。"
+        },
+        "model": {
+          "en": "The US sought public support for its allegation. Enlarged photographic panels faced a chamber of delegates, allowing many representatives to inspect the selected evidence and putting the Soviet side under pressure to respond.",
+          "zh-HK": "美方希望爭取公開支持其指控。放大的照片展板面向會場代表，讓多人查閱選定證據，並向蘇方施壓要求回應。",
+          "zh-CN": "美方希望争取公开支持其指控。放大的照片展板面向会场代表，让多人查阅选定证据，并向苏方施压要求回应。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify a persuasive purpose.",
+              "zh-HK": "指出說服目的。",
+              "zh-CN": "指出说服目的。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the enlargement.",
+              "zh-HK": "解釋放大圖片的用途。",
+              "zh-CN": "解释放大图片的用途。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Interpret the audience or setting.",
+              "zh-HK": "解讀觀眾或場地。",
+              "zh-CN": "解读观众或场地。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How do B and the deletion in C complicate an account focused only on missiles in Cuba?",
+          "zh-HK": "B和C被刪的句子如何令只着眼古巴導彈的解釋更複雜？",
+          "zh-CN": "B和C被删的句子如何令只着眼古巴导弹的解释更复杂？"
+        },
+        "model": {
+          "en": "B places Ankara far from Havana, bringing a second theatre near the USSR into the bargaining. C records an internal discussion rather than a public pledge. The deleted interval suggests room for later action despite the formal refusal. It does not prove that NATO had agreed.",
+          "zh-HK": "B顯示安卡拉遠離夏灣拿，談判另涉接近蘇聯的地區。C是內部紀錄，不能單憑它推論公開立場。被刪的時限暗示正式拒絕後仍有行動空間，卻不能證明北約已同意。",
+          "zh-CN": "B显示安卡拉远离夏湾拿，谈判另涉接近苏联的地区。C是内部纪录，不能单凭它推论公开立场。被删的时限暗示正式拒绝后仍有行动空间，却不能证明北约已同意。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain the significance of the second location.",
+              "zh-HK": "解釋另一地點的重要性。",
+              "zh-CN": "解释另一地点的重要性。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Interpret the deletion without treating it as a signed agreement.",
+              "zh-HK": "解釋刪文並區分其與正式協議。",
+              "zh-CN": "解释删文并区分其与正式协议。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How convincing is the claim that the outcome was an unqualified US victory? Use A–C and your own knowledge.",
+          "zh-HK": "結果是美國全面勝利的說法有多可信？用A至C及所學。",
+          "zh-CN": "结果是美国全面胜利的说法有多可信？用A至C及所学。"
+        },
+        "model": {
+          "en": "Washington won the visible contest. The evidence campaign in A helped justify pressure, and Moscow withdrew its missiles from Cuba. Yet B shows that US missiles in Turkey mattered to Soviet security too. C denies a direct exchange but the deleted time reference makes a private understanding plausible. The subsequent withdrawal of Jupiter missiles in 1963 and the US assurance against invading Cuba qualify the victory. Moscow removed the immediate threat to the US, but Cuba retained its government and Soviet leaders gained security concessions. A clear public advantage for Kennedy coexisted with a negotiated settlement.",
+          "zh-HK": "華府贏得公開較量。A的展示有助支持施壓，莫斯科從古巴撤彈。然而B反映美國在土耳其的導彈亦牽涉蘇聯安全。C否認直接交換，被刪時限卻令私下諒解之說有根據。1963年美國撤走朱庇特導彈並承諾不入侵古巴，令全面勝利之說打折扣。莫斯科消除對美國的即時威脅，但古巴政權得以維持，蘇方亦取得安全讓步。甘迺迪公開佔優，結果仍是談判妥協。",
+          "zh-CN": "华府赢得公开较量。A的展示有助支持施压，莫斯科从古巴撤弹。然而B反映美国在土耳其的导弹亦牵涉苏联安全。C否认直接交换，被删时限却令私下谅解之说有根据。1963年美国撤走朱庇特导弹并承诺不入侵古巴，令全面胜利之说打折扣。莫斯科消除对美国的即时威胁，但古巴政权得以维持，苏方亦取得安全让步。甘迺迪公开占优，结果仍是谈判妥协。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use A and the Cuban withdrawal to establish US success.",
+              "zh-HK": "結合A及古巴撤彈說明美方成果。",
+              "zh-CN": "结合A及古巴撤弹说明美方成果。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B and C to evaluate the private bargain cautiously.",
+              "zh-HK": "用B及C審慎評價私下交易。",
+              "zh-CN": "用B及C审慎评价私下交易。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain actual concessions with evidence beyond the sources.",
+              "zh-HK": "以資料以外的史實解釋實際讓步。",
+              "zh-CN": "以资料以外的史实解释实际让步。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh outcomes for more than one party.",
+              "zh-HK": "衡量多方所得。",
+              "zh-CN": "衡量多方所得。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Delegates sit around a curved table facing large photographic panels on display.",
+      "zh-HK": "代表圍坐在弧形會議桌旁，面向展示放大照片的展板。",
+      "zh-CN": "代表围坐在弧形会议桌旁，面向展示放大照片的展板。"
+    },
+    "extract": true
+  },
+  {
+    "id": "europe",
+    "grade": "s6",
+    "title": {
+      "en": "Peace through coal and steel?",
+      "zh-HK": "煤鋼能帶來和平嗎？",
+      "zh-CN": "煤钢能带来和平吗？"
+    },
+    "picture": "t11-source-828",
+    "map": "t11-study-2",
+    "citation": {
+      "en": "Robert Schuman, declaration of 9 May 1950. Summary of the proposal with an extract in English translation.",
+      "zh-HK": "法國外長舒曼1950年5月9日宣言，建議撮述及節錄（據英譯本中譯）。",
+      "zh-CN": "法国外长舒曼1950年5月9日宣言，建议撮述及节录（据英译本中译）。"
+    },
+    "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en",
+    "document": {
+      "en": "France proposed placing French and West German coal and steel production under a common authority open to other European countries. Schuman predicted that “any war between France and Germany becomes not merely unthinkable, but materially impossible”.",
+      "zh-HK": "法國建議把法國及西德的煤鋼生產交由共同機構管理，其他歐洲國家也可加入。舒曼預言「法德兩國之間的任何戰爭，不僅變得難以想像，在物質上也不可能發生」。",
+      "zh-CN": "法国建议把法国及西德的煤钢生产交由共同机构管理，其他欧洲国家也可加入。舒曼预言「法德两国之间的任何战争，不仅变得难以想像，在物质上也不可能发生」。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What stage of cooperation does A document? Use two features and the date in its title.",
+          "zh-HK": "A記錄合作的哪個階段？用兩項特徵和標題年份作答。",
+          "zh-CN": "A记录合作的哪个阶段？用两项特征和标题年份作答。"
+        },
+        "model": {
+          "en": "The pages of a formal treaty and several attached seals indicate that by 1951 multiple governments had moved to a written commitment. They tell us less about compliance after signature.",
+          "zh-HK": "正式條約的文本和多枚印璽顯示，至1951年多國政府已作書面承諾。它們較難反映簽署後的執行情況。",
+          "zh-CN": "正式条约的文本和多枚印玺显示，至1951年多国政府已作书面承诺。它们较难反映签署后的执行情况。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify a formal commitment in 1951.",
+              "zh-HK": "指出1951年的正式承諾。",
+              "zh-CN": "指出1951年的正式承诺。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Interpret the document format.",
+              "zh-HK": "解讀文件形式。",
+              "zh-CN": "解读文件形式。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain multiple seals.",
+              "zh-HK": "解釋多枚印璽。",
+              "zh-CN": "解释多枚印玺。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B and C with your knowledge, distinguish the scope of the Paris and Rome agreements.",
+          "zh-HK": "以B、C及所學區分巴黎與羅馬條約的範圍。",
+          "zh-CN": "以B、C及所学区分巴黎与罗马条约的范围。"
+        },
+        "model": {
+          "en": "Paris in 1951 formalised the sectoral approach outlined in C, pooling coal and steel. The 1957 Rome agreements established a wider common market project through the EEC. The mapped locations are venues, not boundaries of membership.",
+          "zh-HK": "1951年巴黎條約落實C的特定產業合作，共管煤鋼。1957年羅馬條約透過歐洲經濟共同體推動範圍較廣的共同市場。地圖標出締約地，並非會員疆界。",
+          "zh-CN": "1951年巴黎条约落实C的特定产业合作，共管煤钢。1957年罗马条约透过欧洲经济共同体推动范围较广的共同市场。地图标出缔约地，并非会员疆界。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Connect Paris to a specific sectoral arrangement.",
+              "zh-HK": "連繫巴黎與具體產業安排。",
+              "zh-CN": "连系巴黎与具体产业安排。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain the broader economic scope at Rome.",
+              "zh-HK": "解釋羅馬條約如何擴大經濟範圍。",
+              "zh-CN": "解释罗马条约如何扩大经济范围。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was securing peace more important than economic recovery in driving European integration from 1950 to 1992? Use A–C and your knowledge.",
+          "zh-HK": "1950至1992年推動歐洲一體化，保障和平是否比經濟復蘇更重要？用A至C及所學。",
+          "zh-CN": "1950至1992年推动欧洲一体化，保障和平是否比经济复苏更重要？用A至C及所学。"
+        },
+        "model": {
+          "en": "Peace explains the unusual choice of shared control. C focused on industries needed for weapons, and A shows that several governments accepted a common treaty. Mutual oversight could reassure France as West Germany rebuilt. Yet reconstruction also required fuel, markets and investment. The Rome agreements on B widened trade integration and the customs union completed in 1968 removed internal tariffs on goods. Maastricht in 1992 pursued monetary union as well as political cooperation. Peace was especially important in making former enemies share authority. Economic gains better explain why integration spread far beyond strategic materials.",
+          "zh-HK": "和平最能解釋共同管治的特殊安排。C集中於製造武器的產業，A顯示多國接受共同條約。互相監察可在西德重建時減低法國疑慮。但重建亦需要燃料、市場和投資。B的羅馬條約擴大貿易整合，1968年完成的關稅同盟取消內部貨物關稅。1992年馬斯特里赫特條約推動貨幣聯盟和政治合作。和平促使昔日敵國共享權力，經濟利益更能解釋一體化為何擴展至戰略物資以外。",
+          "zh-CN": "和平最能解释共同管治的特殊安排。C集中于制造武器的产业，A显示多国接受共同条约。互相监察可在西德重建时减低法国疑虑。但重建亦需要燃料、市场和投资。B的罗马条约扩大贸易整合，1968年完成的关税同盟取消内部货物关税。1992年马斯特里赫特条约推动货币联盟和政治合作。和平促使昔日敌国共享权力，经济利益更能解释一体化为何扩展至战略物资以外。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Connect strategic industries to a peace mechanism using C.",
+              "zh-HK": "用C連繫戰略工業與和平機制。",
+              "zh-CN": "用C连系战略工业与和平机制。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use A to distinguish political commitment from actual results.",
+              "zh-HK": "用A區分政治承諾與實際成效。",
+              "zh-CN": "用A区分政治承诺与实际成效。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain economic developments at two stages using B and knowledge.",
+              "zh-HK": "結合B及所學解釋兩個階段的經濟發展。",
+              "zh-CN": "结合B及所学解释两个阶段的经济发展。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh motives across the whole period.",
+              "zh-HK": "跨時段衡量動機。",
+              "zh-CN": "跨时段衡量动机。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "An open volume displays printed pages, red cords and a row of seals.",
+      "zh-HK": "打開的文件冊內有印刷文字、紅繩和一列印璽。",
+      "zh-CN": "打开的文件册内有印刷文字、红绳和一列印玺。"
+    },
+    "extract": true
+  },
+  {
+    "id": "peacekeeping",
+    "grade": "s6",
+    "title": {
+      "en": "Does keeping forces apart make peace?",
+      "zh-HK": "分隔軍隊能否締造和平？",
+      "zh-CN": "分隔军队能否缔造和平？"
+    },
+    "picture": "t11-source-795",
+    "map": "t11-study-1",
+    "citation": {
+      "en": "UN Security Council resolutions 186 (1964) and 912 (1994). Summaries of selected tasks in Cyprus and Rwanda.",
+      "zh-HK": "聯合國安理會第186號（1964年）與第912號（1994年）決議，選列塞浦路斯和盧旺達任務撮述。",
+      "zh-CN": "联合国安理会第186号（1964年）与第912号（1994年）决议，选列塞浦路斯和卢旺达任务撮述。"
+    },
+    "url": "",
+    "document": {
+      "en": "In Cyprus a UN force was to help prevent renewed fighting and contribute to public order and a return to normal conditions. In Rwanda the adjusted mission was to seek a ceasefire, help resume relief where feasible and monitor developments, including the safety of civilians seeking refuge.",
+      "zh-HK": "塞浦路斯的聯合國部隊須協助防止再戰、維持秩序及恢復正常生活。盧旺達經調整的任務為促成停火，在可行情況下協助恢復救援，並監察事態，包括避難平民的安全。",
+      "zh-CN": "塞浦路斯的联合国部队须协助防止再战、维持秩序及恢复正常生活。卢旺达经调整的任务为促成停火，在可行情况下协助恢复救援，并监察事态，包括避难平民的安全。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What tension in peacekeeping does A suggest? Use two details of the sign.",
+          "zh-HK": "A指出維和工作有何矛盾？用告示兩項細節說明。",
+          "zh-CN": "A指出维和工作有何矛盾？用告示两项细节说明。"
+        },
+        "model": {
+          "en": "The UN label identifies an international buffer zone meant to separate forces. The prominent ban on entry also excludes ordinary civilians. Providing security can restrict movement in the same neighbourhood.",
+          "zh-HK": "聯合國標記說明這是分隔部隊的國際緩衝區，醒目的禁止進入字句亦限制普通居民。保障安全同時可能限制區內往來。",
+          "zh-CN": "联合国标记说明这是分隔部队的国际缓冲区，醒目的禁止进入字句亦限制普通居民。保障安全同时可能限制区内往来。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify a tension.",
+              "zh-HK": "指出矛盾。",
+              "zh-CN": "指出矛盾。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the UN buffer label.",
+              "zh-HK": "解釋聯合國緩衝區標記。",
+              "zh-CN": "解释联合国缓冲区标记。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Interpret the entry restriction.",
+              "zh-HK": "解讀進入限制。",
+              "zh-CN": "解读进入限制。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B and C, compare the tasks assigned in the places represented by Nicosia and Kigali.",
+          "zh-HK": "用B和C比較尼科西亞與基加利所代表地區的任務。",
+          "zh-CN": "用B和C比较尼科西亚与基加利所代表地区的任务。"
+        },
+        "model": {
+          "en": "Both missions aimed to reduce violence. In Cyprus, represented by Nicosia, prevention of renewed fighting was tied to public order. In Rwanda, represented by Kigali, the mandate stressed brokering a ceasefire and monitoring people in immediate danger. Monitoring alone did not guarantee intervention.",
+          "zh-HK": "兩項任務都希望減少暴力。尼科西亞所在的塞浦路斯着重防止再戰和維持秩序。基加利所在的盧旺達則着重促成停火及監察身陷險境者。監察本身不能保證干預。",
+          "zh-CN": "两项任务都希望减少暴力。尼科西亚所在的塞浦路斯着重防止再战和维持秩序。基加利所在的卢旺达则着重促成停火及监察身陷险境者。监察本身不能保证干预。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain a supported similarity.",
+              "zh-HK": "有據解釋一項相同點。",
+              "zh-CN": "有据解释一项相同点。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Map both places correctly and explain a difference in mandate.",
+              "zh-HK": "正確配對地點並解釋任務分別。",
+              "zh-CN": "正确配对地点并解释任务分别。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Evaluate UN peacekeeping by two criteria, immediate protection and lasting settlement. Use A–C and both cases up to 2003.",
+          "zh-HK": "以即時保護和長遠和解兩個準則評估聯合國維和工作。用A至C和截至2003年的兩個個案。",
+          "zh-CN": "以即时保护和长远和解两个准则评估联合国维和工作。用A至C和截至2003年的两个个案。"
+        },
+        "model": {
+          "en": "In Cyprus, the force established in 1964 monitored ceasefire lines after the 1974 fighting. The buffer sign near Nicosia in A suggests continuing separation in 2003. That can reduce encounters but also shows how far normal movement remained restricted. In Rwanda, the Council reduced the mission in April 1994 while genocide was unfolding. Monitoring and relief tasks in C could not compensate for inadequate personnel and delayed reinforcement around Kigali and elsewhere. The UN failed to protect many civilians. Thus separating organised forces could help contain violence, yet neither a mandate nor years of deployment ensured immediate protection or a political settlement.",
+          "zh-HK": "塞浦路斯1964年成立的部隊在1974年戰事後監察停火線。A在尼科西亞附近的告示顯示2003年仍有分隔，可減少接觸，卻也顯示日常往來仍受限制。盧旺達種族滅絕期間安理會於1994年四月縮減任務規模。C的監察與救援任務無法彌補基加利等地人手不足與增援延誤，聯合國未能保護許多平民。分隔有組織部隊可遏制暴力，授權或長年部署卻不能保證即時保護或政治和解。",
+          "zh-CN": "塞浦路斯1964年成立的部队在1974年战事后监察停火线。A在尼科西亚附近的告示显示2003年仍有分隔，可减少接触，却也显示日常往来仍受限制。卢旺达种族灭绝期间安理会于1994年四月缩减任务规模。C的监察与救援任务无法弥补基加利等地人手不足与增援延误，联合国未能保护许多平民。分隔有组织部队可遏制暴力，授权或长年部署却不能保证即时保护或政治和解。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Evaluate the dated Cyprus evidence in A.",
+              "zh-HK": "評估A中具日期的塞浦路斯證據。",
+              "zh-CN": "评估A中具日期的塞浦路斯证据。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B and C to distinguish mandates from results.",
+              "zh-HK": "用B及C區分任務和成果。",
+              "zh-CN": "用B及C区分任务和成果。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Apply specific knowledge of the 1994 response.",
+              "zh-HK": "運用1994年應變的具體知識。",
+              "zh-CN": "运用1994年应变的具体知识。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Reach a comparative judgement using both criteria.",
+              "zh-HK": "按兩項準則作比較判斷。",
+              "zh-CN": "按两项准则作比较判断。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "A blue sign reads “UN BUFFER ZONE” and “ENTRY INTO THIS AREA IS PROHIBITED”, with lines in three languages.",
+      "zh-HK": "藍色告示牌以三種語文書寫，英文部分寫有「聯合國緩衝區」及「禁止進入此區」。",
+      "zh-CN": "蓝色告示牌以三种语文书写，英文部分写有「联合国缓冲区」及「禁止进入此区」。"
+    }
+  }
+]

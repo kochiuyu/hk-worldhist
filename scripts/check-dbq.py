@@ -1,0 +1,76 @@
+"""Optional Chromium check of source practice and senior routes after building and previewing."""
+import json
+from os import environ
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+base = environ.get('SITE_ROOT', 'http://localhost:4321/hk-worldhist/').rstrip('/') + '/'
+papers = json.loads(Path('src/data/dbq.json').read_text())
+units = json.loads(Path('src/data/senior.json').read_text())
+
+
+def check_print(page):
+    page.evaluate('window.print=()=>{}')
+    page.locator('summary').first.click()
+    page.locator('textarea').first.fill('Student draft <1>')
+    for mode in ('paper', 'key', 'responses'):
+        page.locator('[data-output=' + mode + ']').click()
+        page.emulate_media(media='print')
+        assert page.locator('.scheme:visible').count() == (3 if mode == 'key' else 0)
+        assert page.locator('.writing:visible').count() == (3 if mode == 'paper' else 0)
+        assert ('Student draft <1>' in page.locator('body').inner_text()) == (mode == 'responses')
+        page.evaluate('window.dispatchEvent(new Event("afterprint"))')
+        page.emulate_media(media='screen')
+        assert page.locator('details[open]').count() == 1
+        assert page.locator('textarea').first.input_value() == 'Student draft <1>'
+
+
+with sync_playwright() as playwright:
+    browser = playwright.chromium.launch(executable_path=environ.get('CHROMIUM_PATH'))
+    page = browser.new_page()
+    errors = []
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    page.on('response', lambda response: errors.append(response.url) if response.status >= 400 else None)
+    for prefix, lang, width in [('', 'en', 1440), ('zh-hk/', 'zh-HK', 768), ('zh-cn/', 'zh-CN', 375)]:
+        page.set_viewport_size(dict(width=width, height=900))
+        for section, rows in [('senior', units), ('dbq', papers)]:
+            url = base + prefix + section + '/'
+            page.goto(url)
+            assert page.locator('.study').count() == len(rows)
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), url
+            for row in rows:
+                page.goto(url + row['id'] + '/')
+                assert page.locator('h1').inner_text() == row['title'][lang]
+                assert page.locator('figure img').evaluate('img=>img.naturalWidth>0')
+                if section == 'dbq':
+                    page.wait_for_selector('output:visible')
+                    assert page.locator('textarea').count() == 3
+                    assert page.locator('details[open]').count() == 0
+                    assert page.locator('.sources figure').count() == 3
+                    svg = page.locator('.map svg')
+                    before = svg.bounding_box()['width']
+                    page.locator('.zoom input').press('ArrowRight')
+                    assert svg.bounding_box()['width'] > before > 0
+                    if row['id'] in ('human-needs', 'cuba'):
+                        check_print(page)
+                        page.locator('.shortcuts a').nth(1).click()
+                        assert page.url.endswith('#source-b')
+                        if width < 900:
+                            page.locator('.quick-parts a').last.click()
+                            assert page.url.endswith('#part-2')
+                    page.evaluate("""() => {
+                      for (const d of document.querySelectorAll('details')) d.open=true;
+                      for (const select of document.querySelectorAll('select')) {
+                        select.selectedIndex=select.length-1;
+                        select.dispatchEvent(new Event('change'));
+                      }
+                    }""")
+                    assert page.locator('[data-total]').inner_text() == ('12' if 'further' in row else '15')
+                    assert page.locator('.scheme:visible').count() == 3
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), page.url
+        page.goto(base + prefix + 's1/human-needs/')
+        assert page.locator('#senior-reading a').get_attribute('href').endswith('/senior/europe/')
+        assert page.locator('.lesson header a[href$="/dbq/human-needs/"]').count() == 1
+        assert not errors, errors
+        print(lang, width, 'passed', flush=True)
+    browser.close()

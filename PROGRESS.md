@@ -59,3 +59,10 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Added 120 event-ordering questions based on selected groups of three dated events. Each chapter has its own ten-question set in the lesson guide and revision directory. Dated feedback links to the timeline.
 - The bank now contains 1,460 questions, including 348 individually authored questions. Stable question IDs preserve existing progress.
 - Validated answer ordering against the timeline, built 772 pages and checked 45,067 links to sections. Chromium tests covered the expanded self-checks and ordering sets in all three languages and exercised marking, retry and saved progress.
+
+## Written source practice and optional senior History
+
+- Added a 12-mark data-based paper for each of the twelve junior lessons and nine 15-mark senior papers. The 63 written parts are separate from the 1,460 quiz questions. Each has a model response, marking criteria, self-assessment and printable versions.
+- Added three suggested studies per senior year. Theme A covers Hong Kong, China, Japan and Southeast Asia. Theme B covers the July Crisis, Versailles, Cuba, European integration and UN peacekeeping. Readers can move between junior chapters, senior studies and practice. Further reading within a junior chapter now opens on request.
+- The new papers reuse 21 credited images and existing schematic maps. Six include short document extracts and context. Other written sources provide summaries or data. The year groups and assessments are editorial suggestions. These studies cover selected topics and do not define the current public examination syllabus. Simplified Chinese uses OpenCC conversion and needs editorial review.
+- Checked the three language versions in Chromium at desktop, tablet and mobile sizes. Checked the printed English question and marking versions of every paper for missing or exposed answers. The build generated 868 pages, including 96 new routes.

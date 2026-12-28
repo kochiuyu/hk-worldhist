@@ -1,0 +1,204 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import MapDrawing from '../components/MapDrawing.astro';
+import SourceCredit from '../components/SourceCredit.astro';
+import { getCurriculumTopic, mapsById, picturesById, topicPath, uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import { getPaper, getStudy, marks, total } from '../lib/studies';
+import type { Locale } from '../lib/types';
+interface Props { locale:Locale; id:string }
+const {locale,id} = Astro.props;
+const t = (key:string) => uiText(key,locale);
+const base = import.meta.env.BASE_URL;
+const href = (path:string) => localeHref(locale,path,base);
+const paper = getPaper(id);
+const picture = picturesById.get(paper.picture)!;
+const map = mapsById.get(paper.map)!;
+const further = paper.further && getStudy(paper.further);
+const junior = Boolean(further);
+const label = (i:number) => '(' + 'abc'[i] + ')';
+---
+<Base {locale} current="dbq" title={paper.title[locale]+' · '+t('dbqTitle')} description={t('dbqIntro')}>
+  <Crumbs {locale} items={[{href:href('dbq'), label:t('dbqTitle')},{label:paper.grade.toUpperCase()}]}/>
+  <article data-paper>
+    <p class="kicker">{paper.grade.toUpperCase()} · {t('dbqNotice')}</p>
+    <h1>{paper.title[locale]}</h1>
+    <p class="meta">{total(paper)} {t('dbqMark')} · {junior?20:30} {t('dbqTime')}</p>
+    <nav class="tools no-print" hidden>
+      <button type="button" data-output="paper">{t('dbqPaper')}</button>
+      <button type="button" class="secondary" data-output="key">{t('dbqKey')}</button>
+      <button type="button" class="secondary" data-output="responses">{t('dbqCopy')}</button>
+    </nav>
+    <div class="desk">
+      <section class="sources" id="sources" aria-labelledby="sources-title" tabindex="0">
+        <h2 id="sources-title">{t('dbqRead')}</h2>
+        <nav class="quick-parts no-print" aria-label={t('dbqWrite')}>
+          <span>{t('dbqWrite')}</span>
+          {paper.parts.map((_,i)=><a href={'#part-'+i}>{label(i)}</a>)}
+        </nav>
+        <figure id="source-a">
+          <h3>{t('dbqSource')} A · {picture.title[locale]}</h3>
+          <a href={base+picture.src} target="_blank" rel="noopener">
+            <img src={base+picture.src} width={picture.width} height={picture.height} alt={paper.description[locale]} />
+            <span class="no-print">{t('dbqZoom')} ↗</span>
+          </a>
+          <figcaption><SourceCredit {picture} {locale}/></figcaption>
+        </figure>
+        <figure id="source-b">
+          <h3 id="location-title">{t('dbqSource')} B · {map.title[locale]}</h3>
+          <label class="zoom no-print" hidden>{t('zoomMap')} <input type="range" min="100" max="300" value="100" step="25"/></label>
+          <div class="map" tabindex="0"><MapDrawing {map} {locale} id="location"/></div>
+          <figcaption>{t('dbqMap')}</figcaption>
+        </figure>
+        <figure id="source-c">
+          <h3>{t('dbqSource')} C · {t(paper.extract ? 'dbqExtract' : 'dbqPrimary')}</h3>
+          <p class="document">{paper.document[locale]}</p>
+          <figcaption>{paper.citation[locale]}
+            {paper.url && <a href={paper.url} target="_blank" rel="noopener">{t('dbqDoc')} ↗</a>}
+          </figcaption>
+        </figure>
+      </section>
+      <section class="questions" id="responses">
+        <h2>{t('dbqWrite')}</h2>
+        <p class="note">{t('dbqGuide')}</p>
+        <p class="note no-print"><small>{t('dbqPrivacy')}</small></p>
+        <nav class="shortcuts no-print" aria-label={t('dbqSource')}>
+          <span>{t('dbqSource')}</span>
+          {['a','b','c'].map(x=><a href={'#source-'+x}>{x.toUpperCase()}</a>)}
+          <output hidden>{t('dbqScore')} <b data-total>0</b> / {total(paper)}</output>
+        </nav>
+        {paper.parts.map((part,i)=><section class="part" id={'part-'+i}>
+          <h3 id={'question-'+i}>{label(i)} {part.question[locale]} <span>({marks(part)} {t('dbqMark')})</span></h3>
+          <textarea class="no-print" aria-labelledby={'question-'+i} rows={marks(part)+1} autocomplete="off" placeholder={t('dbqDraft')}></textarea>
+          <div class="writing" aria-hidden="true">
+            {Array.from({length:marks(part)+1},()=><span></span>)}
+          </div>
+          <p class="response-copy"></p>
+          <details>
+            <summary>{t('dbqShow')}</summary>
+            <div class="scheme">
+              <h4>{t('dbqModel')}</h4>
+              <p>{part.model[locale]}</p>
+              <h4>{t('dbqScheme')}</h4>
+              <ol>
+                {part.criteria.map(c=><li>
+                  <label><span>{c.text[locale]} <b>({c.marks})</b></span>
+                    <select hidden class="no-print">
+                      {Array.from({length:c.marks+1},(_,m)=><option value={m}>{m} / {c.marks}</option>)}
+                    </select>
+                  </label>
+                </li>)}
+              </ol>
+              <p class="note"><small>{t('dbqCredit')}</small></p>
+            </div>
+          </details>
+          <a class="back no-print" href="#sources">↑ {t('dbqBack')}</a>
+        </section>)}
+      </section>
+    </div>
+    <nav class="page-actions no-print">
+      <a href={href('dbq')+'#'+paper.grade}>← {t('dbqMore')}</a>
+      {junior ? <a href={href(topicPath(id))}>{getCurriculumTopic(id).name[locale]}</a>
+              : <a href={href('senior/'+id)}>{t('seniorStudy')} →</a>}
+      {further && <a href={href('senior/'+further.id)}>{further.grade.toUpperCase()} · {further.title[locale]} →</a>}
+    </nav>
+  </article>
+</Base>
+<script>
+  const paper = document.querySelector<HTMLElement>('[data-paper]')!;
+  const output = paper.querySelector('output')!;
+  const selectors = [...paper.querySelectorAll('select')];
+  function score() {
+    output.querySelector('b')!.textContent = String(selectors.reduce((sum,s)=>sum+Number(s.value),0));
+  }
+  output.hidden = false;
+  selectors.forEach(s=>{s.hidden=false;s.addEventListener('change',score)});
+  window.addEventListener('pageshow',score);
+  const zoom = paper.querySelector<HTMLInputElement>('.zoom input')!;
+  zoom.closest('label')!.hidden = false;
+  zoom.addEventListener('input',()=>{paper.querySelector<SVGElement>('.map svg')!.style.width = zoom.value+'%'});
+
+  // A normal browser print is a blank student paper, even after revealing answers.
+  paper.querySelector<HTMLElement>('.tools')!.hidden = false;
+  const answers = [...paper.querySelectorAll('details')];
+  let wasClosed: HTMLDetailsElement[] = [];
+  paper.querySelectorAll<HTMLButtonElement>('[data-output]').forEach(button=>{
+    button.addEventListener('click',()=>{
+      paper.dataset.mode=button.dataset.output;
+      if (paper.dataset.mode==='key') {
+        wasClosed=answers.filter(d=>!d.open);
+        wasClosed.forEach(d=>d.open=true);
+      }
+      if (paper.dataset.mode==='responses') {
+        paper.querySelectorAll('.part').forEach(part=>{
+          part.querySelector('.response-copy')!.textContent=part.querySelector('textarea')!.value;
+        });
+      }
+      window.print();
+    });
+  });
+  window.addEventListener('afterprint',()=>{
+    wasClosed.forEach(d=>d.open=false);
+    wasClosed=[];
+    delete paper.dataset.mode;
+  });
+</script>
+<style>
+.meta {font-weight:bold;color:var(--brick)}
+.tools,.shortcuts,.quick-parts {display:flex;gap:.55rem;align-items:center;flex-wrap:wrap}
+.tools button {font-size:.96rem}
+.sources,.questions {min-width:0}
+figure {margin:1rem 0;background:var(--sheet);border:1px solid var(--line);padding:1rem;overflow-wrap:anywhere}
+figure:target {outline:2px solid var(--brick)}
+figure h3,.part h3 {margin:0 0 .8rem;color:var(--teal);line-height:1.45}
+img {width:100%;height:auto;max-height:24rem;object-fit:contain;display:block;background:#eee8db}
+figure a,figcaption {font-size:.91rem}
+figcaption {margin-top:.5rem;color:var(--muted)}
+.document {font-family:var(--serif);font-size:1.18rem;border-left:3px solid var(--brick);padding-left:1rem}
+.map {overflow:auto}
+.map :global(svg) {max-width:none}
+.zoom {display:flex;align-items:center;gap:.6rem;font-size:.9rem}
+.zoom input {flex:1;min-width:4rem;accent-color:var(--teal)}
+.quick-parts,.shortcuts {position:sticky;top:0;background:var(--paper);padding:.45rem 0;border-bottom:2px solid var(--teal);font-size:1rem;z-index:1}
+.quick-parts a,.shortcuts a {display:grid;place-items:center;text-decoration:none;background:var(--teal);color:white;min-width:2.75rem;min-height:2.75rem}
+output {margin-inline-start:auto}
+.part {margin:1rem 0 1.5rem;padding-top:.5rem;scroll-margin-top:5rem}
+.part h3 span {white-space:nowrap;color:var(--brick)}
+textarea {width:100%;padding:.65rem;font:inherit;resize:vertical;border:1px solid var(--muted);background:var(--sheet)}
+summary {cursor:pointer;color:var(--teal);font-weight:700;padding:.65rem 0}
+.scheme {border-left:3px solid var(--brick);padding:.6rem 1rem;background:var(--sheet)}
+h4 {margin:.45rem 0;color:var(--brick)}
+ol {padding-left:1.25rem}
+li {padding:.55rem 0;border-bottom:1px solid var(--line)}
+li label {display:flex;align-items:center;justify-content:space-between;gap:.4rem}
+select {width:5.6rem;flex-shrink:0;font-size:1rem;padding:.35rem}
+.response-copy,.writing {display:none}
+@media screen and (max-width:57.99rem) {
+  figure {scroll-margin-top:5rem}
+  .part {scroll-margin-top:7.5rem}
+  .quick-parts {font-size:.9rem}
+}
+@media screen and (min-width:58rem) {
+  .desk {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:start}
+  .sources {position:sticky;top:0;max-height:98vh;overflow:auto;padding:0 .9rem 0 .16rem}
+  .back,.quick-parts {display:none}
+}
+@media print {
+  .desk,.sources,.questions,.part {display:block;overflow:visible}
+  .sources {break-after:page}
+  .sources figure {break-inside:avoid;padding:.5rem;margin:.4rem 0}
+  img {max-height:5.5cm}
+  .map :global(svg) {width:100%!important;max-height:6cm}
+  .map {overflow:visible}
+  h3,h4 {break-after:avoid}
+  figure h3,figcaption,.document {font-size:10pt;margin:.15rem 0}
+  summary,.back,article:not([data-mode="key"]) details {display:none!important}
+  article:not([data-mode]) .writing,[data-mode="paper"] .writing {display:block;}
+  .writing span {display:block;height:.85cm;border-bottom:1px solid #aaa}
+  [data-mode="responses"] .response-copy {display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+  .part {break-inside:avoid}
+  .scheme {border:0;padding:0;font-size:10pt}
+  li {padding:.12rem 0}
+}
+</style>

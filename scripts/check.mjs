@@ -294,9 +294,9 @@ const requiredUi = ['siteTitle', 'siteByline', 'comingSoon', 'foundation', 'exte
 for (const key of requiredUi) {
   if (!ui[key]) fail(`missing UI string ${key}`);
 }
-if (ui.siteByline.en !== 'S1–S3 World History Study Site') fail('English byline mismatch');
-if (ui.siteByline['zh-HK'] !== '中一至中三歷史科溫習網站') fail('zh-HK byline mismatch');
-if (ui.siteByline['zh-CN'] !== '中一至中三历史科温习网站') fail('zh-CN byline mismatch');
+if (ui.siteByline.en !== 'S1–S3 lessons and S4–S6 studies') fail('English byline mismatch');
+if (ui.siteByline['zh-HK'] !== '中一至中三課文及中四至中六專題') fail('zh-HK byline mismatch');
+if (ui.siteByline['zh-CN'] !== '中一至中三课文及中四至中六专题') fail('zh-CN byline mismatch');
 for (const locale of LOCALES) {
   if (/Chiu Yu KO|高肖玉/.test(ui.siteByline[locale])) fail(`byline still contains a personal name in ${locale}`);
 }
@@ -723,6 +723,46 @@ for (const chapter of chapters) {
     if (!images.some(p=>p.id === person.portrait)) fail('Unknown portrait for ' + person.id);
   }
 }
+const studies = readJson('src/data/senior.json');
+const papers = readJson('src/data/dbq.json');
+walkLocalized(studies, 'senior');
+walkLocalized(papers, 'dbq');
+for (const rows of [studies, papers]) {
+  if (new Set(rows.map(row=>row.id)).size !== rows.length) fail('Duplicate study or paper ID');
+}
+for (const grade of ['s4','s5','s6']) {
+  if (!studies.some(s=>s.grade===grade)) fail('Missing studies for '+grade);
+}
+for (const study of studies) {
+  if (!/^s[456]$/.test(study.grade) || !['A','B'].includes(study.theme) ||
+      !isLocalized(study.title) || !isLocalized(study.aim) || study.sections.length < 3 ||
+      study.sections.some(s=>!s.period || !isLocalized(s.heading) || !isLocalized(s.body))) {
+    fail('Incomplete senior study '+study.id);
+  }
+  if (!papers.some(p=>p.further===study.id)) fail('Missing junior link to '+study.id);
+}
+const courses = [...curriculum.topics, ...studies];
+for (const topic of courses) {
+  if (!papers.some(p=>p.id===topic.id && p.grade===topic.grade)) fail('Missing source paper for '+topic.id);
+}
+for (const paper of papers) {
+  const junior = curriculum.topics.some(t=>t.id===paper.id);
+  if (!courses.some(c=>c.id===paper.id && c.grade===paper.grade) ||
+      (junior ? !isLocalized(paper.bridge) || !studies.some(s=>s.id===paper.further) : !!paper.further)) {
+    fail('Invalid level or study link for '+paper.id);
+  }
+  if (!photos.some(p=>p.id===paper.picture) || !atlas.some(m=>m.id===paper.map) ||
+      !['title','description','citation','document'].every(k=>isLocalized(paper[k])) ||
+      (paper.url && !paper.url.startsWith('https://'))) fail('Invalid sources for '+paper.id);
+  const totals = [3, 4, junior ? 5 : 8];
+  if (paper.parts.length !== totals.length) fail('Missing question in '+paper.id);
+  paper.parts.forEach((part,i)=>{
+    if (!isLocalized(part.question) || !isLocalized(part.model) ||
+        part.criteria.some(c=>!isLocalized(c.text) || ![1,2].includes(c.marks)) ||
+        part.criteria.reduce((sum,c)=>sum+c.marks,0) !== totals[i]) fail('Invalid marking scheme '+paper.id+' part '+(i+1));
+  });
+}
+console.log(`Source practice covers ${papers.length} papers, ${papers.flatMap(p=>p.parts).length} marked parts and ${studies.length} senior studies.`);
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);

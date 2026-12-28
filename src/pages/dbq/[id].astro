@@ -1,0 +1,9 @@
+---
+import SourcePaper from '../../views/SourcePaper.astro';
+import { papers } from '../../lib/studies';
+
+export function getStaticPaths() {
+  return papers.map(item => ({ params: { id: item.id } }));
+}
+---
+<SourcePaper locale="en" id={Astro.params.id!} />

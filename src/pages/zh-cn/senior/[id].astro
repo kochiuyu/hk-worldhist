@@ -1,0 +1,9 @@
+---
+import SeniorStudy from '../../../views/SeniorStudy.astro';
+import { studies } from '../../../lib/studies';
+
+export function getStaticPaths() {
+  return studies.map(item => ({ params: { id: item.id } }));
+}
+---
+<SeniorStudy locale="zh-CN" id={Astro.params.id!} />

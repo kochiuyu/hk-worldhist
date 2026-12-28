@@ -1,0 +1,506 @@
+[
+  {
+    "id": "housing",
+    "grade": "s4",
+    "theme": "A",
+    "title": {
+      "en": "Hong Kong’s transformation into an international city",
+      "zh-HK": "香港如何發展為國際城市",
+      "zh-CN": "香港如何发展为国际城市"
+    },
+    "aim": {
+      "en": "Separate the causes of emergency relief from the causes of long-term urban change.",
+      "zh-HK": "區分緊急救濟和長期城市轉變的成因。",
+      "zh-CN": "区分紧急救济和长期城市转变的成因。"
+    },
+    "sections": [
+      {
+        "period": "1945–1953",
+        "heading": {
+          "en": "From entrepôt to factory town",
+          "zh-HK": "從轉口港到工業城市",
+          "zh-CN": "从转口港到工业城市"
+        },
+        "body": {
+          "en": "The return of residents after the occupation and immigration during the Chinese Civil War increased both demand for housing and the supply of labour. Entrepreneurs brought machinery, skills and trading contacts. Restrictions on trade with China during the Korean War disrupted the entrepôt economy. Textile factories could use Hong Kong’s shipping and banking networks to find overseas buyers. Population growth was both a pressure on public services and an economic resource.",
+          "zh-HK": "日佔結束後居民回流，國共內戰期間移民湧入，房屋需求與勞動力供應同時增加。企業家帶來機器、技術和商貿網絡。韓戰期間對華貿易限制衝擊轉口經濟。紡織廠可利用香港航運和銀行網絡開拓海外市場。人口增長既造成公共服務壓力，也是經濟資源。",
+          "zh-CN": "日占结束后居民回流，国共内战期间移民涌入，房屋需求与劳动力供应同时增加。企业家带来机器、技术和商贸网络。韩战期间对华贸易限制冲击转口经济。纺织厂可利用香港航运和银行网络开拓海外市场。人口增长既造成公共服务压力，也是经济资源。"
+        }
+      },
+      {
+        "period": "1953–1973",
+        "heading": {
+          "en": "From emergency shelter to planned provision",
+          "zh-HK": "從臨時安置到規劃供應",
+          "zh-CN": "从临时安置到规划供应"
+        },
+        "body": {
+          "en": "The Shek Kip Mei fire left over 50,000 people homeless. Multi-storey resettlement allowed officials to house many families on scarce land and clear sites for redevelopment. Shared facilities kept costs down but gave households little privacy. Later blocks included private facilities. The ten-year programme announced in 1972 and the reorganisation of the Housing Authority in 1973 shifted the test of success from beds provided after a disaster towards the quality and location of homes.",
+          "zh-HK": "石硤尾大火令逾五萬人無家可歸。多層徙置大廈可在有限土地安置大量家庭，並騰出土地重建。共用設施節省成本，私隱卻有限。後期大廈加入獨立設施。1972年公布十年建屋計劃，1973年房委會重組，衡量成效逐漸由災後提供多少床位轉向住屋質素與位置。",
+          "zh-CN": "石硖尾大火令逾五万人无家可归。多层徙置大厦可在有限土地安置大量家庭，并腾出土地重建。共用设施节省成本，私隐却有限。后期大厦加入独立设施。1972年公布十年建屋计划，1973年房委会重组，衡量成效逐渐由灾后提供多少床位转向住屋质素与位置。"
+        }
+      },
+      {
+        "period": "1974–1997",
+        "heading": {
+          "en": "Government and the cross-border city",
+          "zh-HK": "政府與跨境城市",
+          "zh-CN": "政府与跨境城市"
+        },
+        "body": {
+          "en": "The creation of the ICAC in 1974 gave corruption investigations an institution separate from the police. Meanwhile new towns depended on schools, public transport and jobs. After 1978 manufacturing spread into the Pearl River Delta while Hong Kong firms coordinated finance and logistics. The 1984 Joint Declaration and the Basic Law adopted in 1990 framed the 1997 transfer of sovereignty. Administrative reform, economic integration and constitutional change followed different timetables.",
+          "zh-HK": "1974年廉政公署成立，貪污調查由獨立於警隊的機構負責。同時新市鎮需要學校、公共交通與就業機會。1978年後製造業擴展至珠三角，香港公司統籌融資及物流。1984年聯合聲明和1990年通過的基本法為1997年主權移交確立框架。行政改革、經濟融合及憲制變化有不同時間表。",
+          "zh-CN": "1974年廉政公署成立，贪污调查由独立于警队的机构负责。同时新市镇需要学校、公共交通与就业机会。1978年后制造业扩展至珠三角，香港公司统筹融资及物流。1984年联合声明和1990年通过的基本法为1997年主权移交确立框架。行政改革、经济融合及宪制变化有不同时间表。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reform",
+    "grade": "s4",
+    "theme": "A",
+    "title": {
+      "en": "China’s paths to modernisation",
+      "zh-HK": "中國的現代化道路",
+      "zh-CN": "中国的现代化道路"
+    },
+    "aim": {
+      "en": "Compare how governments mobilised resources and how much initiative remained with households and firms.",
+      "zh-HK": "比較政府動員資源的方式，以及家庭和企業還有多少自主權。",
+      "zh-CN": "比较政府动员资源的方式，以及家庭和企业还有多少自主权。"
+    },
+    "sections": [
+      {
+        "period": "1901–1937",
+        "heading": {
+          "en": "Reform without a stable centre",
+          "zh-HK": "政局動盪下的改革",
+          "zh-CN": "政局动荡下的改革"
+        },
+        "body": {
+          "en": "Late Qing reforms created new schools and armies and abolished the civil service examinations in 1905. The 1911 Revolution ended dynastic rule in 1912, but republican institutions struggled to command provincial armies. From 1928 the Nanjing government promoted road building and monetary reform. The 1935 currency reform illustrates an attempt to coordinate an economy divided by regional interests. The continuing strength of local military leaders and Japanese aggression limited national implementation.",
+          "zh-HK": "清末新政興辦新式學校和軍隊，1905年廢除科舉。辛亥革命令帝制在1912年結束，共和制度卻難以控制各省軍隊。1928年起南京政府推動築路和幣制改革。1935年幣制改革旨在協調地方利益分歧的經濟。地方軍事勢力和日本侵略限制全國推行的成效。",
+          "zh-CN": "清末新政兴办新式学校和军队，1905年废除科举。辛亥革命令帝制在1912年结束，共和制度却难以控制各省军队。1928年起南京政府推动筑路和币制改革。1935年币制改革旨在协调地方利益分歧的经济。地方军事势力和日本侵略限制全国推行的成效。"
+        }
+      },
+      {
+        "period": "1949–1976",
+        "heading": {
+          "en": "Production targets and their costs",
+          "zh-HK": "生產指標及其代價",
+          "zh-CN": "生产指标及其代价"
+        },
+        "body": {
+          "en": "Land reform initially redistributed land to peasant households. Collectivisation subsequently pooled production. The First Five-Year Plan of 1953–57 concentrated investment on heavy industry with Soviet assistance. The Great Leap Forward from 1958 combined communes with ambitious output targets. Exaggerated harvest reports, procurement and disruption of agriculture contributed to catastrophic famine. Compare steel output with food availability before judging modernisation by production statistics alone.",
+          "zh-HK": "土地改革初期把土地分給農戶，其後集體化把生產集中。1953至1957年第一個五年計劃在蘇聯援助下集中投資重工業。1958年起大躍進把人民公社和進取的產量指標結合。虛報收成、徵購和農業受干擾促成嚴重饑荒。用生產統計評價現代化前，宜比較鋼產量與糧食供應。",
+          "zh-CN": "土地改革初期把土地分给农户，其后集体化把生产集中。1953至1957年第一个五年计划在苏联援助下集中投资重工业。1958年起大跃进把人民公社和进取的产量指标结合。虚报收成、征购和农业受干扰促成严重饥荒。用生产统计评价现代化前，宜比较钢产量与粮食供应。"
+        }
+      },
+      {
+        "period": "1978–1990s",
+        "heading": {
+          "en": "Opening a regional gateway",
+          "zh-HK": "開放區域門戶",
+          "zh-CN": "开放区域门户"
+        },
+        "body": {
+          "en": "The household responsibility system returned production decisions and some rewards to farming families while land remained collectively owned. Shenzhen became one of four initial special economic zones in 1980. Proximity to Hong Kong helped firms split assembly from financing and sales. Investment protection encouraged contracts, but coastal advantages also widened regional differences. The reforms changed incentives and international links while the Communist Party retained political leadership.",
+          "zh-HK": "家庭聯產承包責任制讓農戶重新掌握生產決定和部分收益，土地仍屬集體所有。深圳在1980年成為首批四個經濟特區之一。鄰近香港有利企業把裝配與融資銷售分開。投資保障鼓勵訂約，但沿海優勢也擴大地區差距。改革改變誘因和國際聯繫，共產黨仍掌握政治領導權。",
+          "zh-CN": "家庭联产承包责任制让农户重新掌握生产决定和部分收益，土地仍属集体所有。深圳在1980年成为首批四个经济特区之一。邻近香港有利企业把装配与融资销售分开。投资保障鼓励订约，但沿海优势也扩大地区差距。改革改变诱因和国际联系，共产党仍掌握政治领导权。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "japan",
+    "grade": "s4",
+    "theme": "A",
+    "title": {
+      "en": "Japan from party politics to reconstruction",
+      "zh-HK": "日本從政黨政治到戰後重建",
+      "zh-CN": "日本从政党政治到战后重建"
+    },
+    "aim": {
+      "en": "Test continuity using three measures of power, who commands, how resources are raised and what force is used for.",
+      "zh-HK": "從誰掌權、如何籌集資源及動武目的三方面檢驗延續性。",
+      "zh-CN": "从谁掌权、如何筹集资源及动武目的三方面检验延续性。"
+    },
+    "sections": [
+      {
+        "period": "1905–1929",
+        "heading": {
+          "en": "Expanding participation with limits",
+          "zh-HK": "有限度的參政擴展",
+          "zh-CN": "有限度的参政扩展"
+        },
+        "body": {
+          "en": "Victory over Russia in 1905 increased Japan’s influence in northeast Asia. Industrial growth and urbanisation produced new voters and labour organisations. Party cabinets gained influence, and in 1925 the property requirement for male suffrage was removed. Women remained excluded from national voting and the Peace Preservation Law constrained radical dissent. Constitutional participation and repression expanded in the same year, making a simple story of uninterrupted democracy difficult to defend.",
+          "zh-HK": "1905年戰勝俄國提升日本在東北亞的影響。工業和城市發展帶來新選民和勞工組織。政黨內閣影響增長，1925年取消男性選民的財產限制。婦女仍無國政投票權，《治安維持法》限制激進異見。同年參政與壓制並行，難以說民主一直穩步發展。",
+          "zh-CN": "1905年战胜俄国提升日本在东北亚的影响。工业和城市发展带来新选民和劳工组织。政党内阁影响增长，1925年取消男性选民的财产限制。妇女仍无国政投票权，《治安维持法》限制激进异见。同年参政与压制并行，难以说民主一直稳步发展。"
+        }
+      },
+      {
+        "period": "1931–1945",
+        "heading": {
+          "en": "Military initiative and civilian choices",
+          "zh-HK": "軍方主動與文官抉擇",
+          "zh-CN": "军方主动与文官抉择"
+        },
+        "body": {
+          "en": "The Kwantung Army initiated the Mukden Incident in 1931. Failure to reverse the occupation rewarded action beyond civilian control. Political assassinations weakened party cabinets. Depression and resource insecurity made promises of continental markets attractive, but neither dictated expansion. Escalation in China in 1937 and the decision to attack US and British positions in 1941 involved successive political choices that widened the war and strained supplies.",
+          "zh-HK": "關東軍1931年策動九一八事變。佔領未被推翻，鼓勵軍方越過文官控制。政治暗殺削弱政黨內閣。大蕭條及資源不穩令大陸市場的承諾更具吸引力，但擴張並非必然。1937年在華戰事升級和1941年攻擊英美據點牽涉一連串政治抉擇，擴大戰事並加重補給壓力。",
+          "zh-CN": "关东军1931年策动九一八事变。占领未被推翻，鼓励军方越过文官控制。政治暗杀削弱政党内阁。大萧条及资源不稳令大陆市场的承诺更具吸引力，但扩张并非必然。1937年在华战事升级和1941年攻击英美据点牵涉一连串政治抉择，扩大战事并加重补给压力。"
+        }
+      },
+      {
+        "period": "1945–1973",
+        "heading": {
+          "en": "From occupation to growth",
+          "zh-HK": "從佔領到增長",
+          "zh-CN": "从占领到增长"
+        },
+        "body": {
+          "en": "Occupation reforms extended the vote to women and redistributed farmland. The 1947 constitution placed sovereignty in the people. US procurement during the Korean War stimulated demand, while domestic savings, imported technology and export industries supported longer growth. Security ties with the United States and the creation of Self-Defense Forces in 1954 complicate the meaning of post-war pacifism. Distinguish a renewed capacity for defence from the power to initiate conquest.",
+          "zh-HK": "佔領改革賦予婦女投票權並重新分配農地。1947年憲法確立主權在民。韓戰美軍採購刺激需求，國內儲蓄、引入技術及出口工業支持長期增長。美日安全聯繫及1954年成立自衞隊令戰後和平主義的含義更複雜。須區分恢復防衞能力與主動征服的權力。",
+          "zh-CN": "占领改革赋予妇女投票权并重新分配农地。1947年宪法确立主权在民。韩战美军采购刺激需求，国内储蓄、引入技术及出口工业支持长期增长。美日安全联系及1954年成立自衞队令战后和平主义的含义更复杂。须区分恢复防衞能力与主动征服的权力。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "asean",
+    "grade": "s5",
+    "theme": "A",
+    "title": {
+      "en": "Southeast Asian independence and regionalism",
+      "zh-HK": "東南亞獨立與區域合作",
+      "zh-CN": "东南亚独立与区域合作"
+    },
+    "aim": {
+      "en": "Explain why ending colonial rule and building regional cooperation were separate achievements.",
+      "zh-HK": "解釋結束殖民統治與建立區域合作為何是兩項不同成就。",
+      "zh-CN": "解释结束殖民统治与建立区域合作为何是两项不同成就。"
+    },
+    "sections": [
+      {
+        "period": "1942–1954",
+        "heading": {
+          "en": "Different exits from empire",
+          "zh-HK": "不同的非殖民化歷程",
+          "zh-CN": "不同的非殖民化历程"
+        },
+        "body": {
+          "en": "Japanese occupation weakened European prestige but involved coercion and shortages. Indonesian nationalists declared independence in 1945. Armed struggle and international pressure preceded Dutch transfer of sovereignty in 1949. French defeat at Dien Bien Phu in 1954 led to negotiations over Indochina, but temporary division in Vietnam hardened into a longer conflict. Compare the dates of declaration, recognition and effective control before assigning a single independence date.",
+          "zh-HK": "日佔削弱歐洲威信，卻伴隨強制措施與物資短缺。印尼民族主義者於1945年宣布獨立，經武裝鬥爭及國際壓力後荷蘭在1949年移交主權。1954年法軍奠邊府戰敗促成印度支那談判，越南暫時分裂卻演成長期衝突。界定獨立年份前須比較宣布、承認和實際管治的時間。",
+          "zh-CN": "日占削弱欧洲威信，却伴随强制措施与物资短缺。印尼民族主义者于1945年宣布独立，经武装斗争及国际压力后荷兰在1949年移交主权。1954年法军奠边府战败促成印度支那谈判，越南暂时分裂却演成长期冲突。界定独立年份前须比较宣布、承认和实际管治的时间。"
+        }
+      },
+      {
+        "period": "1963–1976",
+        "heading": {
+          "en": "Reconciling recent opponents",
+          "zh-HK": "昔日對手和解",
+          "zh-CN": "昔日对手和解"
+        },
+        "body": {
+          "en": "Indonesia opposed the creation of Malaysia in 1963. When confrontation ended in 1966 the two governments could work with Thailand, Singapore and the Philippines to form ASEAN in 1967. Consultation and respect for sovereignty reassured governments wary of intervention. The Bali summit in 1976 consolidated regular cooperation and a central Secretariat in Jakarta. The same preference for consensus could delay action on divisive issues.",
+          "zh-HK": "印尼反對1963年馬來西亞成立。1966年對抗結束，兩國才可與泰國、新加坡和菲律賓合作，於1967年成立東盟。磋商及尊重主權令擔心干預的政府安心。1976年峇里峰會鞏固定期合作並在雅加達設中央秘書處。共識原則也可能延誤處理爭議。",
+          "zh-CN": "印尼反对1963年马来西亚成立。1966年对抗结束，两国才可与泰国、新加坡和菲律宾合作，于1967年成立东盟。磋商及尊重主权令担心干预的政府安心。1976年峇里峰会巩固定期合作并在雅加达设中央秘书处。共识原则也可能延误处理争议。"
+        }
+      },
+      {
+        "period": "1984–1999",
+        "heading": {
+          "en": "Membership and markets",
+          "zh-HK": "會籍與市場",
+          "zh-CN": "会籍与市场"
+        },
+        "body": {
+          "en": "Brunei joined in 1984. The 1992 free trade initiative sought to lower tariffs, but expanding a market and admitting new governments involved different bargains. Vietnam joined in 1995, Laos and Myanmar in 1997 and Cambodia in 1999. The 1997 financial crisis exposed shared vulnerability and differences in national responses. Counting members measures geographical reach. Assessing integration also requires trade patterns and evidence of coordinated policy.",
+          "zh-HK": "汶萊在1984年加入。1992年自由貿易倡議旨在削減關稅，擴大市場和接納新政府卻牽涉不同談判。越南在1995年、老撾及緬甸在1997年、柬埔寨在1999年加入。1997年金融危機暴露共同風險及各國反應的差異。會員數目量度地域範圍，評估融合程度還須考察貿易模式和協調政策。",
+          "zh-CN": "汶莱在1984年加入。1992年自由贸易倡议旨在削减关税，扩大市场和接纳新政府却牵涉不同谈判。越南在1995年、老挝及缅甸在1997年、柬埔寨在1999年加入。1997年金融危机暴露共同风险及各国反应的差异。会员数目量度地域范围，评估融合程度还须考察贸易模式和协调政策。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "july",
+    "grade": "s5",
+    "theme": "B",
+    "title": {
+      "en": "Europe’s road to war in 1914",
+      "zh-HK": "歐洲走向1914年大戰",
+      "zh-CN": "欧洲走向1914年大战"
+    },
+    "aim": {
+      "en": "Separate the conditions making war possible from the decisions that made it happen.",
+      "zh-HK": "分辨令戰爭成為可能的條件及觸發戰爭的決定。",
+      "zh-CN": "分辨令战争成为可能的条件及触发战争的决定。"
+    },
+    "sections": [
+      {
+        "period": "1900–1907",
+        "heading": {
+          "en": "Security through alignment",
+          "zh-HK": "透過結盟尋求安全",
+          "zh-CN": "透过结盟寻求安全"
+        },
+        "body": {
+          "en": "France and Russia were allies. Britain’s agreements with France in 1904 and Russia in 1907 settled important colonial disputes. The resulting Entente encouraged cooperation but did not automatically require Britain to fight in every dispute. The launch of HMS Dreadnought in 1906 raised the stakes of naval competition because existing battleships became less competitive. A government could seek security while making rivals feel less secure.",
+          "zh-HK": "法俄已結盟。英國在1904年與法國、1907年與俄國達成協議，解決重要殖民爭議。形成的協約促進合作，卻沒有要求英國在每次爭端都自動參戰。1906年無畏號下水令原有戰艦相對落後，加劇海軍競爭。一國尋求安全可能令對手更不安。",
+          "zh-CN": "法俄已结盟。英国在1904年与法国、1907年与俄国达成协议，解决重要殖民争议。形成的协约促进合作，却没有要求英国在每次争端都自动参战。1906年无畏号下水令原有战舰相对落后，加剧海军竞争。一国寻求安全可能令对手更不安。"
+        }
+      },
+      {
+        "period": "1908–1913",
+        "heading": {
+          "en": "The Balkan balance",
+          "zh-HK": "巴爾幹的均勢",
+          "zh-CN": "巴尔干的均势"
+        },
+        "body": {
+          "en": "Austria-Hungary’s annexation of Bosnia and Herzegovina in 1908 challenged Serbian aspirations. Serbia gained territory in the Balkan Wars, while Vienna feared the effect of South Slav nationalism within its empire. Yet the great powers negotiated through the London conferences in 1912–13. The survival of peace between the major powers through earlier crises provides a test of the claim that alliances made a general war unavoidable.",
+          "zh-HK": "奧匈1908年吞併波斯尼亞及黑塞哥維那，挑戰塞爾維亞的抱負。塞國在巴爾幹戰爭取得領土，維也納擔心南斯拉夫民族主義影響境內人民。然而列強在1912至1913年仍透過倫敦會議談判。列強早前危機中維持和平，可用來檢驗結盟必然導致全面戰爭的說法。",
+          "zh-CN": "奥匈1908年吞并波斯尼亚及黑塞哥维那，挑战塞尔维亚的抱负。塞国在巴尔干战争取得领土，维也纳担心南斯拉夫民族主义影响境内人民。然而列强在1912至1913年仍透过伦敦会议谈判。列强早前危机中维持和平，可用来检验结盟必然导致全面战争的说法。"
+        }
+      },
+      {
+        "period": "1914",
+        "heading": {
+          "en": "A chain of choices",
+          "zh-HK": "連串抉擇",
+          "zh-CN": "连串抉择"
+        },
+        "body": {
+          "en": "After the assassination at Sarajevo on 28 June, Germany assured Vienna of support. The 23 July ultimatum left Serbia little time. Serbia accepted many demands but resisted foreign participation in domestic proceedings. Austria-Hungary declared war on 28 July. Russian general mobilisation and German declarations of war widened the crisis. Invasion of Belgium brought Britain into the conflict on 4 August. For each step ask what alternatives remained and what leaders feared delay would cost.",
+          "zh-HK": "六月二十八日薩拉熱窩暗殺後，德國保證支持維也納。七月二十三日的最後通牒只給塞國很短時間。塞國接受多項要求，卻抗拒外國參與內部程序。奧匈七月二十八日宣戰。俄國總動員和德國宣戰擴大危機。入侵比利時使英國八月四日參戰。每一步都可追問還有甚麼選擇，領袖擔心延誤有何代價。",
+          "zh-CN": "六月二十八日萨拉热窝暗杀后，德国保证支持维也纳。七月二十三日的最后通牒只给塞国很短时间。塞国接受多项要求，却抗拒外国参与内部程序。奥匈七月二十八日宣战。俄国总动员和德国宣战扩大危机。入侵比利时使英国八月四日参战。每一步都可追问还有甚么选择，领袖担心延误有何代价。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "versailles",
+    "grade": "s5",
+    "theme": "B",
+    "title": {
+      "en": "From Versailles to the Second World War",
+      "zh-HK": "從凡爾賽到第二次世界大戰",
+      "zh-CN": "从凡尔赛到第二次世界大战"
+    },
+    "aim": {
+      "en": "Compare the settlement’s legal terms with later political uses of those terms.",
+      "zh-HK": "比較和約的法律條文與後人如何在政治上運用條文。",
+      "zh-CN": "比较和约的法律条文与后人如何在政治上运用条文。"
+    },
+    "sections": [
+      {
+        "period": "1919–1923",
+        "heading": {
+          "en": "Responsibility and enforcement",
+          "zh-HK": "責任與執行",
+          "zh-CN": "责任与执行"
+        },
+        "body": {
+          "en": "The Paris settlement redrew borders through several treaties. Newly independent states contained minorities whose national claims crossed those borders. Versailles limited Germany’s armed forces and established a basis for reparations. The amount followed in 1921. Disputes over deliveries contributed to the Franco-Belgian occupation of the Ruhr in 1923. German passive resistance and monetary financing worsened inflation, making an international dispute a household crisis.",
+          "zh-HK": "巴黎和會透過多份條約重劃邊界。新獨立國內有民族訴求跨越邊界的少數族群。凡爾賽和約限制德國軍力並確立賠款基礎，1921年才釐定金額。交付爭議促成1923年法比佔領魯爾。德國消極抵抗及發行貨幣支付開支令通脹惡化，把國際糾紛變成家庭危機。",
+          "zh-CN": "巴黎和会透过多份条约重划边界。新独立国内有民族诉求跨越边界的少数族群。凡尔赛和约限制德国军力并确立赔款基础，1921年才厘定金额。交付争议促成1923年法比占领鲁尔。德国消极抵抗及发行货币支付开支令通胀恶化，把国际纠纷变成家庭危机。"
+        }
+      },
+      {
+        "period": "1924–1929",
+        "heading": {
+          "en": "An alternative path",
+          "zh-HK": "另一條道路",
+          "zh-CN": "另一条道路"
+        },
+        "body": {
+          "en": "The Dawes Plan reorganised payments and US loans helped German recovery. Locarno in 1925 guaranteed the western frontiers but did less to reassure eastern neighbours. Germany entered the League of Nations in 1926. These developments show the possibility of negotiated revision. Dependence on foreign credit left the recovery vulnerable when the Depression disrupted lending.",
+          "zh-HK": "道威斯計劃重整賠款，美國貸款協助德國復蘇。1925年羅加諾安排保障西部邊界，但較難令東部鄰國安心。德國於1926年加入國聯，顯示談判修約仍有可能。復蘇依賴外國信貸，當大蕭條令貸款中斷便受到衝擊。",
+          "zh-CN": "道威斯计划重整赔款，美国贷款协助德国复苏。1925年罗加诺安排保障西部边界，但较难令东部邻国安心。德国于1926年加入国联，显示谈判修约仍有可能。复苏依赖外国信贷，当大萧条令贷款中断便受到冲击。"
+        }
+      },
+      {
+        "period": "1931–1939",
+        "heading": {
+          "en": "Collective security under pressure",
+          "zh-HK": "集體安全受壓",
+          "zh-CN": "集体安全受压"
+        },
+        "body": {
+          "en": "The League struggled to reverse Japanese expansion in Manchuria or Italy’s conquest of Ethiopia. German rearmament and remilitarisation of the Rhineland in 1936 met limited resistance. Munich in 1938 transferred the Sudetenland without Czechoslovak participation in the final decision. The occupation of the Czech lands in March 1939 weakened the argument that Hitler sought only German-speaking territories. Compare Britain’s response then with its declaration of war after the invasion of Poland.",
+          "zh-HK": "國聯難以扭轉日本在中國東北的擴張和意大利征服埃塞俄比亞。德國重整軍備及1936年進駐萊茵區只遇有限阻力。1938年慕尼黑會議在捷克斯洛伐克沒有參與最後決策下割讓蘇台德。1939年三月德軍佔領捷克地區，削弱希特拉只求德語地區的說法。可比較英國當時的反應與波蘭遇侵後宣戰的決定。",
+          "zh-CN": "国联难以扭转日本在中国东北的扩张和意大利征服埃塞俄比亚。德国重整军备及1936年进驻莱茵区只遇有限阻力。1938年慕尼黑会议在捷克斯洛伐克没有参与最后决策下割让苏台德。1939年三月德军占领捷克地区，削弱希特拉只求德语地区的说法。可比较英国当时的反应与波兰遇侵后宣战的决定。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cuba",
+    "grade": "s6",
+    "theme": "B",
+    "title": {
+      "en": "Superpower rivalry and crisis diplomacy",
+      "zh-HK": "超級大國競爭與危機外交",
+      "zh-CN": "超级大国竞争与危机外交"
+    },
+    "aim": {
+      "en": "Compare public statements, private assurances and later actions before identifying a winner.",
+      "zh-HK": "判定勝負前比較公開聲明、私下保證及後來行動。",
+      "zh-CN": "判定胜负前比较公开声明、私下保证及后来行动。"
+    },
+    "sections": [
+      {
+        "period": "1945–1959",
+        "heading": {
+          "en": "From occupation to rival blocs",
+          "zh-HK": "從軍事佔領到陣營對立",
+          "zh-CN": "从军事占领到阵营对立"
+        },
+        "body": {
+          "en": "Disputes over Germany’s recovery and political control in Eastern Europe eroded wartime cooperation. The Berlin airlift showed that opponents could test resolve without opening fire. NATO in 1949 and the Warsaw Pact in 1955 formalised military commitments. Cuba’s revolution in 1959 brought a government into conflict with Washington close to the US coast. Cuban security concerns would shape the next crisis alongside superpower rivalry.",
+          "zh-HK": "德國復蘇和東歐政治控制的爭議削弱戰時合作。柏林空運顯示對手可在不開火下試探決心。北約於1949年、華沙公約組織於1955年確立軍事承諾。1959年古巴革命使美國近岸出現與華府衝突的政府。古巴的安全考慮和超級大國競爭共同塑造下一場危機。",
+          "zh-CN": "德国复苏和东欧政治控制的争议削弱战时合作。柏林空运显示对手可在不开火下试探决心。北约于1949年、华沙公约组织于1955年确立军事承诺。1959年古巴革命使美国近岸出现与华府冲突的政府。古巴的安全考虑和超级大国竞争共同塑造下一场危机。"
+        }
+      },
+      {
+        "period": "1961–1963",
+        "heading": {
+          "en": "Bargaining on two levels",
+          "zh-HK": "兩個層面的談判",
+          "zh-CN": "两个层面的谈判"
+        },
+        "body": {
+          "en": "After the failed Bay of Pigs invasion, Castro feared another attack. Soviet missiles offered protection and a way to challenge US strategic advantage. In October 1962 a naval quarantine bought time compared with an immediate air strike. Khrushchev agreed to remove the missiles. Washington undertook not to invade Cuba and privately indicated that Jupiter missiles would leave Turkey. The direct communications link agreed in 1963 addressed the risk of misreading intentions.",
+          "zh-HK": "豬灣入侵失敗後，卡斯特羅擔心再受襲。蘇聯導彈提供保護，也可挑戰美國戰略優勢。1962年十月海上隔離比立即空襲爭取更多時間。赫魯曉夫同意撤彈。華府承諾不入侵古巴，私下表示將從土耳其撤走朱庇特導彈。1963年同意設直接通訊線以減少誤判。",
+          "zh-CN": "猪湾入侵失败后，卡斯特罗担心再受袭。苏联导弹提供保护，也可挑战美国战略优势。1962年十月海上隔离比立即空袭争取更多时间。赫鲁晓夫同意撤弹。华府承诺不入侵古巴，私下表示将从土耳其撤走朱庇特导弹。1963年同意设直接通讯线以减少误判。"
+        }
+      },
+      {
+        "period": "1972–1991",
+        "heading": {
+          "en": "Managing rivalry and ending it",
+          "zh-HK": "管理與終結對立",
+          "zh-CN": "管理与终结对立"
+        },
+        "body": {
+          "en": "The 1972 SALT agreements limited selected strategic weapons while competition continued elsewhere. The Soviet invasion of Afghanistan in 1979 damaged détente. Gorbachev’s negotiations with Reagan produced the 1987 intermediate-range missile treaty. Political changes in Eastern Europe in 1989, German reunification in 1990 and Soviet dissolution in 1991 marked different endings. Arms limitation, loss of control over allies and the collapse of a state require different explanations.",
+          "zh-HK": "1972年限制戰略武器協議限制部分戰略武器，其他地區競爭仍持續。1979年蘇聯入侵阿富汗破壞緩和。戈爾巴喬夫與列根談判促成1987年中程導彈條約。1989年東歐政局轉變、1990年德國統一及1991年蘇聯解體標誌不同終點。限制軍備、失去對盟國控制和國家解體須分別解釋。",
+          "zh-CN": "1972年限制战略武器协议限制部分战略武器，其他地区竞争仍持续。1979年苏联入侵阿富汗破坏缓和。戈尔巴乔夫与列根谈判促成1987年中程导弹条约。1989年东欧政局转变、1990年德国统一及1991年苏联解体标志不同终点。限制军备、失去对盟国控制和国家解体须分别解释。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "europe",
+    "grade": "s6",
+    "theme": "B",
+    "title": {
+      "en": "Recovery and European integration",
+      "zh-HK": "歐洲復蘇與一體化",
+      "zh-CN": "欧洲复苏与一体化"
+    },
+    "aim": {
+      "en": "Distinguish emergency aid, coordination between governments and shared decision-making.",
+      "zh-HK": "區分緊急援助、政府之間的協調與共同決策。",
+      "zh-CN": "区分紧急援助、政府之间的协调与共同决策。"
+    },
+    "sections": [
+      {
+        "period": "1947–1949",
+        "heading": {
+          "en": "Rebuilding a divided continent",
+          "zh-HK": "重建分裂的大陸",
+          "zh-CN": "重建分裂的大陆"
+        },
+        "body": {
+          "en": "War damage disrupted production and left European governments short of dollars for imports. Marshall aid supplied resources and encouraged recipients to coordinate recovery. The US also hoped prosperity would limit communist electoral gains. Moscow feared American leverage and pressed Eastern European governments to stay out. Comecon, founded in 1949, provided a separate framework. A common economic problem produced competing political arrangements.",
+          "zh-HK": "戰爭破壞生產，歐洲政府缺乏美元支付進口。馬歇爾援助提供資源並鼓勵受援國協調復蘇。美國亦希望繁榮能限制共產黨的選舉得益。莫斯科擔心美國影響力，施壓要求東歐政府拒絕參加。1949年成立的經互會提供另一框架。共同經濟難題引出相互競爭的政治安排。",
+          "zh-CN": "战争破坏生产，欧洲政府缺乏美元支付进口。马歇尔援助提供资源并鼓励受援国协调复苏。美国亦希望繁荣能限制共产党的选举得益。莫斯科担心美国影响力，施压要求东欧政府拒绝参加。1949年成立的经互会提供另一框架。共同经济难题引出相互竞争的政治安排。"
+        }
+      },
+      {
+        "period": "1950–1968",
+        "heading": {
+          "en": "Why share authority?",
+          "zh-HK": "為何共享權力？",
+          "zh-CN": "为何共享权力？"
+        },
+        "body": {
+          "en": "France needed coal and security. West Germany wanted industrial recovery and acceptance. The Schuman proposal offered mutual supervision through a High Authority. Six countries signed the Paris treaty in 1951. The Treaties of Rome in 1957 broadened integration. By 1968 the customs union removed internal duties on goods and applied a common external tariff. Governments gave up some discretion to secure reliable access to one another’s markets.",
+          "zh-HK": "法國需要煤炭與安全，西德希望工業復蘇並獲接納。舒曼建議透過高級機構互相監察。六國在1951年簽署巴黎條約，1957年羅馬條約擴展合作。至1968年關稅同盟取消內部貨物關稅並採共同對外關稅。各國放棄部分自主決策權，換取穩定進入彼此市場的機會。",
+          "zh-CN": "法国需要煤炭与安全，西德希望工业复苏并获接纳。舒曼建议透过高级机构互相监察。六国在1951年签署巴黎条约，1957年罗马条约扩展合作。至1968年关税同盟取消内部货物关税并采共同对外关税。各国放弃部分自主决策权，换取稳定进入彼此市场的机会。"
+        }
+      },
+      {
+        "period": "1973–1993",
+        "heading": {
+          "en": "Widening and deepening",
+          "zh-HK": "擴大與深化",
+          "zh-CN": "扩大与深化"
+        },
+        "body": {
+          "en": "Britain, Ireland and Denmark joined in 1973. Enlargement increased the number of participants. The Single European Act and the single market programme addressed barriers that persisted after tariffs disappeared, including incompatible national regulations. Maastricht, signed in 1992 and effective in 1993, established the European Union and planned monetary union. A count of member states cannot measure how much decision-making moved to a European level.",
+          "zh-HK": "英國、愛爾蘭及丹麥於1973年加入，擴大了成員數目。《單一歐洲法令》和單一市場計劃處理撤銷關稅後仍存在的障礙，包括各國規例不相容。馬斯特里赫特條約於1992年簽署、1993年生效，成立歐盟及規劃貨幣聯盟。會員國數目不能量度多少決策權轉移至歐洲層面。",
+          "zh-CN": "英国、爱尔兰及丹麦于1973年加入，扩大了成员数目。《单一欧洲法令》和单一市场计划处理撤销关税后仍存在的障碍，包括各国规例不相容。马斯特里赫特条约于1992年签署、1993年生效，成立欧盟及规划货币联盟。会员国数目不能量度多少决策权转移至欧洲层面。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "peacekeeping",
+    "grade": "s6",
+    "theme": "B",
+    "title": {
+      "en": "The UN and the limits of peacekeeping",
+      "zh-HK": "聯合國與維和工作的局限",
+      "zh-CN": "联合国与维和工作的局限"
+    },
+    "aim": {
+      "en": "Test success separately for reducing violence, protecting people and reaching a settlement.",
+      "zh-HK": "分別從減少暴力、保護平民和達成和解評估成效。",
+      "zh-CN": "分别从减少暴力、保护平民和达成和解评估成效。"
+    },
+    "sections": [
+      {
+        "period": "1945–1956",
+        "heading": {
+          "en": "Authority and consent",
+          "zh-HK": "授權與同意",
+          "zh-CN": "授权与同意"
+        },
+        "body": {
+          "en": "The Security Council could adopt binding measures, but a permanent member could block a substantive resolution. The UN relied on governments for personnel. The 1956 Suez Crisis demonstrated a different route when vetoes blocked Council action. The General Assembly helped create an emergency force that deployed with Egyptian consent. Monitoring a withdrawal was a narrower task than imposing a political settlement.",
+          "zh-HK": "安理會可通過有約束力的措施，但常任理事國可否決實質決議。聯合國依賴各國提供人手。1956年蘇彝士危機顯示安理會遇否決後的另一途徑。大會協助成立緊急部隊，經埃及同意部署。監督撤軍的任務比強制政治和解狹窄。",
+          "zh-CN": "安理会可通过有约束力的措施，但常任理事国可否决实质决议。联合国依赖各国提供人手。1956年苏彝士危机显示安理会遇否决后的另一途径。大会协助成立紧急部队，经埃及同意部署。监督撤军的任务比强制政治和解狭窄。"
+        }
+      },
+      {
+        "period": "1964–1974",
+        "heading": {
+          "en": "A buffer in Cyprus",
+          "zh-HK": "塞浦路斯的緩衝區",
+          "zh-CN": "塞浦路斯的缓冲区"
+        },
+        "body": {
+          "en": "Violence between Greek Cypriot and Turkish Cypriot communities led to a UN mission in 1964. In 1974 a coup backed by the Greek military regime was followed by Turkish military intervention. UN personnel supervised ceasefire lines and a buffer zone. Fewer encounters between armed forces could protect residents even while separation complicated travel, access to property and negotiation over sovereignty.",
+          "zh-HK": "希臘裔和土耳其裔塞浦路斯居民衝突促成1964年聯合國任務。1974年希臘軍政府支持政變，土耳其隨後軍事介入。聯合國人員監督停火線和緩衝區。減少軍隊接觸可保護居民，但分隔也令出行、使用物業及主權談判更複雜。",
+          "zh-CN": "希腊裔和土耳其裔塞浦路斯居民冲突促成1964年联合国任务。1974年希腊军政府支持政变，土耳其随后军事介入。联合国人员监督停火线和缓冲区。减少军队接触可保护居民，但分隔也令出行、使用物业及主权谈判更复杂。"
+        }
+      },
+      {
+        "period": "1993–1995",
+        "heading": {
+          "en": "Civilian protection under pressure",
+          "zh-HK": "保護平民的壓力",
+          "zh-CN": "保护平民的压力"
+        },
+        "body": {
+          "en": "In Rwanda a mission designed to support a peace agreement confronted organised genocide against the Tutsi in 1994. Moderate Hutu were also killed. Troop reductions and late reinforcement limited protection despite individual rescue efforts. In Bosnia the fall of the UN-designated safe area at Srebrenica in 1995 exposed the gap between declaring safety and defending it. Compare resources, timing and willingness to use force before attributing failure solely to the wording of a resolution.",
+          "zh-HK": "盧旺達一項原為支援和平協議的任務，在1994年遇上針對圖西族的有組織種族滅絕，溫和派胡圖族人亦遇害。雖有人員參與救援，削減兵力和增援太遲限制保護能力。波斯尼亞的斯雷布雷尼察於1995年失守，暴露聯合國宣告安全區與實際保衞的落差。歸咎決議措辭前須比較資源、時機及動武意願。",
+          "zh-CN": "卢旺达一项原为支援和平协议的任务，在1994年遇上针对图西族的有组织种族灭绝，温和派胡图族人亦遇害。虽有人员参与救援，削减兵力和增援太迟限制保护能力。波斯尼亚的斯雷布雷尼察于1995年失守，暴露联合国宣告安全区与实际保衞的落差。归咎决议措辞前须比较资源、时机及动武意愿。"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import SourceCredit from '../components/SourceCredit.astro';
+import { getCurriculumTopic, picturesById, topicPath, uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import { guide, getPaper, getStudy, papers, studies } from '../lib/studies';
+import type { Locale } from '../lib/types';
+interface Props { locale:Locale; id:string }
+const {locale,id} = Astro.props;
+const t = (key:string) => uiText(key,locale);
+const base = import.meta.env.BASE_URL;
+const href = (path:string) => localeHref(locale,path,base);
+const unit = getStudy(id);
+const paper = getPaper(id);
+const picture = picturesById.get(paper.picture)!;
+const junior = papers.filter(p=>p.further===id).map(p=>p.id);
+const next = studies[studies.indexOf(unit)+1];
+---
+<Base {locale} current="senior" title={unit.title[locale]+' · '+t('seniorTitle')} description={unit.aim[locale]}>
+  <Crumbs {locale} items={[{href:href('senior'),label:t('seniorTitle')},{label:unit.grade.toUpperCase()}]}/>
+  <article>
+    <header>
+      <p class="kicker">{unit.grade.toUpperCase()} · {t('theme'+unit.theme)}</p>
+      <h1>{unit.title[locale]}</h1>
+      <p class="lede">{unit.aim[locale]}</p>
+      <p class="no-print"><a href={href('dbq/'+id)}>{t('dbqTry')} →</a></p>
+    </header>
+    <div class="layout">
+      <div>
+        {unit.sections.map(s=><section>
+          <span class="kicker">{s.period}</span>
+          <h2>{s.heading[locale]}</h2>
+          <p>{s.body[locale]}</p>
+        </section>)}
+      </div>
+      <aside>
+        <figure>
+          <a href={base+picture.src}><img src={base+picture.src} width={picture.width} height={picture.height} alt={paper.description[locale]}/></a>
+          <figcaption>
+            <strong>{picture.title[locale]}</strong>
+            <p>{picture.studyAnswer[locale]}</p>
+            <small><SourceCredit {picture} {locale}/></small>
+          </figcaption>
+        </figure>
+        {junior.length>0 && <div class="no-print">
+          <h3>{t('juniorReview')}</h3>
+          <ul>{junior.map(k=><li><a href={href(topicPath(k))}>{getCurriculumTopic(k).name[locale]}</a></li>)}</ul>
+        </div>}
+        <a href={guide}>{t('seniorGuide')} ↗</a>
+      </aside>
+    </div>
+    <section class="task">
+      <p class="kicker">{t('dbqTitle')} · {unit.grade.toUpperCase()}</p>
+      <h2>{paper.title[locale]}</h2>
+      <p>{paper.parts[2].question[locale]}</p>
+      <a class="button" href={href('dbq/'+id)}>{t('dbqGo')} →</a>
+    </section>
+    <nav class="page-actions no-print">
+      <a href={href('senior')}>← {t('seniorTitle')}</a>
+      {next && <a href={href('senior/'+next.id)}>{next.grade.toUpperCase()} · {next.title[locale]} →</a>}
+    </nav>
+  </article>
+</Base>
+<style>
+.layout {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(1.2rem,5vw,4rem);margin:2rem 0}
+section {border-top:1px solid var(--line);padding-top:1.1rem}
+section h2 {margin:.3rem 0}
+figure {margin:0;background:var(--sheet);overflow-wrap:anywhere}
+figure img {width:100%;height:auto;display:block}
+figcaption {padding:1rem;font-size:1rem}
+.task {padding:1.25rem;background:var(--sheet);border-top:3px solid var(--brick)}
+@media(max-width:48rem){.layout{display:block}figure img{max-height:22rem;object-fit:contain}}
+</style>

@@ -1,4 +1,5 @@
 ---
+import { getPaper, getStudy } from '../lib/studies';
 import PeriodMaps from '../components/PeriodMaps.astro';
 import Investigation from '../components/Investigation.astro';
 import FigureCard from '../components/FigureCard.astro';
@@ -29,6 +30,8 @@ const { locale, topicId } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const topic = getCurriculumTopic(topicId);
 const content = getTopicContent(topicId);
+const paper = getPaper(topicId);
+const further = getStudy(paper.further!);
 const events = allTimeline.filter((event) => event.topicId === topicId);
 const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId));
 const glossaryHref = localeHref(locale, 'glossary', base);
@@ -64,6 +67,7 @@ const next = lessons[index + 1];
       <h1>{topic.name[locale]}</h1>
       <p class="lede">{content.summary[locale]}</p>
       <p class="note">{topic.enquiry[locale]}</p>
+      <p class="no-print"><a href={localeHref(locale,'dbq/'+topicId,base)}>{uiText('dbqLink',locale)} · {paper.title[locale]} →</a></p>
     </header>
 
     <nav class="lesson-guide no-print" aria-label={uiText('contents', locale)}>
@@ -85,6 +89,7 @@ const next = lessons[index + 1];
           <a href="#key-points">{uiText('keyPoints', locale)}</a>
           {terms.length > 0 && <a href="#terms">{uiText('terms', locale)}</a>}
           {figures.length > 0 && <a href="#people">{uiText('relatedFigures', locale)}</a>}
+          <a href="#senior-reading">{uiText('goSenior',locale)} · {further.grade.toUpperCase()}</a>
           <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
           <a href={localeHref(locale, 'revision/' + orderSet.id, base)}>{orderSet.title[locale]} ({orderSet.questionIds.length}) →</a>
         </div>
@@ -123,10 +128,13 @@ const next = lessons[index + 1];
                 ? <a id={`word-${section.id}-${id}`} data-term={id} href={`${glossaryHref}#term-${id}`}>{text}</a>
                 : text)}</p>
             ))}
-            {section.episodes?.map(episode=><div class="episode">
+            {!!section.episodes?.length && <details class="extra-reading" data-print-expand>
+              <summary>{uiText('optionalRead',locale)} · {section.episodes.length}</summary>
+              {section.episodes.map(episode=><div class="episode">
               <h4>{episode.title[locale]}</h4>
               <p>{episode.text[locale]}</p>
-            </div>)}
+              </div>)}
+            </details>}
             {i===0 && layers.length>0 && <PeriodMaps {layers} {locale} />}
             <div class="case-study">
               <h4 id={`case-${section.id}`}>{section.caseStudy.title[locale]}</h4>
@@ -196,6 +204,12 @@ const next = lessons[index + 1];
         <button type="button" class="secondary" data-print>{uiText('print', locale)}</button>
         <a href="#content">{uiText('toTop', locale)} ↑</a>
       </div>
+      <aside class="next-study" id="senior-reading">
+        <p class="kicker">{uiText('goSenior',locale)} · {further.grade.toUpperCase()}</p>
+        <h3><a href={localeHref(locale,'senior/'+further.id,base)}>{further.title[locale]} →</a></h3>
+        <p>{paper.bridge?.[locale]}</p>
+      </aside>
+      <p class="no-print"><a class="button" href={localeHref(locale,'dbq/'+topicId,base)}>{uiText('dbqGo',locale)} →</a></p>
       <div class="check-header">
         <div class="links">
           {allQuizSets.filter(set=>set.topicId===topicId && set.kind==='skill').map(set=>
@@ -272,6 +286,9 @@ const next = lessons[index + 1];
   .lesson-guide summary { font-family: var(--serif); font-size: 1.3rem; }
   .lesson-guide ol { margin: 0; padding-left: 1.35rem; }
   .lesson-guide a { display: inline-block; padding: 0.45rem 0; text-decoration-color: var(--line); }
+  .next-study { margin-block:2rem; background:var(--sheet); border-inline-start:.3rem solid var(--brick); padding:1.2rem; }
+  .next-study h3 { margin:.3rem 0 }
+  .extra-reading summary { font-weight:700;color:var(--teal);cursor:pointer;padding:.65rem 0 }
   .links { display: flex; flex-wrap: wrap; gap: 0 1.1rem; padding-top: 0.2rem; border-top: 1px solid var(--line); }
   summary { color: var(--teal); min-height: 44px; font-weight: 600; cursor: pointer; padding: 0.6rem 0; }
   .outline { font-size: 1rem; border-block: 1px solid var(--line); }

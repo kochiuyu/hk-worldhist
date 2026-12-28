@@ -13,7 +13,7 @@ const base = import.meta.env.BASE_URL;
 <Base locale={locale} title={`${uiText('homeTitle', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('homeLede', locale)}>
   <div class="intro">
     <div>
-      <p class="kicker">{uiText('levels', locale)} · {uiText('homeKicker', locale)}</p>
+      <p class="kicker">{uiText('siteByline', locale)}</p>
       <h1>{uiText('subject', locale)}</h1>
       <p class="lede">{uiText('homeLede', locale)}</p>
       <div class="page-actions">
@@ -28,8 +28,17 @@ const base = import.meta.env.BASE_URL;
 
   <ResumeLesson locale={locale} />
 
+  <section class="study-paths">
+    <h2>{uiText('dbqHome',locale)}</h2>
+    <p>{uiText('seniorHome',locale)}</p>
+    <div class="page-actions">
+      <a class="button" href={localeHref(locale,'dbq',base)}>{uiText('dbqTitle',locale)} →</a>
+      <a class="button secondary" href={localeHref(locale,'senior',base)}>{uiText('seniorTitle',locale)} →</a>
+    </div>
+  </section>
+
   <section id="curriculum">
-    <p class="kicker">{uiText('homeKicker', locale)}</p>
+    <p class="kicker">{uiText('levels', locale)} · {uiText('homeKicker', locale)}</p>
     <h2>{uiText('twelveTopics', locale)}</h2>
     <p class="note">{uiText('yearAllocation', locale)}</p>
   </section>

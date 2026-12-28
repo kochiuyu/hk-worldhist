@@ -50,11 +50,16 @@ const s1Topics = curriculum.topics.filter((topic) => topic.grade === 's1' && top
 const s2Topics = curriculum.topics.filter((topic) => topic.grade === 's2' && topic.status === 'available');
 const s3Topics = curriculum.topics.filter((topic) => topic.grade === 's3' && topic.status === 'available');
 
+const papers = JSON.parse(readFileSync('src/data/dbq.json', 'utf8'));
+const senior = JSON.parse(readFileSync('src/data/senior.json', 'utf8'));
 const localePrefixes = ['', 'zh-hk/', 'zh-cn/'];
 const expected = [];
 for (const prefix of localePrefixes) {
   expected.push(`${prefix}`);
   expected.push(prefix+'library/');
+  expected.push(prefix+'dbq/', prefix+'senior/');
+  for (const paper of papers) expected.push(prefix+'dbq/'+paper.id+'/');
+  for (const study of senior) expected.push(prefix+'senior/'+study.id+'/');
   expected.push(`${prefix}s1/`);
   expected.push(`${prefix}s2/`);
   expected.push(`${prefix}s3/`);

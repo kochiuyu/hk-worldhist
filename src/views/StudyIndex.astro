@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { picturesById, uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import { guide, papers, studies, total } from '../lib/studies';
+import type { Locale } from '../lib/types';
+interface Props {locale:Locale; section:'dbq'|'senior'}
+const {locale,section} = Astro.props;
+const senior = section === 'senior';
+const t = (key:string) => uiText(key,locale);
+const base = import.meta.env.BASE_URL;
+const href = (path:string) => localeHref(locale,path,base);
+const heading = t(senior ? 'seniorTitle' : 'dbqTitle');
+const intro = t(senior ? 'seniorIntro' : 'dbqIntro');
+const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
+---
+<Base locale={locale} current={section} title={heading+' · '+t('siteTitle')} description={intro}>
+  <Crumbs {locale} items={[{label:heading}]} />
+  <h1>{heading}</h1>
+  <p class="lede">{intro}</p>
+  <p><a href={href(senior?'dbq':'senior')}>{t(senior?'dbqTitle':'seniorTitle')} →</a></p>
+  <nav class="jump no-print" aria-label={heading}>
+    {grades.map(g=><a href={'#'+g}>{g.toUpperCase()}</a>)}
+  </nav>
+  {grades.map(grade=>{
+    const entries = papers.filter(p=>p.grade===grade);
+    return <section id={grade}>
+      <h2>{grade.toUpperCase()} <small> / {entries[0].further?t('dbqGrade'):t('dbqStep')}</small></h2>
+      <ul class="shelf">
+        {entries.map(p=>{
+          const study=studies.find(s=>s.id===p.id);
+          const photo=picturesById.get(p.picture)!;
+          return <li>
+            <a class="study" href={href(section+'/'+p.id)}>
+              <img loading="lazy" alt="" src={base+photo.src} width={photo.width} height={photo.height}/>
+              <div>
+                <span class="kicker">{senior && study ? t('theme'+study.theme) : total(p)+' '+t('dbqMark')+' · '+(study?30:20)+' '+t('dbqTime')}</span>
+                <h3>{senior && study ? study.title[locale] : p.title[locale]}</h3>
+                {senior && study && <p>{study.aim[locale]}</p>}
+              </div>
+            </a>
+          </li>
+        })}
+      </ul>
+    </section>
+  })}
+  <p class="note"><a href={guide}>{t('seniorGuide')} ↗</a></p>
+</Base>
+<style>
+.jump {display:flex;flex-wrap:wrap;gap:.55rem;margin:1.5rem 0}
+.jump a {padding:.6rem 1.1rem;background:var(--teal);color:white;text-decoration:none;font-weight:bold}
+.jump a:hover {background:var(--brick)}
+h2 small {font:500 1rem var(--sans);color:var(--muted)}
+.shelf {padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.15rem}
+.study {display:block;background:var(--sheet);border:1px solid var(--line);height:100%;text-decoration:none}
+.study:hover {border-color:var(--brick)}
+.study:hover h3 {text-decoration:underline}
+.study div {padding:1rem}
+.study img {display:block;object-fit:contain;width:100%;height:10.5rem;background:#e6e1d6}
+.study h3 {margin:.35rem 0;font-size:1.35rem}
+.study p {font-size:1rem;margin-bottom:0;color:var(--muted)}
+</style>

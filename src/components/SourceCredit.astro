@@ -9,5 +9,5 @@ const licenceUrl = cc
 const dateLabel = {en:'Date in source record', 'zh-HK':'來源所列日期', 'zh-CN':'来源所列日期'};
 ---
 <a href={picture.sourceUrl}>{picture.credit}</a>
-{picture.recordDate && <> · {dateLabel[locale]} <time datetime={picture.recordDate}>{picture.recordDate}</time></>}
+{picture.recordDate && <> · {dateLabel[locale]}{' '}<time datetime={picture.recordDate}>{picture.recordDate}</time></>}
  · {licenceUrl ? <a href={licenceUrl} rel="license">{picture.licence}</a> : picture.licence}
