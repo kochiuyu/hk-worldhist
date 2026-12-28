@@ -18,6 +18,7 @@ const resources = [
 <Base locale={locale} title={t('collection')+' · '+t('siteTitle')} current="library" description={t('filterLibrary')}>
   <h1>{t('collection')}</h1>
   <p><a href={localeHref(locale,'dbq',import.meta.env.BASE_URL)}>{t('dbqTitle')} →</a></p>
+  <p><a href={localeHref(locale,'essays',import.meta.env.BASE_URL)}>{t('essays')} →</a></p>
   <form id="library-filter" hidden>
     <label>{t('filterLibrary')}<input type="search" name="query" /></label>
     <label>{t('filterGrade')}

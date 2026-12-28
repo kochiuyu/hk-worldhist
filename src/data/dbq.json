@@ -2983,5 +2983,1047 @@
       "zh-HK": "藍色告示牌以三種語文書寫，英文部分寫有「聯合國緩衝區」及「禁止進入此區」。",
       "zh-CN": "蓝色告示牌以三种语文书写，英文部分写有「联合国缓冲区」及「禁止进入此区」。"
     }
+  },
+  {
+    "id": "civic",
+    "grade": "s4",
+    "title": {
+      "en": "Did elections transfer power in Hong Kong?",
+      "zh-HK": "選舉是否轉移了香港的管治權？",
+      "zh-CN": "选举是否转移了香港的管治权？"
+    },
+    "picture": "court-of-final-appeal",
+    "map": "senior-civic",
+    "citation": {
+      "en": "Hong Kong Legislative Council, historical milestones and membership of successive councils. Selected seat counts by electoral route.",
+      "zh-HK": "香港立法會歷史沿革及歷屆議席資料，按選舉途徑整理。",
+      "zh-CN": "香港立法会历史沿革及历届议席资料，按选举途径整理。"
+    },
+    "url": "",
+    "document": {
+      "en": "1985 — 24 seats filled by indirect election. 1991 — 18 geographical seats out of 60. 1995 — 20 geographical, 30 functional and 10 Election Committee seats. A housed the Legislative Council from 1985 to 1997.",
+      "zh-HK": "1985年：間選產生24席。1991年：60席中地區直選佔18席。1995年：地區直選20席、功能組別30席、選舉委員會10席。A所示建築於1985至1997年用作立法局大樓。",
+      "zh-CN": "1985年：间选产生24席。1991年：60席中地区直选占18席。1995年：地区直选20席、功能组别30席、选举委员会10席。A所示建筑于1985至1997年用作立法局大楼。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Infer the impression of authority created by A, using two architectural details.",
+          "zh-HK": "根據A兩項建築細節，推斷建築營造何種權威形象。",
+          "zh-CN": "根据A两项建筑细节，推断建筑营造何种权威形象。"
+        },
+        "model": {
+          "en": "The regular rows of arches and large central dome make the institution look orderly and enduring. The building projects stability.",
+          "zh-HK": "整齊的拱門和中央大圓頂使機構顯得有秩序、歷久不衰，營造穩定形象。",
+          "zh-CN": "整齐的拱门和中央大圆顶使机构显得有秩序、历久不衰，营造稳定形象。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify repetition.",
+              "zh-HK": "指出重複排列。",
+              "zh-CN": "指出重复排列。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Identify scale or symmetry.",
+              "zh-HK": "指出規模或對稱。",
+              "zh-CN": "指出规模或对称。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Connect the features to an impression.",
+              "zh-HK": "聯繫特徵與觀感。",
+              "zh-CN": "联系特征与观感。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using C, calculate the change in the geographical share from 1991 to 1995. Why would counting all elected seats give a different impression?",
+          "zh-HK": "據C計算1991至1995年地區直選比例的變化。計算所有選舉議席為何印象不同？",
+          "zh-CN": "据C计算1991至1995年地区直选比例的变化。计算所有选举议席为何印象不同？"
+        },
+        "model": {
+          "en": "The share rose from 30% to one third, about 3.3 percentage points. All 60 seats in 1995 involved elections, yet 40 were filled through sectoral or committee channels. Counting those as geographical votes would exaggerate the change.",
+          "zh-HK": "比例由30%增至三分之一，升約3.3個百分點。1995年60席均經選舉產生，但40席經界別或委員會選出，把它們當作地區直選便誇大轉變。",
+          "zh-CN": "比例由30%增至三分之一，升约3.3个百分点。1995年60席均经选举产生，但40席经界别或委员会选出，把它们当作地区直选便夸大转变。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Calculate both shares and the difference.",
+              "zh-HK": "計算兩比例及差距。",
+              "zh-CN": "计算两比例及差距。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain how the franchise differs.",
+              "zh-HK": "解釋選民資格差異。",
+              "zh-CN": "解释选民资格差异。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Did political change in 1982–97 mainly consist of greater local participation? Use A–C and your knowledge.",
+          "zh-HK": "1982至97年的政治變化是否主要在於擴大本地參與？據A至C及所知回答。",
+          "zh-CN": "1982至97年的政治变化是否主要在于扩大本地参与？据A至C及所知回答。"
+        },
+        "model": {
+          "en": "Participation widened through District Boards from 1982 in areas such as Sha Tin on B. In Central the legislature retained the imposing setting of A from 1985 to 1997 even as C shows new electoral routes. Yet the change in geographical seats after 1991 was modest. The governor remained appointed. The Joint Declaration and Basic Law prepared a change in sovereignty and constitutional authority in 1997. Participation best describes how representatives were chosen, while the transfer of authority better explains the change in government itself.",
+          "zh-HK": "1982年起B中沙田等地透過區議會擴大參與。中環立法局保留A的莊嚴外觀，C卻顯示選舉渠道改變。1991年後直選比例增幅有限，港督仍由委任產生。《聯合聲明》和《基本法》為1997年主權及憲制權力轉變作準備。參與擴大最能解釋代表的產生方式，主權移交則更能解釋政府本身的轉變。",
+          "zh-CN": "1982年起B中沙田等地透过区议会扩大参与。中环立法局保留A的庄严外观，C却显示选举渠道改变。1991年后直选比例增幅有限，港督仍由委任产生。《联合声明》和《基本法》为1997年主权及宪制权力转变作准备。参与扩大最能解释代表的产生方式，主权移交则更能解释政府本身的转变。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Connect B to district reform.",
+              "zh-HK": "聯繫B與地區改革。",
+              "zh-CN": "联系B与地区改革。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Distinguish physical continuity in A from institutional change.",
+              "zh-HK": "區分A的建築延續和制度轉變。",
+              "zh-CN": "区分A的建筑延续和制度转变。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Test the scope of change with C.",
+              "zh-HK": "用C衡量轉變。",
+              "zh-CN": "用C衡量转变。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh electoral change against a constitutional milestone.",
+              "zh-HK": "權衡選舉改革和憲制轉折。",
+              "zh-CN": "权衡选举改革和宪制转折。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Rows of arches support a symmetrical building with a large central dome.",
+      "zh-HK": "一排排拱門承托着左右對稱、中央有大圓頂的建築。",
+      "zh-CN": "一排排拱门承托着左右对称、中央有大圆顶的建筑。"
+    }
+  },
+  {
+    "id": "republic",
+    "grade": "s4",
+    "title": {
+      "en": "From a treaty dispute to mass politics",
+      "zh-HK": "從條約爭議到群眾政治",
+      "zh-CN": "从条约争议到群众政治"
+    },
+    "picture": "march",
+    "map": "senior-republic",
+    "citation": {
+      "en": "Treaty of Versailles, Articles 156–158, and China’s decision at the Paris Peace Conference, 1919. Summary.",
+      "zh-HK": "1919年《凡爾賽條約》第156至158條及中國在巴黎和會的決定，撮述。",
+      "zh-CN": "1919年《凡尔赛条约》第156至158条及中国在巴黎和会的决定，撮述。"
+    },
+    "url": "https://avalon.law.yale.edu/imt/partiv.asp",
+    "document": {
+      "en": "Germany renounced in favour of Japan its rights concerning Jiaozhou, the Shandong railway and related concessions. The Chinese delegation did not sign the treaty on 28 June. A was taken on 4 May.",
+      "zh-HK": "德國把在膠州、山東鐵路及相關特許權益讓予日本。中國代表團沒有在6月28日簽署和約。A攝於5月4日。",
+      "zh-CN": "德国把在胶州、山东铁路及相关特许权益让予日本。中国代表团没有在6月28日签署和约。A摄于5月4日。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What purpose did assembling at this site serve? Use two clues from A.",
+          "zh-HK": "在此地集會有何目的？用A兩項線索解釋。",
+          "zh-CN": "在此地集会有何目的？用A两项线索解释。"
+        },
+        "model": {
+          "en": "The large crowd in front of a monumental gate made protest visible at a prominent public place. Banners could convey demands beyond the immediate participants.",
+          "zh-HK": "宏偉城門前的大批人群使抗議在顯眼公共場所可見。橫額能向參與者以外的人傳達訴求。",
+          "zh-CN": "宏伟城门前的大批人群使抗议在显眼公共场所可见。横额能向参与者以外的人传达诉求。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use the location.",
+              "zh-HK": "引用地點。",
+              "zh-CN": "引用地点。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use banners or numbers.",
+              "zh-HK": "引用橫額或人數。",
+              "zh-CN": "引用横额或人数。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain publicity.",
+              "zh-HK": "解釋宣傳目的。",
+              "zh-CN": "解释宣传目的。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B and C, explain why the issue arose in Qingdao but protest occurred in Beijing. Does the chronology prove who changed the decision?",
+          "zh-HK": "據B及C解釋事件為何涉及青島，抗議卻在北京發生。時序能否證明誰改變決定？",
+          "zh-CN": "据B及C解释事件为何涉及青岛，抗议却在北京发生。时序能否证明谁改变决定？"
+        },
+        "model": {
+          "en": "Qingdao was the port in the Jiaozhou concession while Beijing was the seat of government that could instruct diplomats. May preceded the June refusal, allowing influence, but instructions or diaries are needed to separate popular pressure from diplomatic calculation.",
+          "zh-HK": "青島是膠州灣租借地港口，北京則是可指示外交代表的中央政府所在地。五月早於六月拒簽，抗議可能有影響，但須查指令或日記以分辨群眾壓力和外交考慮。",
+          "zh-CN": "青岛是胶州湾租借地港口，北京则是可指示外交代表的中央政府所在地。五月早于六月拒签，抗议可能有影响，但须查指令或日记以分辨群众压力和外交考虑。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Distinguish an economic stake from the seat of power.",
+              "zh-HK": "區分經濟利益與權力中心。",
+              "zh-CN": "区分经济利益与权力中心。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Evaluate sequence and missing evidence.",
+              "zh-HK": "評估時序及欠缺證據。",
+              "zh-CN": "评估时序及欠缺证据。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was the May Fourth Movement more important for Chinese society than for diplomacy? Use A–C and your knowledge.",
+          "zh-HK": "五四運動對中國社會的意義是否大於外交？據A至C及所知回答。",
+          "zh-CN": "五四运动对中国社会的意义是否大于外交？据A至C及所知回答。"
+        },
+        "model": {
+          "en": "C shows a diplomatic stand but refusal did not itself restore the rights. A separate agreement at Washington in 1922 addressed Shandong. The crowd in A was one part of a wider mobilisation. At Shanghai on B workers struck and merchants boycotted Japanese products. Such coordination carried politics beyond educated readers of New Culture journals. Vernacular publishing and Marxist study groups widened debate, although both drew on earlier intellectual changes. Diplomacy supplied a concrete issue. The stronger legacy was a broader repertoire of organised political action.",
+          "zh-HK": "C顯示外交立場，但拒簽本身沒有收回權益，山東問題另經1922年華盛頓協議處理。A的人群只屬廣泛動員一部分，B中上海工人罷工、商人抵制日貨。協同行動令政治參與超越新文化刊物讀者。白話出版及馬克思主義研究團體擴大討論，亦承接早期思想變化。外交提供具體議題，更深遠影響是有組織的政治行動方式增加。",
+          "zh-CN": "C显示外交立场，但拒签本身没有收回权益，山东问题另经1922年华盛顿协议处理。A的人群只属广泛动员一部分，B中上海工人罢工、商人抵制日货。协同行动令政治参与超越新文化刊物读者。白话出版及马克思主义研究团体扩大讨论，亦承接早期思想变化。外交提供具体议题，更深远影响是有组织的政治行动方式增加。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Judge the immediate result against C.",
+              "zh-HK": "據C評估即時成果。",
+              "zh-CN": "据C评估即时成果。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Test the representativeness of A with B.",
+              "zh-HK": "用B檢視A的代表性。",
+              "zh-CN": "用B检视A的代表性。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a wider social change with evidence.",
+              "zh-HK": "舉證解釋較廣社會轉變。",
+              "zh-CN": "举证解释较广社会转变。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Compare significance over time.",
+              "zh-HK": "比較長短期意義。",
+              "zh-CN": "比较长短期意义。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Crowds carrying long banners fill the space before Tiananmen.",
+      "zh-HK": "天安門前人群聚集，手持長條橫額。",
+      "zh-CN": "天安门前人群聚集，手持长条横额。"
+    }
+  },
+  {
+    "id": "mao",
+    "grade": "s4",
+    "title": {
+      "en": "Can a production target measure progress?",
+      "zh-HK": "生產指標能衡量進步嗎？",
+      "zh-CN": "生产指标能衡量进步吗？"
+    },
+    "picture": "steel",
+    "map": "senior-mao",
+    "citation": {
+      "en": "National Bureau of Statistics of China, historical series on output of major industrial and agricultural products. Rounded annual totals in million tonnes.",
+      "zh-HK": "中國國家統計局主要工農業產品歷年產量，以百萬噸計，取約數。",
+      "zh-CN": "中国国家统计局主要工农业产品历年产量，以百万吨计，取约数。"
+    },
+    "url": "",
+    "document": {
+      "en": "Revised historical series, in million tonnes.",
+      "zh-HK": "歷年修訂數據，單位為百萬噸。",
+      "zh-CN": "历年修订数据，单位为百万吨。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Infer one method of raising steel output from two features of A.",
+          "zh-HK": "據A兩項特徵推斷一種增加鋼產量的方法。",
+          "zh-CN": "据A两项特征推断一种增加钢产量的方法。"
+        },
+        "model": {
+          "en": "Many similar small furnaces occupy open ground with workers spread among them. Production could be expanded by mobilising labour to repeat a small installation in many places.",
+          "zh-HK": "空地上有許多相似小爐，工人分散其間。可動員人手在多處複製小型設施來擴產。",
+          "zh-CN": "空地上有许多相似小炉，工人分散其间。可动员人手在多处复制小型设施来扩产。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use scale.",
+              "zh-HK": "引用規模。",
+              "zh-CN": "引用规模。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use layout or labour.",
+              "zh-HK": "引用排列或勞動力。",
+              "zh-CN": "引用排列或劳动力。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Infer a method.",
+              "zh-HK": "推斷方法。",
+              "zh-CN": "推断方法。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Use C to compare percentage changes in both products from 1957 to 1960. What is lost by quoting only the steel figure?",
+          "zh-HK": "據C比較1957至1960年兩項產品產量的百分比變化。只引鋼產量會忽略甚麼？",
+          "zh-CN": "据C比较1957至1960年两项产品产量的百分比变化。只引钢产量会忽略甚么？"
+        },
+        "model": {
+          "en": "Steel rose by about 246% while grain fell by roughly 26%. Steel alone conceals the fall in the food supply. Neither total measures quality or distribution.",
+          "zh-HK": "鋼產量上升約246%，糧產下降約26%。單看鋼產量掩蓋糧食供應下跌。兩項總量均未顯示質素或分配。",
+          "zh-CN": "钢产量上升约246%，粮产下降约26%。单看钢产量掩盖粮食供应下跌。两项总量均未显示质素或分配。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Compute changes with the earlier year as denominator.",
+              "zh-HK": "以起始年份為分母計算變化。",
+              "zh-CN": "以起始年份为分母计算变化。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a limitation using the other series.",
+              "zh-HK": "以另一組數據解釋局限。",
+              "zh-CN": "以另一组数据解释局限。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Did the Great Leap Forward simply continue the First Five-Year Plan? Refer to A–C and your knowledge.",
+          "zh-HK": "大躍進是否只延續一五計劃？據A至C及所知回答。",
+          "zh-CN": "大跃进是否只延续一五计划？据A至C及所知回答。"
+        },
+        "model": {
+          "en": "Heavy industry remained a priority, as rising steel in C suggests. Yet earlier investment concentrated expertise at large complexes such as Anshan on B. The repeated furnaces in A symbolise an attempt to bypass shortages of capital through mass mobilisation. Communes reorganised rural labour while pressure to report success weakened information about harvests. Xinyang on B experienced severe famine, a local outcome hidden by national totals. The 1962 reversal in both series fits readjustment. The goal persisted but methods and costs changed sharply.",
+          "zh-HK": "C中鋼產量上升反映仍重視重工業。但早期投資集中技術於B中鞍山等大型基地。A大量小爐反映以群眾動員克服資本不足。公社重組農村勞力，報喜壓力扭曲收成資訊。B中信陽嚴重饑荒被全國總量掩蓋。1962年兩組走勢逆轉，與調整相符。目標延續，方法與代價卻大變。",
+          "zh-CN": "C中钢产量上升反映仍重视重工业。但早期投资集中技术于B中鞍山等大型基地。A大量小炉反映以群众动员克服资本不足。公社重组农村劳力，报喜压力扭曲收成资讯。B中信阳严重饥荒被全国总量掩盖。1962年两组走势逆转，与调整相符。目标延续，方法与代价却大变。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Establish continuity using C.",
+              "zh-HK": "用C說明延續。",
+              "zh-CN": "用C说明延续。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Contrast A with a named industrial centre on B.",
+              "zh-HK": "比較A及B中具名工業中心。",
+              "zh-CN": "比较A及B中具名工业中心。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain rural consequences without assuming correlation proves cause.",
+              "zh-HK": "解釋農村後果，避免把相關視為因果。",
+              "zh-CN": "解释农村后果，避免把相关视为因果。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Judge change including the later reversal.",
+              "zh-HK": "連同後來逆轉判斷變化。",
+              "zh-CN": "连同后来逆转判断变化。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Small furnaces stand in repeated lines with workers between them.",
+      "zh-HK": "一排排小熔爐之間有工人工作。",
+      "zh-CN": "一排排小熔炉之间有工人工作。"
+    },
+    "table": {
+      "headings": [
+        {
+          "en": "Year",
+          "zh-HK": "年份",
+          "zh-CN": "年份"
+        },
+        {
+          "en": "Crude steel",
+          "zh-HK": "粗鋼",
+          "zh-CN": "粗钢"
+        },
+        {
+          "en": "Grain",
+          "zh-HK": "糧食",
+          "zh-CN": "粮食"
+        }
+      ],
+      "rows": [
+        [
+          "1957",
+          "5.4",
+          "195"
+        ],
+        [
+          "1958",
+          "8.0",
+          "198"
+        ],
+        [
+          "1960",
+          "18.7",
+          "144"
+        ],
+        [
+          "1962",
+          "6.7",
+          "160"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "growth",
+    "grade": "s5",
+    "title": {
+      "en": "Who shared in Japan’s economic miracle?",
+      "zh-HK": "誰分享到日本經濟奇蹟的成果？",
+      "zh-CN": "谁分享到日本经济奇迹的成果？"
+    },
+    "picture": "ginza",
+    "map": "senior-growth",
+    "citation": {
+      "en": "Japanese Cabinet, National Income Doubling Plan, December 1960, and Japanese National Railways, opening of the Tokaido Shinkansen, 1964. Summary.",
+      "zh-HK": "日本內閣1960年12月《國民收入倍增計劃》及日本國有鐵道1964年東海道新幹線通車紀錄，撮述。",
+      "zh-CN": "日本内阁1960年12月《国民收入倍增计划》及日本国有铁道1964年东海道新干线通车纪录，撮述。"
+    },
+    "url": "",
+    "document": {
+      "en": "The government aimed to double real national income in ten years and expand public infrastructure. In October 1964 the new high-speed service linked Tokyo and Osaka via Nagoya.",
+      "zh-HK": "政府計劃十年內把實質國民收入提高一倍，擴建公共基建。1964年10月新高速鐵路經名古屋連接東京和大阪。",
+      "zh-CN": "政府计划十年内把实质国民收入提高一倍，扩建公共基建。1964年10月新高速铁路经名古屋连接东京和大阪。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Use two details of A to infer a change in business activity. Why is dating important?",
+          "zh-HK": "用A兩項細節推斷商業活動轉變。日期為何重要？",
+          "zh-CN": "用A两项细节推断商业活动转变。日期为何重要？"
+        },
+        "model": {
+          "en": "Large illuminated advertisements and activity after dark suggest businesses were competing for consumers beyond daylight hours. This 1971 scene comes after the plan, so it cannot establish the starting point.",
+          "zh-HK": "大型發光廣告及入夜後活動，反映商戶在日間以外仍爭取消費者。1971年景象在計劃之後，無法說明起點。",
+          "zh-CN": "大型发光广告及入夜后活动，反映商户在日间以外仍争取消费者。1971年景象在计划之后，无法说明起点。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify two linked details.",
+              "zh-HK": "指出兩項有關細節。",
+              "zh-CN": "指出两项有关细节。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Infer commercial competition.",
+              "zh-HK": "推斷商業競爭。",
+              "zh-CN": "推断商业竞争。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Distinguish observation from baseline.",
+              "zh-HK": "區分觀察及基線。",
+              "zh-CN": "区分观察及基线。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B and C, suggest two different economic effects of the route.",
+          "zh-HK": "據B及C推論路線的兩項不同經濟影響。",
+          "zh-CN": "据B及C推论路线的两项不同经济影响。"
+        },
+        "model": {
+          "en": "Faster trips between Tokyo and Osaka could reduce business travel costs across large markets. Nagoya gained intermediate access while Kitakyushu lay outside the initial service, potentially concentrating gains along one belt.",
+          "zh-HK": "東京大阪間往來加快可減低大市場之間的商務出行成本。名古屋為中途站，北九州卻在首段服務範圍外，利益或集中於一帶。",
+          "zh-CN": "东京大阪间往来加快可减低大市场之间的商务出行成本。名古屋为中途站，北九州却在首段服务范围外，利益或集中于一带。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain a benefit of connecting cities.",
+              "zh-HK": "解釋連接城市的好處。",
+              "zh-CN": "解释连接城市的好处。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Identify unequal access on the mapped route.",
+              "zh-HK": "指出地圖上的通達差異。",
+              "zh-CN": "指出地图上的通达差异。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How convincing is the claim that state planning raised living standards generally by 1973? Use A–C and your knowledge.",
+          "zh-HK": "國家規劃至1973年普遍改善生活水平的說法有多可信？據A至C及所知回答。",
+          "zh-CN": "国家规划至1973年普遍改善生活水平的说法有多可信？据A至C及所知回答。"
+        },
+        "model": {
+          "en": "C records a target and a completed investment. The rail corridor in B improved access and A suggests a market for discretionary spending. Wider household ownership of refrigerators and televisions supports material improvement. Yet a Tokyo shopping district overrepresents urban consumers. Private investment and foreign orders contributed independently. Minamata disease shows that industrial output could damage health, while insecure workers lacked the benefits of large firms. Planning helped raise average consumption, but evidence for an even improvement in welfare is weak.",
+          "zh-HK": "C記錄目標及落成投資。B的鐵路走廊改善交通，A反映非必需消費市場。雪櫃、電視普及支持物質改善。但東京購物區偏重城市消費者，私人投資及海外訂單亦有貢獻。水俁病顯示工業損害健康，非固定員工缺乏大企業福利。規劃有助提高平均消費，福利均衡改善的證據卻薄弱。",
+          "zh-CN": "C记录目标及落成投资。B的铁路走廊改善交通，A反映非必需消费市场。雪柜、电视普及支持物质改善。但东京购物区偏重城市消费者，私人投资及海外订单亦有贡献。水俣病显示工业损害健康，非固定员工缺乏大企业福利。规划有助提高平均消费，福利均衡改善的证据却薄弱。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Separate intention and implementation in C.",
+              "zh-HK": "區分C的意圖與執行。",
+              "zh-CN": "区分C的意图与执行。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use A and B to test geographical reach.",
+              "zh-HK": "用A和B檢視地域範圍。",
+              "zh-CN": "用A和B检视地域范围。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Support an alternative explanation or welfare measure.",
+              "zh-HK": "舉證說明其他成因或福利指標。",
+              "zh-CN": "举证说明其他成因或福利指标。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh average improvement against distribution.",
+              "zh-HK": "權衡平均改善及分配。",
+              "zh-CN": "权衡平均改善及分配。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Illuminated advertising signs rise above a busy street at night.",
+      "zh-HK": "入夜後繁忙的街道上方有許多發光廣告牌。",
+      "zh-CN": "入夜后繁忙的街道上方有许多发光广告牌。"
+    }
+  },
+  {
+    "id": "wars",
+    "grade": "s5",
+    "title": {
+      "en": "Did 1945 change the meaning of responsibility?",
+      "zh-HK": "1945年是否改變了責任的含義？",
+      "zh-CN": "1945年是否改变了责任的含义？"
+    },
+    "picture": "t9-source-284",
+    "map": "senior-wars",
+    "citation": {
+      "en": "Treaty of Versailles, Articles 227 and 231, and Charter of the International Military Tribunal, Articles 6 and 7, 1945. Summaries.",
+      "zh-HK": "《凡爾賽條約》第227及231條與1945年《國際軍事法庭憲章》第6及7條，撮述。",
+      "zh-CN": "《凡尔赛条约》第227及231条与1945年《国际军事法庭宪章》第6及7条，撮述。"
+    },
+    "url": "https://avalon.law.yale.edu/imt/imtconst.asp",
+    "document": {
+      "en": "1919 — the Allies proposed trying the former German emperor. Germany accepted responsibility for itself and its allies for wartime losses. 1945 — individuals could face trial for crimes against peace, war crimes and crimes against humanity. Official position alone offered no immunity.",
+      "zh-HK": "1919年：協約國建議審判德國前皇帝。德國承認本國及盟國須對戰爭損失負責。1945年：個人可因破壞和平罪、戰爭罪及違反人道罪受審。官職本身不能免責。",
+      "zh-CN": "1919年：协约国建议审判德国前皇帝。德国承认本国及盟国须对战争损失负责。1945年：个人可因破坏和平罪、战争罪及违反人道罪受审。官职本身不能免责。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What difficulty in establishing individual guilt does A suggest? Use two details.",
+          "zh-HK": "A反映確定個人罪責有何困難？引用兩項細節。",
+          "zh-CN": "A反映确定个人罪责有何困难？引用两项细节。"
+        },
+        "model": {
+          "en": "Piles of papers fill the table and files occupy shelves behind. Investigators had to find which orders among thousands could be linked to particular defendants.",
+          "zh-HK": "桌上堆滿文件，後方架上亦有檔案。調查員須從眾多文件中找出可聯繫特定被告的命令。",
+          "zh-CN": "桌上堆满文件，后方架上亦有档案。调查员须从众多文件中找出可联系特定被告的命令。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use foreground.",
+              "zh-HK": "引用前景。",
+              "zh-CN": "引用前景。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use background.",
+              "zh-HK": "引用背景。",
+              "zh-CN": "引用背景。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Infer a problem of attribution.",
+              "zh-HK": "推論歸責問題。",
+              "zh-CN": "推论归责问题。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using C, explain a continuity and a change in the treatment of defeated leaders.",
+          "zh-HK": "據C解釋處理戰敗國領袖的一項延續和一項改變。",
+          "zh-CN": "据C解释处理战败国领袖的一项延续和一项改变。"
+        },
+        "model": {
+          "en": "Both settlements contemplated individual liability, since even in 1919 a former emperor was named. The 1945 rules gave broader categories of crimes and explicitly excluded office as a defence, reaching beyond a single ruler.",
+          "zh-HK": "兩次都考慮個人責任，1919年已點名前皇帝。1945年列出較廣罪類並明確排除以官職免責，適用對象超越一位君主。",
+          "zh-CN": "两次都考虑个人责任，1919年已点名前皇帝。1945年列出较广罪类并明确排除以官职免责，适用对象超越一位君主。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Establish continuity with a detail.",
+              "zh-HK": "舉例說明延續。",
+              "zh-CN": "举例说明延续。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain the scope of the new rule.",
+              "zh-HK": "解釋新規則的範圍。",
+              "zh-CN": "解释新规则的范围。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was justice more important than security in shaping the Allied settlement in Europe after 1945? Use A–C and your knowledge.",
+          "zh-HK": "1945年後盟國安排歐洲秩序時，公義是否比安全重要？據A至C及所知回答。",
+          "zh-CN": "1945年后盟国安排欧洲秩序时，公义是否比安全重要？据A至C及所知回答。"
+        },
+        "model": {
+          "en": "The archive in A and new categories in C suggest real efforts to prosecute individuals. Unlike the proposed trial of the Kaiser, the Nuremberg trials produced convictions and acquittals. Yet at Yalta and Potsdam on B the Allies also planned occupation and disarmament. Poland’s westward shift served Soviet security aims and displaced civilians. The choice of defendants reflected victors’ power. Justice changed legal practice, but security shaped the division of territory and the daily lives of a wider population.",
+          "zh-HK": "A的檔案及C的新罪類顯示追究個人罪責的努力。有別於建議審判德皇，紐倫堡審判有定罪亦有無罪判決。但盟國在B的雅爾塔與波茨坦也規劃佔領及解除武裝。波蘭西移符合蘇聯安全利益，卻令平民流徙。被告選擇反映勝方權力。公義改變法律實踐，安全則影響領土劃分及更多人的生活。",
+          "zh-CN": "A的档案及C的新罪类显示追究个人罪责的努力。有别于建议审判德皇，纽伦堡审判有定罪亦有无罪判决。但盟国在B的雅尔塔与波茨坦也规划占领及解除武装。波兰西移符合苏联安全利益，却令平民流徙。被告选择反映胜方权力。公义改变法律实践，安全则影响领土划分及更多人的生活。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Assess A as evidence of a judicial process.",
+              "zh-HK": "評估A作司法程序證據。",
+              "zh-CN": "评估A作司法程序证据。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Relate C to actual trials.",
+              "zh-HK": "把C聯繫實際審判。",
+              "zh-CN": "把C联系实际审判。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B to locate a security decision.",
+              "zh-HK": "用B定位安全決策。",
+              "zh-CN": "用B定位安全决策。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Compare impact using an explicit measure.",
+              "zh-HK": "列明衡量標準比較影響。",
+              "zh-CN": "列明衡量标准比较影响。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "People sit behind piles of documents with files on shelves behind them.",
+      "zh-HK": "人們坐在堆積的文件後面，背後架上放滿檔案。",
+      "zh-CN": "人们坐在堆积的文件后面，背后架上放满档案。"
+    }
+  },
+  {
+    "id": "planet",
+    "grade": "s6",
+    "title": {
+      "en": "Who should pay for protecting the atmosphere?",
+      "zh-HK": "誰應支付保護大氣的費用？",
+      "zh-CN": "谁应支付保护大气的费用？"
+    },
+    "picture": "earth",
+    "map": "senior-planet",
+    "citation": {
+      "en": "Montreal Protocol, 1987, Articles 2 and 5, London amendments, 1990, and Kyoto Protocol, 1997, Article 3. Summary of selected provisions.",
+      "zh-HK": "1987年《蒙特利爾議定書》第2、5條、1990年倫敦修正案及1997年《京都議定書》第3條，節要。",
+      "zh-CN": "1987年《蒙特利尔议定书》第2、5条、1990年伦敦修正案及1997年《京都议定书》第3条，节要。"
+    },
+    "url": "https://ozone.unep.org/treaties/montreal-protocol",
+    "document": {
+      "en": "Ozone agreements — controls on specified substances, a grace period for eligible developing countries and financial assistance. Climate agreement — industrialised parties listed in Annex I undertook quantified commitments for 2008–12. The first treaty entered into force in 1989. The second had yet to enter into force in 2000.",
+      "zh-HK": "臭氧協議：管制指定物質，合資格發展中國家享寬限期及財政援助。氣候協議：附件一所列工業締約方承擔2008至12年量化承諾。前者於1989年生效，後者至2000年尚未生效。",
+      "zh-CN": "臭氧协议：管制指定物质，合资格发展中国家享宽限期及财政援助。气候协议：附件一所列工业缔约方承担2008至12年量化承诺。前者于1989年生效，后者至2000年尚未生效。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "How could a campaigner use A to promote cooperation? Give one visual detail and one limit.",
+          "zh-HK": "倡議者可怎樣利用A推動合作？舉一項視覺細節和一項局限。",
+          "zh-CN": "倡议者可怎样利用A推动合作？举一项视觉细节和一项局限。"
+        },
+        "model": {
+          "en": "Clouds cross land and sea without visible political boundaries. A campaign could use this to argue that the atmosphere is shared. A single photograph cannot measure changes in ozone concentration.",
+          "zh-HK": "雲帶越過陸地海洋，沒有可見政界。倡議者可藉此說明大氣為各國共有。單張照片無法量度臭氧濃度變化。",
+          "zh-CN": "云带越过陆地海洋，没有可见政界。倡议者可借此说明大气为各国共有。单张照片无法量度臭氧浓度变化。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify a visible detail.",
+              "zh-HK": "指出可見細節。",
+              "zh-CN": "指出可见细节。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain persuasive use.",
+              "zh-HK": "解釋說服用途。",
+              "zh-CN": "解释说服用途。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Identify an evidential limit.",
+              "zh-HK": "指出證據局限。",
+              "zh-CN": "指出证据局限。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How do B and C distinguish the geographical spread of negotiations from the distribution of obligations?",
+          "zh-HK": "B及C如何區分談判的地域分布與責任分配？",
+          "zh-CN": "B及C如何区分谈判的地域分布与责任分配？"
+        },
+        "model": {
+          "en": "Montreal and Kyoto are on different continents, showing the geographical spread of venues. C allocates duties by eligibility and development status. The countries hosting talks were neither the only participants nor necessarily those with the largest obligations.",
+          "zh-HK": "蒙特利爾和京都分處不同洲，反映會議地點分散。C按資格和發展程度分配責任。主辦國既非唯一參與者，亦未必承擔最多責任。",
+          "zh-CN": "蒙特利尔和京都分处不同洲，反映会议地点分散。C按资格和发展程度分配责任。主办国既非唯一参与者，亦未必承担最多责任。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use two mapped places to explain reach.",
+              "zh-HK": "用兩地說明範圍。",
+              "zh-CN": "用两地说明范围。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain differentiation from C.",
+              "zh-HK": "以C解釋責任差異。",
+              "zh-CN": "以C解释责任差异。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How far had international environmental cooperation overcome conflicts of interest by 2000? Use A–C and your knowledge.",
+          "zh-HK": "至2000年，國際環保合作在多大程度上克服利益衝突？據A至C及所知回答。",
+          "zh-CN": "至2000年，国际环保合作在多大程度上克服利益冲突？据A至C及所知回答。"
+        },
+        "model": {
+          "en": "The common perspective suggested by A helped justify multilateral action. Stockholm on B led to UNEP and Rio linked development with environmental responsibility. Montreal translated these ideas into controls. C shows that funding and extra time addressed unequal costs. Substitutes for industrial chemicals also made cooperation easier. Fossil fuels, however, sustained entire economies. Kyoto specified future targets for selected parties, but C warns against counting them as achieved. Bargaining reconciled some interests over ozone more successfully than it resolved the distribution of climate costs.",
+          "zh-HK": "A所示共同視野有助多邊行動。B中斯德哥爾摩會議促成環境規劃署，里約把發展與環保責任相連。蒙特利爾落實管制，C的資助及寬限回應成本差距，化學品替代物也便利合作。然而化石燃料支撐整體經濟。京都為部分國家訂立未來目標，C提醒不可視作已達標。臭氧談判較氣候成本分配更能協調利益。",
+          "zh-CN": "A所示共同视野有助多边行动。B中斯德哥尔摩会议促成环境规划署，里约把发展与环保责任相连。蒙特利尔落实管制，C的资助及宽限回应成本差距，化学品替代物也便利合作。然而化石燃料支撑整体经济。京都为部分国家订立未来目标，C提醒不可视作已达标。臭氧谈判较气候成本分配更能协调利益。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use A critically.",
+              "zh-HK": "批判運用A。",
+              "zh-CN": "批判运用A。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Connect two venues to outcomes.",
+              "zh-HK": "聯繫兩個會議地點及成果。",
+              "zh-CN": "联系两个会议地点及成果。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain how unequal costs were addressed.",
+              "zh-HK": "解釋如何處理成本差距。",
+              "zh-CN": "解释如何处理成本差距。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Compare performance by the cut-off date.",
+              "zh-HK": "比較截至指定年份的成效。",
+              "zh-CN": "比较截至指定年份的成效。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Cloud bands stretch over oceans and southern Africa. Antarctica appears beneath them.",
+      "zh-HK": "雲帶橫跨海洋及非洲南部，下方可見南極洲。",
+      "zh-CN": "云带横跨海洋及非洲南部，下方可见南极洲。"
+    }
+  },
+  {
+    "id": "health",
+    "grade": "s6",
+    "title": {
+      "en": "Who deserves credit for eradication?",
+      "zh-HK": "消滅天花的功勞應歸誰？",
+      "zh-CN": "消灭天花的功劳应归谁？"
+    },
+    "picture": "t11-source-806",
+    "map": "senior-health",
+    "citation": {
+      "en": "World Health Assembly, WHA33.3, 8 May 1980, and WHO history of smallpox eradication. Chronology summarised.",
+      "zh-HK": "世界衞生大會1980年5月8日WHA33.3決議及世衞消滅天花史，時序撮述。",
+      "zh-CN": "世界衞生大会1980年5月8日WHA33.3决议及世衞消灭天花史，时序撮述。"
+    },
+    "url": "https://www.who.int/health-topics/smallpox",
+    "document": {
+      "en": "1958 — Soviet proposal. 1967 — intensified WHO programme. 1975 — last naturally acquired case in Bangladesh. 1977 — last naturally acquired case worldwide, in Somalia. 1979 — global commission certified eradication. 1980 — World Health Assembly declaration.",
+      "zh-HK": "1958年：蘇聯建議。1967年：世衞加強計劃。1975年：孟加拉最後一宗自然感染。1977年：全球最後一宗自然感染，地點索馬里。1979年：全球委員會認證消滅天花。1980年：世界衞生大會宣布成果。",
+      "zh-CN": "1958年：苏联建议。1967年：世衞加强计划。1975年：孟加拉最后一宗自然感染。1977年：全球最后一宗自然感染，地点索马里。1979年：全球委员会认证消灭天花。1980年：世界衞生大会宣布成果。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What view of leadership does A promote? Use two details.",
+          "zh-HK": "A宣揚甚麼領導觀？用兩項細節說明。",
+          "zh-CN": "A宣扬甚么领导观？用两项细节说明。"
+        },
+        "model": {
+          "en": "Three former directors pose together beneath an institutional emblem. Their shared display of commemorative material suggests continuity and collective achievement over several administrations.",
+          "zh-HK": "三名前主管在機構徽號下合照，共同展示紀念品，突出多屆領導延續合作的集體成就。",
+          "zh-CN": "三名前主管在机构徽号下合照，共同展示纪念品，突出多届领导延续合作的集体成就。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use the group.",
+              "zh-HK": "引用人物組合。",
+              "zh-CN": "引用人物组合。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use a symbol or object.",
+              "zh-HK": "引用象徵或物件。",
+              "zh-CN": "引用象征或物件。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the impression.",
+              "zh-HK": "解釋觀感。",
+              "zh-CN": "解释观感。"
+            },
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B and C, explain why neither the 1975 nor the 1977 date was sufficient for an immediate global declaration.",
+          "zh-HK": "運用B及C解釋為何1975年及1977年均不足以即時宣布全球消滅天花。",
+          "zh-CN": "运用B及C解释为何1975年及1977年均不足以即时宣布全球消灭天花。"
+        },
+        "model": {
+          "en": "A last case in Bangladesh, represented by Dhaka, did not exclude cases in Somalia, represented by Mogadishu. Even after 1977 time was needed to check reports from different regions before the commission could certify global success in 1979.",
+          "zh-HK": "B以達卡代表孟加拉，該國最後一宗不排除摩加迪沙所在索馬里仍有病例。1977年後仍需時間核查各地報告，委員會才可在1979年認證全球成果。",
+          "zh-CN": "B以达卡代表孟加拉，该国最后一宗不排除摩加迪沙所在索马里仍有病例。1977年后仍需时间核查各地报告，委员会才可在1979年认证全球成果。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Distinguish national from worldwide coverage.",
+              "zh-HK": "區分國家與全球範圍。",
+              "zh-CN": "区分国家与全球范围。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain the verification interval.",
+              "zh-HK": "解釋核實所需時間。",
+              "zh-CN": "解释核实所需时间。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was the WHO the decisive factor in this success? Use A–C and your knowledge of international cooperation.",
+          "zh-HK": "世衞是否成功的決定性因素？據A至C及國際合作知識回答。",
+          "zh-CN": "世衞是否成功的决定性因素？据A至C及国际合作知识回答。"
+        },
+        "model": {
+          "en": "The WHO gave continuity across the leadership changes celebrated in A. Coordination from Geneva on B helped turn the proposal in C into a sustained global campaign. Certification provided a common standard that separate governments could scarcely supply alone. Yet cooperation depended on Soviet contributions, US finance and local staff able to reach isolated communities. The photograph omits them. Continuing problems with malaria despite WHO involvement show that leadership alone was insufficient. The WHO was decisive in coordinating and verifying a global result, while implementation depended on states and communities.",
+          "zh-HK": "A紀念歷任領導，反映世衞維持延續性。B中日內瓦的統籌使C的倡議成為持續全球運動。共同認證標準難由各國單獨提供。但合作依靠蘇聯貢獻、美國資金及能接觸偏遠社群的地方人員，照片卻沒有他們。世衞參與下瘧疾仍持續，顯示領導並不足夠。世衞在統籌認證上具決定性，執行卻依賴國家及社區。",
+          "zh-CN": "A纪念历任领导，反映世衞维持延续性。B中日内瓦的统筹使C的倡议成为持续全球运动。共同认证标准难由各国单独提供。但合作依靠苏联贡献、美国资金及能接触偏远社群的地方人员，照片却没有他们。世衞参与下疟疾仍持续，显示领导并不足够。世衞在统筹认证上具决定性，执行却依赖国家及社区。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain the perspective and omission in A.",
+              "zh-HK": "解釋A的角度及遺漏。",
+              "zh-CN": "解释A的角度及遗漏。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B and C to trace coordination.",
+              "zh-HK": "用B及C追溯統籌過程。",
+              "zh-CN": "用B及C追溯统筹过程。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a contribution outside WHO leadership.",
+              "zh-HK": "解釋世衞領導以外的貢獻。",
+              "zh-CN": "解释世衞领导以外的贡献。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Judge the relative importance using another case or criterion.",
+              "zh-HK": "以另一例或準則衡量相對重要性。",
+              "zh-CN": "以另一例或准则衡量相对重要性。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Three men pose below an emblem, displaying commemorative material.",
+      "zh-HK": "三名男子在徽號下合照，展示紀念品。",
+      "zh-CN": "三名男子在徽号下合照，展示纪念品。"
+    }
   }
 ]

@@ -2,9 +2,10 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import SourceCredit from '../components/SourceCredit.astro';
-import { getCurriculumTopic, picturesById, topicPath, uiText } from '../lib/data';
+import MapDrawing from '../components/MapDrawing.astro';
+import { getCurriculumTopic, topicPath, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
-import { guide, getPaper, getStudy, papers, studies } from '../lib/studies';
+import { guide, getStudy, papers, studies, essays, scope, strands, studyMap, studyPhoto, sourceLabel } from '../lib/studies';
 import type { Locale } from '../lib/types';
 interface Props { locale:Locale; id:string }
 const {locale,id} = Astro.props;
@@ -12,23 +13,26 @@ const t = (key:string) => uiText(key,locale);
 const base = import.meta.env.BASE_URL;
 const href = (path:string) => localeHref(locale,path,base);
 const unit = getStudy(id);
-const paper = getPaper(id);
-const picture = picturesById.get(paper.picture)!;
+const paper = papers.find(p=>p.id===id);
+const writing = essays.filter(e=>e.units.includes(id));
 const junior = papers.filter(p=>p.further===id).map(p=>p.id);
 const next = studies[studies.indexOf(unit)+1];
+const map = studyMap(unit.map);
+const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
 ---
 <Base {locale} current="senior" title={unit.title[locale]+' · '+t('seniorTitle')} description={unit.aim[locale]}>
   <Crumbs {locale} items={[{href:href('senior'),label:t('seniorTitle')},{label:unit.grade.toUpperCase()}]}/>
   <article>
-    <header>
-      <p class="kicker">{unit.grade.toUpperCase()} · {t('theme'+unit.theme)}</p>
-      <h1>{unit.title[locale]}</h1>
-      <p class="lede">{unit.aim[locale]}</p>
-      <p class="no-print"><a href={href('dbq/'+id)}>{t('dbqTry')} →</a></p>
-    </header>
+    <p class="kicker">{unit.grade.toUpperCase()} · {strands.get(unit.code)} {t('strand'+unit.code)} · {t(scope(unit))}</p>
+    <h1>{unit.title[locale]}</h1>
+    <p class="lede">{unit.aim[locale]}</p>
+    <nav class="no-print contents" aria-label={t('courseRead')}>
+      {unit.sections.map((s,i)=><a href={'#section-'+i}>{s.period}</a>)}
+      {writing.length>0 && <a href="#practice">{t('coursePractice')} ↓</a>}
+    </nav>
     <div class="layout">
       <div>
-        {unit.sections.map(s=><section>
+        {unit.sections.map((s,i)=><section id={'section-'+i}>
           <span class="kicker">{s.period}</span>
           <h2>{s.heading[locale]}</h2>
           <p>{s.body[locale]}</p>
@@ -36,39 +40,56 @@ const next = studies[studies.indexOf(unit)+1];
       </div>
       <aside>
         <figure>
-          <a href={base+picture.src}><img src={base+picture.src} width={picture.width} height={picture.height} alt={paper.description[locale]}/></a>
+          <h3 id="study-map-title">{map.title[locale]}</h3>
+          <MapDrawing {map} {locale} id="study-map"/>
+          <figcaption><small>{t('dbqMap')}</small></figcaption>
+        </figure>
+        <p class="prompt">{unit.visual[locale]}</p>
+        {images.map(picture=><figure>
+          <a href={base+picture.src} target="_blank" rel="noopener"><img src={base+picture.src} width={picture.width} height={picture.height} alt={picture.alt[locale]}/></a>
           <figcaption>
-            <strong>{picture.title[locale]}</strong>
-            <p>{picture.studyAnswer[locale]}</p>
+            <strong>{picture.title[locale]}</strong><br/>
             <small><SourceCredit {picture} {locale}/></small>
           </figcaption>
-        </figure>
+        </figure>)}
         {junior.length>0 && <div class="no-print">
           <h3>{t('juniorReview')}</h3>
           <ul>{junior.map(k=><li><a href={href(topicPath(k))}>{getCurriculumTopic(k).name[locale]}</a></li>)}</ul>
         </div>}
-        <a href={guide}>{t('seniorGuide')} ↗</a>
+        <a class="note" href={guide}>{t('seniorGuide')} ↗</a>
       </aside>
     </div>
-    <section class="task">
-      <p class="kicker">{t('dbqTitle')} · {unit.grade.toUpperCase()}</p>
-      <h2>{paper.title[locale]}</h2>
-      <p>{paper.parts[2].question[locale]}</p>
-      <a class="button" href={href('dbq/'+id)}>{t('dbqGo')} →</a>
-    </section>
+    {writing.length>0 && <section class="task" id="practice">
+      <p class="kicker">{t('coursePractice')} · {t(scope(unit))}</p>
+      {paper && <>
+        <h2>{t(sourceLabel(id))}</h2>
+        <a href={href('dbq/'+id)}>{paper.title[locale]} →</a>
+      </>}
+      <h2>{t('essayTitle')}</h2>
+      <ul>{writing.map(e=><li><a href={href('essays/'+e.id)}>{e.id.toUpperCase()} · {e.question[locale]} →</a></li>)}</ul>
+    </section>}
     <nav class="page-actions no-print">
-      <a href={href('senior')}>← {t('seniorTitle')}</a>
+      <a href={href('senior')+'#'+unit.grade}>← {t('seniorTitle')}</a>
       {next && <a href={href('senior/'+next.id)}>{next.grade.toUpperCase()} · {next.title[locale]} →</a>}
     </nav>
   </article>
 </Base>
 <style>
-.layout {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(1.2rem,5vw,4rem);margin:2rem 0}
-section {border-top:1px solid var(--line);padding-top:1.1rem}
-section h2 {margin:.3rem 0}
-figure {margin:0;background:var(--sheet);overflow-wrap:anywhere}
-figure img {width:100%;height:auto;display:block}
-figcaption {padding:1rem;font-size:1rem}
+.contents {display:flex;gap:.6rem 1rem;flex-wrap:wrap}
+.contents a {font-weight:bold}
+.layout {display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3rem);margin:2rem 0}
+section {border-top:1px solid var(--line);padding:1rem 0;scroll-margin-top:1rem}
+section h2 {margin:.3rem 0;font-size:1.55rem}
+section p {margin:.7rem 0;line-height:1.8}
+figure {margin:0 0 1.1rem;background:var(--sheet);overflow-wrap:anywhere;border:1px solid var(--line)}
+figure h3 {padding:.75rem;margin:0;font-size:1.2rem}
+figure img {width:100%;height:auto;max-height:20rem;object-fit:contain;display:block;background:#ebe4d8}
+figcaption {padding:.75rem;font-size:1rem}
+figure :global(.legend) {margin-inline:.75rem}
+.prompt {padding-inline-start:1rem;border-left:3px solid var(--brick)}
 .task {padding:1.25rem;background:var(--sheet);border-top:3px solid var(--brick)}
-@media(max-width:48rem){.layout{display:block}figure img{max-height:22rem;object-fit:contain}}
+.task h2 {margin-top:1rem}
+li {margin:.6rem 0}
+@media(max-width:48rem){.layout{display:block}}
+@media print{.layout{display:block}aside{display:grid;grid-template-columns:1fr 1fr;gap:1rem}figure img{max-height:6cm}}
 </style>

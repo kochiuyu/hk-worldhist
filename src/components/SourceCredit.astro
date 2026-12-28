@@ -1,6 +1,6 @@
 ---
 import type { PictureStudy, Locale } from '../lib/types';
-interface Props { picture: PictureStudy; locale: Locale }
+interface Props { picture: Pick<PictureStudy,'sourceUrl'|'licence'|'credit'|'recordDate'>; locale: Locale }
 const { picture, locale } = Astro.props;
 const cc = /^CC (BY(?:-SA)?) ([\d.]+)( IGO)?$/.exec(picture.licence);
 const licenceUrl = cc

@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import { essays, sets, framework } from '../lib/studies';
+import type { Locale } from '../lib/types';
+interface Props { locale: Locale }
+const {locale} = Astro.props;
+const t = (key:string) => uiText(key,locale);
+const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
+---
+<Base {locale} current="essays" title={t('essayTitle')} description={t('essayIntro')}>
+  <Crumbs {locale} items={[{href:href('senior'),label:t('seniorTitle')},{label:t('essays')}]}/>
+  <h1>{t('essayTitle')}</h1>
+  <p class="lede">{t('essayIntro')}</p>
+  <nav class="page-actions no-print">
+    {sets.map(set=><a class="button" href={'#'+set}>{t('essaySet')} {set.toUpperCase()}</a>)}
+    <button type="button" class="secondary" data-print>{t('essayPrint')}</button>
+  </nav>
+  {sets.map(set=><section id={set}>
+    <h2>{t('essaySet')} {set.toUpperCase()} <small> · {t('examTwo')}</small></h2>
+    <ol>
+      {essays.filter(e=>e.id.startsWith(set)).map(e=><li>
+        <a href={href('essays/'+e.id)}>{e.question[locale]} <span class="no-print">→</span></a>
+      </li>)}
+    </ol>
+  </section>)}
+  <p class="no-print"><a href={framework}>{t('framework')} ↗</a></p>
+</Base>
+<style>
+section {margin:2rem 0;scroll-margin:1rem}
+h2 small {font:1rem var(--sans);color:var(--muted)}
+ol {background:var(--sheet);padding:0 1.3rem 0 3rem;border-top:3px solid var(--brick)}
+li::marker {font:bold 1.2rem var(--serif);color:var(--brick)}
+li+li {border-top:1px solid var(--line)}
+li a {display:block;padding:1rem .65rem;font:600 1.2rem/1.5 var(--serif);text-decoration:none}
+li a:hover {text-decoration:underline}
+@media print {section+section {break-before:page}li a {font-size:12pt;padding-block:.75rem}}
+</style>

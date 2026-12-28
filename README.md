@@ -1,6 +1,6 @@
 # hk-worldhist
 
-Trilingual World History for Hong Kong schools. The twelve junior lessons follow the EDB 2019 *History Curriculum Guide (Secondary 1–3)*. Selected senior studies extend the course through S4–S6.
+Trilingual World History for Hong Kong schools. The twelve junior lessons follow the EDB 2019 *History Curriculum Guide (Secondary 1–3)*. The S4–S6 course covers the introduction and both themes in the senior History Curriculum and Assessment Guide.
 
 Live site: [https://kochiuyu.github.io/hk-worldhist/](https://kochiuyu.github.io/hk-worldhist/)
 
@@ -10,19 +10,42 @@ Live site: [https://kochiuyu.github.io/hk-worldhist/](https://kochiuyu.github.io
 
 ## Scope of this version
 
-- [21 data-based papers](https://kochiuyu.github.io/hk-worldhist/dbq/) with 63 written parts, model answers and per-criterion marks. Each paper uses a credited image, a schematic map and a cited document or data summary.
-- [Nine S4–S6 studies](https://kochiuyu.github.io/hk-worldhist/senior/) under the two senior curriculum themes. Year groupings suggest a reading order. These are original school exercises with suggested timings and marks, independent of official HKEAA examination papers.
+- [28 data-based papers](https://kochiuyu.github.io/hk-worldhist/dbq/) with 84 written parts, model answers and per-criterion marks. Each paper uses a credited image, a schematic map and a cited document or data summary.
+- [20 S4–S6 chapters](https://kochiuyu.github.io/hk-worldhist/senior/) with 103 dated sections, 40 pictures, 20 maps and visual comparison prompts. Year groupings suggest a reading order. These are original school exercises with suggested timings and marks, independent of official HKEAA examination papers.
+- [21 essay questions](https://kochiuyu.github.io/hk-worldhist/essays/) in three sets of seven. Each offers a model response, topic-specific marking guidance and a 20-mark self-assessment scheme.
 - Full site shell: home, S1–S3 guides, timeline, figures, glossary, revision hub
 - Complete S1 Topics 1–4, S2 Topics 5–8 and S3 Topics 9–12 notes, Natural Earth study maps, picture studies, comparison tables, diagrams, glossary, figures and quizzes
 - [Study library](https://kochiuyu.github.io/hk-worldhist/library/) with filters for grade, topic, resource type and keyword. Filter settings travel with the URL.
-- 324 images, 84 schematic study maps, 80 diagrams including chronological sequences, 157 historical profiles, 320 timeline entries and 408 topic glossary entries
+- 333 images, 95 schematic study maps, 80 diagrams including chronological sequences, 157 historical profiles, 320 timeline entries and 408 topic glossary entries
 - [14 written investigations](https://kochiuyu.github.io/hk-worldhist/library/?kind=inquiry) with suggested answers and marking guidance, plus 348 authored quiz questions and 1,112 revision questions derived from the lesson records
 
-Each topic has a self-check and a ten-question [event ordering exercise](https://kochiuyu.github.io/hk-worldhist/revision/order-human-needs/). The event groups in `src/lib/sequences.mjs` use timeline IDs in chronological order. The site varies their display order and shows the dated answer after marking.
+Each junior topic has a self-check and a ten-question [event ordering exercise](https://kochiuyu.github.io/hk-worldhist/revision/order-human-needs/). The event groups in `src/lib/sequences.mjs` use timeline IDs in chronological order. The site varies their display order and shows the dated answer after marking.
+
+## Senior scope and assessment
+
+The [course index](https://kochiuyu.github.io/hk-worldhist/senior/) links each syllabus section to its chapters. The guide covers the introduction and Themes A and B on pp. 8–14. The [HKEAA assessment frameworks](https://www.hkeaa.edu.hk/en/hkdse/assessment/assessment_framework/) for 2026–2029 specify two hours for compulsory data-based questions (60%) and 90 minutes for two essays chosen from seven (40%). Check the framework again when adding exam years.
+
+| Guide | Chapters |
+| --- | --- |
+| Introduction | Making of the modern world |
+| A (1) | Hong Kong institutions, international city |
+| A (2) | Late Qing through 1949, Mao era, reform and opening |
+| A (3)(i) | Japan before and during the war, recovery and regional relations |
+| A (3)(ii) | Decolonisation and ASEAN |
+| B (4)(i) | Pre-war rivalries and the July Crisis |
+| B (4)(ii) | Interwar diplomacy, world wars and peace settlements |
+| B (4)(iii)a | Cold War through 1991 |
+| B (4)(iii)b | Arab–Israeli conflict, Balkans, South Africa, UN peacemaking |
+| B (5)(i) | European reconstruction and integration |
+| B (5)(ii) | Population, food, environment, medicine, science and technology |
+
+A (3)(ii) and B (4)(iii)b are examined only in Paper 2. Two supplementary source exercises cover ASEAN and UN peacekeeping. The other 14 senior exercises use Paper 1 topics. Mark allocations, model answers and study sequence are editorial choices.
 
 ## Editing the textbook
 
 Edit the JSON files in `src/data/s1`, `src/data/s2` and `src/data/s3`. Older Python seed scripts predate the expansion and can overwrite it. Preserve IDs for saved revision progress and existing lesson links. Keep the English, Hong Kong Traditional Chinese and Simplified Chinese fields together. New Simplified Chinese passages used OpenCC conversion and need human editorial review.
+
+Edit `src/data/essays.json` for essays. Each ID identifies its set and number. The units array links to the chapters needed for preparation. Added photographs and map layers are in `src/data/senior-pictures.json` and `src/data/senior-maps.json`. They share the existing credit and SVG components. Coordinates correspond to the map bounds in `scripts/generate-maps.py`.
 
 Edit `src/data/dbq.json` for written practice and `src/data/senior.json` for senior readings. A junior paper uses its chapter ID and links to a senior reading through `further` and a localised comparison prompt in `bridge`. A senior paper shares its reading’s ID. Parts carry 3, 4 and 5 marks for junior practice or 3, 4 and 8 marks for senior practice. Identify translated extracts, summaries and teaching reconstructions clearly and cite the underlying source. A student can print a blank worksheet, a marking key or their own responses. The page totals self-awarded marks. It does not save responses or scores.
 
@@ -50,7 +73,7 @@ npm run preview
 `npm run check` validates trilingual data, curriculum metadata, cross-references and quiz integrity, then runs `astro check`. `npm run check:dist` verifies built routes, internal links, document language and landmarks.
 
 
-With the preview running, the optional Playwright for Python tests check map label collisions, source papers, print modes and senior pages in Chromium. Install Playwright and its Chromium browser first, or set `CHROMIUM_PATH` to a local executable. Change `SITE_ROOT` if the preview uses another port.
+With the preview running, the optional Playwright for Python tests check map label collisions, source papers, essays, print modes and senior pages in Chromium. Install Playwright and its Chromium browser first, or set `CHROMIUM_PATH` to a local executable. Change `SITE_ROOT` if the preview uses another port.
 
 ```bash
 SITE_ROOT=http://localhost:4321/hk-worldhist/ python scripts/check-maps.py

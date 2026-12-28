@@ -37,11 +37,13 @@ const quizzes = {
   ],
 };
 const pictures = [
+  ...JSON.parse(readFileSync('src/data/senior-pictures.json','utf8')),
   ...JSON.parse(readFileSync('src/data/s1/pictures.json', 'utf8')),
   ...JSON.parse(readFileSync('src/data/s2/pictures.json', 'utf8')),
   ...JSON.parse(readFileSync('src/data/s3/pictures.json', 'utf8')),
 ];
 const maps = [
+  ...JSON.parse(readFileSync('src/data/senior-maps.json','utf8')),
   ...JSON.parse(readFileSync('src/data/s1/maps.json', 'utf8')),
   ...JSON.parse(readFileSync('src/data/s2/maps.json', 'utf8')),
   ...JSON.parse(readFileSync('src/data/s3/maps.json', 'utf8')),
@@ -51,13 +53,15 @@ const s2Topics = curriculum.topics.filter((topic) => topic.grade === 's2' && top
 const s3Topics = curriculum.topics.filter((topic) => topic.grade === 's3' && topic.status === 'available');
 
 const papers = JSON.parse(readFileSync('src/data/dbq.json', 'utf8'));
+const essays = JSON.parse(readFileSync('src/data/essays.json', 'utf8'));
 const senior = JSON.parse(readFileSync('src/data/senior.json', 'utf8'));
 const localePrefixes = ['', 'zh-hk/', 'zh-cn/'];
 const expected = [];
 for (const prefix of localePrefixes) {
   expected.push(`${prefix}`);
   expected.push(prefix+'library/');
-  expected.push(prefix+'dbq/', prefix+'senior/');
+  expected.push(prefix+'dbq/', prefix+'senior/', prefix+'essays/');
+  for (const essay of essays) expected.push(prefix+'essays/'+essay.id+'/');
   for (const paper of papers) expected.push(prefix+'dbq/'+paper.id+'/');
   for (const study of senior) expected.push(prefix+'senior/'+study.id+'/');
   expected.push(`${prefix}s1/`);

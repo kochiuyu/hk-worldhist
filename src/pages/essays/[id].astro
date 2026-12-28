@@ -1,0 +1,9 @@
+---
+import Essay from '../../views/Essay.astro';
+import { essays } from '../../lib/studies';
+
+export function getStaticPaths() {
+  return essays.map(item => ({ params: { id: item.id } }));
+}
+---
+<Essay locale="en" id={Astro.params.id!} />

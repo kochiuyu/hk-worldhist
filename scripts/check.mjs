@@ -725,24 +725,57 @@ for (const chapter of chapters) {
 }
 const studies = readJson('src/data/senior.json');
 const papers = readJson('src/data/dbq.json');
+const essays = readJson('src/data/essays.json');
+const seniorPhotos = readJson('src/data/senior-pictures.json');
+const seniorMaps = readJson('src/data/senior-maps.json');
+const coursePhotoIds = new Set([...photos, ...seniorPhotos].map(p=>p.id));
+const courseMapIds = new Set([...atlas, ...seniorMaps].map(m=>m.id));
+if (coursePhotoIds.size !== photos.length + seniorPhotos.length || courseMapIds.size !== atlas.length + seniorMaps.length) fail('Duplicate senior media ID');
+for (const p of seniorPhotos) {
+  if (!isLocalized(p.title) || !isLocalized(p.alt) || !p.credit || !p.licence || !p.sourceUrl.startsWith('https://') ||
+      !(p.width>0 && p.height>0) || !existsSync(join('public',p.src))) fail('Invalid senior image '+p.id);
+}
+for (const m of seniorMaps) {
+  if (!isLocalized(m.title) || !existsSync(join('public/maps',m.base+'.svg')) || m.points.length<3 ||
+      m.points.some(p=>!isLocalized(p.label) || !(p.x>0 && p.x<400 && p.y>0 && p.y<310))) fail('Invalid senior map '+m.id);
+}
+walkLocalized(essays,'essays');
+for (const set of ['a','b','c']) {
+  for (let n=1; n<=7; n++) {
+    if (!essays.some(e=>e.id===set+n)) fail('Missing essay '+set+n);
+  }
+}
+for (const e of essays) {
+  if (!/^[abc][1-7]$/.test(e.id) || !e.units.length || e.units.some(key=>!studies.some(s=>s.id===key)) ||
+      !['question','evidence','analysis'].every(k=>isLocalized(e[k])) ||
+      e.model.length<3 || !e.model.every(isLocalized)) fail('Invalid essay '+e.id);
+}
+const codes = ['I','A1','A2','A3i','A3ii','B4i','B4ii','B4iiia','B4iiib','B5i','B5ii'];
+for (const code of codes) {
+  if (!studies.some(s=>s.code===code) || !isLocalized(ui['strand'+code])) fail('Missing syllabus strand '+code);
+}
 walkLocalized(studies, 'senior');
 walkLocalized(papers, 'dbq');
-for (const rows of [studies, papers]) {
+for (const rows of [studies, papers, essays]) {
   if (new Set(rows.map(row=>row.id)).size !== rows.length) fail('Duplicate study or paper ID');
 }
 for (const grade of ['s4','s5','s6']) {
   if (!studies.some(s=>s.grade===grade)) fail('Missing studies for '+grade);
 }
 for (const study of studies) {
-  if (!/^s[456]$/.test(study.grade) || !['A','B'].includes(study.theme) ||
-      !isLocalized(study.title) || !isLocalized(study.aim) || study.sections.length < 3 ||
+  if (!/^s[456]$/.test(study.grade) || !codes.includes(study.code) || study.code[0]!==study.theme ||
+      !coursePhotoIds.has(study.picture) || !coursePhotoIds.has(study.second) || study.picture===study.second ||
+      !courseMapIds.has(study.map) || !isLocalized(study.visual) ||
+      !isLocalized(study.title) || !isLocalized(study.aim) || study.sections.length < 4 ||
       study.sections.some(s=>!s.period || !isLocalized(s.heading) || !isLocalized(s.body))) {
     fail('Incomplete senior study '+study.id);
   }
-  if (!papers.some(p=>p.further===study.id)) fail('Missing junior link to '+study.id);
+  if (study.code!=='I' && !essays.some(e=>e.units.includes(study.id))) fail('Missing essay for '+study.id);
 }
 const courses = [...curriculum.topics, ...studies];
 for (const topic of courses) {
+  // The introduction and the two essay-only strands do not require source papers.
+  if (['I','A3ii','B4iiib'].includes(topic.code)) continue;
   if (!papers.some(p=>p.id===topic.id && p.grade===topic.grade)) fail('Missing source paper for '+topic.id);
 }
 for (const paper of papers) {
@@ -751,9 +784,13 @@ for (const paper of papers) {
       (junior ? !isLocalized(paper.bridge) || !studies.some(s=>s.id===paper.further) : !!paper.further)) {
     fail('Invalid level or study link for '+paper.id);
   }
-  if (!photos.some(p=>p.id===paper.picture) || !atlas.some(m=>m.id===paper.map) ||
+  if (!coursePhotoIds.has(paper.picture) || !courseMapIds.has(paper.map) ||
       !['title','description','citation','document'].every(k=>isLocalized(paper[k])) ||
       (paper.url && !paper.url.startsWith('https://'))) fail('Invalid sources for '+paper.id);
+  if (paper.table && (!paper.table.headings.every(isLocalized) || !paper.table.rows.length ||
+      paper.table.rows.some(row=>row.length!==paper.table.headings.length || row.some(n=>!Number.isFinite(Number(n)))))) {
+    fail('Invalid data table in '+paper.id);
+  }
   const totals = [3, 4, junior ? 5 : 8];
   if (paper.parts.length !== totals.length) fail('Missing question in '+paper.id);
   paper.parts.forEach((part,i)=>{
@@ -762,7 +799,7 @@ for (const paper of papers) {
         part.criteria.reduce((sum,c)=>sum+c.marks,0) !== totals[i]) fail('Invalid marking scheme '+paper.id+' part '+(i+1));
   });
 }
-console.log(`Source practice covers ${papers.length} papers, ${papers.flatMap(p=>p.parts).length} marked parts and ${studies.length} senior studies.`);
+console.log(`Source practice covers ${papers.length} papers, ${papers.flatMap(p=>p.parts).length} marked parts, ${essays.length} essays and ${studies.length} senior studies.`);
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);

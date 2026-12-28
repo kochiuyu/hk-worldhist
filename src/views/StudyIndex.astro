@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
-import { picturesById, uiText } from '../lib/data';
+import ExamGuide from '../components/ExamGuide.astro';
+import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
-import { guide, papers, studies, total } from '../lib/studies';
+import { papers, studies, total, scope, strands, studyPhoto, sourceLabel } from '../lib/studies';
 import type { Locale } from '../lib/types';
 interface Props {locale:Locale; section:'dbq'|'senior'}
 const {locale,section} = Astro.props;
@@ -19,25 +20,46 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
   <Crumbs {locale} items={[{label:heading}]} />
   <h1>{heading}</h1>
   <p class="lede">{intro}</p>
-  <p><a href={href(senior?'dbq':'senior')}>{t(senior?'dbqTitle':'seniorTitle')} →</a></p>
+  {senior ? <ExamGuide {locale}/> : <div class="page-actions">
+    <a href={href('senior')}>{t('seniorTitle')} →</a>
+    <a href={href('essays')}>{t('essayTitle')} →</a>
+  </div>}
+  {senior && <details class="outline">
+    <summary>{t('courseOutline')}</summary>
+    {[...strands].map(([code,label])=><>
+      {(code==='A1' || code==='B4i') && <h2>{t('theme'+code[0])}</h2>}
+      <div>
+      <b>{label} {t('strand'+code)}</b>
+      <ul>{studies.filter(s=>s.code===code).map(s=><li>
+        <a href={href('senior/'+s.id)}>{s.title[locale]}</a>
+      </li>)}</ul>
+    </div></>)}
+  </details>}
   <nav class="jump no-print" aria-label={heading}>
     {grades.map(g=><a href={'#'+g}>{g.toUpperCase()}</a>)}
   </nav>
   {grades.map(grade=>{
-    const entries = papers.filter(p=>p.grade===grade);
+    const entries = (senior ? studies : papers).filter(p=>p.grade===grade);
     return <section id={grade}>
-      <h2>{grade.toUpperCase()} <small> / {entries[0].further?t('dbqGrade'):t('dbqStep')}</small></h2>
+      <h2>{grade.toUpperCase()} <small> / {t(senior ? 'year'+grade[1] : grade < 's4' ? 'dbqGrade' : 'dbqTitle')}</small></h2>
+      {!senior && grade==='s4' && <p class="note">{t('examOneInfo')} {t('examTwoInfo')}</p>}
       <ul class="shelf">
         {entries.map(p=>{
-          const study=studies.find(s=>s.id===p.id);
-          const photo=picturesById.get(p.picture)!;
+          const photo=studyPhoto(p.picture);
           return <li>
             <a class="study" href={href(section+'/'+p.id)}>
               <img loading="lazy" alt="" src={base+photo.src} width={photo.width} height={photo.height}/>
               <div>
-                <span class="kicker">{senior && study ? t('theme'+study.theme) : total(p)+' '+t('dbqMark')+' · '+(study?30:20)+' '+t('dbqTime')}</span>
-                <h3>{senior && study ? study.title[locale] : p.title[locale]}</h3>
-                {senior && study && <p>{study.aim[locale]}</p>}
+                {'code' in p ? <>
+                  <span class="kicker">{strands.get(p.code)} {t('strand'+p.code)}</span>
+                  <h3>{p.title[locale]}</h3>
+                  <p>{p.aim[locale]}</p>
+                  <strong>{t(scope(p))}</strong>
+                </> : <>
+                  <span class="kicker">{total(p)} {t('dbqMark')} · {p.further?20:30} {t('dbqTime')}</span>
+                  <h3>{p.title[locale]}</h3>
+                  {sourceLabel(p.id)==='extraSource' && <strong>{t('extraSource')}</strong>}
+                </>}
               </div>
             </a>
           </li>
@@ -45,12 +67,18 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
       </ul>
     </section>
   })}
-  <p class="note"><a href={guide}>{t('seniorGuide')} ↗</a></p>
 </Base>
 <style>
+.outline {margin-top:1.5rem;background:var(--sheet);padding:.2rem 1rem;border:1px solid var(--line)}
+.outline summary {padding:.65rem 0;cursor:pointer;font-weight:bold;color:var(--teal)}
+.outline div {display:grid;grid-template-columns:1fr 2fr;gap:.5rem;border-top:1px solid var(--line);padding:.7rem 0}
+.outline ul {padding-left:1.3rem;margin:0}
+.outline li+li {margin-top:.45rem}
+@media (max-width:42rem) {.outline div {grid-template-columns:1fr}}
 .jump {display:flex;flex-wrap:wrap;gap:.55rem;margin:1.5rem 0}
 .jump a {padding:.6rem 1.1rem;background:var(--teal);color:white;text-decoration:none;font-weight:bold}
 .jump a:hover {background:var(--brick)}
+strong {display:block;color:var(--brick);font-size:.9rem;margin-top:.6rem}
 h2 small {font:500 1rem var(--sans);color:var(--muted)}
 .shelf {padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.15rem}
 .study {display:block;background:var(--sheet);border:1px solid var(--line);height:100%;text-decoration:none}

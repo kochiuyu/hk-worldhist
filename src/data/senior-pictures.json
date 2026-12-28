@@ -1,0 +1,173 @@
+[
+  {
+    "id": "march",
+    "src": "history/senior-march.jpg",
+    "width": 960,
+    "height": 578,
+    "credit": "Unknown photographer",
+    "title": {
+      "en": "4 May 1919 in Beijing",
+      "zh-HK": "1919年5月4日的北京",
+      "zh-CN": "1919年5月4日的北京"
+    },
+    "alt": {
+      "en": "Crowds carrying long banners fill the space before Tiananmen.",
+      "zh-HK": "天安門前人群聚集，手持長條橫額。",
+      "zh-CN": "天安门前人群聚集，手持长条横额。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_protestors_march_against_the_Treaty_of_Versailles_%28May_4%2C_1919%29.jpg"
+  },
+  {
+    "id": "boycott",
+    "src": "history/senior-boycott.jpg",
+    "width": 960,
+    "height": 555,
+    "credit": "Tsinghua University",
+    "title": {
+      "en": "Burning Japanese goods at Tsinghua, 1919",
+      "zh-HK": "清華學生焚燒日貨，1919年",
+      "zh-CN": "清华学生焚烧日货，1919年"
+    },
+    "alt": {
+      "en": "A large circle of people surrounds a smoking pile on open ground.",
+      "zh-HK": "空地上一大群人圍成圓圈，中央物件冒煙。",
+      "zh-CN": "空地上一大群人围成圆圈，中央物件冒烟。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burn_Japanese_goods%2C_Tsinghua_School%2C_1919.jpg"
+  },
+  {
+    "id": "canteen",
+    "src": "history/senior-canteen.jpg",
+    "width": 960,
+    "height": 998,
+    "credit": "Unknown photographer",
+    "title": {
+      "en": "Communal dining, 1958",
+      "zh-HK": "公共食堂，1958年",
+      "zh-CN": "公共食堂，1958年"
+    },
+    "alt": {
+      "en": "People eat in groups along rows of tables, with dishes shared between them.",
+      "zh-HK": "人們沿一排排桌子圍坐，共享桌上的菜餚。",
+      "zh-CN": "人们沿一排排桌子围坐，共享桌上的菜肴。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:People%27s_commone_canteen3.jpg"
+  },
+  {
+    "id": "steel",
+    "src": "history/senior-steel.jpg",
+    "width": 960,
+    "height": 1346,
+    "credit": "Unknown photographer",
+    "title": {
+      "en": "Backyard furnaces, 1958",
+      "zh-HK": "土法煉鋼，1958年",
+      "zh-CN": "土法炼钢，1958年"
+    },
+    "alt": {
+      "en": "Small furnaces stand in repeated lines with workers between them.",
+      "zh-HK": "一排排小熔爐之間有工人工作。",
+      "zh-CN": "一排排小熔炉之间有工人工作。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Backyard_furnace4.jpg"
+  },
+  {
+    "id": "ginza",
+    "src": "history/senior-ginza.jpg",
+    "width": 960,
+    "height": 1455,
+    "credit": "Wilford Peloquin",
+    "title": {
+      "en": "Ginza, Tokyo, 1971",
+      "zh-HK": "東京銀座，1971年",
+      "zh-CN": "东京银座，1971年"
+    },
+    "alt": {
+      "en": "Illuminated advertising signs rise above a busy street at night.",
+      "zh-HK": "入夜後繁忙的街道上方有許多發光廣告牌。",
+      "zh-CN": "入夜后繁忙的街道上方有许多发光广告牌。"
+    },
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:842b_Ginza%2C_Tokyo%2C_Japan_1971_%2851421452983%29.jpg"
+  },
+  {
+    "id": "segregation",
+    "src": "history/senior-segregation.jpg",
+    "width": 960,
+    "height": 643,
+    "credit": "Ernest Cole",
+    "title": {
+      "en": "South Africa before 1972",
+      "zh-HK": "1972年前的南非",
+      "zh-CN": "1972年前的南非"
+    },
+    "alt": {
+      "en": "English and Afrikaans signs divide access to a footbridge according to racial classification.",
+      "zh-HK": "英語及南非荷蘭語標牌按種族分類劃分行人天橋入口。",
+      "zh-CN": "英语及南非荷兰语标牌按种族分类划分行人天桥入口。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apartheid-signs-trainstation.jpg"
+  },
+  {
+    "id": "camp",
+    "src": "history/senior-camp.jpg",
+    "width": 960,
+    "height": 530,
+    "credit": "US government",
+    "title": {
+      "en": "Camp David talks, September 1978",
+      "zh-HK": "戴維營會談，1978年9月",
+      "zh-CN": "戴维营会谈，1978年9月"
+    },
+    "alt": {
+      "en": "Sadat and Begin shake hands with Carter standing between them.",
+      "zh-HK": "薩達特與貝京握手，卡特站在兩人之間。",
+      "zh-CN": "萨达特与贝京握手，卡特站在两人之间。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camp_David%2C_Menachem_Begin%2C_Anwar_Sadat%2C_1978.jpg"
+  },
+  {
+    "id": "dayton",
+    "src": "history/senior-dayton.jpg",
+    "width": 960,
+    "height": 636,
+    "credit": "Brian Schlumbohm / US Air Force",
+    "title": {
+      "en": "Dayton negotiations, November 1995",
+      "zh-HK": "代頓談判，1995年11月",
+      "zh-CN": "代顿谈判，1995年11月"
+    },
+    "alt": {
+      "en": "Delegates sit at a long table during the initialling ceremony.",
+      "zh-HK": "代表在草簽儀式上沿長桌就座。",
+      "zh-CN": "代表在草签仪式上沿长桌就座。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DaytonAgreement.jpg"
+  },
+  {
+    "id": "earth",
+    "src": "history/senior-earth.jpg",
+    "width": 960,
+    "height": 960,
+    "credit": "Harrison Schmitt / Apollo 17, NASA",
+    "title": {
+      "en": "Earth seen from Apollo 17, December 1972",
+      "zh-HK": "太陽神十七號拍攝的地球，1972年12月",
+      "zh-CN": "太阳神十七号拍摄的地球，1972年12月"
+    },
+    "alt": {
+      "en": "Cloud bands stretch over oceans and southern Africa. Antarctica appears beneath them.",
+      "zh-HK": "雲帶橫跨海洋及非洲南部，下方可見南極洲。",
+      "zh-CN": "云带横跨海洋及非洲南部，下方可见南极洲。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble%2C_AS17-148-22727.jpg"
+  }
+]

@@ -6,18 +6,19 @@ from playwright.sync_api import sync_playwright
 
 base = environ.get('SITE_ROOT', 'http://localhost:4321/hk-worldhist/').rstrip('/') + '/'
 papers = json.loads(Path('src/data/dbq.json').read_text())
+essays = json.loads(Path("src/data/essays.json").read_text())
 units = json.loads(Path('src/data/senior.json').read_text())
 
 
-def check_print(page):
+def check_print(page, count=3):
     page.evaluate('window.print=()=>{}')
     page.locator('summary').first.click()
     page.locator('textarea').first.fill('Student draft <1>')
     for mode in ('paper', 'key', 'responses'):
         page.locator('[data-output=' + mode + ']').click()
         page.emulate_media(media='print')
-        assert page.locator('.scheme:visible').count() == (3 if mode == 'key' else 0)
-        assert page.locator('.writing:visible').count() == (3 if mode == 'paper' else 0)
+        assert page.locator('.scheme:visible').count() == (count if mode == 'key' else 0)
+        assert page.locator('.writing:visible').count() == (count if mode == 'paper' else 0)
         assert ('Student draft <1>' in page.locator('body').inner_text()) == (mode == 'responses')
         page.evaluate('window.dispatchEvent(new Event("afterprint"))')
         page.emulate_media(media='screen')
@@ -41,7 +42,13 @@ with sync_playwright() as playwright:
             for row in rows:
                 page.goto(url + row['id'] + '/')
                 assert page.locator('h1').inner_text() == row['title'][lang]
-                assert page.locator('figure img').evaluate('img=>img.naturalWidth>0')
+                assert page.locator('figure img').evaluate_all('imgs=>imgs.length && imgs.every(img=>img.naturalWidth>0)')
+                if section == 'senior':
+                    assert page.locator('figure img').count() == 2
+                    assert page.locator('figure svg').count() == 1
+                    assert page.locator('.layout section').count() == len(row['sections'])
+                    if row['code'] != 'I':
+                        assert page.locator('#practice a[href*="/essays/"]').count() > 0
                 if section == 'dbq':
                     page.wait_for_selector('output:visible')
                     assert page.locator('textarea').count() == 3
@@ -68,6 +75,24 @@ with sync_playwright() as playwright:
                     assert page.locator('[data-total]').inner_text() == ('12' if 'further' in row else '15')
                     assert page.locator('.scheme:visible').count() == 3
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), page.url
+        page.goto(base + prefix + 'essays/')
+        assert page.locator('section ol li').count() == len(essays)
+        for essay in essays:
+            page.goto(base + prefix + 'essays/' + essay['id'] + '/')
+            assert page.locator('h1').inner_text() == essay['question'][lang]
+            assert not page.locator('details[open]').count()
+            if essay['id'] == 'a1':
+                check_print(page, 1)
+            else:
+                page.locator('summary').click()
+            assert page.locator('.scheme > p:not(.note)').count() == len(essay['model'])
+            assert page.locator('select:visible').count() == 4
+            page.locator('select').evaluate_all('''sels=>sels.forEach(s=>{
+                s.selectedIndex = s.length-1;
+                s.dispatchEvent(new Event('change'));
+            })''')
+            assert page.locator('output b').inner_text() == '20'
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), page.url
         page.goto(base + prefix + 's1/human-needs/')
         assert page.locator('#senior-reading a').get_attribute('href').endswith('/senior/europe/')
         assert page.locator('.lesson header a[href$="/dbq/human-needs/"]').count() == 1

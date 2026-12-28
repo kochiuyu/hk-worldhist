@@ -1,0 +1,770 @@
+[
+  {
+    "id": "senior-origins",
+    "base": "colonial-world",
+    "title": {
+      "en": "Trade and naval access",
+      "zh-HK": "貿易與海軍據點",
+      "zh-CN": "贸易与海军据点"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "London",
+          "zh-HK": "倫敦",
+          "zh-CN": "伦敦"
+        },
+        "x": 185.6,
+        "y": 31.9,
+        "dx": -9,
+        "dy": 5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Mumbai",
+          "zh-HK": "孟買",
+          "zh-CN": "孟买"
+        },
+        "x": 289.8,
+        "y": 130.4,
+        "dx": -10,
+        "dy": 6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Yokohama",
+          "zh-HK": "橫濱",
+          "zh-CN": "横滨"
+        },
+        "x": 385.2,
+        "y": 80.7,
+        "dx": -10,
+        "dy": -8
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Singapore",
+          "zh-HK": "新加坡",
+          "zh-CN": "新加坡"
+        },
+        "x": 334.0,
+        "y": 184.3,
+        "dx": -10,
+        "dy": 17
+      }
+    ]
+  },
+  {
+    "id": "senior-civic",
+    "base": "hong-kong",
+    "title": {
+      "en": "Centres of government and district life",
+      "zh-HK": "管治與地區生活",
+      "zh-CN": "管治与地区生活"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Central",
+          "zh-HK": "中環",
+          "zh-CN": "中环"
+        },
+        "x": 215.9,
+        "y": 216.3,
+        "dx": -10,
+        "dy": 13
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Sha Tin",
+          "zh-HK": "沙田",
+          "zh-CN": "沙田"
+        },
+        "x": 234.9,
+        "y": 144.2,
+        "dx": 10,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Yuen Long",
+          "zh-HK": "元朗",
+          "zh-CN": "元朗"
+        },
+        "x": 133.3,
+        "y": 97.3,
+        "dx": -9,
+        "dy": -7
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Kwun Tong",
+          "zh-HK": "觀塘",
+          "zh-CN": "观塘"
+        },
+        "x": 257.8,
+        "y": 193.2,
+        "dx": 10,
+        "dy": 8
+      }
+    ]
+  },
+  {
+    "id": "senior-republic",
+    "base": "china",
+    "title": {
+      "en": "Centres of protest and government",
+      "zh-HK": "抗議與管治中心",
+      "zh-CN": "抗议与管治中心"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Beijing",
+          "zh-HK": "北京",
+          "zh-CN": "北京"
+        },
+        "x": 209.2,
+        "y": 104.4,
+        "dx": -10,
+        "dy": -5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Qingdao",
+          "zh-HK": "青島",
+          "zh-CN": "青岛"
+        },
+        "x": 250.1,
+        "y": 143.9,
+        "dx": 10,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Wuchang",
+          "zh-HK": "武昌",
+          "zh-CN": "武昌"
+        },
+        "x": 187.9,
+        "y": 201.0,
+        "dx": -10,
+        "dy": 5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Nanjing",
+          "zh-HK": "南京",
+          "zh-CN": "南京"
+        },
+        "x": 233.8,
+        "y": 185.4,
+        "dx": 10,
+        "dy": 0
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Shanghai",
+          "zh-HK": "上海",
+          "zh-CN": "上海"
+        },
+        "x": 261.2,
+        "y": 194.0,
+        "dx": 10,
+        "dy": 15
+      }
+    ]
+  },
+  {
+    "id": "senior-mao",
+    "base": "china",
+    "title": {
+      "en": "Heavy industry and the countryside",
+      "zh-HK": "重工業與農村",
+      "zh-CN": "重工业与农村"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Anshan",
+          "zh-HK": "鞍山",
+          "zh-CN": "鞍山"
+        },
+        "x": 276.8,
+        "y": 91.9,
+        "dx": -10,
+        "dy": -8
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Wuhan",
+          "zh-HK": "武漢",
+          "zh-CN": "武汉"
+        },
+        "x": 187.8,
+        "y": 200.6,
+        "dx": 10,
+        "dy": 14
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Xinyang",
+          "zh-HK": "信陽",
+          "zh-CN": "信阳"
+        },
+        "x": 185.5,
+        "y": 184.5,
+        "dx": -10,
+        "dy": 0
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Beijing",
+          "zh-HK": "北京",
+          "zh-CN": "北京"
+        },
+        "x": 209.2,
+        "y": 104.4,
+        "dx": -10,
+        "dy": 6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Daqing",
+          "zh-HK": "大慶",
+          "zh-CN": "大庆"
+        },
+        "x": 297.4,
+        "y": 35.3,
+        "dx": -10,
+        "dy": 0
+      }
+    ]
+  },
+  {
+    "id": "senior-growth",
+    "base": "japan",
+    "title": {
+      "en": "Japan’s Pacific industrial belt",
+      "zh-HK": "日本太平洋工業帶",
+      "zh-CN": "日本太平洋工业带"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Tokyo",
+          "zh-HK": "東京",
+          "zh-CN": "东京"
+        },
+        "x": 285.3,
+        "y": 151.1,
+        "dx": 11,
+        "dy": -4
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Nagoya",
+          "zh-HK": "名古屋",
+          "zh-CN": "名古屋"
+        },
+        "x": 234.7,
+        "y": 161.6,
+        "dx": -9,
+        "dy": -14
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Osaka",
+          "zh-HK": "大阪",
+          "zh-CN": "大阪"
+        },
+        "x": 209.1,
+        "y": 171.7,
+        "dx": -9,
+        "dy": 15
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Busan",
+          "zh-HK": "釜山",
+          "zh-CN": "釜山"
+        },
+        "x": 92.4,
+        "y": 161.6,
+        "dx": -9,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Kitakyushu",
+          "zh-HK": "北九州",
+          "zh-CN": "北九州"
+        },
+        "x": 125.1,
+        "y": 188.5,
+        "dx": 8,
+        "dy": 19
+      }
+    ]
+  },
+  {
+    "id": "senior-wars",
+    "base": "wwii-europe",
+    "title": {
+      "en": "Wartime diplomacy and occupation",
+      "zh-HK": "戰時外交與佔領",
+      "zh-CN": "战时外交与占领"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Yalta",
+          "zh-HK": "雅爾塔",
+          "zh-CN": "雅尔塔"
+        },
+        "x": 307.8,
+        "y": 193.8,
+        "dx": 10,
+        "dy": 8
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Potsdam",
+          "zh-HK": "波茨坦",
+          "zh-CN": "波茨坦"
+        },
+        "x": 167.1,
+        "y": 106.3,
+        "dx": -10,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Warsaw",
+          "zh-HK": "華沙",
+          "zh-CN": "华沙"
+        },
+        "x": 220.1,
+        "y": 108.2,
+        "dx": 10,
+        "dy": 10
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Vienna",
+          "zh-HK": "維也納",
+          "zh-CN": "维也纳"
+        },
+        "x": 189.1,
+        "y": 152.7,
+        "dx": -10,
+        "dy": 7
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Moscow",
+          "zh-HK": "莫斯科",
+          "zh-CN": "莫斯科"
+        },
+        "x": 330.8,
+        "y": 69.2,
+        "dx": -10,
+        "dy": -6
+      }
+    ]
+  },
+  {
+    "id": "senior-middle",
+    "base": "levant",
+    "title": {
+      "en": "War and negotiation in the eastern Mediterranean",
+      "zh-HK": "東地中海的戰爭與談判",
+      "zh-CN": "东地中海的战争与谈判"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Cairo",
+          "zh-HK": "開羅",
+          "zh-CN": "开罗"
+        },
+        "x": 121.1,
+        "y": 196.1,
+        "dx": -10,
+        "dy": 7
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Suez",
+          "zh-HK": "蘇伊士",
+          "zh-CN": "苏伊士"
+        },
+        "x": 158.6,
+        "y": 198.1,
+        "dx": 10,
+        "dy": 18
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Gaza",
+          "zh-HK": "加沙",
+          "zh-CN": "加沙"
+        },
+        "x": 213.1,
+        "y": 155.0,
+        "dx": -10,
+        "dy": -5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Jerusalem",
+          "zh-HK": "耶路撒冷",
+          "zh-CN": "耶路撒冷"
+        },
+        "x": 234.6,
+        "y": 147.4,
+        "dx": 10,
+        "dy": 8
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Damascus",
+          "zh-HK": "大馬士革",
+          "zh-CN": "大马士革"
+        },
+        "x": 265.4,
+        "y": 98.4,
+        "dx": 10,
+        "dy": 2
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Beirut",
+          "zh-HK": "貝魯特",
+          "zh-CN": "贝鲁特"
+        },
+        "x": 242.9,
+        "y": 87.6,
+        "dx": -10,
+        "dy": -6
+      }
+    ]
+  },
+  {
+    "id": "senior-balkans",
+    "base": "adriatic",
+    "title": {
+      "en": "The break-up of Yugoslavia",
+      "zh-HK": "南斯拉夫解體",
+      "zh-CN": "南斯拉夫解体"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Zagreb",
+          "zh-HK": "薩格勒布",
+          "zh-CN": "萨格勒布"
+        },
+        "x": 122.5,
+        "y": 84.9,
+        "dx": -10,
+        "dy": 6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Belgrade",
+          "zh-HK": "貝爾格萊德",
+          "zh-CN": "贝尔格莱德"
+        },
+        "x": 260.3,
+        "y": 123.6,
+        "dx": 10,
+        "dy": -7
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Sarajevo",
+          "zh-HK": "薩拉熱窩",
+          "zh-CN": "萨拉热窝"
+        },
+        "x": 197.2,
+        "y": 160.4,
+        "dx": -10,
+        "dy": 9
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Srebrenica",
+          "zh-HK": "斯雷布雷尼察",
+          "zh-CN": "斯雷布雷尼察"
+        },
+        "x": 224.6,
+        "y": 150.7,
+        "dx": 10,
+        "dy": 9
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Pristina",
+          "zh-HK": "普里什蒂納",
+          "zh-CN": "普里什蒂纳"
+        },
+        "x": 281.8,
+        "y": 206.9,
+        "dx": 10,
+        "dy": 8
+      }
+    ]
+  },
+  {
+    "id": "senior-africa",
+    "base": "southern",
+    "title": {
+      "en": "Resistance in South Africa",
+      "zh-HK": "南非的反抗運動",
+      "zh-CN": "南非的反抗运动"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Cape Town",
+          "zh-HK": "開普敦",
+          "zh-CN": "开普敦"
+        },
+        "x": 80.4,
+        "y": 267.0,
+        "dx": 10,
+        "dy": -4
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Soweto",
+          "zh-HK": "索韋托",
+          "zh-CN": "索韦托"
+        },
+        "x": 252.0,
+        "y": 108.5,
+        "dx": -10,
+        "dy": -9
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Sharpeville",
+          "zh-HK": "沙佩維爾",
+          "zh-CN": "沙佩维尔"
+        },
+        "x": 252.2,
+        "y": 117.6,
+        "dx": -10,
+        "dy": 17
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Pretoria",
+          "zh-HK": "比勒陀利亞",
+          "zh-CN": "比勒陀利亚"
+        },
+        "x": 258.0,
+        "y": 98.2,
+        "dx": 10,
+        "dy": -6
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Durban",
+          "zh-HK": "德班",
+          "zh-CN": "德班"
+        },
+        "x": 309.5,
+        "y": 183.1,
+        "dx": 10,
+        "dy": 3
+      }
+    ]
+  },
+  {
+    "id": "senior-planet",
+    "base": "international-orgs",
+    "title": {
+      "en": "Environmental negotiations",
+      "zh-HK": "環境談判",
+      "zh-CN": "环境谈判"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Stockholm",
+          "zh-HK": "斯德哥爾摩",
+          "zh-CN": "斯德哥尔摩"
+        },
+        "x": 211.5,
+        "y": 8.1,
+        "dx": 0,
+        "dy": 22
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Montreal",
+          "zh-HK": "蒙特利爾",
+          "zh-CN": "蒙特利尔"
+        },
+        "x": 80.6,
+        "y": 50.1,
+        "dx": -8,
+        "dy": 5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Rio",
+          "zh-HK": "里約熱內盧",
+          "zh-CN": "里约热内卢"
+        },
+        "x": 124.0,
+        "y": 258.1,
+        "dx": 10,
+        "dy": 7
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Kyoto",
+          "zh-HK": "京都",
+          "zh-CN": "京都"
+        },
+        "x": 379.7,
+        "y": 82.0,
+        "dx": -10,
+        "dy": 5
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Cairo",
+          "zh-HK": "開羅",
+          "zh-CN": "开罗"
+        },
+        "x": 230.3,
+        "y": 97.1,
+        "dx": 10,
+        "dy": 5
+      }
+    ]
+  },
+  {
+    "id": "senior-health",
+    "base": "international-orgs",
+    "title": {
+      "en": "Science, health and international exchange",
+      "zh-HK": "科學、衞生與國際交流",
+      "zh-CN": "科学、衞生与国际交流"
+    },
+    "paths": [],
+    "points": [
+      {
+        "type": "site",
+        "label": {
+          "en": "Geneva",
+          "zh-HK": "日內瓦",
+          "zh-CN": "日内瓦"
+        },
+        "x": 194.5,
+        "y": 48.0,
+        "dx": -10,
+        "dy": 3
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Dhaka",
+          "zh-HK": "達卡",
+          "zh-CN": "达卡"
+        },
+        "x": 314.9,
+        "y": 116.1,
+        "dx": 10,
+        "dy": 0
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Mogadishu",
+          "zh-HK": "摩加迪沙",
+          "zh-CN": "摩加迪沙"
+        },
+        "x": 250.5,
+        "y": 182.2,
+        "dx": -10,
+        "dy": 12
+      },
+      {
+        "type": "site",
+        "label": {
+          "en": "Atlanta",
+          "zh-HK": "亞特蘭大",
+          "zh-CN": "亚特兰大"
+        },
+        "x": 65.2,
+        "y": 85.9,
+        "dx": 10,
+        "dy": 15
+      }
+    ]
+  }
+]

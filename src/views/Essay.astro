@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import PaperTools from '../components/PaperTools.astro';
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import { essays, getStudy } from '../lib/studies';
+import type { Locale } from '../lib/types';
+interface Props { locale: Locale; id:string }
+const { locale,id } = Astro.props;
+const t = (key:string) => uiText(key,locale);
+const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
+const item = essays.find(e=>e.id===id)!;
+const criteria = [
+  {title:t('essayFocus'), text:t('essayFocusText'), marks:4},
+  {title:t('essayEvidence'), text:item.evidence[locale], marks:6},
+  {title:t('essayAnalysis'), text:item.analysis[locale], marks:6},
+  {title:t('essayJudgement'), text:t('essayJudgeText'), marks:4}
+];
+const back = href('essays')+'#'+id[0];
+---
+<Base {locale} current="essays" title={id.toUpperCase()+' · '+item.question[locale]} description={t('essayIntro')}>
+  <Crumbs {locale} items={[{href:back,label:t('essayTitle')},{label:id.toUpperCase()}]}/>
+  <article data-paper>
+    <p class="kicker">{id.toUpperCase()} · {t('dbqNotice')} · 20 {t('dbqMark')} · 45 {t('dbqTime')}</p>
+    <h1 id="question">{item.question[locale]}</h1>
+    <PaperTools {locale}/>
+    <section class="part">
+      <h2 class="no-print">{t('essayWrite')}</h2>
+      <p class="note no-print">{t('dbqPrivacy')}</p>
+      <textarea class="no-print" rows="15" autocomplete="off" aria-labelledby="question" placeholder={t('dbqDraft')}></textarea>
+      <div class="writing" aria-hidden="true">{Array.from({length:44},()=><div></div>)}</div>
+      <p class="response-copy"></p>
+      <details>
+        <summary>{t('dbqShow')}</summary>
+        <div class="scheme">
+          <h2>{t('dbqModel')}</h2>
+          {item.model.map(p=><p>{p[locale]}</p>)}
+          <h2>{t('dbqScheme')}</h2>
+          <p class="note">{t('essayBands')}</p>
+          {criteria.map(c=><label>
+            <span><b>{c.title} ({c.marks})</b><br/>{c.text}</span>
+            <select class="no-print" hidden>
+              {Array.from({length:c.marks+1},(_,m)=><option value={m}>{m} / {c.marks}</option>)}
+            </select>
+          </label>)}
+          <output class="no-print" hidden>{t('dbqScore')} <b>0</b> / 20</output>
+        </div>
+      </details>
+    </section>
+    <section class="no-print">
+      <h2>{t('essayReview')}</h2>
+      <ul>{item.units.map(key=><li><a href={href('senior/'+key)}>{getStudy(key).title[locale]} →</a></li>)}</ul>
+      <a href={back}>← {t('essaySet')} {id[0].toUpperCase()}</a>
+    </section>
+  </article>
+</Base>
+<style>
+article {max-width:52rem;margin:auto}
+h1 {font-size:clamp(1.55rem,3.2vw,2.3rem)}
+textarea {font:inherit;width:100%;padding:1rem;background:var(--sheet);border:1px solid var(--muted);resize:vertical}
+summary {cursor:pointer;font-weight:bold;color:var(--teal);padding:.8rem 0}
+.scheme {background:var(--sheet);border-left:3px solid var(--brick);padding:1.3rem}
+h2 {font-size:1.45rem}
+.scheme h2:first-child {margin:0}
+label {display:flex;align-items:center;justify-content:space-between;padding:1rem 0;gap:1rem;border-top:1px solid var(--line)}
+select {font:inherit;padding:.3rem}
+output {display:block;text-align:right;font-weight:bold;color:var(--brick)}
+.writing,.response-copy {display:none}
+@media print {
+  summary,article:not([data-mode="key"]) details {display:none!important}
+  .scheme {padding:0;border:0}
+  .scheme h2 {break-after:avoid}
+  label {break-inside:avoid;padding:.5rem 0}
+  [data-mode="responses"] .response-copy {display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+  article:not([data-mode]) .writing,[data-mode="paper"] .writing {display:block}
+  .writing div {height:1cm;border-bottom:1px solid #aaa;break-inside:avoid}
+}
+</style>

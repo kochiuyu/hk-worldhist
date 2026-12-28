@@ -66,3 +66,12 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Added three suggested studies per senior year. Theme A covers Hong Kong, China, Japan and Southeast Asia. Theme B covers the July Crisis, Versailles, Cuba, European integration and UN peacekeeping. Readers can move between junior chapters, senior studies and practice. Further reading within a junior chapter now opens on request.
 - The new papers reuse 21 credited images and existing schematic maps. Six include short document extracts and context. Other written sources provide summaries or data. The year groups and assessments are editorial suggestions. These studies cover selected topics and do not define the current public examination syllabus. Simplified Chinese uses OpenCC conversion and needs editorial review.
 - Checked the three language versions in Chromium at desktop, tablet and mobile sizes. Checked the printed English question and marking versions of every paper for missing or exposed answers. The build generated 868 pages, including 96 new routes.
+
+## HKDSE History course and essay practice
+
+- Expanded the nine studies to 20 chapters with 103 dated sections, including introductory background and all strands in the History Curriculum and Assessment Guide, pp. 8–14. The index includes the syllabus numbers and a suggested S4–S6 sequence.
+- Checked the HKEAA History assessment frameworks for 2026, 2027, 2028 and 2029. The index flags Paper 2-only content. The ASEAN and comparative peacekeeping source exercises remain available as enrichment.
+- Added nine credited images and eleven locator maps, including five additional Natural Earth base regions. Each senior chapter includes two images, a map and a comparison prompt.
+- Added seven data-based exercises with model answers and individual marks. The senior total is 16 exercises with 48 parts. The 12 junior exercises remain available.
+- Added 21 essay questions in three sets of seven, each with a model argument and a suggested 20-mark scheme. The model answers are concise examples. Other reasoned answers can earn credit. Individual scores and drafts stay on the page until navigation or reload.
+- Checked 988 pages and 46,750 links to sections. Tested the three languages in Chromium, including answer disclosure, scoring, source zoom, printed versions and small screens. Inspected map labels and checked 74 English senior worksheet and key PDFs. Simplified Chinese uses OpenCC and still needs independent editorial review.

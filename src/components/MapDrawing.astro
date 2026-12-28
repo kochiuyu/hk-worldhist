@@ -4,7 +4,10 @@ import type { Locale, StudyMap } from '../lib/types';
 
 interface Props {
   locale: Locale;
-  map: StudyMap;
+  map: Pick<StudyMap,'base'|'paths'> & {
+    points: Array<Omit<StudyMap['points'][number],'type'> & {type:string}>;
+    reading?: StudyMap['reading'];
+  };
   id: string;
   recall?: boolean;
   preview?: boolean;
@@ -19,7 +22,7 @@ const legend: Record<string, string> = {
 };
 ---
 <svg viewBox="0 0 400 310" role="img" aria-labelledby={`${id}-title`} aria-describedby={`${id}-description`}>
-  <desc id={`${id}-description`}>{map.points.map((point) => point.label[locale]).join(' · ')} {map.reading[locale]}</desc>
+  <desc id={`${id}-description`}>{map.points.map((point) => point.label[locale]).join(' · ')} {map.reading?.[locale]}</desc>
   <defs>
     <marker id={`${id}-move`} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
       <path d="M0 0L10 5L0 10L2 5Z" fill="#a23827" />

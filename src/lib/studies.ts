@@ -1,5 +1,9 @@
 import papersData from '../data/dbq.json';
 import seniorData from '../data/senior.json';
+import essaysData from '../data/essays.json';
+import maps from '../data/senior-maps.json';
+import pictures from '../data/senior-pictures.json';
+import { mapsById, picturesById } from './data';
 import type { Localized } from './types';
 
 export const studies = seniorData;
@@ -25,3 +29,40 @@ export function marks(part: {criteria: {text: Localized; marks: number}[]}) {
 export function total(paper: typeof papers[number]) {
   return paper.parts.reduce((sum, part) => sum + marks(part), 0);
 }
+
+export const framework = 'https://www.hkeaa.edu.hk/en/hkdse/assessment/assessment_framework/';
+export const essays = essaysData;
+export const sets = ['a', 'b', 'c'];
+export function scope(unit: typeof studies[number]) {
+  if (unit.code === 'I') return 'scopeI';
+  if (unit.id === 'peacekeeping') return 'scopeExtra';
+  return ['A3ii','B4iiib'].includes(unit.code) ? 'scopeEssay' : 'scopeBoth';
+}
+export function sourceLabel(id: string) {
+  const unit = studies.find(s => s.id === id);
+  return unit && scope(unit) !== 'scopeBoth' ? 'extraSource' : 'dbqTitle';
+}
+export function studyPhoto(id: string) {
+  const photo = pictures.find(p => p.id === id) ?? picturesById.get(id);
+  if (!photo) throw new Error('Missing photograph ' + id);
+  return photo;
+}
+export function studyMap(id: string) {
+  const map = maps.find(m => m.id === id) ?? mapsById.get(id);
+  if (!map) throw new Error('Missing map ' + id);
+  return map;
+}
+
+export const strands = new Map([
+  ['I', ''],
+  ['A1', 'A (1)'],
+  ['A2', 'A (2)'],
+  ['A3i', 'A (3)(i)'],
+  ['A3ii', 'A (3)(ii)'],
+  ['B4i', 'B (4)(i)'],
+  ['B4ii', 'B (4)(ii)'],
+  ['B4iiia', 'B (4)(iii)a'],
+  ['B4iiib', 'B (4)(iii)b'],
+  ['B5i', 'B (5)(i)'],
+  ['B5ii', 'B (5)(ii)'],
+]);

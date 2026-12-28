@@ -19,6 +19,12 @@ SOURCES = {
 }
 
 MAPS = {
+    "china": {"west": 96, "east": 135, "north": 50, "south": 20, "land": "50m-land", "rivers": []},
+    "japan": {"west": 124, "east": 146, "north": 43, "south": 28, "land": "50m-land", "rivers": []},
+    "levant": {"west": 27, "east": 41, "north": 37, "south": 26, "land": "50m-land", "rivers": []},
+    "adriatic": {"west": 12, "east": 25, "north": 48, "south": 40, "land": "50m-land", "rivers": []},
+    "southern": {"west": 14, "east": 36, "north": -21, "south": -36, "land": "50m-land", "rivers": []},
+
     "hk-stone-age": {"west": 113.82, "east": 114.45, "north": 22.58, "south": 22.15, "land": "10m-land", "rivers": []},
     "hong-kong": {"west": 113.82, "east": 114.45, "north": 22.58, "south": 22.15, "land": "10m-land", "rivers": []},
     "rivers": {

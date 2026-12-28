@@ -1,0 +1,31 @@
+---
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import { framework, guide } from '../lib/studies';
+import type { Locale } from '../lib/types';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = (key:string) => uiText(key,locale);
+const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
+---
+<div class="exam-guide">
+  <div>
+    <h2>{t('examOne')}</h2>
+    <p>{t('examOneInfo')}</p>
+    <a href={href('dbq')+'#s4'}>{t('dbqTitle')} →</a>
+  </div>
+  <div>
+    <h2>{t('examTwo')}</h2>
+    <p>{t('examTwoInfo')}</p>
+    <a href={href('essays')}>{t('essays')} →</a>
+  </div>
+</div>
+<p class="note"><a href={guide}>{t('seniorGuide')} ↗</a> · <a href={framework}>{t('framework')} ↗</a></p>
+<style>
+.exam-guide {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem}
+.exam-guide div {padding:1rem 1.2rem;background:var(--sheet);border-top:4px solid var(--teal)}
+.exam-guide div+div {border-color:var(--brick)}
+h2 {font-size:1.4rem;margin:0}
+p {font-size:1rem;margin:.6rem 0}
+a {font-weight:600}
+</style>

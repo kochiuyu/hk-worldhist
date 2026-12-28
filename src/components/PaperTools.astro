@@ -1,0 +1,51 @@
+---
+import { uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+interface Props { locale:Locale }
+const { locale } = Astro.props;
+const t = (key:string) => uiText(key,locale);
+---
+    <nav class="tools no-print" hidden>
+      <button type="button" data-output="paper">{t('dbqPaper')}</button>
+      <button type="button" class="secondary" data-output="key">{t('dbqKey')}</button>
+      <button type="button" class="secondary" data-output="responses">{t('dbqCopy')}</button>
+    </nav>
+<script>
+  const paper = document.querySelector<HTMLElement>('[data-paper]')!;
+  const output = paper.querySelector('output')!;
+  const selectors = [...paper.querySelectorAll('select')];
+  function score() {
+    output.querySelector('b')!.textContent = String(selectors.reduce((sum,s)=>sum+Number(s.value),0));
+  }
+  output.hidden = false;
+  selectors.forEach(s=>{s.hidden=false;s.addEventListener('change',score)});
+  window.addEventListener('pageshow',score);
+  // A normal browser print is a blank student paper, even after revealing answers.
+  paper.querySelector<HTMLElement>('.tools')!.hidden = false;
+  const answers = [...paper.querySelectorAll('details')];
+  let wasClosed: HTMLDetailsElement[] = [];
+  paper.querySelectorAll<HTMLButtonElement>('[data-output]').forEach(button=>{
+    button.addEventListener('click',()=>{
+      paper.dataset.mode=button.dataset.output;
+      if (paper.dataset.mode==='key') {
+        wasClosed=answers.filter(d=>!d.open);
+        wasClosed.forEach(d=>d.open=true);
+      }
+      if (paper.dataset.mode==='responses') {
+        paper.querySelectorAll('.part').forEach(part=>{
+          part.querySelector('.response-copy')!.textContent=part.querySelector('textarea')!.value;
+        });
+      }
+      window.print();
+    });
+  });
+  window.addEventListener('afterprint',()=>{
+    wasClosed.forEach(d=>d.open=false);
+    wasClosed=[];
+    delete paper.dataset.mode;
+  });
+</script>
+<style>
+.tools {display:flex;gap:.55rem;align-items:center;flex-wrap:wrap}
+.tools button {font-size:.96rem}
+</style>
