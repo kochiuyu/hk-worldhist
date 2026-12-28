@@ -1,0 +1,86 @@
+---
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import { getStudy, scope, studies } from '../lib/studies';
+import { lessons, pathFor } from '../lib/textbook';
+import type { Locale, Localized } from '../lib/types';
+interface Props {locale: Locale}
+const { locale } = Astro.props;
+const t=(key:string)=>uiText(key,locale);
+const href=(path:string)=>localeHref(locale,path,import.meta.env.BASE_URL);
+const keywords=(parts:Localized[])=>parts.flatMap(p=>Object.values(p)).join(' ');
+---
+<details id="study-index" class="no-print">
+  <summary>{t('bookSearch')} · {lessons.length}</summary>
+  <form hidden>
+    <label>{t('bookKeywords')}
+      <input type="search" placeholder={t('bookExample')} autocomplete="off"/>
+    </label>
+    <label>{t('synthFilter')}
+      <select>
+        <option value="">{t('synthAll')}</option>
+        {studies.map(unit=><option value={unit.id}>{unit.grade.toUpperCase()} · {unit.title[locale]}</option>)}
+      </select>
+    </label>
+    <button type="reset" class="secondary">{t('bookReset')}</button>
+  </form>
+  <p role="status">{t('bookFound')} · <b>{lessons.length}</b> / {lessons.length}</p>
+  <p hidden class="none">{t('bookNothing')}</p>
+  <ul>
+    {lessons.map(item=>{
+      const unit=getStudy(item.unit);
+      const terms=keywords([unit.title,item.question,...item.topics,...item.images.map(p=>p.title)]);
+      return <li data-unit={unit.id} data-terms={terms}>
+        <small>{unit.grade.toUpperCase()} · {unit.title[locale]} · {t(scope(unit))}</small>
+        <a href={href(pathFor(item))}>{item.question[locale]}</a>
+        <span>{item.topics.map((v,i)=>item.dates[i]+' '+v[locale]).join(' · ')}</span>
+        <a class="practice" href={href(pathFor(item))+'#exercise'}>{t('bookExercises')} →</a>
+      </li>
+    })}
+  </ul>
+</details>
+<script>
+  const panel=document.querySelector<HTMLDetailsElement>('#study-index');
+  if (panel) {
+    const form=panel.querySelector('form')!;
+    const search=form.querySelector('input')!;
+    const chapter=form.querySelector('select')!;
+    const count=panel.querySelector('b')!;
+    const empty=panel.querySelector<HTMLElement>('.none')!;
+    const tidy=(s:string)=>s.toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'');
+    const entries=Array.from(panel.querySelectorAll('li'),li=>({
+      li, text:tidy(li.dataset.terms+' '+li.textContent)
+    }));
+    const update=()=>{
+      let visible=0;
+      const words=tidy(search.value.trim()).split(/\s+/);
+      for (const {li,text} of entries) {
+        li.hidden=!!(chapter.value && chapter.value!==li.dataset.unit) || !words.every(word=>text.includes(word));
+        if (!li.hidden) visible++;
+      }
+      empty.hidden=visible>0;
+      count.textContent=String(visible);
+    };
+    form.hidden=false;
+    form.addEventListener('input',update);
+    form.addEventListener('submit',event=>event.preventDefault());
+    form.addEventListener('reset',()=>requestAnimationFrame(update));
+    const reveal=()=>{if(location.hash==='#study-index')panel.open=true;};
+    reveal();
+    window.addEventListener('hashchange',reveal);
+    window.addEventListener('pageshow',update);
+  }
+</script>
+<style>
+details {background:var(--sheet);border-top:3px solid var(--brick);padding:0 1rem;scroll-margin:1rem}
+summary {cursor:pointer;padding:.85rem 0;font-weight:bold;color:var(--teal)}
+form:not([hidden]) {display:flex;gap:1rem;align-items:end;flex-wrap:wrap;padding-top:.65rem}
+label {flex:1 1 19rem;min-width:0;font-size:.95rem;font-weight:bold}
+input,select {width:100%;display:block;margin-top:.45rem;font:inherit;font-weight:400;color:inherit;padding:.6rem;background:var(--sheet);border:1px solid var(--muted)}
+ul {list-style:none;margin:0;padding:0}
+li {padding:1rem 0;border-top:1px solid var(--line)}
+small,span {font-size:.9rem;display:block}
+small {color:var(--brick);font-weight:600}
+a {font:700 1.2rem/1.45 var(--serif);display:inline-block;margin:.3rem 0}
+.practice {font:600 .96rem var(--sans)}
+</style>

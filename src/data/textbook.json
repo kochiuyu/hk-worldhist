@@ -121,7 +121,20 @@
           8000000
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How far can the replica explain the exchange shown beside it?",
+        "zh-HK": "船舶複製品能在多大程度上解釋旁圖的交流？",
+        "zh-CN": "船舶复制品能在多大程度上解释旁图的交流？"
+      },
+      "answer": {
+        "en": "A reconstructed hull suggests how cargo could cross oceans. The chart identifies what travelled. Neither tells how frequently ships sailed or who controlled the cargo. Port manifests could test both.",
+        "zh-HK": "重建船身說明遠洋載貨的可能，圖表列出運送物。兩者均未說航班頻率及誰控制貨物，可查港口貨單。",
+        "zh-CN": "重建船身说明远洋载货的可能，图表列出运送物。两者均未说航班频率及谁控制货物，可查港口货单。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "origins-2",
@@ -249,7 +262,20 @@
           10750000
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Which image better establishes an official demand, and which conveys a memory of resistance?",
+        "zh-HK": "哪幅圖較能確立官方要求，哪幅呈現抵抗的記憶？",
+        "zh-CN": "哪幅图较能确立官方要求，哪幅呈现抵抗的记忆？"
+      },
+      "answer": {
+        "en": "The notice communicates a tax measure to people expected to comply. The artist chooses how to represent a crowd and a fortress. Compare eyewitness accounts before accepting the scene as a record of individual actions.",
+        "zh-HK": "告示向須遵守者傳達稅務措施。畫家選擇如何描繪群眾及堡壘。須先對照目擊記錄才可據圖斷定個別行動。",
+        "zh-CN": "告示向须遵守者传达税务措施。画家选择如何描绘群众及堡垒。须先对照目击记录才可据图断定个别行动。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "origins-3",
@@ -377,7 +403,20 @@
           4584
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Do the pictures establish that machinery immediately displaced skilled workers?",
+        "zh-HK": "圖片能否證明機器立即取代熟練工人？",
+        "zh-CN": "图片能否证明机器立即取代熟练工人？"
+      },
+      "answer": {
+        "en": "The handloom print records skilled work and the railway shows mechanised transport. The technologies served different tasks. Compare dated weaving payrolls to discover when handloom employment declined.",
+        "zh-HK": "手織機版畫呈現技工工作，鐵路顯示運輸機械化。兩者功能不同。可比較歷年織布工資冊查手織就業何時下降。",
+        "zh-CN": "手织机版画呈现技工工作，铁路显示运输机械化。两者功能不同。可比较历年织布工资册查手织就业何时下降。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "origins-4",
@@ -489,7 +528,20 @@
           44416502
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How could the origin of each picture bias a comparison of military strength?",
+        "zh-HK": "兩圖的來源如何令軍力比較有偏差？",
+        "zh-CN": "两图的来源如何令军力比较有偏差？"
+      },
+      "answer": {
+        "en": "A victorious British view selects Chinese losses, while a formal portrait associates Japan’s monarch with command. Neither measures readiness. Fleet inspections could reveal equipment and training behind those impressions.",
+        "zh-HK": "英方勝利圖選取中國損失，正式肖像則把日本君主與指揮相連。兩者不量度戰備，可查艦隊檢閱紀錄了解裝備和訓練。",
+        "zh-CN": "英方胜利图选取中国损失，正式肖像则把日本君主与指挥相连。两者不量度战备，可查舰队检阅纪录了解装备和训练。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "origins-5",
@@ -617,7 +669,20 @@
           9451620
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Whose agency is easiest to overlook if these images illustrate European expansion?",
+        "zh-HK": "用這些圖片說明歐洲擴張，最易忽略誰的主動作用？",
+        "zh-CN": "用这些图片说明欧洲扩张，最易忽略谁的主动作用？"
+      },
+      "answer": {
+        "en": "Printed acts foreground diplomatic authors and the missionary scene foregrounds a European speaker. African rulers and listeners could negotiate or resist. Local correspondence would recover some of their choices.",
+        "zh-HK": "印行文件突出外交起草人，傳教圖突出歐洲講者。非洲統治者和聽眾可談判或抗拒。當地書信可追查其選擇。",
+        "zh-CN": "印行文件突出外交起草人，传教图突出欧洲讲者。非洲统治者和听众可谈判或抗拒。当地书信可追查其选择。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "civic-1",
@@ -729,7 +794,20 @@
           715930
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can either building establish who had a vote before 1941?",
+        "zh-HK": "兩座建築能否確立1941年前誰有投票權？",
+        "zh-CN": "两座建筑能否确立1941年前谁有投票权？"
+      },
+      "answer": {
+        "en": "The legislative use shown began decades later. City Hall illustrates municipal provision, which could benefit non-voters. A pre-war electoral register and qualification rules would identify actual access.",
+        "zh-HK": "圖中立法用途始於數十年後。大會堂反映市政服務，非選民也可受惠。須查戰前選民冊和資格規則。",
+        "zh-CN": "图中立法用途始于数十年后。大会堂反映市政服务，非选民也可受惠。须查战前选民册和资格规则。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "civic-2",
@@ -835,7 +913,20 @@
           196669
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How representative is this pair of the wartime experiences of ordinary residents?",
+        "zh-HK": "這組圖片多能代表普通居民的戰時經歷？",
+        "zh-CN": "这组图片多能代表普通居民的战时经历？"
+      },
+      "answer": {
+        "en": "The detention singles out European bankers and the liberation view privileges a public occasion. Chinese households managing shortages are missing. Ration records and family diaries could fill that gap.",
+        "zh-HK": "拘留圖聚焦歐洲銀行家，重光圖強調公開場合。未見華人家庭如何應付短缺。配給紀錄與家庭日記可補充。",
+        "zh-CN": "拘留图聚焦欧洲银行家，重光图强调公开场合。未见华人家庭如何应付短缺。配给纪录与家庭日记可补充。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "civic-3",
@@ -947,7 +1038,20 @@
           9602
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does putting the police scene beside the ICAC office demonstrate a chain of causation?",
+        "zh-HK": "把警民場面與廉署辦公室並列能否證明因果關係？",
+        "zh-CN": "把警民场面与廉署办公室并列能否证明因果关系？"
+      },
+      "answer": {
+        "en": "The scene records police presence during disorder. The building shows a later institution existed. Linking them requires evidence that reformers themselves connected the two, such as the 1973 debates about police corruption.",
+        "zh-HK": "場面記錄騷動中有警察，建築顯示後來有機構。須查改革者是否把兩者聯繫，例如1973年警隊貪污辯論。",
+        "zh-CN": "场面记录骚动中有警察，建筑显示后来有机构。须查改革者是否把两者联系，例如1973年警队贪污辩论。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "civic-4",
@@ -1059,7 +1163,20 @@
           398703
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Explain two ways the pictures could mislead a pupil studying the 1991 elections.",
+        "zh-HK": "解釋兩圖可能怎樣誤導研究1991年選舉的同學。",
+        "zh-CN": "解释两图可能怎样误导研究1991年选举的同学。"
+      },
+      "answer": {
+        "en": "The publicity concerns a different elected body and dates from 2015. The later photograph identifies a successful candidate but says nothing about his 1991 electorate. Check constituency results and contemporary campaign leaflets.",
+        "zh-HK": "宣傳品屬另一機構且來自2015年。後來照片可辨認當選者，卻未交代1991年選民。應查選區結果及當年傳單。",
+        "zh-CN": "宣传品属另一机构且来自2015年。后来照片可辨认当选者，却未交代1991年选民。应查选区结果及当年传单。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "civic-5",
@@ -1171,7 +1288,20 @@
           4311
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does the photograph of two officials establish the terms of the New Territories lease?",
+        "zh-HK": "兩名官員的照片能否確定新界租約條款？",
+        "zh-CN": "两名官员的照片能否确定新界租约条款？"
+      },
+      "answer": {
+        "en": "The meeting in 1900 followed the 1898 agreement. It records interaction after the lease, while the Beijing venue relates to a different negotiation. Examine the original convention for the duration and territory.",
+        "zh-HK": "1900年會面在1898年協議後，僅記錄租借後交往。北京會場屬另一次談判。須查原約年期及範圍。",
+        "zh-CN": "1900年会面在1898年协议后，仅记录租借后交往。北京会场属另一次谈判。须查原约年期及范围。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "housing-1",
@@ -1283,7 +1413,20 @@
           482831090
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Which picture better supports a claim about organised labour in the 1920s?",
+        "zh-HK": "哪張圖較能支持關於1920年代工人組織的論點？",
+        "zh-CN": "哪张图较能支持关于1920年代工人组织的论点？"
+      },
+      "answer": {
+        "en": "The strike participants directly document collective action. A factory estate shows a later concentration of workplaces. Check union membership and relief accounts before judging how widely the strike was supported.",
+        "zh-HK": "罷工者直接反映集體行動。工廠大廈顯示後來工場集中。評估罷工支持度前須查工會會員與救濟帳目。",
+        "zh-CN": "罢工者直接反映集体行动。工厂大厦显示后来工场集中。评估罢工支持度前须查工会会员与救济帐目。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "housing-2",
@@ -1395,7 +1538,20 @@
           15841
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can a skyline prove that industry disappeared from Hong Kong?",
+        "zh-HK": "天際線能否證明香港工業消失？",
+        "zh-CN": "天际线能否证明香港工业消失？"
+      },
+      "answer": {
+        "en": "The harbour view selects valuable waterfront land long after relocation. Kwun Tong illustrates a different district and function. Compare industrial floor space and employment by district over time to distinguish relocation from disappearance.",
+        "zh-HK": "海港圖選取遷廠多年後的昂貴海旁。觀塘顯示另一地區和用途。比較歷年分區工業樓面及就業可辨遷移或消失。",
+        "zh-CN": "海港图选取迁厂多年后的昂贵海旁。观塘显示另一地区和用途。比较历年分区工业楼面及就业可辨迁移或消失。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "housing-3",
@@ -1507,7 +1663,20 @@
           2437496
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does the estate photograph prove that the fire victims received better homes?",
+        "zh-HK": "屋邨照片能否證明災民獲得更佳居所？",
+        "zh-CN": "屋邨照片能否证明灾民获得更佳居所？"
+      },
+      "answer": {
+        "en": "The fire documents an immediate loss and the estate shows a form of provision elsewhere. Neither follows a household. Rehousing lists and floor plans could identify recipients and space per person.",
+        "zh-HK": "火災記錄即時損失，屋邨顯示另一地方的供應形式。兩者未追蹤家庭。安置名冊與平面圖可查受惠者及人均空間。",
+        "zh-CN": "火灾记录即时损失，屋邨显示另一地方的供应形式。两者未追踪家庭。安置名册与平面图可查受惠者及人均空间。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "housing-4",
@@ -1619,7 +1788,20 @@
           362275
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What is wrong with dating a shift in commuting from these two images alone?",
+        "zh-HK": "只據兩圖判斷通勤轉變時間有何問題？",
+        "zh-CN": "只据两图判断通勤转变时间有何问题？"
+      },
+      "answer": {
+        "en": "A surviving pier gives no opening or closure trend. The Airport Express served a later market than the first urban railway. Compare annual ferry and urban rail ridership on competing routes.",
+        "zh-HK": "仍存碼頭未見興衰趨勢。機場快綫服務較早期市區鐵路更後的市場。可比較競爭路線歷年渡輪與鐵路客量。",
+        "zh-CN": "仍存码头未见兴衰趋势。机场快线服务较早期市区铁路更后的市场。可比较竞争路线历年渡轮与铁路客量。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "housing-5",
@@ -1731,7 +1913,20 @@
           34868
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Would these images be enough for a history of audiences before 1997?",
+        "zh-HK": "研究1997年前觀眾，這些圖像是否足夠？",
+        "zh-CN": "研究1997年前观众，这些图像是否足够？"
+      },
+      "answer": {
+        "en": "The portrait identifies a producer and the concert records performers in 2007. Neither measures earlier audience choices. Ticket returns and record sales by language could reveal changing preferences.",
+        "zh-HK": "肖像識別製片者，演唱會記錄2007年歌手，均未量度早期觀眾選擇。可按語言查票房及唱片銷量。",
+        "zh-CN": "肖像识别制片者，演唱会记录2007年歌手，均未量度早期观众选择。可按语言查票房及唱片销量。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "republic-1",
@@ -1843,7 +2038,20 @@
           56328237
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can an assembly photograph establish that reformers supported revolution?",
+        "zh-HK": "議會照片能否證明改革者支持革命？",
+        "zh-CN": "议会照片能否证明改革者支持革命？"
+      },
+      "answer": {
+        "en": "The assembly shows participation within Qing institutions. A revolutionary image records a challenge to those institutions. Compare membership lists with signatories of provincial declarations to trace any movement between camps.",
+        "zh-HK": "議會顯示有人參與清朝制度，革命圖呈現挑戰。以議員名單對照各省獨立宣言署名，可追查轉向。",
+        "zh-CN": "议会显示有人参与清朝制度，革命图呈现挑战。以议员名单对照各省独立宣言署名，可追查转向。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "republic-2",
@@ -1955,7 +2163,20 @@
           85188053
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How do uniform and drill create an impression of authority? What remains uncertain?",
+        "zh-HK": "制服及操練如何營造權威感？哪些仍未能確定？",
+        "zh-CN": "制服及操练如何营造权威感？哪些仍未能确定？"
+      },
+      "answer": {
+        "en": "Presidential dress presents formal rank and drilling presents disciplined ranks. Images of order conceal whose commands soldiers would obey during a dispute. Officers’ correspondence could expose divided loyalties.",
+        "zh-HK": "總統服裝強調正式地位，操練顯示紀律。有序形象掩蓋爭議時士兵聽命於誰。軍官書信可揭示效忠分歧。",
+        "zh-CN": "总统服装强调正式地位，操练显示纪律。有序形象掩盖争议时士兵听命于谁。军官书信可揭示效忠分歧。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "republic-3",
@@ -2067,7 +2288,20 @@
           60339562
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can the journal cover and arrest scene prove that reading led to protest?",
+        "zh-HK": "刊物封面和拘捕場面能否證明閱讀帶來抗議？",
+        "zh-CN": "刊物封面和拘捕场面能否证明阅读带来抗议？"
+      },
+      "answer": {
+        "en": "The cover identifies a possible channel for new ideas. Detention shows the cost of protest. Student diaries or society minutes could connect specific readings with the decision to demonstrate.",
+        "zh-HK": "封面指出思想渠道，拘留顯示抗議代價。學生日記或社團會議紀錄可把指定讀物與示威決定連結。",
+        "zh-CN": "封面指出思想渠道，拘留显示抗议代价。学生日记或社团会议纪录可把指定读物与示威决定连结。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "republic-4",
@@ -2179,7 +2413,20 @@
           70774782
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What could a Shanghai street conceal about the reach of Nanjing’s government?",
+        "zh-HK": "上海街景可能掩蓋南京政府管治範圍的甚麼問題？",
+        "zh-CN": "上海街景可能掩盖南京政府管治范围的甚么问题？"
+      },
+      "answer": {
+        "en": "A major commercial street samples exceptional urban investment. A campaign portrait suggests military leadership. Neither establishes rural administration. Provincial tax receipts could test the government’s ability to collect revenue.",
+        "zh-HK": "商業大街反映特殊城市投資，北伐肖像顯示軍事領導。兩者未能證明農村管治。省級稅收可檢驗政府徵收能力。",
+        "zh-CN": "商业大街反映特殊城市投资，北伐肖像显示军事领导。两者未能证明农村管治。省级税收可检验政府征收能力。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "republic-5",
@@ -2291,7 +2538,20 @@
           7596535
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What danger arises from reading the battle through the later proclamation?",
+        "zh-HK": "透過後來建國宣告解讀戰役有何危險？",
+        "zh-CN": "透过后来建国宣告解读战役有何危险？"
+      },
+      "answer": {
+        "en": "Starting with victory in 1949 makes earlier fighting at Siping look like an inevitable step towards it. Contemporary commanders faced uncertain supplies and reversals. Compare operational reports from both sides.",
+        "zh-HK": "從1949年勝利回望，容易視早年四平戰鬥為必然一步。當時指揮官面對補給不定及挫折。可比較雙方戰報。",
+        "zh-CN": "从1949年胜利回望，容易视早年四平战斗为必然一步。当时指挥官面对补给不定及挫折。可比较双方战报。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "mao-1",
@@ -2403,7 +2663,20 @@
           406253895
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does visible participation establish influence over the constitution?",
+        "zh-HK": "看得見的參與能否確立對憲法的影響？",
+        "zh-CN": "看得见的参与能否确立对宪法的影响？"
+      },
+      "answer": {
+        "en": "A plenary meeting and public discussion demonstrate organised consultation. They leave the power to alter clauses unclear. Compare successive drafts with submitted amendments to identify whose suggestions survived.",
+        "zh-HK": "全體會議與公開討論顯示有組織諮詢，未見誰能改動條款。比較歷次草稿和修訂建議，可辨誰的意見獲採納。",
+        "zh-CN": "全体会议与公开讨论显示有组织咨询，未见谁能改动条款。比较历次草稿和修订建议，可辨谁的意见获采纳。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "mao-2",
@@ -2515,7 +2788,20 @@
           1084
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Which picture challenges the claim that the First Five-Year Plan created heavy industry from nothing?",
+        "zh-HK": "哪圖挑戰一五計劃從零建立重工業之說？",
+        "zh-CN": "哪图挑战一五计划从零建立重工业之说？"
+      },
+      "answer": {
+        "en": "The Anshan works predate the plan and show an inherited industrial base. Reading a law cannot quantify investment. Compare pre-plan capacity with new furnaces commissioned during the plan.",
+        "zh-HK": "鞍鋼早於計劃，反映原有工業基礎。讀法令不能量化投資。可比較計劃前產能與期間新投產高爐。",
+        "zh-CN": "鞍钢早于计划，反映原有工业基础。读法令不能量化投资。可比较计划前产能与期间新投产高炉。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "mao-3",
@@ -2627,7 +2913,20 @@
           2845505
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Could the camp entrance establish the speaker’s intentions in 1956?",
+        "zh-HK": "勞改場入口能否證明講者1956年的意圖？",
+        "zh-CN": "劳改场入口能否证明讲者1956年的意图？"
+      },
+      "answer": {
+        "en": "The speech image dates an appeal and the camp illustrates coercion. A later consequence cannot by itself establish earlier intent. Dated internal instructions could show when the leadership decided to punish critics.",
+        "zh-HK": "演講圖顯示號召時間，營地說明強制。後果本身不能證明早有意圖。內部指示日期可顯示領導何時決定懲罰批評者。",
+        "zh-CN": "演讲图显示号召时间，营地说明强制。后果本身不能证明早有意图。内部指示日期可显示领导何时决定惩罚批评者。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "mao-4",
@@ -2739,7 +3038,20 @@
           45.6
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Do the pictures show whether communal dining improved food security?",
+        "zh-HK": "兩圖有否顯示公共食堂能否改善糧食保障？",
+        "zh-CN": "两图有否显示公共食堂能否改善粮食保障？"
+      },
+      "answer": {
+        "en": "Officials leaving in 1957 predate the main campaign. A dining hall shows collective provision at a particular moment. Compare household rations and grain deliveries over several seasons before judging adequacy.",
+        "zh-HK": "幹部1957年出發早於主要運動。食堂呈現一刻的集體供應。須比較多季家庭口糧和交糧量才可判斷是否足夠。",
+        "zh-CN": "干部1957年出发早于主要运动。食堂呈现一刻的集体供应。须比较多季家庭口粮和交粮量才可判断是否足够。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "mao-5",
@@ -2851,7 +3163,20 @@
           65.0
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What common purpose might a printed circular and a certificate serve?",
+        "zh-HK": "印行通知和證書可能有何共同目的？",
+        "zh-CN": "印行通知和证书可能有何共同目的？"
+      },
+      "answer": {
+        "en": "Publication gave a directive national authority and certification turned participation into recognised service. Both could encourage conformity. Private letters from sent-down students could test how far public recognition reflected personal enthusiasm.",
+        "zh-HK": "刊登賦予指示全國權威，證書把參與化為獲承認的服務。兩者均可鼓勵服從。知青家書可檢驗公開表揚與個人熱誠是否一致。",
+        "zh-CN": "刊登赋予指示全国权威，证书把参与化为获承认的服务。两者均可鼓励服从。知青家书可检验公开表扬与个人热诚是否一致。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "reform-1",
@@ -2963,7 +3288,20 @@
           10394
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Would comparing these two portraits fairly explain succession in 1976–78?",
+        "zh-HK": "比較兩張肖像能否公平解釋1976至78年權力交接？",
+        "zh-CN": "比较两张肖像能否公平解释1976至78年权力交接？"
+      },
+      "answer": {
+        "en": "Hua’s youthful image and Deng’s official appearance reflect different ages and settings. Perceived authority could be an effect of selection. Compare leadership appointments and meeting records in the same years.",
+        "zh-HK": "華國鋒年輕照片與鄧小平出訪照年齡和場合不同，權威感可能來自選圖。應比較同期任命與會議紀錄。",
+        "zh-CN": "华国锋年轻照片与邓小平出访照年龄和场合不同，权威感可能来自选图。应比较同期任命与会议纪录。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "reform-2",
@@ -3075,7 +3413,20 @@
           2087
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What rival accounts of initiative could the two commemorative sites encourage?",
+        "zh-HK": "兩個紀念地可鼓勵哪兩種關於首倡者的解釋？",
+        "zh-CN": "两个纪念地可鼓励哪两种关于首倡者的解释？"
+      },
+      "answer": {
+        "en": "Shenzhen’s commemoration foregrounds national leadership. Xiaogang’s site directs attention to villagers. Both reflect later memory. Compare household contracts with the dates of provincial approval to establish sequence.",
+        "zh-HK": "深圳紀念突出國家領導，小崗遺址使人注意村民。兩者均反映後來記憶。比較農戶合約及省級批准日期可定先後。",
+        "zh-CN": "深圳纪念突出国家领导，小岗遗址使人注意村民。两者均反映后来记忆。比较农户合约及省级批准日期可定先后。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "reform-3",
@@ -3187,7 +3538,20 @@
           6704665
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why might these views overstate the spread of prosperity?",
+        "zh-HK": "為何兩處景觀或誇大繁榮的普及？",
+        "zh-CN": "为何两处景观或夸大繁荣的普及？"
+      },
+      "answer": {
+        "en": "Both views select developed coastal districts. Neither shows an inland county or families displaced during redevelopment. Compare urban and rural household incomes in coastal and inland provinces.",
+        "zh-HK": "兩圖均選已開發沿海地區，未見內陸縣或重建遷走的家庭。可比較沿海及內陸各省城鄉家庭收入。",
+        "zh-CN": "两图均选已开发沿海地区，未见内陆县或重建迁走的家庭。可比较沿海及内陆各省城乡家庭收入。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "reform-4",
@@ -3299,7 +3663,20 @@
           23108
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Is the pairing persuasive evidence that one leader created Shenzhen’s prosperity?",
+        "zh-HK": "兩圖並列能否有力證明一位領袖造就深圳繁榮？",
+        "zh-CN": "两图并列能否有力证明一位领袖造就深圳繁荣？"
+      },
+      "answer": {
+        "en": "The statue assigns public credit. The night view records later construction. Linking them bypasses investors and migrant labour. Factory ownership records and migration surveys could test their contributions.",
+        "zh-HK": "雕像表達公開歸功，夜景記錄後來建設。直接相連忽略投資者與外來勞工。工廠業權和移民調查可檢驗其貢獻。",
+        "zh-CN": "雕像表达公开归功，夜景记录后来建设。直接相连忽略投资者与外来劳工。工厂业权和移民调查可检验其贡献。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "reform-5",
@@ -3411,7 +3788,20 @@
           32395
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What makes the two military images poor evidence of a single continuous conflict?",
+        "zh-HK": "為何兩幅軍事圖片不足證明一場持續衝突？",
+        "zh-CN": "为何两幅军事图片不足证明一场持续冲突？"
+      },
+      "answer": {
+        "en": "The Tianjin print depicts combat in 1900. The Macau entry accompanies an agreed transfer almost a century later. Compare the diplomatic arrangements behind each deployment before equating military presence with war.",
+        "zh-HK": "天津版畫描繪1900年戰鬥。澳門進駐伴隨近百年後協議交接。先比較兩次部署的外交安排，才可判斷駐軍是否等於戰爭。",
+        "zh-CN": "天津版画描绘1900年战斗。澳门进驻伴随近百年后协议交接。先比较两次部署的外交安排，才可判断驻军是否等于战争。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "japan-1",
@@ -3523,7 +3913,20 @@
           8673
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can a ceremonial print and a sitting of the Diet establish parliamentary supremacy?",
+        "zh-HK": "典禮版畫與議會開會能否確立議會至上？",
+        "zh-CN": "典礼版画与议会开会能否确立议会至上？"
+      },
+      "answer": {
+        "en": "The ceremony links constitutional authority to imperial promulgation. The sitting demonstrates that legislators met. Read the clauses on ministers and supreme command to see which decisions lay beyond a parliamentary vote.",
+        "zh-HK": "典禮把憲法權威連繫天皇頒布，開會顯示議員議事。應查國務大臣及統帥權條文，辨別哪些決定超越議會表決。",
+        "zh-CN": "典礼把宪法权威连系天皇颁布，开会显示议员议事。应查国务大臣及统帅权条文，辨别哪些决定超越议会表决。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "japan-2",
@@ -3635,7 +4038,20 @@
           8381
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How could damage in one picture contribute to the queue in the other?",
+        "zh-HK": "一圖的破壞如何可能促成另一圖的人龍？",
+        "zh-CN": "一图的破坏如何可能促成另一图的人龙？"
+      },
+      "answer": {
+        "en": "Earthquake damage made debts harder to collect. Unresolved emergency lending later undermined confidence, encouraging withdrawals. Bank balance sheets showing exposure to earthquake bills would help test the connection.",
+        "zh-HK": "震災使欠款難收。緊急融資未解決，後來損害信心，促使提款。銀行資產負債表的震災票據承擔可檢驗關係。",
+        "zh-CN": "震灾使欠款难收。紧急融资未解决，后来损害信心，促使提款。银行资产负债表的震灾票据承担可检验关系。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "japan-3",
@@ -3747,7 +4163,20 @@
           124448298
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How does the conversion of Akagi qualify a claim of complete naval disarmament?",
+        "zh-HK": "赤城號改裝如何限制海軍完全裁軍之說？",
+        "zh-CN": "赤城号改装如何限制海军完全裁军之说？"
+      },
+      "answer": {
+        "en": "A planned battlecruiser could become a carrier within treaty rules. The conversion redirected industrial effort towards naval aviation. Compare carrier allowances and commissioning dates before judging the change in capability.",
+        "zh-HK": "原擬戰列巡洋艦可按條約改作航母。改裝把工業力量轉向海軍航空。應比較航母限額及服役時間才評估戰力轉變。",
+        "zh-CN": "原拟战列巡洋舰可按条约改作航母。改装把工业力量转向海军航空。应比较航母限额及服役时间才评估战力转变。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "japan-4",
@@ -3859,7 +4288,20 @@
           1034
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Do the railway scene and the general’s portrait prove a common command behind both incidents?",
+        "zh-HK": "鐵路場面與將領肖像能否證明兩次事變由同一指揮策動？",
+        "zh-CN": "铁路场面与将领肖像能否证明两次事变由同一指挥策动？"
+      },
+      "answer": {
+        "en": "One locates a disputed event and the other identifies a factional figure. Neither documents orders between them. Compare army communications and testimony from the later trials before attributing coordination.",
+        "zh-HK": "一圖定位爭議事件，另一圖辨認派系人物。兩者未記錄指令往來。歸因於協調前應比較軍方通訊及其後審訊證詞。",
+        "zh-CN": "一图定位争议事件，另一图辨认派系人物。两者未记录指令往来。归因于协调前应比较军方通讯及其后审讯证词。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "japan-5",
@@ -3987,7 +4429,20 @@
           138111665
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What change in strategic position does the pair suggest? Identify a missing link.",
+        "zh-HK": "兩圖暗示戰略位置有何轉變？指出欠缺的一環。",
+        "zh-CN": "两图暗示战略位置有何转变？指出欠缺的一环。"
+      },
+      "answer": {
+        "en": "Japanese troops landing in China contrast with US forces taking a position near Japan in 1945. The images skip the reversal at sea. Records of naval losses would help explain it.",
+        "zh-HK": "日軍在華登陸與1945年美軍取得日本附近據點形成對照。兩圖略去海上逆轉。海軍損失紀錄有助解釋。",
+        "zh-CN": "日军在华登陆与1945年美军取得日本附近据点形成对照。两图略去海上逆转。海军损失纪录有助解释。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "growth-1",
@@ -4099,7 +4554,20 @@
           69.8
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How do the Gurkhas complicate a description of occupation as an exclusively American undertaking?",
+        "zh-HK": "啹喀兵如何使「純屬美國的佔領」之說更複雜？",
+        "zh-CN": "啹喀兵如何使「纯属美国的占领」之说更复杂？"
+      },
+      "answer": {
+        "en": "Their presence indicates Commonwealth participation. It gives no measure of decision-making power over the constitution. Compare command arrangements and drafting records to separate deployment from political direction.",
+        "zh-HK": "其存在反映英聯邦參與，未量度制憲決策權。比較指揮安排和起草紀錄可區分部署與政治主導。",
+        "zh-CN": "其存在反映英联邦参与，未量度制宪决策权。比较指挥安排和起草纪录可区分部署与政治主导。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "growth-2",
@@ -4211,7 +4679,20 @@
           2975
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What two meanings of independence might these treaty images suggest?",
+        "zh-HK": "兩幅條約圖可帶出獨立的哪兩層含義？",
+        "zh-CN": "两幅条约图可带出独立的哪两层含义？"
+      },
+      "answer": {
+        "en": "Signing a peace settlement points to restored legal standing. A security treaty raises the separate issue of freedom over defence. Examine provisions on foreign bases to assess practical autonomy.",
+        "zh-HK": "簽和約指向恢復法律地位。安保條約另提出國防自主問題。查外軍基地條款可評估實際自主。",
+        "zh-CN": "签和约指向恢复法律地位。安保条约另提出国防自主问题。查外军基地条款可评估实际自主。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "growth-3",
@@ -4323,7 +4804,20 @@
           18884
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why is an American filling station only indirect evidence about Japanese households?",
+        "zh-HK": "為何美國油站只是日本家庭情況的間接證據？",
+        "zh-CN": "为何美国油站只是日本家庭情况的间接证据？"
+      },
+      "answer": {
+        "en": "The station illustrates an international shock in a different market. A Japanese television illustrates consumption without measuring affordability. Check Japanese energy prices and household spending surveys across 1973.",
+        "zh-HK": "油站說明另一市場受國際衝擊。日本電視機展示消費，未量度負擔能力。可查1973年前後日本能源價格及家庭開支。",
+        "zh-CN": "油站说明另一市场受国际冲击。日本电视机展示消费，未量度负担能力。可查1973年前后日本能源价格及家庭开支。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "growth-4",
@@ -4435,7 +4929,20 @@
           73.4
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can the purchase of a painting outweigh the evidence of harm in Minamata?",
+        "zh-HK": "購入名畫能否抵銷水俁損害的證據？",
+        "zh-CN": "购入名画能否抵销水俣损害的证据？"
+      },
+      "answer": {
+        "en": "The acquisition shows spending power at one insurer. A location map identifies an affected community without measuring losses. Compare compensation, health costs and household incomes before making a welfare judgement.",
+        "zh-HK": "購畫顯示一家保險公司購買力。位置圖識別受影響社群，未量度損失。須比較賠償、健康成本及家庭收入才可評估福祉。",
+        "zh-CN": "购画显示一家保险公司购买力。位置图识别受影响社群，未量度损失。须比较赔偿、健康成本及家庭收入才可评估福祉。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "growth-5",
@@ -4547,7 +5054,20 @@
           19089
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Use both pictures to distinguish evidence of continuity from evidence about the 1965 negotiations.",
+        "zh-HK": "以兩圖區分延續性的證據與關於1965年談判的證據。",
+        "zh-CN": "以两图区分延续性的证据与关于1965年谈判的证据。"
+      },
+      "answer": {
+        "en": "The later meeting and embassy protest show diplomacy and dissent coexisting across later years. Neither records the original bargain. Compare the 1965 texts and contemporary protest material to establish continuity.",
+        "zh-HK": "後來會面與使館外抗議顯示往後外交和異議並存。兩者未記錄原協議。比較1965年文本及同期抗議資料可檢驗延續性。",
+        "zh-CN": "后来会面与使馆外抗议显示往后外交和异议并存。两者未记录原协议。比较1965年文本及同期抗议资料可检验延续性。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "asean-1",
@@ -4659,7 +5179,20 @@
           61843190
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How might the palace and the waterways support different explanations of colonial control?",
+        "zh-HK": "宮殿及水道可如何支持不同的殖民管治解釋？",
+        "zh-CN": "宫殿及水道可如何支持不同的殖民管治解释？"
+      },
+      "answer": {
+        "en": "The palace suggests concentrated administrative authority. Water transport suggests dependence on local routes to move goods and personnel. Shipping and taxation records would test how far official control reached beyond capitals.",
+        "zh-HK": "宮殿反映行政權集中。水運反映貨物人員流動依靠地方路線。航運和稅務紀錄可檢驗首都以外管治範圍。",
+        "zh-CN": "宫殿反映行政权集中。水运反映货物人员流动依靠地方路线。航运和税务纪录可检验首都以外管治范围。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "asean-2",
@@ -4771,7 +5304,20 @@
           32531929
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Which image better indicates a challenge facing a European army in Indochina?",
+        "zh-HK": "哪圖較能指出歐軍在印度支那面對的困難？",
+        "zh-CN": "哪图较能指出欧军在印度支那面对的困难？"
+      },
+      "answer": {
+        "en": "The physical map identifies terrain that could obstruct movement and supply. Indonesian troops illustrate armed mobilisation in another territory. French transport logs could show how terrain actually delayed units.",
+        "zh-HK": "地形圖可辨阻礙行軍補給的地勢。印尼部隊反映另一地區武裝動員。法軍運輸日誌可顯示地形實際造成的延誤。",
+        "zh-CN": "地形图可辨阻碍行军补给的地势。印尼部队反映另一地区武装动员。法军运输日志可显示地形实际造成的延误。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "asean-3",
@@ -4883,7 +5429,20 @@
           9602
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What different roles for outside powers can be inferred from the aircraft and newspaper?",
+        "zh-HK": "軍機與報紙反映外來力量有何不同角色？",
+        "zh-CN": "军机与报纸反映外来力量有何不同角色？"
+      },
+      "answer": {
+        "en": "Australian aircraft demonstrate external participation in Malayan security. The headline records political separation without identifying outside pressure. Check cabinet discussions before assigning foreign responsibility for the 1965 decision.",
+        "zh-HK": "澳洲軍機顯示外國參與馬來亞安全事務。頭條記錄政治分離，未指出外來壓力。判定外國對1965年決定的責任前須查內閣討論。",
+        "zh-CN": "澳洲军机显示外国参与马来亚安全事务。头条记录政治分离，未指出外来压力。判定外国对1965年决定的责任前须查内阁讨论。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "asean-4",
@@ -4995,7 +5554,20 @@
           3161
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why might portraits exaggerate the independence of both leaders?",
+        "zh-HK": "為何肖像可能誇大兩名領袖自主程度？",
+        "zh-CN": "为何肖像可能夸大两名领袖自主程度？"
+      },
+      "answer": {
+        "en": "A portrait isolates each president from the coalition supporting him. The official portrait particularly favours a controlled public image. Military appointments and emergency decrees would help identify the institutions each required.",
+        "zh-HK": "肖像把總統與支持聯盟分開，官方肖像尤其重塑造形象。軍方任命及緊急法令有助辨識各人依賴的機構。",
+        "zh-CN": "肖像把总统与支持联盟分开，官方肖像尤其重塑造形象。军方任命及紧急法令有助辨识各人依赖的机构。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "asean-5",
@@ -5123,7 +5695,20 @@
           9996
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does the meeting establish that economic aims had replaced military rivalry by 1992?",
+        "zh-HK": "會議能否確立經濟目標到1992年已取代軍事競爭？",
+        "zh-CN": "会议能否确立经济目标到1992年已取代军事竞争？"
+      },
+      "answer": {
+        "en": "Helicopter operations show an earlier armed dispute. The meeting shows institutional contact. Check the free-trade agreement and security discussions to see whether economic cooperation supplemented older security aims.",
+        "zh-HK": "直升機行動顯示早期武裝爭端，會議顯示制度接觸。查自由貿易協議及安全討論可辨經濟合作是否補充原有安全目標。",
+        "zh-CN": "直升机行动显示早期武装争端，会议显示制度接触。查自由贸易协议及安全讨论可辨经济合作是否补充原有安全目标。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "july-1",
@@ -5251,7 +5836,20 @@
           73569093
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Which source would you choose to study public persuasion about alliance loyalty, and why?",
+        "zh-HK": "研究說服公眾忠於同盟，會選哪項資料？為甚麼？",
+        "zh-CN": "研究说服公众忠于同盟，会选哪项资料？为甚么？"
+      },
+      "answer": {
+        "en": "The Russian wartime poster celebrates solidarity precisely when support mattered. German satire may exaggerate tension for humour. Neither states a treaty obligation. Check actual clauses for conditions of assistance.",
+        "zh-HK": "俄國戰時海報在需要支持時頌揚團結。德國諷刺畫可能為幽默誇張矛盾。兩者均未列條約義務，須查援助條件。",
+        "zh-CN": "俄国战时海报在需要支持时颂扬团结。德国讽刺画可能为幽默夸张矛盾。两者均未列条约义务，须查援助条件。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "july-2",
@@ -5363,7 +5961,20 @@
           5815
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can an admiral’s portrait and a single ship establish a naval race?",
+        "zh-HK": "將領肖像與一艘戰艦能否確立海軍競賽？",
+        "zh-CN": "将领肖像与一艘战舰能否确立海军竞赛？"
+      },
+      "answer": {
+        "en": "One identifies a German advocate. The other dates a British technical innovation. A race requires evidence of reciprocal acceleration. Compare annual ship authorisations and the arguments used to secure them.",
+        "zh-HK": "一圖識別德國倡導者，另一圖顯示英國技術革新時間。競賽須證明雙方互相加速，可比較歷年造艦授權及理由。",
+        "zh-CN": "一图识别德国倡导者，另一图显示英国技术革新时间。竞赛须证明双方互相加速，可比较历年造舰授权及理由。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "july-3",
@@ -5491,7 +6102,20 @@
           64385385
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why is the Kaiser’s visit stronger evidence of diplomatic signalling than a view of Agadir?",
+        "zh-HK": "為何德皇到訪比阿加迪爾景觀更能證明外交表態？",
+        "zh-CN": "为何德皇到访比阿加迪尔景观更能证明外交表态？"
+      },
+      "answer": {
+        "en": "The visit places a head of state publicly in contested territory. A coastline shows where a warship could appear. The orders to Panther would reveal the political message intended by its dispatch.",
+        "zh-HK": "到訪顯示國家元首公開現身爭議地區。海岸只見軍艦可停靠之處。豹號所接命令才可揭示派遣用意。",
+        "zh-CN": "到访显示国家元首公开现身争议地区。海岸只见军舰可停靠之处。豹号所接命令才可揭示派遣用意。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "july-4",
@@ -5619,7 +6243,20 @@
           4623562
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How might a press illustration and a battle postcard shape perceptions of Balkan instability?",
+        "zh-HK": "新聞插圖與戰役明信片可如何影響對巴爾幹動盪的看法？",
+        "zh-CN": "新闻插图与战役明信片可如何影响对巴尔干动荡的看法？"
+      },
+      "answer": {
+        "en": "A French editor selected a diplomatic crisis for readers. A postcard marketed a battle as a memorable event. Both privilege drama. Compare local administrative reports to investigate quieter periods and civilian experience.",
+        "zh-HK": "法國編輯為讀者選外交危機，明信片把戰役當紀念事件。兩者重戲劇性。地方行政報告可查較平靜時段及平民經驗。",
+        "zh-CN": "法国编辑为读者选外交危机，明信片把战役当纪念事件。两者重戏剧性。地方行政报告可查较平静时段及平民经验。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "july-5",
@@ -5747,7 +6384,20 @@
           8630
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Which image points more directly to the decision to go to war?",
+        "zh-HK": "哪圖更直接指向開戰決策？",
+        "zh-CN": "哪图更直接指向开战决策？"
+      },
+      "answer": {
+        "en": "The Sarajevo image locates the victims before the trigger event. Tisza and Conrad represent political and military advice in Vienna. Their positions differed. Council minutes could establish who argued for immediate action.",
+        "zh-HK": "薩拉熱窩圖顯示導火線事件前的受害者。蒂薩及康拉德代表維也納政治與軍事意見。兩者立場有別，可查會議紀錄辨誰主張立即行動。",
+        "zh-CN": "萨拉热窝图显示导火线事件前的受害者。蒂萨及康拉德代表维也纳政治与军事意见。两者立场有别，可查会议纪录辨谁主张立即行动。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "versailles-1",
@@ -5875,7 +6525,20 @@
           25401234
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How might the setting of the ceremony affect a German interpretation of peace?",
+        "zh-HK": "典禮場地可如何影響德國人理解和約？",
+        "zh-CN": "典礼场地可如何影响德国人理解和约？"
+      },
+      "answer": {
+        "en": "The Hall of Mirrors recalled the proclamation of the German Empire there in 1871. Signing defeat in the same space could suggest deliberate humiliation. German press responses would test how widespread that reading was.",
+        "zh-HK": "鏡廳令人想起1871年德意志帝國在此宣告成立。在同一地方簽戰敗和約或象徵刻意羞辱。可查德國報章反應看此理解多普遍。",
+        "zh-CN": "镜厅令人想起1871年德意志帝国在此宣告成立。在同一地方签战败和约或象征刻意羞辱。可查德国报章反应看此理解多普遍。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "versailles-2",
@@ -5987,7 +6650,20 @@
           7508
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can these pictures show whether occupation or negotiation yielded more reparations?",
+        "zh-HK": "圖片能否顯示佔領或談判帶來更多賠款？",
+        "zh-CN": "图片能否显示占领或谈判带来更多赔款？"
+      },
+      "answer": {
+        "en": "Troops show coercive capacity. Dawes represents a financial solution. Neither gives net receipts. Compare payments and occupation costs, allowing for the overseas loans that supported later transfers.",
+        "zh-HK": "軍人顯示強制能力，道威斯代表金融辦法。兩者未見淨收入。可比較付款與佔領成本，並考慮其後支持支付的海外貸款。",
+        "zh-CN": "军人显示强制能力，道威斯代表金融办法。两者未见净收入。可比较付款与占领成本，并考虑其后支持支付的海外贷款。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "versailles-3",
@@ -6115,7 +6791,20 @@
           27385667
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Are two photographs of the same conference independent evidence of durable agreement?",
+        "zh-HK": "同一會議兩張照片能否獨立證明協議持久？",
+        "zh-CN": "同一会议两张照片能否独立证明协议持久？"
+      },
+      "answer": {
+        "en": "Both record participation during the same diplomatic occasion. Different views may corroborate attendance but share the same time limit. Later responses to a treaty violation would test durability.",
+        "zh-HK": "兩者記錄同一外交場合。不同角度可互證出席，卻受同一時限限制。可查日後違約時的回應檢驗持久性。",
+        "zh-CN": "两者记录同一外交场合。不同角度可互证出席，却受同一时限限制。可查日后违约时的回应检验持久性。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "versailles-4",
@@ -6227,7 +6916,20 @@
           9681
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Explain why this pairing risks reversing chronology when accounting for Hitler’s popularity.",
+        "zh-HK": "解釋以兩圖說明希特拉受歡迎為何有顛倒時序的危險。",
+        "zh-CN": "解释以两图说明希特拉受欢迎为何有颠倒时序的危险。"
+      },
+      "answer": {
+        "en": "The portrait predates mass unemployment during the Depression. It establishes an earlier political career. Compare subsequent unemployment with election returns by district before attributing additional votes to job losses.",
+        "zh-HK": "肖像早於大蕭條大規模失業，顯示較早政治生涯。須比較其後分區失業與選舉結果才可把新增選票歸因於失業。",
+        "zh-CN": "肖像早于大萧条大规模失业，显示较早政治生涯。须比较其后分区失业与选举结果才可把新增选票归因于失业。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "versailles-5",
@@ -6355,7 +7057,20 @@
           71740083
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What different ways of challenging a settlement are represented here?",
+        "zh-HK": "兩圖代表哪些不同方式挑戰既有安排？",
+        "zh-CN": "两图代表哪些不同方式挑战既有安排？"
+      },
+      "answer": {
+        "en": "Italian troops illustrate overt external invasion. Henlein points towards mobilisation of a minority within another state. Party communications with Berlin could establish how far that mobilisation received external direction.",
+        "zh-HK": "意軍顯示公開外來入侵，亨萊因指向動員別國境內少數族群。政黨與柏林通訊可確定外來指揮程度。",
+        "zh-CN": "意军显示公开外来入侵，亨莱因指向动员别国境内少数族群。政党与柏林通讯可确定外来指挥程度。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "wars-1",
@@ -6483,7 +7198,20 @@
           63226761
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How could the positions of troops in the pictures affect their vulnerability?",
+        "zh-HK": "圖中軍隊的位置可如何影響脆弱程度？",
+        "zh-CN": "图中军队的位置可如何影响脆弱程度？"
+      },
+      "answer": {
+        "en": "A trench provides cover against direct fire. Men crossing a parapet leave cover before reaching enemy positions. Unit casualty reports and maps of defences could test how long that exposure lasted.",
+        "zh-HK": "戰壕掩護士兵免受直接射擊，越過胸牆後到達敵陣前失去掩護。部隊傷亡報告及防線圖可檢驗暴露時間。",
+        "zh-CN": "战壕掩护士兵免受直接射击，越过胸墙后到达敌阵前失去掩护。部队伤亡报告及防线图可检验暴露时间。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "wars-2",
@@ -6611,7 +7339,20 @@
           77706431
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why is the Paris delegation weak evidence of what demonstrators in Petrograd wanted?",
+        "zh-HK": "為何巴黎代表團不足證明彼得格勒示威者的訴求？",
+        "zh-CN": "为何巴黎代表团不足证明彼得格勒示威者的诉求？"
+      },
+      "answer": {
+        "en": "The demonstrators belonged to a domestic revolution. Australian delegates represented another political community in subsequent peace talks. Compare protest banners with workers’ resolutions for contemporary demands.",
+        "zh-HK": "示威者參與國內革命，澳洲代表則在其後和談代表另一政治社群。可對照抗議標語和工人決議查當時訴求。",
+        "zh-CN": "示威者参与国内革命，澳洲代表则在其后和谈代表另一政治社群。可对照抗议标语和工人决议查当时诉求。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "wars-3",
@@ -6723,7 +7464,20 @@
           7195
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What major resources are invisible in both combat images?",
+        "zh-HK": "兩幅戰鬥圖都沒有顯示哪些重要資源？",
+        "zh-CN": "两幅战斗图都没有显示哪些重要资源？"
+      },
+      "answer": {
+        "en": "Aircraft depended on warning systems, fuel and repair crews. An artillery team required ammunition deliveries. Sortie records and supply returns could show whether visible weapons remained usable over time.",
+        "zh-HK": "軍機靠預警、燃料及維修，炮兵靠彈藥運送。出勤及補給紀錄可顯示可見武器能否長期運作。",
+        "zh-CN": "军机靠预警、燃料及维修，炮兵靠弹药运送。出勤及补给纪录可显示可见武器能否长期运作。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "wars-4",
@@ -6835,7 +7589,20 @@
           79918650
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why should the two images be used cautiously when discussing the purpose of violence against civilians?",
+        "zh-HK": "討論針對平民的暴力目的時為何須慎用兩圖？",
+        "zh-CN": "讨论针对平民的暴力目的时为何须慎用两图？"
+      },
+      "answer": {
+        "en": "Arrival at a killing centre and destruction by bombing record different processes. Neither image alone establishes decision-makers’ intentions. Deportation directives and targeting deliberations are needed to distinguish policies and purposes.",
+        "zh-HK": "抵達屠殺中心與轟炸破壞記錄不同過程。單靠圖像均不能確立決策者意圖。須查驅逐指令與選定目標的討論以區分政策目的。",
+        "zh-CN": "抵达屠杀中心与轰炸破坏记录不同过程。单靠图像均不能确立决策者意图。须查驱逐指令与选定目标的讨论以区分政策目的。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "wars-5",
@@ -6947,7 +7714,20 @@
           70334149
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How does a change of personnel limit a comparison of the conference images?",
+        "zh-HK": "人事變動如何限制兩幅會議圖片的比較？",
+        "zh-CN": "人事变动如何限制两幅会议图片的比较？"
+      },
+      "answer": {
+        "en": "Roosevelt attended Yalta. Truman replaced him before Potsdam, where Britain’s leadership also changed during the meeting. Compare instructions and agreed protocols before treating familiar seating arrangements as continuity of policy.",
+        "zh-HK": "羅斯福出席雅爾塔。波茨坦前杜魯門繼任，英國亦在會議期間換首相。須查訓令及議定書才可把相似座次當成政策延續。",
+        "zh-CN": "罗斯福出席雅尔塔。波茨坦前杜鲁门继任，英国亦在会议期间换首相。须查训令及议定书才可把相似座次当成政策延续。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "cuba-1",
@@ -7059,7 +7839,20 @@
           12541
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Which photograph provides firmer evidence about the means used to resist the Berlin Blockade?",
+        "zh-HK": "哪幅照片較能證明抵抗柏林封鎖的手段？",
+        "zh-CN": "哪幅照片较能证明抵抗柏林封锁的手段？"
+      },
+      "answer": {
+        "en": "The aircraft at Tempelhof shows access by air. Truman’s desk photograph relates to Korea. Freight logs would show whether the air route carried enough supplies to sustain the city.",
+        "zh-HK": "滕珀爾霍夫軍機顯示空中通道。杜魯門辦公照則關乎朝鮮。貨運紀錄可檢驗空運是否足以維持城市。",
+        "zh-CN": "滕珀尔霍夫军机显示空中通道。杜鲁门办公照则关乎朝鲜。货运纪录可检验空运是否足以维持城市。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "cuba-2",
@@ -7171,7 +7964,20 @@
           46482905
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What is the danger of assigning each side a single fighting method from these scenes?",
+        "zh-HK": "從兩圖斷定各方只用一種戰法有何危險？",
+        "zh-CN": "从两图断定各方只用一种战法有何危险？"
+      },
+      "answer": {
+        "en": "Wonsan illustrates bombing while the Vietnamese image shows ground combat. Different moments and settings could conceal combined operations. Compare air and ground deployments in both theatres.",
+        "zh-HK": "元山顯示轟炸，越南圖則顯示地面作戰。不同時地可掩蓋聯合作戰。應比較兩戰場的空中及地面部署。",
+        "zh-CN": "元山显示轰炸，越南图则显示地面作战。不同时地可掩盖联合作战。应比较两战场的空中及地面部署。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "cuba-3",
@@ -7283,7 +8089,20 @@
           78205103
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Do these pictures locate Soviet missiles in Cuba in October 1962?",
+        "zh-HK": "這些圖片能否證明1962年十月蘇聯導彈在古巴？",
+        "zh-CN": "这些图片能否证明1962年十月苏联导弹在古巴？"
+      },
+      "answer": {
+        "en": "The wall documents a European frontier. The parade shows missiles in Moscow two years later. Dated reconnaissance photographs of Cuba would be stronger evidence of location during the crisis.",
+        "zh-HK": "圍牆記錄歐洲邊界，閱兵顯示兩年後莫斯科導彈。危機期間古巴有日期的偵察照片更能證明位置。",
+        "zh-CN": "围墙记录欧洲边界，阅兵显示两年后莫斯科导弹。危机期间古巴有日期的侦察照片更能证明位置。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "cuba-4",
@@ -7395,7 +8214,20 @@
           12475
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can diplomatic publicity and fighting coexist during détente?",
+        "zh-HK": "緩和期間外交宣傳與戰鬥能否並存？",
+        "zh-CN": "缓和期间外交宣传与战斗能否并存？"
+      },
+      "answer": {
+        "en": "Meeting astronauts publicly celebrated peaceful contact. Fighting in Afghanistan illustrates unresolved rivalry in another setting. Compare dates and treaty coverage before assuming that a scientific exchange guaranteed restraint everywhere.",
+        "zh-HK": "公開接見太空人頌揚和平接觸。阿富汗戰鬥顯示別處對抗未解。應核對日期及條約範圍，科學交流未必保證各地克制。",
+        "zh-CN": "公开接见太空人颂扬和平接触。阿富汗战斗显示别处对抗未解。应核对日期及条约范围，科学交流未必保证各地克制。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "cuba-5",
@@ -7507,7 +8339,20 @@
           8586
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What alternative to an explanation centred on Gorbachev does the Warsaw image suggest?",
+        "zh-HK": "華沙圖提出哪種有別於戈爾巴喬夫中心說的解釋？",
+        "zh-CN": "华沙图提出哪种有别于戈尔巴乔夫中心说的解释？"
+      },
+      "answer": {
+        "en": "Solidarity publicity shows an organised appeal to Polish citizens. A leader’s portrait says little about that movement’s reach. Membership and electoral records could measure independent local mobilisation.",
+        "zh-HK": "團結工會宣傳顯示有組織號召波蘭公民。領袖肖像未見運動規模。會員和選舉紀錄可衡量地方自主動員。",
+        "zh-CN": "团结工会宣传显示有组织号召波兰公民。领袖肖像未见运动规模。会员和选举纪录可衡量地方自主动员。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "middle-1",
@@ -7619,7 +8464,20 @@
           438808
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What changed when a diplomatic letter gave way to a partition map as the form of a proposal?",
+        "zh-HK": "建議形式由外交書信轉為分治地圖有何改變？",
+        "zh-CN": "建议形式由外交书信转为分治地图有何改变？"
+      },
+      "answer": {
+        "en": "The letter states a political commitment without plotting borders. The map allocates places to proposed states. Population maps would help test whether those lines separated the communities concerned.",
+        "zh-HK": "信件表達政治承諾而未劃界，地圖把地方分配予擬建國家。人口圖可檢驗界線能否分開相關社群。",
+        "zh-CN": "信件表达政治承诺而未划界，地图把地方分配予拟建国家。人口图可检验界线能否分开相关社群。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "middle-2",
@@ -7731,7 +8589,20 @@
           26896480
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Which image is more useful for strategic geography and which for urban experience?",
+        "zh-HK": "哪幅圖較有助研究戰略地理，哪幅較能研究城市經歷？",
+        "zh-CN": "哪幅图较有助研究战略地理，哪幅较能研究城市经历？"
+      },
+      "answer": {
+        "en": "The later satellite view locates the canal entrance. The street scene records conditions at ground level in another war. Contemporary maps would check how much port geography had changed.",
+        "zh-HK": "後來衞星圖定位運河入口。街景則記錄另一場戰爭的地面情況。可對照當年地圖查港口地理變化。",
+        "zh-CN": "后来衞星图定位运河入口。街景则记录另一场战争的地面情况。可对照当年地图查港口地理变化。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "middle-3",
@@ -7843,7 +8714,20 @@
           17508
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does a tank in Sinai establish political ownership of the territory?",
+        "zh-HK": "西奈坦克能否確立領土政治歸屬？",
+        "zh-CN": "西奈坦克能否确立领土政治归属？"
+      },
+      "answer": {
+        "en": "The tank suggests military presence at a particular time. Sadat’s portrait identifies a later negotiator. Neither defines sovereignty. Examine agreed withdrawal clauses and the recognised boundary.",
+        "zh-HK": "坦克顯示一時軍事存在，薩達特肖像辨別日後談判者。兩圖未定主權。須查議定撤軍條款及獲承認邊界。",
+        "zh-CN": "坦克显示一时军事存在，萨达特肖像辨别日后谈判者。两图未定主权。须查议定撤军条款及获承认边界。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "middle-4",
@@ -7955,7 +8839,20 @@
           20829
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What might a photograph of a handshake obscure about mediation?",
+        "zh-HK": "握手照片可能掩蓋調停的甚麼特點？",
+        "zh-CN": "握手照片可能掩盖调停的甚么特点？"
+      },
+      "answer": {
+        "en": "The ceremony presents direct agreement. Begin’s contact with an American official points to third-party involvement. Compare negotiating drafts to determine which concessions followed American proposals.",
+        "zh-HK": "典禮呈現直接協議。貝京接觸美方官員則顯示第三方介入。可比較談判草案查哪些讓步源自美方建議。",
+        "zh-CN": "典礼呈现直接协议。贝京接触美方官员则显示第三方介入。可比较谈判草案查哪些让步源自美方建议。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "middle-5",
@@ -8067,7 +8964,20 @@
           6111194
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does the Washington scene establish that protesters accepted the Oslo terms?",
+        "zh-HK": "華盛頓場面能否證明示威者接受奧斯陸條款？",
+        "zh-CN": "华盛顿场面能否证明示威者接受奥斯陆条款？"
+      },
+      "answer": {
+        "en": "Officials represented organised negotiating parties. Gaza participants acted years earlier and could hold diverse views. Contemporary Palestinian opinion surveys and opposition statements would test acceptance after signature.",
+        "zh-HK": "官員代表有組織談判方，加沙參與者早年行動且可有不同意見。可查簽署後巴人同期民調與反對聲明。",
+        "zh-CN": "官员代表有组织谈判方，加沙参与者早年行动且可有不同意见。可查签署后巴人同期民调与反对声明。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "balkans-1",
@@ -8179,7 +9089,20 @@
           9754
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why might a tourist map understate tensions within a federation?",
+        "zh-HK": "旅遊地圖為何可能低估聯邦內部矛盾？",
+        "zh-CN": "旅游地图为何可能低估联邦内部矛盾？"
+      },
+      "answer": {
+        "en": "Tourism encourages presentation of accessible destinations in a shared territory. The later presidential portrait reflects separate national leadership. Federal budget debates could reveal disputes omitted from a visitor’s guide.",
+        "zh-HK": "旅遊宣傳鼓勵展示共同地域內可到達的景點。後來總統肖像反映獨立國家領導。聯邦預算辯論可揭旅遊指南略去的爭議。",
+        "zh-CN": "旅游宣传鼓励展示共同地域内可到达的景点。后来总统肖像反映独立国家领导。联邦预算辩论可揭旅游指南略去的争议。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "balkans-2",
@@ -8291,7 +9214,20 @@
           4562290
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can the photographs establish which war lasted longer?",
+        "zh-HK": "照片能否確立哪場戰爭較長？",
+        "zh-CN": "照片能否确立哪场战争较长？"
+      },
+      "answer": {
+        "en": "A short war can produce an intense fighting scene. One Dubrovnik street captures only a moment of a wider campaign. Dated ceasefires and subsequent reports of violations would establish duration.",
+        "zh-HK": "短戰也可出現激烈場面。杜布羅夫尼克一街只記錄廣大戰役一刻。有日期停火協議和其後違反報告可確定時長。",
+        "zh-CN": "短战也可出现激烈场面。杜布罗夫尼克一街只记录广大战役一刻。有日期停火协议和其后违反报告可确定时长。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "balkans-3",
@@ -8403,7 +9339,20 @@
           7807720
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How could a post-war damage survey improve on this pair of views?",
+        "zh-HK": "戰後破壞調查如何補足這組景觀？",
+        "zh-CN": "战后破坏调查如何补足这组景观？"
+      },
+      "answer": {
+        "en": "The locations differ and one view dates from early in the war. A survey using consistent categories before and after fighting could compare damage across neighbourhoods without selecting spectacular ruins.",
+        "zh-HK": "兩地不同，一圖來自戰爭初期。以一致分類比較戰前戰後的調查可對照各社區損害，避免只選矚目廢墟。",
+        "zh-CN": "两地不同，一图来自战争初期。以一致分类比较战前战后的调查可对照各社区损害，避免只选瞩目废墟。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "balkans-4",
@@ -8515,7 +9464,20 @@
           4326105
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Could the 1994 control map substitute for a map of the Dayton settlement?",
+        "zh-HK": "1994年控制圖可否代替代頓協議地圖？",
+        "zh-CN": "1994年控制图可否代替代顿协议地图？"
+      },
+      "answer": {
+        "en": "It records military control before further offensives and negotiations. The ceremony confirms agreement without plotting its lines. Compare the boundary annex to identify territory transferred by bargain.",
+        "zh-HK": "它記錄其後攻勢及談判前的軍事控制。典禮證實達成協議但未劃界。須比較邊界附件查談判移交的地區。",
+        "zh-CN": "它记录其后攻势及谈判前的军事控制。典礼证实达成协议但未划界。须比较边界附件查谈判移交的地区。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "balkans-5",
@@ -8627,7 +9589,20 @@
           7694608
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does smoke over Novi Sad measure protection for civilians in Kosovo?",
+        "zh-HK": "諾維薩德上空濃煙能否衡量科索沃平民得到的保護？",
+        "zh-CN": "诺维萨德上空浓烟能否衡量科索沃平民得到的保护？"
+      },
+      "answer": {
+        "en": "Smoke records the effects of bombing elsewhere. Armed fighters cannot represent the entire civilian population. Refugee departures and returns by date would better test the stated protective effect.",
+        "zh-HK": "煙霧記錄別處轟炸後果，武裝人員不能代表全體平民。按日期查難民離開和返回更能檢驗所稱保護作用。",
+        "zh-CN": "烟雾记录别处轰炸后果，武装人员不能代表全体平民。按日期查难民离开和返回更能检验所称保护作用。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "africa-1",
@@ -8739,7 +9714,20 @@
           981440
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How might the homeland map serve the political argument of Verwoerd?",
+        "zh-HK": "家園地圖如何可為維沃爾德的政治主張服務？",
+        "zh-CN": "家园地图如何可为维沃尔德的政治主张服务？"
+      },
+      "answer": {
+        "en": "A separately labelled Ciskei could suggest self-government. The map conceals dependence on work and revenue outside its boundaries. Labour migration and budget figures would test economic independence.",
+        "zh-HK": "單獨標示西斯凱可暗示自治。地圖掩蓋依靠境外工作和收入。勞工遷移及預算數字可檢驗經濟獨立。",
+        "zh-CN": "单独标示西斯凯可暗示自治。地图掩盖依靠境外工作和收入。劳工迁移及预算数字可检验经济独立。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "africa-2",
@@ -8851,7 +9839,20 @@
           5215919
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Which source most clearly reveals a method of defiance?",
+        "zh-HK": "哪圖最清楚反映反抗手段？",
+        "zh-CN": "哪图最清楚反映反抗手段？"
+      },
+      "answer": {
+        "en": "Discarding passbooks publicly challenged a routine instrument of control. An early leadership portrait records organisation. Compare campaign instructions to see how systematically activists encouraged the action.",
+        "zh-HK": "公開丟棄通行證挑戰日常管制工具。早期領袖肖像記錄組織。可查運動指引，看組織者如何有系統鼓勵行動。",
+        "zh-CN": "公开丢弃通行证挑战日常管制工具。早期领袖肖像记录组织。可查运动指引，看组织者如何有系统鼓励行动。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "africa-3",
@@ -8963,7 +9964,20 @@
           52.0
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why are these Mandela images weak evidence of leadership in the 1976 uprising?",
+        "zh-HK": "這些曼德拉圖片為何不足證明他領導1976年起義？",
+        "zh-CN": "这些曼德拉图片为何不足证明他领导1976年起义？"
+      },
+      "answer": {
+        "en": "A 1937 portrait predates his activism. A house associates him with Soweto while he was imprisoned during the uprising. Student committee records would identify organisers present at the time.",
+        "zh-HK": "1937年肖像早於其政治活動。住所連結索韋托，起義時他卻在囚。學生委員會紀錄可辨當時在場組織者。",
+        "zh-CN": "1937年肖像早于其政治活动。住所连结索韦托，起义时他却在囚。学生委员会纪录可辨当时在场组织者。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "africa-4",
@@ -9075,7 +10089,20 @@
           2111
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What important activity between moral protest and negotiations is missing from these pictures?",
+        "zh-HK": "道德抗議與談判之間哪些重要活動未在圖中呈現？",
+        "zh-CN": "道德抗议与谈判之间哪些重要活动未在图中呈现？"
+      },
+      "answer": {
+        "en": "Tutu represents moral pressure and the handshake signals public bargaining. Neither shows workplace action or sanctions. Strike records and changes in foreign lending could establish the economic pressure between them.",
+        "zh-HK": "屠圖代表道德壓力，握手象徵公開談判。兩者未顯工場行動或制裁。罷工紀錄與外國貸款變化可查期間經濟壓力。",
+        "zh-CN": "屠图代表道德压力，握手象征公开谈判。两者未显工场行动或制裁。罢工纪录与外国贷款变化可查期间经济压力。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "africa-5",
@@ -9187,7 +10214,20 @@
           52.9
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What can a ballot show about political competition that a portrait cannot?",
+        "zh-HK": "選票能顯示哪些肖像無法呈現的政治競爭特點？",
+        "zh-CN": "选票能显示哪些肖像无法呈现的政治竞争特点？"
+      },
+      "answer": {
+        "en": "The ballot records alternatives formally offered to voters. A rival leader’s portrait shows identity alone. District returns and observer reports would test whether voters could exercise that choice freely.",
+        "zh-HK": "選票記錄正式提供的選擇。對手肖像只能辨認身分。分區結果及觀察報告可檢驗選民能否自由選擇。",
+        "zh-CN": "选票记录正式提供的选择。对手肖像只能辨认身分。分区结果及观察报告可检验选民能否自由选择。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "peacekeeping-1",
@@ -9299,7 +10339,20 @@
           119934143
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How could a pupil misdate the foundation of the UN from the poster?",
+        "zh-HK": "同學可如何因海報而誤判聯合國成立年份？",
+        "zh-CN": "同学可如何因海报而误判联合国成立年份？"
+      },
+      "answer": {
+        "en": "The wartime coalition used the name in 1943. The room shows a much later institution. The Charter’s entry into force in October 1945 dates the organisation more precisely.",
+        "zh-HK": "1943年戰時聯盟已使用該名稱，會議廳顯示後來機構。憲章於1945年十月生效，較準確確定組織成立時間。",
+        "zh-CN": "1943年战时联盟已使用该名称，会议厅显示后来机构。宪章于1945年十月生效，较准确确定组织成立时间。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "peacekeeping-2",
@@ -9411,7 +10464,20 @@
           2864773
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can an identifiable UN uniform establish a peacekeeper’s powers?",
+        "zh-HK": "可辨識的聯合國制服能否確立維和人員的權力？",
+        "zh-CN": "可辨识的联合国制服能否确立维和人员的权力？"
+      },
+      "answer": {
+        "en": "The helmet identifies service under a common emblem. A Secretary-General’s portrait identifies political leadership. Neither specifies permissible force. Examine the mission mandate and rules in force in 1976.",
+        "zh-HK": "頭盔辨識共同標誌下服務，秘書長肖像辨識政治領導。兩者未訂可用武力。須查1976年適用的任務授權及規則。",
+        "zh-CN": "头盔辨识共同标志下服务，秘书长肖像辨识政治领导。两者未订可用武力。须查1976年适用的任务授权及规则。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "peacekeeping-3",
@@ -9523,7 +10589,20 @@
           1710
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What would be needed to show that UN troops served Lumumba’s political aims?",
+        "zh-HK": "須有甚麼才能證明聯合國軍服務盧蒙巴的政治目標？",
+        "zh-CN": "须有甚么才能证明联合国军服务卢蒙巴的政治目标？"
+      },
+      "answer": {
+        "en": "Swedish personnel establish multinational deployment. A portrait cannot establish command over them. Compare Lumumba’s requests with UN instructions and responses to secession before claiming aligned purposes.",
+        "zh-HK": "瑞典人員證明跨國部署。肖像未能證明指揮權。應比較盧蒙巴要求與聯合國訓令及對分離行動的回應。",
+        "zh-CN": "瑞典人员证明跨国部署。肖像未能证明指挥权。应比较卢蒙巴要求与联合国训令及对分离行动的回应。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "peacekeeping-4",
@@ -9651,7 +10730,20 @@
           6070
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does a dividing line confirm popular support for the graffiti?",
+        "zh-HK": "分界線能否確認塗鴉代表民意？",
+        "zh-CN": "分界线能否确认涂鸦代表民意？"
+      },
+      "answer": {
+        "en": "The slogan gives evidence of advocacy by someone with access to that wall. A physical barrier records separation imposed or maintained by authorities. Surveys across both communities could test public support.",
+        "zh-HK": "口號反映接近該牆者的主張。實體屏障記錄當局施加或維持的分隔。兩社群調查可檢驗支持度。",
+        "zh-CN": "口号反映接近该墙者的主张。实体屏障记录当局施加或维持的分隔。两社群调查可检验支持度。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "peacekeeping-5",
@@ -9763,7 +10855,20 @@
           4159785
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why would it be misleading to present the courthouse as the venue for judging the Rwandan president?",
+        "zh-HK": "為何把圖中法院當成審判盧旺達總統的場所會誤導？",
+        "zh-CN": "为何把图中法院当成审判卢旺达总统的场所会误导？"
+      },
+      "answer": {
+        "en": "The building housed the former Yugoslavia tribunal. The Rwandan president died in 1994 before the separate Rwanda tribunal was established. Its statute and case list identify its jurisdiction and defendants.",
+        "zh-HK": "大樓屬前南斯拉夫法庭。盧旺達總統於1994年離世，早於另設盧旺達法庭。法庭規約及案件表可查司法範圍和被告。",
+        "zh-CN": "大楼属前南斯拉夫法庭。卢旺达总统于1994年离世，早于另设卢旺达法庭。法庭规约及案件表可查司法范围和被告。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "europe-1",
@@ -9875,7 +10980,20 @@
           7058
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why can these pictures establish neither the size nor the success of reconstruction aid?",
+        "zh-HK": "為何這些圖片既不能確定重建援助規模也不能證明成效？",
+        "zh-CN": "为何这些图片既不能确定重建援助规模也不能证明成效？"
+      },
+      "answer": {
+        "en": "Marshall’s portrait identifies an advocate. The later headquarters view records institutional survival in architecture. Compare disbursements with industrial recovery, allowing for rebuilding already under way.",
+        "zh-HK": "馬歇爾肖像辨認倡議者，後來總部景觀反映機構留下建築。須比較撥款及工業復甦，並考慮原已進行的重建。",
+        "zh-CN": "马歇尔肖像辨认倡议者，后来总部景观反映机构留下建筑。须比较拨款及工业复苏，并考虑原已进行的重建。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "europe-2",
@@ -10003,7 +11121,20 @@
           16950
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How could the two treaty images support a claim about widening cooperation?",
+        "zh-HK": "兩圖如何支持合作範圍擴大的論點？",
+        "zh-CN": "两图如何支持合作范围扩大的论点？"
+      },
+      "answer": {
+        "en": "A founding treaty names particular industries. The Rome signing marks a new agreement. The clauses establishing a common market across sectors would confirm a broader scope than the ceremony alone reveals.",
+        "zh-HK": "創立條約列明特定工業，羅馬簽署標誌新協議。跨行業共同市場條款才能確認典禮本身未顯示的擴闊範圍。",
+        "zh-CN": "创立条约列明特定工业，罗马签署标志新协议。跨行业共同市场条款才能确认典礼本身未显示的扩阔范围。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "europe-3",
@@ -10115,7 +11246,20 @@
           23537
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does a Brussels address make EFTA an institution of the EEC?",
+        "zh-HK": "布魯塞爾地址是否表示歐洲自由貿易聯盟屬歐洲經濟共同體？",
+        "zh-CN": "布鲁塞尔地址是否表示欧洲自由贸易联盟属欧洲经济共同体？"
+      },
+      "answer": {
+        "en": "The building shows a later presence in the same city. Hallstein held a distinct Commission office. Compare founding conventions and membership to distinguish cooperation between bodies from legal dependence.",
+        "zh-HK": "建築顯示後來在同一城市設址。哈爾斯坦則任另一委員會職位。對照成立公約及成員可區分機構間合作與法律隸屬。",
+        "zh-CN": "建筑显示后来在同一城市设址。哈尔斯坦则任另一委员会职位。对照成立公约及成员可区分机构间合作与法律隶属。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "europe-4",
@@ -10227,7 +11371,20 @@
           81797255
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why might the date of signature be misleading for travellers?",
+        "zh-HK": "為何簽署日期可能令旅客誤會？",
+        "zh-CN": "为何签署日期可能令旅客误会？"
+      },
+      "answer": {
+        "en": "Schengen was signed in 1985 while practical removal of checks began for an initial group in 1995. A Maastricht memorial adds no implementation timetable. Check border instructions for each country.",
+        "zh-HK": "申根於1985年簽署，首批國家至1995年才實際撤查。馬城紀念物未提供實施時間。須查各國邊境指令。",
+        "zh-CN": "申根于1985年签署，首批国家至1995年才实际撤查。马城纪念物未提供实施时间。须查各国边境指令。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "europe-5",
@@ -10355,7 +11512,20 @@
           31946
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can these images identify the first users of the euro?",
+        "zh-HK": "兩圖能否確定最早使用歐元的成員？",
+        "zh-CN": "两图能否确定最早使用欧元的成员？"
+      },
+      "answer": {
+        "en": "Delors advocated union while Schengen concerned border controls. Neither establishes participation in monetary union. The 1998 decision listing qualifying states would distinguish early participants from other EU members.",
+        "zh-HK": "德洛爾倡導聯盟，申根關乎邊境管制。兩者未定貨幣聯盟參與。1998年列明合資格國家的決定可區分早期參與者與其他歐盟成員。",
+        "zh-CN": "德洛尔倡导联盟，申根关乎边境管制。两者未定货币联盟参与。1998年列明合资格国家的决定可区分早期参与者与其他欧盟成员。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "planet-1",
@@ -10467,7 +11637,20 @@
           1057922731
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can a clinic and a wall slogan establish a change in family size?",
+        "zh-HK": "診所和牆上標語能否確立家庭規模改變？",
+        "zh-CN": "诊所和墙上标语能否确立家庭规模改变？"
+      },
+      "answer": {
+        "en": "One shows provision of services and the other public persuasion. They concern different populations. Compare local birth histories before and after each measure while allowing for education and urbanisation.",
+        "zh-HK": "一圖顯示提供服務，另一圖顯示公開宣傳，涉及不同人口。應比較各地措施前後生育紀錄，並考慮教育及城市化。",
+        "zh-CN": "一图显示提供服务，另一图显示公开宣传，涉及不同人口。应比较各地措施前后生育纪录，并考虑教育及城市化。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "planet-2",
@@ -10579,7 +11762,20 @@
           21068
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Explain a possible link between the scientist and a distant fuel shortage.",
+        "zh-HK": "解釋科學家與遠方燃料短缺的可能聯繫。",
+        "zh-CN": "解释科学家与远方燃料短缺的可能联系。"
+      },
+      "answer": {
+        "en": "Higher yields often relied on pumping, fertiliser and transport. Fuel costs could reduce those gains, though an American shortage cannot prove effects elsewhere. Farm accounts could reveal local input costs.",
+        "zh-HK": "增產常靠抽水、肥料及運輸。燃料成本可削減所得，美國短缺卻未能證明外地影響。農場帳目可查當地投入成本。",
+        "zh-CN": "增产常靠抽水、肥料及运输。燃料成本可削减所得，美国短缺却未能证明外地影响。农场帐目可查当地投入成本。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "planet-3",
@@ -10691,7 +11887,20 @@
           8872099
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What sort of continuity can a conference and a permanent office establish?",
+        "zh-HK": "會議及常設辦公室能證明哪種延續？",
+        "zh-CN": "会议及常设办公室能证明哪种延续？"
+      },
+      "answer": {
+        "en": "The conference documents organised discussion and the offices indicate administrative capacity beyond summits. Neither measures improvement in the environment. Compare monitoring reports against stated commitments.",
+        "zh-HK": "會議記錄有組織討論，辦事處反映峰會以外行政能力。兩者未量度環境改善。可比較監測報告及承諾。",
+        "zh-CN": "会议记录有组织讨论，办事处反映峰会以外行政能力。两者未量度环境改善。可比较监测报告及承诺。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "planet-4",
@@ -10803,7 +12012,20 @@
           2753
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Can the Kigali meeting explain changes already visible before 2000?",
+        "zh-HK": "基加利會議能否解釋2000年前已見的變化？",
+        "zh-CN": "基加利会议能否解释2000年前已见的变化？"
+      },
+      "answer": {
+        "en": "A 2016 meeting shows continuing negotiation. It cannot precede an earlier change in measured ozone minima. Compare earlier production restrictions and atmospheric monitoring over time to test their relationship.",
+        "zh-HK": "2016年會議顯示持續協商，時間晚於早年臭氧最低值變動。可對照早期生產限制和歷年大氣監測檢驗關係。",
+        "zh-CN": "2016年会议显示持续协商，时间晚于早年臭氧最低值变动。可对照早期生产限制和历年大气监测检验关系。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "planet-5",
@@ -10931,7 +12153,20 @@
           33211
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What might the emissions image leave out of a debate on fair burdens?",
+        "zh-HK": "排放圖可能漏去公平分擔爭論中的甚麼因素？",
+        "zh-CN": "排放图可能漏去公平分担争论中的甚么因素？"
+      },
+      "answer": {
+        "en": "A visible industrial source suggests current production. It hides cumulative emissions and population differences. The later Philippine contribution signals wider participation. Historical emissions per person would test competing claims.",
+        "zh-HK": "工業排放源顯示當時生產，掩蓋累積排放與人口差異。後來菲律賓參與反映更多聲音。歷年人均排放可檢驗各方主張。",
+        "zh-CN": "工业排放源显示当时生产，掩盖累积排放与人口差异。后来菲律宾参与反映更多声音。历年人均排放可检验各方主张。"
+      }
+    },
+    "comparison": "range"
   },
   {
     "id": "health-1",
@@ -11043,7 +12278,20 @@
           59.2
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "What different functions do the tent and headquarters suggest?",
+        "zh-HK": "帳篷和總部暗示哪些不同職能？",
+        "zh-CN": "帐篷和总部暗示哪些不同职能？"
+      },
+      "answer": {
+        "en": "A field tent suggests direct emergency assistance. Headquarters suggest continuing administration and coordination. Compare expenditure reports to establish how much each organisation devoted to those functions.",
+        "zh-HK": "現場帳篷暗示直接緊急援助，總部暗示持續行政協調。可比較開支報告確定兩機構各投放多少資源。",
+        "zh-CN": "现场帐篷暗示直接紧急援助，总部暗示持续行政协调。可比较开支报告确定两机构各投放多少资源。"
+      }
+    },
+    "comparison": "percent"
   },
   {
     "id": "health-2",
@@ -11155,7 +12403,20 @@
           47.1
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Does the campaign image prove that older beliefs disappeared?",
+        "zh-HK": "運動圖片能否證明傳統信仰消失？",
+        "zh-CN": "运动图片能否证明传统信仰消失？"
+      },
+      "answer": {
+        "en": "The historical image records a religious tradition. Public campaigning shows an organised appeal to communities. Families could engage with both. Local interviews would help distinguish public participation from private belief.",
+        "zh-HK": "歷史圖片記錄宗教傳統，公共運動顯示向社群組織宣傳。家庭可同時參與兩者。地方訪談有助區分公開參與及私人信仰。",
+        "zh-CN": "历史图片记录宗教传统，公共运动显示向社群组织宣传。家庭可同时参与两者。地方访谈有助区分公开参与及私人信仰。"
+      }
+    },
+    "comparison": "delta"
   },
   {
     "id": "health-3",
@@ -11267,7 +12528,20 @@
           1495
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Which source better establishes legal obligations and what would still be missing?",
+        "zh-HK": "哪項資料較能確立法律義務？仍欠甚麼？",
+        "zh-CN": "哪项资料较能确立法律义务？仍欠甚么？"
+      },
+      "answer": {
+        "en": "A treaty text can specify commitments while an office building shows administrative presence. Each state’s ratification record and official reports would still be needed to assess participation and compliance.",
+        "zh-HK": "條約文本可列明承諾，辦公樓顯示行政存在。仍須各國批准紀錄及官方報告才可評估參與及履約。",
+        "zh-CN": "条约文本可列明承诺，办公楼显示行政存在。仍须各国批准纪录及官方报告才可评估参与及履约。"
+      }
+    },
+    "comparison": "gap"
   },
   {
     "id": "health-4",
@@ -11379,7 +12653,20 @@
           29419
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "How does the scale of each photograph influence the story of invention?",
+        "zh-HK": "兩圖取景尺度如何影響發明敍事？",
+        "zh-CN": "两图取景尺度如何影响发明敍事？"
+      },
+      "answer": {
+        "en": "Aerial coverage foregrounds institutional investment. A corridor directs attention to a small workplace. Project proposals and correspondence would show how individual choices used resources supplied by a much larger organisation.",
+        "zh-HK": "鳥瞰突出機構投資，走廊聚焦小工作地點。計劃書及書信可顯示個人選擇如何運用大型組織提供的資源。",
+        "zh-CN": "鸟瞰突出机构投资，走廊聚焦小工作地点。计划书及书信可显示个人选择如何运用大型组织提供的资源。"
+      }
+    },
+    "comparison": "ratio"
   },
   {
     "id": "health-5",
@@ -11491,6 +12778,19 @@
           10553
         ]
       }
-    ]
+    ],
+    "visual": {
+      "question": {
+        "en": "Why is it unsafe to compare the visible sizes of the two spacecraft?",
+        "zh-HK": "為何不能單比較兩個航天器的可見大小？",
+        "zh-CN": "为何不能单比较两个航天器的可见大小？"
+      },
+      "answer": {
+        "en": "Sputnik is represented by a museum model. The station appears after later expansion. Different scales and dates distort the comparison. Launch records and assembly schedules would establish the configurations at comparable stages.",
+        "zh-HK": "史普尼克由博物館模型代表，太空站則在後來擴建後展示。比例和日期不同扭曲比較。發射紀錄及組裝時間表可確定相近階段的構造。",
+        "zh-CN": "史普尼克由博物馆模型代表，太空站则在后来扩建后展示。比例和日期不同扭曲比较。发射纪录及组装时间表可确定相近阶段的构造。"
+      }
+    },
+    "comparison": "range"
   }
 ]

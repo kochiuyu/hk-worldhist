@@ -82,3 +82,10 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Each investigation has an original eight-mark task, a worked answer and four self-marking criteria. Students can print the question, the key or their own response separately. The course index links directly to each investigation.
 - Added seven full-length model essays in Set D, each with a question-specific evidence and analysis rubric. Sets A to C retain 21 concise models. All materials are available in English, Traditional Chinese and Simplified Chinese.
 - Added data checks for complete investigations and Set D, plus browser tests for the chapter marking controls and printable versions.
+
+## S4–S6 illustrated studies and extended practice
+
+- Published the first 30 studies in 3a8b607, 60 in 93c2ccf and the complete set of 100 in e0c1614. The 20 senior chapters have timelines, 200 further illustrations and 200 reading selections per language. See the README for source attribution, reading counts and limitations.
+- Added 73 annotated essays in 723e74a, using dated lesson evidence and new framing. Expanded each of the 20 chapter investigations to a 15-mark set in a0730d3. Added three further short arguments per chapter with associated questions in 9be1237. Publication checks compared the English, Traditional Chinese and Simplified Chinese public pages with the corresponding local builds.
+- Added a chapter finder, 100 individual visual interpretation tasks and 100 charts. The data exercises compare signed percentages, signed differences, absolute gaps, ratios and ranges. The separate causation prompt asks students to identify the limits of a numerical inference.
+- The browser checks in scripts/check-book.py cover chapter navigation, study search, chart disclosure, visual questions, answer keys, self-marking and narrow layouts. The checks in scripts/check-dbq.py cover chapter investigations and essay filters, scoring and sample print modes.

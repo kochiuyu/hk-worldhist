@@ -5,7 +5,8 @@ import SourceCredit from '../components/SourceCredit.astro';
 import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import { getStudy, scope } from '../lib/studies';
-import { lessons,pathFor,getReadings,measures,type Lesson } from '../lib/textbook';
+import { paragraphs } from '../lib/synthesis';
+import { compareSeries,lessons,pathFor,getReadings,measures,type Lesson } from '../lib/textbook';
 import type { Locale } from '../lib/types';
 interface Props {locale:Locale;item:Lesson}
 const {locale,item}=Astro.props;
@@ -18,10 +19,13 @@ const readings=await getReadings(item.id,locale);
 const next=lessons[lessons.findIndex(x=>x.id===item.id)+1];
 const years=item.years;
 const [dataset,credit]=measures[item.measure];
-const changes=item.places.map(p=>(p.values[p.values.length-1]/p.values[0]-1)*100);
+const comparison=compareSeries(item,locale);
+const indexed=item.places.map(p=>p.values.map(v=>100*v/p.values[0]));
+const maxIndex=Math.max(...indexed.flat());
+const plans=paragraphs.filter(p=>p.refs.includes(item.id));
 const format=(v:number)=>v.toLocaleString(locale,{maximumFractionDigits:1});
 const letters=locale==='en'?['A','B','C']:['甲','乙','丙'];
-const questions=[t('bookCompare'),t('bookTrust'),item.question[locale]+' '+t('bookEvidence')];
+const questions=[t(comparison.question),t('bookImageHint')+' '+item.visual.question[locale],item.question[locale]+' '+t('bookEvidence')];
 const marks=[3,4,8];
 ---
 <Base {locale} current="senior" title={item.question[locale]} description={item.notes[0][locale]}>
@@ -81,6 +85,21 @@ const marks=[3,4,8];
           <p class="note">{t('bookLimit'+item.measure)}</p>
         </div>
       </div>
+      <details class="chart">
+        <summary>{t('bookIndexed')}</summary>
+        <p>{t('bookIndexNote')}</p>
+        {item.places.map((p,i)=><div class="series">
+          <strong>{i+1} · {p.label[locale]}</strong>
+          {years.map((year,j)=><div class="bar">
+            <span>{year}</span>
+            <div class="track" aria-hidden="true">
+              <div style={{width:100*indexed[i][j]/maxIndex+'%'}}></div>
+              <span style={{left:10000/maxIndex+'%'}}></span>
+            </div>
+            <span>{format(indexed[i][j])}</span>
+          </div>)}
+        </div>)}
+      </details>
       <p class="credit">{t('bookMap')} <a href={'https://ourworldindata.org/grapher/'+dataset}>{credit} ↗</a></p>
     </section>
     <section id="exercise">
@@ -92,19 +111,26 @@ const marks=[3,4,8];
       </label>)}
       <details>
         <summary>{t('bookReveal')}</summary>
-        <h3>1 · {t('bookChange')}</h3>
-        {item.places.slice(0,2).map((p,i)=><p>{p.label[locale]} · ({format(p.values[p.values.length-1])} − {format(p.values[0])}) ÷ {format(p.values[0])} × 100 ≈ {changes[i].toFixed(2)}%</p>)}
-        <p>{t('bookWinner')} · {item.places[changes[0]>changes[1]?0:1].label[locale]}</p>
-        <h3>2 · {t('bookData')}</h3>
-        <p>{t('bookLimit'+item.measure)} {t('bookBench'+item.measure)}</p>
+        <h3>1 · {t('bookInterpret')}</h3>
+        {comparison.equations.map(eq=><p>{eq}</p>)}
+        <p>{t(comparison.title)} {comparison.winner}</p>
+        <h3>2 · {t('bookImageTask')}</h3>
+        <p>{item.visual.answer[locale]}</p>
         <h3>3 · {t('bookPoint')}</h3>
         {item.notes.map((n,i)=><p><b>{item.dates[i]} · </b>{n[locale]}</p>)}
         <p>{item.judgement[locale]}</p>
         <h3>{t('dbqScheme')}</h3>
-        {marks.map((m,i)=><label class="score"><span>({m}) {t('bookRubric'+(i+1))}</span><select hidden class="no-print">{Array.from({length:m+1},(_,v)=><option value={v}>{v} / {m}</option>)}</select></label>)}
+        {marks.map((m,i)=><label class="score"><span>({m}) {t(i===1?'bookImageMark':'bookRubric'+(i+1))}</span><select hidden class="no-print">{Array.from({length:m+1},(_,v)=><option value={v}>{v} / {m}</option>)}</select></label>)}
         <output hidden class="no-print">{t('dbqScore')} <b>0</b> / 15</output>
+        <h3>{t('bookExtension')}</h3>
+        <p>{t('bookTrust')}</p>
+        <p>{t('bookLimit'+item.measure)} {t('bookBench'+item.measure)}</p>
       </details>
     </section>
+    {plans.length>0 && <section class="no-print">
+      <h2>{t('bookMatch')}</h2>
+      {plans.map(p=><p><a href={href('essays/'+p.id)}>{p.id.toUpperCase()} · {p.question[locale]} →</a></p>)}
+    </section>}
     <nav class="page-actions no-print">
       <a href={back}>← {unit.title[locale]}</a>
       {next?.unit===item.unit && <a href={href(pathFor(next))}>{next.question[locale]} →</a>}
@@ -140,6 +166,13 @@ figcaption,.credit{padding:.65rem;font-size:.94rem;line-height:1.55;overflow-wra
 .credit{border-left:3px solid var(--brick);background:var(--sheet)}
 .reading,#exercise{max-width:48rem;margin:2rem auto;overflow-wrap:anywhere}
 .ellipsis{color:var(--brick)}
+.chart {margin:1rem auto}
+.series {break-inside:avoid;padding:.5rem 0}
+.bar {display:grid;grid-template-columns:3rem 1fr 5rem;align-items:center;font-variant-numeric:tabular-nums}
+.bar>span:last-child {text-align:right}
+.track {height:.8rem;position:relative;background:var(--line)}
+.track div {height:100%;background:var(--teal)}
+.track span {position:absolute;top:-.2rem;bottom:-.2rem;border-left:2px solid var(--brick)}
 table{width:100%;font-size:clamp(.78rem,1.6vw,1.05rem);font-variant-numeric:tabular-nums;border-collapse:collapse}
 td,th{border-bottom:1px solid var(--line);padding:.7rem .25rem;text-align:right}
 thead{background:var(--teal-deep);color:white}

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
+import ChapterFinder from '../components/ChapterFinder.astro';
 import ExamGuide from '../components/ExamGuide.astro';
 import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
@@ -20,7 +21,8 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
   <Crumbs {locale} items={[{label:heading}]} />
   <h1>{heading}</h1>
   <p class="lede">{intro}</p>
-  {senior ? <p>{t('bookSenior')}</p> : <p>{t('bookDrills')} <a href={href('senior')}>{t('bookList')} →</a></p>}
+  {senior ? <p>{t('bookSenior')}</p> : <p>{t('bookDrills')} <a href={href('senior')+'#study-index'}>{t('bookList')} →</a></p>}
+  {senior && <ChapterFinder {locale}/>}
   {senior ? <ExamGuide {locale}/> : <div class="page-actions">
     <a href={href('senior')}>{t('seniorTitle')} →</a>
     <a href={href('essays')}>{t('essayTitle')} →</a>

@@ -10,13 +10,14 @@ Live site: [https://kochiuyu.github.io/hk-worldhist/](https://kochiuyu.github.io
 
 ## Scope of this version
 
-- [28 data-based papers](https://kochiuyu.github.io/hk-worldhist/dbq/) with 84 written parts, model answers and per-criterion marks. Each paper uses a credited image, a schematic map and a cited document or data summary.
-- [20 S4–S6 chapters](https://kochiuyu.github.io/hk-worldhist/senior/) with 103 dated sections, 60 pictures, 40 maps and 20 additional document investigations. Each investigation adds three historical explanations, a map reading, an eight-mark question, a model response and a four-part marking scheme. Year groupings suggest a reading order. These are original school exercises with suggested timings and marks, independent of official HKEAA examination papers.
-- [28 essay questions](https://kochiuyu.github.io/hk-worldhist/essays/) in four sets of seven. [Set D](https://kochiuyu.github.io/hk-worldhist/essays/#d) has seven full-length models. Sets A to C have concise models. Each offers a model response, topic-specific marking guidance and a 20-mark self-assessment scheme.
+- [20 S4–S6 chapters](https://kochiuyu.github.io/hk-worldhist/senior/) with 103 dated core sections, 60 further arguments, 60 sections of investigation context and illustrated timelines. The [study index](https://kochiuyu.github.io/hk-worldhist/senior/#study-index) searches the five studies in each chapter.
+- 100 senior studies with 200 credited illustrations, 200 extended readings per language, 100 statistical tables, indexed charts and locator maps. The 100 locator maps use 62 distinct map backgrounds. There are also 60 chapter illustrations and 40 earlier chapter maps.
+- [28 standalone data-based papers](https://kochiuyu.github.io/hk-worldhist/dbq/) include 12 junior and 16 senior papers. The senior course also includes 20 chapter investigations and 100 exercises pairing data, visual interpretation and historical argument. All 136 senior exercises offer three parts with worked responses and self-assessment. Some are enrichment activities outside Paper 1 scope.
+- [161 essay questions](https://kochiuyu.github.io/hk-worldhist/essays/) include 28 in sets A–D, [73 guided essays](https://kochiuyu.github.io/hk-worldhist/essays/#s) and [60 paragraph exercises](https://kochiuyu.github.io/hk-worldhist/essays/#p). [Set D](https://kochiuyu.github.io/hk-worldhist/essays/#d) has seven sustained models. The guided models combine original framing and conclusions with evidence paragraphs drawn from the lessons. Sets A–C have concise answers. Paragraph exercises show one developed argument for students to extend. Each question has a 20-mark self-assessment scheme.
 - Full site shell: home, S1–S3 guides, timeline, figures, glossary, revision hub
 - Complete S1 Topics 1–4, S2 Topics 5–8 and S3 Topics 9–12 notes, Natural Earth study maps, picture studies, comparison tables, diagrams, glossary, figures and quizzes
 - [Study library](https://kochiuyu.github.io/hk-worldhist/library/) with filters for grade, topic, resource type and keyword. Filter settings travel with the URL.
-- 353 images, 115 schematic study maps, 80 diagrams including chronological sequences, 157 historical profiles, 320 timeline entries and 408 topic glossary entries
+- 80 junior diagrams including chronological sequences, 157 historical profiles, 320 timeline entries and 408 topic glossary entries
 - [14 junior written investigations](https://kochiuyu.github.io/hk-worldhist/library/?kind=inquiry) with suggested answers and marking guidance, plus 348 authored quiz questions and 1,112 revision questions derived from the lesson records
 
 Each junior topic has a self-check and a ten-question [event ordering exercise](https://kochiuyu.github.io/hk-worldhist/revision/order-human-needs/). The event groups in `src/lib/sequences.mjs` use timeline IDs in chronological order. The site varies their display order and shows the dated answer after marking.
@@ -39,11 +40,22 @@ The [course index](https://kochiuyu.github.io/hk-worldhist/senior/) links each s
 | B (5)(i) | European reconstruction and integration |
 | B (5)(ii) | Population, food, environment, medicine, science and technology |
 
-A (3)(ii) and B (4)(iii)b are examined only in Paper 2. Two supplementary source exercises cover ASEAN and UN peacekeeping. The other 14 senior exercises use Paper 1 topics. Mark allocations, model answers and study sequence are editorial choices.
+A (3)(ii) and B (4)(iii)b are examined only in Paper 2. The standalone senior source papers include 14 on Paper 1 topics and two supplementary exercises on ASEAN and UN peacekeeping. The introductory chapter, the Paper 2-only topics and additional comparative examples also have classroom source work. Mark allocations, model answers and study sequence are editorial choices.
+
+## Senior readings and evidence
+
+The core sections, dated explanations, study judgements, investigation context and further arguments contain about 23,000 English words. The 200 additional reading selections contain about 91,000 English words. These figures count each passage once, excluding captions, questions and essay reuse. They describe reading volume. Classroom suitability and historical interpretation still need a teacher’s review.
+
+- Extended readings are adapted secondary accounts. The English and Chinese Wikipedia selections come from separate editions, so they can differ in coverage and terminology. Each adapted passage credits the contributors and links to the article, its source revision and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include abridgement, spelling, script conversion and formatting. The English account of the international smallpox campaign instead links to WHO. Keep these credits and licences with the readings when sharing.
+- Each illustration has its own credit and reuse terms. Captions distinguish later views, memorials, representations and contemporary material. Compare the dates before using images as evidence.
+- [Population](https://ourworldindata.org/grapher/population), [GDP per capita](https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database) and [life expectancy](https://ourworldindata.org/grapher/life-expectancy) come from Our World in Data and the datasets credited on each page. Early values are reconstructed. Locations use approximate modern geography, with coastlines from Natural Earth. Each chart sets the first observation for each place to 100. Observations are selected and may be unevenly spaced.
+- These are independent teaching materials. The suggested year groups, question formats, timing and marking schemes are editorial choices. The course has no HKEAA endorsement.
 
 ## Editing the textbook
 
 Edit the JSON files in `src/data/s1`, `src/data/s2` and `src/data/s3`. Older Python seed scripts predate the expansion and can overwrite it. Preserve IDs for saved revision progress and existing lesson links. Keep the English, Hong Kong Traditional Chinese and Simplified Chinese fields together. New Simplified Chinese passages used OpenCC conversion and need human editorial review.
+
+Edit `src/data/textbook.json` for dated notes, illustrations, statistical exercises and image questions. Paired reading extracts and revision credits are in `src/data/book/{study-id}.json`. Keep the five stable study IDs per chapter. `src/data/synthesis.json` links the guided essays to their evidence, so changing notes also changes worked answers. `src/data/paragraphs.json` contains the additional 60 arguments and references to their companion studies.
 
 The chapter exercises in `src/data/investigations.json` use the chapter ID and media IDs prefixed with `case-`. Each document links to its source and distinguishes extracts from summaries. The maps use present-day Natural Earth coastlines. The captions explain the historical comparisons, markers and schematic connections. Classroom source work on introductory, essay-only or extension topics is additional practice. The separate Paper 1 exercises are unchanged.
 
@@ -80,4 +92,5 @@ With the preview running, the optional Playwright for Python tests check map lab
 ```bash
 SITE_ROOT=http://localhost:4321/hk-worldhist/ python scripts/check-maps.py
 SITE_ROOT=http://localhost:4321/hk-worldhist/ python scripts/check-dbq.py
+SITE_ROOT=http://localhost:4321/hk-worldhist/ python scripts/check-book.py
 ```
