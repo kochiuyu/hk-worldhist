@@ -740,6 +740,35 @@ for (const m of seniorMaps) {
   if (!isLocalized(m.title) || !existsSync(join('public/maps',m.base+'.svg')) || m.points.length<3 ||
       m.points.some(p=>!isLocalized(p.label) || !(p.x>0 && p.x<400 && p.y>0 && p.y<310))) fail('Invalid senior map '+m.id);
 }
+const textbook = readJson('src/data/textbook.json');
+const bookPhotos = new Set();
+walkLocalized(textbook, 'textbook');
+for (const row of textbook) {
+  const id = row.id;
+  if (!studies.some(s=>s.id===row.unit) || !new RegExp('^'+row.unit+'-[1-5]$').test(id) ||
+      !isLocalized(row.question) || !isLocalized(row.judgement) || row.notes.length!==2 || !row.notes.every(isLocalized) ||
+      row.dates.length!==2 || row.images.length!==2 || row.places.length<2 ||
+      !['P','G','L'].includes(row.measure) || row.years.length<2 || !existsSync(join('public',row.base))) fail('Invalid book study '+id);
+  const readings = readJson('src/data/book/'+id+'.json');
+  if (readings.length!==2) fail('Missing paired readings in '+id);
+  for (const [n,reading] of readings.entries()) for (const lang of LOCALES) {
+    const entry = reading[lang];
+    if (!entry?.paragraphs.length || !entry.link.startsWith('https://') ||
+        (entry.link.includes('wikipedia.org') && !entry.revision) ||
+        entry.title!==row.topics[n][lang] || entry.paragraphs.some(p=>!p.text.trim())) fail('Incomplete reading '+id+' '+lang);
+  }
+  for (const p of row.images) {
+    if (!isLocalized(p.title) || !existsSync(join('public',p.src)) || !p.credit || !p.licence ||
+        !p.sourceUrl.startsWith('https://commons.wikimedia.org/wiki/File:') || bookPhotos.has(p.src)) fail('Invalid study image '+p.src);
+    bookPhotos.add(p.src);
+  }
+  for (const [i,p] of row.places.entries()) {
+    if (p.values.length!==row.years.length || !p.values.every(v=>Number.isFinite(v) && v>0) ||
+        p.x<12 || p.x>388 || p.y<12 || p.y>298 ||
+        row.places.slice(0,i).some(q=>Math.hypot(p.x-q.x,p.y-q.y)<25)) fail('Check study map or series '+id);
+  }
+}
+console.log('Textbook studies',textbook.length,'with',bookPhotos.size,'illustrations.');
 const investigations = readJson('src/data/investigations.json');
 walkLocalized(investigations, 'investigations');
 if (investigations.length !== studies.length) fail('Expect one investigation per unit');

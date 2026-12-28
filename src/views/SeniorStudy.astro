@@ -1,4 +1,6 @@
 ---
+import ChapterStudies from '../components/ChapterStudies.astro';
+import { lessons } from '../lib/textbook';
 import InvestigationLesson from '../components/InvestigationLesson.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
@@ -14,6 +16,7 @@ const t = (key:string) => uiText(key,locale);
 const base = import.meta.env.BASE_URL;
 const href = (path:string) => localeHref(locale,path,base);
 const unit = getStudy(id);
+const expanded = lessons.some(l=>l.unit===id);
 const paper = papers.find(p=>p.id===id);
 const writing = essays.filter(e=>e.units.includes(id));
 const junior = papers.filter(p=>p.further===id).map(p=>p.id);
@@ -28,6 +31,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
     <h1>{unit.title[locale]}</h1>
     <p class="lede">{unit.aim[locale]}</p>
     <nav class="no-print contents" aria-label={t('courseRead')}>
+      {expanded && <><a href="#chapters">{t('bookTitle')} ↓</a><a href="#chronology">{t('bookTimeline')} ↓</a></>}
       {unit.sections.map((s,i)=><a href={'#section-'+i}>{s.period}</a>)}
       <a href="#investigation">{t('investigation')} ↓</a>
       {writing.length>0 && <a href="#practice">{t('coursePractice')} ↓</a>}
@@ -61,6 +65,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
         <a class="note" href={guide}>{t('seniorGuide')} ↗</a>
       </aside>
     </div>
+    {expanded && <ChapterStudies {id} {locale}/>}
     <InvestigationLesson {id} {locale}/>
     {writing.length>0 && <section class="task" id="practice">
       <p class="kicker">{t('coursePractice')} · {t(scope(unit))}</p>

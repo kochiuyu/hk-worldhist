@@ -1,0 +1,3416 @@
+[
+  {
+    "id": "origins-1",
+    "unit": "origins",
+    "question": {
+      "en": "Who gained from linking the Atlantic economies?",
+      "zh-HK": "誰從大西洋經濟聯繫中得益？",
+      "zh-CN": "谁从大西洋经济联系中得益？"
+    },
+    "dates": [
+      "1492",
+      "1545"
+    ],
+    "topics": [
+      {
+        "en": "Age of Discovery",
+        "zh-HK": "地理大發現",
+        "zh-CN": "地理大发现"
+      },
+      {
+        "en": "Columbian exchange",
+        "zh-HK": "哥倫布大交換",
+        "zh-CN": "哥伦布大交换"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Columbus sought an Asian route under Castilian patronage. A return voyage made sustained settlement possible. Islanders who supplied food on first contact soon faced demands for labour and tribute.",
+        "zh-HK": "哥倫布獲卡斯提爾資助尋找亞洲航路。成功回航使持續移民成為可能。初遇時供應糧食的島民不久就要服勞役和納貢。",
+        "zh-CN": "哥伦布获卡斯提尔资助寻找亚洲航路。成功回航使持续移民成为可能。初遇时供应粮食的岛民不久就要服劳役和纳贡。"
+      },
+      {
+        "en": "Silver mining at Potosí created demand for food, transport and coerced labour. Silver could buy Asian goods through Manila after 1571. The cost to Andean communities extended beyond the mine itself.",
+        "zh-HK": "波托西銀礦帶來糧食、運輸和強制勞動需求。1571年後白銀可經馬尼拉購入亞洲貨品。安第斯社群的代價遠超礦場範圍。",
+        "zh-CN": "波托西银矿带来粮食、运输和强制劳动需求。1571年后白银可经马尼拉购入亚洲货品。安第斯社群的代价远超矿场范围。"
+      }
+    ],
+    "judgement": {
+      "en": "A merchant could profit from more frequent voyages while a village lost labour and land. Population estimates help locate the human cost, although they cannot separate epidemic mortality from displacement.",
+      "zh-HK": "航次增加可令商人獲利，村落卻流失人力和土地。人口估算有助追查人的代價，卻難分辨疫病死亡與遷徙的作用。",
+      "zh-CN": "航次增加可令商人获利，村落却流失人力和土地。人口估算有助追查人的代价，却难分辨疫病死亡与迁徙的作用。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melaka_Malaysia_Flor-de-la-mar-01.jpg",
+        "credit": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 363,
+        "src": "book/origins-1a.jpg",
+        "title": {
+          "en": "Replica of the Portuguese ship Flor de la Mar",
+          "zh-HK": "葡萄牙船「海之花」複製品",
+          "zh-CN": "葡萄牙船「海之花」复制品"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BRI_Columbian_Exchange.jpg",
+        "credit": "Mark Christensen",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 394,
+        "src": "book/origins-1b.jpg",
+        "title": {
+          "en": "Crops and animals exchanged across the Atlantic",
+          "zh-HK": "橫越大西洋交換的動植物",
+          "zh-CN": "横越大西洋交换的动植物"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1500,
+      1600,
+      1700
+    ],
+    "base": "maps/book/ESP-MEX-PER.svg",
+    "places": [
+      {
+        "code": "MEX",
+        "label": {
+          "en": "Mexico",
+          "zh-HK": "墨西哥",
+          "zh-CN": "墨西哥"
+        },
+        "x": 68.42,
+        "y": 132.76,
+        "values": [
+          24460394,
+          1000000,
+          4000000
+        ]
+      },
+      {
+        "code": "PER",
+        "label": {
+          "en": "Peru",
+          "zh-HK": "秘魯",
+          "zh-CN": "秘鲁"
+        },
+        "x": 140.92,
+        "y": 224.5,
+        "values": [
+          4000000,
+          1300000,
+          1500491
+        ]
+      },
+      {
+        "code": "ESP",
+        "label": {
+          "en": "Spain",
+          "zh-HK": "西班牙",
+          "zh-CN": "西班牙"
+        },
+        "x": 331.58,
+        "y": 85.5,
+        "values": [
+          6500000,
+          8500000,
+          8000000
+        ]
+      }
+    ]
+  },
+  {
+    "id": "origins-2",
+    "unit": "origins",
+    "question": {
+      "en": "Did declarations of rights transfer power to ordinary people?",
+      "zh-HK": "權利宣言有否把權力交給平民？",
+      "zh-CN": "权利宣言有否把权力交给平民？"
+    },
+    "dates": [
+      "1776",
+      "1789"
+    ],
+    "topics": [
+      {
+        "en": "American Revolution",
+        "zh-HK": "美國革命",
+        "zh-CN": "美国革命"
+      },
+      {
+        "en": "French Revolution",
+        "zh-HK": "法國大革命",
+        "zh-CN": "法国大革命"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The American colonies denied Parliament the right to tax them without representation. Independence transferred authority to state institutions, but enslaved workers could hardly invoke consent to refuse a master’s command.",
+        "zh-HK": "美洲殖民地否定國會在沒有代表下向他們徵稅的權力。獨立把權力交給各州機構，奴隸卻難以同意原則拒絕主人命令。",
+        "zh-CN": "美洲殖民地否定国会在没有代表下向他们征税的权力。独立把权力交给各州机构，奴隶却难以同意原则拒绝主人命令。"
+      },
+      {
+        "en": "In France the Third Estate claimed to represent the nation. Ending legal privileges changed who could claim public office. The distinction between active and passive citizens then made tax payments a test of political voice.",
+        "zh-HK": "法國第三等級自稱代表國民。廢除法定特權改變了誰可任公職。其後積極與消極公民的區分又以納稅決定政治發言權。",
+        "zh-CN": "法国第三等级自称代表国民。废除法定特权改变了谁可任公职。其后积极与消极公民的区分又以纳税决定政治发言权。"
+      }
+    ],
+    "judgement": {
+      "en": "Both revolutions changed the justification of authority faster than access to it. The strongest test is who could vote, hold office or challenge unequal treatment after the declaration.",
+      "zh-HK": "兩場革命改變權力理據的速度均快於普及權力。最有力的考驗是宣言後誰可投票、任官或挑戰不平等待遇。",
+      "zh-CN": "两场革命改变权力理据的速度均快于普及权力。最有力的考验是宣言后谁可投票、任官或挑战不平等待遇。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parliament_Stamp_Act1765.jpg",
+        "credit": "British Parliment 1765",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 962,
+        "src": "book/origins-2a.jpg",
+        "title": {
+          "en": "Notice of the British Stamp Act, 1765",
+          "zh-HK": "1765年英國印花法通告",
+          "zh-CN": "1765年英国印花法通告"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 394,
+        "src": "book/origins-2b.jpg",
+        "title": {
+          "en": "An artist depicts the fall of the Bastille",
+          "zh-HK": "畫家筆下的巴士底監獄陷落",
+          "zh-CN": "画家笔下的巴士底监狱陷落"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1750,
+      1770,
+      1790,
+      1800
+    ],
+    "base": "maps/book/FRA-GBR-USA.svg",
+    "places": [
+      {
+        "code": "USA",
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        },
+        "x": 68.42,
+        "y": 176.29,
+        "values": [
+          3155674,
+          4047113,
+          4938552,
+          6000000
+        ]
+      },
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 331.58,
+        "y": 146.28,
+        "values": [
+          24994858,
+          26147834,
+          27300910,
+          29000000
+        ]
+      },
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 321.16,
+        "y": 116.27,
+        "values": [
+          9288177,
+          10371579,
+          11517141,
+          10750000
+        ]
+      }
+    ]
+  },
+  {
+    "id": "origins-3",
+    "unit": "origins",
+    "question": {
+      "en": "Why did industrialisation change the geography of work?",
+      "zh-HK": "工業化為何改變工作地點的分布？",
+      "zh-CN": "工业化为何改变工作地点的分布？"
+    },
+    "dates": [
+      "1769",
+      "1856"
+    ],
+    "topics": [
+      {
+        "en": "Industrial Revolution",
+        "zh-HK": "第一次工業革命",
+        "zh-CN": "第一次工业革命"
+      },
+      {
+        "en": "Second Industrial Revolution",
+        "zh-HK": "第二次工業革命",
+        "zh-CN": "第二次工业革命"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Arkwright’s water frame required capital and a regular power supply. Bringing spinners together by a river made supervision easier. The household lost some control over the pace of production.",
+        "zh-HK": "阿克萊特的水力紡紗機需要資本及穩定動力。把工人集中河邊有利監督，家庭失去部分控制生產節奏的能力。",
+        "zh-CN": "阿克莱特的水力纺纱机需要资本及稳定动力。把工人集中河边有利监督，家庭失去部分控制生产节奏的能力。"
+      },
+      {
+        "en": "Bessemer’s steelmaking process helped lower the cost of rails. Railways in turn brought bulky inputs to large works and carried finished goods to distant customers, increasing the advantages of scale.",
+        "zh-HK": "貝塞麥煉鋼法有助降低鋼軌成本。鐵路反過來把大宗原料運至大廠，將製成品運往遠方，增加規模效益。",
+        "zh-CN": "贝塞麦炼钢法有助降低钢轨成本。铁路反过来把大宗原料运至大厂，将制成品运往远方，增加规模效益。"
+      }
+    ],
+    "judgement": {
+      "en": "Technology explains why concentration paid. Finance and transport explain where it paid first. Output per person leaves working hours and urban housing conditions unresolved.",
+      "zh-HK": "技術解釋集中的效益，金融與運輸解釋何處率先得益。人均產出未能說明工時及城市住屋情況。",
+      "zh-CN": "技术解释集中的效益，金融与运输解释何处率先得益。人均产出未能说明工时及城市住屋情况。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hand-loom_weaving_%28Bonhams%29.jpg",
+        "credit": "Hogarth",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 381,
+        "src": "book/origins-3a.jpg",
+        "title": {
+          "en": "Handloom weavers in a print by Hogarth",
+          "zh-HK": "賀加斯版畫中的手織工人",
+          "zh-CN": "贺加斯版画中的手织工人"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skglb_promo_1895.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 322,
+        "src": "book/origins-3b.jpg",
+        "title": {
+          "en": "Steam railway, 1895",
+          "zh-HK": "1895年蒸汽鐵路",
+          "zh-CN": "1895年蒸汽铁路"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1820,
+      1847,
+      1874,
+      1900
+    ],
+    "base": "maps/book/DEU-FRA-GBR.svg",
+    "places": [
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 112.09,
+        "y": 63.82,
+        "values": [
+          3306,
+          4234,
+          5874,
+          7594
+        ]
+      },
+      {
+        "code": "DEU",
+        "label": {
+          "en": "Germany",
+          "zh-HK": "德國",
+          "zh-CN": "德国"
+        },
+        "x": 287.91,
+        "y": 132.21,
+        "values": [
+          2041,
+          2065,
+          3386,
+          4758
+        ]
+      },
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 170.7,
+        "y": 246.18,
+        "values": [
+          1809,
+          2607,
+          3438,
+          4584
+        ]
+      }
+    ]
+  },
+  {
+    "id": "origins-4",
+    "unit": "origins",
+    "question": {
+      "en": "Why did foreign pressure produce different reform paths in East Asia?",
+      "zh-HK": "外力為何在東亞引發不同改革道路？",
+      "zh-CN": "外力为何在东亚引发不同改革道路？"
+    },
+    "dates": [
+      "1842",
+      "1871"
+    ],
+    "topics": [
+      {
+        "en": "First Opium War",
+        "zh-HK": "第一次鴉片戰爭",
+        "zh-CN": "第一次鸦片战争"
+      },
+      {
+        "en": "Meiji Restoration",
+        "zh-HK": "明治維新",
+        "zh-CN": "明治维新"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Qing court conceded commercial privileges after naval defeat. Later officials such as Li Hongzhang could sponsor regional arsenals, yet the court had difficulty coordinating provincial revenues and fleets.",
+        "zh-HK": "清廷海戰失敗後讓出商貿權益。其後李鴻章等可在地方創辦兵工廠，朝廷卻難統籌各省財政與艦隊。",
+        "zh-CN": "清廷海战失败后让出商贸权益。其后李鸿章等可在地方创办兵工厂，朝廷却难统筹各省财政与舰队。"
+      },
+      {
+        "en": "Abolishing the domains gave the Meiji government prefectures under central direction. Land tax reform and conscription could then reach across former domain boundaries, linking revenue to military reform.",
+        "zh-HK": "廢藩置縣令明治政府直接指揮各縣。地稅改革及徵兵跨越藩界，聯繫財政及軍事改革。",
+        "zh-CN": "废藩置县令明治政府直接指挥各县。地税改革及征兵跨越藩界，联系财政及军事改革。"
+      }
+    ],
+    "judgement": {
+      "en": "Unequal treaties made reform urgent in both states. Control over revenue and appointments better explains why Japan could extend initiatives nationwide. Different population scales also affected administrative costs.",
+      "zh-HK": "不平等條約令兩國都急於改革。財政與任免權的控制更能解釋日本為何能全國推行。人口規模差異也影響行政成本。",
+      "zh-CN": "不平等条约令两国都急于改革。财政与任免权的控制更能解释日本为何能全国推行。人口规模差异也影响行政成本。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 327,
+        "src": "book/origins-4a.jpg",
+        "title": {
+          "en": "British depiction of the destruction of Qing warships",
+          "zh-HK": "英方描繪清軍戰船被毀",
+          "zh-CN": "英方描绘清军战船被毁"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Meiji_by_Takahashi_Yuichi.jpg",
+        "credit": "Takahashi Yuichi (1828-1894)",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 633,
+        "src": "book/origins-4b.jpg",
+        "title": {
+          "en": "Emperor Meiji in military uniform",
+          "zh-HK": "軍服中的明治天皇",
+          "zh-CN": "军服中的明治天皇"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1820,
+      1847,
+      1874,
+      1900
+    ],
+    "base": "maps/book/CHN-JPN.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 68.42,
+        "y": 160.05,
+        "values": [
+          380427133,
+          412000000,
+          360149061,
+          395929430
+        ]
+      },
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 149.95,
+        "values": [
+          30925444,
+          31898600,
+          35465852,
+          44416502
+        ]
+      }
+    ]
+  },
+  {
+    "id": "origins-5",
+    "unit": "origins",
+    "question": {
+      "en": "Whose security did great-power conferences protect?",
+      "zh-HK": "列強會議保障誰的安全？",
+      "zh-CN": "列强会议保障谁的安全？"
+    },
+    "dates": [
+      "1815",
+      "1885"
+    ],
+    "topics": [
+      {
+        "en": "Congress of Vienna",
+        "zh-HK": "維也納會議",
+        "zh-CN": "维也纳会议"
+      },
+      {
+        "en": "Scramble for Africa",
+        "zh-HK": "瓜分非洲",
+        "zh-CN": "瓜分非洲"
+      }
+    ],
+    "notes": [
+      {
+        "en": "At Vienna a strengthened Netherlands provided a barrier to France. Diplomats balanced territories and dynastic claims, leaving speakers of different languages under a single crown.",
+        "zh-HK": "維也納會議加強尼德蘭以防法國。外交官平衡領土與王朝要求，把語言不同的人口置於同一王冠下。",
+        "zh-CN": "维也纳会议加强尼德兰以防法国。外交官平衡领土与王朝要求，把语言不同的人口置于同一王冠下。"
+      },
+      {
+        "en": "The Berlin conference set rules for notifying coastal acquisitions in Africa and exercising authority. Recognition by European rivals mattered more to claimants than the consent of African rulers.",
+        "zh-HK": "柏林會議訂出非洲沿海佔領通報及行使權力的規則。對佔領者而言，歐洲對手承認比非洲統治者同意更重要。",
+        "zh-CN": "柏林会议订出非洲沿海占领通报及行使权力的规则。对占领者而言，欧洲对手承认比非洲统治者同意更重要。"
+      }
+    ],
+    "judgement": {
+      "en": "Conference diplomacy could reduce misunderstandings among participants while increasing pressure on excluded communities. Berlin set rules for competition. Many boundaries followed later military campaigns and bilateral deals.",
+      "zh-HK": "會議外交可減少與會者誤會，卻加重被排除社群的壓力。柏林訂競爭規則，許多邊界到後來軍事行動及雙邊協議才形成。",
+      "zh-CN": "会议外交可减少与会者误会，却加重被排除社群的压力。柏林订竞争规则，许多边界到后来军事行动及双边协议才形成。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_.Gendarmenmarkt_.Deutscher_Dom_010.jpg",
+        "credit": "JoJan",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 570,
+        "src": "book/origins-5a.jpg",
+        "title": {
+          "en": "The printed acts of the Vienna Congress",
+          "zh-HK": "維也納會議文件印本",
+          "zh-CN": "维也纳会议文件印本"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Preaching_from_a_Waggon_%28David_Livingstone%29_by_The_London_Missionary_Society.jpg",
+        "credit": "See filename/description",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 500,
+        "src": "book/origins-5b.jpg",
+        "title": {
+          "en": "A European illustration of David Livingstone preaching",
+          "zh-HK": "歐洲插畫描繪利文斯通傳教",
+          "zh-CN": "欧洲插画描绘利文斯通传教"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1850,
+      1867,
+      1884,
+      1900
+    ],
+    "base": "maps/book/COD-FRA-GBR.svg",
+    "places": [
+      {
+        "code": "FRA",
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        },
+        "x": 175.46,
+        "y": 89.42,
+        "values": [
+          36317907,
+          37909406,
+          39046339,
+          40019136
+        ]
+      },
+      {
+        "code": "GBR",
+        "label": {
+          "en": "United Kingdom",
+          "zh-HK": "英國",
+          "zh-CN": "英国"
+        },
+        "x": 163.91,
+        "y": 63.82,
+        "values": [
+          27254502,
+          30612735,
+          35710919,
+          41089602
+        ]
+      },
+      {
+        "code": "COD",
+        "label": {
+          "en": "DR Congo",
+          "zh-HK": "剛果民主共和國",
+          "zh-CN": "刚果民主共和国"
+        },
+        "x": 236.09,
+        "y": 246.18,
+        "values": [
+          8149850,
+          8654266,
+          9702857,
+          9451620
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civic-1",
+    "unit": "civic",
+    "question": {
+      "en": "How representative was government before the Japanese occupation?",
+      "zh-HK": "日佔前政府有多少代表性？",
+      "zh-CN": "日占前政府有多少代表性？"
+    },
+    "dates": [
+      "1880",
+      "1936"
+    ],
+    "topics": [
+      {
+        "en": "Legislative Council of Hong Kong",
+        "zh-HK": "香港立法會",
+        "zh-CN": "香港立法会"
+      },
+      {
+        "en": "Urban Council",
+        "zh-HK": "市政局 (香港)",
+        "zh-CN": "市政局 (香港)"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Ng Choy’s appointment opened the Legislative Council to a Chinese unofficial. Later appointments gave selected merchants influence while the governor retained appointment powers.",
+        "zh-HK": "伍才早年獲委為首名華人立法局非官守議員。其後委任更多華人代表，部分商人可施加影響，委任權仍在港督手上。",
+        "zh-CN": "伍才早年获委为首名华人立法局非官守议员。其后委任更多华人代表，部分商人可施加影响，委任权仍在港督手上。"
+      },
+      {
+        "en": "The Urban Council succeeded the Sanitary Board. A small electorate could choose some members dealing with markets and hygiene. Property and other qualifications excluded many tenants whose health depended on those services.",
+        "zh-HK": "市政局取代潔淨局。少數選民可選出部分管理街市及衞生的議員。物業等資格排除不少依靠這些服務的租戶。",
+        "zh-CN": "市政局取代洁净局。少数选民可选出部分管理街市及衞生的议员。物业等资格排除不少依靠这些服务的租户。"
+      }
+    ],
+    "judgement": {
+      "en": "Consultation and election existed together at different levels. A resident seeking a cleaner market had a clearer route to an elected representative than one challenging the colony’s budget.",
+      "zh-HK": "不同層級並存諮詢與選舉。要求改善街市衞生的居民，比質疑殖民地預算者更有途徑接觸民選代表。",
+      "zh-CN": "不同层级并存咨询与选举。要求改善街市衞生的居民，比质疑殖民地预算者更有途径接触民选代表。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HongKongLegcoBuilding2.jpg",
+        "credit": "User Alanmak on en.wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 331,
+        "src": "book/civic-1a.jpg",
+        "title": {
+          "en": "Former Legislative Council building in Central, used from 1985",
+          "zh-HK": "中環前立法局大樓，1985年起使用",
+          "zh-CN": "中环前立法局大楼，1985年起使用"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Central_City_Hall_Lower_Block_Edinburgh_Place.JPG",
+        "credit": "Emdcsc",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/civic-1b.jpg",
+        "title": {
+          "en": "Hong Kong City Hall, a municipal cultural venue",
+          "zh-HK": "市政文化設施香港大會堂",
+          "zh-CN": "市政文化设施香港大会堂"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1900,
+      1913,
+      1926,
+      1939
+    ],
+    "base": "maps/book/HKG-SGP.svg",
+    "places": [
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 244.15,
+        "y": 63.82,
+        "values": [
+          310869,
+          493789,
+          729137,
+          1692880
+        ]
+      },
+      {
+        "code": "SGP",
+        "label": {
+          "en": "Singapore",
+          "zh-HK": "新加坡",
+          "zh-CN": "新加坡"
+        },
+        "x": 155.85,
+        "y": 246.18,
+        "values": [
+          212200,
+          333652,
+          491049,
+          715930
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civic-2",
+    "unit": "civic",
+    "question": {
+      "en": "Did occupation make constitutional reform inevitable?",
+      "zh-HK": "日佔有否使政制改革無可避免？",
+      "zh-CN": "日占有否使政制改革无可避免？"
+    },
+    "dates": [
+      "1941",
+      "1946"
+    ],
+    "topics": [
+      {
+        "en": "Japanese occupation of Hong Kong",
+        "zh-HK": "香港日佔時期",
+        "zh-CN": "香港日占时期"
+      },
+      {
+        "en": "Young Plan (Hong Kong)",
+        "zh-HK": "楊慕琦計劃",
+        "zh-CN": "杨慕琦计划"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Military defeat shattered the appearance of British invulnerability. Rationing, forced currency conversion and removals exposed households to a government that could requisition resources without local consent.",
+        "zh-HK": "戰敗打破英國無敵的形象。配給、強制兌幣和疏散令家庭面對可毋須民眾同意便徵用資源的政府。",
+        "zh-CN": "战败打破英国无敌的形象。配给、强制兑币和疏散令家庭面对可毋须民众同意便征用资源的政府。"
+      },
+      {
+        "en": "Governor Young proposed a municipal council with a substantial elected element to encourage local responsibility. Opponents disputed its expense and powers, while the Chinese Civil War changed British security calculations.",
+        "zh-HK": "港督楊慕琦提出設有大量民選議席的市議會以鼓勵地方責任。反對者質疑開支及權力，國共內戰也改變英國的安全考慮。",
+        "zh-CN": "港督杨慕琦提出设有大量民选议席的市议会以鼓励地方责任。反对者质疑开支及权力，国共内战也改变英国的安全考虑。"
+      }
+    ],
+    "judgement": {
+      "en": "The occupation helps explain why legitimacy became urgent. Shelving wider changes in 1952 shows that restoring British authority could also reduce the incentive to share it.",
+      "zh-HK": "日佔解釋認受性何以迫切。1952年擱置廣泛改革，反映英國恢復權威也可減低分享權力的誘因。",
+      "zh-CN": "日占解释认受性何以迫切。1952年搁置广泛改革，反映英国恢复权威也可减低分享权力的诱因。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hk_japo_westerner.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 314,
+        "src": "book/civic-2a.jpg",
+        "title": {
+          "en": "Japanese soldiers detain European bankers in Hong Kong",
+          "zh-HK": "日軍在港拘捕歐洲銀行家",
+          "zh-CN": "日军在港拘捕欧洲银行家"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1945_liberation_of_Hong_Kong_at_Cenotaph.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 308,
+        "src": "book/civic-2b.jpg",
+        "title": {
+          "en": "The Cenotaph during the 1945 liberation of Hong Kong",
+          "zh-HK": "1945年香港重光時的和平紀念碑",
+          "zh-CN": "1945年香港重光时的和平纪念碑"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1940,
+      1950
+    ],
+    "base": "maps/book/HKG-MAC.svg",
+    "places": [
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 272.94,
+        "y": 137.21,
+        "values": [
+          1746891,
+          1978347
+        ]
+      },
+      {
+        "code": "MAC",
+        "label": {
+          "en": "Macau",
+          "zh-HK": "澳門",
+          "zh-CN": "澳门"
+        },
+        "x": 127.06,
+        "y": 172.79,
+        "values": [
+          375000,
+          196669
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civic-3",
+    "unit": "civic",
+    "question": {
+      "en": "Did unrest or scandal do more to make government accountable?",
+      "zh-HK": "騷動還是醜聞更能促進政府問責？",
+      "zh-CN": "骚动还是丑闻更能促进政府问责？"
+    },
+    "dates": [
+      "1967",
+      "1974"
+    ],
+    "topics": [
+      {
+        "en": "1967 Hong Kong riots",
+        "zh-HK": "六七暴動",
+        "zh-CN": "六七暴动"
+      },
+      {
+        "en": "Independent Commission Against Corruption (Hong Kong)",
+        "zh-HK": "廉政公署 (香港)",
+        "zh-CN": "廉政公署 (香港)"
+      }
+    ],
+    "notes": [
+      {
+        "en": "After street clashes and bomb attacks, officials needed reliable information about neighbourhood grievances. City District Offices opened channels for complaints in 1968, while decisions remained with appointed officials.",
+        "zh-HK": "街頭衝突與炸彈襲擊後，官員需要可靠掌握民怨。1968年設民政處受理投訴，決策仍由委任官員掌握。",
+        "zh-CN": "街头冲突与炸弹袭击后，官员需要可靠掌握民怨。1968年设民政处受理投诉，决策仍由委任官员掌握。"
+      },
+      {
+        "en": "Godber’s escape in 1973 exposed the weakness of police investigating colleagues. The ICAC combined investigation with prevention and public education, allowing complaints outside the force and changes to vulnerable procedures.",
+        "zh-HK": "葛柏1973年潛逃暴露警察自查弱點。廉署結合調查、防貪和教育，市民可在警隊外投訴，易生貪污的程序也可改革。",
+        "zh-CN": "葛柏1973年潜逃暴露警察自查弱点。廉署结合调查、防贪和教育，市民可在警队外投诉，易生贪污的程序也可改革。"
+      }
+    ],
+    "judgement": {
+      "en": "Unrest widened communication across departments. Scandal produced the sharper institutional break because an outside body could investigate powerful officials even when they resisted scrutiny.",
+      "zh-HK": "騷動擴闊跨部門溝通。醜聞令制度轉變更深，因為外部機構即使面對權勢官員抵抗仍能調查。",
+      "zh-CN": "骚动扩阔跨部门沟通。丑闻令制度转变更深，因为外部机构即使面对权势官员抵抗仍能调查。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967_Hong_Kong_riots-Communists_and_Police.jpg",
+        "credit": "Roger Wollstadt",
+        "licence": "CC BY-SA 2.0",
+        "width": 500,
+        "height": 327,
+        "src": "book/civic-3a.jpg",
+        "title": {
+          "en": "Bystanders and police during the 1967 disturbances",
+          "zh-HK": "1967年騷動中的旁觀者與警察",
+          "zh-CN": "1967年骚动中的旁观者与警察"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ICACoffice.jpg",
+        "credit": "me",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/civic-3b.jpg",
+        "title": {
+          "en": "A former ICAC office in Central",
+          "zh-HK": "廉署昔日在中環的辦公地點",
+          "zh-CN": "廉署昔日在中环的办公地点"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1965,
+      1968,
+      1972,
+      1975
+    ],
+    "base": "maps/book/HKG-SGP.svg",
+    "places": [
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 244.15,
+        "y": 63.82,
+        "values": [
+          7414,
+          7696,
+          10632,
+          11456
+        ]
+      },
+      {
+        "code": "SGP",
+        "label": {
+          "en": "Singapore",
+          "zh-HK": "新加坡",
+          "zh-CN": "新加坡"
+        },
+        "x": 155.85,
+        "y": 246.18,
+        "values": [
+          3991,
+          5294,
+          8155,
+          9602
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civic-4",
+    "unit": "civic",
+    "question": {
+      "en": "How far did direct elections shift power from the executive?",
+      "zh-HK": "直選在多大程度上使權力離開行政機關？",
+      "zh-CN": "直选在多大程度上使权力离开行政机关？"
+    },
+    "dates": [
+      "1982",
+      "1991"
+    ],
+    "topics": [
+      {
+        "en": "District councils of Hong Kong",
+        "zh-HK": "香港區議會",
+        "zh-CN": "香港区议会"
+      },
+      {
+        "en": "1991 Hong Kong legislative election",
+        "zh-HK": "1991年香港立法局選舉",
+        "zh-CN": "1991年香港立法局选举"
+      }
+    ],
+    "notes": [
+      {
+        "en": "District Board elections encouraged residents to organise around transport and amenities. A successful candidate acquired a constituency and publicity, yet recommendations depended on departments with authority to spend.",
+        "zh-HK": "區議會選舉鼓勵居民就交通及設施組織起來。當選者取得選民基礎及曝光，建議仍靠有撥款權的部門執行。",
+        "zh-CN": "区议会选举鼓励居民就交通及设施组织起来。当选者取得选民基础及曝光，建议仍靠有拨款权的部门执行。"
+      },
+      {
+        "en": "Eighteen geographical seats brought direct election into the Legislative Council. Campaigns could now connect a local concern to lawmaking. Functional constituencies and appointed members limited the reach of the popular vote.",
+        "zh-HK": "十八個地區議席把直選帶入立法局。競選可聯繫地方問題與立法。功能組別及委任議員限制普選票影響。",
+        "zh-CN": "十八个地区议席把直选带入立法局。竞选可联系地方问题与立法。功能组别及委任议员限制普选票影响。"
+      }
+    ],
+    "judgement": {
+      "en": "The object of election changed more than control of government. Voters acquired a voice over some legislators, while the governor still headed an executive they could not replace at the ballot box.",
+      "zh-HK": "選舉對象的改變大於政權控制的改變。選民可選部分立法者，仍無法透過投票更換港督領導的行政機關。",
+      "zh-CN": "选举对象的改变大于政权控制的改变。选民可选部分立法者，仍无法透过投票更换港督领导的行政机关。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_DC_Election_Promotion_in_South_Horizons_near_Block_31.JPG",
+        "credit": "Ceeseven",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/civic-4a.jpg",
+        "title": {
+          "en": "District Council campaign publicity, 2015. A later comparison",
+          "zh-HK": "2015年區議會選舉宣傳，供跨期比較",
+          "zh-CN": "2015年区议会选举宣传，供跨期比较"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martin_Lee_2014_cut.jpg",
+        "credit": "Raymond Yam",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 667,
+        "src": "book/civic-4b.jpg",
+        "title": {
+          "en": "Martin Lee, elected in 1991, photographed in 2014",
+          "zh-HK": "1991年當選的李柱銘，攝於2014年",
+          "zh-CN": "1991年当选的李柱铭，摄于2014年"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1980,
+      1985,
+      1990,
+      1995
+    ],
+    "base": "maps/book/HKG-MAC.svg",
+    "places": [
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 272.94,
+        "y": 137.21,
+        "values": [
+          4962488,
+          5393122,
+          5560599,
+          6177105
+        ]
+      },
+      {
+        "code": "MAC",
+        "label": {
+          "en": "Macau",
+          "zh-HK": "澳門",
+          "zh-CN": "澳门"
+        },
+        "x": 127.06,
+        "y": 172.79,
+        "values": [
+          246108,
+          291288,
+          351123,
+          398703
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civic-5",
+    "unit": "civic",
+    "question": {
+      "en": "How could a change of sovereignty coexist with institutional continuity?",
+      "zh-HK": "主權更替如何與制度延續並存？",
+      "zh-CN": "主权更替如何与制度延续并存？"
+    },
+    "dates": [
+      "1984",
+      "1997"
+    ],
+    "topics": [
+      {
+        "en": "Sino-British Joint Declaration",
+        "zh-HK": "中英聯合聲明",
+        "zh-CN": "中英联合声明"
+      },
+      {
+        "en": "Handover of Hong Kong",
+        "zh-HK": "香港回歸",
+        "zh-CN": "香港回归"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Joint Declaration settled the date of transfer and outlined policies intended to last fifty years. That horizon mattered for contracts and leases extending beyond the remaining years of British rule.",
+        "zh-HK": "聯合聲明確定移交日期並列出擬維持五十年的政策。這時限對跨越英治餘下年期的合約和地契十分重要。",
+        "zh-CN": "联合声明确定移交日期并列出拟维持五十年的政策。这时限对跨越英治余下年期的合约和地契十分重要。"
+      },
+      {
+        "en": "The Basic Law supplied the legal basis for the SAR. Common law and a separate currency continued. The replacement of the outgoing legislature by a provisional one showed that representative institutions could change abruptly.",
+        "zh-HK": "基本法成為特區法律基礎。普通法及獨立貨幣延續。臨時立法會取代原立法局，顯示代議機構也可驟變。",
+        "zh-CN": "基本法成为特区法律基础。普通法及独立货币延续。临时立法会取代原立法局，显示代议机构也可骤变。"
+      }
+    ],
+    "judgement": {
+      "en": "Ask separately who held ultimate authority and which rules governed a daily transaction. Sovereignty changed on a definite date, while much of the machinery for settling private disputes survived.",
+      "zh-HK": "須分別問最高權力誰屬及日常交易按甚麼規則進行。主權於指定日轉變，處理私人爭議的機制大致延續。",
+      "zh-CN": "须分别问最高权力谁属及日常交易按甚么规则进行。主权于指定日转变，处理私人争议的机制大致延续。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_%E4%BA%BA%E6%B0%91%E5%A4%A7%E4%BC%9A%E5%A0%82_%28Tomoaki_INABA%29_-_Flickr.jpg",
+        "credit": "Tomoaki INABA from Brussels, Belgium",
+        "licence": "CC BY-SA 2.0",
+        "width": 500,
+        "height": 332,
+        "src": "book/civic-5a.jpg",
+        "title": {
+          "en": "Beijing’s Great Hall of the People, venue of the signing",
+          "zh-HK": "聯合聲明簽署地北京人民大會堂",
+          "zh-CN": "联合声明签署地北京人民大会堂"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Li_Hongzhang_and_Henry_Arthur_Blake.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 375,
+        "src": "book/civic-5b.jpg",
+        "title": {
+          "en": "Li Hongzhang and Governor Blake in 1900, after the New Territories lease",
+          "zh-HK": "新界租約訂立後的李鴻章與港督卜力，1900年",
+          "zh-CN": "新界租约订立后的李鸿章与港督卜力，1900年"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1984,
+      1988,
+      1993,
+      1997
+    ],
+    "base": "maps/book/CHN-HKG.svg",
+    "places": [
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 251.51,
+        "y": 246.18,
+        "values": [
+          21042,
+          27063,
+          31242,
+          33386
+        ]
+      },
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 148.49,
+        "y": 63.82,
+        "values": [
+          2444,
+          3045,
+          3506,
+          4311
+        ]
+      }
+    ]
+  },
+  {
+    "id": "housing-1",
+    "unit": "housing",
+    "question": {
+      "en": "Did Hong Kong prosper because it was politically separate from China?",
+      "zh-HK": "香港繁榮是否源於與中國政治分治？",
+      "zh-CN": "香港繁荣是否源于与中国政治分治？"
+    },
+    "dates": [
+      "1894",
+      "1925"
+    ],
+    "topics": [
+      {
+        "en": "History of Hong Kong",
+        "zh-HK": "香港歷史",
+        "zh-CN": "香港历史"
+      },
+      {
+        "en": "Canton–Hong Kong strike",
+        "zh-HK": "省港大罷工",
+        "zh-CN": "省港大罢工"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The plague exposed the connection between crowded housing and the port economy. Inspections in Tai Ping Shan alarmed residents. Families returning to Guangdong carried news of how the authorities treated them.",
+        "zh-HK": "鼠疫暴露擠迫住屋與港口經濟的聯繫。太平山區搜查令居民不安，回廣東的家庭把政府如何對待他們的消息帶回鄉。",
+        "zh-CN": "鼠疫暴露挤迫住屋与港口经济的联系。太平山区搜查令居民不安，回广东的家庭把政府如何对待他们的消息带回乡。"
+      },
+      {
+        "en": "Strikers left for Guangzhou and pickets enforced a boycott. Merchants could find alternative shipping more easily than they could replace the networks connecting labour, transport and customers across the border.",
+        "zh-HK": "工人到廣州罷工，糾察執行抵制。商人另找船隻較易，取代跨境聯繫工人、運輸與顧客的網絡則難。",
+        "zh-CN": "工人到广州罢工，纠察执行抵制。商人另找船只较易，取代跨境联系工人、运输与顾客的网络则难。"
+      }
+    ],
+    "judgement": {
+      "en": "Legal separation offered a distinctive commercial environment. The strike showed that control of a harbour counted for little when workers and buyers elsewhere refused to use it.",
+      "zh-HK": "分治帶來獨特營商環境。罷工顯示外地工人和買家拒用港口時，控制港口的價值有限。",
+      "zh-CN": "分治带来独特营商环境。罢工显示外地工人和买家拒用港口时，控制港口的价值有限。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chai_Wan_Factory_Estate_201212.JPG",
+        "credit": "Tksteven",
+        "licence": "CC BY 3.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/housing-1a.jpg",
+        "title": {
+          "en": "Chai Wan Factory Estate, an example of industrial land use",
+          "zh-HK": "工業用地例子柴灣工廠邨",
+          "zh-CN": "工业用地例子柴湾工厂邨"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photograph_of_pariticipants_in_the_Canton-Hong_Kong_general_strike_of_1925.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 328,
+        "src": "book/housing-1b.jpg",
+        "title": {
+          "en": "Participants in the Canton–Hong Kong strike",
+          "zh-HK": "省港大罷工參加者",
+          "zh-CN": "省港大罢工参加者"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1900,
+      1910,
+      1920,
+      1930
+    ],
+    "base": "maps/book/CHN-HKG.svg",
+    "places": [
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 251.51,
+        "y": 246.18,
+        "values": [
+          310869,
+          445944,
+          639683,
+          825680
+        ]
+      },
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 148.49,
+        "y": 63.82,
+        "values": [
+          395929430,
+          419058430,
+          463330522,
+          482831090
+        ]
+      }
+    ]
+  },
+  {
+    "id": "housing-2",
+    "unit": "housing",
+    "question": {
+      "en": "Why did manufacturers first move into Hong Kong and then move production out?",
+      "zh-HK": "廠商為何先來港設廠，後把生產外移？",
+      "zh-CN": "厂商为何先来港设厂，后把生产外移？"
+    },
+    "dates": [
+      "1951",
+      "1978"
+    ],
+    "topics": [
+      {
+        "en": "Manufacturing in Hong Kong",
+        "zh-HK": "香港製造業",
+        "zh-CN": "香港制造业"
+      },
+      {
+        "en": "Economy of Hong Kong",
+        "zh-HK": "香港經濟",
+        "zh-CN": "香港经济"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Restrictions on trade with China during the Korean War narrowed entrepôt opportunities. Refugee entrepreneurs combined Shanghai spinning expertise with local finance. Small workshops could enter garments with less capital than a spinning mill required.",
+        "zh-HK": "韓戰期間對華貿易限制收窄轉口機會。移港企業家結合上海紡紗技術及本地資金，小工場投身成衣業所需資本較紗廠少。",
+        "zh-CN": "韩战期间对华贸易限制收窄转口机会。移港企业家结合上海纺纱技术及本地资金，小工场投身成衣业所需资本较纱厂少。"
+      },
+      {
+        "en": "Reform across the border gave firms a new way to meet rising rent and wage costs. Managers could retain orders and marketing in Hong Kong while contracting assembly to workshops in the Pearl River Delta.",
+        "zh-HK": "內地改革讓企業另覓出路應付租金及工資上漲。管理層留港接單及推銷，把裝配外判珠三角工場。",
+        "zh-CN": "内地改革让企业另觅出路应付租金及工资上涨。管理层留港接单及推销，把装配外判珠三角工场。"
+      }
+    ],
+    "judgement": {
+      "en": "Access to overseas buyers remained valuable in both phases. The location of production changed because access to labour, equipment and industrial land changed relative to competing locations.",
+      "zh-HK": "兩期同樣重視海外買家。相對其他地點，取得勞工、設備及工業用地的條件改變，生產地點也隨之改變。",
+      "zh-CN": "两期同样重视海外买家。相对其他地点，取得劳工、设备及工业用地的条件改变，生产地点也随之改变。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kwun_Tong_District.jpg",
+        "credit": "Baycrest",
+        "licence": "CC BY-SA 2.5",
+        "width": 500,
+        "height": 375,
+        "src": "book/housing-2a.jpg",
+        "title": {
+          "en": "Industrial Kwun Tong",
+          "zh-HK": "觀塘工業區",
+          "zh-CN": "观塘工业区"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Harbour_Night_2019-06-11.jpg",
+        "credit": "Benh LIEU SONG (Flickr)",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 236,
+        "src": "book/housing-2b.jpg",
+        "title": {
+          "en": "The harbour skyline in 2019, long after the industrial shift",
+          "zh-HK": "工業轉型多年後的維港天際線，2019年",
+          "zh-CN": "工业转型多年后的维港天际线，2019年"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1950,
+      1963,
+      1977,
+      1990
+    ],
+    "base": "maps/book/HKG-TWN.svg",
+    "places": [
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 68.42,
+        "y": 186.2,
+        "values": [
+          4082,
+          6381,
+          13986,
+          27960
+        ]
+      },
+      {
+        "code": "TWN",
+        "label": {
+          "en": "Taiwan",
+          "zh-HK": "台灣",
+          "zh-CN": "台湾"
+        },
+        "x": 331.58,
+        "y": 123.8,
+        "values": [
+          1460,
+          2463,
+          6752,
+          15841
+        ]
+      }
+    ]
+  },
+  {
+    "id": "housing-3",
+    "unit": "housing",
+    "question": {
+      "en": "Was public housing chiefly an emergency measure?",
+      "zh-HK": "公共房屋主要是救急措施嗎？",
+      "zh-CN": "公共房屋主要是救急措施吗？"
+    },
+    "dates": [
+      "1953",
+      "1972"
+    ],
+    "topics": [
+      {
+        "en": "Shek Kip Mei fire",
+        "zh-HK": "石硤尾大火",
+        "zh-CN": "石硖尾大火"
+      },
+      {
+        "en": "Public housing in Hong Kong",
+        "zh-HK": "香港公共房屋",
+        "zh-CN": "香港公共房屋"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Shek Kip Mei disaster displaced over 50,000 people in one night. Multi-storey resettlement kept families near work and freed sites for clearance. Shared washing facilities show what speed and economy cost tenants.",
+        "zh-HK": "石硤尾大火一夜令逾五萬人失所。多層徙置大廈讓家庭近工作地居住，也便利清拆。共用洗滌設施顯示住戶為速度及節約付出的代價。",
+        "zh-CN": "石硖尾大火一夜令逾五万人失所。多层徙置大厦让家庭近工作地居住，也便利清拆。共用洗涤设施显示住户为速度及节约付出的代价。"
+      },
+      {
+        "en": "The ten-year programme aimed to house 1.8 million people. New towns required clinics, schools and transport as well as flats. Combining provision in the Housing Authority in 1973 made longer planning possible.",
+        "zh-HK": "十年計劃目標安置一百八十萬人。新市鎮除住宅也需要診所、學校及交通。1973年房委會統籌供應，有利長期規劃。",
+        "zh-CN": "十年计划目标安置一百八十万人。新市镇除住宅也需要诊所、学校及交通。1973年房委会统筹供应，有利长期规划。"
+      }
+    ],
+    "judgement": {
+      "en": "An emergency explains the initial scale of resettlement. The commitment to building complete communities two decades later points to a broader aim of securing a stable urban workforce.",
+      "zh-HK": "救急解釋初期徙置規模。二十年後承諾建設完整社區，反映穩定城市勞動人口的更廣目的。",
+      "zh-CN": "救急解释初期徙置规模。二十年后承诺建设完整社区，反映稳定城市劳动人口的更广目的。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shekkipmei_fire_1953.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 389,
+        "src": "book/housing-3a.jpg",
+        "title": {
+          "en": "The 1953 fire at Shek Kip Mei",
+          "zh-HK": "1953年石硤尾大火",
+          "zh-CN": "1953年石硖尾大火"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Ngau_Tau_Kok_Estate.jpg",
+        "credit": "Baycrest",
+        "licence": "CC BY-SA 2.5",
+        "width": 500,
+        "height": 375,
+        "src": "book/housing-3b.jpg",
+        "title": {
+          "en": "Lower Ngau Tau Kok Estate",
+          "zh-HK": "牛頭角下邨",
+          "zh-CN": "牛头角下邨"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1950,
+      1960,
+      1970,
+      1980
+    ],
+    "base": "maps/book/HKG-SGP.svg",
+    "places": [
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 244.15,
+        "y": 63.82,
+        "values": [
+          1978347,
+          3094853,
+          3739916,
+          4962488
+        ]
+      },
+      {
+        "code": "SGP",
+        "label": {
+          "en": "Singapore",
+          "zh-HK": "新加坡",
+          "zh-CN": "新加坡"
+        },
+        "x": 155.85,
+        "y": 246.18,
+        "values": [
+          1013318,
+          1619328,
+          2091568,
+          2437496
+        ]
+      }
+    ]
+  },
+  {
+    "id": "housing-4",
+    "unit": "housing",
+    "question": {
+      "en": "How far did transport determine where Hong Kong people could live?",
+      "zh-HK": "交通在多大程度上決定港人可住哪裏？",
+      "zh-CN": "交通在多大程度上决定港人可住哪里？"
+    },
+    "dates": [
+      "1966",
+      "1979"
+    ],
+    "topics": [
+      {
+        "en": "Star Ferry",
+        "zh-HK": "天星小輪",
+        "zh-CN": "天星小轮"
+      },
+      {
+        "en": "MTR",
+        "zh-HK": "香港地鐵",
+        "zh-CN": "香港地铁"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Star Ferry linked central employment with Kowloon homes. A proposed five-cent increase in first-class fares became politically explosive because many residents saw fare decisions as evidence of whose interests government heard.",
+        "zh-HK": "天星小輪聯繫中環工作地與九龍住所。頭等加價五仙的建議引起政治風波，因居民從票價決定判斷政府聽取誰的利益。",
+        "zh-CN": "天星小轮联系中环工作地与九龙住所。头等加价五仙的建议引起政治风波，因居民从票价决定判断政府听取谁的利益。"
+      },
+      {
+        "en": "The first MTR service connected Kwun Tong and Shek Kip Mei. Extending across the harbour in 1980 altered commuting times. Development around stations helped finance construction while increasing the attraction of nearby land.",
+        "zh-HK": "地鐵首段連接觀塘與石硤尾，1980年過海改變通勤時間。車站上蓋發展協助融資，也提高附近土地吸引力。",
+        "zh-CN": "地铁首段连接观塘与石硖尾，1980年过海改变通勤时间。车站上盖发展协助融资，也提高附近土地吸引力。"
+      }
+    ],
+    "judgement": {
+      "en": "Transport changed the practical distance between home and work. Housing allocation and income still decided whether a family could afford a home near a convenient interchange.",
+      "zh-HK": "交通改變住所與工作的實際距離。房屋分配和收入仍決定家庭能否負擔轉車站附近的住所。",
+      "zh-CN": "交通改变住所与工作的实际距离。房屋分配和收入仍决定家庭能否负担转车站附近的住所。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg",
+        "credit": "Baycrest",
+        "licence": "CC BY-SA 2.5",
+        "width": 500,
+        "height": 375,
+        "src": "book/housing-4a.jpg",
+        "title": {
+          "en": "Tsim Sha Tsui ferry pier",
+          "zh-HK": "尖沙咀渡輪碼頭",
+          "zh-CN": "尖沙咀渡轮码头"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airport_Express_Train.jpg",
+        "credit": "Baycrest",
+        "licence": "CC BY-SA 2.5",
+        "width": 500,
+        "height": 375,
+        "src": "book/housing-4b.jpg",
+        "title": {
+          "en": "Airport Express train, a later expansion of the network",
+          "zh-HK": "鐵路網後期擴展的機場快綫列車",
+          "zh-CN": "铁路网后期扩展的机场快线列车"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1961,
+      1971,
+      1981,
+      1991
+    ],
+    "base": "maps/book/HKG-MAC.svg",
+    "places": [
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 272.94,
+        "y": 137.21,
+        "values": [
+          3076660,
+          3989231,
+          5060960,
+          5628091
+        ]
+      },
+      {
+        "code": "MAC",
+        "label": {
+          "en": "Macau",
+          "zh-HK": "澳門",
+          "zh-CN": "澳门"
+        },
+        "x": 127.06,
+        "y": 172.79,
+        "values": [
+          173335,
+          263470,
+          252516,
+          362275
+        ]
+      }
+    ]
+  },
+  {
+    "id": "housing-5",
+    "unit": "housing",
+    "question": {
+      "en": "Was a stronger local identity compatible with international influence?",
+      "zh-HK": "本土認同增強能否與國際影響並存？",
+      "zh-CN": "本土认同增强能否与国际影响并存？"
+    },
+    "dates": [
+      "1972",
+      "1974"
+    ],
+    "topics": [
+      {
+        "en": "Cinema of Hong Kong",
+        "zh-HK": "香港電影",
+        "zh-CN": "香港电影"
+      },
+      {
+        "en": "Cantopop",
+        "zh-HK": "粵語流行音樂",
+        "zh-CN": "粤语流行音乐"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Bruce Lee’s The Way of the Dragon placed a Hong Kong martial artist in Rome. Overseas settings made local achievements legible to international audiences while supporting pride among viewers at home.",
+        "zh-HK": "李小龍《猛龍過江》把香港武者置於羅馬。海外背景便利外國觀眾理解本地成就，也鼓舞本地觀眾。",
+        "zh-CN": "李小龙《猛龙过江》把香港武者置于罗马。海外背景便利外国观众理解本地成就，也鼓舞本地观众。"
+      },
+      {
+        "en": "The success of the Cantonese television theme for The Story of Three Loves in 1974 showed how television could turn everyday speech into commercial music.",
+        "zh-HK": "1974年《啼笑因緣》粵語主題曲的成功顯示電視能把日常語言變成商業音樂。",
+        "zh-CN": "1974年《啼笑因缘》粤语主题曲的成功显示电视能把日常语言变成商业音乐。"
+      }
+    ],
+    "judgement": {
+      "en": "Markets rewarded recognisable local features. Film bills abroad and record sales at home measure different audiences, so neither alone establishes how viewers understood their identity.",
+      "zh-HK": "市場獎勵可辨認的本土特色。海外電影廣告及本地唱片銷量反映不同受眾，任何一方都難獨自證明觀眾如何理解身份。",
+      "zh-CN": "市场奖励可辨认的本土特色。海外电影广告及本地唱片销量反映不同受众，任何一方都难独自证明观众如何理解身份。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shao_Zuiweng.jpg",
+        "credit": "unknown; published in the Liangyou magazine (A Young Companion)",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 698,
+        "src": "book/housing-5a.jpg",
+        "title": {
+          "en": "Film entrepreneur Runje Shaw",
+          "zh-HK": "電影企業家邵醉翁",
+          "zh-CN": "电影企业家邵醉翁"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:TwinsConcert2007.jpg",
+        "credit": "Craparu",
+        "licence": "CC BY-SA 2.0",
+        "width": 500,
+        "height": 333,
+        "src": "book/housing-5b.jpg",
+        "title": {
+          "en": "Twins in concert in 2007, a later generation of Cantopop",
+          "zh-HK": "2007年Twins演唱會，後一代粵語流行音樂",
+          "zh-CN": "2007年Twins演唱会，后一代粤语流行音乐"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1970,
+      1979,
+      1988,
+      1997
+    ],
+    "base": "maps/book/HKG-SGP.svg",
+    "places": [
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 244.15,
+        "y": 63.82,
+        "values": [
+          9250,
+          15903,
+          27063,
+          33386
+        ]
+      },
+      {
+        "code": "SGP",
+        "label": {
+          "en": "Singapore",
+          "zh-HK": "新加坡",
+          "zh-CN": "新加坡"
+        },
+        "x": 155.85,
+        "y": 246.18,
+        "values": [
+          6650,
+          12521,
+          19853,
+          34868
+        ]
+      }
+    ]
+  },
+  {
+    "id": "republic-1",
+    "unit": "republic",
+    "question": {
+      "en": "Did the late Qing reforms undermine the dynasty they were meant to save?",
+      "zh-HK": "清末新政是否削弱了本欲挽救的王朝？",
+      "zh-CN": "清末新政是否削弱了本欲挽救的王朝？"
+    },
+    "dates": [
+      "1905",
+      "1911"
+    ],
+    "topics": [
+      {
+        "en": "New Policies",
+        "zh-HK": "清末新政",
+        "zh-CN": "清末新政"
+      },
+      {
+        "en": "1911 Revolution",
+        "zh-HK": "辛亥革命",
+        "zh-CN": "辛亥革命"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Abolishing the examination system made schools and overseas study attractive routes to advancement. Provincial elites could now gain prestige through educational associations outside the old ladder of imperial degrees.",
+        "zh-HK": "廢科舉令學校及留學成為進身途徑。地方精英可透過教育團體在舊有功名階梯以外取得聲望。",
+        "zh-CN": "废科举令学校及留学成为进身途径。地方精英可透过教育团体在旧有功名阶梯以外取得声望。"
+      },
+      {
+        "en": "Railway nationalisation threatened provincial investors. Troop transfers towards Sichuan weakened the garrison at Wuhan. Revolutionaries among the New Army used the opening to revolt at Wuchang.",
+        "zh-HK": "鐵路國有化威脅地方投資者，調兵入川削弱武漢駐防。新軍革命者乘機在武昌起義。",
+        "zh-CN": "铁路国有化威胁地方投资者，调兵入川削弱武汉驻防。新军革命者乘机在武昌起义。"
+      }
+    ],
+    "judgement": {
+      "en": "Reform created organisations able to challenge the court. Fiscal conflict and military decisions explain why that capacity turned into a successful revolt in October rather than a longer constitutional campaign.",
+      "zh-HK": "改革建立能挑戰朝廷的組織。財政衝突及軍事決策則解釋這股力量為何在十月變成成功起義而非長期立憲運動。",
+      "zh-CN": "改革建立能挑战朝廷的组织。财政冲突及军事决策则解释这股力量为何在十月变成成功起义而非长期立宪运动。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zizhengyuan2.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 313,
+        "src": "book/republic-1a.jpg",
+        "title": {
+          "en": "The late Qing consultative assembly",
+          "zh-HK": "清末資政院",
+          "zh-CN": "清末资政院"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opstanden%2C_revolutie%2C_SFA022823302.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 376,
+        "src": "book/republic-1b.jpg",
+        "title": {
+          "en": "The Chinese revolution of 1911",
+          "zh-HK": "辛亥革命場景",
+          "zh-CN": "辛亥革命场景"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1900,
+      1907,
+      1914,
+      1920
+    ],
+    "base": "maps/book/CHN-JPN.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 68.42,
+        "y": 160.05,
+        "values": [
+          395929430,
+          411008255,
+          436082439,
+          463330522
+        ]
+      },
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 149.95,
+        "values": [
+          44416502,
+          48148908,
+          52339865,
+          56328237
+        ]
+      }
+    ]
+  },
+  {
+    "id": "republic-2",
+    "unit": "republic",
+    "question": {
+      "en": "Was Yuan Shikai personally responsible for the failure of parliamentary rule?",
+      "zh-HK": "議會政治失敗是否袁世凱個人責任？",
+      "zh-CN": "议会政治失败是否袁世凯个人责任？"
+    },
+    "dates": [
+      "1913",
+      "1916"
+    ],
+    "topics": [
+      {
+        "en": "Yuan Shikai",
+        "zh-HK": "袁世凱",
+        "zh-CN": "袁世凯"
+      },
+      {
+        "en": "Warlord Era",
+        "zh-HK": "北洋軍閥",
+        "zh-CN": "北洋军阀"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The assassination of Song Jiaoren deprived the parliamentary majority of a leader seeking party government. Yuan obtained a foreign loan over parliamentary objections and defeated southern resistance, demonstrating how finance sustained military autonomy.",
+        "zh-HK": "宋教仁遇刺令議會多數派失去爭取政黨內閣的領袖。袁不顧議會反對借外債，鎮壓南方反抗，顯示財力如何支持軍權自主。",
+        "zh-CN": "宋教仁遇刺令议会多数派失去争取政党内阁的领袖。袁不顾议会反对借外债，镇压南方反抗，显示财力如何支持军权自主。"
+      },
+      {
+        "en": "The failed monarchy and Yuan’s death removed the man but left commanders controlling troops and provincial taxes. Rival governments could claim constitutional authority without obtaining obedience.",
+        "zh-HK": "帝制失敗及袁去世後，將領仍控制軍隊及地方稅收。各政府可聲稱有憲法權威，卻未必獲服從。",
+        "zh-CN": "帝制失败及袁去世后，将领仍控制军队及地方税收。各政府可声称有宪法权威，却未必获服从。"
+      }
+    ],
+    "judgement": {
+      "en": "Yuan chose confrontation and dismantled checks. The persistence of armed regional rule after his death makes control of revenue a stronger explanation of the republic’s lasting weakness.",
+      "zh-HK": "袁選擇對抗及拆除制衡。死後地方武力統治持續，說明財權更能解釋共和長期脆弱。",
+      "zh-CN": "袁选择对抗及拆除制衡。死后地方武力统治持续，说明财权更能解释共和长期脆弱。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:YuanShikaiPresidente1915.jpg",
+        "credit": "Photo by Rio V. De Sieux [1]",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 665,
+        "src": "book/republic-2a.jpg",
+        "title": {
+          "en": "Yuan Shikai in presidential uniform",
+          "zh-HK": "身穿大總統制服的袁世凱",
+          "zh-CN": "身穿大总统制服的袁世凯"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beiyang_Army.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 381,
+        "src": "book/republic-2b.jpg",
+        "title": {
+          "en": "Beiyang soldiers drilling",
+          "zh-HK": "北洋軍操練",
+          "zh-CN": "北洋军操练"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1910,
+      1917,
+      1924,
+      1930
+    ],
+    "base": "maps/book/CHN-RUS.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 331.58,
+        "y": 245.59,
+        "values": [
+          419058430,
+          450372881,
+          472011663,
+          482831090
+        ]
+      },
+      {
+        "code": "RUS",
+        "label": {
+          "en": "Russia",
+          "zh-HK": "俄羅斯",
+          "zh-CN": "俄罗斯"
+        },
+        "x": 68.42,
+        "y": 64.41,
+        "values": [
+          70982800,
+          75592802,
+          80616819,
+          85188053
+        ]
+      }
+    ]
+  },
+  {
+    "id": "republic-3",
+    "unit": "republic",
+    "question": {
+      "en": "Why did a cultural movement turn into political action?",
+      "zh-HK": "文化運動如何轉化為政治行動？",
+      "zh-CN": "文化运动如何转化为政治行动？"
+    },
+    "dates": [
+      "1915",
+      "1919"
+    ],
+    "topics": [
+      {
+        "en": "New Culture Movement",
+        "zh-HK": "新文化運動",
+        "zh-CN": "新文化运动"
+      },
+      {
+        "en": "May Fourth Movement",
+        "zh-HK": "五四運動",
+        "zh-CN": "五四运动"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Chen Duxiu’s journal attacked inherited authority within the family and classroom. Writing in the vernacular lowered one barrier to debate. Urban schools and journals connected readers who could organise outside official channels.",
+        "zh-HK": "陳獨秀創辦刊物批判家庭及課堂的傳統權威。白話文降低辯論門檻。城市學校及刊物聯繫能在官方渠道外組織的讀者。",
+        "zh-CN": "陈独秀创办刊物批判家庭及课堂的传统权威。白话文降低辩论门槛。城市学校及刊物联系能在官方渠道外组织的读者。"
+      },
+      {
+        "en": "The Shandong decision at Paris gave Beijing students a specific grievance. Arrests broadened sympathy. Shanghai merchants and workers used closure and strikes to raise the economic cost of ignoring the protests.",
+        "zh-HK": "巴黎和會山東決定給北京學生具體不滿。拘捕擴大同情，上海商人及工人以罷市罷工增加漠視抗議的經濟代價。",
+        "zh-CN": "巴黎和会山东决定给北京学生具体不满。拘捕扩大同情，上海商人及工人以罢市罢工增加漠视抗议的经济代价。"
+      }
+    ],
+    "judgement": {
+      "en": "Cultural criticism provided language and networks. Diplomatic humiliation supplied the occasion. Participation by people able to interrupt commerce explains the pressure to dismiss officials.",
+      "zh-HK": "文化批判提供語言及網絡，外交受辱提供時機，能中斷商貿的人參與則解釋撤換官員的壓力。",
+      "zh-CN": "文化批判提供语言及网络，外交受辱提供时机，能中断商贸的人参与则解释撤换官员的压力。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Youth_cover.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 660,
+        "src": "book/republic-3a.jpg",
+        "title": {
+          "en": "Cover of New Youth",
+          "zh-HK": "《新青年》封面",
+          "zh-CN": "《新青年》封面"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:May_Fourth_Movement_students.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 382,
+        "src": "book/republic-3b.jpg",
+        "title": {
+          "en": "Students detained during the May Fourth protests",
+          "zh-HK": "五四運動中被捕的學生",
+          "zh-CN": "五四运动中被捕的学生"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1915,
+      1918,
+      1922,
+      1925
+    ],
+    "base": "maps/book/CHN-JPN.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 68.42,
+        "y": 160.05,
+        "values": [
+          440794834,
+          455336427,
+          468683169,
+          473684764
+        ]
+      },
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 149.95,
+        "values": [
+          52976538,
+          54927094,
+          57858589,
+          60339562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "republic-4",
+    "unit": "republic",
+    "question": {
+      "en": "How much state power did Nationalist unification create?",
+      "zh-HK": "國民政府統一建立了多大國家能力？",
+      "zh-CN": "国民政府统一建立了多大国家能力？"
+    },
+    "dates": [
+      "1928",
+      "1935"
+    ],
+    "topics": [
+      {
+        "en": "Northern Expedition",
+        "zh-HK": "國民革命軍北伐",
+        "zh-CN": "国民革命军北伐"
+      },
+      {
+        "en": "Nanjing decade",
+        "zh-HK": "南京十年",
+        "zh-CN": "南京十年"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The capture of Beijing and a new agreement with Washington strengthened Nanjing’s claim to tariff autonomy. Customs receipts from ports offered regular income where assessing land in a distant province remained difficult.",
+        "zh-HK": "攻佔北京及與美國新約加強南京爭取關稅自主。內陸土地難以估稅，口岸關稅卻可提供定期收入。",
+        "zh-CN": "攻占北京及与美国新约加强南京争取关税自主。内陆土地难以估税，口岸关税却可提供定期收入。"
+      },
+      {
+        "en": "The legal tender reform replaced silver currency with notes issued by designated banks. Central direction of money helped commerce withstand silver outflows. Its reach depended on confidence and access to banking services.",
+        "zh-HK": "法幣改革以指定銀行發行的紙幣取代銀幣。中央統管貨幣有助商業抵禦白銀外流，效力仍靠信心及銀行網絡。",
+        "zh-CN": "法币改革以指定银行发行的纸币取代银币。中央统管货币有助商业抵御白银外流，效力仍靠信心及银行网络。"
+      }
+    ],
+    "judgement": {
+      "en": "The strongest achievements involved points the government could supervise, including banks and customs houses. Provincial armies and rural taxation still exposed the difference between national claims and local control.",
+      "zh-HK": "銀行及海關等政府能監管的節點成就最大。地方軍隊和農村稅收仍顯示全國主張與地方控制的差距。",
+      "zh-CN": "银行及海关等政府能监管的节点成就最大。地方军队和农村税收仍显示全国主张与地方控制的差距。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiang1926.jpg",
+        "credit": "Unknown author. Cover credit: International.",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 625,
+        "src": "book/republic-4a.jpg",
+        "title": {
+          "en": "Chiang Kai-shek during the Northern Expedition",
+          "zh-HK": "北伐時的蔣介石",
+          "zh-CN": "北伐时的蒋介石"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1930s_shanghai_city.jpg",
+        "credit": "ROC reporter",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 312,
+        "src": "book/republic-4b.jpg",
+        "title": {
+          "en": "A Shanghai street in the 1930s",
+          "zh-HK": "三十年代上海街道",
+          "zh-CN": "三十年代上海街道"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1925,
+      1929,
+      1933,
+      1937
+    ],
+    "base": "maps/book/CHN-JPN.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 68.42,
+        "y": 160.05,
+        "values": [
+          473684764,
+          480666438,
+          490774936,
+          502514702
+        ]
+      },
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 149.95,
+        "values": [
+          60339562,
+          63798063,
+          67243463,
+          70774782
+        ]
+      }
+    ]
+  },
+  {
+    "id": "republic-5",
+    "unit": "republic",
+    "question": {
+      "en": "Why could a retreating communist movement later win a national war?",
+      "zh-HK": "撤退的共產運動為何後來能贏得全國戰爭？",
+      "zh-CN": "撤退的共产运动为何后来能赢得全国战争？"
+    },
+    "dates": [
+      "1935",
+      "1948"
+    ],
+    "topics": [
+      {
+        "en": "Long March",
+        "zh-HK": "長征",
+        "zh-CN": "长征"
+      },
+      {
+        "en": "Chinese Civil War",
+        "zh-HK": "國共內戰",
+        "zh-CN": "国共内战"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Long March cost the party most of its original force. Survival in the northwest preserved experienced organisers, while the Zunyi meeting increased Mao’s authority over strategy. Retreat by itself did little to guarantee mass support.",
+        "zh-HK": "長征使中共損失大部分原有兵力。西北立足保存有經驗的組織者，遵義會議提升毛的戰略權威。撤退本身難保群眾支持。",
+        "zh-CN": "长征使中共损失大部分原有兵力。西北立足保存有经验的组织者，遵义会议提升毛的战略权威。撤退本身难保群众支持。"
+      },
+      {
+        "en": "During the Huaihai campaign civilians supplied food and transport to communist armies. Wartime rural organisation and land policies helped mobilise that support. Inflation eroded the pay and confidence of Nationalist troops.",
+        "zh-HK": "淮海戰役民眾為共軍提供糧運。戰時農村組織及土地政策有助動員，通脹則侵蝕國軍薪餉及信心。",
+        "zh-CN": "淮海战役民众为共军提供粮运。战时农村组织及土地政策有助动员，通胀则侵蚀国军薪饷及信心。"
+      }
+    ],
+    "judgement": {
+      "en": "Survival was necessary. Victory required a later shift in the relative ability to supply large armies. This explains why social policies mattered on the battlefield as well as in villages.",
+      "zh-HK": "保存力量是必要條件。取勝還須日後雙方供應大軍的能力逆轉。這解釋社會政策為何既影響農村也影響戰場。",
+      "zh-CN": "保存力量是必要条件。取胜还须日后双方供应大军的能力逆转。这解释社会政策为何既影响农村也影响战场。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_Proclaiming_New_China.JPG",
+        "credit": "Orihara1",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 367,
+        "src": "book/republic-5a.jpg",
+        "title": {
+          "en": "Mao announcing the establishment of the PRC in 1949",
+          "zh-HK": "1949年毛澤東宣布中華人民共和國成立",
+          "zh-CN": "1949年毛泽东宣布中华人民共和国成立"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Siping03.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 248,
+        "src": "book/republic-5b.jpg",
+        "title": {
+          "en": "Fighting at Siping in the Chinese Civil War",
+          "zh-HK": "國共內戰四平戰事",
+          "zh-CN": "国共内战四平战事"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1935,
+      1940,
+      1945,
+      1950
+    ],
+    "base": "maps/book/CHN-TWN.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 93.61,
+        "y": 63.82,
+        "values": [
+          496610129,
+          511303712,
+          525143778,
+          544044355
+        ]
+      },
+      {
+        "code": "TWN",
+        "label": {
+          "en": "Taiwan",
+          "zh-HK": "台灣",
+          "zh-CN": "台湾"
+        },
+        "x": 306.39,
+        "y": 246.18,
+        "values": [
+          5112023,
+          5826611,
+          6354446,
+          7596535
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mao-1",
+    "unit": "mao",
+    "question": {
+      "en": "How far did a written constitution change the distribution of power?",
+      "zh-HK": "成文憲法多大程度改變權力分配？",
+      "zh-CN": "成文宪法多大程度改变权力分配？"
+    },
+    "dates": [
+      "1949",
+      "1954"
+    ],
+    "topics": [
+      {
+        "en": "Chinese People's Political Consultative Conference",
+        "zh-HK": "中國人民政治協商會議",
+        "zh-CN": "中国人民政治协商会议"
+      },
+      {
+        "en": "1954 Constitution of China",
+        "zh-HK": "中華人民共和國憲法 (1954年)",
+        "zh-CN": "中华人民共和国宪法 (1954年)"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Common Programme allowed cooperation with non-communist parties and private business. The coalition brought technical expertise and reassured urban employers during reconstruction, while the CCP controlled the main armed force.",
+        "zh-HK": "共同綱領容許與民主黨派和私人企業合作。聯合陣線在重建時引入專才及安定城市僱主，中共仍控制主要武力。",
+        "zh-CN": "共同纲领容许与民主党派和私人企业合作。联合阵线在重建时引入专才及安定城市雇主，中共仍控制主要武力。"
+      },
+      {
+        "en": "The National People’s Congress replaced the consultative conference as the highest organ of state power. The State Council administered policy. Party committees retained influence over appointments and army political work.",
+        "zh-HK": "全國人大取代政協成為最高國家權力機關。國務院管理政務。黨委仍掌握人事及軍隊政治工作。",
+        "zh-CN": "全国人大取代政协成为最高国家权力机关。国务院管理政务。党委仍掌握人事及军队政治工作。"
+      }
+    ],
+    "judgement": {
+      "en": "The constitution clarified which body enacted law and which administered it. A chart of state offices alone hides the power of those selecting cadres and setting policy before a vote.",
+      "zh-HK": "憲法釐清立法及行政分工。只看國家機關圖會忽略表決前選拔幹部及制定方針者的權力。",
+      "zh-CN": "宪法厘清立法及行政分工。只看国家机关图会忽略表决前选拔干部及制定方针者的权力。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1st_CPPCC_conference.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 461,
+        "src": "book/mao-1a.jpg",
+        "title": {
+          "en": "The first plenary session of the CPPCC",
+          "zh-HK": "中國人民政治協商會議首屆全體會議",
+          "zh-CN": "中国人民政治协商会议首届全体会议"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Draft_of_the_Constitution_of_the_People%27s_Republic_of_China_adopted_in_1954.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 328,
+        "src": "book/mao-1b.jpg",
+        "title": {
+          "en": "Discussion of the draft constitution",
+          "zh-HK": "討論憲法草案",
+          "zh-CN": "讨论宪法草案"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1949,
+      1952,
+      1955,
+      1957
+    ],
+    "base": "maps/book/CHN-IND.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 331.58,
+        "y": 85.49,
+        "values": [
+          537916245,
+          565131435,
+          603547014,
+          630356210
+        ]
+      },
+      {
+        "code": "IND",
+        "label": {
+          "en": "India",
+          "zh-HK": "印度",
+          "zh-CN": "印度"
+        },
+        "x": 68.42,
+        "y": 224.51,
+        "values": [
+          355893489,
+          361874906,
+          387700892,
+          406253895
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mao-2",
+    "unit": "mao",
+    "question": {
+      "en": "Who financed the industrial ambitions of the First Five-Year Plan?",
+      "zh-HK": "誰為第一個五年計劃的工業雄心付費？",
+      "zh-CN": "谁为第一个五年计划的工业雄心付费？"
+    },
+    "dates": [
+      "1950",
+      "1953"
+    ],
+    "topics": [
+      {
+        "en": "Land Reform Movement",
+        "zh-HK": "土地改革運動",
+        "zh-CN": "土地改革运动"
+      },
+      {
+        "en": "1st Five-Year Plan (China)",
+        "zh-HK": "第一個五年計劃 (中國)",
+        "zh-CN": "第一个五年计划 (中国)"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Redistribution removed landlord claims on much agricultural output. New owners initially kept more of the harvest, but small plots and uneven supplies of tools limited the surplus they could sell.",
+        "zh-HK": "土改取消地主對大量農產的索取。獲地農民初期保留較多收成，但小田及農具分配不均限制可售餘糧。",
+        "zh-CN": "土改取消地主对大量农产的索取。获地农民初期保留较多收成，但小田及农具分配不均限制可售余粮。"
+      },
+      {
+        "en": "Unified grain purchase and sale enabled the state to feed urban workers at controlled prices. Soviet credits, equipment and advisers supported large projects such as the Changchun vehicle works.",
+        "zh-HK": "糧食統購統銷讓國家以管制價格供養城市工人。蘇聯信貸、設備及顧問支援長春汽車廠等大型項目。",
+        "zh-CN": "粮食统购统销让国家以管制价格供养城市工人。苏联信贷、设备及顾问支援长春汽车厂等大型项目。"
+      }
+    ],
+    "judgement": {
+      "en": "Foreign assistance eased shortages of equipment. Domestic price policy transferred purchasing power from villages to industry. Growth of steel output therefore says little about how gains were shared.",
+      "zh-HK": "外援紓緩設備短缺，國內價格政策把農村購買力轉往工業。鋼產增長難說明利益如何分配。",
+      "zh-CN": "外援纾缓设备短缺，国内价格政策把农村购买力转往工业。钢产增长难说明利益如何分配。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_man_reads_the_Land_Reform_Law_of_PRC.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 306,
+        "src": "book/mao-2a.jpg",
+        "title": {
+          "en": "Reading the Land Reform Law",
+          "zh-HK": "閱讀土地改革法",
+          "zh-CN": "阅读土地改革法"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Showa_Steel_Works.JPG",
+        "credit": "English: Kokusho-kankoukai 日本語: 国書刊行会",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 341,
+        "src": "book/mao-2b.jpg",
+        "title": {
+          "en": "Steelworks at Anshan before the first plan",
+          "zh-HK": "一五計劃前鞍山的鋼鐵廠",
+          "zh-CN": "一五计划前鞍山的钢铁厂"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1950,
+      1952,
+      1955,
+      1957
+    ],
+    "base": "maps/book/CHN-IND.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 331.58,
+        "y": 85.49,
+        "values": [
+          799,
+          1047,
+          1119,
+          1195
+        ]
+      },
+      {
+        "code": "IND",
+        "label": {
+          "en": "India",
+          "zh-HK": "印度",
+          "zh-CN": "印度"
+        },
+        "x": 68.42,
+        "y": 224.51,
+        "values": [
+          987,
+          1003,
+          1078,
+          1084
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mao-3",
+    "unit": "mao",
+    "question": {
+      "en": "Why did an invitation to criticise damage the flow of information?",
+      "zh-HK": "邀請批評為何反而損害資訊流通？",
+      "zh-CN": "邀请批评为何反而损害资讯流通？"
+    },
+    "dates": [
+      "1956",
+      "1957"
+    ],
+    "topics": [
+      {
+        "en": "Hundred Flowers Campaign",
+        "zh-HK": "百花齊放、百家爭鳴",
+        "zh-CN": "百花齐放、百家争鸣"
+      },
+      {
+        "en": "Anti-Rightist Campaign",
+        "zh-HK": "反右運動",
+        "zh-CN": "反右运动"
+      }
+    ],
+    "notes": [
+      {
+        "en": "The Hundred Flowers policy promised wider discussion among specialists. Leaders needed technical expertise and hoped criticism could uncover bureaucratic errors before they threatened popular support.",
+        "zh-HK": "雙百方針鼓勵專家討論。領袖需要技術人才，也希望批評揭露官僚錯誤，避免削弱民眾支持。",
+        "zh-CN": "双百方针鼓励专家讨论。领袖需要技术人才，也希望批评揭露官僚错误，避免削弱民众支持。"
+      },
+      {
+        "en": "Some speakers questioned party privileges and the limits of political choice. The Anti-Rightist Campaign turned opinions expressed during the opening into grounds for dismissal and labour assignments.",
+        "zh-HK": "有人質疑黨員特權及政治選擇的限制。反右運動把開放期的言論變成撤職及勞動改造的理由。",
+        "zh-CN": "有人质疑党员特权及政治选择的限制。反右运动把开放期的言论变成撤职及劳动改造的理由。"
+      }
+    ],
+    "judgement": {
+      "en": "A political explanation emphasises the leadership’s ability to silence rivals. An economic explanation traces a further cost. Officials expecting punishment had reason to withhold unwelcome production figures.",
+      "zh-HK": "政治解釋強調領袖壓制異議的能力。經濟角度則見另一代價，害怕受罰的官員有誘因隱瞞不利生產數字。",
+      "zh-CN": "政治解释强调领袖压制异议的能力。经济角度则见另一代价，害怕受罚的官员有诱因隐瞒不利生产数字。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hundred_Flowers_Campaign.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 174,
+        "src": "book/mao-3a.jpg",
+        "title": {
+          "en": "Mao speaking in 1956",
+          "zh-HK": "1956年毛澤東發言",
+          "zh-CN": "1956年毛泽东发言"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B7%9D%E5%B3%A8%E8%BE%B9%E6%B2%99%E5%9D%AA%E5%8A%B3%E6%95%99%E6%89%80%E5%A4%A7%E9%97%A8_%E5%B3%A8%E8%BE%B9%E9%AB%98%E5%AF%92%E5%B1%B1%E8%84%8A.jpg",
+        "credit": "Xinxingl",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/mao-3b.jpg",
+        "title": {
+          "en": "Entrance to the Shaping labour camp in Sichuan",
+          "zh-HK": "四川沙坪勞教所入口",
+          "zh-CN": "四川沙坪劳教所入口"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1953,
+      1955,
+      1957,
+      1958
+    ],
+    "base": "maps/book/CHN-HKG.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 148.49,
+        "y": 63.82,
+        "values": [
+          577557140,
+          603547014,
+          630356210,
+          644219478
+        ]
+      },
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 251.51,
+        "y": 246.18,
+        "values": [
+          2264328,
+          2478199,
+          2717187,
+          2845505
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mao-4",
+    "unit": "mao",
+    "question": {
+      "en": "Why did ambitious production targets lead to scarcity?",
+      "zh-HK": "進取的生產目標為何導致短缺？",
+      "zh-CN": "进取的生产目标为何导致短缺？"
+    },
+    "dates": [
+      "1958",
+      "1961"
+    ],
+    "topics": [
+      {
+        "en": "Great Leap Forward",
+        "zh-HK": "大躍進",
+        "zh-CN": "大跃进"
+      },
+      {
+        "en": "Great Chinese Famine",
+        "zh-HK": "三年困難時期",
+        "zh-CN": "三年困难时期"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Communes pooled labour for irrigation and industry. Mobilising workers for steel during harvest left crops unattended. Inflated local returns encouraged procurement based on grain that had never existed.",
+        "zh-HK": "公社集中勞力推動水利和工業。收成期抽人煉鋼令農作物乏人照料。浮誇報產促使國家按不存在的糧食徵購。",
+        "zh-CN": "公社集中劳力推动水利和工业。收成期抽人炼钢令农作物乏人照料。浮夸报产促使国家按不存在的粮食征购。"
+      },
+      {
+        "en": "Readjustment reduced industrial projects, bought grain abroad and restored private plots. Smaller accounting units brought the effort of a team closer to the rewards its members received.",
+        "zh-HK": "調整政策削減工業項目、進口糧食及恢復自留地。縮小核算單位令隊員報酬更貼近集體付出。",
+        "zh-CN": "调整政策削减工业项目、进口粮食及恢复自留地。缩小核算单位令队员报酬更贴近集体付出。"
+      }
+    ],
+    "judgement": {
+      "en": "Weather could lower yields. It cannot explain why procurement continued amid shortages or why criticism after Lushan was dangerous. Policy magnified a shortfall into a crisis of food access.",
+      "zh-HK": "天氣可減產，卻難解釋短缺仍徵購及廬山會議後批評的危險。政策把減產放大為糧食分配危機。",
+      "zh-CN": "天气可减产，却难解释短缺仍征购及庐山会议后批评的危险。政策把减产放大为粮食分配危机。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sending_officials_to_the_countryside.jpg",
+        "credit": "赵仰山",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 412,
+        "src": "book/mao-4a.jpg",
+        "title": {
+          "en": "Officials leaving for rural work in 1957",
+          "zh-HK": "1957年幹部下鄉勞動",
+          "zh-CN": "1957年干部下乡劳动"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:People%27s_commune_canteen.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 508,
+        "src": "book/mao-4b.jpg",
+        "title": {
+          "en": "A communal dining hall",
+          "zh-HK": "公社公共食堂",
+          "zh-CN": "公社公共食堂"
+        }
+      }
+    ],
+    "measure": "L",
+    "years": [
+      1957,
+      1960,
+      1963,
+      1965
+    ],
+    "base": "maps/book/CHN-IND.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 331.58,
+        "y": 85.49,
+        "values": [
+          48.4,
+          33.4,
+          51.7,
+          53.0
+        ]
+      },
+      {
+        "code": "IND",
+        "label": {
+          "en": "India",
+          "zh-HK": "印度",
+          "zh-CN": "印度"
+        },
+        "x": 68.42,
+        "y": 224.51,
+        "values": [
+          44.4,
+          45.6,
+          46.5,
+          45.6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mao-5",
+    "unit": "mao",
+    "question": {
+      "en": "Did the Cultural Revolution widen opportunities for young people?",
+      "zh-HK": "文化大革命有否擴大青年機會？",
+      "zh-CN": "文化大革命有否扩大青年机会？"
+    },
+    "dates": [
+      "1966",
+      "1968"
+    ],
+    "topics": [
+      {
+        "en": "Cultural Revolution",
+        "zh-HK": "文化大革命",
+        "zh-CN": "文化大革命"
+      },
+      {
+        "en": "Down to the Countryside Movement",
+        "zh-HK": "上山下鄉運動",
+        "zh-CN": "上山下乡运动"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Red Guards could challenge teachers and senior officials. Access to activism varied by family background. School closures deprived students without private means of a route into skilled work.",
+        "zh-HK": "紅衞兵能挑戰教師及高幹。參與機會因家庭出身而異。停課令缺乏私人資源者失去投身專業工作的途徑。",
+        "zh-CN": "红衞兵能挑战教师及高干。参与机会因家庭出身而异。停课令缺乏私人资源者失去投身专业工作的途径。"
+      },
+      {
+        "en": "Sending educated urban youth to villages was justified as learning from peasants. It dispersed rival groups and eased urban job pressure while shifting support costs to rural communities.",
+        "zh-HK": "知青下鄉以向農民學習為理由。政策分散敵對組織及紓緩城市就業壓力，同時把供養成本轉到農村。",
+        "zh-CN": "知青下乡以向农民学习为理由。政策分散敌对组织及纾缓城市就业压力，同时把供养成本转到农村。"
+      }
+    ],
+    "judgement": {
+      "en": "Political visibility rose temporarily. Lost schooling, assigned destinations and the importance of recommendations for university places made control over a career less secure.",
+      "zh-HK": "政治能見度短期上升。失學、指定去向及上大學依賴推薦，令人更難掌握職業前途。",
+      "zh-CN": "政治能见度短期上升。失学、指定去向及上大学依赖推荐，令人更难掌握职业前途。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5516.jpg",
+        "credit": "中共中央",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 473,
+        "src": "book/mao-5a.jpg",
+        "title": {
+          "en": "The May 16 Circular reproduced in the People’s Daily",
+          "zh-HK": "《人民日報》刊載的五一六通知",
+          "zh-CN": "《人民日报》刊载的五一六通知"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Certificate_in_honor_of_down_to_the_countryside_movement.jpg",
+        "credit": "User:CatOnMars",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/mao-5b.jpg",
+        "title": {
+          "en": "Certificate recognising participation in the sent-down youth movement",
+          "zh-HK": "上山下鄉運動紀念證書",
+          "zh-CN": "上山下乡运动纪念证书"
+        }
+      }
+    ],
+    "measure": "L",
+    "years": [
+      1965,
+      1969,
+      1973,
+      1976
+    ],
+    "base": "maps/book/CHN-KOR.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 68.42,
+        "y": 162.35,
+        "values": [
+          53.0,
+          56.0,
+          59.5,
+          61.2
+        ]
+      },
+      {
+        "code": "KOR",
+        "label": {
+          "en": "South Korea",
+          "zh-HK": "南韓",
+          "zh-CN": "南韩"
+        },
+        "x": 331.58,
+        "y": 147.65,
+        "values": [
+          55.8,
+          61.4,
+          63.8,
+          65.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reform-1",
+    "unit": "reform",
+    "question": {
+      "en": "Why did the political succession take two years to produce a policy shift?",
+      "zh-HK": "政治接班為何相隔兩年才出現政策轉向？",
+      "zh-CN": "政治接班为何相隔两年才出现政策转向？"
+    },
+    "dates": [
+      "1976",
+      "1978"
+    ],
+    "topics": [
+      {
+        "en": "Hua Guofeng",
+        "zh-HK": "華國鋒",
+        "zh-CN": "华国锋"
+      },
+      {
+        "en": "Deng Xiaoping",
+        "zh-HK": "鄧小平",
+        "zh-CN": "邓小平"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Hua Guofeng’s arrest of the Gang of Four removed opponents. His authority rested partly on Mao’s endorsement, making it costly to question earlier decisions even as he sought advanced imported equipment.",
+        "zh-HK": "華國鋒拘捕四人幫清除對手。他的權威部分源自毛的認可，故即使希望進口先進設備，也難質疑舊決定。",
+        "zh-CN": "华国锋拘捕四人帮清除对手。他的权威部分源自毛的认可，故即使希望进口先进设备，也难质疑旧决定。"
+      },
+      {
+        "en": "Debate over practice as the test of truth allowed rehabilitated cadres to defend experiments by results. The Third Plenum shifted the centre of work towards modernisation, giving local innovators political cover.",
+        "zh-HK": "實踐檢驗真理的討論讓復出幹部以成效支持試驗。三中全會把工作重點轉向現代化，給地方創新者政治保障。",
+        "zh-CN": "实践检验真理的讨论让复出干部以成效支持试验。三中全会把工作重点转向现代化，给地方创新者政治保障。"
+      }
+    ],
+    "judgement": {
+      "en": "The disagreement concerned how to judge a policy as much as who led the country. Both wanted modern equipment. Deng’s allies made revision of earlier choices politically defensible.",
+      "zh-HK": "爭議既關乎由誰領導，也關乎怎樣評價政策。兩者都要現代設備，鄧的盟友使修正舊政策在政治上可行。",
+      "zh-CN": "争议既关乎由谁领导，也关乎怎样评价政策。两者都要现代设备，邓的盟友使修正旧政策在政治上可行。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hua_Guofeng_1935.jpg",
+        "credit": "unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 639,
+        "src": "book/reform-1a.jpg",
+        "title": {
+          "en": "Hua Guofeng as a young man, 1935",
+          "zh-HK": "1935年年輕時的華國鋒",
+          "zh-CN": "1935年年轻时的华国锋"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_%28cropped%29.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 666,
+        "src": "book/reform-1b.jpg",
+        "title": {
+          "en": "Deng Xiaoping during an official visit",
+          "zh-HK": "外訪中的鄧小平",
+          "zh-CN": "外访中的邓小平"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1976,
+      1979,
+      1982,
+      1984
+    ],
+    "base": "maps/book/CHN-TWN.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 93.61,
+        "y": 63.82,
+        "values": [
+          1519,
+          1859,
+          2128,
+          2444
+        ]
+      },
+      {
+        "code": "TWN",
+        "label": {
+          "en": "Taiwan",
+          "zh-HK": "台灣",
+          "zh-CN": "台湾"
+        },
+        "x": 306.39,
+        "y": 246.18,
+        "values": [
+          6245,
+          7967,
+          8910,
+          10394
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reform-2",
+    "unit": "reform",
+    "question": {
+      "en": "Was decollectivisation simply a return to private ownership?",
+      "zh-HK": "去集體化是否只是恢復私有制？",
+      "zh-CN": "去集体化是否只是恢复私有制？"
+    },
+    "dates": [
+      "1978",
+      "1984"
+    ],
+    "topics": [
+      {
+        "en": "Reform and opening up",
+        "zh-HK": "改革開放",
+        "zh-CN": "改革开放"
+      },
+      {
+        "en": "Household responsibility system",
+        "zh-HK": "家庭聯產承包責任制",
+        "zh-CN": "家庭联产承包责任制"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Households in Xiaogang divided responsibility for fields and promised to meet collective obligations. Keeping a larger share of extra produce made supervision within a family valuable even without a land sale.",
+        "zh-HK": "小崗村家庭分田負責，承諾履行集體義務。即使土地不能買賣，保留更多增產所得也使家庭監督更有價值。",
+        "zh-CN": "小岗村家庭分田负责，承诺履行集体义务。即使土地不能买卖，保留更多增产所得也使家庭监督更有价值。"
+      },
+      {
+        "en": "By the mid-1980s household contracting had spread widely. Township and village enterprises offered alternative earnings, often under collective ownership. Local authorities could use enterprise revenue to support roads and services.",
+        "zh-HK": "八十年代中家庭承包已普及。鄉鎮企業常屬集體所有，提供其他收入。地方可用企業收入支持道路及服務。",
+        "zh-CN": "八十年代中家庭承包已普及。乡镇企业常属集体所有，提供其他收入。地方可用企业收入支持道路及服务。"
+      }
+    ],
+    "judgement": {
+      "en": "Separating use rights, income rights and ownership resolves the puzzle. Families gained the first two to a considerable extent, while public and collective institutions continued to shape investment.",
+      "zh-HK": "區分使用權、收益權與所有權即可解釋。家庭大幅取得首兩者，公共及集體機構仍影響投資。",
+      "zh-CN": "区分使用权、收益权与所有权即可解释。家庭大幅取得首两者，公共及集体机构仍影响投资。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_%E6%B7%B1%E5%9C%B3_%E8%8E%B2%E8%8A%B1%E5%B1%B1%E9%A1%B6%EF%BC%8D%E9%82%93%E5%B0%8F%E5%B9%B3%E5%A4%B4%E5%83%8F_-_panoramio.jpg",
+        "credit": "张元柏",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 750,
+        "src": "book/reform-2a.jpg",
+        "title": {
+          "en": "Commemoration of Deng in Shenzhen, 2011",
+          "zh-HK": "2011年深圳紀念鄧小平的雕像",
+          "zh-CN": "2011年深圳纪念邓小平的雕像"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%87%A4%E9%98%B3%E5%8E%BF%EF%BC%8D%E5%B0%8F%E5%B2%97%E6%9D%91%E6%99%AF%E8%89%B2_-_panoramio.jpg",
+        "credit": "luchangjiang~鲁昌江",
+        "licence": "CC BY-SA 3.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/reform-2b.jpg",
+        "title": {
+          "en": "Memorial site in Xiaogang village, Anhui",
+          "zh-HK": "安徽小崗村紀念地",
+          "zh-CN": "安徽小岗村纪念地"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1978,
+      1982,
+      1986,
+      1990
+    ],
+    "base": "maps/book/CHN-IND.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 331.58,
+        "y": 85.49,
+        "values": [
+          1744,
+          2128,
+          2748,
+          2982
+        ]
+      },
+      {
+        "code": "IND",
+        "label": {
+          "en": "India",
+          "zh-HK": "印度",
+          "zh-CN": "印度"
+        },
+        "x": 68.42,
+        "y": 224.51,
+        "values": [
+          1540,
+          1570,
+          1755,
+          2087
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reform-3",
+    "unit": "reform",
+    "question": {
+      "en": "Why did opening favour some coastal regions over others?",
+      "zh-HK": "開放為何令部分沿海地區特別得益？",
+      "zh-CN": "开放为何令部分沿海地区特别得益？"
+    },
+    "dates": [
+      "1980",
+      "1990"
+    ],
+    "topics": [
+      {
+        "en": "Special economic zones of China",
+        "zh-HK": "經濟特區",
+        "zh-CN": "经济特区"
+      },
+      {
+        "en": "Shenzhen",
+        "zh-HK": "深圳市",
+        "zh-CN": "深圳市"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Four special zones offered concessions and discretion over investment. Shenzhen’s proximity to Hong Kong reduced the time needed for a buyer to inspect a sample, change a design and check delivery.",
+        "zh-HK": "四個特區提供優惠及投資自主權。深圳鄰近香港，減少買家驗樣、改款及查貨所需時間。",
+        "zh-CN": "四个特区提供优惠及投资自主权。深圳邻近香港，减少买家验样、改款及查货所需时间。"
+      },
+      {
+        "en": "Opening Pudong gave Shanghai a platform for finance and infrastructure investment drawing on factories and markets throughout the Yangtze basin. The region possessed an industrial base different from Shenzhen’s.",
+        "zh-HK": "浦東開發讓上海依靠長江流域工廠與市場發展金融及基建。當地工業基礎與深圳有別。",
+        "zh-CN": "浦东开发让上海依靠长江流域工厂与市场发展金融及基建。当地工业基础与深圳有别。"
+      }
+    ],
+    "judgement": {
+      "en": "Preferential rules changed the return on location. Established commercial links explain why copying the rules inland could not immediately reproduce a coastal supply network.",
+      "zh-HK": "優惠改變地點的投資回報。既有商貿聯繫解釋內陸照搬政策何以不能立即複製沿海供應網絡。",
+      "zh-CN": "优惠改变地点的投资回报。既有商贸联系解释内陆照搬政策何以不能立即复制沿海供应网络。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pudong_20045-Shanghai-Pano_%2832250787253%29.jpg",
+        "credit": "xiquinhosilva",
+        "licence": "CC BY 2.0",
+        "width": 500,
+        "height": 195,
+        "src": "book/reform-3a.jpg",
+        "title": {
+          "en": "Pudong’s financial district after development",
+          "zh-HK": "開發後的浦東金融區",
+          "zh-CN": "开发后的浦东金融区"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commercial_area_of_futian_to_east2020.jpg",
+        "credit": "Charlie fong",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 333,
+        "src": "book/reform-3b.jpg",
+        "title": {
+          "en": "A later view of Futian in Shenzhen",
+          "zh-HK": "深圳福田後期市貌",
+          "zh-CN": "深圳福田后期市貌"
+        }
+      }
+    ],
+    "measure": "P",
+    "years": [
+      1980,
+      1987,
+      1994,
+      2000
+    ],
+    "base": "maps/book/CHN-HKG.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 148.49,
+        "y": 63.82,
+        "values": [
+          983163540,
+          1096217445,
+          1209003099,
+          1269581174
+        ]
+      },
+      {
+        "code": "HKG",
+        "label": {
+          "en": "Hong Kong",
+          "zh-HK": "香港",
+          "zh-CN": "香港"
+        },
+        "x": 251.51,
+        "y": 246.18,
+        "values": [
+          4962488,
+          5486376,
+          6042259,
+          6704665
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reform-4",
+    "unit": "reform",
+    "question": {
+      "en": "Did market reform imply the withdrawal of the state?",
+      "zh-HK": "市場改革是否意味着國家退出？",
+      "zh-CN": "市场改革是否意味着国家退出？"
+    },
+    "dates": [
+      "1992",
+      "1997"
+    ],
+    "topics": [
+      {
+        "en": "Deng Xiaoping's southern tour",
+        "zh-HK": "鄧小平南巡",
+        "zh-CN": "邓小平南巡"
+      },
+      {
+        "en": "Socialist market economy",
+        "zh-HK": "社會主義市場經濟",
+        "zh-CN": "社会主义市场经济"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Deng’s southern tour gave local leaders confidence to approve projects after political uncertainty. The Fourteenth Party Congress endorsed a socialist market economy, allowing competition to serve a declared socialist objective.",
+        "zh-HK": "鄧南巡使地方領袖在政治不明朗後有信心批出項目。十四大確認社會主義市場經濟，容許競爭服務社會主義目標。",
+        "zh-CN": "邓南巡使地方领袖在政治不明朗后有信心批出项目。十四大确认社会主义市场经济，容许竞争服务社会主义目标。"
+      },
+      {
+        "en": "Restructuring concentrated state support on large firms while smaller enterprises could merge, change ownership or close. Laid-off workers risked losing services formerly attached to their work units.",
+        "zh-HK": "重組集中支持大型國企，較小企業可合併、轉制或倒閉。下崗職工可能失去原由單位提供的服務。",
+        "zh-CN": "重组集中支持大型国企，较小企业可合并、转制或倒闭。下岗职工可能失去原由单位提供的服务。"
+      }
+    ],
+    "judgement": {
+      "en": "The state surrendered some routine pricing decisions but directed which sectors retained support. Rising national output could coexist with a sharp fall in security for particular industrial households.",
+      "zh-HK": "國家放下部分日常定價決定，仍主導哪些部門獲支持。全國產出上升可與部分工人家庭保障急跌並存。",
+      "zh-CN": "国家放下部分日常定价决定，仍主导哪些部门获支持。全国产出上升可与部分工人家庭保障急跌并存。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%82%93%E5%B0%8F%E5%B9%B3%E5%83%8F_-_panoramio.jpg",
+        "credit": "山胖z",
+        "licence": "CC BY 3.0",
+        "width": 500,
+        "height": 667,
+        "src": "book/reform-4a.jpg",
+        "title": {
+          "en": "A statue of Deng. Consider how later generations remember the reforms",
+          "zh-HK": "鄧小平塑像，思考後人如何紀念改革",
+          "zh-CN": "邓小平塑像，思考后人如何纪念改革"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Light_Show_of_Shenzhen_in_May_2019_%281%29.jpg",
+        "credit": "Sparktour",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 375,
+        "src": "book/reform-4b.jpg",
+        "title": {
+          "en": "Shenzhen at night in 2019, an outcome visible decades later",
+          "zh-HK": "2019年深圳夜景，數十年後可見的發展結果",
+          "zh-CN": "2019年深圳夜景，数十年后可见的发展结果"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1990,
+      1993,
+      1997,
+      2000
+    ],
+    "base": "maps/book/CHN-KOR.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 68.42,
+        "y": 162.35,
+        "values": [
+          2982,
+          3506,
+          4311,
+          4730
+        ]
+      },
+      {
+        "code": "KOR",
+        "label": {
+          "en": "South Korea",
+          "zh-HK": "南韓",
+          "zh-CN": "南韩"
+        },
+        "x": 331.58,
+        "y": 147.65,
+        "values": [
+          13874,
+          16503,
+          21056,
+          23108
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reform-5",
+    "unit": "reform",
+    "question": {
+      "en": "Did closer economic relations settle political disputes in East Asia?",
+      "zh-HK": "經濟關係加深有否解決東亞政治爭議？",
+      "zh-CN": "经济关系加深有否解决东亚政治争议？"
+    },
+    "dates": [
+      "1972",
+      "1999"
+    ],
+    "topics": [
+      {
+        "en": "China–Japan relations",
+        "zh-HK": "中日關係",
+        "zh-CN": "中日关系"
+      },
+      {
+        "en": "Handover of Macau",
+        "zh-HK": "澳門回歸",
+        "zh-CN": "澳门回归"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Normalisation between Beijing and Tokyo enabled closer trade and later Japanese yen loans for infrastructure. Ending diplomatic isolation helped China modernise. Wartime memory continued to shape reactions to textbooks and official visits.",
+        "zh-HK": "中日邦交正常化便利貿易及日後日圓基建貸款。打破外交孤立有利現代化。戰時記憶仍影響教科書及官方參拜爭議。",
+        "zh-CN": "中日邦交正常化便利贸易及日后日圆基建贷款。打破外交孤立有利现代化。战时记忆仍影响教科书及官方参拜争议。"
+      },
+      {
+        "en": "Portuguese administration in Macau ended under the timetable agreed in 1987. Preserving the city’s economic system reassured traders, but sovereignty required an intergovernmental settlement with a definite date.",
+        "zh-HK": "澳門葡治按1987年協議結束。保留經濟制度穩定商界信心，主權仍須政府間協議訂下日期。",
+        "zh-CN": "澳门葡治按1987年协议结束。保留经济制度稳定商界信心，主权仍须政府间协议订下日期。"
+      }
+    ],
+    "judgement": {
+      "en": "The contrast distinguishes cooperation made possible by a political decision from politics transformed by trade. Commercial interest encouraged accommodation in both cases without dictating its terms.",
+      "zh-HK": "對照可分辨政治決定促進合作與貿易改變政治。商業利益在兩例均鼓勵協調，卻不能決定條款。",
+      "zh-CN": "对照可分辨政治决定促进合作与贸易改变政治。商业利益在两例均鼓励协调，却不能决定条款。"
+    },
+    "images": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LC-DIG-JPD-02538_%2817632626810%29.jpg",
+        "credit": "National Museum of the U.S. Navy",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 353,
+        "src": "book/reform-5a.jpg",
+        "title": {
+          "en": "A Japanese print of fighting at Tianjin in 1900, background to wartime memory",
+          "zh-HK": "日本版畫描繪1900年天津戰事，戰爭記憶的背景",
+          "zh-CN": "日本版画描绘1900年天津战事，战争记忆的背景"
+        }
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLA_Enter_Macau.jpg",
+        "credit": "US Department of State",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 375,
+        "src": "book/reform-5b.jpg",
+        "title": {
+          "en": "PLA entry into Macau in 1999",
+          "zh-HK": "1999年解放軍進駐澳門",
+          "zh-CN": "1999年解放军进驻澳门"
+        }
+      }
+    ],
+    "measure": "G",
+    "years": [
+      1980,
+      1986,
+      1993,
+      1999
+    ],
+    "base": "maps/book/CHN-JPN.svg",
+    "places": [
+      {
+        "code": "CHN",
+        "label": {
+          "en": "China",
+          "zh-HK": "中國",
+          "zh-CN": "中国"
+        },
+        "x": 68.42,
+        "y": 160.05,
+        "values": [
+          1930,
+          2748,
+          3506,
+          4467
+        ]
+      },
+      {
+        "code": "JPN",
+        "label": {
+          "en": "Japan",
+          "zh-HK": "日本",
+          "zh-CN": "日本"
+        },
+        "x": 331.58,
+        "y": 149.95,
+        "values": [
+          21404,
+          24992,
+          30921,
+          32395
+        ]
+      }
+    ]
+  }
+]

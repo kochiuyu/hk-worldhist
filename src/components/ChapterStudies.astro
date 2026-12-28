@@ -1,0 +1,47 @@
+---
+import { lessons,pathFor } from '../lib/textbook';
+import { localeHref } from '../lib/i18n';
+import { uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+interface Props { id:string; locale:Locale }
+const {id,locale} = Astro.props;
+const t=(key:string)=>uiText(key,locale);
+const items=lessons.filter(l=>l.unit===id);
+const base=import.meta.env.BASE_URL;
+const href=(item:typeof items[number])=>localeHref(locale,pathFor(item),base);
+const chronology=items.flatMap(item=>item.dates.map((year,i)=>({item,year,i}))).sort((a,b)=>Number(a.year)-Number(b.year));
+---
+<section id="chapters">
+  <h2>{t('bookTitle')}</h2>
+  <p>{t('bookIntro')}</p>
+  <ol>
+    {items.map((item,i)=><li><a href={href(item)}>
+      <img loading="lazy" src={base+item.images[0].src} alt="" width="114" height="96"/>
+      <div>
+        <small class="kicker">{String(i+1).padStart(2,'0')} · {item.dates.join(' / ')}</small>
+        <h3>{item.question[locale]}</h3>
+        <span>{t('bookOpen')} →</span>
+      </div>
+    </a></li>)}
+  </ol>
+  <h2 id="chronology">{t('bookTimeline')}</h2>
+  {chronology.map(({item,year,i})=><div class="row">
+    <strong>{year}</strong>
+    <p><a href={href(item)+'#source-'+i}>{item.topics[i][locale]} ↗</a><br/>{item.notes[i][locale]}</p>
+  </div>)}
+</section>
+<style>
+section {margin:2rem auto;border-top:3px solid var(--teal);scroll-margin:1rem}
+h2 {font-size:1.6rem;margin:1.25rem 0 .65rem}
+ol {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));gap:.85rem;list-style:none;padding:0}
+li a {height:100%;display:grid;grid-template-columns:clamp(5rem,12vw,8.5rem) 1fr;align-items:center;background:var(--sheet);border:1px solid var(--line);text-decoration:none}
+li a:hover {border-color:var(--brick)}
+li img {width:100%;height:100%;max-height:12rem;object-fit:contain;background:#e8e1d5}
+li div {padding:.85rem}
+h3 {font-size:1.14rem;margin:.25rem 0;line-height:1.4}
+span,small {font-weight:bold;font-size:.9rem}
+.row {display:flex;gap:1rem;border-top:1px solid var(--line);padding:.9rem 0;break-inside:avoid}
+.row strong {color:var(--brick);font:700 1.25rem var(--serif)}
+.row p {margin:0;line-height:1.7}
+@media print{ol{display:none}}
+</style>

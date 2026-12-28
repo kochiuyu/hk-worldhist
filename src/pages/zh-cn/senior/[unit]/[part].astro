@@ -1,0 +1,8 @@
+---
+import BookStudy from '../../../../views/BookStudy.astro';
+import { lessonPaths } from '../../../../lib/textbook';
+export function getStaticPaths() {
+  return lessonPaths();
+}
+---
+<BookStudy locale="zh-CN" item={Astro.props.item}/>
