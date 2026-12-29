@@ -1,4 +1,5 @@
 ---
+import PhotoCollection from '../components/PhotoCollection.astro';
 import { getPaper, getStudy } from '../lib/studies';
 import PeriodMaps from '../components/PeriodMaps.astro';
 import Investigation from '../components/Investigation.astro';
@@ -80,6 +81,7 @@ const next = lessons[index + 1];
           ))}
         </ol>
         <div class="links">
+          <a href="#photos">{uiText('photoTitle', locale)}</a>
           {diagrams.map((diagram) => (
             <a href={`#diagram-${diagram.id}`}>{diagram.title[locale]}</a>
           ))}
@@ -112,6 +114,7 @@ const next = lessons[index + 1];
         )}
       </details>
 
+      <PhotoCollection {locale} mode="chapter" unit={topicId} />
       <h2 id="notes">{uiText('studyNotes', locale)}</h2>
       {terms.length > 0 && <p class="term-hint no-print">{uiText('termHint', locale)}</p>}
       {content.sections.map((section, i) => (

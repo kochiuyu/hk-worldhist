@@ -1,0 +1,3522 @@
+[
+  {
+    "id": "human-needs-1",
+    "unit": "human-needs",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "Skara Brae, a Neolithic village on Orkney, Scotland",
+      "zh-HK": "蘇格蘭奧克尼群島的新石器時代村落斯卡拉布雷",
+      "zh-CN": "苏格兰奥克尼群岛的新石器时代村落斯卡拉布雷"
+    },
+    "body": {
+      "en": "Find the stone walls beside the bay. Which building materials are likely to have disappeared since the villagers lived here?",
+      "zh-HK": "找出海灣旁的石牆。自村民離開後，哪些建築材料最可能已經腐朽？",
+      "zh-CN": "找出海湾旁的石墙。自村民离开后，哪些建筑材料最可能已经腐朽？"
+    },
+    "src": "photos/human-needs-1.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Wknight94",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skara_Brae_house_7.jpg"
+  },
+  {
+    "id": "human-needs-2",
+    "unit": "human-needs",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "The Warka Vase from ancient Uruk, Iraq",
+      "zh-HK": "伊拉克古城烏魯克出土的瓦爾卡瓶",
+      "zh-CN": "伊拉克古城乌鲁克出土的瓦尔卡瓶"
+    },
+    "body": {
+      "en": "The carvings are arranged in bands. How might the order of plants, animals and people tell a story about offerings?",
+      "zh-HK": "瓶身的雕刻分成多層。植物、動物和人物的排列次序，怎樣表達供奉祭品的過程？",
+      "zh-CN": "瓶身的雕刻分成多层。植物、动物和人物的排列次序，怎样表达供奉祭品的过程？"
+    },
+    "src": "photos/human-needs-2.jpg",
+    "width": 500,
+    "height": 1174,
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warka_vase_%28background_retouched%29.jpg"
+  },
+  {
+    "id": "human-needs-3",
+    "unit": "human-needs",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "Royal names carved at Karnak, Egypt",
+      "zh-HK": "埃及卡納克神廟刻上的王名",
+      "zh-CN": "埃及卡纳克神庙刻上的王名"
+    },
+    "body": {
+      "en": "Find the oval frames enclosing the names. Why might a later ruler have an earlier king’s name carved over?",
+      "zh-HK": "找出圍着王名的橢圓框。後來的統治者為何可能在舊王名上重刻自己的名字？",
+      "zh-CN": "找出围着王名的椭圆框。后来的统治者为何可能在旧王名上重刻自己的名字？"
+    },
+    "src": "photos/human-needs-3.jpg",
+    "width": 500,
+    "height": 221,
+    "credit": "Alx R",
+    "licence": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egypt%2C_Luxor%2C_Karnak_temple_complex_-_panoramio_-_Alx_R_%284%29_%28lintel%29.jpg"
+  },
+  {
+    "id": "human-needs-4",
+    "unit": "human-needs",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "Brick ruins at Mohenjo-daro, Pakistan",
+      "zh-HK": "巴基斯坦摩亨佐達羅的磚砌遺址",
+      "zh-CN": "巴基斯坦摩亨佐达罗的砖砌遗址"
+    },
+    "body": {
+      "en": "The Buddhist stupa on the mound came long after the Indus city. Why must archaeologists record the layer in which each object is found?",
+      "zh-HK": "土丘上的佛塔遠較印度河文明的城市遲建。考古學家為何要記錄每件文物出土的地層？",
+      "zh-CN": "土丘上的佛塔远较印度河文明的城市迟建。考古学家为何要记录每件文物出土的地层？"
+    },
+    "src": "photos/human-needs-4.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Saqib Qayyum",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjodaro_-_view_of_the_stupa_mound.JPG"
+  },
+  {
+    "id": "human-needs-5",
+    "unit": "human-needs",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "A reconstructed oracle-bone pit at Yinxu, Anyang",
+      "zh-HK": "安陽殷墟復原的甲骨窖穴",
+      "zh-CN": "安阳殷墟复原的甲骨窖穴"
+    },
+    "body": {
+      "en": "Look at the concentration of bones in one pit. What could the inscriptions reveal that their position alone cannot?",
+      "zh-HK": "留意甲骨集中在一個窖穴內。甲骨上的刻辭能透露哪些單憑擺放位置無法得知的事情？",
+      "zh-CN": "留意甲骨集中在一个窖穴内。甲骨上的刻辞能透露哪些单凭摆放位置无法得知的事情？"
+    },
+    "src": "photos/human-needs-5.jpg",
+    "width": 500,
+    "height": 408,
+    "credit": "Chez Cåsver (Xuan Che)",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oracle_bones_pit.JPG"
+  },
+  {
+    "id": "european-civilisation-1",
+    "unit": "european-civilisation",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "The Acropolis rising above Athens",
+      "zh-HK": "俯瞰雅典市區的衞城",
+      "zh-CN": "俯瞰雅典市区的卫城"
+    },
+    "body": {
+      "en": "Imagine approaching the hill on foot. How did the builders use height to make the temples visible across the city?",
+      "zh-HK": "想像你步行走近山丘。建造者怎樣利用地勢，讓城內各處的人都看得見神廟？",
+      "zh-CN": "想像你步行走近山丘。建造者怎样利用地势，让城内各处的人都看得见神庙？"
+    },
+    "src": "photos/european-civilisation-1.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "Giles Laurent",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "id": "european-civilisation-2",
+    "unit": "european-civilisation",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "The Arch of Septimius Severus in the Roman Forum",
+      "zh-HK": "羅馬廣場的塞維魯凱旋門",
+      "zh-CN": "罗马广场的塞维鲁凯旋门"
+    },
+    "body": {
+      "en": "Compare the central passage with the two smaller arches. How could a monument on a busy route keep a military victory in public memory?",
+      "zh-HK": "比較中間通道和兩側小拱門。把紀念建築設在交通要道，怎樣使人們記住一場軍事勝利？",
+      "zh-CN": "比较中间通道和两侧小拱门。把纪念建筑设在交通要道，怎样使人们记住一场军事胜利？"
+    },
+    "src": "photos/european-civilisation-2.jpg",
+    "width": 500,
+    "height": 330,
+    "credit": "Jebulon",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arch_Septimius_Severus_Column_Phocas_Forum_Romanum_Rome.jpg"
+  },
+  {
+    "id": "european-civilisation-3",
+    "unit": "european-civilisation",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "Pont du Gard, part of a Roman aqueduct in southern France",
+      "zh-HK": "法國南部古羅馬引水道的一段加爾水道橋",
+      "zh-CN": "法国南部古罗马引水道的一段加尔水道桥"
+    },
+    "body": {
+      "en": "Follow the upper edge across the valley. Why did the water channel need a much gentler slope than the ground below?",
+      "zh-HK": "沿橋頂橫越河谷觀察。為何水道的坡度須比下方地面平緩得多？",
+      "zh-CN": "沿桥顶横越河谷观察。为何水道的坡度须比下方地面平缓得多？"
+    },
+    "src": "photos/european-civilisation-3.jpg",
+    "width": 500,
+    "height": 332,
+    "credit": "Wolfgang Staudt",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_HDR.jpg"
+  },
+  {
+    "id": "european-civilisation-4",
+    "unit": "european-civilisation",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "The fortified city of Carcassonne, France",
+      "zh-HK": "法國卡爾卡松的城防建築",
+      "zh-CN": "法国卡尔卡松的城防建筑"
+    },
+    "body": {
+      "en": "Find two rings of walls. A major restoration took place in the nineteenth century. How could an earlier plan help us check what has changed?",
+      "zh-HK": "找出內外兩道城牆。這座城在19世紀曾大規模修復。舊平面圖怎樣幫助我們找出改動之處？",
+      "zh-CN": "找出内外两道城墙。这座城在19世纪曾大规模修复。旧平面图怎样帮助我们找出改动之处？"
+    },
+    "src": "photos/european-civilisation-4.jpg",
+    "width": 500,
+    "height": 295,
+    "credit": "Chensiyuan",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg"
+  },
+  {
+    "id": "european-civilisation-5",
+    "unit": "european-civilisation",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "The south rose window of Chartres Cathedral, France",
+      "zh-HK": "法國沙特爾主教座堂南面的玫瑰窗",
+      "zh-CN": "法国沙特尔主教座堂南面的玫瑰窗"
+    },
+    "body": {
+      "en": "Trace the coloured glass panels around the centre. How could a window help a congregation remember a story heard in church?",
+      "zh-HK": "從中心向外觀察彩色玻璃。這扇窗怎樣幫助信眾記住在教堂聽過的故事？",
+      "zh-CN": "从中心向外观察彩色玻璃。这扇窗怎样帮助信众记住在教堂听过的故事？"
+    },
+    "src": "photos/european-civilisation-5.jpg",
+    "width": 500,
+    "height": 751,
+    "credit": "MMensler",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chartres_-_Cath%C3%A9drale_%282012.01%29_08.jpg"
+  },
+  {
+    "id": "islamic-civilisation-eurasia-1",
+    "unit": "islamic-civilisation-eurasia",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "Courtyard of the Great Mosque of Kairouan, Tunisia",
+      "zh-HK": "突尼斯凱魯萬大清真寺的庭院",
+      "zh-CN": "突尼斯凯鲁万大清真寺的庭院"
+    },
+    "body": {
+      "en": "Compare the open courtyard with the shaded arcades. How could these spaces serve people gathering at different times of day?",
+      "zh-HK": "比較露天庭院和有遮蔭的拱廊。這些空間怎樣照顧一天中不同時段到來的人？",
+      "zh-CN": "比较露天庭院和有遮荫的拱廊。这些空间怎样照顾一天中不同时段到来的人？"
+    },
+    "src": "photos/islamic-civilisation-eurasia-1.jpg",
+    "width": 1024,
+    "height": 709,
+    "credit": "MAREK SZAREJKO from CLONMEL, IRELAND - POLAND",
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg"
+  },
+  {
+    "id": "islamic-civilisation-eurasia-2",
+    "unit": "islamic-civilisation-eurasia",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "A tiled roof at the Great Mosque of Xi’an",
+      "zh-HK": "西安清真大寺的瓦頂",
+      "zh-CN": "西安清真大寺的瓦顶"
+    },
+    "body": {
+      "en": "Compare the eaves and courtyard with those at Kairouan. Which features point to the use of local building traditions?",
+      "zh-HK": "比較這裏和凱魯萬清真寺的屋頂及庭院。哪些特色反映建造者採用了本地建築傳統？",
+      "zh-CN": "比较这里和凯鲁万清真寺的屋顶及庭院。哪些特色反映建造者采用了本地建筑传统？"
+    },
+    "src": "photos/islamic-civilisation-eurasia-2.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "Ronnie Macdonald from Chelmsford, United Kingdom",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xian_Great_Mosque_12_%285459243082%29.jpg"
+  },
+  {
+    "id": "islamic-civilisation-eurasia-3",
+    "unit": "islamic-civilisation-eurasia",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "The Court of the Lions at the Alhambra, Granada, photographed in 1871",
+      "zh-HK": "1871年拍攝的格拉納達阿爾罕布拉宮獅子庭院",
+      "zh-CN": "1871年拍摄的格拉纳达阿尔罕布拉宫狮子庭院"
+    },
+    "body": {
+      "en": "The photograph was taken centuries after Nasrid rule. Which patterns in the arches could you compare with earlier descriptions of the palace?",
+      "zh-HK": "照片攝於納斯里德王朝結束數百年後。拱門上的哪些圖案可與較早的宮殿記述互相印證？",
+      "zh-CN": "照片摄于纳斯里德王朝结束数百年后。拱门上的哪些图案可与较早的宫殿记述互相印证？"
+    },
+    "src": "photos/islamic-civilisation-eurasia-3.jpg",
+    "width": 563,
+    "height": 766,
+    "credit": "Juan Laurent",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Court_of_the_Lions%2C_Alhambra_by_Juan_Laurent.jpg"
+  },
+  {
+    "id": "islamic-civilisation-eurasia-4",
+    "unit": "islamic-civilisation-eurasia",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "The Registan in Samarkand, Uzbekistan",
+      "zh-HK": "烏茲別克撒馬爾罕的雷吉斯坦廣場",
+      "zh-CN": "乌兹别克撒马尔罕的雷吉斯坦广场"
+    },
+    "body": {
+      "en": "Look at the entrances to the madrasas around the square. How could students and merchants travelling through the same city exchange ideas?",
+      "zh-HK": "觀察廣場四周伊斯蘭學院的入口。往來這座城市的學生和商人可以怎樣交流知識？",
+      "zh-CN": "观察广场四周伊斯兰学院的入口。往来这座城市的学生和商人可以怎样交流知识？"
+    },
+    "src": "photos/islamic-civilisation-eurasia-4.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Gustavo Jeronimo / MrPanyGoff",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg"
+  },
+  {
+    "id": "islamic-civilisation-eurasia-5",
+    "unit": "islamic-civilisation-eurasia",
+    "grade": "s1",
+    "kind": "compare",
+    "title": {
+      "en": "An astrolabe made in Tabriz, Iran, in 2013",
+      "zh-HK": "2013年在伊朗大不里士製作的星盤",
+      "zh-CN": "2013年在伊朗大不里士制作的星盘"
+    },
+    "body": {
+      "en": "Find the ring used to suspend the instrument. Why would a stable vertical position help an observer measure the altitude of a star?",
+      "zh-HK": "找出用來懸掛星盤的圓環。測量星體仰角時，為何要保持星盤垂直穩定？",
+      "zh-CN": "找出用来悬挂星盘的圆环。测量星体仰角时，为何要保持星盘垂直稳定？"
+    },
+    "src": "photos/islamic-civilisation-eurasia-5.jpg",
+    "width": 500,
+    "height": 635,
+    "credit": "Jacopo Koushan (User:Jacopo188) Photograph by Masoud Safarniya (User:M.safarniya)",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iranian_Astrolabe_14.jpg"
+  },
+  {
+    "id": "early-hong-kong-1",
+    "unit": "early-hong-kong",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "Inside Kun Ting Study Hall, Ping Shan",
+      "zh-HK": "屏山覲廷書室內部",
+      "zh-CN": "屏山觐廷书室内部"
+    },
+    "body": {
+      "en": "Study the brickwork and roof beams. What does the investment in a dedicated building suggest about the importance of education to the Tang clan?",
+      "zh-HK": "觀察磚牆和屋樑。鄧氏族人花費資源興建書室，反映他們如何看待教育？",
+      "zh-CN": "观察砖墙和屋梁。邓氏族人花费资源兴建书室，反映他们如何看待教育？"
+    },
+    "src": "photos/early-hong-kong-1.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Baycrest",
+    "licence": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kun_Ting_Study_Hall%2C_Ping_Shan_Heritage_Trail.JPG"
+  },
+  {
+    "id": "early-hong-kong-2",
+    "unit": "early-hong-kong",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "The entrance to Kat Hing Wai, Kam Tin",
+      "zh-HK": "錦田吉慶圍的入口",
+      "zh-CN": "锦田吉庆围的入口"
+    },
+    "body": {
+      "en": "Compare the width of the gateway with the length of the wall. How could a few villagers control access to the settlement?",
+      "zh-HK": "比較入口的闊度和圍牆的長度。少數村民可以怎樣控制進出村落的通道？",
+      "zh-CN": "比较入口的阔度和围墙的长度。少数村民可以怎样控制进出村落的通道？"
+    },
+    "src": "photos/early-hong-kong-2.jpg",
+    "width": 500,
+    "height": 371,
+    "credit": "Chong Fat",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_KatHingWai_EntranceGate_2014.jpg"
+  },
+  {
+    "id": "early-hong-kong-3",
+    "unit": "early-hong-kong",
+    "grade": "s1",
+    "kind": "archive",
+    "title": {
+      "en": "Performers in the Cheung Chau Bun Festival parade, 2007",
+      "zh-HK": "2007年長洲太平清醮飄色會景巡遊的表演者",
+      "zh-CN": "2007年长洲太平清醮飘色会景巡游的表演者"
+    },
+    "body": {
+      "en": "Look at the costumes and the people lining the street. Which groups would have to cooperate to stage a procession through the town?",
+      "zh-HK": "觀察服飾和街道兩旁的人群。要在市鎮舉行巡遊，哪些團體需要互相配合？",
+      "zh-CN": "观察服饰和街道两旁的人群。要在市镇举行巡游，哪些团体需要互相配合？"
+    },
+    "src": "photos/early-hong-kong-3.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "Laszlo Ilyes from Cleveland, Ohio, USA",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_festival_Flying_colors_parade_Cheung_Chau.jpg"
+  },
+  {
+    "id": "early-hong-kong-4",
+    "unit": "early-hong-kong",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "Tai Hang, Hong Kong Island, 2007",
+      "zh-HK": "2007年港島大坑",
+      "zh-CN": "2007年港岛大坑"
+    },
+    "body": {
+      "en": "Find the low roofs among the towers. How could an old shoreline map help explain why a former coastal village now lies inland?",
+      "zh-HK": "找出高樓之間的低矮屋頂。舊海岸線地圖怎樣解釋昔日海邊村落今天遠離海岸的原因？",
+      "zh-CN": "找出高楼之间的低矮屋顶。旧海岸线地图怎样解释昔日海边村落今天远离海岸的原因？"
+    },
+    "src": "photos/early-hong-kong-4.jpg",
+    "width": 1024,
+    "height": 768,
+    "credit": "Baycrest",
+    "licence": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tai_Hang.JPG"
+  },
+  {
+    "id": "early-hong-kong-5",
+    "unit": "early-hong-kong",
+    "grade": "s1",
+    "kind": "later",
+    "title": {
+      "en": "Tin Hau Temple, Causeway Bay",
+      "zh-HK": "銅鑼灣天后廟",
+      "zh-CN": "铜锣湾天后庙"
+    },
+    "body": {
+      "en": "Seafarers sought protection from Tin Hau. Why might the temple’s position be a clue to old sailing routes even after reclamation?",
+      "zh-HK": "航海者祈求天后庇佑。即使經過填海，廟宇的位置為何仍可為昔日航線提供線索？",
+      "zh-CN": "航海者祈求天后庇佑。即使经过填海，庙宇的位置为何仍可为昔日航线提供线索？"
+    },
+    "src": "photos/early-hong-kong-5.jpg",
+    "width": 500,
+    "height": 325,
+    "credit": "Pascal Leclerc",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tin_Hau_Temple_Causeway_Bay_Hong_Kong.jpg"
+  },
+  {
+    "id": "rise-of-modern-europe-1",
+    "unit": "rise-of-modern-europe",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "The dome of Florence Cathedral, Italy",
+      "zh-HK": "意大利佛羅倫斯主教座堂的穹頂",
+      "zh-CN": "意大利佛罗伦斯主教座堂的穹顶"
+    },
+    "body": {
+      "en": "Trace the ribs from the base to the lantern. What problems would Renaissance builders have faced when roofing such a wide space?",
+      "zh-HK": "從底部沿着拱肋望向頂上的採光亭。文藝復興時期的工匠要覆蓋這麼寬闊的空間，會遇到甚麼難題？",
+      "zh-CN": "从底部沿着拱肋望向顶上的采光亭。文艺复兴时期的工匠要覆盖这么宽阔的空间，会遇到什么难题？"
+    },
+    "src": "photos/rise-of-modern-europe-1.jpg",
+    "width": 500,
+    "height": 335,
+    "credit": "Gary Campbell-Hall",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg"
+  },
+  {
+    "id": "rise-of-modern-europe-2",
+    "unit": "rise-of-modern-europe",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "A Gutenberg Bible in the New York Public Library",
+      "zh-HK": "紐約公共圖書館收藏的古騰堡《聖經》",
+      "zh-CN": "纽约公共图书馆收藏的古腾堡《圣经》"
+    },
+    "body": {
+      "en": "Compare the regular columns of type with the coloured decoration. Which parts could a printer reproduce quickly in many copies?",
+      "zh-HK": "比較整齊排列的活字和有色裝飾。印刷工匠可以迅速大量複製哪些部分？",
+      "zh-CN": "比较整齐排列的活字和有色装饰。印刷工匠可以迅速大量复制哪些部分？"
+    },
+    "src": "photos/rise-of-modern-europe-2.jpg",
+    "width": 500,
+    "height": 312,
+    "credit": "NYC Wanderer (Kevin Eng)",
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg"
+  },
+  {
+    "id": "rise-of-modern-europe-3",
+    "unit": "rise-of-modern-europe",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "The Castle Church in Wittenberg, Germany",
+      "zh-HK": "德國威登堡的城堡教堂",
+      "zh-CN": "德国维滕贝格的城堡教堂"
+    },
+    "body": {
+      "en": "Martin Luther taught in this town. How could printed pamphlets carry a local religious dispute far beyond the streets visible here?",
+      "zh-HK": "馬丁路德曾在這座城鎮任教。印刷小冊子怎樣把地方宗教爭議傳到遠方？",
+      "zh-CN": "马丁路德曾在这座城镇任教。印刷小册子怎样把地方宗教争议传到远方？"
+    },
+    "src": "photos/rise-of-modern-europe-3.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Toniklemm",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_und_Schlosskirche_Wittenberg_Luftbild_2024_Toni_Klemm.jpg"
+  },
+  {
+    "id": "rise-of-modern-europe-4",
+    "unit": "rise-of-modern-europe",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "A model of a beam engine with Watt’s parallel motion linkage",
+      "zh-HK": "裝有瓦特平行運動連桿的橫樑式蒸汽機模型",
+      "zh-CN": "装有瓦特平行运动连杆的横梁式蒸汽机模型"
+    },
+    "body": {
+      "en": "Locate the beam and the large wheel. How could a machine turn an up-and-down movement into the turning motion needed in a mill?",
+      "zh-HK": "找出橫樑和大輪。機器怎樣把上下移動轉變為工廠所需的旋轉動作？",
+      "zh-CN": "找出横梁和大轮。机器怎样把上下移动转变为工厂所需的旋转动作？"
+    },
+    "src": "photos/rise-of-modern-europe-4.jpg",
+    "width": 500,
+    "height": 408,
+    "credit": "Tamorlan",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JamesWattEngine.jpg"
+  },
+  {
+    "id": "rise-of-modern-europe-5",
+    "unit": "rise-of-modern-europe",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "The Palace of Versailles and its gardens seen from above",
+      "zh-HK": "從空中俯瞰凡爾賽宮及花園",
+      "zh-CN": "从空中俯瞰凡尔赛宫及花园"
+    },
+    "body": {
+      "en": "Follow the straight avenues leading towards the palace. What impression of royal authority might this layout have given a visitor?",
+      "zh-HK": "沿着筆直大道望向宮殿。這種布局會給訪客留下怎樣的王權印象？",
+      "zh-CN": "沿着笔直大道望向宫殿。这种布局会给访客留下怎样的王权印象？"
+    },
+    "src": "photos/rise-of-modern-europe-5.jpg",
+    "width": 500,
+    "height": 262,
+    "credit": "ToucanWings",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg"
+  },
+  {
+    "id": "european-colonial-expansion-1",
+    "unit": "european-colonial-expansion",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "Belém Tower on the Tagus at Lisbon, Portugal",
+      "zh-HK": "葡萄牙里斯本特茹河畔的貝倫塔",
+      "zh-CN": "葡萄牙里斯本特茹河畔的贝伦塔"
+    },
+    "body": {
+      "en": "Locate the low platform facing the water. Why defend a river entrance as well as the ocean routes used by trading ships?",
+      "zh-HK": "找出面向河道的低矮平台。除了商船使用的遠洋航線，為何還要防守河口？",
+      "zh-CN": "找出面向河道的低矮平台。除了商船使用的远洋航线，为何还要防守河口？"
+    },
+    "src": "photos/european-colonial-expansion-1.jpg",
+    "width": 500,
+    "height": 477,
+    "credit": "Alvesgaspar",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg"
+  },
+  {
+    "id": "european-colonial-expansion-2",
+    "unit": "european-colonial-expansion",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "Inside Fort Jesus at Mombasa, Kenya",
+      "zh-HK": "肯尼亞蒙巴薩耶穌堡內部",
+      "zh-CN": "肯尼亚蒙巴萨耶稣堡内部"
+    },
+    "body": {
+      "en": "Portuguese builders placed this fort near the harbour. What supplies would a garrison have needed from the surrounding region?",
+      "zh-HK": "葡萄牙人在港口附近建造這座堡壘。駐軍需要從周邊地區取得哪些補給？",
+      "zh-CN": "葡萄牙人在港口附近建造这座堡垒。驻军需要从周边地区取得哪些补给？"
+    },
+    "src": "photos/european-colonial-expansion-2.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Sandro Senn",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Jesus.jpg"
+  },
+  {
+    "id": "european-colonial-expansion-3",
+    "unit": "european-colonial-expansion",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "Elmina Castle on the coast of Ghana",
+      "zh-HK": "加納海岸的埃爾米納堡",
+      "zh-CN": "加纳海岸的埃尔米纳堡"
+    },
+    "body": {
+      "en": "This trading fort later held enslaved people before forced Atlantic crossings. Which parts of that history are hidden from a viewer on the beach?",
+      "zh-HK": "這座貿易堡壘後來曾囚禁被迫橫渡大西洋的非洲人。從海灘遠望，這段歷史的哪些部分看不見？",
+      "zh-CN": "这座贸易堡垒后来曾囚禁被迫横渡大西洋的非洲人。从海滩远望，这段历史的哪些部分看不见？"
+    },
+    "src": "photos/european-colonial-expansion-3.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "Damien Halleux Radermecker",
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elmina_Castle_-_Ghana.jpg"
+  },
+  {
+    "id": "european-colonial-expansion-4",
+    "unit": "european-colonial-expansion",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "Batavia’s former town hall, now the Jakarta History Museum",
+      "zh-HK": "巴達維亞舊市政廳，現為雅加達歷史博物館",
+      "zh-CN": "巴达维亚旧市政厅，现为雅加达历史博物馆"
+    },
+    "body": {
+      "en": "Look at the square in front of the building. How might a trading company use a space like this to exercise political power?",
+      "zh-HK": "留意大樓前的廣場。貿易公司怎樣利用這類空間行使政治權力？",
+      "zh-CN": "留意大楼前的广场。贸易公司怎样利用这类空间行使政治权力？"
+    },
+    "src": "photos/european-colonial-expansion-4.jpg",
+    "width": 500,
+    "height": 281,
+    "credit": "Chainwit.",
+    "licence": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batavia_City_Hall_%28Jakarta_History_Museum%29_Fatahillah_Square_%282025%29_-_img_02.jpg"
+  },
+  {
+    "id": "european-colonial-expansion-5",
+    "unit": "european-colonial-expansion",
+    "grade": "s2",
+    "kind": "compare",
+    "title": {
+      "en": "A museum model of Dejima, Nagasaki",
+      "zh-HK": "博物館展出的長崎出島模型",
+      "zh-CN": "博物馆展出的长崎出岛模型"
+    },
+    "body": {
+      "en": "Look for the narrow link to the shore. How could Japanese officials supervise Dutch traders while allowing goods to pass?",
+      "zh-HK": "找出通往岸邊的狹窄通道。日本官員怎樣既准許貨物進出，又監管荷蘭商人？",
+      "zh-CN": "找出通往岸边的狭窄通道。日本官员怎样既准许货物进出，又监管荷兰商人？"
+    },
+    "src": "photos/european-colonial-expansion-5.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Ziko",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_model_dejima_museum_volkenkunde.jpg"
+  },
+  {
+    "id": "united-states-1",
+    "unit": "united-states",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "The Liberty Bell in Philadelphia",
+      "zh-HK": "費城的自由鐘",
+      "zh-CN": "费城的自由钟"
+    },
+    "body": {
+      "en": "Find the crack and the inscription. How could later campaigners for equal rights give an older public object a new meaning?",
+      "zh-HK": "找出鐘身的裂縫和銘文。後來爭取平等權利的人怎樣賦予一件舊有公共物品新的意義？",
+      "zh-CN": "找出钟身的裂缝和铭文。后来争取平等权利的人怎样赋予一件旧有公共物品新的意义？"
+    },
+    "src": "photos/united-states-1.jpg",
+    "width": 500,
+    "height": 544,
+    "credit": "William Zhang",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liberty_Bell_2017a.jpg"
+  },
+  {
+    "id": "united-states-2",
+    "unit": "united-states",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "A lock on the Erie Canal at Pittsford, New York",
+      "zh-HK": "紐約州皮茨福德的伊利運河船閘",
+      "zh-CN": "纽约州皮茨福德的伊利运河船闸"
+    },
+    "body": {
+      "en": "Identify the gates at either end. How could changing the water level in stages help cargo travel between inland farms and coastal cities?",
+      "zh-HK": "找出兩端的閘門。分段升降水位，怎樣幫助農產從內陸運往沿岸城市？",
+      "zh-CN": "找出两端的闸门。分段升降水位，怎样帮助农产从内陆运往沿岸城市？"
+    },
+    "src": "photos/united-states-2.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "DRosenbach",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erie_Canal%2C_Lock_32.jpg"
+  },
+  {
+    "id": "united-states-3",
+    "unit": "united-states",
+    "grade": "s2",
+    "kind": "archive",
+    "title": {
+      "en": "Union soldiers in trenches near Fredericksburg, Virginia, 1863",
+      "zh-HK": "1863年弗吉尼亞州弗雷德里克斯堡附近戰壕內的北軍",
+      "zh-CN": "1863年弗吉尼亚州弗雷德里克斯堡附近战壕内的北军"
+    },
+    "body": {
+      "en": "Look at the group facing the camera. Why might Civil War photographers have found it easier to record a pause than a battle in progress?",
+      "zh-HK": "留意面向鏡頭的士兵。美國內戰時期的攝影師為何較容易拍到休息的情景？",
+      "zh-CN": "留意面向镜头的士兵。美国内战时期的摄影师为何较容易拍到休息的情景？"
+    },
+    "src": "photos/united-states-3.jpg",
+    "width": 1404,
+    "height": 935,
+    "credit": "A. J. Russell",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Union_soldiers_entrenched_along_the_west_bank_of_the_Rappahannock_River_at_Fredericksburg%2C_Virginia_%28111-B-157%29.jpg"
+  },
+  {
+    "id": "united-states-4",
+    "unit": "united-states",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "A monument to the transcontinental railroad at Council Bluffs, Iowa",
+      "zh-HK": "艾奧瓦州康瑟爾布拉夫斯的橫貫大陸鐵路紀念碑",
+      "zh-CN": "艾奥瓦州康瑟尔布拉夫斯的横贯大陆铁路纪念碑"
+    },
+    "body": {
+      "en": "Why choose a giant railway spike as a symbol? What sources would restore the experiences of Chinese workers to the story of construction?",
+      "zh-HK": "為何用巨型道釘作為象徵？哪些史料能讓我們了解華工修築鐵路的經歷？",
+      "zh-CN": "为何用巨型道钉作为象征？哪些史料能让我们了解华工修筑铁路的经历？"
+    },
+    "src": "photos/united-states-4.jpg",
+    "width": 500,
+    "height": 664,
+    "credit": "Skiba, Justin M.",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Spike_monument_in_Council_Bluffs%2C_Iowa_-_the_Eastern_Terminus_of_the_Union_Pacific_Railroad.jpg"
+  },
+  {
+    "id": "united-states-5",
+    "unit": "united-states",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "Ellis Island in New York Harbor",
+      "zh-HK": "紐約港的埃利斯島",
+      "zh-CN": "纽约港的埃利斯岛"
+    },
+    "body": {
+      "en": "Trace the water separating the immigration station from the city. How could an island location help officials manage arrivals?",
+      "zh-HK": "看看入境檢查站與市區之間的水域。把檢查站設於島上，怎樣方便官員管理新來者？",
+      "zh-CN": "看看入境检查站与市区之间的水域。把检查站设于岛上，怎样方便官员管理新来者？"
+    },
+    "src": "photos/united-states-5.jpg",
+    "width": 1520,
+    "height": 888,
+    "credit": "Carol M. Highsmith",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg"
+  },
+  {
+    "id": "hong-kong-late-19th-1",
+    "unit": "hong-kong-late-19th",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "Possession Street meets Queen’s Road Central, Sheung Wan",
+      "zh-HK": "上環水坑口街與皇后大道中交界",
+      "zh-CN": "上环水坑口街与皇后大道中交界"
+    },
+    "body": {
+      "en": "The English street name recalls the British landing in 1841. What other history might a local Chinese place name preserve?",
+      "zh-HK": "英文街名紀念1841年英軍登陸。中文地名可能保留了哪些不同的地方記憶？",
+      "zh-CN": "英文街名纪念1841年英军登陆。中文地名可能保留了哪些不同的地方记忆？"
+    },
+    "src": "photos/hong-kong-late-19th-1.jpg",
+    "width": 500,
+    "height": 667,
+    "credit": "WIBEAN~commonswiki (attributed)",
+    "licence": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_SW_Possession_St.jpg"
+  },
+  {
+    "id": "hong-kong-late-19th-2",
+    "unit": "hong-kong-late-19th",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "The former Central Police Station parade ground at Tai Kwun",
+      "zh-HK": "大館前中區警署的檢閱廣場",
+      "zh-CN": "大馆前中区警署的检阅广场"
+    },
+    "body": {
+      "en": "Trace the buildings enclosing the open ground. How could the same space serve police drills in the past and public gatherings today?",
+      "zh-HK": "觀察環繞空地的建築物。同一地方怎樣由昔日警員操練的場地變成今天公眾聚會的空間？",
+      "zh-CN": "观察环绕空地的建筑物。同一地方怎样由昔日警员操练的场地变成今天公众聚会的空间？"
+    },
+    "src": "photos/hong-kong-late-19th-2.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "Wpcpey",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tai_Kwun_Parade_Ground_201806.jpg"
+  },
+  {
+    "id": "hong-kong-late-19th-3",
+    "unit": "hong-kong-late-19th",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "The entrance to Man Mo Temple, Hollywood Road",
+      "zh-HK": "荷李活道文武廟入口",
+      "zh-CN": "荷李活道文武庙入口"
+    },
+    "body": {
+      "en": "Read the characters over the doorway. What evidence from inside the temple could tell us about the merchants who supported it?",
+      "zh-HK": "讀出門額的文字。廟內哪些證據可讓我們認識曾經捐助廟宇的商人？",
+      "zh-CN": "读出门额的文字。庙内哪些证据可让我们认识曾经捐助庙宇的商人？"
+    },
+    "src": "photos/hong-kong-late-19th-3.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "Richard Mortel from Riyadh, Saudi Arabia",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg"
+  },
+  {
+    "id": "hong-kong-late-19th-4",
+    "unit": "hong-kong-late-19th",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "Two tracks at a passing loop on the Peak Tram line",
+      "zh-HK": "山頂纜車的會車路段",
+      "zh-CN": "山顶缆车的会车路段"
+    },
+    "body": {
+      "en": "Why do the rails divide here? Explain how a short stretch of extra track could keep journeys moving in both directions.",
+      "zh-HK": "路軌為何在這裏分開？試解釋加設一小段路軌怎樣讓上落兩車通行。",
+      "zh-CN": "路轨为何在这里分开？试解释加设一小段路轨怎样让上落两车通行。"
+    },
+    "src": "photos/hong-kong-late-19th-4.jpg",
+    "width": 500,
+    "height": 417,
+    "credit": "Anne and David",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong._Funicular_railway_to_Victoria_Peak._Passing_point.jpg"
+  },
+  {
+    "id": "hong-kong-late-19th-5",
+    "unit": "hong-kong-late-19th",
+    "grade": "s2",
+    "kind": "later",
+    "title": {
+      "en": "The tree-lined grounds of the Hong Kong Observatory",
+      "zh-HK": "林木環繞的香港天文台總部",
+      "zh-CN": "林木环绕的香港天文台总部"
+    },
+    "body": {
+      "en": "The Observatory began work in the nineteenth century. Why would observers record changes to nearby trees and buildings when comparing weather measurements?",
+      "zh-HK": "天文台在19世紀開始運作。比較歷年氣象數據時，為何要記錄附近樹木和建築物的變化？",
+      "zh-CN": "天文台在19世纪开始运作。比较历年气象数据时，为何要记录附近树木和建筑物的变化？"
+    },
+    "src": "photos/hong-kong-late-19th-5.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Lighthouse1971",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Observatory_Grounds.JPG"
+  },
+  {
+    "id": "two-world-wars-1",
+    "unit": "two-world-wars",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Lancashire Fusiliers in a trench on the Somme, 1 July 1916",
+      "zh-HK": "1916年7月1日索姆河戰壕內的英軍蘭開夏燧發槍團士兵",
+      "zh-CN": "1916年7月1日索姆河战壕内的英军兰开夏燧发枪团士兵"
+    },
+    "body": {
+      "en": "Notice the height of the trench walls and the distance between soldiers. How did a trench offer protection yet restrict movement?",
+      "zh-HK": "留意壕壁的高度和士兵之間的距離。戰壕怎樣既提供保護，又限制活動？",
+      "zh-CN": "留意壕壁的高度和士兵之间的距离。战壕怎样既提供保护，又限制活动？"
+    },
+    "src": "photos/two-world-wars-1.jpg",
+    "width": 500,
+    "height": 351,
+    "credit": "Ernest Brooks",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lancashire_Fusiliers_trench_Beaumont_Hamel_1916.jpg"
+  },
+  {
+    "id": "two-world-wars-2",
+    "unit": "two-world-wars",
+    "grade": "s3",
+    "kind": "later",
+    "title": {
+      "en": "The Hall of Mirrors at Versailles",
+      "zh-HK": "凡爾賽宮鏡廳",
+      "zh-CN": "凡尔赛宫镜厅"
+    },
+    "body": {
+      "en": "German unification was proclaimed here in 1871 and the peace treaty was signed here in 1919. How did the location add meaning to the second ceremony?",
+      "zh-HK": "1871年德意志帝國在此宣告成立，1919年各國又在此簽訂和約。選址為第二次儀式增添了甚麼意義？",
+      "zh-CN": "1871年德意志帝国在此宣告成立，1919年各国又在此签订和约。选址为第二次仪式增添了什么意义？"
+    },
+    "src": "photos/two-world-wars-2.jpg",
+    "width": 856,
+    "height": 1136,
+    "credit": "RyanMcK at English Wikipedia",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Versailleshallofmirrors.jpg"
+  },
+  {
+    "id": "two-world-wars-3",
+    "unit": "two-world-wars",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Smoke over Sihang Warehouse during the Battle of Shanghai, October 1937",
+      "zh-HK": "1937年10月淞滬會戰期間四行倉庫上空的濃煙",
+      "zh-CN": "1937年10月淞沪会战期间四行仓库上空的浓烟"
+    },
+    "body": {
+      "en": "Look at the river separating the camera from the warehouse. How could spectators across the water influence the publicity given to this battle?",
+      "zh-HK": "留意鏡頭與倉庫之間的河道。隔岸觀戰的人怎樣影響這場戰鬥的消息傳播？",
+      "zh-CN": "留意镜头与仓库之间的河道。隔岸观战的人怎样影响这场战斗的消息传播？"
+    },
+    "src": "photos/two-world-wars-3.jpg",
+    "width": 1020,
+    "height": 705,
+    "credit": "John Montgomery",
+    "licence": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sihangwarehouseburning.jpg"
+  },
+  {
+    "id": "two-world-wars-4",
+    "unit": "two-world-wars",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Londoners queuing for an air-raid shelter during the Second World War",
+      "zh-HK": "第二次世界大戰期間倫敦市民排隊進入防空洞",
+      "zh-CN": "第二次世界大战期间伦敦市民排队进入防空洞"
+    },
+    "body": {
+      "en": "Identify the bedding people have brought along. What does it suggest about how long they expected to stay underground?",
+      "zh-HK": "找出人們隨身攜帶的寢具。從中可推斷他們預計要在地底逗留多久？",
+      "zh-CN": "找出人们随身携带的寝具。从中可推断他们预计要在地底逗留多久？"
+    },
+    "src": "photos/two-world-wars-4.jpg",
+    "width": 500,
+    "height": 390,
+    "credit": "Press Agency photographer",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Britain%27s_Home_Front_1939_-_1945-_Civil_Defence_HU36144.jpg"
+  },
+  {
+    "id": "two-world-wars-5",
+    "unit": "two-world-wars",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Victory in Europe Day in London, 8 May 1945",
+      "zh-HK": "1945年5月8日倫敦慶祝歐戰勝利",
+      "zh-CN": "1945年5月8日伦敦庆祝欧战胜利"
+    },
+    "body": {
+      "en": "Compare the celebrations with the situation in Hong Kong that day. Why would a history of the world war need more than one date for victory?",
+      "zh-HK": "比較照片中的慶祝情景和香港當天的處境。為何記述世界大戰時要列出多個勝利日期？",
+      "zh-CN": "比较照片中的庆祝情景和香港当天的处境。为何记述世界大战时要列出多个胜利日期？"
+    },
+    "src": "photos/two-world-wars-5.jpg",
+    "width": 500,
+    "height": 356,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ve_Day_Celebrations_in_London%2C_8_May_1945_HU41808.jpg"
+  },
+  {
+    "id": "cold-war-1",
+    "unit": "cold-war",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "East German forces closing the Berlin border, 13 August 1961",
+      "zh-HK": "1961年8月13日東德部隊封鎖柏林邊界",
+      "zh-CN": "1961年8月13日东德部队封锁柏林边界"
+    },
+    "body": {
+      "en": "Look at the line of armed men before a permanent wall was in place. How could closing a street disrupt an ordinary working day?",
+      "zh-HK": "永久圍牆建成前，武裝人員已排成一列。封鎖一條街道會怎樣打亂市民一天的工作？",
+      "zh-CN": "永久围墙建成前，武装人员已排成一列。封锁一条街道会怎样打乱市民一天的工作？"
+    },
+    "src": "photos/cold-war-1.jpg",
+    "width": 773,
+    "height": 800,
+    "credit": "Bundesarchiv, Bild 183-85458-0002 / Junge, Peter Heinz / CC-BY-SA",
+    "licence": "CC BY-SA 3.0 DE",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-85458-0002%2C_Berlin%2C_Mauerbau%2C_Kampfgruppen_am_Brandenburger_Tor.jpg"
+  },
+  {
+    "id": "cold-war-2",
+    "unit": "cold-war",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Civilians fleeing south during the Korean War, 1950",
+      "zh-HK": "1950年韓戰期間向南逃難的平民",
+      "zh-CN": "1950年朝鲜战争期间向南逃难的平民"
+    },
+    "body": {
+      "en": "Which belongings could people take on foot? Explain why the movement of a front line could create shortages far from the fighting.",
+      "zh-HK": "徒步逃難的人能帶走哪些物品？戰線移動為何會使遠離戰場的地方也出現物資短缺？",
+      "zh-CN": "徒步逃难的人能带走哪些物品？战线移动为何会使远离战场的地方也出现物资短缺？"
+    },
+    "src": "photos/cold-war-2.jpg",
+    "width": 600,
+    "height": 434,
+    "credit": "U.S. Defense Department",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Korean_refugees_mid-1950.jpg"
+  },
+  {
+    "id": "cold-war-3",
+    "unit": "cold-war",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Helicopters landing during the evacuation of Saigon, 29 April 1975",
+      "zh-HK": "1975年4月29日西貢撤離行動中降落的直升機",
+      "zh-CN": "1975年4月29日西贡撤离行动中降落的直升机"
+    },
+    "body": {
+      "en": "Consider the photographer’s position behind a US Marine. What might an account by a Vietnamese family waiting to leave add?",
+      "zh-HK": "攝影者站在一名美國海軍陸戰隊員後方。一戶等候撤離的越南家庭的憶述可補充甚麼？",
+      "zh-CN": "摄影者站在一名美国海军陆战队员后方。一户等候撤离的越南家庭的忆述可补充什么？"
+    },
+    "src": "photos/cold-war-3.jpg",
+    "width": 616,
+    "height": 431,
+    "credit": "Dirck Halstead",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH-53_landing_at_Defense_Attach%C3%A9_Office_compound%2C_Operation_Frequent_Wind.jpg"
+  },
+  {
+    "id": "cold-war-4",
+    "unit": "cold-war",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Buzz Aldrin on the Moon, photographed by Neil Armstrong, July 1969",
+      "zh-HK": "1969年7月岩士唐在月球上拍攝的奧爾德林",
+      "zh-CN": "1969年7月阿姆斯特朗在月球上拍摄的奥尔德林"
+    },
+    "body": {
+      "en": "Look for a reflection in the visor. How could NASA use a photograph like this to demonstrate technological achievement during the Cold War?",
+      "zh-HK": "找出面罩上的倒影。冷戰期間，美國太空總署可怎樣利用這類照片展示科技成就？",
+      "zh-CN": "找出面罩上的倒影。冷战期间，美国国家航空航天局可怎样利用这类照片展示科技成就？"
+    },
+    "src": "photos/cold-war-4.jpg",
+    "width": 500,
+    "height": 600,
+    "credit": "Neil Armstrong",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903.jpg"
+  },
+  {
+    "id": "cold-war-5",
+    "unit": "cold-war",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Cars crossing from East to West Berlin, 10 November 1989",
+      "zh-HK": "1989年11月10日從東柏林駛往西柏林的汽車",
+      "zh-CN": "1989年11月10日从东柏林驶往西柏林的汽车"
+    },
+    "body": {
+      "en": "Compare the roadside crowd with the line of guards in August 1961. What had changed before Germany formally reunited?",
+      "zh-HK": "把路旁人群與1961年8月列隊的守衞比較。德國正式統一前，哪些情況已經改變？",
+      "zh-CN": "把路旁人群与1961年8月列队的守卫比较。德国正式统一前，哪些情况已经改变？"
+    },
+    "src": "photos/cold-war-5.jpg",
+    "width": 784,
+    "height": 490,
+    "credit": "Bundesarchiv, Bild 183-1989-1118-028 / CC-BY-SA 3.0",
+    "licence": "CC BY-SA 3.0 DE",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1118-028%2C_Berlin%2C_Grenz%C3%BCbergang_Bornholmer_Stra%C3%9Fe.jpg"
+  },
+  {
+    "id": "international-cooperation-1",
+    "unit": "international-cooperation",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "United Nations headquarters in New York, 2024",
+      "zh-HK": "2024年紐約聯合國總部",
+      "zh-CN": "2024年纽约联合国总部"
+    },
+    "body": {
+      "en": "Compare the tall Secretariat Building with the lower assembly building. How do the daily tasks of staff differ from meetings of national delegates?",
+      "zh-HK": "比較高聳的秘書處大樓與較矮的大會樓。職員的日常工作與各國代表開會有何分別？",
+      "zh-CN": "比较高耸的秘书处大楼与较矮的大会楼。职员的日常工作与各国代表开会有何分别？"
+    },
+    "src": "photos/international-cooperation-1.jpg",
+    "width": 1013,
+    "height": 874,
+    "credit": "LPulecio-WMF",
+    "licence": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN_HQ_NYC.jpg"
+  },
+  {
+    "id": "international-cooperation-2",
+    "unit": "international-cooperation",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "A UN peacekeeper at Sarajevo airport, 1992",
+      "zh-HK": "1992年薩拉熱窩機場的聯合國維和人員",
+      "zh-CN": "1992年萨拉热窝机场的联合国维和人员"
+    },
+    "body": {
+      "en": "Look behind the blue helmet at the transport aircraft. Why would keeping an airport open matter to civilians during a siege?",
+      "zh-HK": "看看藍色頭盔後面的運輸機。城市被圍困時，保持機場運作對平民有何重要性？",
+      "zh-CN": "看看蓝色头盔后面的运输机。城市被围困时，保持机场运作对平民有何重要性？"
+    },
+    "src": "photos/international-cooperation-2.jpg",
+    "width": 500,
+    "height": 334,
+    "credit": "Mikhail Evstafiev (Михаил Евстафьев)",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evstafiev-bosnia-sarajevo-un-holds-head.jpg"
+  },
+  {
+    "id": "international-cooperation-3",
+    "unit": "international-cooperation",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "A camp in Chad for refugees from Darfur, 2005",
+      "zh-HK": "2005年乍得境內收容達爾富爾難民的營地",
+      "zh-CN": "2005年乍得境内收容达尔富尔难民的营地"
+    },
+    "body": {
+      "en": "Look at the distance between shelters and the open ground. Where would you place water points to serve the camp, and what else would you need to know?",
+      "zh-HK": "觀察帳篷之間的距離和空地的位置。你會在哪裏設置供水點？還要知道哪些資料？",
+      "zh-CN": "观察帐篷之间的距离和空地的位置。你会在哪里设置供水点？还要知道哪些资料？"
+    },
+    "src": "photos/international-cooperation-3.jpg",
+    "width": 800,
+    "height": 600,
+    "credit": "Mark Knobil from Pittsburgh, usa",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darfur_refugee_camp_in_Chad.jpg"
+  },
+  {
+    "id": "international-cooperation-4",
+    "unit": "international-cooperation",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "The European Parliament in session, 2023",
+      "zh-HK": "2023年歐洲議會開會的情景",
+      "zh-CN": "2023年欧洲议会开会的情景"
+    },
+    "body": {
+      "en": "Follow the curved rows of seats. Would a seating plan organised by political group look different from one organised by nationality?",
+      "zh-HK": "沿着弧形座席觀察。按政治黨團和按國籍編排座位，結果會有何不同？",
+      "zh-CN": "沿着弧形座席观察。按政治党团和按国籍编排座位，结果会有何不同？"
+    },
+    "src": "photos/international-cooperation-4.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "© European Union 2023 – Source: EP",
+    "licence": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg"
+  },
+  {
+    "id": "international-cooperation-5",
+    "unit": "international-cooperation",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Small satellites released from the International Space Station, 2014",
+      "zh-HK": "2014年國際太空站釋放小型衞星",
+      "zh-CN": "2014年国际空间站释放小型卫星"
+    },
+    "body": {
+      "en": "Find the solar panels at the edge of the frame. What shared equipment could save a research team the cost of a separate launch?",
+      "zh-HK": "找出畫面邊緣的太陽能板。共用哪些設備可為研究團隊節省單獨發射的費用？",
+      "zh-CN": "找出画面边缘的太阳能板。共用哪些设备可为研究团队节省单独发射的费用？"
+    },
+    "src": "photos/international-cooperation-5.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "NASA",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NanoRacksCubeSatLaunch_ISS038-E-056389.jpg"
+  },
+  {
+    "id": "hong-kong-20th-century-1",
+    "unit": "hong-kong-20th-century",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Trams crossing the Bowrington Canal at Causeway Bay, 1920s",
+      "zh-HK": "1920年代電車駛過銅鑼灣鵝頸橋",
+      "zh-CN": "1920年代电车驶过铜锣湾鹅颈桥"
+    },
+    "body": {
+      "en": "The canal now lies beneath Canal Road. How did the bridge connect neighbourhoods before the channel was covered?",
+      "zh-HK": "這條水道現藏於堅拿道下。水道加蓋前，鵝頸橋怎樣連繫兩岸的社區？",
+      "zh-CN": "这条水道现藏于坚拿道下。水道加盖前，鹅颈桥怎样连系两岸的社区？"
+    },
+    "src": "photos/hong-kong-20th-century-1.jpg",
+    "width": 500,
+    "height": 383,
+    "credit": "Hong Kong Museum of History / Wrightbus, Iflwlou",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canal_1920s.jpg"
+  },
+  {
+    "id": "hong-kong-20th-century-2",
+    "unit": "hong-kong-20th-century",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Japanese artillery during the Battle of Hong Kong, December 1941",
+      "zh-HK": "1941年12月香港保衞戰期間的日軍炮兵",
+      "zh-CN": "1941年12月香港保卫战期间的日军炮兵"
+    },
+    "body": {
+      "en": "Observe the gun crew and the slope. What map information would help establish which parts of the city were within range?",
+      "zh-HK": "觀察炮手和山坡。地圖上哪些資料有助判斷市區哪些地方在射程之內？",
+      "zh-CN": "观察炮手和山坡。地图上哪些资料有助判断市区哪些地方在射程之内？"
+    },
+    "src": "photos/hong-kong-20th-century-2.jpg",
+    "width": 500,
+    "height": 667,
+    "credit": "Veterans of Foreign Wars",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Artillery_Firing_at_Hong_Kong%2C_WWII.JPG"
+  },
+  {
+    "id": "hong-kong-20th-century-3",
+    "unit": "hong-kong-20th-century",
+    "grade": "s3",
+    "kind": "later",
+    "title": {
+      "en": "Housing blocks in Shek Kip Mei, 2009",
+      "zh-HK": "2009年石硤尾的住宅樓宇",
+      "zh-CN": "2009年石硖尾的住宅楼宇"
+    },
+    "body": {
+      "en": "Compare the height and spacing of the blocks. Why would a photograph of the first resettlement estates also be needed to study rehousing after the 1953 fire?",
+      "zh-HK": "比較各座樓宇的高度和間距。研究1953年大火後的安置工作，為何還要參考首批徙置區的照片？",
+      "zh-CN": "比较各座楼宇的高度和间距。研究1953年大火后的安置工作，为何还要参考首批徙置区的照片？"
+    },
+    "src": "photos/hong-kong-20th-century-3.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Wing1990hk",
+    "licence": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shek_Kip_Mei_Buildings_2009.jpg"
+  },
+  {
+    "id": "hong-kong-20th-century-4",
+    "unit": "hong-kong-20th-century",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Hong Kong International Airport at Chek Lap Kok from the air, 2010",
+      "zh-HK": "2010年從空中俯瞰赤鱲角香港國際機場",
+      "zh-CN": "2010年从空中俯瞰赤鱲角香港国际机场"
+    },
+    "body": {
+      "en": "Trace the coastline around the runways. How did building on reclaimed land change the space available for airport operations?",
+      "zh-HK": "沿跑道外圍找出海岸線。填海建機場怎樣改變機場可使用的空間？",
+      "zh-CN": "沿跑道外围找出海岸线。填海建机场怎样改变机场可使用的空间？"
+    },
+    "src": "photos/hong-kong-20th-century-4.jpg",
+    "width": 960,
+    "height": 640,
+    "credit": "Wylkie Chan",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bird%27s_eye_view_of_Hong_Kong_International_Airport.JPG"
+  },
+  {
+    "id": "hong-kong-20th-century-5",
+    "unit": "hong-kong-20th-century",
+    "grade": "s3",
+    "kind": "archive",
+    "title": {
+      "en": "Kai Tak Airport, Kowloon, 2 July 1998",
+      "zh-HK": "1998年7月2日九龍啟德機場",
+      "zh-CN": "1998年7月2日九龙启德机场"
+    },
+    "body": {
+      "en": "This photograph was taken days before the airport closed. Compare the nearby buildings and hills with the setting at Chek Lap Kok.",
+      "zh-HK": "拍照後數天機場便關閉。試把附近的樓宇和山勢與赤鱲角機場的環境比較。",
+      "zh-CN": "拍照后数天机场便关闭。试把附近的楼宇和山势与赤鱲角机场的环境比较。"
+    },
+    "src": "photos/hong-kong-20th-century-5.jpg",
+    "width": 600,
+    "height": 400,
+    "credit": "Sl",
+    "licence": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kai-tak-1.jpg"
+  },
+  {
+    "id": "origins-1",
+    "unit": "origins",
+    "grade": "s4",
+    "kind": "later",
+    "title": {
+      "en": "An irrigation channel above Machico, Madeira",
+      "zh-HK": "馬德拉島馬希庫的山坡水渠",
+      "zh-CN": "马德拉岛马希库的山坡水渠"
+    },
+    "body": {
+      "en": "Trace the channel across the slope. Why did the expansion of sugar growing require control of water as well as land?",
+      "zh-HK": "沿着山坡找出水渠的走向。蔗糖生產擴大時，為何除了土地，還要掌握水源？",
+      "zh-CN": "沿着山坡找出水渠的走向。蔗糖生产扩大时，为何除了土地，还要掌握水源？"
+    },
+    "src": "photos/origins-1.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "ManfredHugh",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Levada_at_Machico.jpg"
+  },
+  {
+    "id": "origins-2",
+    "unit": "origins",
+    "grade": "s4",
+    "kind": "later",
+    "title": {
+      "en": "The Assembly Room in Independence Hall, Philadelphia",
+      "zh-HK": "費城獨立廳的議事室",
+      "zh-CN": "费城独立厅的议事室"
+    },
+    "body": {
+      "en": "Delegates met here in 1787 to draft the US Constitution. Whose voices would be missing if we relied on the delegates’ records alone?",
+      "zh-HK": "1787年，各州代表在此起草美國憲法。若只讀代表留下的紀錄，會忽略哪些人的聲音？",
+      "zh-CN": "1787年，各州代表在此起草美国宪法。若只读代表留下的记录，会忽略哪些人的声音？"
+    },
+    "src": "photos/origins-2.jpg",
+    "width": 500,
+    "height": 300,
+    "credit": "xiquinhosilva",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assembly_Room%2C_Independence_Hall%2C_Philadelphia.jpg"
+  },
+  {
+    "id": "origins-3",
+    "unit": "origins",
+    "grade": "s4",
+    "kind": "later",
+    "title": {
+      "en": "The Apprentice House at Quarry Bank Mill, England",
+      "zh-HK": "英格蘭夸里班克紡織廠的學徒宿舍",
+      "zh-CN": "英格兰夸里班克纺织厂的学徒宿舍"
+    },
+    "body": {
+      "en": "Children recruited from workhouses lived here. How might living in mill housing have affected their freedom to leave a job?",
+      "zh-HK": "紡織廠從濟貧院招收的兒童住在這裏。工作和住宿都由廠方安排，會怎樣影響他們離職的自由？",
+      "zh-CN": "纺织厂从济贫院招收的儿童住在这里。工作和住宿都由厂方安排，会怎样影响他们离职的自由？"
+    },
+    "src": "photos/origins-3.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Peter Fuller",
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apprentice_House%2C_Quarry_Bank_Mill_-_geograph.org.uk_-_734182.jpg"
+  },
+  {
+    "id": "origins-4",
+    "unit": "origins",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Five Japanese girls sent to study in the United States, 1871",
+      "zh-HK": "1871年日本派往美國留學的五名女學生",
+      "zh-CN": "1871年日本派往美国留学的五名女学生"
+    },
+    "body": {
+      "en": "Tsuda Umeko sits second from the right. Why would a historian of girls’ education also look for enrolment figures in Japan?",
+      "zh-HK": "右二是津田梅子。要研究當時日本女子受教育的情況，為何還須查考國內的入學人數？",
+      "zh-CN": "右二是津田梅子。要研究当时日本女子受教育的情况，为何还须查考国内的入学人数？"
+    },
+    "src": "photos/origins-4.jpg",
+    "width": 500,
+    "height": 629,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_female_study-abroad_students.jpg"
+  },
+  {
+    "id": "origins-5",
+    "unit": "origins",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "A Force Publique parade at Boma, Congo Free State, 1899",
+      "zh-HK": "1899年剛果自由邦的武裝部隊在博馬接受檢閱",
+      "zh-CN": "1899年刚果自由邦的武装部队在博马接受检阅"
+    },
+    "body": {
+      "en": "Compare the positions of the officers and the ranks. How could a small colonial administration project power over a vast area?",
+      "zh-HK": "比較軍官與士兵所站的位置。殖民地官員人數有限，怎樣藉軍隊把權力伸展至廣大地區？",
+      "zh-CN": "比较军官与士兵所站的位置。殖民地官员人数有限，怎样藉军队把权力伸展至广大地区？"
+    },
+    "src": "photos/origins-5.jpg",
+    "width": 500,
+    "height": 380,
+    "credit": "Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:196_Boma._-_La_revu.jpg"
+  },
+  {
+    "id": "civic-1",
+    "unit": "civic",
+    "grade": "s4",
+    "kind": "later",
+    "title": {
+      "en": "Tung Wah Hospital on Po Yan Street, Sheung Wan",
+      "zh-HK": "上環普仁街的東華醫院",
+      "zh-CN": "上环普仁街的东华医院"
+    },
+    "body": {
+      "en": "Look at the street decorations. Why might organising public ceremonies have helped the hospital’s directors become spokesmen for local residents?",
+      "zh-HK": "留意街上的彩飾。醫院總理參與籌辦社區慶典，怎樣有助他們代表街坊發言？",
+      "zh-CN": "留意街上的彩饰。医院总理参与筹办社区庆典，怎样有助他们代表街坊发言？"
+    },
+    "src": "photos/civic-1.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "COPYCAT~commonswiki (attributed)",
+    "licence": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HKSW_TungWahHospital_60408_1.jpg"
+  },
+  {
+    "id": "civic-2",
+    "unit": "civic",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Japanese prisoners awaiting transfer to Stanley Prison, 29 September 1945",
+      "zh-HK": "1945年9月29日等候押往赤柱監獄的日籍囚犯",
+      "zh-CN": "1945年9月29日等候押往赤柱监狱的日籍囚犯"
+    },
+    "body": {
+      "en": "Who appears to control movement in this scene? Explain why the surrender and the return of civilian government were separate stages.",
+      "zh-HK": "從人物的排列看，誰在控制人員的行動？試解釋日軍投降和恢復文官政府為何分屬兩個階段。",
+      "zh-CN": "从人物的排列看，谁在控制人员的行动？试解释日军投降和恢复文官政府为何分属两个阶段。"
+    },
+    "src": "photos/civic-2.jpg",
+    "width": 500,
+    "height": 402,
+    "credit": "Watson R (Sergeant), No 9 Army Film & Photographic Unit",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JapaneseWarCriminalsHK.jpg"
+  },
+  {
+    "id": "civic-3",
+    "unit": "civic",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Demonstrators near the Bank of China, Hong Kong, 20 May 1967",
+      "zh-HK": "1967年5月20日香港中國銀行附近的示威者",
+      "zh-CN": "1967年5月20日香港中国银行附近的示威者"
+    },
+    "body": {
+      "en": "Notice the camera’s elevated position. What could a photographer above the crowd record, and what would require interviews?",
+      "zh-HK": "相機從高處俯拍。攝影者能記下人群的哪些特徵？哪些問題須訪問在場者才可解答？",
+      "zh-CN": "相机从高处俯拍。摄影者能记下人群的哪些特征？哪些问题须访问在场者才可解答？"
+    },
+    "src": "photos/civic-3.jpg",
+    "width": 500,
+    "height": 296,
+    "credit": "Roger W",
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-05-20_The_1967_Hong_Kong_riot.jpg"
+  },
+  {
+    "id": "civic-4",
+    "unit": "civic",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "A meeting room in Hong Kong’s former Legislative Council Building, 2007",
+      "zh-HK": "2007年香港舊立法會大樓的會議室",
+      "zh-CN": "2007年香港旧立法会大楼的会议室"
+    },
+    "body": {
+      "en": "The seats face a common table. What election records would tell us whether the people occupying them represented equal numbers of voters?",
+      "zh-HK": "座位朝向中央的會議桌。要查明各議員代表的選民人數是否相若，須參考哪些選舉資料？",
+      "zh-CN": "座位朝向中央的会议桌。要查明各议员代表的选民人数是否相若，须参考哪些选举资料？"
+    },
+    "src": "photos/civic-4.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "WiNG",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HKLCB_ConferenceRoomA.jpg"
+  },
+  {
+    "id": "civic-5",
+    "unit": "civic",
+    "grade": "s4",
+    "kind": "later",
+    "title": {
+      "en": "The colonnade of the former Supreme Court, Hong Kong",
+      "zh-HK": "香港舊最高法院大樓的柱廊",
+      "zh-CN": "香港旧最高法院大楼的柱廊"
+    },
+    "body": {
+      "en": "The building later housed the legislature and then the Court of Final Appeal. Why is a familiar façade weak evidence of continuity in law?",
+      "zh-HK": "大樓先後用作立法機關和終審法院的所在地。為何單憑外牆依舊，難以判斷法律有否延續？",
+      "zh-CN": "大楼先后用作立法机关和终审法院的所在地。为何单凭外墙依旧，难以判断法律有否延续？"
+    },
+    "src": "photos/civic-5.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Odessa3",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Legislative_Council_building.JPG"
+  },
+  {
+    "id": "housing-1",
+    "unit": "housing",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Tracks at the Kowloon–Canton Railway terminus, Tsim Sha Tsui, 1916",
+      "zh-HK": "1916年九廣鐵路尖沙咀總站的路軌",
+      "zh-CN": "1916年九广铁路尖沙咀总站的路轨"
+    },
+    "body": {
+      "en": "Follow the tracks to the waterfront. How might the distance between train and ship affect the cost of moving goods?",
+      "zh-HK": "沿着路軌望向海旁。火車與輪船之間的距離怎樣影響貨物轉運的成本？",
+      "zh-CN": "沿着路轨望向海旁。火车与轮船之间的距离怎样影响货物转运的成本？"
+    },
+    "src": "photos/housing-1.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "User Wrightbus on zh.wikipedia",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kcr_tst_1916.jpg"
+  },
+  {
+    "id": "housing-2",
+    "unit": "housing",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Chai Wan Factory Estate before conversion, 2012",
+      "zh-HK": "2012年改建前的柴灣工廠邨大廈",
+      "zh-CN": "2012年改建前的柴湾工厂邨大厦"
+    },
+    "body": {
+      "en": "The rows of small units once housed separate workshops. Why might tracing the origin of a garment involve several firms?",
+      "zh-HK": "一排排小單位曾供不同工場使用。為何追查一件成衣的產地，可能要查閱多家工場的紀錄？",
+      "zh-CN": "一排排小单位曾供不同工场使用。为何追查一件成衣的产地，可能要查阅多家工场的记录？"
+    },
+    "src": "photos/housing-2.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "Mk2010",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chai_Wan_Factory_Estate_%28Hong_Kong%29.jpg"
+  },
+  {
+    "id": "housing-3",
+    "unit": "housing",
+    "grade": "s4",
+    "kind": "later",
+    "title": {
+      "en": "Mei Ho House at Shek Kip Mei before conversion, 2007",
+      "zh-HK": "2007年改建前的石硤尾美荷樓",
+      "zh-CN": "2007年改建前的石硖尾美荷楼"
+    },
+    "body": {
+      "en": "Trace the two wings and the block joining them. Where could shared facilities serve residents of both wings?",
+      "zh-HK": "找出兩翼及連接兩翼的部分。共用設施設在哪裏最方便兩邊住戶？",
+      "zh-CN": "找出两翼及连接两翼的部分。共用设施设在哪里最方便两边住户？"
+    },
+    "src": "photos/housing-3.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "WiNG",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_MeiHoHouse2007.jpg"
+  },
+  {
+    "id": "housing-4",
+    "unit": "housing",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "A northbound electric train passing the old Tai Po Market station, 1993",
+      "zh-HK": "1993年駛經舊大埔墟站的北行電氣化列車",
+      "zh-CN": "1993年驶经旧大埔墟站的北行电气化列车"
+    },
+    "body": {
+      "en": "Locate the high-rise blocks beside the line. What timetable evidence would help test whether new town residents could commute to Kowloon?",
+      "zh-HK": "找出鐵路旁的高樓。要判斷新市鎮居民能否每天往返九龍上班，可查閱時間表中的哪些資料？",
+      "zh-CN": "找出铁路旁的高楼。要判断新市镇居民能否每天往返九龙上班，可查阅时间表中的哪些资料？"
+    },
+    "src": "photos/housing-4.jpg",
+    "width": 500,
+    "height": 352,
+    "credit": "Bahnfrend",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KCRC_Metro_Cammell_train%2C_1993.JPG"
+  },
+  {
+    "id": "housing-5",
+    "unit": "housing",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "A studio portrait of Hong Kong screen star Julie Yeh Feng, before 1960",
+      "zh-HK": "1960年以前香港影星葉楓的肖像照",
+      "zh-CN": "1960年以前香港影星叶枫的肖像照"
+    },
+    "body": {
+      "en": "Consider the pose and lighting. How could a studio sell the same star image to Cantonese and Mandarin speakers overseas?",
+      "zh-HK": "留意姿勢和燈光。電影公司可以怎樣利用同一明星形象，吸引海外說粵語和國語的觀眾？",
+      "zh-CN": "留意姿势和灯光。电影公司可以怎样利用同一明星形象，吸引海外说粤语和国语的观众？"
+    },
+    "src": "photos/housing-5.jpg",
+    "width": 500,
+    "height": 675,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Julie_Yeh_Feng.jpg"
+  },
+  {
+    "id": "republic-1",
+    "unit": "republic",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Opening of the Qing Consultative Council, 3 October 1910",
+      "zh-HK": "1910年10月3日清廷資政院開院",
+      "zh-CN": "1910年10月3日清廷资政院开院"
+    },
+    "body": {
+      "en": "Study the formal group portrait. What rules on membership would reveal how much influence voters had over the council?",
+      "zh-HK": "觀察這幀正式合照。要判斷選民對資政院有多大影響力，須查閱哪些議員產生辦法？",
+      "zh-CN": "观察这帧正式合照。要判断选民对资政院有多大影响力，须查阅哪些议员产生办法？"
+    },
+    "src": "photos/republic-1.jpg",
+    "width": 500,
+    "height": 261,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zizhengyuan.jpg"
+  },
+  {
+    "id": "republic-2",
+    "unit": "republic",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Song Jiaoren, an advocate of cabinet government",
+      "zh-HK": "主張實行政黨內閣制的宋教仁",
+      "zh-CN": "主张实行政党内阁制的宋教仁"
+    },
+    "body": {
+      "en": "After his party’s electoral success, Song hoped to form a cabinet. Why did the power to appoint ministers matter as much as the vote?",
+      "zh-HK": "國民黨在國會選舉中勝出後，宋教仁有意組閣。為何任命閣員的權力與選舉結果同樣重要？",
+      "zh-CN": "国民党在国会选举中胜出后，宋教仁有意组阁。为何任命阁员的权力与选举结果同样重要？"
+    },
+    "src": "photos/republic-2.jpg",
+    "width": 500,
+    "height": 734,
+    "credit": "Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sung_Chiao-jen.jpg"
+  },
+  {
+    "id": "republic-3",
+    "unit": "republic",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Students from Tsinghua under arrest in Beijing, 4 June 1919",
+      "zh-HK": "1919年6月4日在北京被捕的清華學生",
+      "zh-CN": "1919年6月4日在北京被捕的清华学生"
+    },
+    "body": {
+      "en": "The arrests came a month after the May Fourth demonstration. What can the street scene tell us about the duration and reach of the protests?",
+      "zh-HK": "拘捕行動距五四示威已有一個月。這幅街景有助我們判斷抗議持續了多久？能否反映運動波及的範圍？",
+      "zh-CN": "拘捕行动距五四示威已有一个月。这幅街景有助我们判断抗议持续了多久？能否反映运动波及的范围？"
+    },
+    "src": "photos/republic-3.jpg",
+    "width": 500,
+    "height": 390,
+    "credit": "Sidney David Gamble",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arrested_Students_Going_to_Jail.jpg"
+  },
+  {
+    "id": "republic-4",
+    "unit": "republic",
+    "grade": "s4",
+    "kind": "compare",
+    "title": {
+      "en": "The old library at Tsinghua University, Beijing, 2015",
+      "zh-HK": "2015年北京清華大學舊圖書館",
+      "zh-CN": "2015年北京清华大学旧图书馆"
+    },
+    "body": {
+      "en": "Compare the resources implied by this building with the needs of a village literacy class. Why might a history based on surviving campuses overlook rural education?",
+      "zh-HK": "比較興建這座圖書館和開辦鄉村識字班所需的資源。只研究留存至今的校舍，為何容易忽略農村教育？",
+      "zh-CN": "比较兴建这座图书馆和开办乡村识字班所需的资源。只研究留存至今的校舍，为何容易忽略农村教育？"
+    },
+    "src": "photos/republic-4.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "そらみみ (Soramimi)",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_library_of_Tsinghua_University.JPG"
+  },
+  {
+    "id": "republic-5",
+    "unit": "republic",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Chiang Kai-shek inspecting troops in straw sandals, 1945",
+      "zh-HK": "1945年蔣介石視察穿草鞋的部隊",
+      "zh-CN": "1945年蒋介石视察穿草鞋的部队"
+    },
+    "body": {
+      "en": "Notice the soldiers’ footwear. What pay and price records would help establish whether inflation later worsened supply problems?",
+      "zh-HK": "留意士兵的鞋履。要查明後來的通脹有否加劇補給困難，可參考哪些軍餉和物價紀錄？",
+      "zh-CN": "留意士兵的鞋履。要查明后来的通胀有否加剧补给困难，可参考哪些军饷和物价记录？"
+    },
+    "src": "photos/republic-5.jpg",
+    "width": 500,
+    "height": 307,
+    "credit": "ROC government",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1945_Chiang_Kai-shek_inspected_Chinese_soldiers_with_shoes_made_of_straw.jpg"
+  },
+  {
+    "id": "mao-1",
+    "unit": "mao",
+    "grade": "s4",
+    "kind": "later",
+    "title": {
+      "en": "Offices of the CPPCC National Committee, Beijing, 2011",
+      "zh-HK": "2011年北京全國政協辦公大樓",
+      "zh-CN": "2011年北京全国政协办公大楼"
+    },
+    "body": {
+      "en": "The emblem identifies a national institution. Which articles of the 1954 Constitution would help distinguish consultation from lawmaking?",
+      "zh-HK": "徽號標示這是全國性機構。查閱1954年憲法中哪些有關職權的條文，有助區分政治協商和立法？",
+      "zh-CN": "徽号标示这是全国性机构。查阅1954年宪法中哪些有关职权的条文，有助区分政治协商和立法？"
+    },
+    "src": "photos/mao-1.jpg",
+    "width": 500,
+    "height": 344,
+    "credit": "高晶 at Chinese Wikipedia",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_People%27s_Political_Consultative_Conference.jpg"
+  },
+  {
+    "id": "mao-2",
+    "unit": "mao",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "The first vehicles from Changchun’s First Automobile Works, 1956",
+      "zh-HK": "1956年長春第一汽車製造廠首批出廠的汽車",
+      "zh-CN": "1956年长春第一汽车制造厂首批出厂的汽车"
+    },
+    "body": {
+      "en": "Notice the crowd gathered for the occasion. Why might the launch of a truck receive more publicity than an increase in cloth output?",
+      "zh-HK": "留意圍觀的人群。為何載重汽車出廠可能比棉布增產得到更多宣傳？",
+      "zh-CN": "留意围观的人群。为何载重汽车出厂可能比棉布增产得到更多宣传？"
+    },
+    "src": "photos/mao-2.jpg",
+    "width": 500,
+    "height": 648,
+    "credit": "袁苓",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_people%27s_pride.jpg"
+  },
+  {
+    "id": "mao-3",
+    "unit": "mao",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "An official portrait of Mao Zedong, 1950",
+      "zh-HK": "1950年的毛澤東標準像",
+      "zh-CN": "1950年的毛泽东标准像"
+    },
+    "body": {
+      "en": "Consider the purpose of a standard portrait. To trace changes in Mao’s views in 1957, which two versions of his speech could you compare?",
+      "zh-HK": "標準像有甚麼用途？若要追查毛澤東在1957年言論的變化，可比較他講話的哪兩個版本？",
+      "zh-CN": "标准像有什么用途？若要追查毛泽东在1957年言论的变化，可比较他讲话的哪两个版本？"
+    },
+    "src": "photos/mao-3.jpg",
+    "width": 500,
+    "height": 675,
+    "credit": "Chen Zhengqing (1917–1966)",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950_Portrait_%283x4_cropped%29%282%29.jpg"
+  },
+  {
+    "id": "mao-4",
+    "unit": "mao",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Communal dining in a 1959 anniversary collection",
+      "zh-HK": "1959年國慶紀念畫冊中的集體用膳場面",
+      "zh-CN": "1959年国庆纪念画册中的集体用膳场面"
+    },
+    "body": {
+      "en": "Look at the people and bowls around each table. Why would an anniversary editor select this scene, and what could grain records add?",
+      "zh-HK": "留意圍桌用膳的人和碗。國慶畫冊的編者為何選用此圖？糧食收支紀錄能補充甚麼？",
+      "zh-CN": "留意围桌用膳的人和碗。国庆画册的编者为何选用此图？粮食收支记录能补充什么？"
+    },
+    "src": "photos/mao-4.jpg",
+    "width": 500,
+    "height": 388,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:People%27s_commune_canteen2.jpg"
+  },
+  {
+    "id": "mao-5",
+    "unit": "mao",
+    "grade": "s4",
+    "kind": "later",
+    "title": {
+      "en": "The west gate of Peking University, 2008",
+      "zh-HK": "2008年北京大學西門",
+      "zh-CN": "2008年北京大学西门"
+    },
+    "body": {
+      "en": "Two cohorts passed through these gates under different admissions systems. How would a recommendation and an examination favour different candidates?",
+      "zh-HK": "不同年代的學生經不同途徑入學。推薦和考試兩種制度分別對哪些考生較有利？",
+      "zh-CN": "不同年代的学生经不同途径入学。推荐和考试两种制度分别对哪些考生较有利？"
+    },
+    "src": "photos/mao-5.jpg",
+    "width": 500,
+    "height": 332,
+    "credit": "galaygobi",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PekingUniversityPic6.jpg"
+  },
+  {
+    "id": "reform-1",
+    "unit": "reform",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Deng Xiaoping with Jimmy Carter in Washington, 29 January 1979",
+      "zh-HK": "1979年1月29日鄧小平與卡達在華盛頓",
+      "zh-CN": "1979年1月29日邓小平与卡特在华盛顿"
+    },
+    "body": {
+      "en": "The welcome followed the establishment of diplomatic relations that month. What further evidence could show whether Chinese factories gained access to US technology?",
+      "zh-HK": "兩國在當月建交。除了歡迎儀式的照片，還有甚麼證據可顯示中國工廠能否引進美國技術？",
+      "zh-CN": "两国在当月建交。除了欢迎仪式的照片，还有什么证据可显示中国工厂能否引进美国技术？"
+    },
+    "src": "photos/reform-1.jpg",
+    "width": 500,
+    "height": 395,
+    "credit": "Unknown author or not provided",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored.jpg"
+  },
+  {
+    "id": "reform-2",
+    "unit": "reform",
+    "grade": "s4",
+    "kind": "compare",
+    "title": {
+      "en": "A Hani farmer in Yunnan, 2007",
+      "zh-HK": "2007年雲南一名哈尼族農民",
+      "zh-CN": "2007年云南一名哈尼族农民"
+    },
+    "body": {
+      "en": "Look at the load carried by hand. Why might household incentives have different effects here and on a mechanised plain?",
+      "zh-HK": "留意農民肩上的擔子。家庭承包帶來的生產誘因，在這裏和農業機械化的平原地區，成效為何可能不同？",
+      "zh-CN": "留意农民肩上的担子。家庭承包带来的生产诱因，在这里和农业机械化的平原地区，成效为何可能不同？"
+    },
+    "src": "photos/reform-2.jpg",
+    "width": 500,
+    "height": 335,
+    "credit": "Takeaway",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuanyang_hani_farmer.jpg"
+  },
+  {
+    "id": "reform-3",
+    "unit": "reform",
+    "grade": "s4",
+    "kind": "compare",
+    "title": {
+      "en": "An electronics assembly line in Shenzhen, 2005",
+      "zh-HK": "2005年深圳電子廠的裝配線",
+      "zh-CN": "2005年深圳电子厂的装配线"
+    },
+    "body": {
+      "en": "Workers sit close together at separate stations. How could dividing tasks help a factory meet a large export order?",
+      "zh-HK": "工人並排坐在各自的工位上。分工怎樣幫助廠方完成大批出口訂單？",
+      "zh-CN": "工人并排坐在各自的工位上。分工怎样帮助厂方完成大批出口订单？"
+    },
+    "src": "photos/reform-3.jpg",
+    "width": 500,
+    "height": 274,
+    "credit": "Steve Jurvetson from Menlo Park, USA",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electronics_factory_in_Shenzhen.jpg"
+  },
+  {
+    "id": "reform-4",
+    "unit": "reform",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Steel ingots at Anshan, 1962",
+      "zh-HK": "1962年鞍鋼生產的鋼錠",
+      "zh-CN": "1962年鞍钢生产的钢锭"
+    },
+    "body": {
+      "en": "The photograph predates the dual-track price system. How could two physically identical ingots fetch different prices during the reforms of the 1980s?",
+      "zh-HK": "照片攝於價格雙軌制推行之前。到1980年代改革時，兩塊相同的鋼錠為何可以有不同售價？",
+      "zh-CN": "照片摄于价格双轨制推行之前。到1980年代改革时，两块相同的钢锭为何可以有不同售价？"
+    },
+    "src": "photos/reform-4.jpg",
+    "width": 500,
+    "height": 260,
+    "credit": "《人民画报》",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1962-04_1962%E5%B9%B4_%E9%9E%8D%E5%B1%B1%E9%92%A2%E9%93%81_%E5%A4%A7%E9%92%A2%E9%94%AD.jpg"
+  },
+  {
+    "id": "reform-5",
+    "unit": "reform",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Richard Nixon greets Zhou Enlai in Beijing, 21 February 1972",
+      "zh-HK": "1972年2月21日尼克遜在北京與周恩來握手",
+      "zh-CN": "1972年2月21日尼克松在北京与周恩来握手"
+    },
+    "body": {
+      "en": "The handshake took place seven years before formal diplomatic relations began. Why might both governments have wanted this encounter photographed?",
+      "zh-HK": "兩國正式建交前七年，兩人已在北京握手。為何雙方政府都可能希望傳媒拍下這一刻？",
+      "zh-CN": "两国正式建交前七年，两人已在北京握手。为何双方政府都可能希望传媒拍下这一刻？"
+    },
+    "src": "photos/reform-5.jpg",
+    "width": 500,
+    "height": 328,
+    "credit": "Nixon White House Photo Office / US National Archives",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Premier_Chou_En-Lai_Shake_Hands_at_the_Nixons%27_Arrival_in_Peking%2C_China_-_DPLA_-_315dbcc0e8b46e1bc678fde12bef9eb8.jpg"
+  },
+  {
+    "id": "japan-1",
+    "unit": "japan",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "A crowd in Tokyo’s Hibiya Park, 5 September 1905",
+      "zh-HK": "1905年9月5日東京日比谷公園的人群",
+      "zh-CN": "1905年9月5日东京日比谷公园的人群"
+    },
+    "body": {
+      "en": "The Portsmouth settlement brought Japan no indemnity. What evidence beyond the size of this crowd would establish how widely the terms were opposed?",
+      "zh-HK": "《樸次茅斯條約》沒有給日本帶來賠款。除了集會人數，還有甚麼證據可反映反對和約的民意有多廣泛？",
+      "zh-CN": "《朴次茅斯条约》没有给日本带来赔款。除了集会人数，还有什么证据可反映反对和约的民意有多广泛？"
+    },
+    "src": "photos/japan-1.jpg",
+    "width": 500,
+    "height": 348,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hibiya_Incendiary_Incident1.JPG"
+  },
+  {
+    "id": "japan-2",
+    "unit": "japan",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Inside the Tomioka Silk Mill during the Meiji era",
+      "zh-HK": "明治時期的富岡製絲場內部",
+      "zh-CN": "明治时期的富冈制丝场内部"
+    },
+    "body": {
+      "en": "Study the spacing of the machines and the long roof supports. How might supervision of work here differ from silk reeling at home?",
+      "zh-HK": "觀察機器的間距和支撐屋頂的長排樑柱。在這裏監督生產，與在家繅絲有何分別？",
+      "zh-CN": "观察机器的间距和支撑屋顶的长排梁柱。在这里监督生产，与在家缫丝有何分别？"
+    },
+    "src": "photos/japan-2.jpg",
+    "width": 500,
+    "height": 381,
+    "credit": "宮内省 · Imperial Household Ministry",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_Tomioka_Silk_Mill.JPG"
+  },
+  {
+    "id": "japan-3",
+    "unit": "japan",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Delegations at the Washington Conference, 1921–1922",
+      "zh-HK": "1921至1922年華盛頓會議的各國代表",
+      "zh-CN": "1921至1922年华盛顿会议的各国代表"
+    },
+    "body": {
+      "en": "Count the groups seated around the tables. Why did the agreements on naval strength and on China have different lists of signatories?",
+      "zh-HK": "看看會議桌旁有多少組代表。限制海軍軍備和處理中國問題的條約，為何各有不同的簽署國？",
+      "zh-CN": "看看会议桌旁有多少组代表。限制海军军备和处理中国问题的条约，为何各有不同的签署国？"
+    },
+    "src": "photos/japan-3.jpg",
+    "width": 500,
+    "height": 366,
+    "credit": "Harris & Ewing, photographer",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Conference_on_Limitation_of_Armaments%2C_Washington%2C_D.C..jpg"
+  },
+  {
+    "id": "japan-4",
+    "unit": "japan",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "Rebel troops in central Tokyo during the February 26 Incident, 1936",
+      "zh-HK": "1936年二二六事件期間東京市中心的叛軍",
+      "zh-CN": "1936年二二六事件期间东京市中心的叛军"
+    },
+    "body": {
+      "en": "Soldiers occupy a snowy street near the seat of government. What orders would you need to see before concluding that the army leadership supported them?",
+      "zh-HK": "士兵佔據政府機關附近積雪的街道。要判斷軍方高層是否支持他們，還須查閱哪些命令？",
+      "zh-CN": "士兵占据政府机关附近积雪的街道。要判断军方高层是否支持他们，还须查阅哪些命令？"
+    },
+    "src": "photos/japan-4.jpg",
+    "width": 500,
+    "height": 261,
+    "credit": "Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Troops_occupying_Nagata-cho_1.jpg"
+  },
+  {
+    "id": "japan-5",
+    "unit": "japan",
+    "grade": "s4",
+    "kind": "archive",
+    "title": {
+      "en": "A Chinese machine-gun position outside Wuhan, 1938",
+      "zh-HK": "1938年武漢外圍的中國守軍機槍陣地",
+      "zh-CN": "1938年武汉外围的中国守军机枪阵地"
+    },
+    "body": {
+      "en": "Which supplies would have to reach this position every day? Trace one cost of sustained fighting back to civilians behind the lines.",
+      "zh-HK": "哪些物資須每天運到這個陣地？試以一項物資為例，追查持久作戰給後方平民帶來的負擔。",
+      "zh-CN": "哪些物资须每天运到这个阵地？试以一项物资为例，追查持久作战给后方平民带来的负担。"
+    },
+    "src": "photos/japan-5.jpg",
+    "width": 500,
+    "height": 313,
+    "credit": "唐古樵",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wuhan_1938.jpg"
+  },
+  {
+    "id": "growth-1",
+    "unit": "growth",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "A street stall in Tokyo, 21 November 1945",
+      "zh-HK": "1945年11月21日東京的街頭攤檔",
+      "zh-CN": "1945年11月21日东京的街头摊档"
+    },
+    "body": {
+      "en": "Look at the goods spread at ground level. Why might the price a city buyer paid differ from the price a farmer received under rationing?",
+      "zh-HK": "看看地上擺賣的貨物。實施配給期間，城市居民付出的價格為何可能與農民收到的價款不同？",
+      "zh-CN": "看看地上摆卖的货物。实施配给期间，城市居民付出的价格为何可能与农民收到的价款不同？"
+    },
+    "src": "photos/growth-1.jpg",
+    "width": 500,
+    "height": 441,
+    "credit": "Ray Olson",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_street_stal_1945_SLNSW_FL9537650.jpg"
+  },
+  {
+    "id": "growth-2",
+    "unit": "growth",
+    "grade": "s5",
+    "kind": "later",
+    "title": {
+      "en": "Kadena Air Base, Okinawa, 2005",
+      "zh-HK": "2005年沖繩嘉手納空軍基地",
+      "zh-CN": "2005年冲绳嘉手纳空军基地"
+    },
+    "body": {
+      "en": "Follow the runway towards the built-up area. What does the base’s continued presence tell us about the limits of reversion in 1972?",
+      "zh-HK": "沿跑道望向樓宇密集的地區。基地在1972年後仍然存在，反映沖繩施政權歸還日本有何局限？",
+      "zh-CN": "沿跑道望向楼宇密集的地区。基地在1972年后仍然存在，反映冲绳施政权归还日本有何局限？"
+    },
+    "src": "photos/growth-2.jpg",
+    "width": 500,
+    "height": 288,
+    "credit": "Amoriver Information",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadena_AB_Okinawa_Japan.jpg"
+  },
+  {
+    "id": "growth-3",
+    "unit": "growth",
+    "grade": "s5",
+    "kind": "compare",
+    "title": {
+      "en": "A Hoover washing machine of the 1940s and 1950s",
+      "zh-HK": "1940至1950年代胡佛牌洗衣機",
+      "zh-CN": "1940至1950年代胡佛牌洗衣机"
+    },
+    "body": {
+      "en": "This model offers a comparison with Japanese appliances. What evidence on incomes and electricity supply would explain when households could afford to use one?",
+      "zh-HK": "試把這個型號與日本家電比較。要解釋家庭何時有能力使用洗衣機，須查閱哪些收入和供電資料？",
+      "zh-CN": "试把这个型号与日本家电比较。要解释家庭何时有能力使用洗衣机，须查阅哪些收入和供电资料？"
+    },
+    "src": "photos/growth-3.jpg",
+    "width": 500,
+    "height": 663,
+    "credit": "Helsingin kaupunginmuseo",
+    "licence": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoover_0307_pulsator_washing_machine_%281%29.jpg"
+  },
+  {
+    "id": "growth-4",
+    "unit": "growth",
+    "grade": "s5",
+    "kind": "later",
+    "title": {
+      "en": "Minamata City Hall, 2011",
+      "zh-HK": "2011年水俁市役所",
+      "zh-CN": "2011年水俣市役所"
+    },
+    "body": {
+      "en": "Where might residents report harm from industrial pollution? Compare the value of municipal health records and company accounts for measuring the costs of growth.",
+      "zh-HK": "居民可向哪些機構反映工業污染的禍害？比較市政府衞生紀錄和企業帳目在衡量經濟增長代價方面的價值。",
+      "zh-CN": "居民可向哪些机构反映工业污染的祸害？比较市政府卫生记录和企业账目在衡量经济增长代价方面的价值。"
+    },
+    "src": "photos/growth-4.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Waka77",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minamata_City_Hall_20110514.JPG"
+  },
+  {
+    "id": "growth-5",
+    "unit": "growth",
+    "grade": "s5",
+    "kind": "later",
+    "title": {
+      "en": "A memorial to wartime sexual slavery in Ashfield, Sydney, 2022",
+      "zh-HK": "2022年悉尼阿什菲爾德的戰時性奴役受害者紀念像",
+      "zh-CN": "2022年悉尼阿什菲尔德的战时性奴役受害者纪念像"
+    },
+    "body": {
+      "en": "Consider the empty chair beside the seated figure. What might a memorial outside Asia communicate about the continuing debate over compensation?",
+      "zh-HK": "留意少女像旁的空椅。這座設於亞洲以外的紀念像，反映戰後賠償爭議有何持續影響？",
+      "zh-CN": "留意少女像旁的空椅。这座设于亚洲以外的纪念像，反映战后赔偿争议有何持续影响？"
+    },
+    "src": "photos/growth-5.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Oronsay",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Peace_-_Comfort_Women_01.jpg"
+  },
+  {
+    "id": "asean-1",
+    "unit": "asean",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "A group portrait of Indonesian student activists",
+      "zh-HK": "印尼學生運動成員合照",
+      "zh-CN": "印尼学生运动成员合照"
+    },
+    "body": {
+      "en": "Student groups brought together speakers of different regional languages. Why would agreeing on a common language matter for organising a movement?",
+      "zh-HK": "學生團體匯聚使用不同地方語言的青年。議定共同語言，對組織運動有何重要性？",
+      "zh-CN": "学生团体汇聚使用不同地方语言的青年。议定共同语言，对组织运动有何重要性？"
+    },
+    "src": "photos/asean-1.jpg",
+    "width": 500,
+    "height": 339,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MuseumSumpahPemuda-20-PerhimpunanPelajarPelajarIndonesia.jpg"
+  },
+  {
+    "id": "asean-2",
+    "unit": "asean",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "The transfer of sovereignty to Indonesia, 27 December 1949",
+      "zh-HK": "1949年12月27日荷蘭向印尼移交主權",
+      "zh-CN": "1949年12月27日荷兰向印尼移交主权"
+    },
+    "body": {
+      "en": "Notice the formal setting and the documents on the table. Why might negotiators and guerrilla fighters tell different stories about this moment?",
+      "zh-HK": "留意會場的布置和桌上的文件。談判代表和游擊隊員對這一刻的解讀可能有何不同？",
+      "zh-CN": "留意会场的布置和桌上的文件。谈判代表和游击队员对这一刻的解读可能有何不同？"
+    },
+    "src": "photos/asean-2.jpg",
+    "width": 500,
+    "height": 376,
+    "credit": "Joop van Bilsen for Anefo",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soevereiniteitsoverdracht_Indonesi%C3%AB._Koningin_Juliana_tekent_de_akte%2C_Bestanddeelnr_934-5295.jpg"
+  },
+  {
+    "id": "asean-3",
+    "unit": "asean",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "Singapore’s Goh Keng Swee, 1967",
+      "zh-HK": "1967年的新加坡政治家吳慶瑞",
+      "zh-CN": "1967年的新加坡政治家吴庆瑞"
+    },
+    "body": {
+      "en": "Goh had negotiated over the economic terms of merger. How could his later account of separation be checked against customs and trade records?",
+      "zh-HK": "吳慶瑞曾就合併的經濟條件進行談判。怎樣利用關稅和貿易紀錄，核對他日後對分家的憶述？",
+      "zh-CN": "吴庆瑞曾就合并的经济条件进行谈判。怎样利用关税和贸易记录，核对他日后对分家的忆述？"
+    },
+    "src": "photos/asean-3.jpg",
+    "width": 500,
+    "height": 667,
+    "credit": "J. Crowther of Australian News and Information Bureau, Canberra",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goh_Keng_Swee%2C_1967_%283x4_crop%29.jpg"
+  },
+  {
+    "id": "asean-4",
+    "unit": "asean",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "Ferdinand Marcos in the Philippine Senate directory, 1960",
+      "zh-HK": "1960年菲律賓參議院名錄中的馬可斯",
+      "zh-CN": "1960年菲律宾参议院名录中的马科斯"
+    },
+    "body": {
+      "en": "What image of a politician does an official directory present? Compare his position here with the powers he claimed under martial law in 1972.",
+      "zh-HK": "官方名錄呈現怎樣的政治人物形象？比較他當時的職位和1972年實施戒嚴後自稱擁有的權力。",
+      "zh-CN": "官方名录呈现怎样的政治人物形象？比较他当时的职位和1972年实施戒严后自称拥有的权力。"
+    },
+    "src": "photos/asean-4.jpg",
+    "width": 500,
+    "height": 772,
+    "credit": "Senate of the Philippines",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senator_Ferdinand_E._Marcos.jpg"
+  },
+  {
+    "id": "asean-5",
+    "unit": "asean",
+    "grade": "s5",
+    "kind": "later",
+    "title": {
+      "en": "Cambodia–Vietnam Friendship Monument in Phnom Penh, 2008",
+      "zh-HK": "2008年金邊的柬越友誼紀念碑",
+      "zh-CN": "2008年金边的柬越友谊纪念碑"
+    },
+    "body": {
+      "en": "What interpretation of the Vietnamese intervention does the name of the monument suggest? Compare it with the position taken by ASEAN at the UN.",
+      "zh-HK": "紀念碑的名稱怎樣詮釋越南出兵柬埔寨一事？試與東盟在聯合國所持的立場比較。",
+      "zh-CN": "纪念碑的名称怎样诠释越南出兵柬埔寨一事？试与东盟在联合国所持的立场比较。"
+    },
+    "src": "photos/asean-5.jpg",
+    "width": 500,
+    "height": 707,
+    "credit": "Tung Duong",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnam_Cambodia_Friendshiip_Monument.jpg"
+  },
+  {
+    "id": "july-1",
+    "unit": "july",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "An Italian infantryman in marching order, 1917",
+      "zh-HK": "1917年一名整裝行軍的意大利步兵",
+      "zh-CN": "1917年一名整装行军的意大利步兵"
+    },
+    "body": {
+      "en": "Italy stayed out of the war in 1914. What diplomatic evidence explains the change of policy in 1915?",
+      "zh-HK": "意大利在1914年保持中立，到照片拍攝時已派兵參戰。哪些外交文件可解釋1915年的政策轉變？",
+      "zh-CN": "意大利在1914年保持中立，到照片拍摄时已派兵参战。哪些外交文件可解释1915年的政策转变？"
+    },
+    "src": "photos/july-1.jpg",
+    "width": 500,
+    "height": 682,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Italian_Army_during_the_First_World_War_Q53420.jpg"
+  },
+  {
+    "id": "july-2",
+    "unit": "july",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "The first frames of HMS Dreadnought, Britain, 1905",
+      "zh-HK": "1905年英國「無畏號」戰艦的初期船架",
+      "zh-CN": "1905年英国“无畏号”战舰的初期船架"
+    },
+    "body": {
+      "en": "The keel had been laid only two days earlier. How might reports of rapid construction influence a rival’s naval budget?",
+      "zh-HK": "拍照時龍骨鋪設才兩天。造艦進度如此迅速的消息，會怎樣影響對手的海軍預算？",
+      "zh-CN": "拍照时龙骨铺设才两天。造舰进度如此迅速的消息，会怎样影响对手的海军预算？"
+    },
+    "src": "photos/july-2.jpg",
+    "width": 500,
+    "height": 380,
+    "credit": "HM Stationery Office",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Dreadnought_2_days_after_keel_laid.jpg"
+  },
+  {
+    "id": "july-3",
+    "unit": "july",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "French naval bombardment of Casablanca, Morocco, 1907",
+      "zh-HK": "1907年法國軍艦炮轟摩洛哥的卡薩布蘭卡",
+      "zh-CN": "1907年法国军舰炮轰摩洛哥的卡萨布兰卡"
+    },
+    "body": {
+      "en": "This was four years before Germany sent a gunboat to Agadir. How could memories of earlier naval action shape the way investors interpreted the news in 1911?",
+      "zh-HK": "四年後德國才派炮艦到阿加迪爾。早年的海軍行動，怎樣影響投資者解讀1911年的消息？",
+      "zh-CN": "四年后德国才派炮舰到阿加迪尔。早年的海军行动，怎样影响投资者解读1911年的消息？"
+    },
+    "src": "photos/july-3.jpg",
+    "width": 500,
+    "height": 327,
+    "credit": "Joseph Boussuge",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1_1907_01.jpg"
+  },
+  {
+    "id": "july-4",
+    "unit": "july",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "Montenegrin artillery crossing the Lim River, 1912",
+      "zh-HK": "1912年黑山炮兵渡過利姆河",
+      "zh-CN": "1912年黑山炮兵渡过利姆河"
+    },
+    "body": {
+      "en": "Study the effort needed to move one gun. Why might a secure route from the Balkan interior to an Adriatic port be strategically valuable?",
+      "zh-HK": "看看運送一門大炮需要動用多少人力。從巴爾幹內陸通往亞得里亞海港口的安全通道，有何戰略價值？",
+      "zh-CN": "看看运送一门大炮需要动用多少人力。从巴尔干内陆通往亚得里亚海港口的安全通道，有何战略价值？"
+    },
+    "src": "photos/july-4.jpg",
+    "width": 500,
+    "height": 448,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montenegrin_heavy_cannon%2C_1912.jpg"
+  },
+  {
+    "id": "july-5",
+    "unit": "july",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "A mobilisation order is read to a Berlin crowd, 1 August 1914",
+      "zh-HK": "1914年8月1日柏林民眾聆聽動員令",
+      "zh-CN": "1914年8月1日柏林民众聆听动员令"
+    },
+    "body": {
+      "en": "Look for the person addressing the crowd. Why would gathering to hear an announcement be an unreliable measure of enthusiasm for war?",
+      "zh-HK": "找出宣讀動員令的人。為何不能單憑聚眾聽取消息，就判斷民眾是否熱衷參戰？",
+      "zh-CN": "找出宣读动员令的人。为何不能单凭聚众听取消息，就判断民众是否热衷参战？"
+    },
+    "src": "photos/july-5.jpg",
+    "width": 500,
+    "height": 642,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mobilization_order_is_read_out_in_Berlin%2C_1_August_1914.jpg"
+  },
+  {
+    "id": "versailles-1",
+    "unit": "versailles",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "Awaiting the Upper Silesian plebiscite result in Oppeln, 1921",
+      "zh-HK": "1921年奧佩爾恩等候上西里西亞公投結果的人群",
+      "zh-CN": "1921年奥佩尔恩等候上西里西亚公投结果的人群"
+    },
+    "body": {
+      "en": "Why might the majority across the region differ from the majority in a mining town? Consider where a photographer could find the largest crowd.",
+      "zh-HK": "整個地區與個別礦鎮的多數意見為何可能不同？想想攝影者在哪裏最容易拍到人群。",
+      "zh-CN": "整个地区与个别矿镇的多数意见为何可能不同？想想摄影者在哪里最容易拍到人群。"
+    },
+    "src": "photos/versailles-1.jpg",
+    "width": 500,
+    "height": 374,
+    "credit": "Bundesarchiv, Bild 146-1985-010-10 / CC-BY-SA 3.0",
+    "licence": "CC BY-SA 3.0 DE",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1985-010-10%2C_Oppeln%2C_Erwartung_der_Wahlergebnisse.jpg"
+  },
+  {
+    "id": "versailles-2",
+    "unit": "versailles",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "Bundles of emergency currency at Germany’s Reichsbank, October 1923",
+      "zh-HK": "1923年10月德國國家銀行堆放的應急紙幣",
+      "zh-CN": "1923年10月德国国家银行堆放的应急纸币"
+    },
+    "body": {
+      "en": "Compare the stacks of notes with the people beside them. What price series would tell us how much these bundles could buy?",
+      "zh-HK": "比較紙幣堆與旁邊人物的高度。要估算這些鈔票的購買力，須查閱哪類物價紀錄？",
+      "zh-CN": "比较纸币堆与旁边人物的高度。要估算这些钞票的购买力，须查阅哪类物价记录？"
+    },
+    "src": "photos/versailles-2.jpg",
+    "width": 500,
+    "height": 316,
+    "credit": "Bundesarchiv, Bild 183-R1215-506 / CC-BY-SA 3.0",
+    "licence": "CC BY-SA 3.0 DE",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R1215-506%2C_Berlin%2C_Reichsbank%2C_Geldauflieferungsstelle.jpg"
+  },
+  {
+    "id": "versailles-3",
+    "unit": "versailles",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "Palais Wilson, League of Nations headquarters in Geneva, 1928",
+      "zh-HK": "1928年國際聯盟在日內瓦的總部威爾遜宮",
+      "zh-CN": "1928年国际联盟在日内瓦的总部威尔逊宫"
+    },
+    "body": {
+      "en": "A permanent headquarters allowed officials to work between crises. Why did a rapid response to the Greek–Bulgarian clash still depend on governments?",
+      "zh-HK": "常設總部讓職員平日也能處理會務。為何國聯要迅速平息希臘與保加利亞的衝突，仍有賴各國政府配合？",
+      "zh-CN": "常设总部让职员平日也能处理会务。为何国联要迅速平息希腊与保加利亚的冲突，仍有赖各国政府配合？"
+    },
+    "src": "photos/versailles-3.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "Bundesarchiv, Bild 102-00678 / CC-BY-SA 3.0",
+    "licence": "CC BY-SA 3.0 DE",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00678%2C_Genf.-_Haus_des_V%C3%B6lkerbundrates.jpg"
+  },
+  {
+    "id": "versailles-4",
+    "unit": "versailles",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "Hindenburg at a microphone during the German presidential campaign, March 1932",
+      "zh-HK": "1932年3月興登堡在德國總統選舉期間發表電台演說",
+      "zh-CN": "1932年3月兴登堡在德国总统选举期间发表电台演说"
+    },
+    "body": {
+      "en": "How did radio extend a candidate’s reach beyond a rally? What figures would test whether listeners went on to vote for him?",
+      "zh-HK": "電台怎樣讓候選人接觸集會以外的聽眾？哪些數據有助查證聽眾有否投票支持他？",
+      "zh-CN": "电台怎样让候选人接触集会以外的听众？哪些数据有助查证听众有否投票支持他？"
+    },
+    "src": "photos/versailles-4.jpg",
+    "width": 500,
+    "height": 357,
+    "credit": "Bundesarchiv, Bild 102-13227 / CC-BY-SA 3.0",
+    "licence": "CC BY-SA 3.0 DE",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-13227%2C_Paul_von_Hindenburg.jpg"
+  },
+  {
+    "id": "versailles-5",
+    "unit": "versailles",
+    "grade": "s5",
+    "kind": "later",
+    "title": {
+      "en": "A bulk carrier approaching the Suez Canal Bridge, 2010",
+      "zh-HK": "2010年駛近蘇彝士運河大橋的散貨船",
+      "zh-CN": "2010年驶近苏伊士运河大桥的散货船"
+    },
+    "body": {
+      "en": "Trace the narrow route in front of the ship. Why did access to this canal matter to Italy when it sent forces to East Africa in 1935?",
+      "zh-HK": "沿船首望向狹窄的航道。1935年意大利向東非派兵時，能否使用這條運河為何重要？",
+      "zh-CN": "沿船首望向狭窄的航道。1935年意大利向东非派兵时，能否使用这条运河为何重要？"
+    },
+    "src": "photos/versailles-5.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "AashayBaindur",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capesize_bulk_carrier_at_Suez_Canal_Bridge.JPG"
+  },
+  {
+    "id": "wars-1",
+    "unit": "wars",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "British troops and horse transport before the Somme offensive, June 1916",
+      "zh-HK": "1916年6月索姆河攻勢前的英軍和馬車",
+      "zh-CN": "1916年6月索姆河攻势前的英军和马车"
+    },
+    "body": {
+      "en": "Compare the width of the road with the space taken by one wagon. What would happen to supplies if shellfire blocked this route?",
+      "zh-HK": "比較路面的闊度和一輛馬車所佔的空間。若炮火截斷這條路，前線補給會受甚麼影響？",
+      "zh-CN": "比较路面的阔度和一辆马车所占的空间。若炮火截断这条路，前线补给会受什么影响？"
+    },
+    "src": "photos/wars-1.jpg",
+    "width": 500,
+    "height": 365,
+    "credit": "Ernest Brooks",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Somme%2C_July-november_1916_Q724.jpg"
+  },
+  {
+    "id": "wars-2",
+    "unit": "wars",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "A Hungarian armoured train, 1914",
+      "zh-HK": "1914年匈牙利的裝甲列車",
+      "zh-CN": "1914年匈牙利的装甲列车"
+    },
+    "body": {
+      "en": "Railways carried both military traffic and civilian food supplies. Why could grain be available in Hungary yet scarce in Vienna?",
+      "zh-HK": "軍隊和民間運糧都要使用鐵路。為何匈牙利有糧食，維也納卻可能缺糧？",
+      "zh-CN": "军队和民间运粮都要使用铁路。为何匈牙利有粮食，维也纳却可能缺粮？"
+    },
+    "src": "photos/wars-2.jpg",
+    "width": 500,
+    "height": 355,
+    "credit": "Austro-Hungarian Army (1914)",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%81V_armoured_train.jpg"
+  },
+  {
+    "id": "wars-3",
+    "unit": "wars",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "RAF operations room at Duxford, England, 1940",
+      "zh-HK": "1940年英國達克斯福德皇家空軍作戰室",
+      "zh-CN": "1940年英国达克斯福德皇家空军作战室"
+    },
+    "body": {
+      "en": "Find the plotting table and the personnel behind it. What had to happen between detecting aircraft and ordering fighters into the air?",
+      "zh-HK": "找出標圖桌和後方的工作人員。從偵察到敵機至下令戰鬥機升空，中間還要經過哪些步驟？",
+      "zh-CN": "找出标图桌和后方的工作人员。从侦察到敌机至下令战斗机升空，中间还要经过哪些步骤？"
+    },
+    "src": "photos/wars-3.jpg",
+    "width": 500,
+    "height": 366,
+    "credit": "Stanley Arthur Devon",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_RAF_Fighter_Command%27s_Sector_%27G%27_Operations_Room_at_Duxford%2C_Cambridgeshire%2C_September_1940._CH1401.jpg"
+  },
+  {
+    "id": "wars-4",
+    "unit": "wars",
+    "grade": "s5",
+    "kind": "later",
+    "title": {
+      "en": "The lakeside villa where the Wannsee Conference met in January 1942",
+      "zh-HK": "1942年1月萬湖會議的會址",
+      "zh-CN": "1942年1月万湖会议的会址"
+    },
+    "body": {
+      "en": "The villa survives in Berlin. Which evidence from before the meeting establishes that the mass murder of Jews had already begun?",
+      "zh-HK": "這座別墅至今仍在柏林。哪些會前的證據可證明納粹當時已開始大規模屠殺猶太人？",
+      "zh-CN": "这座别墅至今仍在柏林。哪些会前的证据可证明纳粹当时已开始大规模屠杀犹太人？"
+    },
+    "src": "photos/wars-4.jpg",
+    "width": 500,
+    "height": 250,
+    "credit": "A.Savin",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haus_der_Wannsee-Konferenz_02-2014.jpg"
+  },
+  {
+    "id": "wars-5",
+    "unit": "wars",
+    "grade": "s5",
+    "kind": "archive",
+    "title": {
+      "en": "Churchill, Roosevelt and Stalin at Yalta, February 1945",
+      "zh-HK": "1945年2月邱吉爾、羅斯福與史太林在雅爾塔",
+      "zh-CN": "1945年2月丘吉尔、罗斯福与斯大林在雅尔塔"
+    },
+    "body": {
+      "en": "Identify the three seated leaders. Whose absence matters when assessing how decisions about the Polish government were made?",
+      "zh-HK": "辨認前排就座的三位領袖。研究會議如何決定波蘭政府的組成時，哪些缺席者值得留意？",
+      "zh-CN": "辨认前排就座的三位领袖。研究会议如何决定波兰政府的组成时，哪些缺席者值得留意？"
+    },
+    "src": "photos/wars-5.jpg",
+    "width": 500,
+    "height": 396,
+    "credit": "U.S. Army Signal Corps Collection",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_1945_Churchill%2C_Stalin%2C_Roosevelt.jpg"
+  },
+  {
+    "id": "cuba-1",
+    "unit": "cuba",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "A US transport plane at Gatow during the Berlin Airlift, August 1948",
+      "zh-HK": "1948年8月柏林空運期間加托機場的美軍運輸機",
+      "zh-CN": "1948年8月柏林空运期间加托机场的美军运输机"
+    },
+    "body": {
+      "en": "Compare the size of the aircraft with the people beneath its wing. Why would a daily record of flights and loads be more useful than one photograph for assessing the airlift?",
+      "zh-HK": "比較飛機和機翼下的人物大小。要衡量空運成效，為何每日航班和載重量紀錄比單一照片更有用？",
+      "zh-CN": "比较飞机和机翼下的人物大小。要衡量空运成效，为何每日航班和载重量记录比单一照片更有用？"
+    },
+    "src": "photos/cuba-1.jpg",
+    "width": 500,
+    "height": 368,
+    "credit": "U.S. Department of Agriculture",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-74_Globemaster_unloading_flour_at_Berlin_Gatow_during_Operation_Vittles.jpg"
+  },
+  {
+    "id": "cuba-2",
+    "unit": "cuba",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "President Johnson signing the Gulf of Tonkin Resolution, 10 August 1964",
+      "zh-HK": "1964年8月10日詹森總統簽署《東京灣決議案》",
+      "zh-CN": "1964年8月10日约翰逊总统签署《北部湾决议案》"
+    },
+    "body": {
+      "en": "The photograph records a signature. Which words in the resolution would tell us how far Congress authorised the president to use force?",
+      "zh-HK": "照片記下簽署的一刻。決議案中哪些措辭有助判斷國會授權總統動用武力的範圍？",
+      "zh-CN": "照片记下签署的一刻。决议案中哪些措辞有助判断国会授权总统动用武力的范围？"
+    },
+    "src": "photos/cuba-2.jpg",
+    "width": 500,
+    "height": 501,
+    "credit": "Cecil W. Stoughton",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Lyndon_B._Johnson_signs_Gulf_of_Tonkin_resolution_-_NARA_-_192484.jpg"
+  },
+  {
+    "id": "cuba-3",
+    "unit": "cuba",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "Kennedy and Khrushchev at the Vienna summit, June 1961",
+      "zh-HK": "1961年6月甘迺迪和赫魯曉夫出席維也納峰會",
+      "zh-CN": "1961年6月肯尼迪和赫鲁晓夫出席维也纳峰会"
+    },
+    "body": {
+      "en": "This meeting took place before the Cuban missile crisis. What evidence would establish how the two leaders communicated during the crisis itself?",
+      "zh-HK": "會面早於古巴導彈危機。哪些證據可以確定兩位領袖在危機期間如何溝通？",
+      "zh-CN": "会面早于古巴导弹危机。哪些证据可以确定两位领袖在危机期间如何沟通？"
+    },
+    "src": "photos/cuba-3.jpg",
+    "width": 500,
+    "height": 344,
+    "credit": "Stanley Tretick",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy%2C_Nikita_Khruchchev_1961.jpg"
+  },
+  {
+    "id": "cuba-4",
+    "unit": "cuba",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "Signing the Helsinki Final Act, 1 August 1975",
+      "zh-HK": "1975年8月1日簽署《赫爾辛基最後文件》",
+      "zh-CN": "1975年8月1日签署《赫尔辛基最后文件》"
+    },
+    "body": {
+      "en": "Look beyond the signatories to the cameras. How might publicising a commitment to human rights give dissidents a new way to challenge their governments?",
+      "zh-HK": "留意簽署者身後的攝影機。公開人權承諾，怎樣使異見人士有新的依據向政府提出質疑？",
+      "zh-CN": "留意签署者身后的摄影机。公开人权承诺，怎样使异见人士有新的依据向政府提出质疑？"
+    },
+    "src": "photos/cuba-4.jpg",
+    "width": 500,
+    "height": 305,
+    "credit": "Bundesarchiv, Bild 183-P0801-026 / Horst Sturm / CC-BY-SA 3.0",
+    "licence": "CC BY-SA 3.0 DE",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-P0801-026%2C_Helsinki%2C_KSZE-Konferenz%2C_Schlussakte.jpg"
+  },
+  {
+    "id": "cuba-5",
+    "unit": "cuba",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "A Moscow memorial gathering after the attempted coup, August 1991",
+      "zh-HK": "1991年8月政變未遂後莫斯科的悼念活動",
+      "zh-CN": "1991年8月政变未遂后莫斯科的悼念活动"
+    },
+    "body": {
+      "en": "The crowd marks the site where three people died. Why might opposition to the coup tell us little about support for dissolving the Soviet Union?",
+      "zh-HK": "人群聚集在三人喪生的地點致哀。為何反對政變的行動難以反映人們是否支持解散蘇聯？",
+      "zh-CN": "人群聚集在三人丧生的地点致哀。为何反对政变的行动难以反映人们是否支持解散苏联？"
+    },
+    "src": "photos/cuba-5.jpg",
+    "width": 500,
+    "height": 574,
+    "credit": "Ivtorov",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1991-August-Moscow-2.jpg"
+  },
+  {
+    "id": "middle-1",
+    "unit": "middle",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "British troops leaving Haifa, 30 June 1948",
+      "zh-HK": "1948年6月30日英軍撤離海法",
+      "zh-CN": "1948年6月30日英军撤离海法"
+    },
+    "body": {
+      "en": "The British Mandate had ended in May. Why would a historian distinguish the legal end of the mandate from the departure of the last troops?",
+      "zh-HK": "英國的委任統治在5月已告結束。研究這段歷史時，為何要分清統治權終止和最後一批軍隊撤離的日期？",
+      "zh-CN": "英国的委任统治在5月已告结束。研究这段历史时，为何要分清统治权终止和最后一批军队撤离的日期？"
+    },
+    "src": "photos/middle-1.jpg",
+    "width": 500,
+    "height": 374,
+    "credit": "תא\"ל ניר מאור מוזיאון ההעפלה וחיל הים",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BritsLvHaifa3061948.jpg"
+  },
+  {
+    "id": "middle-2",
+    "unit": "middle",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "A street in Shatila refugee camp near Beirut, 2019",
+      "zh-HK": "2019年貝魯特附近沙蒂拉難民營的街道",
+      "zh-CN": "2019年贝鲁特附近沙蒂拉难民营的街道"
+    },
+    "body": {
+      "en": "Look at how buildings fill the space. What family records could help trace displacement from 1948 across several generations?",
+      "zh-HK": "留意街道兩旁建築物的密度。哪些家庭紀錄有助追溯1948年以來數代人流離失所的經歷？",
+      "zh-CN": "留意街道两旁建筑物的密度。哪些家庭记录有助追溯1948年以来数代人流离失所的经历？"
+    },
+    "src": "photos/middle-2.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "user:hardscarf",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shatila_-_street_view_%281%29.jpg"
+  },
+  {
+    "id": "middle-3",
+    "unit": "middle",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "Egyptian forces crossing the Suez Canal, October 1973",
+      "zh-HK": "1973年10月埃及軍隊橫渡蘇彝士運河",
+      "zh-CN": "1973年10月埃及军队横渡苏伊士运河"
+    },
+    "body": {
+      "en": "Follow the line of vehicles across the water. Why did possession of the canal banks matter in negotiations over withdrawal from occupied territory?",
+      "zh-HK": "沿着渡河車隊的行進路線觀察。商討撤出佔領區時，控制運河兩岸為何重要？",
+      "zh-CN": "沿着渡河车队的行进路线观察。商讨撤出占领区时，控制运河两岸为何重要？"
+    },
+    "src": "photos/middle-3.jpg",
+    "width": 500,
+    "height": 347,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_Crossing.jpg"
+  },
+  {
+    "id": "middle-4",
+    "unit": "middle",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "The border crossing at Taba on the Gulf of Aqaba",
+      "zh-HK": "亞喀巴灣沿岸的塔巴邊境口岸",
+      "zh-CN": "亚喀巴湾沿岸的塔巴边境口岸"
+    },
+    "body": {
+      "en": "Find the strip of land between the hills and the sea. Why could the location of a single boundary marker matter to both Egypt and Israel?",
+      "zh-HK": "找出山海之間的狹長平地。為何一根界柱的位置也會牽涉埃及與以色列雙方的利益？",
+      "zh-CN": "找出山海之间的狭长平地。为何一根界柱的位置也会牵涉埃及与以色列双方的利益？"
+    },
+    "src": "photos/middle-4.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "smr shalaby",
+    "licence": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taba_border_crossing_-_Egyptian_side.jpg"
+  },
+  {
+    "id": "middle-5",
+    "unit": "middle",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "A checkpoint on the approach to Jericho, 2005",
+      "zh-HK": "2005年通往耶利哥的檢查站",
+      "zh-CN": "2005年通往耶利哥的检查站"
+    },
+    "body": {
+      "en": "Identify two ways the road layout controls movement. What could a traveller’s diary add about the time needed for a journey?",
+      "zh-HK": "指出兩項管制通行的道路設施。若要了解旅程需時，旅客日記可以補充甚麼？",
+      "zh-CN": "指出两项管制通行的道路设施。若要了解旅程需时，旅客日记可以补充什么？"
+    },
+    "src": "photos/middle-5.jpg",
+    "width": 500,
+    "height": 226,
+    "credit": "Bantosh~commonswiki (attributed)",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jericho_checkpoint_2005.jpg"
+  },
+  {
+    "id": "balkans-1",
+    "unit": "balkans",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "A Yugoslav plaque bearing the slogan “Factories to the workers”",
+      "zh-HK": "刻有「工廠歸工人」口號的南斯拉夫紀念牌",
+      "zh-CN": "刻有“工厂归工人”口号的南斯拉夫纪念牌"
+    },
+    "body": {
+      "en": "What claim about control of industry did the slogan make? Compare it with evidence about who decided where to invest factory earnings.",
+      "zh-HK": "口號聲稱誰掌管工業？試查考誰有權決定工廠收益的投資去向，再與口號比較。",
+      "zh-CN": "口号声称谁掌管工业？试查考谁有权决定工厂收益的投资去向，再与口号比较。"
+    },
+    "src": "photos/balkans-1.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "spaceman117",
+    "licence": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fabrike_Radnicima_-_panoramio.jpg"
+  },
+  {
+    "id": "balkans-2",
+    "unit": "balkans",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "A wrecked Yugoslav army tank in Croatia",
+      "zh-HK": "克羅地亞境內一輛被擊毀的南斯拉夫軍隊坦克",
+      "zh-CN": "克罗地亚境内一辆被击毁的南斯拉夫军队坦克"
+    },
+    "body": {
+      "en": "Study the buildings behind the vehicle. Why might a map of the legal frontier be a poor guide to which roads civilians could use during the war?",
+      "zh-HK": "留意車後的樓房。為何單看標示法定邊界的地圖，難以判斷戰時平民可使用哪些道路？",
+      "zh-CN": "留意车后的楼房。为何单看标示法定边界的地图，难以判断战时平民可使用哪些道路？"
+    },
+    "src": "photos/balkans-2.jpg",
+    "width": 500,
+    "height": 317,
+    "credit": "User:Kos93",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serb_T-55_Battle_of_the_Barracks.JPG"
+  },
+  {
+    "id": "balkans-3",
+    "unit": "balkans",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "The outer end of Sarajevo’s wartime tunnel, 2010",
+      "zh-HK": "2010年所見薩拉熱窩戰時隧道在包圍圈外的一端",
+      "zh-CN": "2010年所见萨拉热窝战时隧道在包围圈外的一端"
+    },
+    "body": {
+      "en": "Find the opening beside the trees. What limits would a passage of this size impose on supplies for a besieged city?",
+      "zh-HK": "找出樹旁的洞口。通道的大小會怎樣限制向被圍城市運送物資？",
+      "zh-CN": "找出树旁的洞口。通道的大小会怎样限制向被围城市运送物资？"
+    },
+    "src": "photos/balkans-3.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "BiHVolim",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarajevo_Tunnel_%282%29.JPG"
+  },
+  {
+    "id": "balkans-4",
+    "unit": "balkans",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "Serb families moving out in Bosnia, January 1996",
+      "zh-HK": "1996年1月波斯尼亞塞族家庭搬遷",
+      "zh-CN": "1996年1月波斯尼亚塞族家庭搬迁"
+    },
+    "body": {
+      "en": "Look at the belongings outside the house. Why might legal permission to return after the Dayton settlement fall short of making return possible?",
+      "zh-HK": "留意屋外的家當。《代頓協議》保障回鄉權利後，人們實際遷回原居地仍可能遇到哪些困難？",
+      "zh-CN": "留意屋外的家当。《代顿协议》保障回乡权利后，人们实际迁回原居地仍可能遇到哪些困难？"
+    },
+    "src": "photos/balkans-4.jpg",
+    "width": 500,
+    "height": 339,
+    "credit": "Paalso Paal Sørensen 1996",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serberne_flytter.jpg"
+  },
+  {
+    "id": "balkans-5",
+    "unit": "balkans",
+    "grade": "s6",
+    "kind": "compare",
+    "title": {
+      "en": "Ibrahim Rugova and former US senator Bob Dole, 2003",
+      "zh-HK": "2003年魯戈瓦與美國前參議員多爾",
+      "zh-CN": "2003年鲁戈瓦与美国前参议员多尔"
+    },
+    "body": {
+      "en": "The two men posed together after the Kosovo war. Which local records would be more useful for studying the schools organised during the 1990s?",
+      "zh-HK": "兩人在科索沃戰爭後合照。要研究1990年代當地居民如何辦學，哪些地方紀錄更有用？",
+      "zh-CN": "两人在科索沃战争后合照。要研究1990年代当地居民如何办学，哪些地方记录更有用？"
+    },
+    "src": "photos/balkans-5.jpg",
+    "width": 500,
+    "height": 477,
+    "credit": "Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rugova-Dole.jpg"
+  },
+  {
+    "id": "africa-1",
+    "unit": "africa",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "District Six, Cape Town, 2014",
+      "zh-HK": "2014年開普敦第六區",
+      "zh-CN": "2014年开普敦第六区"
+    },
+    "body": {
+      "en": "Notice the gaps between the surviving buildings. What would maps from before the forced removals reveal about the streets and families once here?",
+      "zh-HK": "留意現存樓宇之間的空地。強迫遷徙前的地圖能反映哪些昔日街道和住戶的資料？",
+      "zh-CN": "留意现存楼宇之间的空地。强迫迁徙前的地图能反映哪些昔日街道和住户的资料？"
+    },
+    "src": "photos/africa-1.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "HelenOnline",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:District_Six_houses.jpg"
+  },
+  {
+    "id": "africa-2",
+    "unit": "africa",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "The Union Buildings in Pretoria, South Africa",
+      "zh-HK": "南非比勒陀利亞的聯合大廈",
+      "zh-CN": "南非比勒陀利亚的联合大厦"
+    },
+    "body": {
+      "en": "In 1956 women marched here against pass laws. Why take a petition to the seat of government rather than to a local pass office?",
+      "zh-HK": "1956年婦女遊行至此反對通行證法。選擇到政府所在地而非地方辦證處請願，有何意義？",
+      "zh-CN": "1956年妇女游行至此反对通行证法。选择到政府所在地而非地方办证处请愿，有何意义？"
+    },
+    "src": "photos/africa-2.jpg",
+    "width": 500,
+    "height": 327,
+    "credit": "Davinci77",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uniegebou.jpg"
+  },
+  {
+    "id": "africa-3",
+    "unit": "africa",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "Durban’s port and commercial district, 2006",
+      "zh-HK": "2006年德班港及商業區",
+      "zh-CN": "2006年德班港及商业区"
+    },
+    "body": {
+      "en": "Identify links between factories, transport and overseas markets. How could strikes in one industry disrupt others in a port city?",
+      "zh-HK": "找出工廠、運輸和海外市場之間的聯繫。在港口城市，一個行業的罷工怎樣影響其他行業？",
+      "zh-CN": "找出工厂、运输和海外市场之间的联系。在港口城市，一个行业的罢工怎样影响其他行业？"
+    },
+    "src": "photos/africa-3.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "flowcomm",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DurbanHarbor.jpg"
+  },
+  {
+    "id": "africa-4",
+    "unit": "africa",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "Ronald Reagan meeting Desmond Tutu, Washington, 1984",
+      "zh-HK": "1984年列根在華盛頓接見杜圖",
+      "zh-CN": "1984年里根在华盛顿接见图图"
+    },
+    "body": {
+      "en": "The handshake records access to a president. What evidence would reveal whether campaigners changed the lending decisions of private banks?",
+      "zh-HK": "握手照片顯示運動領袖有機會面見總統。哪些證據可反映他們有否改變私營銀行的貸款決定？",
+      "zh-CN": "握手照片显示运动领袖有机会面见总统。哪些证据可反映他们有否改变私营银行的贷款决定？"
+    },
+    "src": "photos/africa-4.jpg",
+    "width": 500,
+    "height": 332,
+    "credit": "White House/ Ronald Reagan Presidential Library",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reagan_with_Desmond_TutuC26199-10.jpg"
+  },
+  {
+    "id": "africa-5",
+    "unit": "africa",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "A bust of Nelson Mandela on London’s South Bank",
+      "zh-HK": "倫敦南岸的曼德拉半身像",
+      "zh-CN": "伦敦南岸的曼德拉半身像"
+    },
+    "body": {
+      "en": "A monument commemorates an individual. Whose testimony would help us judge how South Africa’s amnesty hearings affected families?",
+      "zh-HK": "紀念像表彰一個人。要評估南非特赦聆訊對家庭的影響，還須聆聽哪些人的證詞？",
+      "zh-CN": "纪念像表彰一个人。要评估南非特赦聆讯对家庭的影响，还须聆听哪些人的证词？"
+    },
+    "src": "photos/africa-5.jpg",
+    "width": 500,
+    "height": 500,
+    "credit": "Alan Stanton",
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_-_2_%2823620586840%29.jpg"
+  },
+  {
+    "id": "peacekeeping-1",
+    "unit": "peacekeeping",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "The United Nations General Assembly Hall in New York",
+      "zh-HK": "紐約聯合國大會會議廳",
+      "zh-CN": "纽约联合国大会会议厅"
+    },
+    "body": {
+      "en": "Look at the rows of delegations. Why could a majority in this hall recommend action without securing a binding Security Council decision?",
+      "zh-HK": "觀察各國代表的座位。為何大會可憑多數票建議採取行動，卻未必能促成安理會通過有約束力的決議？",
+      "zh-CN": "观察各国代表的座位。为何大会可凭多数票建议采取行动，却未必能促成安理会通过有约束力的决议？"
+    },
+    "src": "photos/peacekeeping-1.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Nils Huenerfuerst",
+    "licence": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_in_2026.jpg"
+  },
+  {
+    "id": "peacekeeping-2",
+    "unit": "peacekeeping",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "Swedish UN peacekeepers evacuating a position, June 1967",
+      "zh-HK": "1967年6月瑞典籍聯合國維和人員撤離據點",
+      "zh-CN": "1967年6月瑞典籍联合国维和人员撤离据点"
+    },
+    "body": {
+      "en": "What vehicles and supplies can you identify? Who would need to agree on meeting these costs for a multinational force to operate?",
+      "zh-HK": "你辨認到哪些車輛和物資？多國部隊要運作，哪些方面須就分擔開支達成協議？",
+      "zh-CN": "你辨认到哪些车辆和物资？多国部队要运作，哪些方面须就分担开支达成协议？"
+    },
+    "src": "photos/peacekeeping-2.jpg",
+    "width": 500,
+    "height": 329,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swedish_peacekeepers_evacuating_their_position_during_the_Six_Day_War.jpg"
+  },
+  {
+    "id": "peacekeeping-3",
+    "unit": "peacekeeping",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "Moïse Tshombe, leader of secessionist Katanga, 1962",
+      "zh-HK": "1962年加丹加分離運動領袖沖伯",
+      "zh-CN": "1962年加丹加分离运动领袖冲伯"
+    },
+    "body": {
+      "en": "The portrait presents a political leader. Which export and tax records would help explain how Katanga could finance separation from the Congo?",
+      "zh-HK": "照片呈現一位政治領袖的形象。哪些出口和稅收紀錄有助解釋加丹加如何籌措脫離剛果所需的經費？",
+      "zh-CN": "照片呈现一位政治领袖的形象。哪些出口和税收记录有助解释加丹加如何筹措脱离刚果所需的经费？"
+    },
+    "src": "photos/peacekeeping-3.jpg",
+    "width": 500,
+    "height": 593,
+    "credit": "Unknown author",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tshombe_with_Operation_Unokat_casualty_cropped.jpg"
+  },
+  {
+    "id": "peacekeeping-4",
+    "unit": "peacekeeping",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "A guard post on the Green Line in Nicosia, Cyprus, 2021",
+      "zh-HK": "2021年塞浦路斯尼科西亞綠線上的哨站",
+      "zh-CN": "2021年塞浦路斯尼科西亚绿线上的哨站"
+    },
+    "body": {
+      "en": "Trace the street towards the barrier. How might a buffer zone affect a journey to school or work even when fighting has stopped?",
+      "zh-HK": "沿街望向路障。即使戰事已停，緩衝區仍可能怎樣影響上學或上班的路程？",
+      "zh-CN": "沿街望向路障。即使战事已停，缓冲区仍可能怎样影响上学或上班的路程？"
+    },
+    "src": "photos/peacekeeping-4.jpg",
+    "width": 500,
+    "height": 750,
+    "credit": "Mboesch",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lefkosia-green-line.jpg"
+  },
+  {
+    "id": "peacekeeping-5",
+    "unit": "peacekeeping",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "Offices of the International Criminal Tribunal for Rwanda in Arusha, 2003",
+      "zh-HK": "2003年設於阿魯沙的盧旺達問題國際刑事法庭辦事處",
+      "zh-CN": "2003年设于阿鲁沙的卢旺达问题国际刑事法庭办事处"
+    },
+    "body": {
+      "en": "The tribunal sat in Tanzania. What problems of travel, language and safety might a witness from Rwanda face in giving evidence?",
+      "zh-HK": "法庭設在坦桑尼亞。來自盧旺達的證人出庭作供時，在交通、語言和安全方面可能遇到哪些困難？",
+      "zh-CN": "法庭设在坦桑尼亚。来自卢旺达的证人出庭作供时，在交通、语言和安全方面可能遇到哪些困难？"
+    },
+    "src": "photos/peacekeeping-5.jpg",
+    "width": 500,
+    "height": 342,
+    "credit": "Tomsudani",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ictr_office_3.jpg"
+  },
+  {
+    "id": "europe-1",
+    "unit": "europe",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "US aid supplies carried by donkey in Greece, 1952",
+      "zh-HK": "1952年希臘以驢運送美援物資",
+      "zh-CN": "1952年希腊以驴运送美援物资"
+    },
+    "body": {
+      "en": "Follow the packages from the port to their final users. What local knowledge would planners need to turn a national allocation into effective relief?",
+      "zh-HK": "試追蹤物資從港口到用家的路程。要讓分配給一國的援助發揮作用，規劃人員須掌握哪些地方情況？",
+      "zh-CN": "试追踪物资从港口到用家的路程。要让分配给一国的援助发挥作用，规划人员须掌握哪些地方情况？"
+    },
+    "src": "photos/europe-1.jpg",
+    "width": 500,
+    "height": 496,
+    "credit": "Usconsulate",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MarshallDonkey.jpg"
+  },
+  {
+    "id": "europe-2",
+    "unit": "europe",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "Dutch tanks on manoeuvres in West Germany, 1956",
+      "zh-HK": "1956年荷蘭坦克在西德演習",
+      "zh-CN": "1956年荷兰坦克在西德演习"
+    },
+    "body": {
+      "en": "European troops exercised together after the European Defence Community proposal failed. How did joint exercises differ from a common army?",
+      "zh-HK": "歐洲防衞共同體方案失敗後，各國軍隊仍有聯合演習。聯合演習與組建共同軍隊有何分別？",
+      "zh-CN": "欧洲防卫共同体方案失败后，各国军队仍有联合演习。联合演习与组建共同军队有何分别？"
+    },
+    "src": "photos/europe-2.jpg",
+    "width": 500,
+    "height": 377,
+    "credit": "Joop van Bilsen for Anefo",
+    "licence": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vogelsang_%28West-Duitsland%29._Legeroefeningen_32e_regiment._Centuriontanks_en_infa%2C_Bestanddeelnr_050-0522.jpg"
+  },
+  {
+    "id": "europe-3",
+    "unit": "europe",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "European Commission agriculture offices in Brussels, 2014",
+      "zh-HK": "2014年歐洲委員會在布魯塞爾的農業部門辦公室",
+      "zh-CN": "2014年欧洲委员会在布鲁塞尔的农业部门办公室"
+    },
+    "body": {
+      "en": "Agricultural policy acquired a permanent staff. Why could decisions on farm prices still provoke a dispute between national governments?",
+      "zh-HK": "農業政策有常設部門負責，為何農產品定價仍可引起各國政府之間的爭議？",
+      "zh-CN": "农业政策有常设部门负责，为何农产品定价仍可引起各国政府之间的争议？"
+    },
+    "src": "photos/europe-3.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Hanna Penzer",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg"
+  },
+  {
+    "id": "europe-4",
+    "unit": "europe",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "A courtroom at the European Union’s Court of Justice, Luxembourg",
+      "zh-HK": "盧森堡歐盟法院的審判廳",
+      "zh-CN": "卢森堡欧盟法院的审判厅"
+    },
+    "body": {
+      "en": "How could a footballer turn a dispute with a club into a question of European law? Identify the rule whose reach extended across borders.",
+      "zh-HK": "一名足球員與球會之間的糾紛，怎樣演變為歐洲法律問題？指出當中跨越國界的規定。",
+      "zh-CN": "一名足球员与俱乐部之间的纠纷，怎样演变为欧洲法律问题？指出当中跨越国界的规定。"
+    },
+    "src": "photos/europe-4.jpg",
+    "width": 500,
+    "height": 373,
+    "credit": "Stefan64",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitzungssaal_EuGH.jpg"
+  },
+  {
+    "id": "europe-5",
+    "unit": "europe",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "European Central Bank headquarters in Frankfurt, 2019",
+      "zh-HK": "2019年法蘭克福歐洲中央銀行總部",
+      "zh-CN": "2019年法兰克福欧洲中央银行总部"
+    },
+    "body": {
+      "en": "This tower opened long after the euro began. What bank records could show the change in currency before notes and coins appeared?",
+      "zh-HK": "這座大樓在歐元面世多年後才啟用。歐元鈔票和硬幣流通前，哪些銀行紀錄已能反映貨幣的轉變？",
+      "zh-CN": "这座大楼在欧元面世多年后才启用。欧元钞票和硬币流通前，哪些银行记录已能反映货币的转变？"
+    },
+    "src": "photos/europe-5.jpg",
+    "width": 500,
+    "height": 385,
+    "credit": "Thomas Wolf, www.foto-tw.de",
+    "licence": "CC BY-SA 3.0 DE",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg"
+  },
+  {
+    "id": "planet-1",
+    "unit": "planet",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "A village noticeboard in Sichuan, 2005",
+      "zh-HK": "2005年四川一條村落的村務公開欄",
+      "zh-CN": "2005年四川一条村落的村务公开栏"
+    },
+    "body": {
+      "en": "The board recorded social compensation fees. Why would records of fees collected and records of births give different pictures of population policy?",
+      "zh-HK": "公開欄列出社會撫養費的徵收情況。為何收費紀錄與出生紀錄會反映人口政策的不同面貌？",
+      "zh-CN": "公开栏列出社会抚养费的征收情况。为何收费记录与出生记录会反映人口政策的不同面貌？"
+    },
+    "src": "photos/planet-1.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "David Cowhig",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danshan_Nongguang_Village_Bulletin_board.jpg"
+  },
+  {
+    "id": "planet-2",
+    "unit": "planet",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "Farmland in Punjab, India, seen from above, 2023",
+      "zh-HK": "2023年俯瞰印度旁遮普邦的農田",
+      "zh-CN": "2023年俯瞰印度旁遮普邦的农田"
+    },
+    "body": {
+      "en": "Pick out plots of different sizes. Which farmers could most easily bear the cost of seed and fertiliser if the harvest price fell?",
+      "zh-HK": "找出面積大小不一的田地。若收成時糧價下跌，哪些農民最有能力承擔種子和肥料的成本？",
+      "zh-CN": "找出面积大小不一的田地。若收成时粮价下跌，哪些农民最有能力承担种子和肥料的成本？"
+    },
+    "src": "photos/planet-2.jpg",
+    "width": 500,
+    "height": 281,
+    "credit": "DP Singh Bhullar (Bhullargraphic)",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_agricultural_fields_in_Punjab%2C_India.jpg"
+  },
+  {
+    "id": "planet-3",
+    "unit": "planet",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "Satellite view of forest clearance in Mato Grosso, Brazil, 2006",
+      "zh-HK": "2006年巴西馬托格羅索州砍伐森林的衞星影像",
+      "zh-CN": "2006年巴西马托格罗索州砍伐森林的卫星影像"
+    },
+    "body": {
+      "en": "Locate the pale rectangles among the dark green areas. What can a satellite reveal about the extent of clearance, and what requires land records?",
+      "zh-HK": "在深綠色地帶找出較淺色的方塊。衞星影像能反映多少開墾範圍？哪些問題須查閱土地紀錄？",
+      "zh-CN": "在深绿色地带找出较浅色的方块。卫星影像能反映多少开垦范围？哪些问题须查阅土地记录？"
+    },
+    "src": "photos/planet-3.jpg",
+    "width": 337,
+    "height": 420,
+    "credit": "NASA LANCE FIRMS / ESDIS",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DeforestationinBrazil2.jpg"
+  },
+  {
+    "id": "planet-4",
+    "unit": "planet",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "An early electric refrigerator with its cooling unit on top",
+      "zh-HK": "冷卻裝置設在頂部的早期電雪櫃",
+      "zh-CN": "冷却装置设在顶部的早期电冰箱"
+    },
+    "body": {
+      "en": "The outside gives few clues to the chemicals inside. What service records would help identify appliances affected by restrictions on CFCs?",
+      "zh-HK": "從外觀難以辨認機內的化學物質。要找出哪些電器受氯氟化碳管制影響，可查閱哪些維修紀錄？",
+      "zh-CN": "从外观难以辨认机内的化学物质。要找出哪些电器受氯氟化碳管制影响，可查阅哪些维修记录？"
+    },
+    "src": "photos/planet-4.jpg",
+    "width": 250,
+    "height": 515,
+    "credit": "Magi Media at the English-language Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monitor_refer.jpg"
+  },
+  {
+    "id": "planet-5",
+    "unit": "planet",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "Kyoto International Conference Center, Japan, 2023",
+      "zh-HK": "2023年日本國立京都國際會館",
+      "zh-CN": "2023年日本国立京都国际会馆"
+    },
+    "body": {
+      "en": "Delegates adopted the Kyoto Protocol here in 1997. To compare two countries’ emission targets, what figures would you need alongside their percentage cuts?",
+      "zh-HK": "代表於1997年在此通過《京都議定書》。比較兩國的減排目標時，除了削減百分比，還需要哪些數字？",
+      "zh-CN": "代表于1997年在此通过《京都议定书》。比较两国的减排目标时，除了削减百分比，还需要哪些数字？"
+    },
+    "src": "photos/planet-5.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "663highland",
+    "licence": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:230603_Kyoto_International_Conference_Center_Kyoto_Japan01s3.jpg"
+  },
+  {
+    "id": "health-1",
+    "unit": "health",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "A gate at UNICEF’s former world warehouse, Copenhagen, 2011",
+      "zh-HK": "2011年哥本哈根聯合國兒童基金會舊全球倉庫入口",
+      "zh-CN": "2011年哥本哈根联合国儿童基金会旧全球仓库入口"
+    },
+    "body": {
+      "en": "Which needs of a rural clinic could a shipment from this warehouse meet? Identify one cost that would recur after delivery.",
+      "zh-HK": "農村診所的哪些需要可由這個倉庫發貨解決？指出一項收貨後仍須定期支付的開支。",
+      "zh-CN": "农村诊所的哪些需要可由这个仓库发货解决？指出一项收货后仍须定期支付的开支。"
+    },
+    "src": "photos/health-1.jpg",
+    "width": 500,
+    "height": 306,
+    "credit": "heb@Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UNICEF_world_warehouse_gate.jpg"
+  },
+  {
+    "id": "health-2",
+    "unit": "health",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "A child receiving a polio vaccination in Somalia, 1993",
+      "zh-HK": "1993年索馬里一名兒童接種小兒麻痺症疫苗",
+      "zh-CN": "1993年索马里一名儿童接种小儿麻痺症疫苗"
+    },
+    "body": {
+      "en": "Identify the people and equipment needed for this injection. What records would tell a health team which children had missed a dose?",
+      "zh-HK": "指出這次注射所需的人手和器材。醫護團隊可憑哪些紀錄查出哪些兒童漏種了疫苗？",
+      "zh-CN": "指出这次注射所需的人手和器材。医护团队可凭哪些记录查出哪些儿童漏种了疫苗？"
+    },
+    "src": "photos/health-2.jpg",
+    "width": 500,
+    "height": 330,
+    "credit": "PV2 Andrew W. McGalliard",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somali_boy_receives_a_polio_vaccination.jpg"
+  },
+  {
+    "id": "health-3",
+    "unit": "health",
+    "grade": "s6",
+    "kind": "compare",
+    "title": {
+      "en": "An International Atomic Energy Agency team setting out for Ukraine, 2022",
+      "zh-HK": "2022年國際原子能機構派往烏克蘭的專家小組",
+      "zh-CN": "2022年国际原子能机构派往乌克兰的专家小组"
+    },
+    "body": {
+      "en": "Notice the team’s protective equipment. Why do international agreements on inspection still require practical arrangements for access to a site?",
+      "zh-HK": "留意小組的防護裝備。即使各國已就核查達成協議，為何仍須具體安排人員進入現場？",
+      "zh-CN": "留意小组的防护装备。即使各国已就核查达成协议，为何仍须具体安排人员进入现场？"
+    },
+    "src": "photos/health-3.jpg",
+    "width": 500,
+    "height": 333,
+    "credit": "IAEA Imagebank (Dean Calma / IAEA)",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IAEA_Expert_Mission_%2802011232%29_%2852318506586%29.jpg"
+  },
+  {
+    "id": "health-4",
+    "unit": "health",
+    "grade": "s6",
+    "kind": "later",
+    "title": {
+      "en": "A plaque at CERN marking the birthplace of the World Wide Web",
+      "zh-HK": "歐洲核子研究組織紀念萬維網誕生的牌匾",
+      "zh-CN": "欧洲核子研究组织纪念万维网诞生的牌匾"
+    },
+    "body": {
+      "en": "A plaque can identify a place of invention. What licensing document would explain how people elsewhere could build their own web servers?",
+      "zh-HK": "牌匾可標示發明的地點。哪份授權文件有助解釋其他地方的人如何得以建立自己的網絡伺服器？",
+      "zh-CN": "牌匾可标示发明的地点。哪份授权文件有助解释其他地方的人如何得以建立自己的网络服务器？"
+    },
+    "src": "photos/health-4.jpg",
+    "width": 500,
+    "height": 375,
+    "credit": "Max Braun",
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Where_the_WEB_was_born.jpg"
+  },
+  {
+    "id": "health-5",
+    "unit": "health",
+    "grade": "s6",
+    "kind": "archive",
+    "title": {
+      "en": "The Apollo–Soyuz handshake in orbit, 17 July 1975",
+      "zh-HK": "1975年7月17日阿波羅號與聯盟號太空人在軌道上握手",
+      "zh-CN": "1975年7月17日阿波罗号与联盟号宇航员在轨道上握手"
+    },
+    "body": {
+      "en": "Look at the hatch between the two crews. What dimensions and procedures had the two countries’ engineers needed to agree on before the handshake?",
+      "zh-HK": "留意兩組人員之間的艙口。兩國工程師須事先議定哪些尺寸和程序，雙方才可以握手？",
+      "zh-CN": "留意两组人员之间的舱口。两国工程师须事先议定哪些尺寸和程序，双方才可以握手？"
+    },
+    "src": "photos/health-5.jpg",
+    "width": 500,
+    "height": 385,
+    "credit": "NASA",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASTP_handshake_-_cropped.jpg"
+  }
+]

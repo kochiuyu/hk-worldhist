@@ -1,4 +1,5 @@
 ---
+import PhotoCollection from '../components/PhotoCollection.astro';
 import atlas from '../data/atlas.json';
 import ChapterAtlas from '../components/ChapterAtlas.astro';
 import ChapterStudies from '../components/ChapterStudies.astro';
@@ -35,6 +36,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
     <h1>{unit.title[locale]}</h1>
     <p class="lede">{unit.aim[locale]}</p>
     <nav class="no-print contents" aria-label={t('courseRead')}>
+      <a href="#photos">{t('photoNav')} ↓</a>
       {chapter && <a href="#atlas">{t('chapterAtlas')} ↓</a>}
       {expanded && <><a href="#chapters">{t('bookTitle')} ↓</a><a href="#chronology">{t('bookTimeline')} ↓</a></>}
       {unit.sections.map((s,i)=><a href={'#section-'+i}>{s.period}</a>)}
@@ -42,6 +44,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
       <a href="#investigation">{t('investigation')} ↓</a>
       {writing.length>0 && <a href="#practice">{t('coursePractice')} ↓</a>}
     </nav>
+    <PhotoCollection {locale} mode="chapter" unit={id} />
     <div class="layout">
       <div>
         {unit.sections.map((s,i)=><section id={'section-'+i}>

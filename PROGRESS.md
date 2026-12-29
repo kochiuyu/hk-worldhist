@@ -111,3 +111,9 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Added ten 15-mark source papers with three worked responses and question-specific criteria. Each asks students to relate visual evidence to geography, written evidence and their own knowledge. The source summaries are labelled.
 - Added seven original full-length answers in Set E and ten guided responses S74–S83. Guided responses reuse the linked case paragraphs with a new opening argument, comparison and conclusion. All use the existing 20-mark self-assessment controls.
 - Extended checks for dates across translations, case links, map positions, image credits, exam scope and marks. The materials are independent practice and still need subject-teacher review.
+
+## S1–S6 photograph gallery
+
+- Added 60 photographs to the twelve junior chapters and one photograph to each of the 100 senior cases. Each photo links to its source record and has captions and observation questions in English, Traditional Chinese and Simplified Chinese.
+- Added a searchable gallery, chapter selections, a keyboard-accessible viewer, and side-by-side comparison. For example, compare [Berlin in 1961 and 1989](https://kochiuyu.github.io/hk-worldhist/photos/?view=cold-war-1,cold-war-5) or [Kai Tak and Chek Lap Kok](https://kochiuyu.github.io/hk-worldhist/photos/?view=hong-kong-20th-century-4,hong-kong-20th-century-5).
+- Added checks for image coverage, credits, local files, translation dates, filter behaviour and classroom links. Later views include surviving buildings, objects and models. They need to be interpreted alongside evidence from the period.

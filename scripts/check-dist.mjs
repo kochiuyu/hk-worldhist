@@ -63,7 +63,7 @@ const localePrefixes = ['', 'zh-hk/', 'zh-cn/'];
 const expected = [];
 for (const prefix of localePrefixes) {
   expected.push(`${prefix}`);
-  expected.push(prefix+'library/');
+  expected.push(prefix+'library/', prefix+'photos/');
   expected.push(prefix+'dbq/', prefix+'senior/', prefix+'essays/');
   for (const essay of [...essays, ...synthesis, ...plans]) expected.push(prefix+'essays/'+essay.id+'/');
   for (const paper of papers) expected.push(prefix+'dbq/'+paper.id+'/');
@@ -172,7 +172,8 @@ for (const chapter of chapterMaps) {
   const asset = join(DIST, chapter.base);
   if (!existsSync(asset) || statSync(asset).size === 0) fail('Missing chapter map '+chapter.base);
 }
-for (const picture of [...pictures, ...chapterMaps.flatMap(c=>c.photos)]) {
+const photoGallery = JSON.parse(readFileSync('src/data/photos.json', 'utf8'));
+for (const picture of [...pictures, ...photoGallery, ...chapterMaps.flatMap(c=>c.photos)]) {
   const asset = join(DIST, picture.src);
   if (!existsSync(asset) || statSync(asset).size === 0) fail(`dist missing picture ${picture.src}`);
 }

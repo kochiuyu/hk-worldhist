@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import PhotoCollection from '../components/PhotoCollection.astro';
+import { photos, photoTopics, photoKinds } from '../lib/photos';
+import { uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = (key: string) => uiText(key, locale);
+const grades = [...new Set(photoTopics.map(topic => topic.grade))];
+---
+<Base {locale} current="photos" title={t('photoTitle')} description={t('photoLead')}>
+  <Crumbs {locale} items={[{ label: t('photoNav') }]} />
+  <h1>{t('photoTitle')}</h1>
+  <p class="lede">{t('photoLead')}</p>
+  <div data-filter-root>
+    <form class="filters" hidden role="search">
+      <label>{t('filterHelp')}
+        <input type="search" data-filter="query" placeholder={t('filterLibrary')} />
+      </label>
+      <label>{t('filterGrade')}
+        <select data-filter="grade">
+          <option value="all">{t('filterAll')}</option>
+          {grades.map(grade => <option value={grade}>{grade.toUpperCase()}</option>)}
+        </select>
+      </label>
+      <label>{t('filterTopic')}
+        <select data-filter="topic">
+          <option value="all">{t('filterAll')}</option>
+          {photoTopics.map(topic => <option value={topic.id} data-grade={topic.grade}>
+            {topic.grade.toUpperCase()} · {topic.title[locale]}
+          </option>)}
+        </select>
+      </label>
+      <label>{t('photoType')}
+        <select data-filter="level">
+          <option value="all">{t('filterAll')}</option>
+          {Object.entries(photoKinds).map(([value,label]) => <option {value}>{t(label)}</option>)}
+        </select>
+      </label>
+      <div>
+        <span role="status"><b data-count>{photos.length}</b> / {photos.length} {t('photoCount')}</span>
+        <button class="secondary" type="button" data-clear-filters>{t('filterClear')}</button>
+      </div>
+    </form>
+    <p data-empty hidden>{t('noResults')} {t('bookNothing')}</p>
+    <PhotoCollection {locale} mode="gallery" />
+  </div>
+</Base>
+<style>
+  .filters { grid-template-columns: minmax(0,2fr) minmax(6rem,.8fr) minmax(0,2fr) minmax(0,1.5fr) auto; align-items:end }
+  .filters label {min-width:0;margin:0}
+  input,select,button {width:100%;display:block;min-height:44px;font-size:1rem;margin-top:.25rem}
+  span {font-size:.95rem}
+  button:disabled {opacity:.56;cursor:default}
+  @media(max-width:65rem) {.filters {grid-template-columns:repeat(2,minmax(0,1fr))} .filters label:first-child {grid-column:1/-1}}
+  @media(max-width:32rem) {.filters {grid-template-columns:minmax(0,1fr);gap:.55rem}}
+</style>
