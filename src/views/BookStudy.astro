@@ -1,4 +1,5 @@
 ---
+import atlas from '../data/atlas.json';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import PaperTools from '../components/PaperTools.astro';
@@ -16,6 +17,7 @@ const base=import.meta.env.BASE_URL;
 const href=(path:string)=>localeHref(locale,path,base);
 const unit=getStudy(item.unit);
 const back=href('senior/'+item.unit)+'#chapters';
+const example = atlas.find(a=>a.id===item.unit)?.cases.find(c=>c.id===item.id);
 const readings=await getReadings(item.id,locale);
 const index=lessons.findIndex(x=>x.id===item.id);
 const previous=lessons[index-1];
@@ -50,6 +52,7 @@ const check=item.interpretation;
       <a href="#comparison">{t('bookDocuments')}</a>
       <a href="#interpretation">{t('bookTest')}</a>
       <a href="#readings">{t('bookMore')}</a>
+      {example && <a href="#case">{t('caseStudy')}</a>}
       <a href="#data">{t('bookData')}</a>
       <a href="#exercise">{t('bookExercise')} ↓</a>
     </nav>
@@ -95,6 +98,15 @@ const check=item.interpretation;
           </nav>
         </div>
       )}
+      {example && <div id="case">
+        <div class="kicker">{t('caseStudy')}</div>
+        <h3>{example.heading[locale]}</h3>
+        {example.body.map(p=><p>{p[locale]}</p>)}
+        <div class="credit references">
+          {example.refs.map(r=><a href={r.url}>{r.label[locale]} ↗</a>)}
+          <a class="no-print" href={href('senior/'+item.unit)+'#atlas'}>↑ {t('chapterAtlas')}</a>
+        </div>
+      </div>}
     </section>
     <section id="data" class="data-panel">
       <p class="kicker">{letters[2]} · {t('bookData')} · {years[0]}–{years.at(-1)}</p>
@@ -226,6 +238,9 @@ h4+p{margin-top:0}
 #interpretation{background:var(--sheet);border-left:4px solid var(--brick);padding:1.25rem;margin:1.3rem auto 2rem;scroll-margin:1rem}
 #interpretation details{padding:0;border:0}
 #interpretation p{max-width:72ch;margin:.75rem 0}
+#case{background:var(--sheet);border-left:4px solid var(--teal);padding:1.25rem;scroll-margin:1.5rem}
+#case h3{margin:.4rem 0}
+#case p{line-height:1.8}
 #readings{max-width:48rem;margin:auto;padding-bottom:0}
 .references{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem;margin-block:1rem}
 .reading{scroll-margin:1.5rem}

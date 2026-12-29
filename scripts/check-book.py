@@ -7,6 +7,8 @@ from playwright.sync_api import sync_playwright
 root = environ.get('SITE_ROOT', 'http://localhost:4321/hk-worldhist/').rstrip('/') + '/'
 items = json.loads(Path('src/data/textbook.json').read_text())
 
+atlases = {c['id']: c for c in json.loads(Path('src/data/atlas.json').read_text())}
+
 def compare(rows, item):
     x, y = [p['values'] for p in item['places'][:2]]
     mode = item['comparison']
@@ -86,6 +88,16 @@ with sync_playwright() as playwright:
             chapter = root + prefix + 'senior/' + unit + '/'
             if index == '1':
                 page.goto(chapter)
+                if unit in atlases:
+                    atlas = page.locator('#atlas')
+                    assert atlas.locator('h2').inner_text() == atlases[unit]['title'][lang]
+                    assert atlas.locator('img').evaluate_all('imgs => imgs.length === 2 && imgs.every(i=>i.naturalWidth)')
+                    assert atlas.locator('button').count() == 3
+                    for i in [0, 2, 1]:
+                        atlas.locator('button').nth(i).click()
+                        assert atlas.locator('.selected').get_attribute('data-pin') == str(i)
+                    atlas.locator('button').nth(1).click()
+                    assert not atlas.locator('.selected').count()
                 assert page.locator('#chapters li').count() == 5
                 assert page.locator('#chapters .row').count() == 10
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), page.url
@@ -94,6 +106,11 @@ with sync_playwright() as playwright:
             assert page.locator('figure img').evaluate_all('imgs => imgs.length === 2 && imgs.every(i=>i.naturalWidth)')
             assert page.locator('tbody tr').count() == len(row['years'])
             readings = json.loads(Path('src/data/book', row['id'] + '.json').read_text())
+            if unit in atlases:
+                case = atlases[unit]['cases'][int(index)-1]
+                assert page.locator('#case h3').inner_text() == case['heading'][lang]
+                assert page.locator('#case p').all_text_contents() == [p[lang] for p in case['body']]
+                assert page.locator('#case a').last.get_attribute('href').endswith('/'+unit+'/#atlas')
             assert page.locator('.reading').count() == 2
             for i, reading in enumerate(readings):
                 section = page.locator(f'#reading-{i}')

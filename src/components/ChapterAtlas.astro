@@ -1,0 +1,85 @@
+---
+import chapters from '../data/atlas.json';
+import SourceCredit from './SourceCredit.astro';
+import { uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { chapter: typeof chapters[number]; locale: Locale }
+const {chapter,locale} = Astro.props;
+const t = (key:string) => uiText(key,locale);
+const base = import.meta.env.BASE_URL;
+---
+<section id="atlas" aria-labelledby="atlas-heading">
+  <div class="kicker">{t('chapterAtlas')}</div>
+  <h2 id="atlas-heading">{chapter.title[locale]}</h2>
+  <div class="guide">
+    <figure>
+      <svg viewBox="0 0 400 310" role="img" aria-labelledby="places">
+        <title id="places">{chapter.points.map((p,i)=> (i+1)+' '+p.name[locale]).join(' · ')}</title>
+        <image href={base+chapter.base} width="400" height="310"/>
+        {chapter.points.map(({x,y},i)=><g transform={'translate('+x+' '+y+')'} data-pin={i}>
+          <circle r="14" stroke="white" stroke-width="2"/>
+          <text y="6" text-anchor="middle">{i+1}</text>
+        </g>)}
+        <path d="M377 32l6 -17 6 17 -6 -4Z" fill="#173736"/>
+        <text x="383" y="48" text-anchor="middle" fill="#173736">N</text>
+      </svg>
+      <figcaption><small>{t('atlasNote')} · <a href="https://www.naturalearthdata.com/">Natural Earth</a></small></figcaption>
+    </figure>
+    <ol>
+      {chapter.points.map((p,i)=><li>
+        <button type="button" data-point={i} aria-pressed="false">
+          <b>{i+1}</b> {p.name[locale]} · {locale==='en'?p.year:p.year.replace(/s$/,'年代')}
+        </button>
+        <p>{p.body[locale]}</p>
+      </li>)}
+    </ol>
+  </div>
+  <div class="pair">
+    {chapter.photos.map(picture=><figure>
+      <a href={base+picture.src} target="_blank" rel="noopener"><img src={base+picture.src} width={picture.width} height={picture.height} alt={picture.title[locale]}/></a>
+      <figcaption>
+        <strong>{picture.title[locale]}</strong>
+        <p>{picture.caption[locale]}</p>
+        <small><SourceCredit {picture} {locale}/></small>
+      </figcaption>
+    </figure>)}
+  </div>
+</section>
+<script>
+  for (const atlas of document.querySelectorAll('#atlas')) {
+    const buttons = atlas.querySelectorAll<HTMLButtonElement>('[data-point]');
+    const pins = atlas.querySelectorAll('[data-pin]');
+    buttons.forEach((button,i) => button.addEventListener('click', () => {
+      const active = button.getAttribute('aria-pressed') !== 'true';
+      buttons.forEach((b,j) => {
+        b.setAttribute('aria-pressed', String(active && i === j));
+        pins[j].classList.toggle('selected', active && i === j);
+      });
+    }));
+  }
+</script>
+<style>
+#atlas {margin-block:2.5rem;border-top:3px solid var(--teal);padding-top:1.2rem;scroll-margin:1rem}
+h2 {margin:.4rem 0 1.2rem}
+.guide,.pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.guide {align-items:start;margin-bottom:1rem}
+figure {margin:0;overflow-wrap:anywhere}
+.guide figure {position:sticky;top:1rem}
+svg {display:block;width:100%}
+circle,b {fill:var(--teal-deep);background:var(--teal-deep)}
+text {font:bold 17px system-ui}
+g text {fill:white}
+.selected circle,button[aria-pressed=true] b {fill:var(--brick);background:var(--brick)}
+.selected circle {stroke:#291d10;stroke-width:3px}
+ol {list-style:none;padding:0;margin:0}
+button {font:inherit;font-weight:bold;cursor:pointer;color:var(--teal-deep);background:none;border:none;padding:0;text-align:start}
+button:hover {text-decoration:underline}
+b {display:inline-grid;place-items:center;width:2rem;height:2rem;color:white;border-radius:50%;margin-right:.4rem}
+p {margin:.35rem 0 1rem;line-height:1.7}
+.pair figure {background:var(--sheet);border:1px solid var(--line)}
+.pair figcaption {padding:1rem}
+img {display:block;width:100%;height:clamp(14rem,27vw,21rem);background:#ebe4d8;object-fit:contain}
+@media(max-width:48rem){.guide,.pair{grid-template-columns:1fr;gap:1rem}.guide figure{position:static}svg{max-height:32vh}}
+@media print{.guide figure{position:static}figure,li{break-inside:avoid}img{height:6cm}b{color:black}svg{max-height:8cm}}
+</style>

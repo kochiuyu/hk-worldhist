@@ -808,6 +808,33 @@ for (const row of textbook) {
   }
 }
 console.log('Textbook studies',textbook.length,'with',bookPhotos.size,'illustrations.');
+const chapterMaps = readJson('src/data/atlas.json');
+walkLocalized(chapterMaps,'atlas');
+const atlasPhotos = new Set(textbook.flatMap(x=>x.images.map(p=>p.sourceUrl)));
+const atlasLinks = new Set();
+for (const [i,chapter] of chapterMaps.entries()) {
+  const {id,points,photos,cases,base} = chapter;
+  if (id !== studies[i]?.id || points.length !== 3 || photos.length !== 2 || cases.length !== 5 ||
+      !existsSync(join('public',base))) fail('Missing atlas material for '+id);
+  for (const [j,p] of points.entries()) {
+    if (!(p.x>=16 && p.x<=384 && p.y>=16 && p.y<=294) ||
+        points.slice(0,j).some(q=>Math.hypot(p.x-q.x,p.y-q.y)<31)) fail('Check map position '+id+' '+j);
+  }
+  for (const p of photos) {
+    if (!existsSync(join('public',p.src)) || !p.licence || !p.credit || !p.sourceUrl.startsWith('https://commons.wikimedia.org/wiki/File:') ||
+        atlasPhotos.has(p.sourceUrl)) fail('Check atlas photograph '+p.src);
+    atlasPhotos.add(p.sourceUrl);
+  }
+  for (const [j,c] of cases.entries()) {
+    if (c.id !== id+'-'+(j+1) || c.body.length!==2 ||
+        c.body.some(p=>!isLocalized(p))) fail('Invalid case study '+c.id);
+    for (const r of c.refs) {
+      if (!r.url.startsWith('https://') || !isLocalized(r.label)) fail('Check reference '+c.id);
+      atlasLinks.add(r.url);
+    }
+  }
+}
+console.log(chapterMaps.length,'chapter maps with',atlasLinks.size,'additional references.');
 const investigations = readJson('src/data/investigations.json');
 walkLocalized(investigations, 'investigations');
 if (investigations.length !== studies.length) fail('Expect one investigation per unit');

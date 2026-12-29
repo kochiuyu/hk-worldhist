@@ -1,4 +1,6 @@
 {
+  "chapterAtlas": {"en": "Places and pictures", "zh-HK": "地圖與影像", "zh-CN": "地图与影像"},
+  "atlasNote": {"en": "Select a place to highlight it. Approximate locations on a modern coastline.", "zh-HK": "選擇地名以標示位置。海岸線按現代地貌繪製，地點為約略位置。", "zh-CN": "选择地名以标示位置。海岸线按现代地貌绘制，地点为约略位置。"},
   "strandI": {"en": "The making of the modern world", "zh-HK": "現代世界的形成", "zh-CN": "现代世界的形成"},
   "strandA1": {"en": "Hong Kong", "zh-HK": "香港", "zh-CN": "香港"},
   "strandA2": {"en": "China", "zh-HK": "中國", "zh-CN": "中国"},

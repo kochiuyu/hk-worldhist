@@ -1,0 +1,1508 @@
+[
+  {
+    "id": "origins",
+    "title": {
+      "en": "From an Atlantic island to a plantation economy",
+      "zh-HK": "從大西洋島嶼到種植園經濟",
+      "zh-CN": "从大西洋岛屿到种植园经济"
+    },
+    "base": "atlas/origins.svg",
+    "points": [
+      {
+        "x": 258.74,
+        "y": 44.29,
+        "year": "1415",
+        "name": {
+          "en": "Lisbon",
+          "zh-HK": "里斯本",
+          "zh-CN": "里斯本"
+        },
+        "body": {
+          "en": "The expedition against Ceuta sailed from Portugal. Royal patronage and merchants’ credit helped to connect the conquest of ports with trade along the African coast.",
+          "zh-HK": "葡萄牙出兵攻佔休達。王室資助和商人貸款令人有條件沿非洲海岸拓展貿易，奪取港口成為其中一環。",
+          "zh-CN": "葡萄牙出兵攻占休达。王室资助和商人贷款令人有条件沿非洲海岸拓展贸易，夺取港口成为其中一环。"
+        }
+      },
+      {
+        "x": 223.23,
+        "y": 73.05,
+        "year": "1450s",
+        "name": {
+          "en": "Funchal",
+          "zh-HK": "豐沙爾",
+          "zh-CN": "丰沙尔"
+        },
+        "body": {
+          "en": "On Madeira, streams running down steep slopes supplied mills. Sugar exports linked the island to European financiers and to the expanding trade in enslaved people.",
+          "zh-HK": "馬德拉島山坡上的水流帶動糖廠機器。蔗糖出口把島民與歐洲出資人及日益活躍的奴隸販運連繫起來。",
+          "zh-CN": "马德拉岛山坡上的水流带动糖厂机器。蔗糖出口把岛民与欧洲出资人及日益活跃的奴隶贩运连系起来。"
+        }
+      },
+      {
+        "x": 141.26,
+        "y": 265.71,
+        "year": "1530s",
+        "name": {
+          "en": "Olinda",
+          "zh-HK": "奧林達",
+          "zh-CN": "奥林达"
+        },
+        "body": {
+          "en": "Settlers in Pernambuco established mills within reach of the coast. The port supplied equipment and shipped sugar while the plantations spread into Indigenous lands.",
+          "zh-HK": "伯南布哥的移民在沿海一帶開設糖廠。港口輸入設備、運出蔗糖，種植園則侵佔原住民土地。",
+          "zh-CN": "伯南布哥的移民在沿海一带开设糖厂。港口输入设备、运出蔗糖，种植园则侵占原住民土地。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/origins-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cosmographia_Claudii_Ptolomaei_ante_1467_%287455943%29_%28cropped%29.jpg",
+        "credit": "Claudius Ptolemaeus",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 360,
+        "title": {
+          "en": "A fifteenth-century reconstruction of Ptolemy’s world",
+          "zh-HK": "十五世紀重繪的托勒密世界地圖",
+          "zh-CN": "十五世纪重绘的托勒密世界地图"
+        },
+        "caption": {
+          "en": "Follow the land south of Africa towards Asia. It encloses the Indian Ocean, making a sea passage from the Atlantic look impossible. The map records the survival of an ancient geographical argument in Europe. Indian Ocean sailors already knew routes outside its framework.",
+          "zh-HK": "沿非洲南面的陸地向亞洲看，印度洋竟被陸地包圍，似乎無法從大西洋駛入。圖中保留了歐洲古代的地理學說，印度洋船員卻早已熟悉圖中沒有反映的航線。",
+          "zh-CN": "沿非洲南面的陆地向亚洲看，印度洋竟被陆地包围，似乎无法从大西洋驶入。图中保留了欧洲古代的地理学说，印度洋船员却早已熟悉图中没有反映的航线。"
+        }
+      },
+      {
+        "src": "atlas/origins-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_1854_print_Commodore_Perry.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 322,
+        "title": {
+          "en": "Perry’s fleet in a Japanese print, 1854",
+          "zh-HK": "1854年日本版畫中的培里艦隊",
+          "zh-CN": "1854年日本版画中的佩里舰队"
+        },
+        "caption": {
+          "en": "Compare the space devoted to written explanations with that given to ships and figures. The printer offered readers a way to identify unfamiliar visitors. Sizes on a crowded sheet are a poor basis for estimating the relative strength of the two navies.",
+          "zh-HK": "比較文字、船艦和人物所佔的篇幅。印刷者幫助讀者辨認陌生的訪客，但畫面擁擠，不能憑船隻在圖中的大小估計雙方海軍的實力。",
+          "zh-CN": "比较文字、船舰和人物所占的篇幅。印刷者帮助读者辨认陌生的访客，但画面拥挤，不能凭船只在图中的大小估计双方海军的实力。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "origins-1",
+        "heading": {
+          "en": "Navigation and the sugar frontier",
+          "zh-HK": "航海知識與蔗糖生產",
+          "zh-CN": "航海知识与蔗糖生产"
+        },
+        "body": [
+          {
+            "en": "Before plantations spread across the Atlantic, Portuguese settlers on Madeira had learned to combine irrigation channels, water-powered mills and credit from merchants. Pilots returning from West Africa used a wide circuit into the Atlantic to catch favourable winds. Experience recorded by one crew could reduce the risks facing the next, making regular supply voyages possible.",
+            "zh-HK": "大西洋彼岸還未廣植甘蔗，葡萄牙移民已在馬德拉島開鑿水渠，利用水力榨蔗，向商人借貸。領航員從西非回航時繞往大西洋深處，借助順風航行。前人記下的經驗降低了後來船隊的風險，使定期補給成為可能。",
+            "zh-CN": "大西洋彼岸还未广植甘蔗，葡萄牙移民已在马德拉岛开凿水渠，利用水力榨蔗，向商人借贷。领航员从西非回航时绕往大西洋深处，借助顺风航行。前人记下的经验降低了后来船队的风险，使定期补给成为可能。"
+          },
+          {
+            "en": "Portuguese settlers transferred techniques and capital to Brazil in the sixteenth century. Mills needed cane soon after cutting, so owners sought control over nearby land and a dependable workforce. They exploited Indigenous labour and increasingly bought enslaved Africans. The price of sugar in Lisbon reflected shipping costs. It could tell a buyer very little about the human cost of keeping a mill supplied.",
+            "zh-HK": "十六世紀葡萄牙移民把技術和資本帶到巴西。甘蔗收割後須盡快壓榨，糖廠東主因而力求控制附近土地，確保人手充足。他們役使原住民，後來又大量購買被奴役的非洲人。里斯本的糖價反映運輸成本，買家卻很難從價格得知糖廠為維持生產令多少人受苦。",
+            "zh-CN": "十六世纪葡萄牙移民把技术和资本带到巴西。甘蔗收割后须尽快压榨，糖厂东主因而力求控制附近土地，确保人手充足。他们役使原住民，后来又大量购买被奴役的非洲人。里斯本的糖价反映运输成本，买家却很难从价格得知糖厂为维持生产令多少人受苦。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "origins-2",
+        "heading": {
+          "en": "Who counted in a republic?",
+          "zh-HK": "共和國裏誰有代表權？",
+          "zh-CN": "共和国里谁有代表权？"
+        },
+        "body": [
+          {
+            "en": "Enlightenment writers disagreed about the best safeguard against arbitrary rule. Montesquieu emphasised dividing powers. Rousseau asked how citizens could obey laws they collectively made. In the United States the Constitution of 1787 divided authority among Congress, a president and courts. It left the qualifications for voting for representatives largely in state hands.",
+            "zh-HK": "啟蒙思想家對防止專斷統治各有見解。孟德斯鳩強調分權，盧梭則探討公民如何服從自己共同制定的法律。1787年美國憲法把權力分配給國會、總統和法院，眾議院選民資格則大致由各州決定。",
+            "zh-CN": "启蒙思想家对防止专断统治各有见解。孟德斯鸠强调分权，卢梭则探讨公民如何服从自己共同制定的法律。1787年美国宪法把权力分配给国会、总统和法院，众议院选民资格则大致由各州决定。"
+          },
+          {
+            "en": "The original rule for allocating House seats counted three fifths of the enslaved population in a state’s total. Enslaved people gained no corresponding vote. Slaveholding states acquired more seats than a count limited to free inhabitants would have allowed. This distinction between being counted and being represented helps explain how constitutional restraints could coexist with growing political power for slaveholders.",
+            "zh-HK": "按原有規定，各州分配眾議院議席時，須把奴隸人口的五分之三計入人口總數。奴隸並無相應的投票權。與只計算自由居民相比，蓄奴州因而多得議席。把計算人口與行使代表權分開考察，便可理解憲制何以一面限制政府權力，一面增強奴隸主的政治勢力。",
+            "zh-CN": "按原有规定，各州分配众议院议席时，须把奴隶人口的五分之三计入人口总数。奴隶并无相应的投票权。与只计算自由居民相比，蓄奴州因而多得议席。把计算人口与行使代表权分开考察，便可理解宪制何以一面限制政府权力，一面增强奴隶主的政治势力。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US National Archives · Original Constitution, Article I, section 2",
+              "zh-HK": "美國國家檔案館・憲法原文第一條第二節",
+              "zh-CN": "美国国家档案馆·宪法原文第一条第二节"
+            },
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          }
+        ]
+      },
+      {
+        "id": "origins-3",
+        "heading": {
+          "en": "When Parliament entered the mill",
+          "zh-HK": "國會如何介入工廠事務",
+          "zh-CN": "国会如何介入工厂事务"
+        },
+        "body": [
+          {
+            "en": "A factory brought children of different families under a single employer. Reformers could question witnesses about starting times, accidents and punishment in a named mill. Manufacturers replied that shorter hours would increase costs and deprive poor households of earnings. Parents relying on several small wages could share that fear even when they disliked the conditions.",
+            "zh-HK": "工廠把不同家庭的兒童集中在同一僱主之下。改革者可以就某家工廠的開工時間、意外和懲罰盤問證人。廠商卻指縮短工時會增加成本，削減貧困家庭的收入。依靠幾份微薄工資過活的父母，即使不滿工作環境，也可能有同樣憂慮。",
+            "zh-CN": "工厂把不同家庭的儿童集中在同一雇主之下。改革者可以就某家工厂的开工时间、意外和惩罚盘问证人。厂商却指缩短工时会增加成本，削减贫困家庭的收入。依靠几份微薄工资过活的父母，即使不满工作环境，也可能有同样忧虑。"
+          },
+          {
+            "en": "The Factory Act of 1833 restricted children’s hours in much of the British textile industry, required schooling for younger workers and appointed four inspectors. A law on hours meant little if a child’s age could not be verified. The growth of inspection and age certification shows how industrialisation drew government into relationships previously supervised within households.",
+            "zh-HK": "1833年英國《工廠法》限制多類紡織廠童工的工時，規定年幼工人須接受教育，並設四名督察。若無法核實兒童的年齡，工時限制便難以執行。巡查和年齡證明制度的發展，顯示工業化如何促使政府介入以往由家庭自行監督的事務。",
+            "zh-CN": "1833年英国《工厂法》限制多类纺织厂童工的工时，规定年幼工人须接受教育，并设四名督察。若无法核实儿童的年龄，工时限制便难以执行。巡查和年龄证明制度的发展，显示工业化如何促使政府介入以往由家庭自行监督的事务。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "UK Parliament · The 1833 Factory Act and its enforcement",
+              "zh-HK": "英國國會・1833年《工廠法》及其執行",
+              "zh-CN": "英国国会·1833年《工厂法》及其执行"
+            },
+            "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/"
+          }
+        ]
+      },
+      {
+        "id": "origins-4",
+        "heading": {
+          "en": "Two routes to technical expertise",
+          "zh-HK": "中日如何培養技術人才",
+          "zh-CN": "中日如何培养技术人才"
+        },
+        "body": [
+          {
+            "en": "Officials who established the Jiangnan Arsenal in Shanghai in 1865 faced a practical difficulty. Imported equipment could be bought quickly, yet maintaining it demanded a continuing supply of trained people. The arsenal employed foreign specialists and Chinese scholars to translate technical works. The Fuzhou Navy Yard also developed schools for shipbuilding and navigation.",
+            "zh-HK": "1865年官員在上海創辦江南製造總局，面對一項實際困難。外國機器很快便可購得，日後維修卻要源源不絕的人才。製造局聘用外籍專家與中國學者合作翻譯科技著作。福州船政局也設學堂教授造船和航海知識。",
+            "zh-CN": "1865年官员在上海创办江南制造总局，面对一项实际困难。外国机器很快便可购得，日后维修却要源源不绝的人才。制造局聘用外籍专家与中国学者合作翻译科技著作。福州船政局也设学堂教授造船和航海知识。"
+          },
+          {
+            "en": "The Iwakura Mission of 1871–73 sent senior Japanese leaders abroad to examine schools, factories and governments. On returning, they could combine lessons from several countries in national reforms. Both states invested in learning. The difference was especially visible when officials had to connect a specialist institution with taxation, recruitment and schooling beyond its own region.",
+            "zh-HK": "1871至1873年，日本派出岩倉使節團，高級官員親往外國考察學校、工廠和政府機關。回國後，他們可綜合各國經驗推動全國改革。兩國都投資培養人才。當官員要把專門機構與區外的稅收、招募和教育制度連繫起來，兩國的差異便尤其明顯。",
+            "zh-CN": "1871至1873年，日本派出岩仓使节团，高级官员亲往外国考察学校、工厂和政府机关。回国后，他们可综合各国经验推动全国改革。两国都投资培养人才。当官员要把专门机构与区外的税收、招募和教育制度连系起来，两国的差异便尤其明显。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "origins-5",
+        "heading": {
+          "en": "A treaty on paper and a boundary on the ground",
+          "zh-HK": "條約上的領土與實際控制",
+          "zh-CN": "条约上的领土与实际控制"
+        },
+        "body": [
+          {
+            "en": "The scientific surveys and maps available to nineteenth-century diplomats gave distant governments a new confidence in drawing boundaries. A line following a river looked precise in a treaty. Communities on both banks might rely on the same grazing grounds, ferry crossings or markets. A customs post could turn a short journey into an international transaction.",
+            "zh-HK": "十九世紀的測量成果和地圖，使遠在歐洲的政府更有信心劃定邊界。條約沿河劃界，看來十分精確。兩岸居民卻可能共用牧場、渡口和市集。設立海關後，短途往來也變成跨境交易。",
+            "zh-CN": "十九世纪的测量成果和地图，使远在欧洲的政府更有信心划定边界。条约沿河划界，看来十分精确。两岸居民却可能共用牧场、渡口和市集。设立海关后，短途往来也变成跨境交易。"
+          },
+          {
+            "en": "In the Congo basin Leopold II of Belgium secured recognition of his personal authority over the Congo Free State in 1885. Officials and concession companies later used armed coercion to collect rubber. Reports of abuses helped force the transfer to Belgian state rule in 1908. Recognition by other powers had offered residents little protection from the officials exercising authority.",
+            "zh-HK": "1885年，比利時國王利奧波德二世取得列強承認，由他個人統治剛果自由邦。官員和取得特許權的公司其後用武力迫使居民採集橡膠。暴行曝光促使比利時政府於1908年接管當地。列強承認這個政權，對受其官員管治的居民卻沒有提供多少保障。",
+            "zh-CN": "1885年，比利时国王利奥波德二世取得列强承认，由他个人统治刚果自由邦。官员和取得特许权的公司其后用武力迫使居民采集橡胶。暴行曝光促使比利时政府于1908年接管当地。列强承认这个政权，对受其官员管治的居民却没有提供多少保障。"
+          }
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "id": "civic",
+    "title": {
+      "en": "Who governed across the harbour?",
+      "zh-HK": "誰管治維港兩岸？",
+      "zh-CN": "谁管治维港两岸？"
+    },
+    "base": "atlas/civic.svg",
+    "points": [
+      {
+        "x": 96.0,
+        "y": 245.79,
+        "year": "1870",
+        "name": {
+          "en": "Sheung Wan",
+          "zh-HK": "上環",
+          "zh-CN": "上环"
+        },
+        "body": {
+          "en": "Chinese merchants secured an ordinance incorporating Tung Wah Hospital. Their management of relief gave the colonial administration a channel for negotiating with local society.",
+          "zh-HK": "華商促成東華醫院成立為法團的條例通過。他們主持賑濟工作，殖民地政府亦可透過他們與民間磋商。",
+          "zh-CN": "华商促成东华医院成立为法团的条例通过。他们主持赈济工作，殖民地政府亦可透过他们与民间磋商。"
+        }
+      },
+      {
+        "x": 304.0,
+        "y": 51.24,
+        "year": "1941",
+        "name": {
+          "en": "Kowloon City",
+          "zh-HK": "九龍城",
+          "zh-CN": "九龙城"
+        },
+        "body": {
+          "en": "Japanese forces took Kowloon before crossing the harbour. The separation by water briefly prolonged resistance on the island while civilians faced occupation on the mainland.",
+          "zh-HK": "日軍先佔九龍，然後渡海。海港屏障令港島守軍得以多抵抗數天，此時九龍居民已身陷淪陷區。",
+          "zh-CN": "日军先占九龙，然后渡海。海港屏障令港岛守军得以多抵抗数天，此时九龙居民已身陷沦陷区。"
+        }
+      },
+      {
+        "x": 196.0,
+        "y": 258.76,
+        "year": "1997",
+        "name": {
+          "en": "Wan Chai",
+          "zh-HK": "灣仔",
+          "zh-CN": "湾仔"
+        },
+        "body": {
+          "en": "The handover ceremony took place on the waterfront. An international transfer of sovereignty left practical questions about individual laws to be settled through constitutional procedures.",
+          "zh-HK": "政權交接儀式在海旁舉行。主權交接之際，原有法律如何逐一處理，還要依照憲制程序決定。",
+          "zh-CN": "政权交接仪式在海旁举行。主权交接之际，原有法律如何逐一处理，还要依照宪制程序决定。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/civic-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jap_festival_hk.jpg",
+        "credit": "Wikimedia Commons",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 740,
+        "title": {
+          "en": "A street dressed for the first anniversary of occupation",
+          "zh-HK": "日佔一周年的街道布置",
+          "zh-CN": "日占一周年的街道布置"
+        },
+        "caption": {
+          "en": "Vertical signs carry a public message above pedestrians. Calling the occasion a celebration of a “new” Hong Kong gave conquest the appearance of renewal. A resident passing below the decorations had little control over the slogan displayed overhead.",
+          "zh-HK": "直幅高掛行人頭上，佔領者以慶祝「新香港」為名，把征服描繪成新生。居民即使在布置下走過，也未必有權決定街上懸掛甚麼標語。",
+          "zh-CN": "直幅高挂行人头上，占领者以庆祝「新香港」为名，把征服描绘成新生。居民即使在布置下走过，也未必有权决定街上悬挂甚么标语。"
+        }
+      },
+      {
+        "src": "atlas/civic-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-08_1967%E5%B9%B4_%E9%A6%99%E6%B8%AF%E7%94%B5%E8%BD%A6%E5%B7%A5%E4%BA%BA%E7%BD%A2%E5%B7%A52.jpg",
+        "credit": "《人民画报》",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 317,
+        "title": {
+          "en": "A meeting of the struggle committee, 1967",
+          "zh-HK": "1967年鬥委會集會",
+          "zh-CN": "1967年斗委会集会"
+        },
+        "caption": {
+          "en": "Raised hands and a prominent appeal to Mao’s thought dominate this published photograph. The composition helps explain how organisers presented solidarity to readers in mainland China. To estimate wider support, compare attendance with reports from workplaces outside the meeting.",
+          "zh-HK": "刊出的照片突出高舉的手臂和宣揚毛澤東思想的標語。構圖反映組織者如何向內地讀者展示團結。要估計社會支持程度，還須查考會場以外各工作場所的紀錄。",
+          "zh-CN": "刊出的照片突出高举的手臂和宣扬毛泽东思想的标语。构图反映组织者如何向内地读者展示团结。要估计社会支持程度，还须查考会场以外各工作场所的记录。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "civic-1",
+        "heading": {
+          "en": "A hospital with political influence",
+          "zh-HK": "從醫院看華人參政的途徑",
+          "zh-CN": "从医院看华人参政的途径"
+        },
+        "body": [
+          {
+            "en": "When Tung Wah Hospital opened in 1872, its directors organised care for the sick and burials for those whose families could not afford them. Merchants with links to native-place associations could collect subscriptions, find translators and relay grievances to officials. Their usefulness to a small colonial administration gave them opportunities to be heard on matters beyond medicine.",
+            "zh-HK": "東華醫院於1872年開院，董事除了安排診治病人，也為無力負擔殮葬費的家庭辦理後事。商人憑同鄉會館的人脈募集捐款、物色傳譯和轉達民怨。殖民政府人手有限，倚重他們協助，董事因而有機會就醫療以外的事務發言。",
+            "zh-CN": "东华医院于1872年开院，董事除了安排诊治病人，也为无力负担殓葬费的家庭办理后事。商人凭同乡会馆的人脉募集捐款、物色传译和转达民怨。殖民政府人手有限，倚重他们协助，董事因而有机会就医疗以外的事务发言。"
+          },
+          {
+            "en": "An appointment to a council formalised some of this access. It also selected particular voices. A merchant petitioning for less disruptive inspections might share a tenant’s concern about searches but oppose the expense of improving tenements. A petition signed by respected directors reveals who could approach the governor more readily than it reveals the views of all Chinese residents.",
+            "zh-HK": "獲委任為議員，讓部分華人有正式渠道參政，但獲選者各有自身利益。商人或會與租戶一樣反對入屋搜查，卻不願負擔改善唐樓環境的費用。一份由知名董事聯署的請願書，既能顯示誰較容易接近港督，卻未必反映全港華人的意見。",
+            "zh-CN": "获委任为议员，让部分华人有正式渠道参政，但获选者各有自身利益。商人或会与租户一样反对入屋搜查，却不愿负担改善唐楼环境的费用。一份由知名董事联署的请愿书，既能显示谁较容易接近港督，却未必反映全港华人的意见。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "civic-2",
+        "heading": {
+          "en": "From military rule to civilian government",
+          "zh-HK": "從軍政府到恢復民政",
+          "zh-CN": "从军政府到恢复民政"
+        },
+        "body": [
+          {
+            "en": "The formal Japanese surrender in Hong Kong took place on 16 September 1945. Rear Admiral Cecil Harcourt headed a temporary British military administration. Reopening the port, obtaining rice and restoring a usable currency mattered to residents who had lost savings in military yen. Success in those tasks could win cooperation before a constitutional settlement had been discussed.",
+            "zh-HK": "1945年九月十六日，日軍在香港正式簽署降書。英國海軍少將夏慤主持臨時軍政府。對因軍票失效而損失積蓄的居民來說，重開港口、取得白米和恢復貨幣流通至為重要。憲制安排尚未展開討論，政府已可憑解決民生問題爭取市民合作。",
+            "zh-CN": "1945年九月十六日，日军在香港正式签署降书。英国海军少将夏悫主持临时军政府。对因军票失效而损失积蓄的居民来说，重开港口、取得白米和恢复货币流通至为重要。宪制安排尚未展开讨论，政府已可凭解决民生问题争取市民合作。"
+          },
+          {
+            "en": "Civil government resumed in May 1946. Young’s proposal then raised a different question. If elected representatives acquired responsibility for services and power to raise revenue, which functions would remain with existing departments? A constitutional plan that seemed modest in London could threaten established interests in Hong Kong precisely because it redistributed control over everyday expenditure.",
+            "zh-HK": "1946年五月恢復民政。楊慕琦的建議帶來另一個問題。若民選代表可管理公共服務和自行籌措收入，原有政府部門會保留哪些職權？倫敦眼中幅度有限的改革，恰好因為要重新分配日常開支的決定權，在香港觸動了既得利益。",
+            "zh-CN": "1946年五月恢复民政。杨慕琦的建议带来另一个问题。若民选代表可管理公共服务和自行筹措收入，原有政府部门会保留哪些职权？伦敦眼中幅度有限的改革，恰好因为要重新分配日常开支的决定权，在香港触动了既得利益。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "civic-3",
+        "heading": {
+          "en": "The limits of an independent investigation",
+          "zh-HK": "獨立調查遇上警隊反彈",
+          "zh-CN": "独立调查遇上警队反弹"
+        },
+        "body": [
+          {
+            "en": "A new institution needs cooperation from the people whose behaviour it is meant to change. As the ICAC pursued old cases, many serving police officers feared prosecution for practices once tolerated by superiors. In October 1977 protesters from the force entered ICAC premises. The dispute threatened the ability of two law enforcement bodies to work together.",
+            "zh-HK": "新機構要改變某個群體的行為，也需要這群人的合作。廉署追查舊案時，不少在職警員擔心，過往上司默許的行為會令自己受到檢控。1977年十月，抗議的警員闖入廉署辦事處。警廉衝突危及兩個執法機關的合作。",
+            "zh-CN": "新机构要改变某个群体的行为，也需要这群人的合作。廉署追查旧案时，不少在职警员担心，过往上司默许的行为会令自己受到检控。1977年十月，抗议的警员闯入廉署办事处。警廉冲突危及两个执法机关的合作。"
+          },
+          {
+            "en": "Governor MacLehose announced a partial amnesty for most offences committed before the beginning of 1977, with exceptions including particularly serious cases. Critics argued that earlier victims had been denied justice. The government gained a chance to enforce a clearer rule for future conduct. The episode separates the punishment of past wrongdoing from prevention of new corruption.",
+            "zh-HK": "港督麥理浩宣布局部特赦，涵蓋1977年以前的大部分貪污罪行，案情特別嚴重等情況除外。批評者認為昔日受害人未能討回公道。政府則有機會為日後執法劃出較清晰的界線。這場衝突反映追究過往罪責和預防日後貪污，可能涉及不同的政策取捨。",
+            "zh-CN": "港督麦理浩宣布局部特赦，涵盖1977年以前的大部分贪污罪行，案情特别严重等情况除外。批评者认为昔日受害人未能讨回公道。政府则有机会为日后执法划出较清晰的界线。这场冲突反映追究过往罪责和预防日后贪污，可能涉及不同的政策取舍。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "civic-4",
+        "heading": {
+          "en": "Following a vote through two elections",
+          "zh-HK": "一張選票如何間接影響立法局？",
+          "zh-CN": "一张选票如何间接影响立法局？"
+        },
+        "body": [
+          {
+            "en": "In 1985 the Legislative Council gained twenty-four elected members. Twelve came from functional constituencies and twelve from an electoral college. Of the latter, ten were chosen by groupings of District Board members and one each by the Urban Council and the Provisional Regional Council. A resident could influence some of these choices through an earlier local election.",
+            "zh-HK": "1985年立法局有二十四席由選舉產生，功能組別和選舉團各佔十二席。選舉團的議席中，十席由區議員分組選出，另兩席分別由市政局和臨時區域市政局選出。居民較早前在地區選舉投票，便可間接影響其中一些議席的歸屬。",
+            "zh-CN": "1985年立法局有二十四席由选举产生，功能组别和选举团各占十二席。选举团的议席中，十席由区议员分组选出，另两席分别由市政局和临时区域市政局选出。居民较早前在地区选举投票，便可间接影响其中一些议席的归属。"
+          },
+          {
+            "en": "Indirect election gave campaigning at district level new significance. It also meant that a legislator might owe election to a small circle of councillors whose preferences differed from those of residents. The geographical polls of 1991 shortened that chain. The number of elected seats alone therefore gives a misleading picture of the change in accountability.",
+            "zh-HK": "間接選舉提高了地區競選的重要性。但立法局議員可能只需取得少數地方議員支持，這些議員的取向又未必與居民一致。1991年地方選區直選減少了中間環節。若只數有多少議席由選舉產生，便容易忽略議員須向誰負責的改變。",
+            "zh-CN": "间接选举提高了地区竞选的重要性。但立法局议员可能只需取得少数地方议员支持，这些议员的取向又未必与居民一致。1991年地方选区直选减少了中间环节。若只数有多少议席由选举产生，便容易忽略议员须向谁负责的改变。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "civic-5",
+        "heading": {
+          "en": "What happened to an existing ordinance?",
+          "zh-HK": "原有條例在回歸後如何處理？",
+          "zh-CN": "原有条例在回归后如何处理？"
+        },
+        "body": [
+          {
+            "en": "A supplier delivering goods in July 1997 might have signed a contract in June. Requiring every commercial relationship to start afresh would have created uncertainty about prices, debts and remedies. Article 8 of the Basic Law provided a general rule of continuity. Article 160 dealt with the adoption of laws already in force when the Region was established.",
+            "zh-HK": "供應商在1997年七月交貨，合約可能在六月已經簽訂。若所有交易都要重新議定，價格、債務和違約後的補救辦法便會出現疑問。《基本法》第八條確立延續原有法律的一般原則，第一百六十條則處理特區成立時如何採用原有法律。",
+            "zh-CN": "供应商在1997年七月交货，合约可能在六月已经签订。若所有交易都要重新议定，价格、债务和违约后的补救办法便会出现疑问。《基本法》第八条确立延续原有法律的一般原则，第一百六十条则处理特区成立时如何采用原有法律。"
+          },
+          {
+            "en": "In February 1997 the Standing Committee of the National People’s Congress decided which existing laws, or provisions within them, would not be adopted. Courts could continue applying familiar commercial rules, while legislative institutions changed. For new local laws Article 17 provided for reporting to the Standing Committee for the record and defined the circumstances in which a law could be returned.",
+            "zh-HK": "1997年二月，全國人大常委會決定哪些原有法律或個別條文不予採用。立法機關雖有變動，法院仍可沿用熟悉的商業規則。至於特區新制定的法律，第十七條規定須報全國人大常委會備案，並列明在甚麼情況下可發回有關法律。",
+            "zh-CN": "1997年二月，全国人大常委会决定哪些原有法律或个别条文不予采用。立法机关虽有变动，法院仍可沿用熟悉的商业规则。至于特区新制定的法律，第十七条规定须报全国人大常委会备案，并列明在甚么情况下可发回有关法律。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Basic Law · Article 17 on filing and returning legislation",
+              "zh-HK": "《基本法》第17條・法律的備案和發回",
+              "zh-CN": "《基本法》第17条·法律的备案和发回"
+            },
+            "url": "https://www.basiclaw.gov.hk/en/basiclaw/chapter2.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "housing",
+    "title": {
+      "en": "How rail and housing changed the city",
+      "zh-HK": "鐵路與房屋如何改變城市",
+      "zh-CN": "铁路与房屋如何改变城市"
+    },
+    "base": "atlas/housing.svg",
+    "points": [
+      {
+        "x": 186.59,
+        "y": 265.71,
+        "year": "1916",
+        "name": {
+          "en": "Tsim Sha Tsui",
+          "zh-HK": "尖沙咀",
+          "zh-CN": "尖沙咀"
+        },
+        "body": {
+          "en": "Passengers arriving by train at the new terminus could cross the harbour by ferry. The waterfront concentrated long-distance transport, hotels and regional trade.",
+          "zh-HK": "旅客抵達新火車總站後可轉乘渡輪過海。海旁匯聚了長途交通、酒店及區域貿易活動。",
+          "zh-CN": "旅客抵达新火车总站后可转乘渡轮过海。海旁汇聚了长途交通、酒店及区域贸易活动。"
+        }
+      },
+      {
+        "x": 167.08,
+        "y": 176.09,
+        "year": "1954",
+        "name": {
+          "en": "Shek Kip Mei",
+          "zh-HK": "石硤尾",
+          "zh-CN": "石硖尾"
+        },
+        "body": {
+          "en": "Resettling fire victims near existing workplaces helped earners keep their jobs. Early blocks saved space by sharing washing and toilet facilities among many households.",
+          "zh-HK": "火災災民在原有工作地點附近獲安置，較易保住飯碗。早期徙置大廈由多戶共用浴室和廁所，節省空間。",
+          "zh-CN": "火灾灾民在原有工作地点附近获安置，较易保住饭碗。早期徙置大厦由多户共用浴室和厕所，节省空间。"
+        }
+      },
+      {
+        "x": 232.92,
+        "y": 44.29,
+        "year": "1983",
+        "name": {
+          "en": "Sha Tin",
+          "zh-HK": "沙田",
+          "zh-CN": "沙田"
+        },
+        "body": {
+          "en": "Electrification of the full British Section allowed a frequent suburban service. Commuters could live beyond the hills separating the new town from urban Kowloon.",
+          "zh-HK": "九廣鐵路英段全線電氣化，市郊列車班次更頻密。上班族可跨越分隔九龍市區與沙田新市鎮的山嶺通勤。",
+          "zh-CN": "九广铁路英段全线电气化，市郊列车班次更频密。上班族可跨越分隔九龙市区与沙田新市镇的山岭通勤。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/housing-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taikoo_dockyard_under_US_air_raid.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 377,
+        "title": {
+          "en": "An American air raid on Taikoo Dockyard, 16 January 1945",
+          "zh-HK": "1945年1月16日美軍空襲太古船塢",
+          "zh-CN": "1945年1月16日美军空袭太古船坞"
+        },
+        "caption": {
+          "en": "Long slips and vessels are visible through the smoke. The same concentration of workshops and deep water that made the dockyard useful in peacetime exposed it to attack under occupation. Smoke obscures the extent of damage and says little about casualties ashore.",
+          "zh-HK": "濃煙間隱約可見狹長船台和船隻。工場集中，鄰近深水區，既有利平日營運，也令船塢在淪陷時成為襲擊目標。煙霧遮蔽了受損情況，岸上傷亡亦難以估計。",
+          "zh-CN": "浓烟间隐约可见狭长船台和船只。工场集中，邻近深水区，既有利平日营运，也令船坞在沦陷时成为袭击目标。烟雾遮蔽了受损情况，岸上伤亡亦难以估计。"
+        }
+      },
+      {
+        "src": "atlas/housing-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kin_Ming_Estate.jpg",
+        "credit": "Baycrest",
+        "licence": "CC BY-SA 2.5",
+        "width": 500,
+        "height": 375,
+        "title": {
+          "en": "Kin Ming Estate, Tseung Kwan O, photographed in 2005",
+          "zh-HK": "2005年拍攝的將軍澳健明邨",
+          "zh-CN": "2005年拍摄的将军澳健明邨"
+        },
+        "caption": {
+          "en": "Use this later view to test the legacy of new town planning. Count the repeated towers and locate the lower structures beside them. The skyline reveals density, while the adequacy of local jobs and services requires evidence from residents and transport surveys.",
+          "zh-HK": "這張較後期的照片可用來考察新市鎮規劃的長遠影響。試數外形相近的大廈，找出旁邊的低層建築。樓宇密度一目了然，區內就業和服務是否充足則須參考居民意見和交通調查。",
+          "zh-CN": "这张较后期的照片可用来考察新市镇规划的长远影响。试数外形相近的大厦，找出旁边的低层建筑。楼宇密度一目了然，区内就业和服务是否充足则须参考居民意见和交通调查。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "housing-1",
+        "heading": {
+          "en": "Wharves, warehouses and migrant networks",
+          "zh-HK": "碼頭、貨倉與移民網絡",
+          "zh-CN": "码头、货仓与移民网络"
+        },
+        "body": [
+          {
+            "en": "When the Kowloon–Canton Railway opened throughout in 1911, a consignment from Guangzhou could reach the Kowloon waterfront without following the river route. A trading house might arrange a loan, rent warehouse space and book an ocean passage before selling the cargo abroad. Each transaction generated local income even if the goods underwent little processing in Hong Kong.",
+            "zh-HK": "1911年九廣鐵路全線通車後，廣州貨物可循陸路運到九龍海旁。商行在轉售貨物到海外之前，可能要向銀行借貸、租用貨倉和預訂遠洋輪船艙位。即使貨物很少在港加工，每道手續仍為本地帶來收入。",
+            "zh-CN": "1911年九广铁路全线通车后，广州货物可循陆路运到九龙海旁。商行在转售货物到海外之前，可能要向银行借贷、租用货仓和预订远洋轮船舱位。即使货物很少在港加工，每道手续仍为本地带来收入。"
+          },
+          {
+            "en": "The value of the free port depended on these connections. A low tariff could attract shipping but could not tell a merchant whether a distant customer would pay. Family firms, remittance houses and native-place associations supplied information and credit across southern China and Southeast Asia. Their reach helps explain why political disruption beyond the colony affected livelihoods inside it.",
+            "zh-HK": "自由港的價值有賴這些聯繫。低關稅可以吸引船隻停泊，卻不能告訴商人遠方客戶是否可靠。家族商號、銀信局和同鄉會館在華南及東南亞各地提供消息和信貸。這些網絡跨越政界，因而殖民地以外的政治動盪也會影響本港居民的生計。",
+            "zh-CN": "自由港的价值有赖这些联系。低关税可以吸引船只停泊，却不能告诉商人远方客户是否可靠。家族商号、银信局和同乡会馆在华南及东南亚各地提供消息和信贷。这些网络跨越政界，因而殖民地以外的政治动荡也会影响本港居民的生计。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "housing-2",
+        "heading": {
+          "en": "Why a label of origin mattered",
+          "zh-HK": "產地標籤為何重要？",
+          "zh-CN": "产地标签为何重要？"
+        },
+        "body": [
+          {
+            "en": "In the 1960s overseas quotas restricted sales of Hong Kong cotton textiles. When an importer could accept only a limited number of garments, more elaborate finishing or a better design raised the value of each available place in the quota. Some firms diversified into toys, watches and electronics. Export restrictions helped shape what factories made.",
+            "zh-HK": "1960年代，海外市場對香港棉紡織品實施配額限制。進口商可接收的成衣數量有限，廠商便可改良設計、提高加工質素，增加每份配額的出口貨值。有些廠商轉而生產玩具、鐘錶和電子產品。出口限制也影響了工廠生產甚麼。",
+            "zh-CN": "1960年代，海外市场对香港棉纺织品实施配额限制。进口商可接收的成衣数量有限，厂商便可改良设计、提高加工质量，增加每份配额的出口货值。有些厂商转而生产玩具、钟表和电子产品。出口限制也影响了工厂生产甚么。"
+          },
+          {
+            "en": "After manufacturing moved across the boundary, a Hong Kong trading company could arrange a sale without the finished goods qualifying as Hong Kong products. Rules of origin determined access to particular markets. Hong Kong joined GATT separately in 1986 and became an original member of the World Trade Organization in 1995. Separate customs status sustained this commercial role after 1997.",
+            "zh-HK": "工序北移後，香港貿易公司可以接訂單，成品卻未必符合香港產品的資格。貨物能否以特定條件進入海外市場，須視乎原產地規則。香港在1986年單獨加入《關稅及貿易總協定》，1995年成為世界貿易組織創始成員。獨立關稅區地位讓香港在1997年後繼續發揮這種貿易作用。",
+            "zh-CN": "工序北移后，香港贸易公司可以接订单，成品却未必符合香港产品的资格。货物能否以特定条件进入海外市场，须视乎原产地规则。香港在1986年单独加入《关税及贸易总协定》，1995年成为世界贸易组织创始成员。独立关税区地位让香港在1997年后继续发挥这种贸易作用。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Basic Law · Article 116 on a separate customs territory",
+              "zh-HK": "《基本法》第116條・單獨關稅區",
+              "zh-CN": "《基本法》第116条·单独关税区"
+            },
+            "url": "https://www.basiclaw.gov.hk/en/basiclaw/chapter5.html"
+          }
+        ]
+      },
+      {
+        "id": "housing-3",
+        "heading": {
+          "en": "What changed behind the front door?",
+          "zh-HK": "由共用設施到獨立廚廁",
+          "zh-CN": "由共用设施到独立厨厕"
+        },
+        "body": [
+          {
+            "en": "In early resettlement blocks the corridor often doubled as a place to prepare food. Sharing taps and lavatories saved construction space but imposed daily costs in waiting, carrying water and supervising children. In the Mark IV blocks introduced in the 1960s, a private lavatory and balcony gave each household greater control over these routines.",
+            "zh-HK": "早期徙置大廈的走廊常兼作煮食地方。共用水龍頭和廁所節省建築空間，居民卻要天天花時間輪候、提水和照顧子女。1960年代推出的第四型徙置大廈，每戶設有獨立廁所和露台，住戶較能自行安排日常生活。",
+            "zh-CN": "早期徙置大厦的走廊常兼作煮食地方。共用水龙头和厕所节省建筑空间，居民却要天天花时间轮候、提水和照顾子女。1960年代推出的第四型徙置大厦，每户设有独立厕所和露台，住户较能自行安排日常生活。"
+          },
+          {
+            "en": "By 1971 the completion of Wah Fu Estate offered a second measure of progress. Its schools, shops and bus terminus influenced how far children travelled and whether parents could reach work. Counting flats would miss both changes. A historian could compare floor plans for privacy, then use tenants’ accounts and journey times to test whether the wider estate met household needs.",
+            "zh-HK": "至1971年華富邨建成，還有另一個衡量進步的準則。邨內學校、商店和巴士總站影響孩子上學的路程，也關乎父母上班是否方便。只計算單位數目會忽略這兩項轉變。歷史學者可比較平面圖，了解私隱有何改善，再查住戶口述和車程，判斷屋邨設施是否切合家庭需要。",
+            "zh-CN": "至1971年华富邨建成，还有另一个衡量进步的准则。邨内学校、商店和巴士总站影响孩子上学的路程，也关乎父母上班是否方便。只计算单位数量会忽略这两项转变。历史学者可比较平面图，了解私隐有何改善，再查住户口述和车程，判断屋邨设施是否切合家庭需要。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Hong Kong Housing Authority · Public housing development",
+              "zh-HK": "香港房屋委員會・公共房屋發展",
+              "zh-CN": "香港房屋委员会·公共住房发展"
+            },
+            "url": "https://www.hkha.gov.hk/en/about-us/public-housing-heritage/public-housing-development/index.html"
+          }
+        ]
+      },
+      {
+        "id": "housing-4",
+        "heading": {
+          "en": "When a railway became a suburban service",
+          "zh-HK": "鐵路如何配合新市鎮發展？",
+          "zh-CN": "铁路如何配合新市镇发展？"
+        },
+        "body": [
+          {
+            "en": "The original Kowloon–Canton Railway served long-distance passengers and freight. The expansion of Sha Tin and Tai Po created a different demand. Commuters needed frequent trains at predictable times, especially when many thousands started work in Kowloon on the same morning. Double tracking and electrification, completed along the British section in 1983, allowed much more frequent services.",
+            "zh-HK": "九廣鐵路早期服務長途旅客，也運送貨物。沙田和大埔擴展後，乘客需要改變了。大批居民每天早上同時到九龍上班，需要班次頻密、時間穩定的列車。英段鐵路的雙軌化和電氣化工程於1983年全部完成，列車得以加密班次。",
+            "zh-CN": "九广铁路早期服务长途旅客，也运送货物。沙田和大埔扩展后，乘客需要改变了。大批居民每天早上同时到九龙上班，需要班次频密、时间稳定的列车。英段铁路的双轨化和电气化工程于1983年全部完成，列车得以加密班次。"
+          },
+          {
+            "en": "Planners could now allocate more housing along the railway. The causal relationship also ran in the other direction. Housing construction created passengers whose fares helped sustain the improved service. A comparison of station opening dates, estate completion records and morning passenger counts could distinguish the railway’s influence from the effect of government land allocation.",
+            "zh-HK": "規劃人員可以沿鐵路安排更多房屋。反過來，興建房屋也帶來乘客，車費收入有助維持改良後的服務。把車站啟用日期、屋邨落成記錄和早上乘客人次互相比較，較能分辨鐵路改善和政府批地各自發揮的作用。",
+            "zh-CN": "规划人员可以沿铁路安排更多房屋。反过来，兴建房屋也带来乘客，车费收入有助维持改良后的服务。把车站启用日期、屋邨落成记录和早上乘客人次互相比较，较能分辨铁路改善和政府批地各自发挥的作用。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "housing-5",
+        "heading": {
+          "en": "A festival made in Hong Kong",
+          "zh-HK": "從節慶看香港文化的形成",
+          "zh-CN": "从节庆看香港文化的形成"
+        },
+        "body": [
+          {
+            "en": "The first Festival of Hong Kong in 1969 followed the disturbances of 1967. The government encouraged neighbourhood events, sporting competitions and performances through which residents of different backgrounds could participate in a shared public occasion. The choice of a common city name mattered in a population that included many recent arrivals from the mainland.",
+            "zh-HK": "首屆香港節於1969年舉行，距離六七暴動只有兩年。政府鼓勵各區舉辦文娛表演和體育比賽，讓背景不同的居民共同參與。當時不少人從內地來港不久，以「香港」為節慶命名，有助建立共同的地方認同。",
+            "zh-CN": "首届香港节于1969年举行，距离六七暴动只有两年。政府鼓励各区举办文娱表演和体育比赛，让背景不同的居民共同参与。当时不少人从内地来港不久，以「香港」为节庆命名，有助建立共同的地方认同。"
+          },
+          {
+            "en": "A government publicity photograph would naturally favour a crowded event. Independent evidence comes from the commercial choices of audiences. In the 1970s television stations commissioned Cantonese dramas while local groups adapted styles heard on foreign records. A sense of belonging could develop through common entertainment even among residents who attached little importance to an official festival.",
+            "zh-HK": "政府宣傳照片自然傾向選取人頭湧湧的場面。要另覓證據，可考察觀眾在市場上的選擇。1970年代電視台製作粵語劇集，本地樂隊也吸收外國唱片的曲風。即使有些市民不大重視官方節慶，仍可透過日常共享的娛樂培養歸屬感。",
+            "zh-CN": "政府宣传照片自然倾向选取人头涌涌的场面。要另觅证据，可考察观众在市场上的选择。1970年代电视台制作粤语剧集，本地乐队也吸收外国唱片的曲风。即使有些市民不大重视官方节庆，仍可透过日常共享的娱乐培养归属感。"
+          }
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "id": "republic",
+    "title": {
+      "en": "Where did the Shandong dispute play out?",
+      "zh-HK": "山東問題牽涉哪些地方？",
+      "zh-CN": "山东问题牵涉哪些地方？"
+    },
+    "base": "atlas/republic.svg",
+    "points": [
+      {
+        "x": 228.77,
+        "y": 142.1,
+        "year": "1914",
+        "name": {
+          "en": "Qingdao",
+          "zh-HK": "青島",
+          "zh-CN": "青岛"
+        },
+        "body": {
+          "en": "Japan took the German leased port with British assistance. Control over the harbour gave Japan leverage over railway traffic and mines farther inland.",
+          "zh-HK": "日本在英軍協助下奪取德國租借的港口，從而有條件控制通往內陸的鐵路和沿線礦場。",
+          "zh-CN": "日本在英军协助下夺取德国租借的港口，从而有条件控制通往内陆的铁路和沿线矿场。"
+        }
+      },
+      {
+        "x": 147.33,
+        "y": 44.29,
+        "year": "1919",
+        "name": {
+          "en": "Beijing",
+          "zh-HK": "北京",
+          "zh-CN": "北京"
+        },
+        "body": {
+          "en": "Students marched on 4 May after news from Paris reached the capital. They attacked the conduct of Chinese officials as well as the diplomatic terms.",
+          "zh-HK": "巴黎和會的消息傳到首都，學生於5月4日遊行。他們既反對和會決定，也追究中國官員的責任。",
+          "zh-CN": "巴黎和会的消息传到首都，学生于5月4日游行。他们既反对和会决定，也追究中国官员的责任。"
+        }
+      },
+      {
+        "x": 252.67,
+        "y": 265.71,
+        "year": "1919",
+        "name": {
+          "en": "Shanghai",
+          "zh-HK": "上海",
+          "zh-CN": "上海"
+        },
+        "body": {
+          "en": "Strikes and shop closures in June turned outrage into economic pressure. Merchants risked losing sales themselves when they joined the boycott of Japanese goods.",
+          "zh-HK": "6月的罷工和罷市把憤慨化為經濟壓力。商人參與抵制日貨，也要承受本身生意受損的風險。",
+          "zh-CN": "6月的罢工和罢市把愤慨化为经济压力。商人参与抵制日货，也要承受本身生意受损的风险。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/republic-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_students_participate_in_demonstration_as_part_of_the_May_Fourth_Movement%2C_in_1919.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 374,
+        "title": {
+          "en": "Women students demonstrating in 1919",
+          "zh-HK": "1919年參與示威的女學生",
+          "zh-CN": "1919年参与示威的女学生"
+        },
+        "caption": {
+          "en": "Banners carried at walking height made a written argument visible in the street. Female students took a public political role at a time when few women had access to higher education. School enrolment records would help assess how exceptional these participants were.",
+          "zh-HK": "女學生邊走邊展示橫額，把文字訴求帶到街頭。當時能接受高等教育的女性很少，女學生卻已公開參政。查閱學校收生紀錄，有助判斷參與者在同齡女性中佔多大比例。",
+          "zh-CN": "女学生边走边展示横额，把文字诉求带到街头。当时能接受高等教育的女性很少，女学生却已公开参政。查阅学校收生记录，有助判断参与者在同龄女性中占多大比例。"
+        }
+      },
+      {
+        "src": "atlas/republic-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Countermand_concession.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 370,
+        "title": {
+          "en": "National Revolutionary Army troops in Hankou, October 1926",
+          "zh-HK": "1926年10月漢口的國民革命軍",
+          "zh-CN": "1926年10月汉口的国民革命军"
+        },
+        "caption": {
+          "en": "The drums and marching formation made military authority visible to spectators. Separate the army’s appearance on the streets from the legal status of the British concession. Its return was negotiated in a separate agreement in February 1927.",
+          "zh-HK": "鼓樂和行軍隊列向旁觀者展示軍威。軍隊在街頭出現時，英租界的法律地位又如何？收回租界還須經過談判，到1927年2月才另訂協議。",
+          "zh-CN": "鼓乐和行军队列向旁观者展示军威。军队在街头出现时，英租界的法律地位又如何？收回租界还须经过谈判，到1927年2月才另订协议。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "republic-1",
+        "heading": {
+          "en": "A constitution promised and postponed",
+          "zh-HK": "預備立憲為何令立憲派失望？",
+          "zh-CN": "预备立宪为何令立宪派失望？"
+        },
+        "body": [
+          {
+            "en": "Japan’s victory over Russia in 1905 impressed Chinese reformers who associated constitutional government with national strength. The Qing sent officials overseas to study political institutions and announced preparations for constitutional rule in 1906. A programme issued in 1908 allowed nine years for preparation. To officials who needed trained personnel and reliable population registers, delay had practical advantages.",
+            "zh-HK": "1905年日本擊敗俄國，令相信立憲能富國強兵的中國改革者深受鼓舞。清廷派大臣出洋考察政治，1906年宣布預備立憲，1908年訂出九年籌備期。官員要培訓人才，編訂可靠的戶籍資料，較長的準備期確有實際好處。",
+            "zh-CN": "1905年日本击败俄国，令相信立宪能富国强兵的中国改革者深受鼓舞。清廷派大臣出洋考察政治，1906年宣布预备立宪，1908年订出九年筹备期。官员要培训人才，编订可靠的户籍资料，较长的准备期确有实际好处。"
+          },
+          {
+            "en": "Petitioners who had organised through provincial assemblies drew another conclusion. They wanted a national parliament soon enough to influence taxes and borrowing. The formation of a cabinet dominated by imperial relatives in May 1911 damaged their hope that the court would share power. The dynasty had managed to disappoint people who preferred preserving a constitutional monarchy to risking revolution.",
+            "zh-HK": "透過諮議局組織請願的士紳卻希望早日成立國會，參與決定稅收和借款。1911年五月成立的新內閣由皇族佔據多個要職，令他們對朝廷分權的期望落空。原來寧願保留君主立憲政體，也不願冒險革命的人，至此也對清廷失望。",
+            "zh-CN": "透过咨议局组织请愿的士绅却希望早日成立国会，参与决定税收和借款。1911年五月成立的新内阁由皇族占据多个要职，令他们对朝廷分权的期望落空。原来宁愿保留君主立宪政体，也不愿冒险革命的人，至此也对清廷失望。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "republic-2",
+        "heading": {
+          "en": "Who controlled the first republican cabinet?",
+          "zh-HK": "民初內閣向誰負責？",
+          "zh-CN": "民初内阁向谁负责？"
+        },
+        "body": [
+          {
+            "en": "Sun Yat-sen surrendered the provisional presidency to Yuan Shikai in return for a peaceful transfer of power after the Qing abdication. The Provisional Constitution of March 1912 placed ministers between the president and many of his decisions. Requiring a minister to countersign an order could make executive action answerable to a cabinet exposed to parliamentary questioning.",
+            "zh-HK": "清帝退位後，孫中山讓出臨時大總統之位予袁世凱，促成政權和平交接。1912年三月頒布的《臨時約法》規定，總統發布命令等須有國務員副署。國務員又須接受議會質詢，內閣便有機會制衡總統。",
+            "zh-CN": "清帝退位后，孙中山让出临时大总统之位予袁世凯，促成政权和平交接。1912年三月颁布的《临时约法》规定，总统发布命令等须有国务员副署。国务员又须接受议会质询，内阁便有机会制衡总统。"
+          },
+          {
+            "en": "The arrangement depended on political practice. A premier who disagreed with the president needed allies in the legislature and officials willing to respect his authority. Tang Shaoyi resigned within months after disputes with Yuan over appointments and executive power. The episode exposed the gap between a constitutional procedure and the resources needed to make it effective.",
+            "zh-HK": "制度能否奏效，有賴實際的政治運作。總理若與總統意見不合，便需要議會盟友支持，官員也須服從他的指揮。首任國務總理唐紹儀因人事任命和行政權力問題與袁世凱發生爭執，就職數月便辭職。這件事反映，要落實憲制上的制衡，還需要相應的政治實力。",
+            "zh-CN": "制度能否奏效，有赖实际的政治运作。总理若与总统意见不合，便需要议会盟友支持，官员也须服从他的指挥。首任国务总理唐绍仪因人事任命和行政权力问题与袁世凯发生争执，就职数月便辞职。这件事反映，要落实宪制上的制衡，还需要相应的政治实力。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "republic-3",
+        "heading": {
+          "en": "What happened to Shandong after the boycott?",
+          "zh-HK": "抵制運動後，山東問題如何解決？",
+          "zh-CN": "抵制运动后，山东问题如何解决？"
+        },
+        "body": [
+          {
+            "en": "The students who marched in 1919 could publicise the injustice they saw in the Paris settlement. They could not themselves remove Japanese troops or transfer a railway. China stayed outside the Versailles treaty and later concluded a separate agreement with Germany. Chinese diplomats continued to seek an occasion on which other powers would support negotiations with Japan.",
+            "zh-HK": "1919年遊行的學生能揭露他們認為巴黎和會處置不公之處，卻無力自行撤走日軍或接管鐵路。中國拒簽《凡爾賽條約》，其後另與德國訂約。中國外交官繼續尋找機會，爭取列強支持中日談判。",
+            "zh-CN": "1919年游行的学生能揭露他们认为巴黎和会处置不公之处，却无力自行撤走日军或接管铁路。中国拒签《凡尔赛条约》，其后另与德国订约。中国外交官继续寻找机会，争取列强支持中日谈判。"
+          },
+          {
+            "en": "The Washington Conference provided one. Under a separate Sino-Japanese treaty in February 1922, Japan agreed to restore the former German leased territory of Jiaozhou to China. Arrangements for the Qingdao–Jinan railway involved payment by China. Protest raised the political cost of accepting the settlement, while later diplomacy determined when and on what terms control returned.",
+            "zh-HK": "華盛頓會議提供了契機。1922年二月，中日另訂《解決山東懸案條約》，日本同意把德國原有的膠州灣租借地交還中國。收回膠濟鐵路則涉及中方付款。群眾抗議令政府難以接受原有安排，其後的外交談判才決定何時收回權益，以及須付出甚麼代價。",
+            "zh-CN": "华盛顿会议提供了契机。1922年二月，中日另订《解决山东悬案条约》，日本同意把德国原有的胶州湾租借地交还中国。收回胶济铁路则涉及中方付款。群众抗议令政府难以接受原有安排，其后的外交谈判才决定何时收回权益，以及须付出甚么代价。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US Office of the Historian · The Washington Conference and Shandong",
+              "zh-HK": "美國國務院歷史辦公室・華盛頓會議與山東問題",
+              "zh-CN": "美国国务院历史办公室·华盛顿会议与山东问题"
+            },
+            "url": "https://history.state.gov/milestones/1921-1936/naval-conference"
+          }
+        ]
+      },
+      {
+        "id": "republic-4",
+        "heading": {
+          "en": "Modernisation in a county classroom",
+          "zh-HK": "從縣城課室看現代化",
+          "zh-CN": "从县城教室看现代化"
+        },
+        "body": [
+          {
+            "en": "The Nanjing government’s ministries produced laws and national plans, but a village school needed teachers, buildings and regular funding. At Dingxian in Hebei, James Yen and the Mass Education Movement combined literacy classes with work on agriculture, public health and local organisation. A farmer who could read a notice or keep accounts could make immediate use of schooling.",
+            "zh-HK": "南京國民政府各部門可以頒布法令、制訂全國計劃，農村學校卻需要教師、校舍和穩定經費。晏陽初和中華平民教育促進會在河北定縣推動識字教育，同時改善農業、公共衞生和鄉村組織。農民學會閱讀通告、記錄收支，便能把所學即時用於生活。",
+            "zh-CN": "南京国民政府各部门可以颁布法令、制订全国计划，农村学校却需要教师、校舍和稳定经费。晏阳初和中华平民教育促进会在河北定县推动识字教育，同时改善农业、公共卫生和乡村组织。农民学会阅读通告、记录收支，便能把所学即时用于生活。"
+          },
+          {
+            "en": "Dingxian also reveals the problem of scale. The project drew on trained specialists and the resources of a voluntary movement. A successful demonstration in one county could attract attention in Nanjing without supplying the funds or personnel needed in thousands of villages. Expansion of schooling and unequal access to it could therefore occur simultaneously.",
+            "zh-HK": "定縣實驗也顯示推廣的困難。計劃有受過訓練的專家參與，並獲民間團體提供資源。一縣成功的示範雖可引起南京注意，卻未能為各地農村提供足夠經費和人才。因此，教育事業可以逐漸擴展，各地受教育機會仍然懸殊。",
+            "zh-CN": "定县实验也显示推广的困难。计划有受过训练的专家参与，并获民间团体提供资源。一县成功的示范虽可引起南京注意，却未能为各地农村提供足够经费和人才。因此，教育事业可以逐渐扩展，各地受教育机会仍然悬殊。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "republic-5",
+        "heading": {
+          "en": "How inflation weakened the Nationalists",
+          "zh-HK": "物價上漲如何削弱國民政府？",
+          "zh-CN": "物价上涨如何削弱国民政府？"
+        },
+        "body": [
+          {
+            "en": "War against Japan deprived the Nationalist government of important coastal revenue and raised military expenditure. Issuing more notes helped meet immediate bills. By the civil war, however, merchants who expected prices to rise preferred to hold goods, silver or foreign currency. A teacher or soldier paid monthly could lose buying power between receiving wages and reaching a market.",
+            "zh-HK": "抗日戰爭使國民政府失去沿海重要財源，軍費又大增。增發鈔票一時可以應付開支。到了內戰時期，商人預期物價續升，寧願持有貨物、白銀或外幣。按月領薪的教師或士兵可能剛拿到薪金，還未到市場買東西，購買力已經下降。",
+            "zh-CN": "抗日战争使国民政府失去沿海重要财源，军费又大增。增发行货币票一时可以应付开支。到了内战时期，商人预期物价续升，宁愿持有货物、白银或外币。按月领薪的教师或士兵可能刚拿到薪金，还未到市场买东西，购买力已经下降。"
+          },
+          {
+            "en": "In August 1948 the government introduced the Gold Yuan and required the surrender of precious metals and foreign currency. Continued deficits soon undermined confidence in the replacement notes. Middle-class savers lost assets as well as income. Battlefield defeat helps explain the financial crisis, but the crisis in turn made civilian cooperation and reliable military supply harder to secure.",
+            "zh-HK": "1948年八月政府發行金圓券，限令民眾交出金銀和外幣。財政赤字持續，市民很快對新鈔失去信心。中產家庭除了收入縮水，積蓄也遭受損失。戰場失利加劇財政危機，財政危機又令政府更難取得民眾合作，維持軍隊補給。",
+            "zh-CN": "1948年八月政府发行金圆券，限令民众交出金银和外币。财政赤字持续，市民很快对新钞失去信心。中产家庭除了收入缩水，积蓄也遭受损失。战场失利加剧财政危机，财政危机又令政府更难取得民众合作，维持军队补给。"
+          }
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "id": "mao",
+    "title": {
+      "en": "Where could the First Five-Year Plan build fastest?",
+      "zh-HK": "第一個五年計劃在哪裏最易見效？",
+      "zh-CN": "第一个五年计划在哪里最易见效？"
+    },
+    "base": "atlas/mao.svg",
+    "points": [
+      {
+        "x": 242.03,
+        "y": 90.6,
+        "year": "1953",
+        "name": {
+          "en": "Anshan",
+          "zh-HK": "鞍山",
+          "zh-CN": "鞍山"
+        },
+        "body": {
+          "en": "New steel facilities built on an industrial base developed under Japanese rule. Reusing transport links saved time but reinforced the concentration of heavy industry in the northeast.",
+          "zh-HK": "在日本統治時期留下的工業基礎上增建鋼鐵設施，沿用交通網絡可節省時間，卻也使重工業進一步集中於東北。",
+          "zh-CN": "在日本统治时期留下的工业基础上增建钢铁设施，沿用交通网络可节省时间，却也使重工业进一步集中于东北。"
+        }
+      },
+      {
+        "x": 272.82,
+        "y": 44.29,
+        "year": "1956",
+        "name": {
+          "en": "Changchun",
+          "zh-HK": "長春",
+          "zh-CN": "长春"
+        },
+        "body": {
+          "en": "The first Jiefang trucks rolled off a Soviet-assisted production line. Imported designs brought results quickly while technicians learned to organise mass production.",
+          "zh-HK": "第一批解放牌貨車從蘇聯援建的生產線出廠。引進設計迅速見效，技術人員亦從中學習組織大規模生產。",
+          "zh-CN": "第一批解放牌货车从苏联援建的生产线出厂。引进设计迅速见效，技术人员亦从中学习组织大规模生产。"
+        }
+      },
+      {
+        "x": 127.18,
+        "y": 265.71,
+        "year": "1957",
+        "name": {
+          "en": "Wuhan",
+          "zh-HK": "武漢",
+          "zh-CN": "武汉"
+        },
+        "body": {
+          "en": "The first bridge across the Yangtze connected rail lines running north and south. Steel, coal and passengers could cross without waiting for a train ferry.",
+          "zh-HK": "首座長江大橋接通南北鐵路，鋼材、煤炭和旅客過江無須再等候火車渡輪。",
+          "zh-CN": "首座长江大桥接通南北铁路，钢材、煤炭和旅客过江无须再等候火车渡轮。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/mao-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-08_1966%E5%B9%B4%E6%A8%AA%E6%89%AB%E4%B8%80%E5%88%87%E7%89%9B%E9%AC%BC%E8%9B%87%E7%A5%9E.jpg",
+        "credit": "《人民画报》",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 308,
+        "title": {
+          "en": "Reproduction of the 1 June 1966 People’s Daily editorial",
+          "zh-HK": "1966年6月1日《人民日報》社論翻印本",
+          "zh-CN": "1966年6月1日《人民日报》社论翻印本"
+        },
+        "caption": {
+          "en": "The large headline calls for a sweep against “monsters and demons”. Such a label invited readers to treat disagreements as conflict with enemies. The editorial supplied a vocabulary for accusation, leaving considerable room for local groups to name their own targets.",
+          "zh-HK": "大字標題號召「橫掃一切牛鬼蛇神」。這種稱呼容易令讀者把意見分歧視為敵我矛盾。社論提供了指控他人的用語，地方組織則有很大空間自行界定鬥爭對象。",
+          "zh-CN": "大字标题号召「横扫一切牛鬼蛇神」。这种称呼容易令读者把意见分歧视为敌我矛盾。社论提供了指控他人的用语，地方组织则有很大空间自行界定斗争对象。"
+        }
+      },
+      {
+        "src": "atlas/mao-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%9E%97%E5%BD%AA%E4%B8%8E%E7%BA%A2%E5%8D%AB%E5%85%B5.jpg",
+        "credit": "《人民画报》",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 919,
+        "title": {
+          "en": "Mao Zedong and Lin Biao among Red Guards, Beijing, 1966",
+          "zh-HK": "1966年北京，毛澤東、林彪與紅衞兵",
+          "zh-CN": "1966年北京，毛泽东、林彪与红卫兵"
+        },
+        "caption": {
+          "en": "Look for the direction of faces in the crowd. Proximity to national leaders gave young activists a public claim to authority. A magazine editor choosing this encounter could leave factional rivalry within the movement invisible.",
+          "zh-HK": "留意人群的視線投向何處。青年積極分子與國家領導人近距離接觸，得以藉此公開申明行動得到支持。畫報編輯選登這個場面，讀者卻看不到運動內部的派系鬥爭。",
+          "zh-CN": "留意人群的视线投向何处。青年积极分子与国家领导人近距离接触，得以借此公开申明行动得到支持。画报编辑选登这个场面，读者却看不到运动内部的派系斗争。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "mao-1",
+        "heading": {
+          "en": "How the party led the state",
+          "zh-HK": "黨如何領導國家機關？",
+          "zh-CN": "党如何领导国家机关？"
+        },
+        "body": [
+          {
+            "en": "In 1949 Mao described a coalition that included workers, peasants, urban small producers and the national bourgeoisie. Their inclusion reflected the need to keep production going. Leadership of that coalition was reserved for the working class through the Communist Party. This claim gave the alliance an unequal political structure from the beginning.",
+            "zh-HK": "1949年毛澤東提出由工人、農民、城市小資產階級和民族資產階級組成聯盟。吸納工商界有維持生產的實際需要。領導權則由工人階級透過共產黨行使，聯盟各方的政治地位從一開始便有差別。",
+            "zh-CN": "1949年毛泽东提出由工人、农民、城市小资产阶级和民族资产阶级组成联盟。吸纳工商界有维持生产的实际需要。领导权则由工人阶级透过共产党行使，联盟各方的政治地位从一开始便有差别。"
+          },
+          {
+            "en": "The offices Mao held in 1954 illustrate how authority travelled between institutions. He chaired the party, held the new office of state chairman and headed the party’s Central Military Commission. The State Council under Zhou Enlai managed government departments. To understand who set policy, a historian must follow party appointments and military leadership alongside the constitutional allocation of duties.",
+            "zh-HK": "毛澤東在1954年兼任的職務，說明不同機關之間的權力聯繫。他擔任中共中央主席，出任新設的國家主席，並主持中共中央軍事委員會。周恩來領導的國務院則管理政府各部門。要了解誰主導政策，除了憲法規定的分工，還須考察黨內人事任免和軍隊領導權。",
+            "zh-CN": "毛泽东在1954年兼任的职务，说明不同机关之间的权力联系。他担任中共中央主席，出任新设的国家主席，并主持中共中央军事委员会。周恩来领导的国务院则管理政府各部门。要了解谁主导政策，除了宪法规定的分工，还须考察党内人事任免和军队领导权。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Mao Zedong · On the People’s Democratic Dictatorship (1949)",
+              "zh-HK": "毛澤東・〈論人民民主專政〉（1949年）",
+              "zh-CN": "毛泽东·〈论人民民主专政〉（1949年）"
+            },
+            "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_65.htm"
+          }
+        ]
+      },
+      {
+        "id": "mao-2",
+        "heading": {
+          "en": "Why heavy industry needed cotton cloth",
+          "zh-HK": "重工業為何也需要棉布？",
+          "zh-CN": "重工业为何也需要棉布？"
+        },
+        "body": [
+          {
+            "en": "An industrial plan could allocate machinery to a steelworks but could not feed its new workers with steel. Agriculture supplied grain to cities and raw cotton to mills. Light industry turned cotton into cloth that farmers could purchase with the proceeds of sales. These exchanges affected how much households were willing to produce for the market.",
+            "zh-HK": "工業計劃可把機器調撥給鋼廠，鋼材卻不能填飽新工人的肚子。農業既供應城市糧食，也為紗廠提供原棉。輕工業把棉花製成布匹，供農民用出售農產品的收入購買。這些交換關係影響農戶願意生產多少農產品供市場出售。",
+            "zh-CN": "工业计划可把机器调拨给钢厂，钢材却不能填饱新工人的肚子。农业既供应城市粮食，也为纱厂提供原棉。轻工业把棉花制成布匹，供农民用出售农产品的收入购买。这些交换关系影响农户愿意生产多少农产品供市场出售。"
+          },
+          {
+            "en": "In his 1956 discussion of the ten major relationships, Mao argued that investing more in agriculture and light industry could ultimately help heavy industry grow faster. The argument acknowledged a tension inside the First Five-Year Plan. It tells us what a leader believed needed correction. Budgets and rural consumption figures would show whether the priority actually changed.",
+            "zh-HK": "毛澤東在1956年《論十大關係》中指出，增加對農業和輕工業的投資，長遠可令重工業發展得更快。這番話反映第一個五年計劃內部的矛盾。講話可見領導人認為哪些地方需要調整，至於資源分配實際有否改變，還須查考預算和農村消費數字。",
+            "zh-CN": "毛泽东在1956年《论十大关系》中指出，增加对农业和轻工业的投资，长远可令重工业发展得更快。这番话反映第一个五年计划内部的矛盾。讲话可见领导人认为哪些地方需要调整，至于资源分配实际有否改变，还须查考预算和农村消费数字。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Mao Zedong · On the Ten Major Relationships (1956), part I",
+              "zh-HK": "毛澤東・〈論十大關係〉（1956年）第一節",
+              "zh-CN": "毛泽东·〈论十大关系〉（1956年）第一节"
+            },
+            "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_51.htm"
+          }
+        ]
+      },
+      {
+        "id": "mao-3",
+        "heading": {
+          "en": "The same speech at two different moments",
+          "zh-HK": "同一篇講話，兩個時刻",
+          "zh-CN": "同一篇讲话，两个时刻"
+        },
+        "body": [
+          {
+            "en": "On 27 February 1957 Mao spoke about the correct handling of contradictions among the people. Criticism framed as a disagreement among supporters of socialism could, in principle, be handled through discussion. Critics needed to know who would decide whether a remark belonged to that category or expressed hostility to the political order.",
+            "zh-HK": "1957年二月二十七日，毛澤東發表關於正確處理人民內部矛盾的講話。支持社會主義的人之間若有分歧，原則上可透過討論解決。準備提出批評的人卻要考慮，由誰判定一句話屬於人民內部的意見分歧，還是對政治制度懷有敵意？",
+            "zh-CN": "1957年二月二十七日，毛泽东发表关于正确处理人民内部矛盾的讲话。支持社会主义的人之间若有分歧，原则上可透过讨论解决。准备提出批评的人却要考虑，由谁判定一句话属于人民内部的意见分歧，还是对政治制度怀有敌意？"
+          },
+          {
+            "en": "The version published in June had been revised by Mao after the original speech. By then the campaign against rightists was beginning. A newspaper reader in June and an intellectual deciding whether to speak in early spring faced different political circumstances. Using the published text to reconstruct the earlier invitation requires attention to both dates and to what audiences actually heard.",
+            "zh-HK": "六月公開發表的版本經毛澤東修訂，當時反右運動已經開始。六月閱讀報章的人，與初春考慮是否發言的知識分子，面對的政治環境不同。若要用刊印本重建早期邀請批評的情況，便要留意兩個日期，並查證不同聽眾實際聽到了甚麼。",
+            "zh-CN": "六月公开发表的版本经毛泽东修订，当时反右运动已经开始。六月阅读报章的人，与初春考虑是否发言的知识分子，面对的政治环境不同。若要用刊印本重建早期邀请批评的情况，便要留意两个日期，并查证不同听众实际听到了甚么。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "mao-4",
+        "heading": {
+          "en": "Readjustment and the return of smaller units",
+          "zh-HK": "經濟調整與核算單位下放",
+          "zh-CN": "经济调整与核算单位下放"
+        },
+        "body": [
+          {
+            "en": "An inflated village harvest report did more than mislead a central planner. It could raise the amount the state expected to collect and weaken a village’s claim to relief. Families who had surrendered grain could not easily correct an official estimate once local leaders had publicly celebrated it.",
+            "zh-HK": "村裏浮報收成，除了誤導中央計劃人員，還可能提高國家的徵購要求，令村民更難爭取救濟。地方領袖已公開慶祝豐收，農戶交糧後才想糾正官方估算，困難很大。",
+            "zh-CN": "村里浮报收成，除了误导中央计划人员，还可能提高国家的征购要求，令村民更难争取救济。地方领袖已公开庆祝丰收，农户交粮后才想纠正官方估算，困难很大。"
+          },
+          {
+            "en": "During readjustment from 1961, industrial construction slowed and agricultural recovery received greater attention. In 1962 the smaller production team became the basic accounting unit in much of the countryside. Members could more readily see how local work affected their share. Private plots and rural markets gave families additional sources of food and income. The commune survived, but the scale at which ordinary production decisions were taken had altered.",
+            "zh-HK": "1961年起推行經濟調整，工業建設放緩，政府較重視恢復農業。1962年，許多農村改以較小的生產隊為基本核算單位。社員較容易看出本隊的勞動如何影響分配所得。自留地和農村集市也為家庭增加食物和收入來源。人民公社仍然存在，日常生產決定卻已下放至較小的單位。",
+            "zh-CN": "1961年起推行经济调整，工业建设放缓，政府较重视恢复农业。1962年，许多农村改以较小的生产队为基本核算单位。社员较容易看出本队的劳动如何影响分配所得。自留地和农村集市也为家庭增加食物和收入来源。人民公社仍然存在，日常生产决定却已下放至较小的单位。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "mao-5",
+        "heading": {
+          "en": "Two ways into higher education",
+          "zh-HK": "從兩種大學招生辦法看教育機會",
+          "zh-CN": "从两种大学招生办法看教育机会"
+        },
+        "body": [
+          {
+            "en": "Universities began admitting workers, peasants and soldiers on recommendation in 1970. An applicant with practical experience and little formal schooling might now enter a course previously dominated by urban secondary-school graduates. For some rural families, political sponsorship and work experience opened a route into technical careers.",
+            "zh-HK": "1970年起，大學透過推薦招收工農兵學員。具實際工作經驗、正規教育程度較低的申請人，也有機會修讀以往多由城市中學畢業生入讀的課程。對部分農村家庭來說，工作經驗和組織推薦為子女開拓了從事技術工作的途徑。",
+            "zh-CN": "1970年起，大学透过推荐招收工农兵学员。具实际工作经验、正规教育程度较低的申请人，也有机会修读以往多由城市中学毕业生入读的课程。对部分农村家庭来说，工作经验和组织推荐为子女开拓了从事技术工作的途径。"
+          },
+          {
+            "en": "The power to recommend also gave local leaders influence over a young person’s future. Students varied widely in preparation, and universities had lost experienced teachers during political campaigns. When competitive examinations resumed in 1977, several cohorts competed together for places. The number admitted during the Cultural Revolution therefore answers only one part of the question about opportunity. The selection process and conditions of study matter too.",
+            "zh-HK": "推薦權也令地方幹部能左右青年前途。學員的學業基礎差異很大，大學又在政治運動中流失資深教師。1977年恢復高考時，多屆學生要一同競逐學額。要評估文革期間的教育機會，除了取錄人數，也要考察遴選辦法和學習條件。",
+            "zh-CN": "推荐权也令地方干部能左右青年前途。学员的学业基础差异很大，大学又在政治运动中流失资深教师。1977年恢复高考时，多届学生要一同竞逐学额。要评估文革期间的教育机会，除了取录人数，也要考察遴选办法和学习条件。"
+          }
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "id": "reform",
+    "title": {
+      "en": "Opening up along the coast",
+      "zh-HK": "沿海開放的次序",
+      "zh-CN": "沿海开放的次序"
+    },
+    "base": "atlas/reform.svg",
+    "points": [
+      {
+        "x": 114.89,
+        "y": 265.71,
+        "year": "1980",
+        "name": {
+          "en": "Shenzhen",
+          "zh-HK": "深圳",
+          "zh-CN": "深圳"
+        },
+        "body": {
+          "en": "Across the boundary from Hong Kong, manufacturers could draw on nearby finance, shipping and customer networks. Its advantages made Shenzhen an unusual test of national policy.",
+          "zh-HK": "深圳鄰近香港，廠商可利用香港的資金、航運服務和客戶網絡。這些特殊條件限制了深圳經驗對全國的適用程度。",
+          "zh-CN": "深圳邻近香港，厂商可利用香港的资金、航运服务和客户网络。这些特殊条件限制了深圳经验对全国的适用程度。"
+        }
+      },
+      {
+        "x": 285.11,
+        "y": 78.94,
+        "year": "1984",
+        "name": {
+          "en": "Ningbo",
+          "zh-HK": "寧波",
+          "zh-CN": "宁波"
+        },
+        "body": {
+          "en": "Opening established ports gave existing factories opportunities to import machinery. These cities already had workforces and suppliers tied to older systems of allocation.",
+          "zh-HK": "原有港口開放後，當地工廠有更多機會輸入機器，但僱員和供應商仍與舊分配制度有密切關係。",
+          "zh-CN": "原有港口开放后，当地工厂有更多机会输入机器，但雇员和供应商仍与旧分配制度有密切关系。"
+        }
+      },
+      {
+        "x": 284.66,
+        "y": 44.29,
+        "year": "1990",
+        "name": {
+          "en": "Pudong",
+          "zh-HK": "浦東",
+          "zh-CN": "浦东"
+        },
+        "body": {
+          "en": "Development east of the Huangpu extended the experiment to finance and services. Bridges connected new offices and factories with Shanghai’s older commercial districts.",
+          "zh-HK": "黃浦江東岸的開發把改革試驗擴展到金融和服務業。跨江大橋把新辦公樓、工廠與上海舊商業區連接起來。",
+          "zh-CN": "黄浦江东岸的开发把改革试验扩展到金融和服务业。跨江大桥把新办公楼、工厂与上海旧商业区连接起来。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/reform-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Student_Deng_Xiaoping_in_France.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 726,
+        "title": {
+          "en": "Deng Xiaoping in France, 1921",
+          "zh-HK": "1921年在法國的鄧小平",
+          "zh-CN": "1921年在法国的邓小平"
+        },
+        "caption": {
+          "en": "This formal portrait records a young participant in the work-study movement. It places overseas learning in a longer Chinese history. To argue that the experience shaped a particular reform half a century later, find a speech or letter linking the two.",
+          "zh-HK": "這張正式肖像記錄了青年鄧小平參與留法勤工儉學的經歷，可見中國向海外學習由來已久。若要證明這段經歷影響半世紀後某項改革，還須找出把兩者聯繫起來的講話或書信。",
+          "zh-CN": "这张正式肖像记录了青年邓小平参与留法勤工俭学的经历，可见中国向海外学习由来已久。若要证明这段经历影响半世纪后某项改革，还须找出把两者联系起来的讲话或书信。"
+        }
+      },
+      {
+        "src": "atlas/reform-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huaqiangbei%26Shennan_Cross2021.jpg",
+        "credit": "Charlie fong",
+        "licence": "CC BY-SA 4.0",
+        "width": 500,
+        "height": 667,
+        "title": {
+          "en": "Huaqiangbei, Shenzhen, in 2021",
+          "zh-HK": "2021年的深圳華強北",
+          "zh-CN": "2021年的深圳华强北"
+        },
+        "caption": {
+          "en": "Commercial towers and a pedestrian precinct occupy land once associated with electronics factories. This later photograph raises a question about the zone’s development. Which activities moved elsewhere as rents rose? A directory of firms from the 1980s would provide a baseline.",
+          "zh-HK": "商業大廈和步行街坐落於昔日電子廠林立的地段。從這張較後期的照片回看特區發展，租金上升後哪些行業遷走了？可查閱1980年代的工商名錄作比較。",
+          "zh-CN": "商业大厦和步行街坐落于昔日电子厂林立的地段。从这张较后期的照片回看特区发展，租金上升后哪些行业迁走了？可查阅1980年代的工商名录作比较。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "reform-1",
+        "heading": {
+          "en": "What could a factory learn abroad?",
+          "zh-HK": "工廠能從海外學到甚麼？",
+          "zh-CN": "工厂能从海外学到甚么？"
+        },
+        "body": [
+          {
+            "en": "In 1978 a Chinese delegation led by Vice-Premier Gu Mu visited western Europe. The visitors saw ports, industrial equipment and management practices that could raise output. Importing entire plants looked attractive after years of disrupted training. Yet a modern factory also needed reliable power, spare parts, trained operators and customers able to pay for its products.",
+            "zh-HK": "1978年，副總理谷牧率團考察西歐。代表團參觀港口和工廠，了解可提高產量的設備和管理方法。人才培訓曾中斷多年，引進全套廠房設備看來很吸引。但現代化工廠還需要穩定電力、零件、熟練工人和有購買力的顧客。",
+            "zh-CN": "1978年，副总理谷牧率团考察西欧。代表团参观港口和工厂，了解可提高产量的设备和管理方法。人才培训曾中断多年，引进全套厂房设备看来很吸引。但现代化工厂还需要稳定电力、零件、熟练工人和有购买力的顾客。"
+          },
+          {
+            "en": "The readjustment launched in 1979 cut back some ambitious investment projects. At the same time, diplomatic relations with the United States widened opportunities for study and trade. These decisions belonged together. Leaders who questioned the cost of particular imports could still favour greater contact with the world, especially when it enabled Chinese enterprises to learn how to manage production themselves.",
+            "zh-HK": "1979年開始的經濟調整削減了部分規模龐大的投資項目。同時，中美建交增加了留學和貿易機會。兩項決定可以並行。領導人即使質疑個別進口計劃的成本，仍可支持擴大對外接觸，尤其當這些接觸能讓中國企業學會自行管理生產。",
+            "zh-CN": "1979年开始的经济调整削减了部分规模庞大的投资项目。同时，中美建交增加了留学和贸易机会。两项决定可以并行。领导人即使质疑个别进口计划的成本，仍可支持扩大对外接触，尤其当这些接触能让中国企业学会自行管理生产。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US Office of the Historian · Normalisation of US–China relations",
+              "zh-HK": "美國國務院歷史辦公室・中美關係正常化",
+              "zh-CN": "美国国务院历史办公室·中美关系正常化"
+            },
+            "url": "https://history.state.gov/milestones/1977-1980/china-policy"
+          }
+        ]
+      },
+      {
+        "id": "reform-2",
+        "heading": {
+          "en": "What made extra grain worth growing?",
+          "zh-HK": "增產的糧食能帶來多少收益？",
+          "zh-CN": "增产的粮食能带来多少收益？"
+        },
+        "body": [
+          {
+            "en": "When a household took responsibility for a particular plot, it could decide how to divide labour among sowing, animal husbandry and other work. How much the family earned from an additional sack of grain depended on the terms of the contract and the price it could obtain. In 1979 the state raised procurement prices for major agricultural products.",
+            "zh-HK": "農戶承包田地後，可以自行安排家人分工，決定用多少人手播種、飼養牲畜和從事其他工作。多收一袋糧食能多賺多少錢，則要看承包條件和售價。1979年國家提高了主要農產品的收購價格。",
+            "zh-CN": "农户承包田地后，可以自行安排家人分工，决定用多少人手播种、饲养牲畜和从事其他工作。多收一袋粮食能多赚多少钱，则要看承包条件和售价。1979年国家提高了主要农产品的收购价格。"
+          },
+          {
+            "en": "A rise in harvests after 1978 therefore had several possible causes. Families had stronger incentives to work carefully, prices became more favourable and irrigation built under collective farming continued to supply water. Comparing two villages that introduced contracts in different years but experienced the same price change would help isolate the effect of contracting.",
+            "zh-HK": "因此，1978年後農業增產有多種可能原因。農戶更有誘因細心耕作，售價較有利，集體耕作時期興建的水利設施也繼續供水。若兩條村同時受惠於收購價上升，卻在不同年份才實行承包制，比較兩村的收成變化，便較能分辨承包制本身的作用。",
+            "zh-CN": "因此，1978年后农业增产有多种可能原因。农户更有诱因细心耕作，售价较有利，集体耕作时期兴建的水利设施也继续供水。若两条村同时受惠于收购价上升，却在不同年份才实行承包制，比较两村的收成变化，便较能分辨承包制本身的作用。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "reform-3",
+        "heading": {
+          "en": "From four zones to a coastal network",
+          "zh-HK": "從四個特區到沿海開放網絡",
+          "zh-CN": "从四个特区到沿海开放网络"
+        },
+        "body": [
+          {
+            "en": "In 1984 China opened fourteen coastal cities to greater foreign investment. Tianjin, Shanghai and Guangzhou already had ports, factories and technical schools. Local officials could develop designated areas where foreign firms obtained land and services. A supplier outside the designated area might gain orders without receiving the same tax treatment as the foreign investor.",
+            "zh-HK": "1984年中國進一步開放十四個沿海城市，吸引外資。天津、上海和廣州早已有港口、工廠和技術學校。地方政府可在指定地區開發土地，為外商提供設施。區外供應商即使沒有外商享有的稅務優惠，也可能接到新訂單。",
+            "zh-CN": "1984年中国进一步开放十四个沿海城市，吸引外资。天津、上海和广州早已有港口、工厂和技术学校。地方政府可在指定地区开发土地，为外商提供设施。区外供应商即使没有外商享有的税务优惠，也可能接到新订单。"
+          },
+          {
+            "en": "A second wave of opening included the Pearl River and Yangtze deltas in 1985. Roads, ports and existing business ties linked the original centres to surrounding towns. The pattern helps explain the growth of regional economies. A provincial average could conceal striking differences between villages close to a port and remote counties still dependent on farming.",
+            "zh-HK": "1985年，開放範圍擴展至珠江三角洲和長江三角洲等地。道路、港口和原有商貿關係把中心城市與附近市鎮連接起來，帶動區域經濟發展。若只看全省平均數字，便可能忽略鄰近港口的村落與仍靠農業維生的偏遠縣份之間的差距。",
+            "zh-CN": "1985年，开放范围扩展至珠江三角洲和长江三角洲等地。道路、港口和原有商贸关系把中心城市与附近市镇连接起来，带动区域经济发展。若只看全省平均数字，便可能忽略邻近港口的村落与仍靠农业维生的偏远县份之间的差距。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "reform-4",
+        "heading": {
+          "en": "Two prices for the same steel",
+          "zh-HK": "同一種鋼材為何有兩個價格？",
+          "zh-CN": "同一种钢材为何有两个价格？"
+        },
+        "body": [
+          {
+            "en": "Under the dual-track arrangements of the 1980s, an enterprise might deliver a specified quantity of steel at a planned price and sell additional output at a market price. Customers dependent on established supplies retained some protection. Managers could earn more by expanding production beyond the quota, even before ownership changed.",
+            "zh-HK": "1980年代實行價格雙軌制，企業可按計劃價格交付指定數量的鋼材，超額生產的部分則按市場價格出售。依靠原有供應的用戶仍有一定保障。企業所有權尚未改變，管理人員已可透過超額生產增加收益。",
+            "zh-CN": "1980年代实行价格双轨制，企业可按计划价格交付指定数量的钢材，超额生产的部分则按市场价格出售。依靠原有供应的用户仍有一定保障。企业所有权尚未改变，管理人员已可透过超额生产增加收益。"
+          },
+          {
+            "en": "When the market price exceeded the planned price, anyone with privileged access to cheap supplies could profit by reselling them. Public resentment at official profiteering grew alongside concern about inflation. The example shows how a gradual transition reduced the immediate risks of dismantling a plan while creating a new reason for firms to cultivate officials who controlled allocations.",
+            "zh-HK": "市價若高於計劃價，有門路取得廉價物資的人就能轉售獲利。民眾對通脹的憂慮加深，也愈來愈不滿「官倒」牟利。這個例子說明，逐步轉型減低了立即取消計劃供應的風險，卻也令企業有新的理由去拉攏掌握分配權的官員。",
+            "zh-CN": "市价若高于计划价，有门路取得廉价物资的人就能转售获利。民众对通胀的忧虑加深，也愈来愈不满「官倒」牟利。这个例子说明，逐步转型减低了立即取消计划供应的风险，却也令企业有新的理由去拉拢掌握分配权的官员。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "reform-5",
+        "heading": {
+          "en": "Recognition, investment and Asian diplomacy",
+          "zh-HK": "外交承認、投資與亞洲關係",
+          "zh-CN": "外交承认、投资与亚洲关系"
+        },
+        "body": [
+          {
+            "en": "When President Nixon visited China in 1972, the Shanghai Communiqué recorded areas of disagreement as well as shared interests. Formal diplomatic relations between Beijing and Washington waited until January 1979. Japanese leaders had moved towards normalisation with Beijing in 1972, well before that final American decision. The two timetables reveal scope for independent choices within the US alliance system.",
+            "zh-HK": "1972年尼克遜訪華，《上海公報》同時記錄雙方的共同利益和分歧。中美正式建交則要等到1979年一月。日本早於1972年已與北京實現邦交正常化，比美國的最後決定早了幾年。兩國步伐有別，顯示美國的盟友仍有自行決策的空間。",
+            "zh-CN": "1972年尼克松访华，《上海公报》同时记录双方的共同利益和分歧。中美正式建交则要等到1979年一月。日本早于1972年已与北京实现邦交正常化，比美国的最后决定早了几年。两国步伐有别，显示美国的盟友仍有自行决策的空间。"
+          },
+          {
+            "en": "China’s relations with South Korea developed in another sequence. Commercial contacts through third places, including Hong Kong, preceded diplomatic recognition in 1992. Afterwards South Korean firms could deal more directly with Chinese partners. Trade could prepare the way for recognition, just as a diplomatic agreement could remove obstacles to further investment.",
+            "zh-HK": "中國與南韓的交往又有另一個次序。兩地商人早已透過香港等第三地做生意，至1992年才正式建交。此後南韓企業可較直接地與中方夥伴交易。貿易可為建交鋪路，外交協議也可為進一步投資掃除障礙。",
+            "zh-CN": "中国与韩国的交往又有另一个次序。两地商人早已透过香港等第三地做生意，至1992年才正式建交。此后韩国企业可较直接地与中方伙伴交易。贸易可为建交铺路，外交协议也可为进一步投资扫除障碍。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US Office of the Historian · Nixon’s visit to China",
+              "zh-HK": "美國國務院歷史辦公室・尼克遜訪華",
+              "zh-CN": "美国国务院历史办公室·尼克松访华"
+            },
+            "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "japan",
+    "title": {
+      "en": "Railways and the reach of the Japanese army",
+      "zh-HK": "鐵路與日軍勢力範圍",
+      "zh-CN": "铁路与日军势力范围"
+    },
+    "base": "atlas/japan.svg",
+    "points": [
+      {
+        "x": 138.47,
+        "y": 265.71,
+        "year": "1905",
+        "name": {
+          "en": "Dalian",
+          "zh-HK": "大連",
+          "zh-CN": "大连"
+        },
+        "body": {
+          "en": "With Chinese consent Japan acquired Russia’s leasehold rights here after the war. The port became an outlet for railway exports including Manchurian soybeans.",
+          "zh-HK": "戰後日本取得中國同意，接收俄國在此的租借權。東北大豆等貨物經鐵路運至港口出口。",
+          "zh-CN": "战后日本取得中国同意，接收俄国在此的租借权。东北大豆等货物经铁路运至港口出口。"
+        }
+      },
+      {
+        "x": 198.5,
+        "y": 137.66,
+        "year": "1931",
+        "name": {
+          "en": "Mukden (Shenyang)",
+          "zh-HK": "奉天（瀋陽）",
+          "zh-CN": "奉天（沈阳）"
+        },
+        "body": {
+          "en": "Kwantung Army officers used an explosion beside the railway as a pretext for attacking Chinese troops. Fighting rapidly extended beyond the railway zone.",
+          "zh-HK": "關東軍軍官以鐵路旁發生爆炸為藉口，進攻中國駐軍。戰事迅速蔓延至鐵路附屬地以外。",
+          "zh-CN": "关东军军官以铁路旁发生爆炸为借口，进攻中国驻军。战事迅速蔓延至铁路附属地以外。"
+        }
+      },
+      {
+        "x": 261.53,
+        "y": 44.29,
+        "year": "1932",
+        "name": {
+          "en": "Changchun",
+          "zh-HK": "長春",
+          "zh-CN": "长春"
+        },
+        "body": {
+          "en": "Renamed Xinjing, the city became the capital of Manchukuo. Ministries and a planned capital gave a civilian face to a regime dependent on Japanese military power.",
+          "zh-HK": "長春改名新京，成為偽滿洲國首都。政府各部門和新都規劃營造文官管治的形象，政權實際上依賴日軍。",
+          "zh-CN": "长春改名新京，成为伪满洲国首都。政府各部门和新都规划营造文官管治的形象，政权实际上依赖日军。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/japan-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marunouchi_after_the_Great_Kanto_Earthquake.JPG",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 340,
+        "title": {
+          "en": "Fire in Marunouchi after the Great Kantō Earthquake, 1923",
+          "zh-HK": "1923年關東大地震後丸之內的火災",
+          "zh-CN": "1923年关东大地震后丸之内的火灾"
+        },
+        "caption": {
+          "en": "Tram tracks lead towards a street filled with smoke. A disaster in a commercial district could interrupt transport, trading and debt repayments at once. Bank records are needed to trace how unpaid bills contributed to later financial instability.",
+          "zh-HK": "電車軌伸向濃煙瀰漫的街道。商業區受災，交通、交易和還款可同時中斷。要追查未能兌現的票據如何加劇日後的金融動盪，還須查考銀行紀錄。",
+          "zh-CN": "电车轨伸向浓烟弥漫的街道。商业区受灾，交通、交易和还款可同时中断。要追查未能兑现的票据如何加剧日后的金融动荡，还须查考银行记录。"
+        }
+      },
+      {
+        "src": "atlas/japan-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1931%E5%B9%B49%E6%9C%8819%E6%97%A5FT-17.jpg",
+        "credit": "日軍或中國軍隊攝影師",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 566,
+        "title": {
+          "en": "Tanks captured after the Mukden Incident, 19 September 1931",
+          "zh-HK": "1931年9月19日九一八事變後被日軍繳獲的坦克",
+          "zh-CN": "1931年9月19日九一八事变后被日军缴获的坦克"
+        },
+        "caption": {
+          "en": "The vehicles appear stationary beside a substantial building. A photograph of captured equipment helps establish an immediate military outcome. It cannot by itself settle who planned the railway explosion or what instructions reached commanders from Tokyo.",
+          "zh-HK": "坦克停在一座大型建築物旁。被繳獲的裝備有助說明軍事行動的即時結果，單憑照片卻無法確定誰策劃鐵路爆炸，或前線指揮官接獲東京甚麼指示。",
+          "zh-CN": "坦克停在一座大型建筑物旁。被缴获的装备有助说明军事行动的即时结果，单凭照片却无法确定谁策划铁路爆炸，或前线指挥官接获东京甚么指示。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "japan-1",
+        "heading": {
+          "en": "The price of victory at Portsmouth",
+          "zh-HK": "從《樸資茅斯條約》看戰勝的代價",
+          "zh-CN": "从《朴次茅斯和约》看战胜的代价"
+        },
+        "body": [
+          {
+            "en": "Japan’s victory over Russia in 1905 established its position in southern Manchuria and strengthened its hold over Korea. At home many families had paid higher taxes and lost relatives. Reports celebrating victories created expectations of a large indemnity. Russia refused to pay, and Japanese negotiators knew that continuing the war would be extremely expensive.",
+            "zh-HK": "1905年日本擊敗俄國，在南滿取得重要權益，也加強了對朝鮮的控制。國內許多家庭負擔了較重的稅項，甚至失去親人。報章連番報捷，民眾期望日本獲得巨額賠款。俄國卻拒絕賠款，日本談判代表又深知繼續作戰所費不菲。",
+            "zh-CN": "1905年日本击败俄国，在南满取得重要权益，也加强了对朝鲜的控制。国内许多家庭负担了较重的税项，甚至失去亲人。报章连番报捷，民众期望日本获得巨额赔款。俄国却拒绝赔款，日本谈判代表又深知继续作战所费不菲。"
+          },
+          {
+            "en": "In September protesters gathered at Hibiya Park in Tokyo to oppose the peace terms. Rioters attacked police facilities and newspaper offices. The government imposed martial law. The contrast is revealing. Newspapers and mass meetings had drawn people into national politics, but the state retained considerable power to suppress them. Popular participation could also express a demand for more aggressive imperial policy.",
+            "zh-HK": "九月，民眾在東京日比谷公園集會，反對和約條款。騷亂中有人襲擊警察設施和報館，政府頒布戒嚴令。報章和集會吸引群眾參與政治，國家仍掌握強大的鎮壓力量。民眾參政也可能表現為要求政府推行更進取的帝國擴張政策。",
+            "zh-CN": "九月，民众在东京日比谷公园集会，反对和约条款。骚乱中有人袭击警察设施和报馆，政府颁布戒严令。报章和集会吸引群众参与政治，国家仍掌握强大的镇压力量。民众参政也可能表现为要求政府推行更进取的帝国扩张政策。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "japan-2",
+        "heading": {
+          "en": "From a silk mill to a village debt",
+          "zh-HK": "從繅絲廠到農村債務",
+          "zh-CN": "从缫丝厂到农村债务"
+        },
+        "body": [
+          {
+            "en": "Raw silk linked Japanese farming households to American consumers. A family might raise silkworms, sell cocoons and send a daughter to work in a reeling mill. Remittances helped pay rent and interest. Modern machinery and the labour of young rural women were both central to an export that earned foreign exchange for industrial investment.",
+            "zh-HK": "日本農戶透過生絲貿易與美國消費者發生聯繫。一家人可能一面養蠶、出售蠶繭，一面送女兒到繅絲廠工作。女工寄回的工資可用來交租和付息。生絲出口賺取外匯，支持工業投資，既靠現代機器，也靠農村年輕女工的勞動。",
+            "zh-CN": "日本农户透过生丝贸易与美国消费者发生联系。一家人可能一面养蚕、出售蚕茧，一面送女儿到缫丝厂工作。女工寄回的工资可用来交租和付息。生丝出口赚取外汇，支持工业投资，既靠现代机器，也靠农村年轻女工的劳动。"
+          },
+          {
+            "en": "After 1929 American demand collapsed and silk prices fell. A family could lose income from cocoons just as a factory reduced wages or sent workers home. Debts contracted at earlier prices remained. The banking panic of 1927 had raised doubts about financial management. The later rural crisis widened discontent by reaching households far from the banks of Tokyo.",
+            "zh-HK": "1929年後美國需求急跌，絲價下滑。農戶出售蠶繭的收入減少，工廠又可能同時減薪或遣散女工。以往借下的債項卻沒有減少。1927年的金融恐慌已令人質疑政府管理金融的能力，後來的農村危機更把不滿帶到遠離東京銀行區的家庭。",
+            "zh-CN": "1929年后美国需求急跌，丝价下滑。农户出售蚕茧的收入减少，工厂又可能同时减薪或遣散女工。以往借下的债项却没有减少。1927年的金融恐慌已令人质疑政府管理金融的能力，后来的农村危机更把不满带到远离东京银行区的家庭。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "japan-3",
+        "heading": {
+          "en": "Three agreements at Washington",
+          "zh-HK": "華盛頓會議的三項條約",
+          "zh-CN": "华盛顿会议的三项条约"
+        },
+        "body": [
+          {
+            "en": "Japan went to the Washington Conference with an alliance with Britain, naval ambitions and interests on the Asian mainland. The Four-Power Treaty of 1921 provided for consultation over Pacific possessions and replaced the Anglo-Japanese Alliance when it took effect. The Five-Power Treaty limited naval construction. Under the Nine-Power Treaty of 1922 the signatories affirmed China’s sovereignty and equal commercial opportunity.",
+            "zh-HK": "日本出席華盛頓會議時，與英國有盟約，又希望擴建海軍，並在亞洲大陸擁有權益。1921年《四國公約》規定各國就太平洋屬地問題協商，生效後取代英日同盟。《五國海軍條約》限制造艦。1922年《九國公約》的簽署國則確認尊重中國主權和各國商業機會均等的原則。",
+            "zh-CN": "日本出席华盛顿会议时，与英国有盟约，又希望扩建海军，并在亚洲大陆拥有权益。1921年《四国公约》规定各国就太平洋属地问题协商，生效后取代英日同盟。《五国海军条约》限制造舰。1922年《九国公约》的签署国则确认尊重中国主权和各国商业机会均等的原则。"
+          },
+          {
+            "en": "These agreements offered different grounds for criticism. An officer might resent the tonnage limit while a businessman valued reduced tensions in China. The end of the British alliance also altered Japan’s diplomatic position. Grouping every objection under naval humiliation overlooks both the benefits of cooperation and the range of interests the negotiators had to reconcile.",
+            "zh-HK": "各項協議引起的爭議不同。軍官或會不滿噸位限制，商人卻可能重視在華緊張局勢緩和的好處。英日同盟結束也改變了日本的外交地位。若只用海軍受辱概括所有反對聲音，便會忽略合作的利益和談判代表須兼顧的不同訴求。",
+            "zh-CN": "各项协议引起的争议不同。军官或会不满吨位限制，商人却可能重视在华紧张局势缓和的好处。英日同盟结束也改变了日本的外交地位。若只用海军受辱概括所有反对声音，便会忽略合作的利益和谈判代表须兼顾的不同诉求。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "japan-4",
+        "heading": {
+          "en": "A political crisis heard on the radio",
+          "zh-HK": "從電台廣播看二二六事件",
+          "zh-CN": "从电台广播看二二六事件"
+        },
+        "body": [
+          {
+            "en": "Mass literacy, inexpensive magazines and radio linked city audiences with villages during the interwar years. Cinema and advertising offered images of new fashions and independent working women. The same communications network allowed officials to present a common account of national emergencies. Access to modern media did not guarantee freedom to debate the message.",
+            "zh-HK": "兩次大戰之間，識字率提高，廉價雜誌和電台廣播把城市與鄉村聯繫起來。電影和廣告展示新式服飾和職業女性的獨立形象。官員也可利用相同的傳播網絡，向全國解釋緊急事態。能夠使用現代傳媒，並不保證可自由討論傳播的內容。",
+            "zh-CN": "两次大战之间，识字率提高，廉价杂志和电台广播把城市与乡村联系起来。电影和广告展示新式服饰和职业女性的独立形象。官员也可利用相同的传播网络，向全国解释紧急事态。能够使用现代传媒，并不保证可自由讨论传播的内容。"
+          },
+          {
+            "en": "During the February uprising of 1936, broadcasts urged soldiers who had followed their officers into rebellion to return to their units. An appeal made in the name of imperial authority could reach enlisted men without passing through their immediate commanders. Modern communications helped the military hierarchy defeat a revolt whose leaders also claimed to speak for the emperor.",
+            "zh-HK": "1936年二二六事件期間，電台廣播呼籲跟隨軍官參與叛亂的士兵歸隊。借助天皇權威發出的呼籲，毋須經過士兵的直屬長官便可傳達。叛亂領袖自稱效忠天皇，軍方高層卻也能透過現代通訊傳達天皇的意旨，瓦解叛軍。",
+            "zh-CN": "1936年二二六事件期间，电台广播呼吁跟随军官参与叛乱的士兵归队。借助天皇权威发出的呼吁，毋须经过士兵的直属长官便可传达。叛乱领袖自称效忠天皇，军方高层却也能透过现代通讯传达天皇的意旨，瓦解叛军。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "japan-5",
+        "heading": {
+          "en": "Who paid for the war in Asia?",
+          "zh-HK": "誰負擔日本在亞洲作戰的代價？",
+          "zh-CN": "谁负担日本在亚洲作战的代价？"
+        },
+        "body": [
+          {
+            "en": "The National Mobilisation Law of 1938 gave the Japanese government wide powers to direct labour, materials and industry. A family buying clothes encountered restrictions because fibres and factory capacity went to military orders. Associations organised neighbourhood collections and savings campaigns. Expansion reached into household decisions long before bombing destroyed Japanese cities.",
+            "zh-HK": "1938年《國家總動員法》授予日本政府廣泛權力，調配人力、原料和工業生產。纖維和工廠產能優先供應軍需，家庭購置衣物也受限制。地區組織動員居民收集物資、參加儲蓄運動。日本城市遭受大規模轟炸前，擴張政策已影響家庭的日常決定。",
+            "zh-CN": "1938年《国家总动员法》授予日本政府广泛权力，调配人力、原料和工业生产。纤维和工厂产能优先供应军需，家庭购置衣物也受限制。地区组织动员居民收集物资、参加储蓄运动。日本城市遭受大规模轰炸前，扩张政策已影响家庭的日常决定。"
+          },
+          {
+            "en": "In occupied Malaya and Singapore, Japanese forces requisitioned supplies and issued occupation currency. Shortages and the declining value of notes made regular wages less useful. In Singapore the mass killings of Chinese civilians during the 1942 Sook Ching left a lasting grievance. Claims that conquest would liberate Asia from European rule must be assessed against these local experiences as well as the defeat of European armies.",
+            "zh-HK": "日軍在佔領下的馬來亞和新加坡徵用物資，發行軍票。物資短缺、軍票貶值，固定薪金愈來愈難維持生活。1942年日軍在新加坡的「肅清」行動殺害大批華人，留下長久的創傷。評價日本聲稱要把亞洲從歐洲統治下解放出來的說法，既要考察歐軍戰敗，也要考察當地居民的遭遇。",
+            "zh-CN": "日军在占领下的马来亚和新加坡征用物资，发行军票。物资短缺、军票贬值，固定薪金愈来愈难维持生活。1942年日军在新加坡的「肃清」行动杀害大批华人，留下长久的创伤。评价日本声称要把亚洲从欧洲统治下解放出来的说法，既要考察欧军战败，也要考察当地居民的遭遇。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US Office of the Historian · The road to Pearl Harbor",
+              "zh-HK": "美國國務院歷史辦公室・珍珠港事件的背景",
+              "zh-CN": "美国国务院历史办公室·珍珠港事件的背景"
+            },
+            "url": "https://history.state.gov/milestones/1937-1945/pearl-harbor"
+          }
+        ]
+      }
+    ]
+  }
+]

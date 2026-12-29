@@ -46,8 +46,8 @@ with sync_playwright() as playwright:
                 assert page.locator('h1').inner_text() == row['title'][lang]
                 assert page.locator('figure img').evaluate_all('imgs=>imgs.length && imgs.every(img=>img.naturalWidth>0)')
                 if section == 'senior':
-                    assert page.locator('figure img').count() == 3
-                    assert page.locator('figure svg').count() == 2
+                    assert page.locator('figure img').count() == 3 + 2 * page.locator('#atlas').count()
+                    assert page.locator('figure svg').count() == 2 + page.locator('#atlas').count()
                     assert page.locator('#investigation details[open]').count() == 0
                     if row['id'] == 'civic':
                         check_print(page, 1, 3)
