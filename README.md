@@ -15,13 +15,19 @@ Live site: [https://kochiuyu.github.io/hk-worldhist/](https://kochiuyu.github.io
 - 100 senior studies with 200 credited illustrations, 200 extended readings and 100 case studies per language, 100 statistical tables, indexed charts and locator maps. The 100 locator maps use 62 distinct map backgrounds. There are also 60 chapter illustrations and 40 earlier chapter maps. The [chapter atlas](https://kochiuyu.github.io/hk-worldhist/senior/civic/#atlas) adds 20 interactive maps, 60 place explanations and 40 annotated photographs, prints, maps and figures.
 - [50 standalone data-based papers](https://kochiuyu.github.io/hk-worldhist/dbq/) include 12 junior and 38 senior papers. The [12 photo and map challenges](https://kochiuyu.github.io/hk-worldhist/dbq/#visual) include four per senior grade. Each pairs a credited photograph with a new teaching map and a document summary or data table. Ten other [source challenges](https://kochiuyu.github.io/hk-worldhist/dbq/civic-evidence/) combine an image, a map and a referenced document summary. The senior course also includes 20 chapter investigations and 100 exercises pairing data, visual interpretation and historical argument. All 158 senior exercises offer three parts with worked responses and self-assessment. Some are enrichment activities outside Paper 1 scope.
 - [178 essay questions](https://kochiuyu.github.io/hk-worldhist/essays/) include 35 in sets A–E, [83 guided essays](https://kochiuyu.github.io/hk-worldhist/essays/#s) and [60 paragraph exercises](https://kochiuyu.github.io/hk-worldhist/essays/#p). [Set D](https://kochiuyu.github.io/hk-worldhist/essays/#d) and [Set E](https://kochiuyu.github.io/hk-worldhist/essays/#e) each have seven full-length models. The guided models combine original framing and conclusions with evidence paragraphs drawn from the lessons. The ten [case-based guides](https://kochiuyu.github.io/hk-worldhist/essays/s74/) link back to their individual cases. Sets A–C have concise answers. Paragraph exercises show one developed argument for students to extend. Each question has a 20-mark self-assessment scheme.
-- Full site shell: home, S1–S3 guides, timeline, figures, glossary, revision hub
+- Six year guides, a shared chapter directory, search and last-reading link. The [timeline](https://kochiuyu.github.io/hk-worldhist/timeline/) combines 320 junior events and 200 dated entries from senior studies. The [revision hub](https://kochiuyu.github.io/hk-worldhist/revision/) brings together quizzes, source papers and investigations.
 - Complete S1 Topics 1–4, S2 Topics 5–8 and S3 Topics 9–12 notes, Natural Earth study maps, picture studies, comparison tables, diagrams, glossary, figures and quizzes
 - [Study library](https://kochiuyu.github.io/hk-worldhist/library/) with filters for grade, topic, resource type and keyword. Filter settings travel with the URL.
 - 80 junior diagrams including chronological sequences, 157 historical profiles, 320 timeline entries and 408 topic glossary entries
 - [14 junior written investigations](https://kochiuyu.github.io/hk-worldhist/library/?kind=inquiry) with suggested answers and marking guidance, plus 348 authored quiz questions and 1,112 revision questions derived from the lesson records
 
 Each junior topic has a self-check and a ten-question [event ordering exercise](https://kochiuyu.github.io/hk-worldhist/revision/order-human-needs/). The event groups in `src/lib/sequences.mjs` use timeline IDs in chronological order. The site varies their display order and shows the dated answer after marking.
+
+## Finding chapters across years
+
+Each language has year pages at `s1/` through `s6/`. Open **All chapters** on the homepage for the full directory, or press `/` to search chapters, studies, people and source papers. The year pages link related chapters in both directions. For example, [the S3 Cold War topic](https://kochiuyu.github.io/hk-worldhist/s3/#cold-war) leads to [the S6 study of crisis diplomacy](https://kochiuyu.github.io/hk-worldhist/senior/cuba/). The S4–S6 order is a suggested sequence. Existing links under `senior/` still work.
+
+`src/lib/course.ts` combines the two curriculum lists in reading order. Edit `furtherReading` there to change the additional cross-year links. The comparisons in junior source papers are included automatically. The harbour and year illustrations in `public/harbour.webp` and `public/years.webp` are AI-generated decorations. Historical sources are credited separately.
 
 ## Senior scope and assessment
 
@@ -95,9 +101,10 @@ npm run preview
 `npm run check` validates trilingual data, curriculum metadata, cross-references and quiz integrity, then runs `astro check`. `npm run check:dist` verifies built routes, internal links, document language and landmarks.
 
 
-With the preview running, the optional Playwright for Python tests check map label collisions, source papers, essays, print modes and senior pages in Chromium. Install Playwright and its Chromium browser first, or set `CHROMIUM_PATH` to a local executable. Change `SITE_ROOT` if the preview uses another port.
+With the preview running, the optional Playwright for Python tests check cross-year navigation, keyboard search, saved reading links, year filters, map label collisions, source papers, essays, print modes and senior pages in Chromium. Install Playwright and its Chromium browser first, or set `CHROMIUM_PATH` to a local executable. Change `SITE_ROOT` if the preview uses another port.
 
 ```bash
+SITE_ROOT=http://localhost:4321/hk-worldhist/ python scripts/check-course.py
 SITE_ROOT=http://localhost:4321/hk-worldhist/ python scripts/check-maps.py
 SITE_ROOT=http://localhost:4321/hk-worldhist/ python scripts/check-dbq.py
 SITE_ROOT=http://localhost:4321/hk-worldhist/ python scripts/check-book.py

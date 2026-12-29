@@ -1,37 +1,57 @@
 ---
 import MapDrawing from '../components/MapDrawing.astro';
 import Base from '../layouts/Base.astro';
-import {curriculum, picturesById, studyMaps, getCurriculumTopic, topicPath, uiText, allTopics} from '../lib/data';
+import { chapters, years, yearName } from '../lib/course';
+import { getInvestigation, studies, studyMap } from '../lib/studies';
+import { photos, photoLesson } from '../lib/photos';
+import { picturesById, studyMaps, uiText, allTopics } from '../lib/data';
 import {localeHref} from '../lib/i18n';
 import type {Locale} from '../lib/types';
 interface Props {locale:Locale}
 const {locale} = Astro.props;
 const t = (key:string)=>uiText(key,locale);
+const seniorMaps = studies.map(unit=>({unit, map:studyMap(unit.map)}));
 const resources = [
   ...allTopics.flatMap(t=>t.sections.flatMap(s=> (s.investigations??[]).map((task,i)=>({
     type:'inquiry',topicId:t.id,title:task.source[locale],search:Object.values(task.question).join(' '),map:null,prompt:task.question[locale],image:'',anchor:'task-'+s.id+'-'+i
   })))),
   ...studyMaps.map(m=>({type:'atlasTitle',topicId:m.topicId,title:m.title[locale],search:m.points.flatMap(p=>Object.values(p.label)).join(' '),map:m,prompt:'',image:'',anchor:'map-'+m.id})),
   ...Array.from(picturesById.values(),p=>({type:'pictureStudies',topicId:p.topicId,title:p.title[locale],search:[...Object.values(p.title),...Object.values(p.caption)].join(' '),map:null,prompt:'',image:p.src,anchor:'picture-'+p.id})),
+  ...seniorMaps.map(({unit,map})=>({
+    type:'atlasTitle',topicId:unit.id,title:map.title[locale],search:map.points.flatMap(p=>Object.values(p.label)).join(' '),
+    map,prompt:'',image:'',anchor:'study-map-title'
+  })),
+  ...studies.map(unit=>({
+    type:'inquiry',topicId:unit.id,title:getInvestigation(unit.id).title[locale],
+    search:Object.values(getInvestigation(unit.id).title).join(' '),map:null,prompt:'',image:'',anchor:'investigation'
+  })),
+  ...photos.map(photo=>{
+    const {path,hash}=photoLesson(photo);
+    return {
+      type:'pictureStudies',topicId:photo.unit,title:photo.title[locale],search:Object.values(photo.title).join(' '),
+      map:null,prompt:'',image:photo.src,anchor:hash.slice(1),path
+    };
+  }),
 ];
 ---
 <Base locale={locale} title={t('collection')+' · '+t('siteTitle')} current="library" description={t('filterLibrary')}>
   <h1>{t('collection')}</h1>
-  <p><a href={localeHref(locale,'dbq',import.meta.env.BASE_URL)}>{t('dbqTitle')} →</a></p>
-  <p><a href={localeHref(locale,'essays',import.meta.env.BASE_URL)}>{t('essays')} →</a></p>
-  <p><a href={localeHref(locale,'photos',import.meta.env.BASE_URL)}>{t('photoTitle')} · S1–S6 →</a></p>
+  <nav class="page-actions"><a href={localeHref(locale,'dbq',import.meta.env.BASE_URL)}>{t('dbqTitle')} →</a>
+    <a href={localeHref(locale,'essays',import.meta.env.BASE_URL)}>{t('essays')} →</a>
+    <a href={localeHref(locale,'photos',import.meta.env.BASE_URL)}>{t('photoTitle')} · S1–S6 →</a>
+  </nav>
   <form id="library-filter" hidden>
     <label>{t('filterLibrary')}<input type="search" name="query" /></label>
     <label>{t('filterGrade')}
       <select name="grade">
         <option value="">{t('filterAll')}</option>
-        {curriculum.grades.map(g=><option value={g.id}>{g.name[locale]}</option>)}
+        {years.map(g=><option value={g}>{yearName(g,locale)}</option>)}
       </select>
     </label>
     <label>{t('filterTopic')}
       <select name="topic">
         <option value="">{t('anyTopic')}</option>
-        {curriculum.topics.map(topic=><option value={topic.id} data-grade={topic.grade}>{topic.number}. {topic.name[locale]}</option>)}
+        {chapters.map(topic=><option value={topic.id} data-grade={topic.grade}>{yearName(topic.grade,locale)} · {topic.title[locale]}</option>)}
       </select>
     </label>
     <label>{t('collection')}
@@ -44,16 +64,17 @@ const resources = [
   </form>
   <p role="status">{t('resultCount')} <b id="hits">{resources.length}</b></p>
   <ul class="library">
-    {resources.map(r=>{
-      const topic=getCurriculumTopic(r.topicId);
-      return <li data-kind={r.type} data-topic={topic.id} data-grade={topic.grade} data-search={Object.values(topic.name).join(' ')+' '+r.search}>
-        <a href={localeHref(locale,topicPath(topic),import.meta.env.BASE_URL)+'#'+r.anchor}>
-           {r.map && <MapDrawing map={r.map} id={'preview-'+r.anchor} {locale} preview />}
+    {resources.map((r,i)=>{
+      const topic=chapters.find(c=>c.id===r.topicId)!;
+      const path='path' in r && typeof r.path === 'string' ? r.path : topic.path;
+      return <li data-kind={r.type} data-topic={topic.id} data-grade={topic.grade} data-search={Object.values(topic.title).join(' ')+' '+r.search}>
+        <a href={localeHref(locale,path,import.meta.env.BASE_URL)+'#'+r.anchor}>
+           {r.map && <MapDrawing map={r.map} id={'preview-'+i} {locale} preview />}
           {r.prompt && <span>{r.prompt}</span>}
           {r.image && <img loading="lazy" alt="" src={import.meta.env.BASE_URL+r.image} />}
-          <span class="kicker">{t(r.type)} · {topic.grade.toUpperCase()}</span>
-          <strong id={'preview-'+r.anchor+'-title'}>{r.title}</strong>
-          <small>{topic.name[locale]}</small>
+          <span class="kicker">{t(r.type)} · {yearName(topic.grade,locale)}</span>
+          <strong id={'preview-'+i+'-title'}>{r.title}</strong>
+          <small>{topic.title[locale]}</small>
         </a>
       </li>
     })}
@@ -96,6 +117,7 @@ const resources = [
   filter();
 </script>
 <style>
+  .page-actions {gap:.55rem 1.3rem;margin:1rem 0 1.6rem}
   form:not([hidden]) {display:flex;flex-wrap:wrap;gap:1rem;align-items:end}
   label {flex:1 1 13rem;min-width:0}
   input,select {display:block;width:100%;min-height:44px;padding:.45rem;font:inherit}

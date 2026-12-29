@@ -3,26 +3,39 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import TimelineList from '../components/TimelineList.astro';
 import { localeHref } from '../lib/i18n';
-import { allTimeline, getQuizSet, uiText } from '../lib/data';
+import { allTimeline, curriculum, getQuizSet, uiText } from '../lib/data';
+import { seniorYears, yearName } from '../lib/course';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
-const s1Set = getQuizSet('s1-timeline');
-const s2Set = getQuizSet('s2-timeline');
-const s3Set = getQuizSet('s3-timeline');
+const t = (key:string) => uiText(key,locale);
+const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
+const quizzes = curriculum.grades.map(g => getQuizSet(g.id+'-timeline'));
 ---
 
-<Base locale={locale} current="timeline" title={`${uiText('navTimeline', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('timelineIntro', locale)}>
-  <Crumbs locale={locale} items={[{ label: uiText('navTimeline', locale) }]} />
-  <h1>{uiText('navTimeline', locale)}</h1>
-  <p class="lede">{uiText('timelineIntro', locale)}</p>
-  <p class="no-print">
-    <a href={localeHref(locale, `revision/${s1Set.id}`, import.meta.env.BASE_URL)}>{uiText('timelinePractice', locale)} · {uiText('s1', locale)} ({s1Set.questionIds.length}) →</a>
-    {' · '}
-    <a href={localeHref(locale, `revision/${s2Set.id}`, import.meta.env.BASE_URL)}>{uiText('timelinePractice', locale)} · {uiText('s2', locale)} ({s2Set.questionIds.length}) →</a>
-    {' · '}
-    <a href={localeHref(locale, `revision/${s3Set.id}`, import.meta.env.BASE_URL)}>{uiText('timelinePractice', locale)} · {uiText('s3', locale)} ({s3Set.questionIds.length}) →</a>
-  </p>
-  <TimelineList locale={locale} events={allTimeline} />
+<Base {locale} current="timeline" title={t('navTimeline')+' · '+t('siteTitle')} description={t('timelineIntro')}>
+  <Crumbs {locale} items={[{ label: t('navTimeline') }]} />
+  <h1>{t('navTimeline')}</h1>
+  <p class="lede">{t('timelineIntro')}</p>
+  <nav class="no-print" aria-label={t('yearPractice')}>
+    <div>
+      {t('timelinePractice')}
+      {quizzes.map(set => <a href={href('revision/'+set.id)}>{yearName(set.grade!,locale)} ({set.questionIds.length})</a>)}
+    </div>
+    <div>
+      {t('dbqNav')}
+      {seniorYears.map(grade => <a href={href('revision')+'?grade='+grade}>{yearName(grade,locale)}</a>)}
+    </div>
+  </nav>
+  <TimelineList {locale} events={allTimeline} />
 </Base>
+<style>
+  nav,nav div {display:flex;gap:.5rem 2.5rem;flex-wrap:wrap;align-items:center}
+  nav div {column-gap:1rem;font-size:1rem;font-weight:600}
+  nav a {padding:.5rem 0}
+  @media(max-width:28rem) {
+    nav div {font-size:.93rem;column-gap:.7rem}
+    nav {row-gap:0}
+  }
+</style>

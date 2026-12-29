@@ -1,4 +1,5 @@
 ---
+import { yearName } from '../lib/course';
 import PaperTools from '../components/PaperTools.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
@@ -23,10 +24,10 @@ const junior = Boolean(further);
 const label = (i:number) => '(' + 'abc'[i] + ')';
 ---
 <Base {locale} current="dbq" title={paper.title[locale]+' · '+t('dbqTitle')} description={t('dbqIntro')}>
-  <Crumbs {locale} items={[{href:href('dbq'), label:t('dbqTitle')},{label:paper.grade.toUpperCase()}]}/>
+  <Crumbs {locale} items={[{href:href('dbq'), label:t('dbqTitle')},{label:yearName(paper.grade,locale)}]}/>
   <article data-paper class:list={{visual:paper.mapNote}}>
     {sourceLabel(id)==='extraSource' && <p class="kicker">{t('extraSource')}</p>}
-    <p class="kicker">{paper.grade.toUpperCase()} {paper.unit && <>· {t('dbqAdvanced')}</>} · {t('dbqNotice')}</p>
+    <p class="kicker">{yearName(paper.grade,locale)} {paper.unit && <>· {t('dbqAdvanced')}</>} · {t('dbqNotice')}</p>
     <h1>{paper.title[locale]}</h1>
     <p class="meta">{total(paper)} {t('dbqMark')} · {junior?20:30} {t('dbqTime')}</p>
     <PaperTools {locale}/>
@@ -107,7 +108,7 @@ const label = (i:number) => '(' + 'abc'[i] + ')';
       <a href={href('dbq')+'#'+(paper.mapNote ? 'visual' : paper.grade)}>← {t('dbqMore')}</a>
       {junior ? <a href={href(topicPath(id))}>{getCurriculumTopic(id).name[locale]}</a>
               : <a href={href('senior/'+(paper.unit ?? id))}>{t('seniorStudy')} →</a>}
-      {further && <a href={href('senior/'+further.id)}>{further.grade.toUpperCase()} · {further.title[locale]} →</a>}
+      {further && <a href={href('senior/'+further.id)}>{yearName(further.grade,locale)} · {further.title[locale]} →</a>}
     </nav>
   </article>
 </Base>

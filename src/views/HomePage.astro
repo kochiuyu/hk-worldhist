@@ -1,103 +1,179 @@
 ---
+import CourseSearch from '../components/CourseSearch.astro';
+import YearArt from '../components/YearArt.astro';
 import PhotoCollection from '../components/PhotoCollection.astro';
 import ResumeLesson from '../components/ResumeLesson.astro';
 import Base from '../layouts/Base.astro';
 import { localeHref } from '../lib/i18n';
-import { curriculum, uiText } from '../lib/data';
+import { chapters, years, yearName } from '../lib/course';
+import { uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const href = (path: string) => localeHref(locale,path,base);
+const t = (key: string) => uiText(key,locale);
+const tools = [
+  ['library','collection','M4 4v16M8 4v16M12 5v15m3-16 5 16'],
+  ['revision','navRevision','M8 5H4v16h16V5h-4M8 3h8v4H8zM8 14l3 3 5-6'],
+  ['dbq','dbqTitle','M5 2h10l4 4v16H5zM14 2v5h5M9 11h6m-6 4h6m-6 3h3'],
+  ['essays','essays','m4 16 13-13 4 4L8 20l-5 1zM14 6l4 4M4 16l4 4m5 1h8'],
+];
 ---
-
-<Base locale={locale} title={`${uiText('homeTitle', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('homeLede', locale)}>
-  <div class="intro">
-    <div>
-      <p class="kicker">{uiText('siteByline', locale)}</p>
-      <h1>{uiText('subject', locale)}</h1>
-      <p class="lede">{uiText('homeLede', locale)}</p>
-      <div class="page-actions">
-        <a class="button" href={localeHref(locale, 's1', base)}>{uiText('startS1', locale)} →</a>
-        <a class="button secondary" href={localeHref(locale, 's2', base)}>{uiText('startS2', locale)}</a>
-        <a class="button secondary" href={localeHref(locale, 's3', base)}>{uiText('startS3', locale)}</a>
-        <a class="button secondary" href={localeHref(locale, 'revision', base)}>{uiText('navRevision', locale)}</a>
+<Base {locale} current="home" title={t('homeTitle')+' · '+t('siteTitle')} description={t('homeLede')}>
+  <section class="hero">
+    <img src={base+'harbour.webp'} alt="" fetchpriority="high" width="2172" height="724"/>
+    <div class="wrap">
+      <div class="copy">
+        <p class="eyebrow">{t('siteByline')}</p>
+        <h1>{t('subject')}</h1>
+        <p class="intro">{t('homeLede')}</p>
+        <CourseSearch {locale}/>
       </div>
     </div>
-    <img src={`${base}globe.svg`} alt="" width="720" height="400" fetchpriority="high" />
-  </div>
-
-  <ResumeLesson locale={locale} />
-
-  <PhotoCollection {locale} mode="home" />
-  <section class="study-paths">
-    <h2>{uiText('dbqHome',locale)}</h2>
-    <p>{uiText('seniorHome',locale)}</p>
-    <div class="page-actions">
-      <a class="button" href={localeHref(locale,'dbq',base)}>{uiText('dbqTitle',locale)} →</a>
-      <a class="button secondary" href={localeHref(locale,'essays',base)}>{uiText('essays',locale)} →</a>
-      <a class="button secondary" href={localeHref(locale,'senior',base)}>{uiText('seniorTitle',locale)} →</a>
-    </div>
   </section>
 
-  <section id="curriculum">
-    <p class="kicker">{uiText('levels', locale)} · {uiText('homeKicker', locale)}</p>
-    <h2>{uiText('twelveTopics', locale)}</h2>
-    <p class="note">{uiText('yearAllocation', locale)}</p>
-  </section>
-
-  {curriculum.grades.map((grade) => (
-    <section>
-      <h3>
-        <a href={localeHref(locale, grade.id, base)}>{grade.name[locale]}</a>
-        {' '}
-        <span class={grade.status === 'upcoming' ? 'badge soon' : 'badge'}>
-          {grade.status === 'upcoming' ? uiText('comingSoon', locale) : uiText('available', locale)}
-        </span>
-      </h3>
-      <p class="note">{grade.theme[locale]} · {uiText('suggestedLessons', locale)} {grade.lessons} {uiText('lessons', locale)}</p>
-      <ul class="grid">
-        {curriculum.topics.filter((topic) => topic.grade === grade.id).map((topic) => (
-          <li>
-            {topic.status === 'available' ? (
-              <a class="card" href={localeHref(locale, `${grade.id}/${topic.id}`, base)}>
-                <h3>{topic.number}. {topic.name[locale]}</h3>
-                <p>{topic.enquiry[locale]}</p>
-                <p>{topic.periods} {uiText('lessons', locale)}</p>
-              </a>
-            ) : (
-              <div class="card">
-                <h3>{topic.number}. {topic.name[locale]}</h3>
-                <p>{topic.enquiry[locale]}</p>
-                <p>{topic.periods} {uiText('lessons', locale)}</p>
-                <span class="badge soon">{uiText('comingSoon', locale)}</span>
-              </div>
-            )}
-          </li>
-        ))}
-      </ul>
+  <div class="wrap">
+    <ResumeLesson {locale}/>
+    <section id="curriculum">
+      <h2>{t('yearHeading')}</h2>
+      <details id="chapters">
+        <summary>
+          <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M2 5h2m2 0h12M2 10h2m2 0h12M2 15h2m2 0h12"/>
+          </svg>
+          {t('allChapters')}
+          <svg class="chevron" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="m2 5 5 5 5-5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+        </summary>
+        <div class="directory">
+          {years.map(grade=><section data-year={grade}>
+            <h3><a href={href(grade)}>{yearName(grade,locale)} · {t('year-'+grade)} →</a></h3>
+            <ol>{chapters.filter(chapter=>chapter.grade===grade).map(chapter=>
+              <li><a href={href(chapter.path)}>{chapter.title[locale]}</a></li>
+            )}</ol>
+          </section>)}
+        </div>
+      </details>
+      <div class="years">
+        {years.map(grade=>
+          <a href={href(grade)} data-year={grade}>
+            <YearArt {grade}/>
+            <div>
+              <strong>{yearName(grade,locale)}</strong>
+              <svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.6" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+            </div>
+            <span>{t('year-'+grade)}</span>
+          </a>
+        )}
+      </div>
     </section>
-  ))}
+    <section class="tools">
+      <h2>{t('studyTools')}</h2>
+      <nav aria-label={t('studyTools')}>
+        {tools.map(([path,key,d])=><a href={href(path)}>
+          <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"><path {d}/></svg>
+          {t(key)}
+        </a>)}
+      </nav>
+    </section>
+    <PhotoCollection {locale} mode="home" />
+  </div>
 </Base>
-
 <style>
-  .intro {
-    display: grid;
-    grid-template-columns: 46% 54%;
-    align-items: center;
-    border-bottom: 1px solid var(--line);
+  :global(main:has(.hero)) {width:100%;padding-top:0}
+  .wrap {width:min(var(--max),calc(100% - 4rem));margin-inline:auto}
+  .hero {position:relative;background:#faefd9;border-bottom:1px solid #d9ccb7;isolation:isolate;z-index:2}
+  .hero img {position:absolute;inset:0 0 0 auto;width:100%;height:100%;object-fit:cover;object-position:65% 50%;z-index:-2}
+  .hero::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fff8e8b8 0%,#fff7e5ac 29%,#fff7e500 58%)}
+  .copy {width:46%;padding-block:clamp(2.6rem,4.3vw,5.5rem)}
+  .eyebrow {display:flex;gap:.8rem;align-items:center;margin:0 0 .7rem;color:#963d28;text-transform:uppercase;font-size:.85rem;letter-spacing:.18em;font-weight:bold}
+  .eyebrow::before {content:'';width:2.3rem;height:2px;background:currentColor}
+  h1 {font-size:clamp(3rem,5.9vw,5.05rem);font-weight:500;letter-spacing:-.045em;line-height:1.05;color:var(--teal-deep);margin:0}
+  :global(html:not([lang="en"])) h1 {letter-spacing:.02em;font-weight:700}
+  .intro {font-size:clamp(1rem,1.35vw,1.2rem);line-height:1.55;max-width:30rem;color:#253738;margin:1rem 0 1.55rem;text-wrap:pretty}
+  h2 {font-size:clamp(1.55rem,2.5vw,2rem);letter-spacing:-.025em;color:var(--teal-deep);margin:0 0 1.1rem}
+  #curriculum,.tools {margin:2rem 0 2.35rem;position:relative}
+  .years {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1rem}
+  .years a {position:relative;display:block;overflow:hidden;isolation:isolate;min-height:15.3rem;aspect-ratio:.695;width:100%;padding:1rem 1.1rem;border-radius:.65rem;text-decoration:none;background:var(--tint);box-shadow:0 2px 4px #41280b0d;transition:transform .2s, box-shadow .2s}
+  .years a::after {content:"";position:absolute;inset:0;border:1px solid color-mix(in srgb,var(--accent) 21%,transparent);border-radius:inherit}
+  .years a:is(:hover,:focus-visible) {transform:translateY(-4px);box-shadow:0 7px 14px #41280b1f}
+  .years :global(.art) {position:absolute;inset:auto 0 0;z-index:-1;height:calc(100% - 6.65rem)}
+  .years a div {display:flex;align-items:center;justify-content:space-between;color:var(--accent)}
+  .years a strong {font:bold 2.2rem/1.15 var(--serif)}
+  .years a span {display:block;font-weight:600;font-size:1rem;line-height:1.32;margin-top:.45rem;color:#212d2e;text-wrap:balance}
+  #chapters summary {list-style:none;display:flex;gap:.5rem;align-items:center;cursor:pointer;position:absolute;top:0;right:0;min-height:42px;color:var(--teal);font-weight:600;font-size:.96rem}
+  #chapters summary:hover {text-decoration:underline}
+  #chapters summary::-webkit-details-marker {display:none}
+  #chapters[open] .chevron {transform:rotate(180deg)}
+  #chapters[open]+.years {display:none}
+  .directory {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem 2rem;font-size:1rem}
+  .directory section {border-top:2px solid var(--accent)}
+  .directory h3 a {color:var(--accent)}
+  .directory ol {padding-left:1.5rem}
+  .directory li {padding-block:.35rem}
+  .tools nav {display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);padding:1rem 0}
+  .tools a {display:flex;gap:.75rem;align-items:center;justify-content:center;min-height:44px;text-align:center;text-decoration:none;font-size:1rem;font-weight:600}
+  .tools a+a {border-inline-start:1px solid var(--line)}
+  .tools a:hover {text-decoration:underline}
+  .tools svg {flex:none;color:#98402d}
+  @media(min-width:100rem){
+    .hero img {width:min(100%,115rem);mask-image:linear-gradient(90deg,transparent,#000 30%)}
+    .hero::before {background:linear-gradient(90deg,#faefd9 25%,transparent 60%)}
   }
-  .intro > div { position: relative; z-index: 1; padding: 1.6rem 0 2rem; }
-  .intro img { display: block; width: 110%; height: auto; margin-left: -10%; align-self: end; }
-  h1 { font-size: clamp(2.35rem, 4.8vw, 3.75rem); color: var(--teal-deep); }
-  .intro .lede { margin: 1rem 0 1.35rem; max-width: 42ch; }
-  #curriculum { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 2rem; }
-  #curriculum h2 { margin-top: 0; }
-  @media (max-width: 48rem) {
-    .intro { grid-template-columns: 1fr; }
-    .intro > div { padding: 0.65rem 0 0; }
-    .intro img { width: min(100%, 27rem); margin-left: auto; }
-    .intro .lede { margin: 0.6rem 0 1rem; }
+  @media (min-width:62rem) and (max-height:50rem) {
+    .copy {padding-block:2.25rem}
+    #curriculum {margin-top:1.5rem}
+    .hero img {width:min(100%,87rem);mask-image:linear-gradient(90deg,transparent,#000 30%)}
   }
-  @media print { .intro img { display: none; } .intro { display: block; } }
+  @media(max-width:71rem) {
+    .years {gap:.75rem}
+    .years a {padding:.85rem .75rem;min-height:14rem}
+    .years a span {font-size:.92rem}
+    .wrap {width:calc(100% - 2rem)}
+  }
+  @media(max-width:61rem) {
+    .years,.directory {grid-template-columns:repeat(3,minmax(0,1fr))}
+    .years a {aspect-ratio:auto;min-height:clamp(14rem,35vw,18rem)}
+
+    .years a span {max-width:10rem}
+    .hero::before {background:linear-gradient(90deg,#fff8e8d6,#fff7e5ca 36%,transparent 68%)}
+    .copy {width:51%;padding-block:2.2rem}
+    .tools nav {grid-template-columns:repeat(2,1fr);gap:1rem 0}
+    .tools a:nth-child(3) {border:0}
+  }
+  @media(max-width:45rem) {
+    .hero {background:linear-gradient(#faefd9 55%,#f7e9cc)}
+    .hero img {position:relative;display:block;width:100%;height:auto;object-position:right;margin-top:-2rem;mask-image:linear-gradient(transparent,#000 30%)}
+    .hero::before {display:none}
+    .hero {display:flex;flex-direction:column-reverse}
+    .hero .wrap {width:min(32rem,calc(100% - 2rem))}
+    .copy {width:auto;padding-block:1.6rem 0}
+    .intro {margin:.6rem 0 1rem;max-width:none}
+    .eyebrow {font-size:.75rem;margin-bottom:.5rem}
+    #curriculum,.tools {margin:1.45rem 0 1.8rem}
+    .directory {grid-template-columns:1fr}
+    #chapters summary {font-size:.85rem;gap:.3rem;top:-.28rem}
+    .tools a {font-size:.9rem;justify-content:start;text-align:left;gap:.55rem;padding:.4rem}
+    .tools nav {gap:.25rem;padding:.45rem 0}
+    .tools a+a {border:none}
+  }
+  @media(max-width:36rem) {
+    .years {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .years a {min-height:clamp(13rem,56vw,18rem)}
+    .years :global(.art) {height:calc(100% - 6.15rem)}
+    .years a strong {font-size:1.85rem}
+    .years a span {margin-top:.25rem}
+    h2 {font-size:1.38rem}
+    h1 {font-size:clamp(2.65rem,12.8vw,3.35rem)}
+    .hero img {height:43vw;margin-top:-.5rem}
+    #chapters summary svg:first-child {display:none}
+  }
+  @media(max-width:23rem) {
+    .years a {padding:.65rem;font-size:.85rem}
+    .years a span {font-size:.85rem}
+    .years :global(.art) {height:calc(100% - 6.2rem)}
+    h2 {font-size:1.21rem}
+  }
+  @media print {.hero img, .tools {display:none}.copy {width:100%;padding:0}.years a {aspect-ratio:auto;min-height:0}.years :global(.art){display:none}}
 </style>

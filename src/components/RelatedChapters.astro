@@ -1,0 +1,28 @@
+---
+import { relatedChapters, yearName } from '../lib/course';
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale; id: string; omit?: string }
+const { locale, id, omit } = Astro.props;
+const links = relatedChapters(id).filter(c => c.id !== omit);
+const range = links[0]?.path.startsWith('senior/') ? 'seniorNav' : 'levels';
+---
+{links.length > 0 && <details class="related-chapters no-print">
+  <summary>{uiText('relatedChapters',locale)} · {uiText(range,locale)}</summary>
+  <ul>
+    {links.map(c => <li>
+      <a href={localeHref(locale,c.path,import.meta.env.BASE_URL)}>
+        <strong>{yearName(c.grade,locale)}</strong> · {c.title[locale]} →
+      </a>
+    </li>)}
+  </ul>
+</details>}
+<style>
+  details {border-top:1px solid var(--line);font-size:1rem}
+  summary {cursor:pointer;padding:.7rem 0;font-weight:600;color:var(--teal)}
+  ul {padding:0;list-style:none;margin:0 0 1rem}
+  li + li {margin-top:.7rem}
+  strong {color:var(--brick)}
+</style>

@@ -1,4 +1,5 @@
 ---
+import { chapters, yearName, years } from '../lib/course';
 import { curriculum, timelineLevels, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -10,31 +11,34 @@ const [search, conceal, show, reveal] = {
   figure: ['searchPeople', 'hideNames', 'showNames', 'showName'],
   glossary: ['searchGlossary', 'hideDefinitions', 'showDefinitions', 'showDefinition'],
 }[kind];
-const liveTopics = curriculum.topics.filter((topic) => topic.status === 'available');
+const allYears = kind === 'timeline' || kind === 'revision';
+const grades = allYears ? years : curriculum.grades.map(g=>g.id);
+const liveTopics = chapters.filter(chapter=>allYears || curriculum.topics.some(t=>t.id===chapter.id));
 ---
 <form class="filters no-print" hidden>
   <div>
     <label for={`${kind}-grade`}>{uiText('filterGrade', locale)}</label>
     <select id={`${kind}-grade`} data-filter="grade">
       <option value="all">{uiText('filterAll', locale)}</option>
-      {curriculum.grades.map((grade) => <option value={grade.id}>{grade.name[locale]}</option>)}
+      {grades.map(grade => <option value={grade}>{yearName(grade,locale)}</option>)}
     </select>
   </div>
   {search && <div class="query">
     <label for={`${kind}-query`}>{uiText(search, locale)}</label>
-    <input id={`${kind}-query`} type="search" data-filter="query" placeholder={uiText('filterHelp', locale)} />
+    <input id={`${kind}-query`} type="search" data-filter="query" placeholder={uiText('filterLanguages', locale)} />
   </div>}
   <div>
     <label for={`${kind}-topic`}>{uiText('filterTopic', locale)}</label>
     <select id={`${kind}-topic`} data-filter="topic">
       <option value="all">{uiText('filterAll', locale)}</option>
-      {liveTopics.map((topic) => <option data-grade={topic.grade} value={topic.id}>{topic.number}. {topic.name[locale]}</option>)}
+      {liveTopics.map((topic) => <option data-grade={topic.grade} value={topic.id}>{yearName(topic.grade,locale)} · {topic.title[locale]}</option>)}
     </select>
   </div>
   {kind === 'timeline' && <div>
     <label for="timeline-level">{uiText('timelineLevel', locale)}</label>
     <select id="timeline-level" data-filter="level">
       <option value="all">{uiText('filterAll', locale)}</option>
+      <option value="study">{uiText('bookTitle', locale)} · {uiText('seniorNav', locale)}</option>
       {Object.entries(timelineLevels).map(([value, label]) =>
         <option value={value}>{uiText(label, locale)}</option>)}
     </select>

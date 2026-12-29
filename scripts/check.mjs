@@ -299,9 +299,9 @@ const requiredUi = ['siteTitle', 'siteByline', 'comingSoon', 'foundation', 'exte
 for (const key of requiredUi) {
   if (!ui[key]) fail(`missing UI string ${key}`);
 }
-if (ui.siteByline.en !== 'S1–S3 lessons and S4–S6 studies') fail('English byline mismatch');
-if (ui.siteByline['zh-HK'] !== '中一至中三課文及中四至中六專題') fail('zh-HK byline mismatch');
-if (ui.siteByline['zh-CN'] !== '中一至中三课文及中四至中六专题') fail('zh-CN byline mismatch');
+if (ui.siteByline.en !== 'Secondary 1–6') fail('English byline mismatch');
+if (ui.siteByline['zh-HK'] !== '中一至中六') fail('zh-HK byline mismatch');
+if (ui.siteByline['zh-CN'] !== '中一至中六') fail('zh-CN byline mismatch');
 for (const locale of LOCALES) {
   if (/Chiu Yu KO|高肖玉/.test(ui.siteByline[locale])) fail(`byline still contains a personal name in ${locale}`);
 }

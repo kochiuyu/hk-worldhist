@@ -69,9 +69,7 @@ for (const prefix of localePrefixes) {
   for (const paper of papers) expected.push(prefix+'dbq/'+paper.id+'/');
   for (const lesson of textbook) expected.push(prefix+'senior/'+lesson.id.replace('-', '/')+'/');
   for (const study of senior) expected.push(prefix+'senior/'+study.id+'/');
-  expected.push(`${prefix}s1/`);
-  expected.push(`${prefix}s2/`);
-  expected.push(`${prefix}s3/`);
+  for (const grade of ['s1','s2','s3','s4','s5','s6']) expected.push(prefix+grade+'/');
   expected.push(`${prefix}timeline/`);
   expected.push(`${prefix}figures/`);
   expected.push(`${prefix}glossary/`);

@@ -1,65 +1,72 @@
 ---
 import { localeHref } from '../lib/i18n';
 import { uiText } from '../lib/data';
+import { years, yearName } from '../lib/course';
 import type { Locale } from '../lib/types';
 import LangSwitch from './LangSwitch.astro';
 
-interface Props {
-  locale: Locale;
-  current?: string;
-}
-
+interface Props { locale: Locale; current?: string }
 const { locale, current } = Astro.props;
-const base = import.meta.env.BASE_URL;
-const items = [
-  { id: 's1', href: localeHref(locale, 's1', base), label: uiText('navS1', locale) },
-  { id: 's2', href: localeHref(locale, 's2', base), label: uiText('navS2', locale) },
-  { id: 's3', href: localeHref(locale, 's3', base), label: uiText('navS3', locale) },
-  { id: 'senior', href: localeHref(locale, 'senior', base), label: uiText('seniorNav', locale) },
-  { id: 'dbq', href: localeHref(locale, 'dbq', base), label: uiText('dbqNav', locale) },
-  { id: 'essays', href: localeHref(locale, 'essays', base), label: uiText('essays', locale) },
-  { id: 'photos', href: localeHref(locale, 'photos', base), label: uiText('photoNav', locale) },
-  { id:'library', href:localeHref(locale,'library',base), label:uiText('collection',locale) },
-  { id: 'timeline', href: localeHref(locale, 'timeline', base), label: uiText('navTimeline', locale) },
-  { id: 'figures', href: localeHref(locale, 'figures', base), label: uiText('navFigures', locale) },
-  { id: 'glossary', href: localeHref(locale, 'glossary', base), label: uiText('navGlossary', locale) },
-  { id: 'revision', href: localeHref(locale, 'revision', base), label: uiText('navRevision', locale) },
+const t = (key: string) => uiText(key, locale);
+const href = (path: string) => localeHref(locale, path, import.meta.env.BASE_URL);
+const groups = [
+  { name: 'courses', items: [
+    ...years.map(id => ({ id, label: 'year-'+id })),
+    { id: 'senior', label: 'seniorTitle' },
+  ]},
+  { name: 'practiceMenu', items: [
+    { id: 'revision', label: 'navRevision' },
+    { id: 'dbq', label: 'dbqTitle' },
+    { id: 'essays', label: 'essays' },
+  ]},
+  { name: 'resourcesMenu', items: [
+    { id: 'library', label: 'collection' },
+    { id: 'photos', label: 'photoTitle' },
+    { id: 'timeline', label: 'navTimeline' },
+    { id: 'figures', label: 'navFigures' },
+    { id: 'glossary', label: 'navGlossary' },
+  ]},
 ];
 ---
-
 <header class="masthead">
   <div class="masthead-inner">
-    <div class="brand">
-      <a class="wordmark" href={localeHref(locale, '', base)}>
-        <span class="seal" aria-hidden="true">
-          <svg viewBox="0 0 32 32" fill="none" stroke="#f3e2b8" stroke-width="1.6">
-            <circle cx="16" cy="16" r="10" />
-            <ellipse cx="16" cy="16" rx="4" ry="10" />
-            <path d="M6 16h20M16 6c3.2 3 3.2 17 0 20M16 6c-3.2 3-3.2 17 0 20" />
-            <path d="M16 3.2 17.4 6.4h-2.8Z" fill="#f3e2b8" stroke="none" />
-          </svg>
-        </span>
-        {uiText('siteTitle', locale)}
-      </a>
-      <p class="byline">{uiText('siteByline', locale)}</p>
-    </div>
+    <a class="wordmark" href={href('')}>
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <g transform="rotate(27 24 20)">
+          <circle cx="24" cy="20" r="15.5"/>
+          <ellipse cx="24" cy="20" rx="7.8" ry="15.5"/>
+          <path d="M8.5 20h31M11 11.5q13 5.5 26 0M11 28.5q13-5.5 26 0M24 1v38M24 1a19 19 0 1 0 0 38"/>
+        </g>
+        <path d="M24 39v5m-10 1h20m-16-1 5-4h2l5 4" stroke-width="2.3"/>
+      </svg>
+      {t('siteTitle')}
+    </a>
+    <nav id="main-menu" class="nav-inner" aria-label={t('courseProgress')}>
+      <a class="single" href={href('')} aria-current={current==='home' ? 'page': undefined}>{t('breadcrumbHome')}</a>
+      {groups.map(group =>
+        <details class:list={{active:group.items.some(item=>item.id===current)}}>
+          <summary>{t(group.name)}
+            <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="m2 5 5 5 5-5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+          </summary>
+          <div class="dropdown">
+            {group.items.map(item => (
+              <a href={href(item.id)} aria-current={item.id===current ? 'page': undefined}>
+                {item.label.startsWith('year-') && <b>{yearName(item.id,locale)}</b>}
+                {t(item.label)}
+                {['figures','glossary'].includes(item.id) && <small>{t('levels')}</small>}
+              </a>
+            ))}
+          </div>
+        </details>
+      )}
+    </nav>
     <div class="header-controls">
       <LangSwitch locale={locale} />
-      <button type="button" class="menu-toggle" hidden aria-expanded="false" aria-controls="main-menu">
-        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
-          <path d="M2 4h16M2 10h16M2 16h16" />
+      <button type="button" class="menu-toggle" hidden aria-expanded="false" aria-controls="main-menu" aria-label={t('menu')}>
+        <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M1 4h20M1 11h20M1 18h20" />
         </svg>
-        {uiText('menu', locale)}
       </button>
     </div>
   </div>
-  <nav id="main-menu" class="nav-inner" aria-label={uiText('siteTitle', locale)}>
-    <ul class="nav-list">
-      {items.map((item) => (
-        <li>
-          <a href={item.href} aria-current={current === item.id ? 'page' : undefined}>{item.label}</a>
-        </li>
-      ))}
-    </ul>
-  </nav>
 </header>

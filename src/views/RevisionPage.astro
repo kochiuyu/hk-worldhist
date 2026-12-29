@@ -1,4 +1,6 @@
 ---
+import { getInvestigation, papers, studies } from '../lib/studies';
+import { yearName } from '../lib/course';
 import StudyFilters from '../components/StudyFilters.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
@@ -10,6 +12,16 @@ import type { Locale } from '../lib/types';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const written = [
+  ...papers.map(p => ({
+    grade:p.grade, topic:p.unit ?? p.id, title:p.title, label:'dbqTitle',
+    href:localeHref(locale,'dbq/'+p.id,base),
+  })),
+  ...studies.map(unit => ({
+    grade:unit.grade, topic:unit.id, title:getInvestigation(unit.id).title, label:'investigation',
+    href:localeHref(locale,'senior/'+unit.id,base)+'#investigation',
+  })),
+];
 const groups = [
   { kind: 'skill', title: 'quizGroups' },
   { kind: 'topic', title: 'quizTopics' },
@@ -45,7 +57,7 @@ const groups = [
     </section>
   </div>
   <div data-filter-root>
-    <StudyFilters locale={locale} kind="revision" count={allQuizSets.length} />
+    <StudyFilters locale={locale} kind="revision" count={allQuizSets.length + written.length} />
     {groups.map(({ kind, title }) => (
       <section data-set-group id={`quiz-${kind}`}>
         <h2>{uiText(title, locale)}</h2>
@@ -69,6 +81,17 @@ const groups = [
         </ul>
       </section>
     ))}
+    <section data-set-group id="written">
+      <h2>{uiText('dbqHome',locale)}</h2>
+      <ul class="grid">
+        {written.map(item=><li data-item data-grade={item.grade} data-topic={item.topic}>
+          <a class="card" href={item.href}>
+            <p class="kicker">{yearName(item.grade,locale)} · {uiText(item.label,locale)}</p>
+            <h3>{item.title[locale]} →</h3>
+          </a>
+        </li>)}
+      </ul>
+    </section>
     <p data-empty hidden>{uiText('noResults', locale)}</p>
   </div>
 </Base>

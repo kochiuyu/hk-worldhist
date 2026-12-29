@@ -1,4 +1,5 @@
 ---
+import { yearName, years } from '../lib/course';
 import { localeHref } from '../lib/i18n';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
@@ -10,7 +11,6 @@ import type { Locale } from '../lib/types';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = (key: string) => uiText(key, locale);
-const grades = [...new Set(photoTopics.map(topic => topic.grade))];
 ---
 <Base {locale} current="photos" title={t('photoTitle')} description={t('photoLead')}>
   <Crumbs {locale} items={[{ label: t('photoNav') }]} />
@@ -25,14 +25,14 @@ const grades = [...new Set(photoTopics.map(topic => topic.grade))];
       <label>{t('filterGrade')}
         <select data-filter="grade">
           <option value="all">{t('filterAll')}</option>
-          {grades.map(grade => <option value={grade}>{grade.toUpperCase()}</option>)}
+          {years.map(grade => <option value={grade}>{yearName(grade,locale)}</option>)}
         </select>
       </label>
       <label>{t('filterTopic')}
         <select data-filter="topic">
           <option value="all">{t('filterAll')}</option>
           {photoTopics.map(topic => <option value={topic.id} data-grade={topic.grade}>
-            {topic.grade.toUpperCase()} · {topic.title[locale]}
+            {yearName(topic.grade,locale)} · {topic.title[locale]}
           </option>)}
         </select>
       </label>

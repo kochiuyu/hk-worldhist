@@ -1,0 +1,18 @@
+---
+interface Props { grade: string }
+const {grade} = Astro.props;
+---
+<div class="art" aria-hidden="true" data-year={grade} style={{backgroundImage:'url('+import.meta.env.BASE_URL+'years.webp)'}}></div>
+<style>
+  .art {
+    width:100%;aspect-ratio:1;
+    background-size:303% 202%;
+    background-position:var(--x) var(--y);
+    mask-image:linear-gradient(transparent,#000 28%);
+  }
+  [data-year="s1"],[data-year="s4"] {--x:.25%}
+  [data-year="s2"],[data-year="s5"] {--x:50%}
+  [data-year="s3"],[data-year="s6"] {--x:99.75%}
+  [data-year="s1"],[data-year="s2"],[data-year="s3"] {--y:.5%}
+  [data-year="s4"],[data-year="s5"],[data-year="s6"] {--y:99.5%}
+</style>

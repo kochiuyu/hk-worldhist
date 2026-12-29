@@ -125,3 +125,10 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - S4 covers the fall of Hong Kong, Kai Tak, wartime supplies to China and Deng Xiaoping’s US tour. S5 covers the Tokaido Shinkansen, Belgium in 1914, the Ethiopian crisis and supplying Normandy. S6 covers Inchon, Britain and European integration, the Aral Sea and Apollo–Soyuz.
 - The maps use Natural Earth coastlines and schematic routes. The Aral Sea outline approximates the lake around 1960. The 2003 photograph and later dam evidence are identified as retrospective. Source summaries and proposed marks are teaching materials.
 - Added labelled data rows for the Kai Tak and referendum exercises. The marking key separates the extended answers into paragraphs. The interactive checks include the visual index, chapter links, table labels, map notes and worksheet printing.
+
+## Shared S1–S6 navigation
+
+- Gave all six years the same place on the homepage and in the course menu. Added illustrated year pages for S4, S5 and S6 alongside the three junior years in each language.
+- Connected all 32 chapters with previous and next links, related chapters across levels and a shared reading history on the current device. Homepage search covers chapters, chapter studies, historical figures and source papers.
+- Added senior chapter maps, photographs and investigations to the study library, 200 dated study entries to the timeline and written practice to the revision page. These tools now filter by any of the six years.
+- Added automated checks for the new routes and for moving between years on desktop, tablet and phone layouts.

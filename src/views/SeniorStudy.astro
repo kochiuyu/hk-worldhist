@@ -1,4 +1,6 @@
 ---
+import ChapterNav from '../components/ChapterNav.astro';
+import { relatedChapters, yearName } from '../lib/course';
 import PhotoCollection from '../components/PhotoCollection.astro';
 import atlas from '../data/atlas.json';
 import ChapterAtlas from '../components/ChapterAtlas.astro';
@@ -10,9 +12,9 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import SourceCredit from '../components/SourceCredit.astro';
 import MapDrawing from '../components/MapDrawing.astro';
-import { getCurriculumTopic, topicPath, uiText } from '../lib/data';
+import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
-import { guide, getStudy, hasLongModel, papers, studies, essays, scope, strands, studyMap, studyPhoto, sourceLabel } from '../lib/studies';
+import { guide, getStudy, hasLongModel, papers, essays, scope, strands, studyMap, studyPhoto, sourceLabel } from '../lib/studies';
 import type { Locale } from '../lib/types';
 interface Props { locale:Locale; id:string }
 const {locale,id} = Astro.props;
@@ -24,15 +26,14 @@ const chapter = atlas.find(a=>a.id===id);
 const expanded = lessons.some(l=>l.unit===id);
 const practice = papers.filter(p=>(p.unit ?? p.id)===id);
 const writing = [...essays,...synthesis].filter(e=>e.units.includes(id));
-const junior = papers.filter(p=>p.further===id).map(p=>p.id);
-const next = studies[studies.indexOf(unit)+1];
+const junior = relatedChapters(id);
 const map = studyMap(unit.map);
 const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
 ---
-<Base {locale} current="senior" title={unit.title[locale]+' · '+t('seniorTitle')} description={unit.aim[locale]}>
-  <Crumbs {locale} items={[{href:href('senior'),label:t('seniorTitle')},{label:unit.grade.toUpperCase()}]}/>
-  <article>
-    <p class="kicker">{unit.grade.toUpperCase()} · {strands.get(unit.code)} {t('strand'+unit.code)} · {t(scope(unit))}</p>
+<Base {locale} current={unit.grade} title={unit.title[locale]+' · '+t('seniorTitle')} description={unit.aim[locale]}>
+  <Crumbs {locale} items={[{href:href(unit.grade),label:yearName(unit.grade,locale)},{label:unit.title[locale]}]}/>
+  <article data-lesson={id}>
+    <p class="kicker">{yearName(unit.grade,locale)} · {strands.get(unit.code)} {t('strand'+unit.code)} · {t(scope(unit))}</p>
     <h1>{unit.title[locale]}</h1>
     <p class="lede">{unit.aim[locale]}</p>
     <nav class="no-print contents" aria-label={t('courseRead')}>
@@ -69,7 +70,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
         </figure>)}
         {junior.length>0 && <div class="no-print">
           <h3>{t('juniorReview')}</h3>
-          <ul>{junior.map(k=><li><a href={href(topicPath(k))}>{getCurriculumTopic(k).name[locale]}</a></li>)}</ul>
+          <ul>{junior.map(c=><li><a href={href(c.path)}>{yearName(c.grade,locale)} · {c.title[locale]}</a></li>)}</ul>
         </div>}
         <a class="note" href={guide}>{t('seniorGuide')} ↗</a>
       </aside>
@@ -97,10 +98,7 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
       <h2>{t('essayTitle')}</h2>
       <ul>{writing.map(e=><li><a href={href('essays/'+e.id)}>{e.id.toUpperCase()} · {hasLongModel(e.id) && <strong>{t('longModels')} · </strong>}{e.question[locale]} →</a></li>)}</ul>
     </section>}
-    <nav class="page-actions no-print">
-      <a href={href('senior')+'#'+unit.grade}>← {t('seniorTitle')}</a>
-      {next && <a href={href('senior/'+next.id)}>{next.grade.toUpperCase()} · {next.title[locale]} →</a>}
-    </nav>
+    <ChapterNav {locale} {id} grade={unit.grade}/>
   </article>
 </Base>
 <style>

@@ -1,4 +1,7 @@
 ---
+import RelatedChapters from '../components/RelatedChapters.astro';
+import { yearName } from '../lib/course';
+import ChapterNav from '../components/ChapterNav.astro';
 import PhotoCollection from '../components/PhotoCollection.astro';
 import { getPaper, getStudy } from '../lib/studies';
 import PeriodMaps from '../components/PeriodMaps.astro';
@@ -16,9 +19,9 @@ import PictureStudy from '../components/PictureStudy.astro';
 import StudyDiagram from '../components/StudyDiagram.astro';
 import { localeHref } from '../lib/i18n';
 import {
-  getCurriculumTopic, getQuizSet, getTopicContent, lessonLabel, topicsByGrade,
+  getCurriculumTopic, getQuizSet, getTopicContent,
   questionsForSet, allQuizSets, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic,
-  diagramsByTopic, picturesByTopic, uiText, topicPath,
+  diagramsByTopic, picturesByTopic, uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -45,12 +48,6 @@ const layers = pictures.filter(p=>p.layer).sort((a,b)=>Number(a.layer)-Number(b.
 const quiz = getQuizSet(topicQuizId(topicId));
 const questions = questionsForSet(quiz);
 const orderSet = getQuizSet('order-' + topicId);
-const lessons = topicsByGrade(topic.grade).filter((item) => item.status === 'available').map((item) => ({
-  id: item.id, label: lessonLabel(item.id, locale), href: localeHref(locale, topicPath(item), base),
-}));
-const index = lessons.findIndex((lesson) => lesson.id === topicId);
-const previous = lessons[index - 1];
-const next = lessons[index + 1];
 ---
 
 <Base locale={locale} current={topic.grade} title={`${topic.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.summary[locale]}>
@@ -91,7 +88,7 @@ const next = lessons[index + 1];
           <a href="#key-points">{uiText('keyPoints', locale)}</a>
           {terms.length > 0 && <a href="#terms">{uiText('terms', locale)}</a>}
           {figures.length > 0 && <a href="#people">{uiText('relatedFigures', locale)}</a>}
-          <a href="#senior-reading">{uiText('goSenior',locale)} · {further.grade.toUpperCase()}</a>
+          <a href="#senior-reading">{uiText('goSenior',locale)} · {yearName(further.grade,locale)}</a>
           <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
           <a href={localeHref(locale, 'revision/' + orderSet.id, base)}>{orderSet.title[locale]} ({orderSet.questionIds.length}) →</a>
         </div>
@@ -208,9 +205,10 @@ const next = lessons[index + 1];
         <a href="#content">{uiText('toTop', locale)} ↑</a>
       </div>
       <aside class="next-study" id="senior-reading">
-        <p class="kicker">{uiText('goSenior',locale)} · {further.grade.toUpperCase()}</p>
+        <p class="kicker">{uiText('goSenior',locale)} · {yearName(further.grade,locale)}</p>
         <h3><a href={localeHref(locale,'senior/'+further.id,base)}>{further.title[locale]} →</a></h3>
         <p>{paper.bridge?.[locale]}</p>
+        <RelatedChapters {locale} id={topicId} omit={further.id}/>
       </aside>
       <p class="no-print"><a class="button" href={localeHref(locale,'dbq/'+topicId,base)}>{uiText('dbqGo',locale)} →</a></p>
       <div class="check-header">
@@ -226,21 +224,7 @@ const next = lessons[index + 1];
   </div>
 
   <TermLookup {locale} terms={terms.filter(term=>termIds.has(term.id))} {glossaryHref} />
-  <nav class="more no-print" aria-label={uiText('topicNav', locale)}>
-    {previous && (
-      <a href={previous.href} rel="prev">
-        <span>← {uiText('previousTopic', locale)}</span>
-        {previous.label}
-      </a>
-    )}
-    <a href={localeHref(locale, topic.grade, base)}>{uiText('periodNav', locale)}</a>
-    {next && (
-      <a href={next.href} rel="next">
-        <span>{uiText('nextTopic', locale)} →</span>
-        {next.label}
-      </a>
-    )}
-  </nav>
+  <ChapterNav {locale} id={topicId} grade={topic.grade}/>
 </Base>
 
 <script>
@@ -317,11 +301,6 @@ const next = lessons[index + 1];
   .points h2 { margin: 0; color: var(--teal); }
   .terms details { border-bottom: 1px solid var(--line); }
   .page-actions, .check-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: 1.6rem; }
-  .more { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1rem; margin-top: 2rem; border-top: 1px solid var(--line); padding: 1rem 0; }
-  .more span { display: block; color: var(--brick); font-size: 0.95rem; }
-  .more a { font-weight: 600; padding-block: 0.5rem; }
-  .more a:not([rel]) { grid-column: 2; }
-  .more a[rel="next"] { text-align: right; }
   @media (max-width: 59.999rem) {
     .lesson { display: block; max-width: 46rem; margin-inline: auto; }
   }

@@ -10,9 +10,33 @@
       toggle.setAttribute('aria-expanded', String(open));
     }
     header.classList.add('has-toggle');
-    toggle.addEventListener('click', function () { setMenu(!header.classList.contains('menu-open')); });
+    toggle.addEventListener('click', function () {
+      const opening = !header.classList.contains('menu-open');
+      setMenu(opening);
+      if (opening) header.querySelector('.nav-inner a').focus({ preventScroll: true });
+    });
+    const menus = [...header.querySelectorAll('details')];
+    function closeOthers(except) {
+      menus.forEach(menu => { if (menu !== except) menu.open = false; });
+    }
+    menus.forEach(menu => menu.addEventListener('toggle', () => {
+      if (menu.open) closeOthers(menu);
+    }));
+    function dismiss(event) {
+      if (!header.contains(event.target)) {
+        closeOthers();
+        setMenu(false);
+      } else closeOthers(event.target.closest('details'));
+    }
+    document.addEventListener('click', dismiss);
+    document.addEventListener('focusin', dismiss);
     header.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape' && header.classList.contains('menu-open')) {
+      if (event.key !== 'Escape') return;
+      const open = menus.find(menu => menu.open);
+      if (open) {
+        open.open = false;
+        open.querySelector('summary').focus();
+      } else if (header.classList.contains('menu-open')) {
         setMenu(false);
         toggle.focus();
       }
@@ -26,7 +50,7 @@
   document.querySelectorAll('.lang-switch a[data-locale]').forEach(function (link) {
     link.addEventListener('click', function () {
       link.hash = location.hash;
-      if (document.querySelector('[data-filter-root]')) link.search = location.search;
+      if (document.querySelector('[data-filter-root], #library-filter')) link.search = location.search;
       saveLocale(link.getAttribute('data-locale') || 'en');
     });
   });
@@ -103,6 +127,7 @@
     const hideLabel = toggle?.textContent;
     const grade = form.querySelector('[data-filter="grade"]');
     const topic = form.querySelector('[data-filter="topic"]');
+    const level = form.querySelector('#timeline-level');
     const entries = Array.from(root.querySelectorAll('[data-item]'), (item) => {
       const answer = item.querySelector('[data-memory]');
       const search = normalizeSearch(item.dataset.search || '');
@@ -149,6 +174,19 @@
       for (const option of topic?.options ?? []) {
         option.hidden = grade && grade.value !== 'all' && option.dataset.grade && option.dataset.grade !== grade.value;
         if (option.hidden && option.selected) topic.value = 'all';
+      }
+      if (level) {
+        const available = new Set();
+        for (const {item} of entries) {
+          if ((grade.value === 'all' || grade.value === item.dataset.grade) &&
+              (topic.value === 'all' || topic.value === item.dataset.topic)) {
+            available.add(item.dataset.level);
+          }
+        }
+        for (const option of level.options) {
+          option.disabled = option.value !== 'all' && !available.has(option.value);
+          if (option.disabled && option.selected) level.value = 'all';
+        }
       }
       const values = Object.fromEntries(fields.map((field) => [field.dataset.filter, field.value]));
       const terms = normalizeSearch(values.query || '').trim().split(/\s+/);

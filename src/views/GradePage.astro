@@ -1,114 +1,126 @@
 ---
+import RelatedChapters from '../components/RelatedChapters.astro';
+import YearArt from '../components/YearArt.astro';
 import ResumeLesson from '../components/ResumeLesson.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { curriculum, getQuizSet, topicsByGrade, uiText } from '../lib/data';
+import { curriculum, getQuizSet, uiText } from '../lib/data';
+import { chapters, years, yearName, type Year } from '../lib/course';
+import { lessons, pathFor } from '../lib/textbook';
+import { getStudy, scope } from '../lib/studies';
 import type { Locale } from '../lib/types';
 
-interface Props {
-  locale: Locale;
-  grade: 's1' | 's2' | 's3';
-}
-
+interface Props { locale: Locale; grade: Year }
 const { locale, grade } = Astro.props;
-const base = import.meta.env.BASE_URL;
-const gradeInfo = curriculum.grades.find((item) => item.id === grade)!;
-const topics = topicsByGrade(grade);
-const available = gradeInfo.status === 'available';
-const practice = available ? (grade === 's3' ? [
-  { set: getQuizSet('s3-maps'), lead: 'mapQuizLead' },
-  { set: getQuizSet('s3-sources'), lead: 'sourceLead' },
-  { set: getQuizSet('s3-timeline'), lead: 'timelineQuizLead' },
-  { set: getQuizSet('s3-causes'), lead: 'causesLead' },
-] : grade === 's2' ? [
-  { set: getQuizSet('s2-maps'), lead: 'mapQuizLead' },
-  { set: getQuizSet('s2-sources'), lead: 'sourceLead' },
-  { set: getQuizSet('s2-timeline'), lead: 'timelineQuizLead' },
-  { set: getQuizSet('s2-causes'), lead: 'causesLead' },
-] : [
-  { set: getQuizSet('s1-maps'), lead: 'mapQuizLead' },
-  { set: getQuizSet('s1-sources'), lead: 'sourceLead' },
-  { set: getQuizSet('s1-timeline'), lead: 'timelineQuizLead' },
-  { set: getQuizSet('s1-causes'), lead: 'causesLead' },
-]) : [];
+const t = (key:string) => uiText(key,locale);
+const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
+const junior = curriculum.grades.find(g=>g.id===grade);
+const units = chapters.filter(c=>c.grade===grade);
+const name = yearName(grade,locale);
+const practice = junior ? [
+  ['maps','mapQuizLead'], ['sources','sourceLead'], ['timeline','timelineQuizLead'], ['causes','causesLead'],
+].map(([kind, lead]) => ({ set:getQuizSet(grade+'-'+kind), lead })) : [];
 ---
+<Base {locale} current={grade} title={name+' · '+t('year-'+grade)+' · '+t('siteTitle')} description={t(grade+'Intro')}>
+  <Crumbs {locale} items={[{label:name}]} />
+  <nav class="years no-print" aria-label={t('yearHeading')}>
+    {years.map(g=><a href={href(g)} aria-current={g===grade?'page':undefined} title={t('year-'+g)}>{yearName(g,locale)}</a>)}
+  </nav>
+  <header class="year" data-year={grade}>
+    <div>
+      <p class="kicker">{name} · {junior ? t('homeKicker') : 'HKDSE'}</p>
+      <h1>{t('year-'+grade)}</h1>
+      <p>{t(grade+'Intro')}</p>
+    </div>
+    <div class="cover"><YearArt {grade}/></div>
+  </header>
+  <ResumeLesson {locale}/>
+  <nav class="shortcuts no-print" aria-label={t('yearPractice')}>
+    <a href={href('dbq')+'#'+grade}>{t('dbqTitle')} →</a>
+    {junior ? <a href="#practice">{t('navRevision')} ↓</a> : <a href={href('essays')}>{t('essays')} →</a>}
+    <a href={href('timeline')+'?grade='+grade}>{t('navTimeline')} →</a>
+    <a href={href('photos')+'?grade='+grade}>{t('photoTitle')} →</a>
+    {!junior && <a href={href('senior')}>{t('seniorTitle')} →</a>}
+  </nav>
 
-<Base
-  locale={locale}
-  current={grade}
-  title={`${gradeInfo.name[locale]} · ${uiText('siteTitle', locale)}`}
-  description={available ? uiText(`${grade}Intro`, locale) : uiText('upcomingIntro', locale)}
->
-  <Crumbs locale={locale} items={[{ label: gradeInfo.name[locale] }]} />
-  <p class="kicker">{uiText('homeKicker', locale)}</p>
-  <h1>{gradeInfo.name[locale]}</h1>
-  {!available && <p><span class="badge soon">{uiText('comingSoon', locale)}</span></p>}
-  <p class="lede">{available ? uiText(`${grade}Intro`, locale) : uiText('upcomingIntro', locale)}</p>
-  {available && <ResumeLesson locale={locale} />}
-  <p class="note">{gradeInfo.theme[locale]} · {uiText('suggestedLessons', locale)} {gradeInfo.lessons} {uiText('lessons', locale)}</p>
-
-  {available && (
-    <aside class="practice no-print" aria-label={uiText('quizGroups', locale)}>
-      {practice.map(({ set, lead }) => (
-        <a href={localeHref(locale, `revision/${set.id}`, base)}>
-          <h2>{set.title[locale]}</h2>
-          <p>{uiText(lead, locale)}</p>
-          <strong>{uiText('studySources', locale)} ({set.questionIds.length}) →</strong>
+  <ol class="chapters">
+    {units.map((chapter, i) => {
+      const topic = curriculum.topics.find(t=>t.id===chapter.id);
+      const studies = lessons.filter(l=>l.unit===chapter.id);
+      return <li id={chapter.id}>
+        <a class="open" href={href(chapter.path)}>
+          <small>{topic ? t('currentTopic')+' '+topic.number+' · '+topic.periods+' '+t('lessons') :
+             name+' · '+String(i+1).padStart(2,'0')+' · '+t(scope(getStudy(chapter.id)))}</small>
+          <h2>{chapter.title[locale]} <span>→</span></h2>
+          <p>{chapter.question[locale]}</p>
         </a>
-      ))}
-    </aside>
-  )}
-
-  <ul class="grid lessons">
-    {topics.map((topic) => (
-      <li class="card" id={topic.id}>
-        <h2>
-          {topic.status === 'available'
-            ? <a href={localeHref(locale, `${grade}/${topic.id}`, base)}>{topic.number}. {topic.name[locale]}</a>
-            : `${topic.number}. ${topic.name[locale]}`}
-        </h2>
-        <p>{topic.enquiry[locale]}</p>
-        <p>{uiText('suggestedLessons', locale)} {topic.periods} {uiText('lessons', locale)}</p>
-        {topic.status !== 'available' && <p><span class="badge soon">{uiText('comingSoon', locale)}</span></p>}
-        {topic.extended && <p><span class="badge ext">{uiText('extended', locale)}</span></p>}
-        <details open={topic.status !== 'available'} data-print-expand>
-          <summary>{uiText('outline', locale)}</summary>
-          <p>{uiText('expected', locale)}</p>
-          <ul>
-            {topic.expected.map((item) => <li>{item[locale]}</li>)}
-          </ul>
-          {topic.extended && (
-            <div class="extended">
-              <strong>{uiText('extended', locale)}</strong>
-              <p class="note">{uiText('extendedNote', locale)}</p>
-              <ul>{topic.extended.map((item) => <li>{item[locale]}</li>)}</ul>
-            </div>
-          )}
-        </details>
+        {topic ? <details data-print-expand>
+          <summary>{t('outline')}</summary>
+          <p>{t('expected')}</p>
+          <ul>{topic.expected.map(item=><li>{item[locale]}</li>)}</ul>
+          {topic.extended && <div class="extended">
+            <strong>{t('extended')}</strong>
+            <p class="note">{t('extendedNote')}</p>
+            <ul>{topic.extended.map(item=><li>{item[locale]}</li>)}</ul>
+          </div>}
+        </details> : <details data-print-expand>
+          <summary>{t('bookTitle')} ({studies.length})</summary>
+          <ol>{studies.map(item=><li><a href={href(pathFor(item))}>{item.question[locale]}</a></li>)}</ol>
+        </details>}
+        <RelatedChapters {locale} id={chapter.id} />
       </li>
-    ))}
-  </ul>
+    })}
+  </ol>
+  <p class="note">{junior ? junior.theme[locale]+' · '+t('suggestedLessons')+' '+junior.lessons+' '+t('lessons') : t('seniorSequence')}</p>
+  {junior && <section id="practice" class="no-print">
+    <h2>{t('navRevision')}</h2>
+    <div class="practice">
+      {practice.map(({set,lead})=><a href={href('revision/'+set.id)}>
+        <h3>{set.title[locale]}</h3>
+        <p>{t(lead)}</p>
+        <strong>{t('studySources')} ({set.questionIds.length}) →</strong>
+      </a>)}
+    </div>
+  </section>}
 </Base>
-
 <style>
-  summary { cursor: pointer; min-height: 44px; padding: 0.55rem 0; font-weight: 600; color: var(--teal); }
-  details { border-top: 1px solid var(--line); margin-top: 0.35rem; }
-  .lessons { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); align-items: start; }
-  .lessons .card { height: auto; }
-  .lessons h2 { font-size: 1.25rem; }
-  .practice { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1rem; margin: 1.25rem 0 2rem; }
-  .practice a {
-    display: flex;
-    flex-direction: column;
-    background: var(--sheet);
-    padding: 1.15rem 1.35rem;
-    border: 1px solid var(--line);
-    border-inline-start: 4px solid var(--brick);
-    text-decoration: none;
-    color: inherit;
+  .years {display:grid;grid-template-columns:repeat(6,1fr);gap:.35rem;margin-bottom:1rem}
+  .years a {display:grid;place-items:center;font-weight:600;min-height:44px;background:var(--sheet);border:1px solid var(--line);border-radius:.4rem;text-decoration:none}
+  .years a:is(:hover,[aria-current]) {color:white;background:var(--teal);border-color:var(--teal)}
+  .year {position:relative;isolation:isolate;border-radius:.65rem;background:var(--tint);padding:clamp(1rem,3vw,2.25rem);overflow:hidden}
+  .year>div:first-child {width:69%}
+  .cover {position:absolute;inset:auto 0 0 auto;width:37%;z-index:-1;mask-image:linear-gradient(90deg,transparent,black 52%)}
+  .cover :global(.art) {height:clamp(16rem,25vw,20rem)}
+  .kicker, h1 {color:var(--accent)}
+  h1 {font-size:clamp(2rem,3.4vw,2.65rem)}
+  .year p:last-child {margin:0;max-width:62ch}
+  .shortcuts {display:flex;gap:.35rem 1.65rem;flex-wrap:wrap;margin:1rem 0 1.5rem}
+  .shortcuts a {padding:.5rem 0;font-weight:600;font-size:1rem}
+  .chapters,.practice {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;padding:0;list-style:none}
+  .chapters>li,.practice a {background:var(--sheet);border:1px solid var(--line);border-radius:.6rem;display:flex;flex-direction:column;break-inside:avoid}
+  .chapters:has(:global(details[open])) {align-items:start}
+  .open,.practice a {padding:1.3rem 1.5rem;text-decoration:none;flex:1}
+  small {font-size:.82rem;letter-spacing:.045em;text-transform:uppercase;color:var(--brick);font-weight:bold}
+  h2,h3 {margin:.3rem 0 .5rem;font-size:1.42rem;color:var(--teal-deep)}
+  h2 span {color:var(--brick)}
+  a:is(:hover,:focus-visible) :is(h2,h3) {text-decoration:underline}
+  .chapters p,.practice p {color:var(--muted);margin:0;font-size:1rem;line-height:1.5}
+  .chapters > li > :global(details) {margin:0 1.5rem;border-top:1px solid var(--line);font-size:1rem}
+  .chapters :global(summary) {cursor:pointer;padding:.7rem 0;font-weight:600;color:var(--teal)}
+  details :is(ol,ul) {padding-left:1.25rem}
+  details li {margin-block:.5rem}
+  .practice {grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));margin-top:1rem}
+  .practice strong {font-size:.98rem;margin-top:auto;padding-top:.8rem}
+  #practice {margin-top:2rem}
+  @media(max-width:46rem){
+    .chapters {grid-template-columns:1fr}
+    .year>div:first-child {width:auto}
+    .cover {opacity:.12;width:70%}
+    .shortcuts {gap:0 1rem;margin-block:.5rem}
+    .shortcuts a {font-size:.92rem}
+    .open,.practice a {padding:1rem}
+    .chapters > li > :global(details) {margin-inline:1rem}
   }
-  .practice h2 { margin: 0; color: var(--brick); font-size: 1.35rem; }
-  .practice p { margin: 0.4rem 0 0.75rem; }
-  .practice strong { color: var(--teal); text-decoration: underline; margin-top: auto; }
+  @media print {.cover {display:none}.year>div:first-child {width:100%}.chapters {display:block}}
 </style>

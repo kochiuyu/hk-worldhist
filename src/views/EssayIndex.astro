@@ -1,4 +1,5 @@
 ---
+import { yearName } from '../lib/course';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { uiText } from '../lib/data';
@@ -36,7 +37,7 @@ const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
       <select id="chapter-filter">
         <option value="">{t('synthAll')}</option>
         {studies.filter(u=>synthesis.some(s=>s.units.includes(u.id))).map(u=>
-          <option value={u.id}>{u.grade.toUpperCase()} · {u.title[locale]}</option>)}
+          <option value={u.id}>{yearName(u.grade,locale)} · {u.title[locale]}</option>)}
       </select>
     </label>
     {['caseGuideTitle','synthSingle','synthCross'].map((key,i)=><>
@@ -56,7 +57,7 @@ const href = (path:string) => localeHref(locale,path,import.meta.env.BASE_URL);
     <label class="no-print" hidden>{t('synthFilter')}
       <select id="plan-filter">
         <option value="">{t('synthAll')}</option>
-        {studies.map(u=><option value={u.id}>{u.grade.toUpperCase()} · {u.title[locale]}</option>)}
+        {studies.map(u=><option value={u.id}>{yearName(u.grade,locale)} · {u.title[locale]}</option>)}
       </select>
     </label>
     <ul>

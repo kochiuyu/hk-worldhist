@@ -1,4 +1,5 @@
 ---
+import { yearName } from '../lib/course';
 import PhotoCollection from '../components/PhotoCollection.astro';
 import atlas from '../data/atlas.json';
 import Base from '../layouts/Base.astro';
@@ -44,10 +45,10 @@ const rubric=[
 ];
 const check=item.interpretation;
 ---
-<Base {locale} current="senior" title={item.question[locale]} description={item.notes[0][locale]}>
-  <Crumbs {locale} items={[{href:href('senior'),label:t('seniorTitle')},{href:back,label:unit.title[locale]},{label:[...new Set(item.dates)].join(' / ')}]}/>
-  <article>
-    <div class="kicker">{unit.grade.toUpperCase()} · {t(scope(unit))} · {t('bookTitle')} {item.id.split('-')[1]} / 5</div>
+<Base {locale} current={unit.grade} title={item.question[locale]} description={item.notes[0][locale]}>
+  <Crumbs {locale} items={[{href:href(unit.grade),label:yearName(unit.grade,locale)},{href:back,label:unit.title[locale]},{label:[...new Set(item.dates)].join(' / ')}]}/>
+  <article data-lesson={item.id}>
+    <div class="kicker">{yearName(unit.grade,locale)} · {t(scope(unit))} · {t('bookTitle')} {item.id.split('-')[1]} / 5</div>
     <h1>{item.question[locale]}</h1>
     <nav class="no-print jump" aria-label={t('bookTitle')}>
       <a href="#comparison">{t('bookDocuments')}</a>

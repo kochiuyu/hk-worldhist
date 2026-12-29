@@ -1,4 +1,5 @@
 ---
+import { yearName } from '../lib/course';
 import { photoLesson, photos, photoKinds } from '../lib/photos';
 import { localeHref } from '../lib/i18n';
 import { uiText } from '../lib/data';
@@ -48,7 +49,7 @@ const items = mode === 'home'
               <span class="no-print" aria-hidden="true">⤢</span>
             </a>
             <div class="caption">
-              <div class="label">{photo.grade.toUpperCase()} · {t(photoKinds[photo.kind as keyof typeof photoKinds])}</div>
+              <div class="label">{yearName(photo.grade,locale)} · {t(photoKinds[photo.kind as keyof typeof photoKinds])}</div>
               <strong>{photo.title[locale]}</strong>
               <div class="prompt">
                 <div class="question">{photo.body[locale]}</div>

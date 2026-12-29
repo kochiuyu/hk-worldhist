@@ -1,0 +1,118 @@
+---
+import { chapters, yearName } from '../lib/course';
+import { allFigures, uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import { getStudy, papers } from '../lib/studies';
+import { lessons, pathFor } from '../lib/textbook';
+import type { Locale, Localized } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = (key: string) => uiText(key,locale);
+function entry(path: string, grade: string, title: Localized, kind: string, terms = '') {
+  const label = yearName(grade,locale) + ' · ' + t(kind);
+  return {
+    href: localeHref(locale,path,import.meta.env.BASE_URL),
+    label, title: title[locale],
+    keywords: [grade, label, ...Object.values(title), terms].join(' '),
+  };
+}
+const index = [
+  ...chapters.map(c=>entry(c.path,c.grade,c.title,'browseChapters',c.question[locale])),
+  ...lessons.map(l=>entry(pathFor(l),getStudy(l.unit).grade,l.question,'bookTitle',
+    [...l.dates, ...l.topics.map(topic=>topic[locale])].join(' '))),
+  ...allFigures.map(f=>entry('figures/'+f.id,f.grade,f.name,'navFigures')),
+  ...papers.map(p=>entry('dbq/'+p.id,p.grade,p.title,'dbqNav')),
+];
+---
+<div class="finder no-print" role="search" hidden>
+  <label>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+    </svg>
+    <input type="search" id="course-query" autocomplete="off" placeholder={t('courseSearch')} aria-label={t('courseSearch')} aria-controls="matches" />
+    <kbd aria-hidden="true">/</kbd>
+  </label>
+  <div class="results" hidden>
+    <span role="status" data-count={t('resultCount')} data-empty={t('noResults')}></span>
+    <ul id="matches"></ul>
+  </div>
+  <script type="application/json" is:inline set:html={JSON.stringify(index).replace(/</g,'\\u003c')}></script>
+</div>
+<script>
+  const root = document.querySelector<HTMLElement>('.finder')!;
+  const query = root.querySelector('input')!;
+  const results = root.querySelector<HTMLElement>('.results')!;
+  const list = root.querySelector('ul')!;
+  const status = results.querySelector('span')!;
+  const normalize = (s:string) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f’']/g,'');
+  const index: {href:string;label:string;title:string;keywords:string}[] = JSON.parse(root.querySelector('script')!.textContent!);
+  for (const item of index) item.keywords = normalize(item.keywords);
+  root.hidden = false;
+  function search() {
+    const term = normalize(query.value.trim());
+    results.hidden = !term;
+    list.replaceChildren();
+    if (!term) return;
+    const words = term.split(/\s+/);
+    const hits = index.filter(item=>words.every(word=>item.keywords.includes(word)));
+    status.textContent = hits.length ? status.dataset.count + ' · ' + hits.length : status.dataset.empty!;
+    for (const item of hits) {
+      const link = document.createElement('a');
+      link.href = item.href;
+      const label = document.createElement('small');
+      label.textContent = item.label;
+      link.append(label,item.title);
+      const li = document.createElement('li');
+      li.append(link);
+      list.append(li);
+    }
+    results.scrollTop = 0;
+  }
+  query.addEventListener('input', search);
+  query.addEventListener('focus', () => { if (results.hidden) search(); });
+  query.addEventListener('click', search);
+  document.addEventListener('keydown', e => {
+    if (e.key==='/' && !e.metaKey && !e.ctrlKey && !e.altKey &&
+        !(e.target as Element).closest('input,textarea,select,dialog,[contenteditable]')) {
+      e.preventDefault();
+      query.focus();
+    }
+  });
+  root.addEventListener('keydown', e => {
+    if (e.isComposing || results.hidden) return;
+    if (e.key==='Escape') {
+      e.preventDefault();
+      query.focus();
+      results.hidden=true;
+    } else if (e.key==='Enter' && e.target===query) {
+      e.preventDefault();
+      list.querySelector('a')?.click();
+    } else if (e.key==='ArrowDown' || e.key==='ArrowUp') {
+      e.preventDefault();
+      const links = [query,...list.querySelectorAll('a')];
+      const i = links.indexOf(e.target as HTMLInputElement);
+      links[(i + links.length + (e.key==='ArrowUp' ? -1 : 1)) % links.length].focus();
+    }
+  });
+  function dismiss(e:Event) {
+    if (!root.contains(e.target as Node)) results.hidden=true;
+  }
+  document.addEventListener('focusin',dismiss);
+  document.addEventListener('pointerdown',dismiss);
+</script>
+<style>
+  .finder {position:relative;max-width:30rem;z-index:3}
+  label {display:flex;align-items:center;gap:.8rem;background:var(--sheet);padding:.18rem 1rem;border:1px solid #b9ac97;border-radius:.6rem;box-shadow:0 3px 10px #3520070d;color:var(--teal)}
+  label:focus-within {outline:2px solid var(--teal)}
+  input {border:none;outline:none;padding:.25rem 0;flex:1;min-width:0;font-size:1rem}
+  input::placeholder {color:#565951;opacity:1}
+  kbd {border:1px solid var(--line);color:var(--muted);font:.85rem/1.5rem var(--sans);text-align:center;width:1.45rem;border-radius:.25rem}
+  .results {position:absolute;background:var(--sheet);width:100%;margin-top:.35rem;max-height:min(45vh,24rem);overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:.55rem;box-shadow:0 8px 22px #402d1e22;font-size:1rem;line-height:1.4}
+  .results span {display:block;padding:.6rem 1rem;font-size:.85rem;color:var(--muted)}
+  ul {padding:0;list-style:none;margin:0}
+  ul :global(a) {display:block;padding:.6rem 1rem;text-decoration:none;border-top:1px solid var(--line);outline-offset:-3px}
+  ul :global(a:is(:hover,:focus-visible)) {background:var(--paper)}
+  ul :global(small) {display:block;color:var(--brick);font-weight:600}
+  @media (max-width:48rem), (pointer:coarse) {kbd {display:none} label {gap:.5rem;padding-inline:.8rem}}
+</style>

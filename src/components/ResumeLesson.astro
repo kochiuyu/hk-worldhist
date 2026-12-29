@@ -1,17 +1,24 @@
 ---
-import { topicPath, allTopics, lessonLabel, uiText } from '../lib/data';
+import { chapters, yearName } from '../lib/course';
+import { lessons, pathFor } from '../lib/textbook';
+import { getStudy } from '../lib/studies';
+import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const readings = [
+  ...chapters,
+  ...lessons.map(item => ({id:item.id, title:item.question, path:pathFor(item), grade:getStudy(item.unit).grade})),
+];
 ---
 <aside class="no-print" data-resume hidden>
   <strong>{uiText('resume', locale)}</strong>
-  {allTopics.map((topic) => (
-    <a data-topic={topic.id} hidden href={localeHref(locale, topicPath(topic.id), base)}>
-      {lessonLabel(topic.id, locale)} →
+  {readings.map((topic) => (
+    <a data-topic={topic.id} hidden href={localeHref(locale, topic.path, base)}>
+      {yearName(topic.grade,locale)} · {topic.title[locale]} →
     </a>
   ))}
   <button type="button" title={uiText('forgetLesson', locale)} aria-label={uiText('forgetLesson', locale)}>×</button>
@@ -28,7 +35,7 @@ const base = import.meta.env.BASE_URL;
     border-left: 3px solid var(--teal);
     color: var(--teal);
   }
-  a { padding: 0.5rem 0; }
+  a { flex:1; padding: 0.5rem 0; }
   button { margin-left: auto; background: transparent; color: var(--teal); border: none; font-size: 1.4rem; min-width: 44px; padding: 0; }
   @media (max-width: 40rem) {
     aside { display: grid; grid-template-columns: 1fr auto; gap: 0 0.5rem; }

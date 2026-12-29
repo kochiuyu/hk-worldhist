@@ -16,17 +16,16 @@ const rest = stripped === '404' || stripped === '404.html' ? '' : stripped;
 
 <nav class="lang-switch" aria-label={uiText('language', locale)}>
   {LOCALES.map((item, index) => (
-    <>
-      {index > 0 && <span aria-hidden="true">|</span>}
-      <a
-        href={localeHref(item, rest, base)}
-        hreflang={item}
-        lang={item}
-        data-locale={item}
-        aria-current={item === locale ? 'true' : undefined}
-      >
-        {LOCALE_LABEL[item]}
-      </a>
-    </>
+    <a
+      href={localeHref(item, rest, base)}
+      aria-label={LOCALE_LABEL[item]}
+      title={LOCALE_LABEL[item]}
+      hreflang={item}
+      lang={item}
+      data-locale={item}
+      aria-current={item === locale ? 'true' : undefined}
+    >
+      {['EN','繁','简'][index]}
+    </a>
   ))}
 </nav>

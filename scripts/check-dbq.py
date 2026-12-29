@@ -104,7 +104,7 @@ with sync_playwright() as playwright:
                             page.locator('.quick-parts a').last.click()
                             assert page.url.endswith('#part-2')
                     page.evaluate("""() => {
-                      for (const d of document.querySelectorAll('details')) d.open=true;
+                      for (const d of document.querySelectorAll('[data-paper] details')) d.open=true;
                       for (const select of document.querySelectorAll('select')) {
                         select.selectedIndex=select.length-1;
                         select.dispatchEvent(new Event('change'));
@@ -129,7 +129,7 @@ with sync_playwright() as playwright:
             if essay['id'] in ('a1', 'd1', 'e1', 's20', 's74', 'p07'):
                 check_print(page, 1)
             else:
-                page.locator('summary').click()
+                page.locator('[data-paper] summary').click()
             if 'refs' in essay:
                 assert page.locator('.fact').count() == len(essay['refs'])
                 if essay.get('cases'):

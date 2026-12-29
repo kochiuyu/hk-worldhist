@@ -1,4 +1,7 @@
 ---
+import { yearName } from '../lib/course';
+import { getStudy } from '../lib/studies';
+import { lessons, pathFor } from '../lib/textbook';
 import { localeHref } from '../lib/i18n';
 import {
   allFigures, allGlossary, getCurriculumTopic, lessonLabel, mapsByTopic, timelineLevels, topicPath, uiText,
@@ -13,6 +16,11 @@ interface Props {
 
 const { locale, events } = Astro.props;
 const href = (path: string) => localeHref(locale, path, import.meta.env.BASE_URL);
+
+const studyDates = lessons.flatMap(item => item.dates.map((date,i) => ({
+  year:Number(date), date, item, unit:getStudy(item.unit), i,
+})));
+const chronology = [...events, ...studyDates].sort((a,b) => a.year - b.year);
 
 function resources(event: TimelineEvent) {
   const lesson = href(topicPath(event.topicId));
@@ -29,9 +37,36 @@ function resources(event: TimelineEvent) {
 
 <div data-filter-root>
   <p class="note no-print">{uiText('timelineGuide', locale)}</p>
-  <StudyFilters locale={locale} kind="timeline" count={events.length} />
+  <StudyFilters locale={locale} kind="timeline" count={chronology.length} />
   <ol class="timeline">
-    {events.map((event) => {
+    {chronology.map(event => {
+      if ('item' in event) {
+        const { date, item, unit, i } = event;
+        const key = 'study-'+item.id+'-'+i;
+        return <li id={key} data-item data-grade={unit.grade} data-topic={unit.id} data-level="study"
+          data-search={[date,...[unit.title,item.topics[i],item.notes[i]].flatMap(field=>Object.values(field))].join(' ')}>
+          <div class="year">
+            <span data-memory id={'date-'+key}>{date}</span>
+            <span class="era">{yearName(unit.grade,locale)}</span>
+          </div>
+          <details data-print-expand>
+            <summary>
+              <span class="meta">
+                <span>{uiText('bookTitle',locale)}</span>
+                <span>{unit.title[locale]}</span>
+              </span>
+              <strong>{item.topics[i][locale]}</strong>
+            </summary>
+            <div class="explanation">
+              <p>{item.notes[i][locale]}</p>
+              <div class="related study no-print">
+                <a href={href(pathFor(item))+'#source-'+i}>{item.question[locale]} →</a>
+                <a href={href('senior/'+unit.id)+'#chronology'}>{uiText('bookTimeline',locale)}</a>
+              </div>
+            </div>
+          </details>
+        </li>;
+      }
       const { lesson, map, figures, terms } = resources(event);
       const topic = getCurriculumTopic(event.topicId);
       return (
@@ -47,7 +82,7 @@ function resources(event: TimelineEvent) {
             <summary>
               <span class="meta">
                 <span class={event.level}>{uiText(timelineLevels[event.level], locale)}</span>
-                <span>{topic.number}. {topic.name[locale]}</span>
+                <span>{yearName(topic.grade,locale)} · {topic.number}. {topic.name[locale]}</span>
               </span>
               <strong>{event.title[locale]}</strong>
             </summary>

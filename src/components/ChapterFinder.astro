@@ -1,4 +1,5 @@
 ---
+import { yearName } from '../lib/course';
 import atlas from '../data/atlas.json';
 import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
@@ -21,7 +22,7 @@ const keywords=(parts:Localized[])=>parts.flatMap(p=>Object.values(p)).join(' ')
     <label>{t('synthFilter')}
       <select>
         <option value="">{t('synthAll')}</option>
-        {studies.map(unit=><option value={unit.id}>{unit.grade.toUpperCase()} · {unit.title[locale]}</option>)}
+        {studies.map(unit=><option value={unit.id}>{yearName(unit.grade,locale)} · {unit.title[locale]}</option>)}
       </select>
     </label>
     <button type="reset" class="secondary">{t('bookReset')}</button>
@@ -34,7 +35,7 @@ const keywords=(parts:Localized[])=>parts.flatMap(p=>Object.values(p)).join(' ')
       const study=cases.get(item.id)!;
       const terms=keywords([study.heading,...study.refs.map(r=>r.label),unit.title,item.question,...item.topics,...item.images.map(p=>p.title)]);
       return <li data-unit={unit.id} data-terms={terms}>
-        <small>{unit.grade.toUpperCase()} · {unit.title[locale]} · {t(scope(unit))}</small>
+        <small>{yearName(unit.grade,locale)} · {unit.title[locale]} · {t(scope(unit))}</small>
         <a href={href(pathFor(item))}>{item.question[locale]}</a>
         <span>{item.topics.map((v,i)=>item.dates[i]+' '+v[locale]).join(' · ')}</span>
         <a class="practice" href={href(pathFor(item))+'#case'}>{t('caseStudy')} · {study.heading[locale]} →</a>

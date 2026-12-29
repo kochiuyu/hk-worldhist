@@ -1,18 +1,10 @@
 import photos from '../data/photos.json';
-import { curriculum, topicPath } from './data';
-import { studies } from './studies';
+import { chapters } from './course';
 import { lessons, pathFor } from './textbook';
 
 export { photos };
 
-export const photoTopics = [
-  ...curriculum.topics.map(topic => ({
-    id: topic.id, grade: topic.grade, title: topic.name, path: topicPath(topic),
-  })),
-  ...studies.map(unit => ({
-    id: unit.id, grade: unit.grade, title: unit.title, path: 'senior/' + unit.id,
-  })),
-];
+export const photoTopics = chapters;
 
 export function photoLesson(photo: typeof photos[number]) {
   const topic = photoTopics.find(t => t.id === photo.unit)!;

@@ -1,0 +1,8 @@
+---
+import GradePage from '../../views/GradePage.astro';
+import { seniorYears } from '../../lib/course';
+export function getStaticPaths() {
+  return seniorYears.map(grade => ({ params: { grade }, props: { grade } }));
+}
+---
+<GradePage locale="en" grade={Astro.props.grade} />
