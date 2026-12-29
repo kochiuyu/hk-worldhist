@@ -810,6 +810,7 @@ for (const row of textbook) {
 console.log('Textbook studies',textbook.length,'with',bookPhotos.size,'illustrations.');
 const chapterMaps = readJson('src/data/atlas.json');
 walkLocalized(chapterMaps,'atlas');
+if (chapterMaps.length!==studies.length) fail('Each senior chapter needs a map and cases');
 const atlasPhotos = new Set(textbook.flatMap(x=>x.images.map(p=>p.sourceUrl)));
 const atlasLinks = new Set();
 for (const [i,chapter] of chapterMaps.entries()) {

@@ -80,6 +80,8 @@ with sync_playwright() as playwright:
         finder.locator('button').click()
         finder.locator('li:visible').first.wait_for()
         assert finder.locator('li:visible').count() == len(items)
+        finder.locator('input').fill('萬湖會議')
+        assert finder.locator('li:visible a[href$="#case"]').first.get_attribute('href').endswith('/wars/4/#case')
         finder.locator('input').fill('辛亥革命')
         assert finder.locator('li:visible').count() > 0
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), page.url
