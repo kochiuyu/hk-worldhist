@@ -145,7 +145,7 @@ with sync_playwright() as playwright:
             assert page.locator('output b').inner_text() == '20'
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), page.url
         page.goto(base + prefix + 's1/human-needs/')
-        assert page.locator('#senior-reading a').get_attribute('href').endswith('/senior/europe/')
+        assert page.locator('#senior-reading h3 a').get_attribute('href').endswith('/senior/europe/')
         assert page.locator('.lesson header a[href$="/dbq/human-needs/"]').count() == 1
         assert not errors, errors
         print(lang, width, 'passed', flush=True)
