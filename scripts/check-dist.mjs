@@ -56,6 +56,7 @@ const papers = JSON.parse(readFileSync('src/data/dbq.json', 'utf8'));
 const essays = JSON.parse(readFileSync('src/data/essays.json', 'utf8'));
 const plans = JSON.parse(readFileSync('src/data/paragraphs.json','utf8'));
 const synthesis = JSON.parse(readFileSync('src/data/synthesis.json','utf8'));
+const chapterMaps = JSON.parse(readFileSync('src/data/atlas.json','utf8'));
 const textbook = JSON.parse(readFileSync('src/data/textbook.json','utf8'));
 const senior = JSON.parse(readFileSync('src/data/senior.json', 'utf8'));
 const localePrefixes = ['', 'zh-hk/', 'zh-cn/'];
@@ -167,7 +168,11 @@ for (const { file, href } of hrefs) {
 }
 
 if (!existsSync(join(DIST, '.nojekyll')) && !existsSync('public/.nojekyll')) fail('missing .nojekyll');
-for (const picture of pictures) {
+for (const chapter of chapterMaps) {
+  const asset = join(DIST, chapter.base);
+  if (!existsSync(asset) || statSync(asset).size === 0) fail('Missing chapter map '+chapter.base);
+}
+for (const picture of [...pictures, ...chapterMaps.flatMap(c=>c.photos)]) {
   const asset = join(DIST, picture.src);
   if (!existsSync(asset) || statSync(asset).size === 0) fail(`dist missing picture ${picture.src}`);
 }

@@ -11,7 +11,7 @@ import SourceCredit from '../components/SourceCredit.astro';
 import MapDrawing from '../components/MapDrawing.astro';
 import { getCurriculumTopic, topicPath, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
-import { guide, getStudy, papers, studies, essays, scope, strands, studyMap, studyPhoto, sourceLabel } from '../lib/studies';
+import { guide, getStudy, hasLongModel, papers, studies, essays, scope, strands, studyMap, studyPhoto, sourceLabel } from '../lib/studies';
 import type { Locale } from '../lib/types';
 interface Props { locale:Locale; id:string }
 const {locale,id} = Astro.props;
@@ -21,7 +21,7 @@ const href = (path:string) => localeHref(locale,path,base);
 const unit = getStudy(id);
 const chapter = atlas.find(a=>a.id===id);
 const expanded = lessons.some(l=>l.unit===id);
-const paper = papers.find(p=>p.id===id);
+const practice = papers.filter(p=>(p.unit ?? p.id)===id);
 const writing = [...essays,...synthesis].filter(e=>e.units.includes(id));
 const junior = papers.filter(p=>p.further===id).map(p=>p.id);
 const next = studies[studies.indexOf(unit)+1];
@@ -84,12 +84,14 @@ const images = [studyPhoto(unit.picture),studyPhoto(unit.second)];
     <InvestigationLesson {id} {locale}/>
     {writing.length>0 && <section class="task" id="practice">
       <p class="kicker">{t('coursePractice')} · {t(scope(unit))}</p>
-      {paper && <>
+      {practice.length>0 && <>
         <h2>{t(sourceLabel(id))}</h2>
-        <a href={href('dbq/'+id)}>{paper.title[locale]} →</a>
+        <ul>{practice.map(p=><li><a href={href('dbq/'+p.id)}>
+          {p.unit && <strong>{t('dbqAdvanced')} · </strong>}{p.title[locale]} →
+        </a></li>)}</ul>
       </>}
       <h2>{t('essayTitle')}</h2>
-      <ul>{writing.map(e=><li><a href={href('essays/'+e.id)}>{e.id.toUpperCase()} · {/^[ds]/.test(e.id) && <strong>{t('longModels')} · </strong>}{e.question[locale]} →</a></li>)}</ul>
+      <ul>{writing.map(e=><li><a href={href('essays/'+e.id)}>{e.id.toUpperCase()} · {hasLongModel(e.id) && <strong>{t('longModels')} · </strong>}{e.question[locale]} →</a></li>)}</ul>
     </section>}
     <nav class="page-actions no-print">
       <a href={href('senior')+'#'+unit.grade}>← {t('seniorTitle')}</a>

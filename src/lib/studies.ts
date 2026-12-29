@@ -1,3 +1,4 @@
+import chapterMaps from '../data/atlas.json';
 import investigations from '../data/investigations.json';
 import papersData from '../data/dbq.json';
 import seniorData from '../data/senior.json';
@@ -39,7 +40,8 @@ export function total(paper: typeof papers[number]) {
 
 export const framework = 'https://www.hkeaa.edu.hk/en/hkdse/assessment/assessment_framework/';
 export const essays = essaysData;
-export const sets = ['a', 'b', 'c', 'd'];
+export const sets = ['a', 'b', 'c', 'd', 'e'];
+export const hasLongModel = (id:string) => /^[des]/.test(id);
 export function scope(unit: typeof studies[number]) {
   if (unit.code === 'I') return 'scopeI';
   if (unit.id === 'peacekeeping') return 'scopeExtra';
@@ -49,8 +51,9 @@ export function sourceLabel(id: string) {
   const unit = studies.find(s => s.id === id);
   return unit && scope(unit) !== 'scopeBoth' ? 'extraSource' : 'dbqTitle';
 }
+const atlasPhotos = new Map(chapterMaps.flatMap(c=>c.photos).map(p=>[p.src, {...p, alt:p.title}]));
 export function studyPhoto(id: string) {
-  const photo = pictures.find(p => p.id === id) ?? picturesById.get(id);
+  const photo = pictures.find(p => p.id === id) ?? picturesById.get(id) ?? atlasPhotos.get(id);
   if (!photo) throw new Error('Missing photograph ' + id);
   return photo;
 }

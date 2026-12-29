@@ -24,7 +24,7 @@ const label = (i:number) => '(' + 'abc'[i] + ')';
   <Crumbs {locale} items={[{href:href('dbq'), label:t('dbqTitle')},{label:paper.grade.toUpperCase()}]}/>
   <article data-paper>
     {sourceLabel(id)==='extraSource' && <p class="kicker">{t('extraSource')}</p>}
-    <p class="kicker">{paper.grade.toUpperCase()} · {t('dbqNotice')}</p>
+    <p class="kicker">{paper.grade.toUpperCase()} {paper.unit && <>· {t('dbqAdvanced')}</>} · {t('dbqNotice')}</p>
     <h1>{paper.title[locale]}</h1>
     <p class="meta">{total(paper)} {t('dbqMark')} · {junior?20:30} {t('dbqTime')}</p>
     <PaperTools {locale}/>
@@ -104,7 +104,7 @@ const label = (i:number) => '(' + 'abc'[i] + ')';
     <nav class="page-actions no-print">
       <a href={href('dbq')+'#'+paper.grade}>← {t('dbqMore')}</a>
       {junior ? <a href={href(topicPath(id))}>{getCurriculumTopic(id).name[locale]}</a>
-              : <a href={href('senior/'+id)}>{t('seniorStudy')} →</a>}
+              : <a href={href('senior/'+(paper.unit ?? id))}>{t('seniorStudy')} →</a>}
       {further && <a href={href('senior/'+further.id)}>{further.grade.toUpperCase()} · {further.title[locale]} →</a>}
     </nav>
   </article>

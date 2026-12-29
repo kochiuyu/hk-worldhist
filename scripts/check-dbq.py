@@ -63,6 +63,8 @@ with sync_playwright() as playwright:
                     if row['code'] != 'I':
                         assert page.locator('#practice a[href*="/essays/"]').count() > 0
                 if section == 'dbq':
+                    if row.get('unit'):
+                        assert page.locator('article a[href$="/senior/'+row['unit']+'/"]').count() == 1
                     page.wait_for_selector('output:visible')
                     assert page.locator('textarea').count() == 3
                     assert page.locator('details[open]').count() == 0
@@ -71,7 +73,7 @@ with sync_playwright() as playwright:
                     before = svg.bounding_box()['width']
                     page.locator('.zoom input').press('ArrowRight')
                     assert svg.bounding_box()['width'] > before > 0
-                    if row['id'] in ('human-needs', 'cuba'):
+                    if row['id'] in ('human-needs', 'cuba', 'civic-evidence'):
                         check_print(page)
                         page.locator('.shortcuts a').nth(1).click()
                         assert page.url.endswith('#source-b')
@@ -101,12 +103,14 @@ with sync_playwright() as playwright:
             page.goto(base + prefix + 'essays/' + essay['id'] + '/')
             assert page.locator('h1').inner_text() == essay['question'][lang]
             assert not page.locator('details[open]').count()
-            if essay['id'] in ('a1', 'd1', 's20', 'p07'):
+            if essay['id'] in ('a1', 'd1', 'e1', 's20', 's74', 'p07'):
                 check_print(page, 1)
             else:
                 page.locator('summary').click()
             if 'refs' in essay:
                 assert page.locator('.fact').count() == len(essay['refs'])
+                if essay.get('cases'):
+                    assert page.locator('.fact[href$="#case"]').count() == len(essay['refs'])
                 assert (essay.get('conclusion') or essay['paragraph'])[lang] in page.locator('.scheme').inner_text()
             else:
                 assert page.locator('.scheme > p:not(.note)').count() == len(essay['model'])

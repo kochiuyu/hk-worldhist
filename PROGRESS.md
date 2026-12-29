@@ -103,3 +103,11 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Added 47 links to documents and institutional histories alongside the relevant explanations. Separate further reading links retain access to background articles. The classroom investigations continue to distinguish translated sources from summaries.
 - Updated the data checks and browser tests for matching subjects, localised paragraphs, supporting references and revision links. The earlier extract counts describe previous editions.
 - Compared years across the three versions of each paragraph. Chromium checks passed for all 300 study pages and the chapter, paper and essay exercises in all three languages.
+
+## S4–S6 cases, maps and extended practice
+
+- Published the S4 atlas in 99db4f5, S5 in 4f6f200 and S6 in 6e118b5. Compared all 360 published chapter and study pages with the local builds across the three languages.
+- Added a case to each of the 100 studies, 20 interactive maps with 60 numbered locations, 40 annotated images and 50 case references. Case and reference titles are searchable across languages.
+- Added ten 15-mark source papers with three worked responses and question-specific criteria. Each asks students to relate visual evidence to geography, written evidence and their own knowledge. The source summaries are labelled.
+- Added seven original full-length answers in Set E and ten guided responses S74–S83. Guided responses reuse the linked case paragraphs with a new opening argument, comparison and conclusion. All use the existing 20-mark self-assessment controls.
+- Extended checks for dates across translations, case links, map positions, image credits, exam scope and marks. The materials are independent practice and still need subject-teacher review.

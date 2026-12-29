@@ -1320,5 +1320,414 @@
         "zh-CN": "因此，目标界定政府应点算甚么，三项工作都受惠。当点算要变成集体行动时，差异便出现。有效地方机构令全球卫生成就可核实，分担成本使工业管制可行，气候外交则仍未就谁付款取得相应安排。按2000年可见证据，这种安排比数字精确更重要。"
       }
     ]
+  },
+  {
+    "id": "e1",
+    "units": [
+      "housing",
+      "civic"
+    ],
+    "question": {
+      "en": "Did housing policy do more than industrial growth to improve living standards in Hong Kong between 1953 and 1997?",
+      "zh-HK": "1953至1997年間，房屋政策對改善香港生活水平的貢獻是否大於工業增長？",
+      "zh-CN": "1953至1997年间，房屋政策对改善香港生活水平的贡献是否大于工业增长？"
+    },
+    "evidence": {
+      "en": "Contrast early resettlement with the Ten-Year Housing Programme and new towns. Use a specific manufacturing industry, the changing labour market and a pre-1997 example of transport or home ownership.",
+      "zh-HK": "比較早期徙置、十年建屋計劃和新市鎮。舉出一項具體製造業，並運用勞工市場變化以及1997年前交通或置業的實例。",
+      "zh-CN": "比较早期徙置、十年建屋计划和新市镇。举出一项具体制造业，并运用劳工市场变化以及1997年前交通或置业的实例。"
+    },
+    "analysis": {
+      "en": "Distinguish earning a wage from obtaining secure housing. Reward answers that vary the ranking by decade or household and explain how the two developments reinforced each other.",
+      "zh-HK": "分辨賺取工資與得到穩定居所。按年代或家庭處境衡量主次，並解釋兩項發展如何互相促進，均應給分。",
+      "zh-CN": "分辨赚取工资与得到稳定住所。按年代或家庭处境衡量主次，并解释两项发展如何互相促进，均应给分。"
+    },
+    "model": [
+      {
+        "en": "A family moving from a squatter hut into a resettlement block could gain a roof that was less likely to burn down while continuing to share a bathroom with dozens of neighbours. A factory job could increase its weekly income without buying the space to live comfortably. These differences matter when judging living standards. Industrial growth gave more families the means to improve what they ate, wore and bought during the first two decades. Over the whole period, I give housing policy a slight lead because it provided forms of security and sanitation which rising wages alone often failed to purchase.",
+        "zh-HK": "一家人從木屋搬入徙置大廈，屋頂不容易再被大火燒毀，卻仍須與數十戶街坊共用浴室。找到工廠工作可以增加每周收入，所得工資卻未必足以換來較寬敞舒適的居所。評估生活水平，必須分辨這些不同層面。首二十年間，工業增長使更多家庭有能力改善衣食和購買日用品。綜觀全期，我認為房屋政策的貢獻稍大，因為它提供的居住保障和衞生條件，單靠工資上升往往仍難以取得。",
+        "zh-CN": "一家人从木屋搬入徙置大厦，屋顶不容易再被大火烧毁，却仍须与数十户街坊共用浴室。找到工厂工作可以增加每周收入，所得工资却未必足以换来较宽敞舒适的住所。评估生活水平，必须分辨这些不同层面。首二十年间，工业增长使更多家庭有能力改善衣食和购买日用品。综观全期，我认为房屋政策的贡献稍大，因为它提供的居住保障和卫生条件，单靠工资上升往往仍难以取得。"
+      },
+      {
+        "en": "Employment was the most immediate gain from industrialisation. Refugees and migrants arriving around 1949 included entrepreneurs with textile machinery, commercial connections and technical knowledge as well as people urgently needing work. As restrictions on trade with mainland China reduced the prospects for traditional entrepôt business, spinning, weaving and garment making offered an alternative. Overseas orders brought wages into households with little property. A daughter paid by the piece for sewing could meet school expenses for younger children. Work taken home also allowed some carers to earn, although much of this labour was poorly paid. Such changes reached families still waiting for public accommodation.",
+        "zh-HK": "工業化最直接的貢獻是提供工作。1949年前後抵港的難民和移民中，既有帶來紡織機器、商業聯繫和技術知識的企業家，也有急於謀生的勞工。對華貿易限制令傳統轉口業前景轉差，紡紗、織布和製衣便提供了另一條出路。海外訂單使沒有多少財產的家庭也能取得工資。女兒車衣按件計酬，可以幫補弟妹的學費。部分須照顧家人的人亦可把工序帶回家做，雖然這類工作報酬甚低。即使還在輪候公屋的家庭也可受惠。",
+        "zh-CN": "工业化最直接的贡献是提供工作。1949年前后抵港的难民和移民中，既有带来纺织机器、商业联系和技术知识的企业家，也有急于谋生的劳工。对华贸易限制令传统转口业前景转差，纺纱、织布和制衣便提供了另一条出路。海外订单使没有多少财产的家庭也能取得工资。女儿车衣按件计酬，可以帮补弟妹的学费。部分须照顾家人的人亦可把工序带回家做，虽然这类工作报酬甚低。即使还在轮候公屋的家庭也可受惠。"
+      },
+      {
+        "en": "Early housing intervention had narrower aims. After the Shek Kip Mei fire in December 1953, multi-storey resettlement provided emergency shelter on a large scale. Concrete construction and access to water improved safety. Clearance also released land for development, giving officials a reason to house those displaced by clearance before equally poor tenants living in crowded private rooms. The small rooms and communal facilities of the early estates limited privacy. A worker who moved into one of these rooms still depended on wages to buy food and pay rent. In this phase employment deserves the higher ranking.",
+        "zh-HK": "早期房屋政策的目標較狹窄。1953年12月石硤尾大火後，多層徙置大廈大規模安置災民。混凝土建築和供水設施改善安全。清拆木屋區亦可騰出土地發展，當局有誘因優先安置受清拆影響的人，即使住在擠迫私人樓宇的租客同樣貧困，也未必獲得安置。早期屋邨房間狹小、設施共用，私隱有限。工人遷入這些單位，仍須靠工資購糧交租。這個階段應以就業的貢獻較大。",
+        "zh-CN": "早期房屋政策的目标较狭窄。1953年12月石硖尾大火后，多层徙置大厦大规模安置灾民。混凝土建筑和供水设施改善安全。清拆木屋区亦可腾出土地发展，当局有诱因优先安置受清拆影响的人，即使住在挤迫私人楼宇的租客同样贫困，也未必获得安置。早期屋邨房间狭小、设施共用，私隐有限。工人迁入这些单位，仍须靠工资购粮交租。这个阶段应以就业的贡献较大。"
+      },
+      {
+        "en": "The balance shifted in the 1970s. The Ten-Year Housing Programme announced in 1972 aimed to provide satisfactory accommodation for 1.8 million people. The target expressed a new scale of ambition, even though completion took longer than planned. The reconstituted Housing Authority from 1973 brought greater coordination to construction and management. More self-contained flats offered kitchens and toilets within the home. A parent could prepare meals and bathe children without queuing for shared facilities. These gains in time, privacy and health recur every day. Their value was especially high for people whose work was unpaid and whose contribution disappears from industrial wage statistics.",
+        "zh-HK": "到1970年代，兩者的相對重要性改變。1972年公布的十年建屋計劃，目標是為一百八十萬人提供合適居所。實際完成所需時間較長，目標本身仍顯示政策規模擴大。1973年重組的房屋委員會加強協調建屋和管理工作。更多單位設有獨立廚廁，家長煮飯、替孩子洗澡，毋須再排隊輪用公共設施。每天節省的時間、增加的私隱和改善的衞生，都有實際價值。這對無薪操持家務、貢獻不會見於工業工資統計的人尤其重要。",
+        "zh-CN": "到1970年代，两者的相对重要性改变。1972年公布的十年建屋计划，目标是为一百八十万人提供合适住所。实际完成所需时间较长，目标本身仍显示政策规模扩大。1973年重组的房屋委员会加强协调建屋和管理工作。更多单位设有独立厨厕，家长煮饭、替孩子洗澡，毋须再排队轮用公共设施。每天节省的时间、增加的私隐和改善的卫生，都有实际价值。这对无薪操持家务、贡献不会见于工业工资统计的人尤其重要。"
+      },
+      {
+        "en": "Location could cancel part of the benefit. A cheap flat in Sha Tin or Tuen Mun was less attractive if several earners had to travel to Kowloon every morning. New town planning therefore reserved space for industry, schools and shops. Electrification of the Kowloon–Canton Railway’s British Section, completed in 1983, improved access from Sha Tin. A factory nearby could make the move financially worthwhile. Conversely, housing a workforce near employment reduced the difficulty of recruitment. Here attributing the entire improvement either to factory owners or to the housing programme would count only half of the arrangement.",
+        "zh-HK": "地點也可抵銷部分好處。如果家中幾名成員每天早上都要到九龍上班，沙田或屯門的廉租單位便沒有那麼吸引。新市鎮規劃因此預留土地發展工業、學校和商舖。九廣鐵路英段在1983年完成電氣化，改善沙田對外交通。附近有工廠，搬遷在經濟上便可能更划算。反過來，在就業地點附近安置工人，也減少工廠招聘的困難。若把改善全歸功於廠家或建屋計劃，便只說明了雙方配合的一半。",
+        "zh-CN": "地点也可抵销部分好处。如果家中几名成员每天早上都要到九龙上班，沙田或屯门的廉租单位便没有那么吸引。新市镇规划因此预留土地发展工业、学校和商舖。九广铁路英段在1983年完成电气化，改善沙田对外交通。附近有工厂，搬迁在经济上便可能更划算。反过来，在就业地点附近安置工人，也减少工厂招聘的困难。若把改善全归功于厂家或建屋计划，便只说明了双方配合的一半。"
+      },
+      {
+        "en": "After mainland reform and opening, many manufacturers transferred production across the border. Hong Kong retained trading, design and management functions, but displaced workers could find the new jobs required skills they lacked. Industrial growth in Hong Kong itself became a less reliable guide to household welfare. Public rental flats continued to protect eligible families from the full force of private rents. Meanwhile the Home Ownership Scheme, with its first sales in 1978, enabled some households to acquire an asset. Families unable to afford a deposit or obtain a public flat benefited much less.",
+        "zh-HK": "內地改革開放後，許多廠商把生產工序北移。香港保留貿易、設計和管理職能，失去工廠職位的工人卻未必具備新工作所需技能。香港本地工業增長愈來愈難反映家庭福祉。公共租住房屋仍可減輕私人市場租金對合資格家庭的壓力。居者有其屋計劃在1978年首次發售單位，部分家庭因而置業，取得一項資產。無力支付首期又未能入住公屋的家庭，所得好處便少得多。",
+        "zh-CN": "内地改革开放后，许多厂商把生产工序北移。香港保留贸易、设计和管理职能，失去工厂职位的工人却未必具备新工作所需技能。香港本地工业增长愈来愈难反映家庭福祉。公共租住房屋仍可减轻私人市场租金对合资格家庭的压力。居者有其屋计划在1978年首次发售单位，部分家庭因而置业，取得一项资产。无力支付首期又未能入住公屋的家庭，所得好处便少得多。"
+      },
+      {
+        "en": "The strongest case for industry is that regular earnings sustained improvements across almost every item of consumption and helped generate public revenue. Yet urban land was scarce and income growth could itself raise rents. By supplying dwellings on different terms, government converted part of the prosperity into a durable improvement in how families lived, even after local manufacturing employment declined. That durability gives housing the edge over the full period, with the qualification that the judgement would be reversed for many households in the 1950s.",
+        "zh-HK": "工業最有力的理據，是穩定收入幾乎能改善各方面的消費，也有助增加政府收入。然而市區土地有限，收入增加本身亦可推高租金。政府按有別於私人市場的條件提供居所，把部分繁榮轉化為持久的家庭生活改善，即使本地製造業職位減少，成效仍然保留。正是這份持久性，使房屋政策在整段時期稍佔上風。若單論1950年代不少家庭的處境，結論則會相反。",
+        "zh-CN": "工业最有力的理据，是稳定收入几乎能改善各方面的消费，也有助增加政府收入。然而市区土地有限，收入增加本身亦可推高租金。政府按有别于私人市场的条件提供住所，把部分繁荣转化为持久的家庭生活改善，即使本地制造业职位减少，成效仍然保留。正是这份持久性，使房屋政策在整段时期稍占上风。若单论1950年代不少家庭的处境，结论则会相反。"
+      }
+    ]
+  },
+  {
+    "id": "e2",
+    "units": [
+      "mao",
+      "reform"
+    ],
+    "question": {
+      "en": "“Technology from abroad mattered more than changes in management to China’s industrial modernisation.” Assess this view from 1949 to 2000.",
+      "zh-HK": "「外來技術比管理方式的轉變更能促進中國工業現代化。」試以1949至2000年的史實評價此說。",
+      "zh-CN": "「外来技术比管理方式的转变更能促进中国工业现代化。」试以1949至2000年的史实评价此说。"
+    },
+    "evidence": {
+      "en": "Use examples of Soviet-assisted production, the interruption of technical exchange, factory incentives and coastal opening. Distinguish the acquisition of machinery from sustained improvements in quality or productivity.",
+      "zh-HK": "運用蘇聯援建、技術交流中斷、工廠獎勵制度和沿海開放的例子。分辨取得機器與持續改善品質或生產效率。",
+      "zh-CN": "运用苏联援建、技术交流中断、工厂奖励制度和沿海开放的例子。分辨取得机器与持续改善品质或生产效率。"
+    },
+    "analysis": {
+      "en": "Compare periods using the same tests of capacity, quality and diffusion. Credit an argument that management and technology arrived together if it identifies the separate contribution of each.",
+      "zh-HK": "以生產能力、品質和普及程度等共同準則比較各時期。若能分辨各自貢獻，也應肯定管理與技術一同引入的論證。",
+      "zh-CN": "以生产能力、品质和普及程度等共同准则比较各时期。若能分辨各自贡献，也应肯定管理与技术一同引入的论证。"
+    },
+    "model": [
+      {
+        "en": "A modern factory can be imported in sections. The ability to use it well, train successors and supply goods that customers will buy develops over a longer period. In China after 1949 foreign technology had its greatest independent impact when entire branches of heavy industry had to be established quickly. Management became more important when the task changed from installing capacity to improving output across thousands of enterprises. Over the whole period the decisions governing what to produce, how to reward workers and how to respond to failure mattered more.",
+        "zh-HK": "現代工廠的設備可以分批進口，善用設備、培養接班人和供應顧客願意購買的產品，卻要經過較長時間才能做到。1949年後，中國急於在短期內建立整個重工業部門時，外來技術本身的作用最大。當任務從建立生產能力轉為提高千萬家企業的生產成效，管理便更加重要。綜觀全期，決定生產甚麼、如何獎勵工人及怎樣糾正失誤的制度，影響更深遠。",
+        "zh-CN": "现代工厂的设备可以分批进口，善用设备、培养接班人和供应顾客愿意购买的产品，却要经过较长时间才能做到。1949年后，中国急于在短期内建立整个重工业部门时，外来技术本身的作用最大。当任务从建立生产能力转为提高千万家企业的生产成效，管理便更加重要。综观全期，决定生产什么、如何奖励工人及怎样纠正失误的制度，影响更深远。"
+      },
+      {
+        "en": "The First Five-Year Plan provides the strongest evidence for the claim. From 1953 China concentrated scarce investment on metals, machinery, power and transport. The Soviet programme usually associated with 156 projects supplied designs, equipment and experts. At Changchun, the First Automobile Works produced Jiefang trucks in 1956 with Soviet assistance. Engineers learned how a large assembly plant worked, and domestic suppliers acquired experience making parts to common specifications. Training transmitted knowledge beyond the lifetime of the original machines. No change in the bonus offered to an existing workshop could have supplied equivalent engineering experience so quickly.",
+        "zh-HK": "第一個五年計劃最能支持題目的說法。1953年起，中國把有限投資集中於冶金、機械、電力和交通。通常稱為「一五六項工程」的蘇聯援建項目提供設計、設備和專家。長春第一汽車製造廠在蘇聯協助下於1956年生產解放牌貨車。工程人員學習大型裝配廠的運作，國內供應商也累積按統一規格生產零件的經驗。透過培訓傳授的知識，在原有機器淘汰後仍有作用。單靠調整舊工場的獎金制度，很難如此迅速地取得同等工程經驗。",
+        "zh-CN": "第一个五年计划最能支持题目的说法。1953年起，中国把有限投资集中于冶金、机械、电力和交通。通常称为「一五六项工程」的苏联援建项目提供设计、设备和专家。长春第一汽车制造厂在苏联协助下于1956年生产解放牌货车。工程人员学习大型装配厂的运作，国内供应商也累积按统一规格生产零件的经验。透过培训传授的知识，在原有机器淘汰后仍有作用。单靠调整旧工场的奖金制度，很难如此迅速地取得同等工程经验。"
+      },
+      {
+        "en": "Yet even these results depended on the government’s ability to direct materials and skilled workers to a few priorities. The Great Leap Forward from 1958 shows what happened when priorities distorted information. Local cadres competed to report high output. Labour and fuel were diverted into small furnaces, much of whose metal was unsuitable for modern machinery. Counting tonnes encouraged officials to overlook usable quality. The withdrawal of Soviet experts in 1960 damaged technical work, but the diversion of resources had begun earlier. Its timing gives greater explanatory weight to domestic decisions than to the interruption of foreign aid.",
+        "zh-HK": "然而，即使這些成績也有賴政府把物資和技術工人調往少數重點項目。1958年開始的大躍進，顯示政策重點如何扭曲資訊。地方幹部競相上報高產，勞力和燃料轉用於土爐煉鋼，所得金屬很多不適合製造現代機械。只按噸數考核，官員便容易忽視產品是否合用。1960年蘇聯撤走專家，確實打擊技術工作，但資源錯配早已出現。從時序判斷，國內決策比外援中斷更能解釋這次挫折。",
+        "zh-CN": "然而，即使这些成绩也有赖政府把物资和技术工人调往少数重点项目。1958年开始的大跃进，显示政策重点如何扭曲信息。地方干部竞相上报高产，劳力和燃料转用于土炉炼钢，所得金属很多不适合制造现代机械。只按吨数考核，官员便容易忽视产品是否合用。1960年苏联撤走专家，确实打击技术工作，但资源错配早已出现。从时序判断，国内决策比外援中断更能解释这次挫折。"
+      },
+      {
+        "en": "The readjustment of the early 1960s reduced unrealistic targets and restored attention to expertise. Later, during the Cultural Revolution, attacks on specialists and disruption to higher education made it harder to reproduce technical skills, although important industrial projects continued. China again bought large industrial plants abroad during the 1970s, including facilities for chemical fertiliser. Such purchases before the opening policy demonstrate that access to equipment was already possible. What needed changing was the routine by which firms selected, maintained and improved equipment and judged results.",
+        "zh-HK": "1960年代初的經濟調整降低了不切實際的指標，重新重視專業知識。其後文化大革命期間，專家受到衝擊，高等教育中斷，雖然若干重要工業工程仍在進行，培養下一代技術人才卻更加困難。1970年代中國再次從外國購買大型成套設備，包括生產化肥的工廠。這些交易早於對外開放政策，可見當時已能取得設備。需要改進的是企業平日如何選擇、保養和改良設備，以及如何判斷成效。",
+        "zh-CN": "1960年代初的经济调整降低了不切实际的指标，重新重视专业知识。其后文化大革命期间，专家受到冲击，高等教育中断，虽然若干重要工业工程仍在进行，培养下一代技术人才却更加困难。1970年代中国再次从外国购买大型成套设备，包括生产化肥的工厂。这些交易早于对外开放政策，可见当时已能取得设备。需要改进的是企业平日如何选择、保养和改良设备，以及如何判断成效。"
+      },
+      {
+        "en": "After 1978 experiments allowed state enterprises to retain part of their profits. During the 1980s some producers could sell output above planned obligations at market prices. A manager could now benefit from discovering which goods were in demand and reducing waste. The coexistence of two prices also allowed well-connected people to resell cheap planned supplies for a profit. It follows that greater discretion alone was insufficient. Competition from township and village enterprises put additional pressure on managers to produce goods that sold, even where the machinery was relatively simple.",
+        "zh-HK": "1978年後的試驗容許國營企業保留部分利潤。到1980年代，一些生產者可以按市價出售完成計劃以外的產品。管理人員了解市場需要和減少浪費，企業便可得益。兩種價格並存，也讓有門路的人轉售廉價計劃物資牟利。因此，單是擴大自主權並不足夠。鄉鎮企業加入競爭，進一步迫使管理人員生產有銷路的貨物，即使使用的機器比較簡單，也要設法滿足顧客。",
+        "zh-CN": "1978年后的试验容许国营企业保留部分利润。到1980年代，一些生产者可以按市价出售完成计划以外的产品。管理人员了解市场需要和减少浪费，企业便可得益。两种价格并存，也让有门路的人转售廉价计划物资牟利。因此，单是扩大自主权并不足够。乡镇企业加入竞争，进一步迫使管理人员生产有销路的货物，即使使用的机器比较简单，也要设法满足顾客。"
+      },
+      {
+        "en": "Coastal opening brought the two influences together. In Shenzhen after 1980, Hong Kong investors provided machinery, designs, orders and access to overseas buyers. A missed delivery or rejected shipment gave a factory an immediate reason to change supervision and quality control. The extension of opening to fourteen coastal cities in 1984 widened opportunities to learn. Existing transport, skills and commercial contacts helped some places take greater advantage than others. What crossed the boundary included a system for finding and correcting errors. Delivering the same machines without orders or customer feedback would have produced a smaller gain.",
+        "zh-HK": "沿海開放把兩種影響結合起來。1980年後，香港投資者向深圳工廠提供機器、設計、訂單和接觸海外買家的機會。交貨逾期或整批貨品遭拒收，工廠便有迫切理由改善監督和品質控制。1984年開放範圍擴至十四個沿海城市，更多地方得到學習機會。原有交通、技術和商業聯繫使各地受惠程度不同。跨境傳入的還有一套發現和糾正錯誤的辦法。若只運來同樣的機器，沒有訂單和顧客意見，收效便較小。",
+        "zh-CN": "沿海开放把两种影响结合起来。1980年后，香港投资者向深圳工厂提供机器、设计、订单和接触海外买家的机会。交货逾期或整批货品遭拒收，工厂便有迫切理由改善监督和品质控制。1984年开放范围扩至十四个沿海城市，更多地方得到学习机会。原有交通、技术和商业联系使各地受惠程度不同。跨境传入的还有一套发现和纠正错误的办法。若只运来同样的机器，没有订单和顾客意见，收效便较小。"
+      },
+      {
+        "en": "Foreign engineering therefore set the pace of advance in some pioneering plants. It deserves more credit than changes in incentives for the speed with which China acquired particular industrial capabilities in the 1950s. But management explains why the value of existing skills could fall sharply during campaigns and why similar machinery later produced goods of very different commercial value. Judged by the spread and durability of industrial improvement by 2000, the claim gives imported technology too much weight.",
+        "zh-HK": "外來工程技術因而決定了一些先進工廠的發展速度。若問中國何以在1950年代迅速取得某些工業能力，外來技術確實比改變獎勵辦法更重要。然而，管理方式能解釋為何政治運動期間原有技術的效用急跌，也能說明日後相似的機器為何可以生產出商業價值相差甚遠的貨品。若以截至2000年工業進步的普及程度和持久性衡量，題目的說法過分強調進口技術。",
+        "zh-CN": "外来工程技术因而决定了一些先进工厂的发展速度。若问中国何以在1950年代迅速取得某些工业能力，外来技术确实比改变奖励办法更重要。然而，管理方式能解释为何政治运动期间原有技术的效用急跌，也能说明日后相似的机器为何可以生产出商业价值相差甚远的货品。若以截至2000年工业进步的普及程度和持久性衡量，题目的说法过分强调进口技术。"
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "units": [
+      "asean"
+    ],
+    "question": {
+      "en": "How important was the experience of decolonisation in shaping cooperation in Southeast Asia between 1945 and 1999?",
+      "zh-HK": "1945至1999年間，非殖民地化的經歷對塑造東南亞區域合作有多重要？",
+      "zh-CN": "1945至1999年间，非殖民地化的经历对塑造东南亚区域合作有多重要？"
+    },
+    "evidence": {
+      "en": "Compare at least two routes to independence, then use the formation of Malaysia, the Bangkok Declaration, Cambodia and a later economic or membership decision to trace change.",
+      "zh-HK": "比較最少兩條獨立道路，再用馬來西亞成立、《曼谷宣言》、柬埔寨問題和較後的經濟或成員決定追溯轉變。",
+      "zh-CN": "比较最少两条独立道路，再用马来西亚成立、《曼谷宣言》、柬埔寨问题和较后的经济或成员决定追溯转变。"
+    },
+    "analysis": {
+      "en": "Explain how sovereignty could obstruct cooperation and determine its form. Compare its continuing importance with the Cold War, changes of leadership and economic competition.",
+      "zh-HK": "解釋主權考慮如何阻礙合作又決定其形式。比較其持續影響與冷戰、領導層轉變和經濟競爭的作用。",
+      "zh-CN": "解释主权考虑如何阻碍合作又决定其形式。比较其持续影响与冷战、领导层转变和经济竞争的作用。"
+    },
+    "model": [
+      {
+        "en": "Independence left Southeast Asian leaders with a dilemma. They wanted neighbours strong enough to discourage renewed outside control, yet they feared neighbours strong enough to challenge their borders. Decolonisation helps explain why the region took so long to build a durable association and why its members preferred consultation to majority decisions. Changes of government and Cold War pressures better explain the particular moments at which cooperation accelerated. By the 1990s economic competition also supplied motives quite distinct from the independence struggles.",
+        "zh-HK": "獨立使東南亞領袖面對兩難。他們希望鄰國有足夠力量，阻止外來勢力再度控制區域，卻又擔心強鄰有能力挑戰本國邊界。非殖民地化有助解釋東南亞為何花了很長時間才建立持久的組織，成員又為何寧願協商而少用多數表決。至於合作何時加快，政府更替和冷戰壓力的解釋力較大。到1990年代，經濟競爭也提供了與獨立鬥爭頗為不同的動機。",
+        "zh-CN": "独立使东南亚领袖面对两难。他们希望邻国有足够力量，阻止外来势力再度控制区域，却又担心强邻有能力挑战本国边界。非殖民地化有助解释东南亚为何花了很长时间才建立持久的组织，成员又为何宁愿协商而少用多数表决。至于合作何时加快，政府更替和冷战压力的解释力较大。到1990年代，经济竞争也提供了与独立斗争颇为不同的动机。"
+      },
+      {
+        "en": "The ways in which states became independent shaped their suspicions. Indonesia proclaimed independence in 1945 and fought Dutch attempts to restore control before the transfer of sovereignty in 1949. For Indonesian nationalists an agreement that left the former colonial power with military privileges could look like unfinished liberation. Malaya obtained independence in 1957 through negotiation while fighting a communist insurgency. Its leaders had practical reasons to value British military assistance. Two governments equally proud of independence could therefore draw opposite conclusions about the continued presence of British forces in the region.",
+        "zh-HK": "各國獨立的過程塑造了日後的疑慮。印尼在1945年宣布獨立，抵抗荷蘭恢復統治的行動，直到1949年主權移交。印尼民族主義者容易認為，若協議讓前殖民宗主國保留軍事特權，民族解放便尚未完成。馬來亞則在對抗共產黨武裝叛亂期間，於1957年透過談判取得獨立。當地領袖基於實際需要而重視英軍支援。兩個同樣珍惜獨立的政府，對英軍繼續留駐區內因而可以得出相反結論。",
+        "zh-CN": "各国独立的过程塑造了日后的疑虑。印尼在1945年宣布独立，抵抗荷兰恢复统治的行动，直到1949年主权移交。印尼民族主义者容易认为，若协议让前殖民宗主国保留军事特权，民族解放便尚未完成。马来亚则在对抗共产党武装叛乱期间，于1957年透过谈判取得独立。当地领袖基于实际需要而重视英军支援。两个同样珍惜独立的政府，对英军继续留驻区内因而可以得出相反结论。"
+      },
+      {
+        "en": "These attitudes mattered when Malaysia was formed in 1963. The federation joined Malaya with Singapore, Sabah and Sarawak. Sukarno portrayed it as a British project and pursued Confrontation, including military incursions in Borneo. The Philippines maintained a claim to Sabah rooted in the history of the Sulu sultanate. Colonial boundaries and competing interpretations of self-determination thus disrupted attempts at regional association. Even the departure of Singapore in 1965 left difficult questions about defence, markets and the relations between ethnic communities. Independence had multiplied the governments needing to agree.",
+        "zh-HK": "1963年馬來西亞成立時，這些態度產生實際影響。聯邦把馬來亞、新加坡、沙巴和砂拉越組合起來。蘇加諾把它描繪成英國的計劃，推行對抗政策，包括派兵進入婆羅洲。菲律賓則根據蘇祿蘇丹國的歷史，繼續聲稱擁有沙巴主權。殖民邊界和對民族自決的不同理解，因而妨礙建立區域組織的嘗試。即使新加坡在1965年退出聯邦，防務、市場和族群關係仍有不少難題。獨立令需要達成共識的政府數目增加。",
+        "zh-CN": "1963年马来西亚成立时，这些态度产生实际影响。联邦把马来亚、新加坡、沙巴和砂拉越组合起来。苏加诺把它描绘成英国的计划，推行对抗政策，包括派兵进入婆罗洲。菲律宾则根据苏禄苏丹国的历史，继续声称拥有沙巴主权。殖民边界和对民族自决的不同理解，因而妨碍建立区域组织的尝试。即使新加坡在1965年退出联邦，防务、市场和族群关系仍有不少难题。独立令需要达成共识的政府数量增加。"
+      },
+      {
+        "en": "The timing of the breakthrough shows the importance of leadership. Indonesia’s political upheaval in 1965–66 weakened Sukarno and brought Suharto to power in stages. The new leadership needed stabilisation, investment and improved relations abroad. Confrontation ended in 1966. Indonesia, Malaysia, the Philippines, Singapore and Thailand signed the Bangkok Declaration the following year. Thailand’s participation is revealing. It had escaped formal European colonisation yet saw an advantage in a stable neighbourhood as the Vietnam War intensified. The wish to prevent conflict among non-communist governments went beyond shared memories of foreign rule.",
+        "zh-HK": "突破出現的時間顯示領導層的重要。1965至1966年印尼政局劇變，蘇加諾失勢，蘇哈圖逐步掌權。新政府需要穩定經濟、吸引投資和改善對外關係。對抗在1966年結束，翌年印尼、馬來西亞、菲律賓、新加坡和泰國簽署《曼谷宣言》。泰國參與尤其值得注意。它未曾正式淪為歐洲殖民地，卻因越戰升級而重視鄰近地區的穩定。避免非共產主義政府彼此衝突的願望，超出了共同遭受外來統治的記憶。",
+        "zh-CN": "突破出现的时间显示领导层的重要。1965至1966年印尼政局剧变，苏加诺失势，苏哈托逐步掌权。新政府需要稳定经济、吸引投资和改善对外关系。对抗在1966年结束，翌年印尼、马来西亚、菲律宾、新加坡和泰国签署《曼谷宣言》。泰国参与尤其值得注意。它未曾正式沦为欧洲殖民地，却因越战升级而重视邻近地区的稳定。避免非共产主义政府彼此冲突的愿望，超出了共同遭受外来统治的记忆。"
+      },
+      {
+        "en": "Decolonisation continued to shape the methods available. The Treaty of Amity and Cooperation signed at Bali in 1976 affirmed non-interference and peaceful settlement. Such commitments reassured a small state that membership would offer larger neighbours few new means of controlling it. When Vietnam invaded Cambodia in late 1978, ASEAN governments defended the principle that an outside army should not determine another state’s government. They coordinated diplomatic pressure at the United Nations. But Thailand also faced an immediate border threat, and the campaign left the Khmer Rouge with a continuing international role. Security considerations could determine whose independence was defended and at what human cost.",
+        "zh-HK": "非殖民地化仍影響合作方式。1976年在峇里簽署的《東南亞友好合作條約》確認互不干涉與和平解決爭端。這些承諾令小國較放心，加入組織不致給強鄰增添控制自己的手段。1978年底越南入侵柬埔寨，東盟各國維護一項原則，就是外國軍隊不應決定另一國由誰執政。各國在聯合國協調外交施壓。然而泰國也面對迫切邊境威脅，這場行動又令紅色高棉保留國際角色。安全考慮可以影響各國選擇維護誰的獨立，以及願意付出多大的人道代價。",
+        "zh-CN": "非殖民地化仍影响合作方式。1976年在巴厘签署的《东南亚友好合作条约》确认互不干涉与和平解决争端。这些承诺令小国较放心，加入组织不致给强邻增添控制自己的手段。1978年底越南入侵柬埔寨，东盟各国维护一项原则，就是外国军队不应决定另一国由谁执政。各国在联合国协调外交施压。然而泰国也面对迫切边境威胁，这场行动又令红色高棉保留国际角色。安全考虑可以影响各国选择维护谁的独立，以及愿意付出多大的人道代价。"
+      },
+      {
+        "en": "The end of the Cold War altered the calculation. The Cambodian peace agreements of 1991 reduced a major obstacle to wider membership. In 1992 the decision to create an ASEAN Free Trade Area promised to make regional production more attractive to investors through lower tariffs. Vietnam joined in 1995, Laos and Myanmar in 1997 and Cambodia in 1999. Former adversaries could now participate without first agreeing on domestic political systems. Economic opportunity explains much of the attraction. The older commitment to respect different political choices made enlargement practicable.",
+        "zh-HK": "冷戰結束改變了各國的考慮。1991年柬埔寨和平協定減少了擴大成員範圍的一大障礙。1992年各國決定建立東盟自由貿易區，希望降低關稅，吸引投資者在區內組織生產。越南在1995年加入，老撾和緬甸於1997年加入，柬埔寨則在1999年加入。昔日敵手毋須先在國內政制上取得共識，也能參與合作。經濟機會解釋了相當部分吸引力，早年尊重不同政治選擇的承諾則使擴大組織成為可能。",
+        "zh-CN": "冷战结束改变了各国的考虑。1991年柬埔寨和平协定减少了扩大成员范围的一大障碍。1992年各国决定建立东盟自由贸易区，希望降低关税，吸引投资者在区内组织生产。越南在1995年加入，老挝和缅甸于1997年加入，柬埔寨则在1999年加入。昔日敌手毋须先在国内政制上取得共识，也能参与合作。经济机会解释了相当部分吸引力，早年尊重不同政治选择的承诺则使扩大组织成为可能。"
+      },
+      {
+        "en": "Decolonisation consequently exerted its strongest influence on the terms of cooperation. It created disputes that held neighbours apart and a sensitivity to sovereignty that any successful association had to accommodate. It explains less about the turn in 1966 or the economic initiatives of the 1990s. Leadership, security and markets supplied changing reasons to cooperate within limits laid down by the experience of independence.",
+        "zh-HK": "因此，非殖民地化對合作條件影響最深。它既留下使鄰國交惡的爭端，也令各國對主權格外敏感，任何成功的區域組織都要顧及這點。它較難解釋1966年的轉折和1990年代的經濟倡議。獨立經驗劃定了各國能夠接受的範圍，在這個範圍內，領導層、安全和市場變化為各國提供了不同時期的合作理由。",
+        "zh-CN": "因此，非殖民地化对合作条件影响最深。它既留下使邻国交恶的争端，也令各国对主权格外敏感，任何成功的区域组织都要顾及这点。它较难解释1966年的转折和1990年代的经济倡议。独立经验划定了各国能够接受的范围，在这个范围内，领导层、安全和市场变化为各国提供了不同时期的合作理由。"
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "units": [
+      "versailles"
+    ],
+    "question": {
+      "en": "Why was the League of Nations able to settle some disputes in the 1920s but unable to prevent aggression in the 1930s?",
+      "zh-HK": "為甚麼國際聯盟在1920年代能解決部分爭端，到1930年代卻未能制止侵略？",
+      "zh-CN": "为什么国际联盟在1920年代能解决部分争端，到1930年代却未能制止侵略？"
+    },
+    "evidence": {
+      "en": "Use two contrasting disputes in the 1920s, Manchuria and Ethiopia. Explain the practical consequences of membership, finance, geography or military power.",
+      "zh-HK": "運用1920年代兩宗結果不同的爭端、東北事變和埃塞俄比亞危機。說明成員組合、財政、地理或軍力的實際影響。",
+      "zh-CN": "运用1920年代两宗结果不同的争端、东北事变和埃塞俄比亚危机。说明成员组合、财政、地理或军力的实际影响。"
+    },
+    "analysis": {
+      "en": "Identify conditions for compliance in each case. Give particular credit to a 1920s counterexample that tests whether the Depression alone explains the change.",
+      "zh-HK": "指出各案例中促使各國服從的條件。若能運用1920年代的反例，檢驗經濟大衰退是否足以解釋轉變，尤其值得肯定。",
+      "zh-CN": "指出各案例中促使各国服从的条件。若能运用1920年代的反例，检验经济大衰退是否足以解释转变，尤其值得肯定。"
+    },
+    "model": [
+      {
+        "en": "The League could investigate a frontier incident, recommend a compromise and publicise a refusal to cooperate. The value of these powers depended on what the parties stood to lose by refusing. In several disputes of the 1920s a small state could obtain a tolerable result through the League at little risk to the major powers. In the 1930s Japan and Italy wanted the gains of conquest and believed that governments capable of stopping them would avoid the cost. The difference in the disputes themselves explains more than a general decline in goodwill after 1929.",
+        "zh-HK": "國聯可以調查邊境事件、建議妥協方案和公開各國拒絕合作的行為。這些權力有多大用處，要看當事國拒絕合作會損失甚麼。1920年代部分爭端中，小國可透過國聯取得尚能接受的結果，列強要承擔的風險也低。到1930年代，日本和意大利要取得征服別國的利益，又相信有能力阻止它們的政府不願付出代價。爭端本身的性質差異，比1929年後國際友好氣氛普遍轉差更能解釋成敗。",
+        "zh-CN": "国联可以调查边境事件、建议妥协方案和公开各国拒绝合作的行为。这些权力有多大用处，要看当事国拒绝合作会损失什么。1920年代部分争端中，小国可透过国联取得尚能接受的结果，列强要承担的风险也低。到1930年代，日本和意大利要取得征服别国的利益，又相信有能力阻止它们的政府不愿付出代价。争端本身的性质差异，比1929年后国际友好气氛普遍转差更能解释成败。"
+      },
+      {
+        "en": "Consider the Åland Islands. Their predominantly Swedish-speaking population favoured union with Sweden after Finland became independent. In 1921 the League recognised Finnish sovereignty while seeking guarantees for the islanders’ language and local institutions. An arrangement for demilitarisation reduced Sweden’s security fears. Finland could keep the islands and Sweden could present the safeguards as a defence of people sharing its language. The League’s inquiries made it possible to separate sovereignty, culture and strategic use. Neither government had to accept the complete defeat of all its aims, and both valued their standing as responsible members of the international community.",
+        "zh-HK": "以奧蘭群島為例。芬蘭獨立後，島上多數說瑞典語的居民希望與瑞典合併。1921年國聯承認芬蘭主權，同時爭取保障島民的語言和地方制度。非軍事化安排減輕了瑞典的安全顧慮。芬蘭得以保留群島，瑞典也可宣稱爭取到保障同語居民的措施。國聯的調查使各方能分開處理主權、文化和戰略用途。兩國政府都毋須放棄全部目標，也都重視本國作為負責任國際成員的聲譽。",
+        "zh-CN": "以奥兰群岛为例。芬兰独立后，岛上多数说瑞典语的居民希望与瑞典合并。1921年国联承认芬兰主权，同时争取保障岛民的语言和地方制度。非军事化安排减轻了瑞典的安全顾虑。芬兰得以保留群岛，瑞典也可宣称争取到保障同语居民的措施。国联的调查使各方能分开处理主权、文化和战略用途。两国政府都毋须放弃全部目标，也都重视本国作为负责任国际成员的声誉。"
+      },
+      {
+        "en": "Speed helped when Greece invaded Bulgaria in 1925. Bulgaria restrained its army and appealed to Geneva. The Council called for a ceasefire and withdrawal, observers checked compliance and compensation followed. Since the powers agreed on restoring the frontier, Greece had little prospect of gaining outside support by holding out. Compare Corfu in 1923. After the murder of Italian officials working on a boundary commission, Mussolini bombarded and occupied the Greek island. The Conference of Ambassadors played the leading role in arranging a settlement involving payment by Greece. An influential member could already shift a dispute to a forum more favourable to its demands.",
+        "zh-HK": "1925年希臘入侵保加利亞時，迅速行動也有幫助。保加利亞約束軍隊，向日內瓦申訴。理事會要求停火撤軍，觀察員核查執行情況，隨後落實賠償。列強同意恢復原有邊界，希臘堅持下去也難以爭取外援。比較1923年科孚島事件，參與劃界工作的意大利官員遇害後，墨索里尼炮轟並佔領這個希臘島嶼。大使會議主導解決爭端，安排希臘付款。可見早在經濟大衰退前，有影響力的會員國已能把爭端移交較有利自己要求的機構處理。",
+        "zh-CN": "1925年希腊入侵保加利亚时，迅速行动也有帮助。保加利亚约束军队，向日内瓦申诉。理事会要求停火撤军，观察员核查执行情况，随后落实赔偿。列强同意恢复原有边界，希腊坚持下去也难以争取外援。比较1923年科孚岛事件，参与划界工作的意大利官员遇害后，墨索里尼炮轰并占领这个希腊岛屿。大使会议主导解决争端，安排希腊付款。可见早在经济大衰退前，有影响力的会员国已能把争端移交较有利自己要求的机构处理。"
+      },
+      {
+        "en": "In Manchuria after September 1931, delay actively favoured the aggressor. The Japanese army seized strategic points along the railway and advanced well beyond them. By the time the Lytton Commission reported in 1932, Manchukuo had been established. Reversing the situation would require dismantling a regime protected by a modern army. Britain had extensive Asian commitments, France looked primarily to European security and the United States was outside the League. American refusal to recognise territorial changes did not provide an enforcement force. When the Assembly supported the report in 1933, Japan announced its withdrawal. The reputational penalty that mattered to smaller states was acceptable to Tokyo.",
+        "zh-HK": "1931年9月後的中國東北，拖延直接有利侵略者。日軍奪取鐵路沿線要點，繼而深入其他地區。1932年李頓調查團提交報告時，偽滿洲國已經成立。要恢復原狀，便須推翻一個受現代軍隊保護的政權。英國在亞洲防務負擔沉重，法國首要關心歐洲安全，美國則在國聯之外。美國不承認領土變動，並沒有提供執行決議的武力。1933年大會支持報告，日本便宣布退出國聯。小國在意的聲譽損失，東京卻願意承受。",
+        "zh-CN": "1931年9月后的中国东北，拖延直接有利侵略者。日军夺取铁路沿线要点，继而深入其他地区。1932年李顿调查团提交报告时，伪满洲国已经成立。要恢复原状，便须推翻一个受现代军队保护的政权。英国在亚洲防务负担沉重，法国首要关心欧洲安全，美国则在国联之外。美国不承认领土变动，并没有提供执行决议的武力。1933年大会支持报告，日本便宣布退出国联。小国在意的声誉损失，东京却愿意承受。"
+      },
+      {
+        "en": "Ethiopia exposed a different weakness. Italy invaded in October 1935. The League identified aggression and members applied financial and trade sanctions, demonstrating that governments could still reach a collective decision. The decisive issue was what they excluded. Oil remained outside the embargo and Italian ships could still use the Suez Canal. Britain feared fighting Italy in the Mediterranean. France wanted Italian cooperation against the growing German threat after Hitler’s accession. The proposed Hoare–Laval compromise would have conceded substantial Ethiopian territory. News of it damaged confidence in the very governments expected to uphold collective security. Italian forces entered Addis Ababa in May 1936.",
+        "zh-HK": "埃塞俄比亞事件暴露另一弱點。意大利在1935年10月入侵。國聯認定侵略，會員國實施金融和貿易制裁，證明各國仍能作出集體決定。關鍵在於漏掉了甚麼。石油不在禁運之列，意大利船隻仍可通過蘇彝士運河。英國害怕在地中海與意大利開戰。希特拉上台後德國威脅漸增，法國又希望爭取意大利合作。擬議的《霍爾─賴伐爾協定》草案會把大片埃塞俄比亞領土讓給意大利。消息曝光，公眾對本應維護集體安全的政府失去信心。1936年5月意軍進入亞的斯亞貝巴。",
+        "zh-CN": "埃塞俄比亚事件暴露另一弱点。意大利在1935年10月入侵。国联认定侵略，会员国实施金融和贸易制裁，证明各国仍能作出集体决定。关键在于漏掉了什么。石油不在禁运之列，意大利船只仍可通过苏伊士运河。英国害怕在地中海与意大利开战。希特勒上台后德国威胁渐增，法国又希望争取意大利合作。拟议的《霍尔─赖伐尔协定》草案会把大片埃塞俄比亚领土让给意大利。消息曝光，公众对本应维护集体安全的政府失去信心。1936年5月意军进入亚的斯亚贝巴。"
+      },
+      {
+        "en": "Economic depression made these choices harder. Governments facing unemployment feared the loss of export markets through sanctions and the expense of military action. Support for expansion gained ground in countries where nationalists promised secure supplies and markets. Yet the League had never possessed a standing army, and America had remained outside even during successful settlements. These constant weaknesses cannot by themselves explain a change of outcome. They became critical when larger states calculated that other governments had urgent competing priorities.",
+        "zh-HK": "經濟大衰退使這些選擇更困難。各國政府面對失業，擔心制裁令出口市場流失，又怕軍事行動費用高昂。有些國家的民族主義者承諾用擴張保障原料和市場，得到更多支持。然而，國聯從來沒有常備軍，早年成功調解時美國也一直沒有加入。這些長期存在的弱點，單獨而言不足以解釋結果改變。當大國判斷其他政府另有更迫切的目標時，這些弱點才變得致命。",
+        "zh-CN": "经济大衰退使这些选择更困难。各国政府面对失业，担心制裁令出口市场流失，又怕军事行动费用高昂。有些国家的民族主义者承诺用扩张保障原料和市场，得到更多支持。然而，国联从来没有常备军，早年成功调解时美国也一直没有加入。这些长期存在的弱点，单独而言不足以解释结果改变。当大国判断其他政府另有更迫切的目标时，这些弱点才变得致命。"
+      },
+      {
+        "en": "The dividing line ran between settlements that major powers could support cheaply and reversals of conquest that required them to accept serious risks. The League was genuinely useful when it could offer safeguards, observers or a face-saving retreat. Corfu had already shown where those services might fail. The 1930s brought a series of challenges on precisely that scale at a time when the leading members were increasingly unwilling to pay for enforcement.",
+        "zh-HK": "成敗的分界在於列強能否以低成本支持和解，還是必須承受重大風險才能推翻征服造成的局面。國聯能提供權利保障、觀察員或保全面子的退讓途徑時，確有實際用處。科孚島事件早已顯示這些辦法在哪些情況下會失效。1930年代接連出現這種規模的挑戰，偏偏主要會員國愈來愈不願承擔執行決議的代價。",
+        "zh-CN": "成败的分界在于列强能否以低成本支持和解，还是必须承受重大风险才能推翻征服造成的局面。国联能提供权利保障、观察员或保全面子的退让途径时，确有实际用处。科孚岛事件早已显示这些办法在哪些情况下会失效。1930年代接连出现这种规模的挑战，偏偏主要会员国愈来愈不愿承担执行决议的代价。"
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "units": [
+      "middle"
+    ],
+    "question": {
+      "en": "“Egypt and Israel made peace because the 1973 war changed their calculations.” How far do you agree? Discuss developments from 1967 to 1982.",
+      "zh-HK": "「埃及和以色列締結和約，是因為1973年戰爭改變了兩國的盤算。」你在多大程度上同意？試論1967至1982年的發展。",
+      "zh-CN": "「埃及和以色列缔结和约，是因为1973年战争改变了两国的盘算。」你在多大程度上同意？试论1967至1982年的发展。"
+    },
+    "evidence": {
+      "en": "Use the territorial outcome of 1967, the crossing and counterattack of 1973, disengagement, Sadat’s visit, Camp David and the withdrawal from Sinai. Identify what each side obtained.",
+      "zh-HK": "運用1967年的領土變動、1973年的渡河和反攻、脫離接觸、沙達訪問、戴維營會議和撤出西奈，指出雙方各自所得。",
+      "zh-CN": "运用1967年的领土变动、1973年的渡河和反攻、脱离接触、萨达特访问、戴维营会议和撤出西奈，指出双方各自所得。"
+    },
+    "analysis": {
+      "en": "Test the argument against earlier incentives and later diplomacy. Explain why a bilateral settlement could advance while the Palestinian question remained unresolved.",
+      "zh-HK": "以較早的誘因和其後的外交活動檢驗立論。解釋為何巴勒斯坦問題懸而未決時，雙邊和解仍能取得進展。",
+      "zh-CN": "以较早的诱因和其后的外交活动检验立论。解释为何巴勒斯坦问题悬而未决时，双边和解仍能取得进展。"
+    },
+    "model": [
+      {
+        "en": "The most important result of the October war was that each government had to revise an assumption about the other. Egypt demonstrated that losing Sinai in 1967 had not destroyed its capacity to impose heavy costs on Israel. Israel showed that even an initially successful Egyptian attack might end with Egyptian forces in danger. These lessons gave negotiations urgency and helped President Sadat defend compromise at home. I agree that 1973 was the principal turning point. The terms of peace, however, came from an older territorial dispute and from diplomatic choices that remained open after the fighting.",
+        "zh-HK": "十月戰爭最重要的結果，是迫使兩國政府修正對對方的看法。埃及證明即使在1967年失去西奈，仍有能力令以色列付出沉重代價。以色列則顯示即使埃軍進攻之初得手，最後也可能陷入險境。這些教訓使談判更迫切，也讓沙達總統較能在國內為妥協辯護。我同意1973年是主要轉捩點。然而，和約的內容源於較早的領土糾紛，也取決於戰事結束後各方仍可作出的外交選擇。",
+        "zh-CN": "十月战争最重要的结果，是迫使两国政府修正对对方的看法。埃及证明即使在1967年失去西奈，仍有能力令以色列付出沉重代价。以色列则显示即使埃军进攻之初得手，最后也可能陷入险境。这些教训使谈判更迫切，也让萨达特总统较能在国内为妥协辩护。我同意1973年是主要转捩点。然而，和约的内容源于较早的领土纠纷，也取决于战事结束后各方仍可作出的外交选择。"
+      },
+      {
+        "en": "In June 1967 Israel captured Sinai up to the Suez Canal. The peninsula separated Israeli population centres from Egypt’s main army and appeared to give Israel time to meet another attack. Egypt lost territory and the canal ceased to carry commercial traffic. Recovery of land, revenue and national dignity gave Cairo a strong reason to seek a settlement even before Sadat became president in 1970. Security Council Resolution 242 had already linked withdrawal with the prospect of recognised and secure boundaries. The principle of exchanging territory for peace therefore preceded the October war.",
+        "zh-HK": "1967年6月以色列奪取西奈，推進到蘇彝士運河。半島把以色列人口中心和埃軍主力分隔開來，似乎能為以方爭取應付下次進攻的時間。埃及失去領土，運河商業航運亦告中斷。早在沙達於1970年就任總統前，收復失地、恢復收入和挽回國家尊嚴，已令開羅有充分理由尋求和解。安理會第242號決議已把撤軍與取得安全和獲承認的邊界連繫起來。因此，以土地換和平的原則早於十月戰爭。",
+        "zh-CN": "1967年6月以色列夺取西奈，推进到苏伊士运河。半岛把以色列人口中心和埃军主力分隔开来，似乎能为以方争取应付下次进攻的时间。埃及失去领土，运河商业航运亦告中断。早在萨达特于1970年就任总统前，收复失地、恢复收入和挽回国家尊严，已令开罗有充分理由寻求和解。安理会第242号决议已把撤军与取得安全和获承认的边界连系起来。因此，以土地换和平的原则早于十月战争。"
+      },
+      {
+        "en": "What was missing was an incentive for both sides to move at the same time. Egypt’s war of attrition along the canal inflicted losses but failed to recover the peninsula. Israel could expect to retain the territory while demanding direct assurances of peace. An Egyptian leader negotiating after a crushing defeat risked appearing to accept the result of conquest. In October 1973 Egyptian troops crossed the canal and breached Israeli defences, while Syria attacked on the Golan Heights. The surprise challenged confidence in the security of the lines held since 1967.",
+        "zh-HK": "當時欠缺的是促使雙方同時讓步的誘因。埃及沿運河進行消耗戰，雖令對方蒙受損失，卻未能收復半島。以色列大可一面保有土地，一面要求直接的和平保證。埃及領袖若在慘敗後談判，容易被視為接受武力征服的結果。1973年10月埃軍渡過運河，突破以軍防線，敘利亞同時進攻戈蘭高地。突襲動搖了以色列對1967年以來所守防線的信心。",
+        "zh-CN": "当时欠缺的是促使双方同时让步的诱因。埃及沿运河进行消耗战，虽令对方蒙受损失，却未能收复半岛。以色列大可一面保有土地，一面要求直接的和平保证。埃及领袖若在惨败后谈判，容易被视为接受武力征服的结果。1973年10月埃军渡过运河，突破以军防线，叙利亚同时进攻戈兰高地。突袭动摇了以色列对1967年以来所守防线的信心。"
+      },
+      {
+        "en": "The outcome gave each side a different reason to stop. Israeli forces recovered sufficiently to cross to the west bank of the canal and cut supply routes to Egypt’s Third Army. Egypt had restored military prestige but would risk losing its gains by relying on further offensives. Israel had recovered the initiative at a heavy cost in lives and mobilisation. A negotiated withdrawal could be worthwhile if it removed the strongest Arab army from future coalitions. Neither conclusion followed from a simple tally of territory held at the ceasefire.",
+        "zh-HK": "戰爭結果使雙方各有理由停手。以軍恢復戰力，反渡至運河西岸，截斷埃及第三軍團的補給線。埃及已挽回軍事聲望，若繼續倚賴攻勢，卻可能失去戰果。以色列雖重奪主動權，人命損失和動員代價卻沉重。若談判撤軍能令最強大的阿拉伯軍隊不再參加日後的反以聯軍，便值得考慮。單是計算停火時各自控制多少土地，推不出這兩個結論。",
+        "zh-CN": "战争结果使双方各有理由停手。以军恢复战力，反渡至运河西岸，截断埃及第三军团的补给线。埃及已挽回军事声望，若继续倚赖攻势，却可能失去战果。以色列虽重夺主动权，人命损失和动员代价却沉重。若谈判撤军能令最强大的阿拉伯军队不再参加日后的反以联军，便值得考虑。单是计算停火时各自控制多少土地，推不出这两个结论。"
+      },
+      {
+        "en": "American mediation then reduced the risk of acting on these lessons. Henry Kissinger’s shuttle diplomacy helped secure agreements in 1974 and 1975 that separated forces and arranged further Israeli withdrawal. The canal reopened in 1975. Egypt thus obtained a visible economic return before committing itself to full recognition. Monitoring and restrictions on deployment offered Israel experience of security arrangements that could survive the removal of troops from particular positions. The agreements converted a battlefield calculation into a series of steps whose results each government could inspect.",
+        "zh-HK": "美國調停降低了把這些教訓付諸行動的風險。基辛格穿梭外交促成1974年和1975年的協議，安排兩軍脫離接觸和以軍進一步撤退。運河在1975年重開，埃及在正式承認以色列前便得到可見的經濟回報。監察和限制駐軍的措施讓以色列實際體驗，即使軍隊撤出若干據點，仍可有安全安排。這些協議把戰場上的盤算轉化為一連串雙方均能查驗結果的步驟。",
+        "zh-CN": "美国调停降低了把这些教训付诸行动的风险。基辛格穿梭外交促成1974年和1975年的协议，安排两军脱离接触和以军进一步撤退。运河在1975年重开，埃及在正式承认以色列前便得到可见的经济回报。监察和限制驻军的措施让以色列实际体验，即使军队撤出若干据点，仍可有安全安排。这些协议把战场上的盘算转化为一连串双方均能查验结果的步骤。"
+      },
+      {
+        "en": "Sadat still had to challenge the expectation of a united Arab negotiating front. His journey to Jerusalem in November 1977 made public acceptance of Israel conceivable to an Israeli audience. At Camp David in 1978 Jimmy Carter helped Sadat and Menachem Begin distinguish the detailed Egyptian–Israeli bargain from a less definite plan for Palestinian autonomy. The March 1979 treaty exchanged peace and normal relations for phased withdrawal under security conditions. By April 1982 Israel had completed its main withdrawal, including the removal of Israeli settlements, although the small Taba boundary dispute survived.",
+        "zh-HK": "沙達仍須打破阿拉伯國家應聯合談判的期望。1977年11月他親赴耶路撒冷，讓以色列民眾看到埃及公開接納以色列的可能。1978年戴維營會議上，卡達協助沙達和比金把具體的埃以安排與較含糊的巴勒斯坦自治方案分開處理。1979年3月的和約以和平和關係正常化，交換在安全條件下分階段撤軍。到1982年4月，以色列已大致完成撤軍，也撤走以色列定居點，只有塔巴一小段邊界爭議仍待解決。",
+        "zh-CN": "萨达特仍须打破阿拉伯国家应联合谈判的期望。1977年11月他亲赴耶路撒冷，让以色列民众看到埃及公开接纳以色列的可能。1978年戴维营会议上，卡特协助萨达特和贝京把具体的埃以安排与较含糊的巴勒斯坦自治方案分开处理。1979年3月的和约以和平和关系正常化，交换在安全条件下分阶段撤军。到1982年4月，以色列已大致完成撤军，也撤走以色列定居点，只有塔巴一小段边界争议仍待解决。"
+      },
+      {
+        "en": "The failure to settle Palestinian claims alongside Sinai is instructive. Military shock alone could hardly supply agreement about representation or sovereignty. Egypt and Israel could identify the land to be returned and the state entitled to receive it. The war changed the price each was willing to pay. Leadership and mediation determined whether the new prices could be matched in an enforceable agreement.",
+        "zh-HK": "西奈問題解決時，巴勒斯坦人的訴求仍未解決，這點很有啟發性。軍事衝擊本身難以令各方就代表權或主權達成共識。埃及和以色列卻可確定要歸還哪片土地，以及由哪個國家接收。戰爭改變了雙方願付的代價，領袖抉擇與外交調停則決定新的條件能否配合，達成可以執行的協議。",
+        "zh-CN": "西奈问题解决时，巴勒斯坦人的诉求仍未解决，这点很有启发性。军事冲击本身难以令各方就代表权或主权达成共识。埃及和以色列却可确定要归还哪片土地，以及由哪个国家接收。战争改变了双方愿付的代价，领袖抉择与外交调停则决定新的条件能否配合，达成可以执行的协议。"
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "units": [
+      "europe"
+    ],
+    "question": {
+      "en": "How far did Britain and France seek the same benefits from western European integration between 1945 and 1999?",
+      "zh-HK": "1945至1999年間，英法兩國期望從西歐整合得到的好處在多大程度上相同？",
+      "zh-CN": "1945至1999年间，英法两国期望从西欧整合得到的好处在多大程度上相同？"
+    },
+    "evidence": {
+      "en": "Pair positions on post-war reconstruction, the European Coal and Steel Community, the Common Market and monetary union. Include a change of policy by each country.",
+      "zh-HK": "比較兩國對戰後重建、歐洲煤鋼共同體、共同市場和貨幣聯盟的立場。兩國均須舉出政策轉變的實例。",
+      "zh-CN": "比较两国对战后重建、欧洲煤钢共同体、共同市场和货币联盟的立场。两国均须举出政策转变的实例。"
+    },
+    "analysis": {
+      "en": "Compare aims at common dates and separate them from results. Reward an explanation of how each country’s trade patterns and concerns about Germany affected its bargaining.",
+      "zh-HK": "在相同時點比較目標，並分清目標和結果。能解釋兩國貿易模式及對德國的顧慮如何影響談判，應予肯定。",
+      "zh-CN": "在相同时点比较目标，并分清目标和结果。能解释两国贸易模式及对德国的顾虑如何影响谈判，应予肯定。"
+    },
+    "model": [
+      {
+        "en": "France and Britain both sought the recovery of trade and an influential position in a continent overshadowed by the United States and the Soviet Union. They disagreed over what common institutions could offer them. France saw opportunities to influence German industrial power and protect its farmers. Britain initially valued access to a wider world market and later sought to shape the European market from within. Their aims came closest in the drive to remove commercial barriers during the 1980s. The decision on a common currency showed how substantial their political differences remained.",
+        "zh-HK": "法國和英國都希望恢復貿易，在美蘇勢力籠罩的歐洲保持影響力。對於共同機構能帶來甚麼，兩國卻有分歧。法國視之為影響德國工業實力和保障本國農民的機會。英國起初重視通往更廣大世界市場的渠道，後來才尋求從內部塑造歐洲市場。1980年代推動消除商業壁壘時，兩國目標最為接近。共同貨幣的決定卻顯示政治分歧依然相當大。",
+        "zh-CN": "法国和英国都希望恢复贸易，在美苏势力笼罩的欧洲保持影响力。对于共同机构能带来什么，两国却有分歧。法国视之为影响德国工业实力和保障本国农民的机会。英国起初重视通往更广大世界市场的渠道，后来才寻求从内部塑造欧洲市场。1980年代推动消除商业壁垒时，两国目标最为接近。共同货币的决定却显示政治分歧依然相当大。"
+      },
+      {
+        "en": "Immediately after the war both countries needed dollars for food, machinery and raw materials. Britain and France took leading parts in organising the European response to Marshall’s offer of assistance in 1947. The Organisation for European Economic Co-operation helped them identify shortages and distribute aid. Both could benefit from restoring German output because a poor Germany could buy little from its neighbours. Cooperation at this level enabled national governments to reconstruct their economies while remaining responsible for investment and employment. It was comparatively easy to agree while the benefits took the form of additional resources.",
+        "zh-HK": "戰後初期，兩國都需要美元購買糧食、機器和原料。1947年馬歇爾提出援助，英法帶頭組織歐洲各國回應。歐洲經濟合作組織協助查明短缺和分配援助。恢復德國生產也有利兩國，因為貧困的德國難以向鄰國大量購貨。這個層次的合作讓各國政府重建經濟，同時繼續掌管投資和就業政策。當所得好處是額外資源時，各方較容易達成共識。",
+        "zh-CN": "战后初期，两国都需要美元购买粮食、机器和原料。1947年马歇尔提出援助，英法带头组织欧洲各国回应。欧洲经济合作组织协助查明短缺和分配援助。恢复德国生产也有利两国，因为贫困的德国难以向邻国大量购货。这个层次的合作让各国政府重建经济，同时继续掌管投资和就业政策。当所得好处是额外资源时，各方较容易达成共识。"
+      },
+      {
+        "en": "The Schuman proposal of 1950 raised a harder question. France had experienced repeated German invasion and needed reliable access to the coal of the Ruhr for its steel industry. Pooling coal and steel offered a way to monitor German recovery while making French industry more productive. Accepting the same supervision for France made the proposal more attractive to West Germany. Britain had recently nationalised coal. Its Labour government was reluctant to place an industry central to its domestic programme under an independent High Authority. In 1951 France joined the six founders of the coal and steel pool while Britain remained outside.",
+        "zh-HK": "1950年舒曼計劃提出更困難的問題。法國屢遭德國入侵，本國鋼鐵業又需要穩定取得魯爾煤炭。煤鋼聯營使法國既能監察德國復興，也可提高本國工業生產力。法國同樣接受監管，令建議更能吸引西德。英國剛把煤業國有化，工黨政府不願把內政綱領中的核心產業交給獨立的高級管理局監管。1951年法國成為煤鋼共同體六個創始國之一，英國則置身事外。",
+        "zh-CN": "1950年舒曼计划提出更困难的问题。法国屡遭德国入侵，本国钢铁业又需要稳定取得鲁尔煤炭。煤钢联营使法国既能监察德国复兴，也可提高本国工业生产力。法国同样接受监管，令建议更能吸引西德。英国刚把煤业国有化，工党政府不愿把内政纲领中的核心产业交给独立的高级管理局监管。1951年法国成为煤钢共同体六个创始国之一，英国则置身事外。"
+      },
+      {
+        "en": "Their trading interests diverged again over the European Economic Community. French agricultural producers stood to gain from common prices and access to German consumers. Britain imported food from Commonwealth suppliers and wished to retain freedom over its external tariffs. Helping to form the European Free Trade Association in 1960 offered tariff reductions on industrial goods without a common external tariff. But faster growth inside the Community increased the commercial cost of exclusion. Britain applied to join in 1961. De Gaulle blocked entry in 1963 and again in 1967, partly because he feared that British ties to Washington would dilute French influence.",
+        "zh-HK": "歐洲經濟共同體成立時，兩國貿易利益再次分歧。法國農戶可望從共同價格和進入德國消費市場得益。英國從英聯邦輸入糧食，希望保留自行制訂對外關稅的權力。1960年協助建立歐洲自由貿易聯盟，既能削減工業品關稅，也毋須採用共同對外關稅。然而，共同體內部增長較快，留在外面的商業代價上升。英國於1961年申請加入，戴高樂在1963年和1967年兩度阻止，部分原因是擔心英美關係會削弱法國影響力。",
+        "zh-CN": "欧洲经济共同体成立时，两国贸易利益再次分歧。法国农户可望从共同价格和进入德国消费市场得益。英国从英联邦输入粮食，希望保留自行制订对外关税的权力。1960年协助建立欧洲自由贸易联盟，既能削减工业品关税，也毋须采用共同对外关税。然而，共同体内部增长较快，留在外面的商业代价上升。英国于1961年申请加入，戴高乐在1963年和1967年两度阻止，部分原因是担心英美关系会削弱法国影响力。"
+      },
+      {
+        "en": "With de Gaulle gone, Pompidou accepted enlargement and Britain joined in 1973. Membership gave both governments a voice in the same market. Yet Britain’s relatively small agricultural sector received a limited share of spending under the Common Agricultural Policy. The budget rebate negotiated by Margaret Thatcher in 1984 reflects a recurring difference over how the benefits should be distributed. Greater agreement emerged over the Single European Act signed in 1986. British service providers wanted access to continental customers and French firms could sell to a larger market with fewer conflicting product rules.",
+        "zh-HK": "戴高樂離任後，蓬皮杜接受擴大共同體，英國於1973年加入。兩國政府從此在同一市場擁有發言權。然而，英國農業部門規模相對較小，分得的共同農業政策經費有限。戴卓爾夫人於1984年談得退還部分預算供款，反映雙方對利益如何分配屢有分歧。1986年簽署《單一歐洲法案》時，共識較大。英國服務業希望接觸歐陸顧客，法國企業則可在更大市場銷售，少受各國產品規例互相牴觸的阻礙。",
+        "zh-CN": "戴高乐离任后，蓬皮杜接受扩大共同体，英国于1973年加入。两国政府从此在同一市场拥有发言权。然而，英国农业部门规模相对较小，分得的共同农业政策经费有限。撒切尔夫人于1984年谈得退还部分预算供款，反映双方对利益如何分配屡有分歧。1986年签署《单一欧洲法案》时，共识较大。英国服务业希望接触欧陆顾客，法国企业则可在更大市场销售，少受各国产品规例互相抵触的阻碍。"
+      },
+      {
+        "en": "Monetary union revealed a deeper difference in the meaning of influence. French policy makers had often adjusted interest rates in response to German monetary policy to maintain stable exchange rates. A European central bank promised France a share in decisions previously made in Frankfurt for German needs. Britain secured an opt-out at Maastricht. Sterling’s forced departure from the Exchange Rate Mechanism in 1992 reinforced British doubts about binding national policy to European monetary commitments. France adopted the euro in 1999 while Britain retained the pound. Each government claimed to be securing influence over the economic conditions facing its citizens.",
+        "zh-HK": "貨幣聯盟更顯出兩國對影響力理解不同。為穩定匯率，法國決策者往往須因應德國貨幣政策調整利率。歐洲中央銀行讓法國有望參與以往由法蘭克福按德國需要作出的決定。英國則在《馬城條約》談判中取得不參與單一貨幣的選擇權。1992年英鎊被迫退出匯率機制，令英國更懷疑應否讓歐洲貨幣承諾約束國內政策。1999年法國採用歐元，英國保留英鎊。兩國政府都認為自己的選擇有助掌握影響國民生活的經濟條件。",
+        "zh-CN": "货币联盟更显出两国对影响力理解不同。为稳定汇率，法国决策者往往须因应德国货币政策调整利率。欧洲中央银行让法国有望参与以往由法兰克福按德国需要作出的决定。英国则在《马斯特里赫特条约》谈判中取得不参与单一货币的选择权。1992年英镑被迫退出汇率机制，令英国更怀疑应否让欧洲货币承诺约束国内政策。1999年法国采用欧元，英国保留英镑。两国政府都认为自己的选择有助掌握影响国民生活的经济条件。"
+      },
+      {
+        "en": "The countries thus shared a wide interest in prosperity, market access and the ability to shape post-war Europe. Their main disagreement concerned the circumstances in which sharing authority would increase that ability. France saw advantages in binding a powerful neighbour into common rules. Britain was more convinced of the benefits when common rules opened markets than when they allocated farm subsidies or set interest rates. Their convergence was substantial in commerce and much narrower in the exercise of political and monetary authority.",
+        "zh-HK": "兩國對繁榮、開拓市場和塑造戰後歐洲有廣泛共同利益。主要分歧在於甚麼時候分享權力能增加本國的影響力。法國看重用共同規則約束強鄰的好處。對英國而言，用共同規則開放市場，比用來分配農業補貼或釐定利率更有吸引力。因此，雙方在商業上的目標頗為接近，在運用政治和貨幣權力方面則相距較遠。",
+        "zh-CN": "两国对繁荣、开拓市场和塑造战后欧洲有广泛共同利益。主要分歧在于什么时候分享权力能增加本国的影响力。法国看重用共同规则约束强邻的好处。对英国而言，用共同规则开放市场，比用来分配农业补贴或厘定利率更有吸引力。因此，双方在商业上的目标颇为接近，在运用政治和货币权力方面则相距较远。"
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "units": [
+      "health",
+      "cuba"
+    ],
+    "question": {
+      "en": "To what extent did the Cold War promote international cooperation in science and technology between 1945 and 1991?",
+      "zh-HK": "1945至1991年間，冷戰在多大程度上促進了國際科技合作？",
+      "zh-CN": "1945至1991年间，冷战在多大程度上促进了国际科技合作？"
+    },
+    "evidence": {
+      "en": "Draw examples from nuclear regulation, space exploration and research institutions. Use both cooperation inside alliances and arrangements linking rivals, with dates on either side of détente.",
+      "zh-HK": "從核能監管、太空探索和研究機構舉例。運用同一陣營內的合作及敵對陣營之間的安排，兼顧緩和時期前後的年份。",
+      "zh-CN": "从核能监管、太空探索和研究机构举例。运用同一阵营内的合作及敌对阵营之间的安排，兼顾缓和时期前后的年份。"
+    },
+    "analysis": {
+      "en": "Separate spending on national projects from cross-border cooperation. Explain a mechanism linking rivalry to joint work and compare it with an independent motive for cooperation.",
+      "zh-HK": "分辨國家項目開支和跨國合作。解釋競爭如何促成共同工作，並與獨立於冷戰的合作動機比較。",
+      "zh-CN": "分辨国家项目开支和跨国合作。解释竞争如何促成共同工作，并与独立于冷战的合作动机比较。"
+    },
+    "model": [
+      {
+        "en": "The Cold War encouraged governments to spend heavily on laboratories, rockets and technical education. Only some of this spending produced international cooperation. To count as cooperation, governments or scientists in different countries had to share knowledge, facilities or responsibility for common rules. By that test rivalry was a powerful stimulus within alliances and gave the superpowers an urgent interest in managing nuclear danger. It was a much weaker foundation for the open exchange of research. Several of the most durable arrangements grew from costs and practical problems that scientists would have faced even without a Cold War.",
+        "zh-HK": "冷戰促使各國政府大筆投資實驗室、火箭和技術教育。只有部分開支帶來國際合作。要算得上合作，不同國家的政府或科學家須分享知識、共用設施或共同承擔制定規則的責任。按這個準則，競爭有力推動陣營內部合作，也使超級大國迫切希望控制核危險，卻較難支持公開的研究交流。若干最持久的安排源於研究成本和實際難題，即使沒有冷戰，科學家也要面對這些問題。",
+        "zh-CN": "冷战促使各国政府大笔投资实验室、火箭和技术教育。只有部分开支带来国际合作。要算得上合作，不同国家的政府或科学家须分享知识、共用设施或共同承担制定规则的责任。按这个准则，竞争有力推动阵营内部合作，也使超级大国迫切希望控制核危险，却较难支持公开的研究交流。若干最持久的安排源于研究成本和实际难题，即使没有冷战，科学家也要面对这些问题。"
+      },
+      {
+        "en": "Nuclear energy illustrates why fear could produce common rules. After the Soviet atomic test of 1949 the United States could no longer assume a lasting monopoly. Other governments wanted access to the benefits of nuclear research. Eisenhower’s Atoms for Peace address in 1953 offered a way to associate American influence with peaceful development. The International Atomic Energy Agency began work in 1957. Technical assistance could be combined with international safeguards. Countries might accept supervision more readily when membership also promised training and access to civilian applications. Superpower competition had created an incentive to offer benefits beyond the two leading states.",
+        "zh-HK": "核能說明恐懼為何可能促成共同規則。1949年蘇聯試爆原子彈後，美國已不能假設可長期壟斷核技術。其他政府也希望分享核研究帶來的好處。1953年艾森豪威爾發表「原子能和平用途」演說，提供把美國影響力與和平發展連繫起來的途徑。國際原子能機構於1957年開始運作，技術援助可配合國際保障監督。若加入機構還有培訓和民用技術方面的好處，各國較願意接受監督。超級大國競爭因而產生誘因，讓兩強以外的國家也得到好處。",
+        "zh-CN": "核能说明恐惧为何可能促成共同规则。1949年苏联试爆原子弹后，美国已不能假设可长期垄断核技术。其他政府也希望分享核研究带来的好处。1953年艾森豪威尔发表「原子能和平用途」演说，提供把美国影响力与和平发展连系起来的途径。国际原子能机构于1957年开始运作，技术援助可配合国际保障监督。若加入机构还有培训和民用技术方面的好处，各国较愿意接受监督。超级大国竞争因而产生诱因，让两强以外的国家也得到好处。"
+      },
+      {
+        "en": "The danger of direct confrontation supplied another motive. After the Cuban Missile Crisis, the United States, Soviet Union and Britain signed the Partial Test Ban Treaty in 1963. They could agree to prohibit tests in the atmosphere, outer space and under water while disagreeing over the verification of a ban underground. The Non-Proliferation Treaty opened for signature in 1968 and entered into force in 1970. It linked restrictions on acquiring weapons with access to peaceful uses and a commitment to pursue disarmament negotiations. These bargains show real cooperation across the divide. The survival of unequal obligations and continuing weapons programmes also shows how carefully each side guarded its advantage.",
+        "zh-HK": "直接對抗的危險提供另一動機。古巴導彈危機後，美蘇英三國在1963年簽署《部分禁止核試條約》。各國能同意禁止在大氣層、外太空和水下核試，對如何核查地下試驗禁令卻仍有分歧。《不擴散核武器條約》在1968年開放簽署，1970年生效，把限制取得核武器、享有和平用途和承諾推進裁軍談判連繫起來。這些協議顯示兩大陣營確有合作，但各國承擔的義務不平等，武器計劃也沒有停止，反映雙方小心維護本身優勢。",
+        "zh-CN": "直接对抗的危险提供另一动机。古巴导弹危机后，美苏英三国在1963年签署《部分禁止核试条约》。各国能同意禁止在大气层、外太空和水下核试，对如何核查地下试验禁令却仍有分歧。《不扩散核武器条约》在1968年开放签署，1970年生效，把限制取得核武器、享有和平用途和承诺推进裁军谈判连系起来。这些协议显示两大阵营确有合作，但各国承担的义务不平等，武器计划也没有停止，反映双方小心维护本身优势。"
+      },
+      {
+        "en": "The space race provides a useful contrast. Sputnik in 1957 and the American Moon landing in 1969 demonstrated what rivalry could achieve in national programmes. Neither event by itself established joint control of exploration. The two powers competed for prestige, and technology associated with military capabilities was sensitive. Within each camp, however, governments could share the rewards of association with a leader. Through the Soviet Intercosmos programme, for example, a Czechoslovak cosmonaut joined a Soviet mission in 1978. A country unable to finance an independent crewed programme could participate through an alliance.",
+        "zh-HK": "太空競賽可供對照。1957年蘇聯人造衞星升空和1969年美國登月，證明競爭可令各國的太空計劃取得重大成就。這兩件事本身都沒有令各國共同掌管探索工作。兩強爭奪聲望，關乎軍事能力的技術又相當敏感。然而在各自陣營內，各國政府可以分享與領導大國合作的成果。例如透過蘇聯的國際宇宙計劃，捷克斯洛伐克太空人在1978年參加蘇聯太空任務。無力獨立負擔載人計劃的國家，便可透過同盟參與。",
+        "zh-CN": "太空竞赛可供对照。1957年苏联人造卫星升空和1969年美国登月，证明竞争可令各国的太空计划取得重大成就。这两件事本身都没有令各国共同掌管探索工作。两强争夺声望，关乎军事能力的技术又相当敏感。然而在各自阵营内，各国政府可以分享与领导大国合作的成果。例如透过苏联的国际宇宙计划，捷克斯洛伐克宇航员在1978年参加苏联太空任务。无力独立负担载人计划的国家，便可透过同盟参与。"
+      },
+      {
+        "en": "Cooperation across the camps became more visible during détente. The Apollo–Soyuz mission of 1975 required shared procedures, compatible equipment and training in each other’s language. Its public handshake served both governments because each wished to demonstrate the possibility of peaceful relations. The political benefit supported years of joint preparation. Yet the meeting yielded no regular programme of joint crewed flights before 1991. The deterioration of relations after the Soviet intervention in Afghanistan in 1979 made further highly visible collaboration harder to justify. A partnership valued for its diplomatic signal was vulnerable to a change in that signal’s value.",
+        "zh-HK": "緩和時期，跨陣營合作更受注目。1975年阿波羅與聯盟聯合任務需要共同程序、兼容設備和對方語言的訓練。公開握手符合兩國政府利益，因為雙方都希望展示和平相處的可能。這種政治利益支持了多年的共同準備。然而，在1991年前，這次會面並未發展成定期聯合載人飛行計劃。1979年蘇聯干預阿富汗後關係惡化，再進行矚目的合作便更難向國內交代。靠外交象徵價值維繫的夥伴關係，也容易因這種價值改變而受損。",
+        "zh-CN": "缓和时期，跨阵营合作更受注目。1975年阿波罗与联盟联合任务需要共同程序、兼容设备和对方语言的训练。公开握手符合两国政府利益，因为双方都希望展示和平相处的可能。这种政治利益支持了多年的共同准备。然而，在1991年前，这次会面并未发展成定期联合载人飞行计划。1979年苏联干预阿富汗后关系恶化，再进行瞩目的合作便更难向国内交代。靠外交象征价值维系的伙伴关系，也容易因这种价值改变而受损。"
+      },
+      {
+        "en": "European particle physics developed on a different basis. The founders of CERN in 1954 wanted Europe to retain capable scientists and recover research capacity after the war. Competition with American laboratories mattered, but the United States was also the leading ally of many participants. Pooling the expense of large instruments and bringing specialists together gave independent reasons for cooperation. By 1989 the movement of researchers through CERN had created a practical problem of preserving information. Berners-Lee’s proposal for the Web addressed that problem. Shared research itself had created a reason for further technical innovation.",
+        "zh-HK": "歐洲粒子物理研究的基礎有所不同。1954年歐洲核子研究組織的創辦者希望歐洲留住人才，恢復戰後研究能力。與美國實驗室競爭固然重要，美國卻也是許多參與國的主要盟友。分擔大型儀器費用、匯聚專家，本身已是充分的合作理由。到1989年，研究人員頻繁進出該組織，造成保存資訊的實際難題。伯納斯李的萬維網建議正要處理這個問題。共同研究本身又產生進一步技術創新的需要。",
+        "zh-CN": "欧洲粒子物理研究的基础有所不同。1954年欧洲核子研究组织的创办者希望欧洲留住人才，恢复战后研究能力。与美国实验室竞争固然重要，美国却也是许多参与国的主要盟友。分担大型仪器费用、汇聚专家，本身已是充分的合作理由。到1989年，研究人员频繁进出该组织，造成保存信息的实际难题。伯纳斯-李的万维网建议正要处理这个问题。共同研究本身又产生进一步技术创新的需要。"
+      },
+      {
+        "en": "Cold War rivalry consequently deserves substantial credit for the urgency of regulation and for selected projects within alliances. Its effect on cooperation between rivals depended on whether both could gain security or prestige together. Where secrecy offered a greater advantage it obstructed exchange. The continuing value of shared facilities and common research problems provided a steadier basis for scientific cooperation across the period.",
+        "zh-HK": "因此，冷戰競爭對促使各國急於訂立監管制度和推動部分陣營內項目，確有重大作用。至於敵對國家能否合作，則要視乎雙方能否同時增進安全或聲望。保密較為有利時，競爭反而妨礙交流。綜觀全期，共用設施的持續價值和共同的研究難題，為國際科學合作提供了較穩定的基礎。",
+        "zh-CN": "因此，冷战竞争对促使各国急于订立监管制度和推动部分阵营内项目，确有重大作用。至于敌对国家能否合作，则要视乎双方能否同时增进安全或声望。保密较为有利时，竞争反而妨碍交流。综观全期，共用设施的持续价值和共同的研究难题，为国际科学合作提供了较稳定的基础。"
+      }
+    ]
   }
 ]

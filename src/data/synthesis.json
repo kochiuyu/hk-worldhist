@@ -2242,5 +2242,318 @@
       "zh-HK": "科學知識收窄可信選擇範圍。政治共識更影響落實，尤其當資源須送到公共服務最薄弱之處。",
       "zh-CN": "科学知识收窄可信选择范围。政治共识更影响落实，尤其当资源须送到公共服务最薄弱之处。"
     }
+  },
+  {
+    "id": "s74",
+    "refs": [
+      "civic-2",
+      "civic-3",
+      "housing-5",
+      "civic-4",
+      "civic-5"
+    ],
+    "cases": true,
+    "question": {
+      "en": "“A stronger sense of belonging mattered more to Hong Kong’s rulers than widening political representation.” Assess the period 1945–1997.",
+      "zh-HK": "「對香港管治者而言，加強歸屬感比擴大政治代表性更重要。」試評價1945至1997年的情況。",
+      "zh-CN": "「对香港管治者而言，加强归属感比扩大政治代表性更重要。」试评价1945至1997年的情况。"
+    },
+    "opening": {
+      "en": "The restoration of colonial administration and the fight over police accountability suggest that governments first sought acceptance of their authority. Participation remained selective, although changes in representation eventually acquired independent constitutional significance.",
+      "zh-HK": "恢復殖民地管治和警隊問責之爭，顯示政府首先尋求市民接受其權威。參與仍有選擇性，但代表制度的轉變後來也具有獨立的憲制意義。",
+      "zh-CN": "恢复殖民地管治和警队问责之争，显示政府首先寻求市民接受其权威。参与仍有选择性，但代表制度的转变后来也具有独立的宪制意义。"
+    },
+    "transition": {
+      "en": "An invitation to participate can mean joining a public festival or choosing someone empowered to scrutinise legislation. Compare who set the agenda in each case and whose decision survived the event.",
+      "zh-HK": "參與既可指投身公共節慶，也可指選出有權審議法例的人。比較各例中誰決定議程，誰的決定在活動後仍有持久效力。",
+      "zh-CN": "参与既可指投身公共节庆，也可指选出有权审议法例的人。比较各例中谁决定议程，谁的决定在活动后仍有持久效力。"
+    },
+    "conclusion": {
+      "en": "Building attachment extended further into daily life than sharing legislative power. Indirect elections nevertheless changed the route by which some voices reached government. The legal continuity arranged for 1997 also shows that stability could matter separately from either aim.",
+      "zh-HK": "建立歸屬感比分享立法權更深入日常生活。間接選舉仍改變了部分聲音進入政府的途徑。1997年的法律延續安排又顯示，維持穩定可獨立於兩個目標而受到重視。",
+      "zh-CN": "建立归属感比分享立法权更深入日常生活。间接选举仍改变了部分声音进入政府的途径。1997年的法律延续安排又显示，维持稳定可独立于两个目标而受到重视。"
+    }
+  },
+  {
+    "id": "s75",
+    "refs": [
+      "republic-1",
+      "republic-2",
+      "republic-4",
+      "mao-1",
+      "mao-3",
+      "mao-5"
+    ],
+    "cases": true,
+    "question": {
+      "en": "How far did formal rules determine who could influence government and public institutions in China from 1901 to 1978?",
+      "zh-HK": "1901至1978年間，正式規則在多大程度上決定誰能影響中國政府和公共機構？",
+      "zh-CN": "1901至1978年间，正式规则在多大程度上决定谁能影响中国政府和公共机构？"
+    },
+    "opening": {
+      "en": "A timetable for constitutional government, rules for appointing ministers and criteria for entering university all promised access on stated terms. Their effects depended heavily on who could enforce them and who controlled the resources required to participate.",
+      "zh-HK": "立憲時間表、任命閣員的規則和大學入學準則，都列明了參與條件。實效卻大大取決於誰能執行規則，誰掌握參與所需的資源。",
+      "zh-CN": "立宪时间表、任命阁员的规则和大学入学准则，都列明了参与条件。实效却大大取决于谁能执行规则，谁掌握参与所需的资源。"
+    },
+    "transition": {
+      "en": "Before 1949 the weakness of central enforcement often limited reform. A more organised party-state could enforce rules much more widely, yet it could also change the value of a qualification or the consequences of criticism very quickly.",
+      "zh-HK": "1949年前中央執行力不足往往限制改革。組織更嚴密的黨國體制能更廣泛執行規則，卻也能迅速改變學歷的價值或批評政府的後果。",
+      "zh-CN": "1949年前中央执行力不足往往限制改革。组织更严密的党国体制能更广泛执行规则，却也能迅速改变学历的价值或批评政府的后果。"
+    },
+    "conclusion": {
+      "en": "Formal rules mattered most where institutions could apply them repeatedly, as examinations allowed. Control of appointments and of the boundaries of acceptable debate usually mattered more when political authority itself was at stake.",
+      "zh-HK": "機構能反覆執行規則時，正式制度作用最大，考試便是一例。當政治權威本身受到挑戰，掌握任命權和界定言論界限的權力通常更重要。",
+      "zh-CN": "机构能反复执行规则时，正式制度作用最大，考试便是一例。当政治权威本身受到挑战，掌握任命权和界定言论界限的权力通常更重要。"
+    }
+  },
+  {
+    "id": "s76",
+    "refs": [
+      "mao-2",
+      "mao-4",
+      "reform-2",
+      "reform-4",
+      "reform-3"
+    ],
+    "cases": true,
+    "question": {
+      "en": "How did decisions about prices and supplies connect China’s rural and industrial development between 1953 and 2000?",
+      "zh-HK": "1953至2000年間，有關價格與供應的決定如何把中國農村和工業發展連繫起來？",
+      "zh-CN": "1953至2000年间，有关价格与供应的决定如何把中国农村和工业发展连系起来？"
+    },
+    "opening": {
+      "en": "Industry drew food, raw materials and savings from rural production. Its growth therefore depended on leaving farmers sufficient reason and capacity to maintain supply. Two periods of rapid change reveal the cost of ignoring this dependence.",
+      "zh-HK": "工業從農村生產取得糧食、原料和積累資金。工業增長因此有賴農民有足夠誘因和能力維持供應。兩段急速變化的時期顯示忽略這種依賴的代價。",
+      "zh-CN": "工业从农村生产取得粮食、原料和积累资金。工业增长因此有赖农民有足够诱因和能力维持供应。两段急速变化的时期显示忽略这种依赖的代价。"
+    },
+    "transition": {
+      "en": "After 1978 higher returns and greater control over production became tools for managing scarcity. Yet the distribution of gains still depended on access to the official quota, a buyer and a transport network.",
+      "zh-HK": "1978年後，提高回報和擴大生產自主權成為應付短缺的辦法。得益如何分配仍視乎能否取得計劃配額、找到買家和利用交通網絡。",
+      "zh-CN": "1978年后，提高回报和扩大生产自主权成为应付短缺的办法。得益如何分配仍视乎能否取得计划配额、找到买家和利用交通网络。"
+    },
+    "conclusion": {
+      "en": "The earlier system mobilised resources quickly but could conceal shortages. Later arrangements gave producers more useful information about demand, while unequal access to controlled prices and coastal markets shifted the sources of inequality.",
+      "zh-HK": "早期制度能迅速動員資源，卻可掩蓋短缺。後來的安排使生產者得到更多有用的需求資訊，取得管制價格和沿海市場的機會不均，又改變了不平等的來源。",
+      "zh-CN": "早期制度能迅速动员资源，却可掩盖短缺。后来的安排使生产者得到更多有用的需求信息，取得管制价格和沿海市场的机会不均，又改变了不平等的来源。"
+    }
+  },
+  {
+    "id": "s77",
+    "refs": [
+      "japan-1",
+      "japan-4",
+      "japan-5",
+      "growth-1",
+      "growth-2",
+      "growth-5"
+    ],
+    "cases": true,
+    "question": {
+      "en": "Did the defeat of 1945 transform the relationship between ordinary Japanese people and the state up to the end of the twentieth century?",
+      "zh-HK": "1945年的戰敗是否從根本上改變了日本平民與國家的關係？試論至二十世紀末。",
+      "zh-CN": "1945年的战败是否从根本上改变了日本平民与国家的关系？试论至二十世纪末。"
+    },
+    "opening": {
+      "en": "Pre-war Japan already had vigorous public politics. The issue is whether participation enabled citizens to restrain officials, especially when national aims conflicted with the security of households or the claims of victims.",
+      "zh-HK": "戰前日本已有活躍的公共政治。問題在於當國家目標與家庭保障或受害者訴求衝突時，參與能否令市民約束官員。",
+      "zh-CN": "战前日本已有活跃的公共政治。问题在于当国家目标与家庭保障或受害者诉求冲突时，参与能否令市民约束官员。"
+    },
+    "transition": {
+      "en": "Wartime mobilisation made extraordinary demands on households. After defeat changes in property and jurisdiction gave some citizens more independence, but the meaning of accountability also had to be negotiated with communities affected by empire and war.",
+      "zh-HK": "戰時動員向家庭提出極大要求。戰敗後產權和管轄權改變，部分國民較能自主，問責的意義卻也須與受帝國統治和戰爭影響的群體協商。",
+      "zh-CN": "战时动员向家庭提出极大要求。战败后产权和管辖权改变，部分国民较能自主，问责的意义却也须与受帝国统治和战争影响的群体协商。"
+    },
+    "conclusion": {
+      "en": "The break was greatest where occupation reform altered the material basis of dependence. People in Okinawa and survivors seeking redress encountered much longer continuities in the power of governments to define which claims they would recognise.",
+      "zh-HK": "佔領改革改變依附關係的物質基礎之處，轉變最大。沖繩居民和要求補償的倖存者則面對較長久的延續，政府仍可決定承認哪些訴求。",
+      "zh-CN": "占领改革改变依附关系的物质基础之处，转变最大。冲绳居民和要求补偿的幸存者则面对较长久的延续，政府仍可决定承认哪些诉求。"
+    }
+  },
+  {
+    "id": "s78",
+    "refs": [
+      "july-3",
+      "july-4",
+      "july-5",
+      "versailles-3",
+      "versailles-5"
+    ],
+    "cases": true,
+    "question": {
+      "en": "How far did the methods of managing an international crisis change between 1911 and 1936?",
+      "zh-HK": "1911至1936年間，處理國際危機的方法有多大轉變？",
+      "zh-CN": "1911至1936年间，处理国际危机的方法有多大转变？"
+    },
+    "opening": {
+      "en": "After 1919 international machinery made it easier to call for an inquiry, a withdrawal or collective pressure. To judge how far practice changed, compare what happened when restraint carried serious economic or strategic costs.",
+      "zh-HK": "1919年後，國際機制使各方較易要求調查、撤軍或集體施壓。要判斷實際變化，須比較克制會帶來重大經濟或戰略代價時，各國怎樣行動。",
+      "zh-CN": "1919年后，国际机制使各方较易要求调查、撤军或集体施压。要判断实际变化，须比较克制会带来重大经济或战略代价时，各国怎样行动。"
+    },
+    "transition": {
+      "en": "Pre-war diplomacy could already convene ambassadors and bargain over frontiers. Its limits appear most clearly under a deadline. Did a standing organisation make it easier to gain time and bring pressure to bear impartially?",
+      "zh-HK": "戰前外交已可召集大使和商議邊界。限期逼近時，這套做法的局限最明顯。常設組織是否更容易爭取時間和公正施壓？",
+      "zh-CN": "战前外交已可召集大使和商议边界。限期逼近时，这套做法的局限最明显。常设组织是否更容易争取时间和公正施压？"
+    },
+    "conclusion": {
+      "en": "The Greek frontier shows a real procedural gain. Where enforcing a decision might mean a naval confrontation, governments still weighed their alliances and vulnerabilities much as they had during the Moroccan crisis. The change in methods exceeded the change in willingness to act.",
+      "zh-HK": "希臘邊境事件顯示程序確有改善。但若執行決定可能引發海軍對峙，各國仍像摩洛哥危機時一樣衡量結盟關係和自身弱點。處理方法的轉變大於行動意願的轉變。",
+      "zh-CN": "希腊边境事件显示程序确有改善。但若执行决定可能引发海军对峙，各国仍像摩洛哥危机时一样衡量结盟关系和自身弱点。处理方法的转变大于行动意愿的转变。"
+    }
+  },
+  {
+    "id": "s79",
+    "refs": [
+      "versailles-2",
+      "versailles-4",
+      "versailles-5",
+      "wars-1",
+      "wars-2",
+      "wars-3"
+    ],
+    "cases": true,
+    "question": {
+      "en": "Compare the political importance of organising supplies during the world wars with the importance of controlling resources between the wars.",
+      "zh-HK": "比較兩次世界大戰期間安排補給的政治重要性，與兩戰之間控制資源的政治重要性。",
+      "zh-CN": "比较两次世界大战期间安排补给的政治重要性，与两战之间控制资源的政治重要性。"
+    },
+    "opening": {
+      "en": "In peacetime governments could lose legitimacy when they failed to stabilise prices and employment. They could also try to influence another state by threatening access to essential goods. In wartime the same concern with scarcity extended to the survival of states.",
+      "zh-HK": "和平時期，政府未能穩定物價和就業便可能喪失認受性，也可威脅截斷必需品供應來影響別國。戰時同樣要面對資源短缺，影響卻可涉及國家存亡。",
+      "zh-CN": "和平时期，政府未能稳定物价和就业便可能丧失认受性，也可威胁截断必需品供应来影响别国。战时同样要面对资源短缺，影响却可涉及国家存亡。"
+    },
+    "transition": {
+      "en": "Economic weakness altered the range of choices open to political leaders, although elections and diplomatic decisions mediated its impact. Wartime examples make it possible to trace the shorter chain from a disrupted delivery or message to military and political consequences.",
+      "zh-HK": "經濟弱點改變政治領袖的選擇範圍，影響仍須透過選舉和外交決定發揮。戰時例子則能追溯物資或信息傳遞中斷如何在較短時間內引起軍事和政治後果。",
+      "zh-CN": "经济弱点改变政治领袖的选择范围，影响仍须透过选举和外交决定发挥。战时例子则能追溯物资或信息传递中断如何在较短时间内引起军事和政治后果。"
+    },
+    "conclusion": {
+      "en": "The clearest political consequence of disrupted supply was the challenge to imperial authority over bread. Between the wars scarcity made governments vulnerable too, but the choice to appoint a chancellor or exclude oil from sanctions depended more directly on political calculation.",
+      "zh-HK": "補給受阻最明顯的政治後果，是麵包問題引起對帝國權威的挑戰。兩戰之間短缺也使政府脆弱，但任命總理或把石油剔出制裁範圍，更直接取決於政治盤算。",
+      "zh-CN": "补给受阻最明显的政治后果，是面包问题引起对帝国权威的挑战。两战之间短缺也使政府脆弱，但任命总理或把石油剔出制裁范围，更直接取决于政治盘算。"
+    }
+  },
+  {
+    "id": "s80",
+    "refs": [
+      "cuba-1",
+      "cuba-3",
+      "cuba-4",
+      "europe-1",
+      "europe-2"
+    ],
+    "cases": true,
+    "question": {
+      "en": "How far did governments on opposite sides of the Cold War use European economic and military arrangements to reassure their own allies?",
+      "zh-HK": "冷戰對立雙方的政府在多大程度上利用歐洲經濟和軍事安排安撫各自盟友？",
+      "zh-CN": "冷战对立双方的政府在多大程度上利用欧洲经济和军事安排安抚各自盟友？"
+    },
+    "opening": {
+      "en": "Reassurance required observable commitments. A visible supply line or a place in a common organisation might give allies confidence. A private bargain could protect them from war while leaving doubts about their influence.",
+      "zh-HK": "安撫盟友需要看得見的承諾。穩定的補給線或共同組織的席位可增強信心。私下交易或能保護盟友免受戰火，卻令盟友懷疑自身影響力。",
+      "zh-CN": "安抚盟友需要看得见的承诺。稳定的补给线或共同组织的席位可增强信心。私下交易或能保护盟友免受战火，却令盟友怀疑自身影响力。"
+    },
+    "transition": {
+      "en": "The Berlin and Turkish examples show how far Washington worried about appearances. Soviet support for European stability and Western efforts to organise trade and defence also served purposes beyond immediate reassurance.",
+      "zh-HK": "柏林和土耳其的例子顯示華盛頓十分在意外間觀感。蘇聯支持穩定歐洲，以及西方組織貿易和防務的努力，都另有超出即時安撫需要的目的。",
+      "zh-CN": "柏林和土耳其的例子显示华盛顿十分在意外间观感。苏联支持稳定欧洲，以及西方组织贸易和防务的努力，都另有超出即时安抚需要的目的。"
+    },
+    "conclusion": {
+      "en": "Reassurance explains the visibility of support in Berlin and the secrecy over Turkey better than it explains the full range of European cooperation. Commercial recovery, the German question and preserving the territorial settlement supplied independent motives.",
+      "zh-HK": "安撫盟友很能解釋為何公開支援柏林、秘密處理土耳其問題，卻較難解釋歐洲合作的全部範圍。恢復貿易、處理德國問題和維持領土安排，都是獨立動機。",
+      "zh-CN": "安抚盟友很能解释为何公开支援柏林、秘密处理土耳其问题，却较难解释欧洲合作的全部范围。恢复贸易、处理德国问题和维持领土安排，都是独立动机。"
+    }
+  },
+  {
+    "id": "s81",
+    "refs": [
+      "middle-2",
+      "middle-4",
+      "middle-5",
+      "balkans-2",
+      "balkans-4"
+    ],
+    "cases": true,
+    "question": {
+      "en": "Compare the value of internationally recognised boundaries in settling disputes in the Middle East and the Balkans up to 2000.",
+      "zh-HK": "試比較截至2000年，國際承認的邊界對解決中東和巴爾幹爭端的作用。",
+      "zh-CN": "试比较截至2000年，国际承认的边界对解决中东和巴尔干争端的作用。"
+    },
+    "opening": {
+      "en": "A line accepted by governments can supply a standard for arbitration. Its practical value to a displaced family depends on who controls crossings, whether local officials recognise property rights and how safely people can return.",
+      "zh-HK": "政府接受的界線可作仲裁標準。對流離失所的家庭而言，界線的實際價值視乎誰控制過境、地方官員是否承認產權，以及居民能否安全回鄉。",
+      "zh-CN": "政府接受的界线可作仲裁标准。对流离失所的家庭而言，界线的实际价值视乎谁控制过境、地方官员是否承认产权，以及居民能否安全回乡。"
+    },
+    "transition": {
+      "en": "Taba shows what a boundary could settle when the two parties agreed on the underlying rule. The West Bank and the former Yugoslavia reveal the additional problems that arise when control of daily movement is divided or contested.",
+      "zh-HK": "塔巴顯示雙方同意基本原則時，邊界可解決哪些問題。約旦河西岸和前南斯拉夫則顯示日常通行的控制權分散或受爭議時出現的額外難題。",
+      "zh-CN": "塔巴显示双方同意基本原则时，边界可解决哪些问题。约旦河西岸和前南斯拉夫则显示日常通行的控制权分散或受争议时出现的额外难题。"
+    },
+    "conclusion": {
+      "en": "Recognition proved more effective in resolving rival claims by states than in reversing displacement. Administrative cooperation and enforcement could give a boundary practical effect. Even then, possession of a home and willingness to live in it remained different outcomes.",
+      "zh-HK": "國際承認對解決國家間的權利爭議，較對扭轉人口流離失所有效。行政合作和執行能使界線發揮實際作用。即使如此，取回住房與願意入住仍屬兩回事。",
+      "zh-CN": "国际承认对解决国家间的权利争议，较对扭转人口流离失所有效。行政合作和执行能使界线发挥实际作用。即使如此，取回住房与愿意入住仍属两回事。"
+    }
+  },
+  {
+    "id": "s82",
+    "refs": [
+      "africa-1",
+      "africa-2",
+      "africa-3",
+      "africa-4",
+      "africa-5"
+    ],
+    "cases": true,
+    "question": {
+      "en": "“The most effective challenges to apartheid began in everyday economic life.” Assess this judgement for South Africa between 1950 and 2000.",
+      "zh-HK": "「對種族隔離制度最有效的挑戰源於日常經濟生活。」試就1950至2000年的南非評價此說。",
+      "zh-CN": "「对种族隔离制度最有效的挑战源于日常经济生活。」试就1950至2000年的南非评价此说。"
+    },
+    "opening": {
+      "en": "Apartheid shaped where people lived, cared for relatives and earned a wage. These intrusions supplied grievances around which organisers could reach beyond an existing party membership. Their effectiveness changed as resistance began to impose financial costs on employers and lenders.",
+      "zh-HK": "種族隔離決定人們住在哪裏、怎樣照料家人和賺取工資。組織者能圍繞這些不滿接觸政黨原有成員以外的人。抗爭開始令僱主和貸款人承受金錢損失時，成效也有轉變。",
+      "zh-CN": "种族隔离决定人们住在哪里、怎样照料家人和赚取工资。组织者能围绕这些不满接触政党原有成员以外的人。抗争开始令雇主和贷款人承受金钱损失时，成效也有转变。"
+    },
+    "transition": {
+      "en": "A grievance can explain participation without explaining success. Compare the pressure workers and creditors could exert with the different question of how far victims could secure justice once negotiations had transformed political rights.",
+      "zh-HK": "不滿可解釋為何參與，卻未必能解釋成功。試比較工人和債權人能施加的壓力，再考慮談判改變政治權利後，受害人能在多大程度上討回公道。",
+      "zh-CN": "不满可解释为何参与，却未必能解释成功。试比较工人和债权人能施加的压力，再考虑谈判改变政治权利后，受害人能在多大程度上讨回公道。"
+    },
+    "conclusion": {
+      "en": "Economic life was central to the breadth and persistence of resistance. The connection between local protest and financial pressure made concessions more attractive to powerful interests. Decisions on amnesty remind us that political compromise and moral argument set their own limits on change.",
+      "zh-HK": "經濟生活是反抗廣泛而持久的重要基礎。地方抗議與金融壓力互相作用，使有勢力的人士更願接受讓步。特赦決定提醒我們，政治妥協和道德爭論也界定了轉變的限度。",
+      "zh-CN": "经济生活是反抗广泛而持久的重要基础。地方抗议与金融压力互相作用，使有势力的人士更愿接受让步。特赦决定提醒我们，政治妥协和道德争论也界定了转变的限度。"
+    }
+  },
+  {
+    "id": "s83",
+    "refs": [
+      "planet-2",
+      "planet-4",
+      "planet-5",
+      "health-1",
+      "health-2"
+    ],
+    "cases": true,
+    "question": {
+      "en": "How far did international development and health programmes depend on sustained local funding rather than a single technical advance in the second half of the twentieth century?",
+      "zh-HK": "二十世紀後半葉，國際發展和衞生計劃的成效在多大程度上取決於持續的地方經費而非單一技術突破？",
+      "zh-CN": "二十世纪后半叶，国际发展和卫生计划的成效在多大程度上取决于持续的地方经费而非单一技术突破？"
+    },
+    "opening": {
+      "en": "An improved crop or a safer substitute could open a new possibility. Success required somebody to pay the recurring costs of reaching farmers, factories or patients. The financing of adoption connects problems usually studied in separate chapters.",
+      "zh-HK": "改良作物或較安全的替代品開啟新可能。要見成效，必須有人持續支付把成果帶給農民、工廠或病人的費用。普及技術所需的資金，把常分章研習的問題連在一起。",
+      "zh-CN": "改良作物或较安全的替代品开启新可能。要见成效，必须有人持续支付把成果带给农民、工厂或病人的费用。普及技术所需的资金，把常分章研习的问题连在一起。"
+    },
+    "transition": {
+      "en": "The cost of changing equipment could be shared internationally. Compare the incentives built into environmental agreements with the difficulty of keeping staff and donors committed to health services over many years.",
+      "zh-HK": "更換設備的費用可由國際社會分擔。比較環境協議內的誘因與長年維持衞生服務人手和捐助者支持的困難。",
+      "zh-CN": "更换设备的费用可由国际社会分担。比较环境协议内的诱因与长年维持卫生服务人手和捐助者支持的困难。"
+    },
+    "conclusion": {
+      "en": "The need for continuing support was more general than the need for any particular invention. Yet local budgets were only part of the answer. International finance and the rules governing who could benefit determined whether poorer regions could take advantage of a technical improvement.",
+      "zh-HK": "持續支援的需要比任何單項發明更普遍。但地方預算只解決部分問題，國際資金和規定誰能受惠的制度才決定較貧困地區能否善用技術改進。",
+      "zh-CN": "持续支援的需要比任何单项发明更普遍。但地方预算只解决部分问题，国际资金和规定谁能受惠的制度才决定较贫困地区能否善用技术改进。"
+    }
   }
 ]

@@ -4025,5 +4025,1365 @@
       "zh-HK": "三名男子在徽號下合照，展示紀念品。",
       "zh-CN": "三名男子在徽号下合照，展示纪念品。"
     }
+  },
+  {
+    "id": "civic-evidence",
+    "unit": "civic",
+    "grade": "s4",
+    "title": {
+      "en": "Public confidence after the 1967 disturbances",
+      "zh-HK": "1967年暴動後的公眾信心",
+      "zh-CN": "1967年暴动后的公众信心"
+    },
+    "picture": "atlas/civic-2.jpg",
+    "map": "case-civic",
+    "citation": {
+      "en": "ICAC institutional history, on Peter Godber’s escape and the public response in 1973.",
+      "zh-HK": "廉政公署官方歷史，記述1973年葛栢潛逃與公眾反應。",
+      "zh-CN": "廉政公署官方历史，记述1973年葛柏潜逃与公众反应。"
+    },
+    "url": "https://www.icac.org.hk/en/about/history/index.html",
+    "document": {
+      "en": "A senior police officer under investigation left Hong Kong. Students organised a rally in Victoria Park. They demanded his extradition for trial. An inquiry subsequently reported that people wanted an investigator independent of the police.",
+      "zh-HK": "一名正受調查的高級警官離港。學生在維多利亞公園集會，要求引渡他回港受審。其後調查委員會報告指出，社會人士希望由獨立於警隊的機構調查貪污。",
+      "zh-CN": "一名正受调查的高级警官离港。学生在维多利亚公园集会，要求引渡他回港受审。其后调查委员会报告指出，社会人士希望由独立于警队的机构调查贪污。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What impression of political unity did the publisher of A seek to create? Explain from two features.",
+          "zh-HK": "資料A的刊登者想營造甚麼政治團結的印象？據兩項特徵解釋。",
+          "zh-CN": "资料A的刊登者想营造什么政治团结的印象？据两项特征解释。"
+        },
+        "model": {
+          "en": "A invites readers to see a disciplined movement sharing a political creed. Arms rise together across the hall, suggesting concerted action. The prominent appeal to Mao’s thought gives the gathering a single ideological focus above the speakers.",
+          "zh-HK": "A使讀者覺得運動紀律嚴明，參與者信念一致。會場內手臂齊舉，顯得行動一致。講者上方的標語突出毛澤東思想，為集會提供單一思想焦點。",
+          "zh-CN": "A使读者觉得运动纪律严明，参与者信念一致。会场内手臂齐举，显得行动一致。讲者上方的标语突出毛泽东思想，为集会提供单一思想焦点。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify the intended impression.",
+              "zh-HK": "指出擬營造的印象。",
+              "zh-CN": "指出拟营造的印象。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Connect the gesture and the banner separately to that impression.",
+              "zh-HK": "分別以舉手動作和橫額解釋該印象。",
+              "zh-CN": "分别以举手动作和横额解释该印象。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Can A and C establish that protesters in the two years shared political aims? Explain a similarity and a limit.",
+          "zh-HK": "A和C能否證明兩年的抗爭者政治目標相同？試解釋一項相似之處和一項局限。",
+          "zh-CN": "A和C能否证明两年的抗争者政治目标相同？试解释一项相似之处和一项局限。"
+        },
+        "model": {
+          "en": "Both present collective action as a way to challenge authority, through a committee meeting in A and a student rally in C. A associates solidarity with Mao. C reports calls for extradition and an independent investigator, demands compatible with continued colonial administration. The methods overlap, but C gives no evidence that the students shared the committee’s ideology.",
+          "zh-HK": "兩者都以集體行動挑戰當權者，A有委員會集會，C有學生集會。A把團結與毛澤東相連。C要求引渡和獨立調查，這些要求可在殖民統治下實現。手法相近，C卻沒有證據顯示學生認同委員會的意識形態。",
+          "zh-CN": "两者都以集体行动挑战当权者，A有委员会集会，C有学生集会。A把团结与毛泽东相连。C要求引渡和独立调查，这些要求可在殖民统治下实现。手法相近，C却没有证据显示学生认同委员会的意识形态。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Compare the means of mobilisation with evidence from both.",
+              "zh-HK": "引兩則資料比較動員手法。",
+              "zh-CN": "引两则资料比较动员手法。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain why distinct demands limit the inference.",
+              "zh-HK": "說明訴求不同如何限制推論。",
+              "zh-CN": "说明诉求不同如何限制推论。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Street pressure was the main cause of government reform in Hong Kong between 1967 and 1974.” Assess with A–C and your own knowledge.",
+          "zh-HK": "「街頭壓力是1967至1974年間香港政府改革的主因。」試據A至C及所知評價此說。",
+          "zh-CN": "「街头压力是1967至1974年间香港政府改革的主因。」试据A至C及所知评价此说。"
+        },
+        "model": {
+          "en": "Pressure best explains the urgency of rebuilding trust, though administrative weaknesses shaped the remedies. A shows organised ideological opposition. B places industrial San Po Kong, the frontier at Sha Tau Kok and government offices in Central in different settings. A single hall could hardly represent reactions across them. In 1967 a factory dispute widened into confrontation, but bomb attacks alienated many residents. The government could recognise a problem of communication without accepting the protesters’ programme. City District Offices from 1968 gave residents new channels for complaints. C makes a closer link between an identifiable demand and the creation of the ICAC in 1974. Yet Godber’s escape exposed a conflict in having the police investigate their colleagues, and a commission of inquiry helped shape the institutional response. Public mobilisation accelerated both changes. Its claim to be the principal cause is strongest for the timing of anti-corruption reform and weaker for the design of district administration.",
+          "zh-HK": "群眾壓力最能解釋重建信任的迫切性，改革方法則受行政弊端影響。A顯示有組織的意識形態反對力量。B把工業區新蒲崗、邊境沙頭角和政府機關所在的中環分列各處，一個會場難以代表各地反應。1967年工潮擴大成政治對抗，炸彈襲擊卻令不少居民反感。政府可承認溝通有問題，毋須接受示威者的政治綱領。1968年起設立的民政處為市民提供新的申訴渠道。C的具體訴求與1974年廉署成立關係更密切。然而，葛栢潛逃揭露警察查自己人的利益衝突，調查委員會亦參與構思制度。群眾動員加快兩項改革，說它是主因，最能解釋反貪改革的時機，較難解釋地區行政的設計。",
+          "zh-CN": "群众压力最能解释重建信任的迫切性，改革方法则受行政弊端影响。A显示有组织的意识形态反对力量。B把工业区新蒲岗、边境沙头角和政府机关所在的中环分列各处，一个会场难以代表各地反应。1967年工潮扩大成政治对抗，炸弹袭击却令不少居民反感。政府可承认沟通有问题，毋须接受示威者的政治纲领。1968年起设立的民政处为市民提供新的申诉渠道。C的具体诉求与1974年廉署成立关系更密切。然而，葛柏潜逃揭露警察查自己人的利益冲突，调查委员会亦参与构思制度。群众动员加快两项改革，说它是主因，最能解释反贪改革的时机，较难解释地区行政的设计。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use A and B to question how representative one gathering was.",
+              "zh-HK": "以A和B質疑一次集會的代表性。",
+              "zh-CN": "以A和B质疑一次集会的代表性。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Trace a specific demand in C to the 1974 change.",
+              "zh-HK": "從C的具體要求追溯至1974年的轉變。",
+              "zh-CN": "从C的具体要求追溯至1974年的转变。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Develop separate knowledge of district administration or the inquiry.",
+              "zh-HK": "運用地區行政或調查委員會的課外史實。",
+              "zh-CN": "运用地区行政或调查委员会的课外史实。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh pressure against administrative causes across both reforms.",
+              "zh-HK": "就兩項改革衡量群眾壓力和行政因素。",
+              "zh-CN": "就两项改革衡量群众压力和行政因素。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Raised arms below a banner praising Mao’s thought at a committee meeting.",
+      "zh-HK": "委員會集會上，眾人在宣揚毛澤東思想的橫額下舉手。",
+      "zh-CN": "委员会集会上，众人在宣扬毛泽东思想的横额下举手。"
+    }
+  },
+  {
+    "id": "mao-evidence",
+    "unit": "mao",
+    "grade": "s4",
+    "title": {
+      "en": "Who directed the Cultural Revolution?",
+      "zh-HK": "誰主導文化大革命？",
+      "zh-CN": "谁主导文化大革命？"
+    },
+    "picture": "atlas/mao-2.jpg",
+    "map": "case-mao",
+    "citation": {
+      "en": "Chinese Communist Party Central Committee decision of 8 August 1966, points 4 and 6.",
+      "zh-HK": "中共中央1966年8月8日的決定，第四及第六點。",
+      "zh-CN": "中共中央1966年8月8日的决定，第四及第六点。"
+    },
+    "url": "https://www.marxists.org/subject/china/peking-review/1966/PR1966-33g.htm",
+    "document": {
+      "en": "The masses should educate and liberate themselves through participation. Disagreements should be resolved by reasoning. A minority holding different views should be protected and given an opportunity to argue its case.",
+      "zh-HK": "群眾應在參與中自己教育自己、自己解放自己。意見分歧應以說理解決。對持不同意見的少數人應予保護，讓他們有機會申辯。",
+      "zh-CN": "群众应在参与中自己教育自己、自己解放自己。意见分歧应以说理解决。对持不同意见的少数人应予保护，让他们有机会申辩。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What relationship between leaders and young activists does A invite the reader to imagine?",
+          "zh-HK": "A讓讀者想像領袖與青年積極分子有何關係？",
+          "zh-CN": "A让读者想像领袖与青年积极分子有何关系？"
+        },
+        "model": {
+          "en": "A suggests personal loyalty across a small physical distance. The leaders are close enough for young people to crowd around them, giving an impression of accessibility. Faces directed towards them make the encounter look like an expression of devotion.",
+          "zh-HK": "A令人感到雙方近在咫尺，青年忠於領袖。青年可簇擁領袖，顯得領袖平易近人。人群的視線朝向他們，令場面帶有崇敬意味。",
+          "zh-CN": "A令人感到双方近在咫尺，青年忠于领袖。青年可簇拥领袖，显得领袖平易近人。人群的视线朝向他们，令场面带有崇敬意味。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Infer a relationship.",
+              "zh-HK": "推斷雙方關係。",
+              "zh-CN": "推断双方关系。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Use proximity and the crowd’s orientation or equivalent details.",
+              "zh-HK": "運用距離和人群朝向等兩項細節。",
+              "zh-CN": "运用距离和人群朝向等两项细节。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Does A contradict C on who should take the initiative? Explain both readings.",
+          "zh-HK": "關於誰應採取主動，A與C是否矛盾？試解釋兩種讀法。",
+          "zh-CN": "关于谁应采取主动，A与C是否矛盾？试解释两种读法。"
+        },
+        "model": {
+          "en": "The central position of leaders in A might suggest direction from above, whereas C gives participants responsibility for educating themselves. Yet young people could independently pursue a goal endorsed by Mao. Neither a selected encounter nor a directive establishes who chose a target in a particular school.",
+          "zh-HK": "A突出領袖，似由上而下指揮，C卻要求參與者負責自我教育。然而，青年也可主動追求毛澤東認可的目標。經挑選的場面和政策指示都不能證明個別學校的鬥爭對象由誰決定。",
+          "zh-CN": "A突出领袖，似由上而下指挥，C却要求参与者负责自我教育。然而，青年也可主动追求毛泽东认可的目标。经挑选的场面和政策指示都不能证明个别学校的斗争对象由谁决定。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Set leadership in A against initiative in C.",
+              "zh-HK": "對照A的領袖角色和C的群眾主動性。",
+              "zh-CN": "对照A的领袖角色和C的群众主动性。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain why endorsement and local initiative can coexist.",
+              "zh-HK": "解釋領袖認可和地方主動行事如何並存。",
+              "zh-CN": "解释领袖认可和地方主动行事如何并存。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“By encouraging mass participation, the central leadership lost control of the movement in 1966–1968.” Assess with A–C and your own knowledge.",
+          "zh-HK": "「1966至1968年，中央領導層鼓勵群眾參與，結果失去對運動的控制。」試據A至C及所知評價此說。",
+          "zh-CN": "「1966至1968年，中央领导层鼓励群众参与，结果失去对运动的控制。」试据A至C及所知评价此说。"
+        },
+        "model": {
+          "en": "Central leaders lost control of many local confrontations while retaining the power to change the movement’s direction. In A the public reception of young activists lent Mao’s authority to attacks on established hierarchies. C instructed participants to educate themselves, multiplying the groups able to claim that authority. Its protection of dissent was difficult to enforce when rivals each claimed to be revolutionaries. B places Shanghai and Wuhan far from Beijing. In Shanghai workers seized power in January 1967, while at Wuhan in July rival organisations drew local military forces into conflict. The detention of central representatives there exposed real limits on obedience. Yet Beijing could favour revolutionary committees over the Shanghai commune model. In 1968 worker teams entered campuses and the leadership accelerated the dispatch of urban youth to the countryside. The centre struggled to regulate methods but could still determine which organisations survived.",
+          "zh-HK": "中央一度無法控制許多地方衝突，卻保留改變運動方向的權力。A中領袖公開接見青年，使他們可借毛澤東的權威挑戰既有等級。C鼓勵自我教育，令更多組織可自稱獲授權。對立派別都自稱革命者，保護異見的指示難以落實。B顯示上海、武漢遠離北京。1967年1月上海工人奪權，7月武漢對立組織把地方軍隊捲入衝突，中央代表更遭扣押，可見服從確有界限。然而，北京仍能選擇推廣革命委員會，取代上海公社模式。1968年工人宣傳隊進駐校園，領導層加快知識青年上山下鄉。中央難以規管手法，仍可決定哪些組織能夠存續。",
+          "zh-CN": "中央一度无法控制许多地方冲突，却保留改变运动方向的权力。A中领袖公开接见青年，使他们可借毛泽东的权威挑战既有等级。C鼓励自我教育，令更多组织可自称获授权。对立派别都自称革命者，保护异见的指示难以落实。B显示上海、武汉远离北京。1967年1月上海工人夺权，7月武汉对立组织把地方军队卷入冲突，中央代表更遭扣押，可见服从确有界限。然而，北京仍能选择推广革命委员会，取代上海公社模式。1968年工人宣传队进驻校园，领导层加快知识青年上山下乡。中央难以规管手法，仍可决定哪些组织能够存续。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain how A and C licensed initiative.",
+              "zh-HK": "以A和C解釋群眾行動如何獲授權。",
+              "zh-CN": "以A和C解释群众行动如何获授权。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B with a precise regional conflict.",
+              "zh-HK": "配合B說明一次具體地區衝突。",
+              "zh-CN": "配合B说明一次具体地区冲突。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Develop evidence of renewed central intervention.",
+              "zh-HK": "詳述中央再度干預的史實。",
+              "zh-CN": "详述中央再度干预的史实。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Distinguish control of tactics from direction over time.",
+              "zh-HK": "分辨控制行動手法與掌握長期方向。",
+              "zh-CN": "分辨控制行动手法与掌握长期方向。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Mao and Lin stand among young activists pressing close around them.",
+      "zh-HK": "毛澤東和林彪置身靠近他們的青年積極分子之中。",
+      "zh-CN": "毛泽东和林彪置身靠近他们的青年积极分子之中。"
+    }
+  },
+  {
+    "id": "japan-evidence",
+    "unit": "japan",
+    "grade": "s4",
+    "title": {
+      "en": "Japan’s advance and the limits of diplomacy",
+      "zh-HK": "日本的軍事推進與外交的局限",
+      "zh-CN": "日本的军事推进与外交的局限"
+    },
+    "picture": "atlas/japan-2.jpg",
+    "map": "t9-locate-5",
+    "citation": {
+      "en": "US Office of the Historian, retrospective account of the Mukden Incident and the Stimson Doctrine.",
+      "zh-HK": "美國國務院歷史辦公室回顧九一八事變及史汀生主義。",
+      "zh-CN": "美国国务院历史办公室回顾九一八事变及史汀生主义。"
+    },
+    "url": "https://history.state.gov/milestones/1921-1936/mukden-incident",
+    "document": {
+      "en": "Washington decided against economic sanctions. It informed China and Japan that the United States would withhold recognition from arrangements impairing American treaty rights or produced by means contrary to the Pact of Paris.",
+      "zh-HK": "華盛頓決定不採取經濟制裁，並通知中日兩國，美國不會承認損害美國條約權利或以違反《巴黎公約》手段達成的安排。",
+      "zh-CN": "华盛顿决定不采取经济制裁，并通知中日两国，美国不会承认损害美国条约权利或以违反《巴黎公约》手段达成的安排。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "How useful is A for explaining the speed of the Japanese advance? Give a use and a limitation.",
+          "zh-HK": "A對解釋日軍推進速度有多大用處？指出一項用途和一項局限。",
+          "zh-CN": "A对解释日军推进速度有多大用处？指出一项用途和一项局限。"
+        },
+        "model": {
+          "en": "The date places captured armoured vehicles in Japanese hands within a day of the explosion. The defenders had quickly lost important equipment. Stationary tanks give no indication of their original condition or whether Chinese units were ordered to resist, so they cannot explain the speed by themselves.",
+          "zh-HK": "照片日期顯示爆炸後一天內日軍已繳獲裝甲車輛，守軍迅速損失重要裝備。然而，停放的坦克不能說明原有性能，也看不出中國部隊是否奉命抵抗，故不能單獨解釋速度。",
+          "zh-CN": "照片日期显示爆炸后一天内日军已缴获装甲车辆，守军迅速损失重要装备。然而，停放的坦克不能说明原有性能，也看不出中国部队是否奉命抵抗，故不能单独解释速度。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Connect date to capture.",
+              "zh-HK": "把日期與繳獲裝備連繫。",
+              "zh-CN": "把日期与缴获装备连系。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain one missing fact that matters to speed.",
+              "zh-HK": "解釋一項影響推進速度而照片欠缺的資料。",
+              "zh-CN": "解释一项影响推进速度而照片欠缺的资料。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B and C, distinguish the geographical problem facing China from the legal problem facing Washington.",
+          "zh-HK": "據B及C，分辨中國面對的地理問題和華盛頓面對的法律問題。",
+          "zh-CN": "据B及C，分辨中国面对的地理问题和华盛顿面对的法律问题。"
+        },
+        "model": {
+          "en": "B locates Mukden far north of Shanghai and Wuhan, with Chongqing much farther inland. Protecting these dispersed centres demanded resources across great distances. C concerns whether changes obtained by force could create rights recognised under existing treaties. Withholding recognition could preserve a claim without supplying troops to defend any of B’s cities.",
+          "zh-HK": "B顯示奉天遠在上海、武漢以北，重慶更深入內陸。保衞分散的城市要跨越長距離調動資源。C關注以武力造成的改變在現有條約下能否獲承認。拒絕承認可保留法律主張，卻沒有派兵保衞B中的城市。",
+          "zh-CN": "B显示奉天远在上海、武汉以北，重庆更深入内陆。保卫分散的城市要跨越长距离调动资源。C关注以武力造成的改变在现有条约下能否获承认。拒绝承认可保留法律主张，却没有派兵保卫B中的城市。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain a geographical difficulty from two places.",
+              "zh-HK": "引用兩地解釋一項地理困難。",
+              "zh-CN": "引用两地解释一项地理困难。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Connect non-recognition to the limits of legal action.",
+              "zh-HK": "以不承認政策解釋法律行動的局限。",
+              "zh-CN": "以不承认政策解释法律行动的局限。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Foreign inaction explains Japan’s expansion in China better than domestic politics in Japan.” Assess for 1931–1937 using A–C and your own knowledge.",
+          "zh-HK": "「外國不干預比日本內政更能解釋1931至1937年日本在華擴張。」試據A至C及所知評價此說。",
+          "zh-CN": "「外国不干预比日本内政更能解释1931至1937年日本在华扩张。」试据A至C及所知评价此说。"
+        },
+        "model": {
+          "en": "Foreign restraint reduced the costs of expansion. It did less to explain who started it. A records a capture almost immediately after the Mukden explosion. Kwantung Army officers created a pretext and advanced without waiting for a decision on American sanctions. The cabinet struggled to reverse gains already announced as victories. C helps explain why the gains lasted. Washington withheld recognition without cutting trade. The League investigated slowly and Japan announced withdrawal in 1933 after criticism of Manchukuo. At home the assassination of Inukai in 1932 weakened party cabinets, and the restoration of the active-duty service ministers rule in 1936 strengthened military influence. Fighting spread to Shanghai in 1937, well south of Mukden on B. Neither distance nor foreign protests prevented reinforcement. Domestic changes explain the repeated decisions to use troops, while weak international enforcement made those decisions cheaper to sustain.",
+          "zh-HK": "外國克制降低了擴張成本，卻較難解釋誰先發動擴張。A記錄奉天爆炸後迅速繳獲裝備。關東軍軍官製造藉口進攻，沒有等候美國決定是否制裁。戰果已獲宣揚，內閣難以推翻既成事實。C有助解釋戰果何以維持。美國拒絕承認而未切斷貿易。國聯調查緩慢，日本因偽滿洲國受批評而在1933年宣布退出國聯。國內犬養毅於1932年遇刺，政黨內閣受挫，1936年恢復軍部大臣現役武官制又增強軍方影響力。1937年戰火蔓延至B中遠在奉天以南的上海。距離和外國抗議都未能阻止增兵。國內轉變更能解釋連番出兵的決定，國際執行力薄弱則令持續用兵代價較低。",
+          "zh-CN": "外国克制降低了扩张成本，却较难解释谁先发动扩张。A记录奉天爆炸后迅速缴获装备。关东军军官制造借口进攻，没有等候美国决定是否制裁。战果已获宣扬，内阁难以推翻既成事实。C有助解释战果何以维持。美国拒绝承认而未切断贸易。国联调查缓慢，日本因伪满洲国受批评而在1933年宣布退出国联。国内犬养毅于1932年遇刺，政党内阁受挫，1936年恢复军部大臣现役武官制又增强军方影响力。1937年战火蔓延至B中远在奉天以南的上海。距离和外国抗议都未能阻止增兵。国内转变更能解释连番出兵的决定，国际执行力薄弱则令持续用兵代价较低。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use A and timing to test what triggered action.",
+              "zh-HK": "以A和時序檢驗行動起因。",
+              "zh-CN": "以A和时序检验行动起因。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Evaluate the gap between recognition and sanctions in C.",
+              "zh-HK": "評價C中拒絕承認與制裁的差距。",
+              "zh-CN": "评价C中拒绝承认与制裁的差距。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Connect B and later expansion to specific domestic changes.",
+              "zh-HK": "連繫B、後續擴張與具體內政轉變。",
+              "zh-CN": "连系B、后续扩张与具体内政转变。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Rank causes separately for initiation and continuation.",
+              "zh-HK": "分別衡量起因和持續發展的主次。",
+              "zh-CN": "分别衡量起因和持续发展的主次。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Tracked vehicles and uniformed men beside a building after the capture of equipment in Manchuria.",
+      "zh-HK": "日軍在東北繳獲裝備後，履帶車輛和穿制服的人員在建築旁。",
+      "zh-CN": "日军在东北缴获装备后，履带车辆和穿制服的人员在建筑旁。"
+    }
+  },
+  {
+    "id": "growth-evidence",
+    "unit": "growth",
+    "grade": "s5",
+    "title": {
+      "en": "A vote inside the Diet, a crowd outside",
+      "zh-HK": "國會內的表決與會外的人群",
+      "zh-CN": "国会内的表决与会外的人群"
+    },
+    "picture": "atlas/growth-2.jpg",
+    "map": "senior-growth",
+    "citation": {
+      "en": "Treaty of Mutual Cooperation and Security between Japan and the United States, 1960, Articles V, VI and X.",
+      "zh-HK": "1960年《日美安全保障條約》第五、第六及第十條。",
+      "zh-CN": "1960年《日美安全保障条约》第五、第六及第十条。"
+    },
+    "url": "https://www.mofa.go.jp/region/n-america/us/q&a/ref/1.html",
+    "document": {
+      "en": "Both parties would act through constitutional processes against an armed attack in territories administered by Japan. American forces could use facilities in Japan for its security and for peace in the Far East. After ten years either party could terminate the treaty with one year’s notice.",
+      "zh-HK": "日本管治的領土受到武裝攻擊時，雙方會按各自憲制程序行動。美軍可使用日本的設施，以保障日本安全和維持遠東和平。十年後，任何一方均可提前一年通知終止條約。",
+      "zh-CN": "日本管治的领土受到武装攻击时，双方会按各自宪制程序行动。美军可使用日本的设施，以保障日本安全和维持远东和平。十年后，任何一方均可提前一年通知终止条约。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Why was this location important to the protesters in A? Support your inference visually.",
+          "zh-HK": "A中示威者選擇這個地點有何重要性？據影像支持推論。",
+          "zh-CN": "A中示威者选择这个地点有何重要性？据影像支持推论。"
+        },
+        "model": {
+          "en": "They sought to make parliamentary approval politically costly. The Diet building is prominent above the crowd, identifying the decision makers. People fill several approaches, making the scale of dissent hard for legislators arriving at the building to ignore.",
+          "zh-HK": "他們想增加國會批准條約的政治代價。國會建築在群眾上方清楚可見，表明施壓對象。人群佔據多條通道，到場議員很難忽視反對規模。",
+          "zh-CN": "他们想增加国会批准条约的政治代价。国会建筑在群众上方清楚可见，表明施压对象。人群占据多条通道，到场议员很难忽视反对规模。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Infer pressure on legislators.",
+              "zh-HK": "推斷向議員施壓的意圖。",
+              "zh-CN": "推断向议员施压的意图。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the significance of the building and approaches.",
+              "zh-HK": "解釋建築物及周邊通道的重要性。",
+              "zh-CN": "解释建筑物及周边通道的重要性。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How could both a supporter and an opponent use C to defend Japanese independence?",
+          "zh-HK": "支持者和反對者可如何各自引用C來維護日本自主？",
+          "zh-CN": "支持者和反对者可如何各自引用C来维护日本自主？"
+        },
+        "model": {
+          "en": "A supporter could point to the termination provision. Once the initial period ended Japan could withdraw without American agreement. An opponent could point to facilities for peace across the Far East. Military activity based in Japan could involve the country in disputes outside its own territory.",
+          "zh-HK": "支持者可指出終止條款。首段期限屆滿後，日本無須美國同意即可退出。反對者則可指出設施用於維持整個遠東和平，在日本基地展開的軍事行動可能令日本捲入境外爭端。",
+          "zh-CN": "支持者可指出终止条款。首段期限届满后，日本无须美国同意即可退出。反对者则可指出设施用于维持整个远东和平，在日本基地展开的军事行动可能令日本卷入境外争端。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Develop the case for sovereign choice from a clause.",
+              "zh-HK": "引用條文說明自主選擇的理據。",
+              "zh-CN": "引用条文说明自主选择的理据。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Develop a risk to autonomy from another clause.",
+              "zh-HK": "引用另一條文解釋自主受限的風險。",
+              "zh-CN": "引用另一条文解释自主受限的风险。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“For Japan, the benefits of security cooperation with the United States outweighed the costs in 1951–1972.” Assess with A–C and your own knowledge.",
+          "zh-HK": "「1951至1972年間，與美國的安全合作對日本利多於弊。」試據A至C及所知評價此說。",
+          "zh-CN": "「1951至1972年间，与美国的安全合作对日本利多于弊。」试据A至C及所知评价此说。"
+        },
+        "model": {
+          "en": "For national defence and recovery, the benefits were substantial. The original security arrangements accompanying the 1951 peace treaty retained American protection. Under C the revised agreement offered a clearer response to attack and an eventual exit. B shows Tokyo, Nagoya and Osaka concentrated along maritime approaches. A government dependent on imported raw materials had reasons to value naval protection while directing investment towards civilian industry. Yet the map gives no measure of consent. A reveals opposition on a scale consistent with the crisis over Kishi’s handling of ratification. His resignation showed the political cost, even though the alliance survived. Okinawa remained under American administration until 1972 and continued to bear an exceptional concentration of bases afterwards. The arrangement benefited the economy and reduced the need for rapid rearmament overall. A national balance conceals the heavier burden on communities living alongside military facilities.",
+          "zh-HK": "就國防和復甦而言，利益相當大。1951年和約附帶的安保安排保留美國保護。據C，修訂後的協議更清楚規定遇襲時的應對，也容許日後退出。B顯示東京、名古屋和大阪集中沿海。依賴進口原料的政府有理由重視海軍保護，同時把投資投向民用工業。然而地圖不能顯示民意。A的反對規模與岸信介處理批准程序引起的危機相符。他辭職顯示政治代價，同盟卻得以維持。沖繩到1972年才脫離美國管治，其後仍承受基地特別集中的負擔。整體而言，安排有利經濟，減少迅速重整軍備的需要，但全國得失掩蓋了基地附近社區較重的負擔。",
+          "zh-CN": "就国防和复苏而言，利益相当大。1951年和约附带的安保安排保留美国保护。据C，修订后的协议更清楚规定遇袭时的应对，也容许日后退出。B显示东京、名古屋和大阪集中沿海。依赖进口原料的政府有理由重视海军保护，同时把投资投向民用工业。然而地图不能显示民意。A的反对规模与岸信介处理批准程序引起的危机相符。他辞职显示政治代价，同盟却得以维持。冲绳到1972年才脱离美国管治，其后仍承受基地特别集中的负担。整体而言，安排有利经济，减少迅速重整军备的需要，但全国得失掩盖了基地附近社区较重的负担。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use B to explain an economic security interest.",
+              "zh-HK": "用B解釋經濟安全需要。",
+              "zh-CN": "用B解释经济安全需要。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Apply C to the change from 1951 arrangements.",
+              "zh-HK": "運用C說明相對1951年安排的改變。",
+              "zh-CN": "运用C说明相对1951年安排的改变。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Connect A to political costs and independent evidence.",
+              "zh-HK": "把A與政治代價及所知史實連繫。",
+              "zh-CN": "把A与政治代价及所知史实连系。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh national gains against unequal local costs.",
+              "zh-HK": "衡量國家利益和不平均的地方代價。",
+              "zh-CN": "衡量国家利益和不平均的地方代价。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Crowds occupy the streets around the National Diet building in Tokyo.",
+      "zh-HK": "人群佔滿東京國會議事堂四周的街道。",
+      "zh-CN": "人群占满东京国会议事堂四周的街道。"
+    }
+  },
+  {
+    "id": "july-evidence",
+    "unit": "july",
+    "grade": "s5",
+    "title": {
+      "en": "A map, a deadline and a wider war",
+      "zh-HK": "地圖、限期與大戰",
+      "zh-CN": "地图、限期与大战"
+    },
+    "picture": "atlas/july-1.jpg",
+    "map": "t9-locate-0",
+    "citation": {
+      "en": "Austro-Hungarian ultimatum delivered in Belgrade, 23 July 1914, demands 5 and 6 and closing deadline.",
+      "zh-HK": "1914年7月23日奧匈在貝爾格萊德遞交的最後通牒，第五、第六項要求及結尾限期。",
+      "zh-CN": "1914年7月23日奥匈在贝尔格莱德递交的最后通牒，第五、第六项要求及结尾限期。"
+    },
+    "url": "https://wwi.lib.byu.edu/index.php/The_Austro-Hungarian_Ultimatum_to_Serbia_(English_translation)",
+    "document": {
+      "en": "Serbia was to accept collaboration by Austro-Hungarian officials in suppressing subversion and allow their participation in investigations connected with the assassination. Vienna expected a reply by six in the evening on 25 July.",
+      "zh-HK": "塞爾維亞須接受奧匈官員協助壓制顛覆活動，並容許他們參與有關暗殺事件的調查。維也納要求在7月25日傍晚六時前答覆。",
+      "zh-CN": "塞尔维亚须接受奥匈官员协助压制颠覆活动，并容许他们参与有关暗杀事件的调查。维也纳要求在7月25日傍晚六时前答复。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Why should a historian hesitate before using A to describe sovereignty in June 1914?",
+          "zh-HK": "歷史學者用A說明1914年6月主權歸屬前，為何須審慎？",
+          "zh-CN": "历史学者用A说明1914年6月主权归属前，为何须审慎？"
+        },
+        "model": {
+          "en": "The 1904 date places the map before the annexation of Bosnia and Herzegovina in 1908. Its depiction of the frontier can help locate neighbouring Serbia, but administration under an earlier arrangement cannot establish which state claimed full sovereignty in 1914.",
+          "zh-HK": "地圖繪於1904年，早於1908年波斯尼亞和黑塞哥維那被吞併。界線可幫助找出鄰國塞爾維亞，但較早安排下的行政管轄不能證明1914年哪一國聲稱享有完整主權。",
+          "zh-CN": "地图绘于1904年，早于1908年波斯尼亚和黑塞哥维那被吞并。界线可帮助找出邻国塞尔维亚，但较早安排下的行政管辖不能证明1914年哪一国声称享有完整主权。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Notice the date.",
+              "zh-HK": "注意年份。",
+              "zh-CN": "注意年份。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain why annexation affects the political reading.",
+              "zh-HK": "解釋吞併如何影響政治解讀。",
+              "zh-CN": "解释吞并如何影响政治解读。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Using B and C, explain why an ultimatum addressed to Serbia could alarm two other capitals for different reasons.",
+          "zh-HK": "據B和C，解釋為何對塞爾維亞的最後通牒可令另外兩個首都基於不同理由感到不安。",
+          "zh-CN": "据B和C，解释为何对塞尔维亚的最后通牒可令另外两个首都基于不同理由感到不安。"
+        },
+        "model": {
+          "en": "St Petersburg could see the demand for foreign officials inside Serbia as a threat to the independence of a Balkan partner. Paris had an alliance with Russia. The short deadline gave French leaders little time to restrain or assist their ally before a confrontation with Vienna might also involve Berlin.",
+          "zh-HK": "聖彼得堡可把外國官員進入塞國辦事的要求視為威脅巴爾幹夥伴的獨立。巴黎與俄國結盟，短促限期使法國領袖很少時間勸阻或支援盟友，與維也納的對峙可能很快牽涉柏林。",
+          "zh-CN": "圣彼得堡可把外国官员进入塞国办事的要求视为威胁巴尔干伙伴的独立。巴黎与俄国结盟，短促限期使法国领袖很少时间劝阻或支援盟友，与维也纳的对峙可能很快牵涉柏林。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain one capital’s regional concern.",
+              "zh-HK": "解釋一國首都的區域顧慮。",
+              "zh-CN": "解释一国首都的区域顾虑。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain another capital’s alliance concern and the deadline.",
+              "zh-HK": "解釋另一首都的同盟顧慮和限期的影響。",
+              "zh-CN": "解释另一首都的同盟顾虑和限期的影响。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Time pressure turned a local crisis into a European war.” How convincing is this explanation? Use A–C and your own knowledge.",
+          "zh-HK": "「時間壓力使局部危機演變為歐洲大戰。」此解釋多大程度上令人信服？試據A至C及所知作答。",
+          "zh-CN": "「时间压力使局部危机演变为欧洲大战。」此解释多大程度上令人信服？试据A至C及所知作答。"
+        },
+        "model": {
+          "en": "Time pressure accelerated escalation, but leaders made decisions that created the pressure. A locates a sensitive frontier. The annexation of 1908 had deepened Serbian resentment without causing general war. In C Vienna combined intrusive demands with about two days for a reply. That left little room to reconcile a Serbian investigation with Austrian participation. Yet almost a month had passed since the assassination. Germany gave Austria-Hungary its assurance of support in early July, well before the deadline. B places Berlin between Paris and St Petersburg. German planning for war on two fronts placed a premium on defeating France quickly, so Russian general mobilisation on 30 July appeared especially dangerous. German declarations of war and the invasion of Belgium widened the conflict further. The timetables explain its speed. The decision to back coercion and to implement a plan involving neutral Belgium better explains its geographical extent.",
+          "zh-HK": "時間壓力加快升級，但壓力也出自領袖的選擇。A標出敏感邊區。1908年吞併事件加深塞國怨憤，當時卻未引起大戰。C中維也納提出干預內政的要求，只給約兩天答覆，難以協調塞方調查與奧方參與。然而暗殺至此已近一個月，德國早在7月初已承諾支持奧匈，遠早於限期。B顯示柏林在巴黎與聖彼得堡之間。德國兩線作戰計劃重視迅速擊敗法國，俄國7月30日總動員遂格外危險。德國宣戰和入侵比利時再擴大衝突。時間表解釋擴大的速度，支持威迫和執行牽涉中立比利時的計劃，則更能解釋戰爭範圍。",
+          "zh-CN": "时间压力加快升级，但压力也出自领袖的选择。A标出敏感边区。1908年吞并事件加深塞国怨愤，当时却未引起大战。C中维也纳提出干预内政的要求，只给约两天答复，难以协调塞方调查与奥方参与。然而暗杀至此已近一个月，德国早在7月初已承诺支持奥匈，远早于限期。B显示柏林在巴黎与圣彼得堡之间。德国两线作战计划重视迅速击败法国，俄国7月30日总动员遂格外危险。德国宣战和入侵比利时再扩大冲突。时间表解释扩大的速度，支持威迫和执行牵涉中立比利时的计划，则更能解释战争范围。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use A with a relevant earlier comparison.",
+              "zh-HK": "配合A比較較早的危機。",
+              "zh-CN": "配合A比较较早的危机。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Analyse both the pressure and timing of C.",
+              "zh-HK": "分析C的壓力與提出時間。",
+              "zh-CN": "分析C的压力与提出时间。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Connect B to military planning and mobilisation.",
+              "zh-HK": "連繫B、軍事計劃和動員。",
+              "zh-CN": "连系B、军事计划和动员。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Compare the speed and extent of escalation.",
+              "zh-HK": "比較升級速度和牽涉範圍。",
+              "zh-CN": "比较升级速度和牵涉范围。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "An atlas page published before the Bosnian annexation, showing the region adjoining Serbia.",
+      "zh-HK": "波斯尼亞被吞併前出版的地圖，顯示塞爾維亞鄰近地區。",
+      "zh-CN": "波斯尼亚被吞并前出版的地图，显示塞尔维亚邻近地区。"
+    }
+  },
+  {
+    "id": "versailles-evidence",
+    "unit": "versailles",
+    "grade": "s5",
+    "title": {
+      "en": "What did Munich settle?",
+      "zh-HK": "慕尼黑解決了甚麼？",
+      "zh-CN": "慕尼黑解决了什么？"
+    },
+    "picture": "atlas/versailles-2.jpg",
+    "map": "case-versailles",
+    "citation": {
+      "en": "Munich Agreement, 29 September 1938, paragraphs 1–4 and 6.",
+      "zh-HK": "1938年9月29日《慕尼黑協定》第一至第四及第六段。",
+      "zh-CN": "1938年9月29日《慕尼黑协定》第一至第四及第六段。"
+    },
+    "url": "https://avalon.law.yale.edu/imt/munich1.asp",
+    "document": {
+      "en": "Evacuation was to start on 1 October and be complete by 10 October without damaging existing installations. A commission including a Czechoslovak representative alongside the four powers would settle details and determine the final frontier.",
+      "zh-HK": "撤離須於10月1日展開，10月10日前完成，不得破壞現有設施。捷克斯洛伐克代表與四國代表參與的委員會負責處理細節，確定最後邊界。",
+      "zh-CN": "撤离须于10月1日展开，10月10日前完成，不得破坏现有设施。捷克斯洛伐克代表与四国代表参与的委员会负责处理细节，确定最后边界。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "A textbook captions A “Signing away the Sudetenland”. How accurate is this caption?",
+          "zh-HK": "某課本把A題為「簽字讓出蘇台德區」。此標題是否準確？",
+          "zh-CN": "某课本把A题为「签字让出苏台德区」。此标题是否准确？"
+        },
+        "model": {
+          "en": "It captures the subject of the diplomacy but confuses two events. A shows a greeting on 15 September at the Berghof. C dates the agreement to 29 September. A visible encounter between two leaders cannot be a record of the four-power signing.",
+          "zh-HK": "標題點出外交議題，卻混淆兩件事。A是9月15日在貝格霍夫迎接訪客的場面。C所列協定日期是9月29日。兩位領袖會面不能當作四國簽署紀錄。",
+          "zh-CN": "标题点出外交议题，却混淆两件事。A是9月15日在贝格霍夫迎接访客的场面。C所列协定日期是9月29日。两位领袖会面不能当作四国签署记录。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Judge the caption.",
+              "zh-HK": "評價標題。",
+              "zh-CN": "评价标题。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Correct the event using the image and dates.",
+              "zh-HK": "據影像和日期更正事件。",
+              "zh-CN": "据影像和日期更正事件。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Does C disprove the claim that Prague had no say? Use B and C to qualify your judgement.",
+          "zh-HK": "C能否推翻「布拉格完全沒有發言權」的說法？據B和C作有限度的判斷。",
+          "zh-CN": "C能否推翻「布拉格完全没有发言权」的说法？据B和C作有限度的判断。"
+        },
+        "model": {
+          "en": "Prague appears separately from Munich on B. The Czechoslovak representative in C could influence details and the precise frontier through the commission, so absolute exclusion goes too far. Yet the evacuation dates were fixed before the commission worked. Participation in implementation did not amount to a veto over cession.",
+          "zh-HK": "B分別標出布拉格和慕尼黑。C顯示捷克斯洛伐克代表可透過委員會影響細節和確切界線，說完全被排除並不準確。然而，撤離日期在委員會工作前已定。參與執行並不表示有權否決割地。",
+          "zh-CN": "B分别标出布拉格和慕尼黑。C显示捷克斯洛伐克代表可透过委员会影响细节和确切界线，说完全被排除并不准确。然而，撤离日期在委员会工作前已定。参与执行并不表示有权否决割地。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify the limited role given to Prague.",
+              "zh-HK": "指出布拉格獲賦予的有限角色。",
+              "zh-CN": "指出布拉格获赋予的有限角色。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Distinguish implementation from initial decision.",
+              "zh-HK": "區分執行與最初決定。",
+              "zh-CN": "区分执行与最初决定。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Buying time justified the British policy of September 1938.” Assess with A–C and your own knowledge up to September 1939.",
+          "zh-HK": "「爭取時間足以證明英國1938年9月的政策合理。」試據A至C及截至1939年9月的所知評價此說。",
+          "zh-CN": "「争取时间足以证明英国1938年9月的政策合理。」试据A至C及截至1939年9月的所知评价此说。"
+        },
+        "model": {
+          "en": "Delay had military value for Britain. Fighter production and radar coverage improved during the extra months, and A records Chamberlain’s willingness to travel to avert immediate war. But a photograph of courtesy cannot demonstrate that rearmament was his sole intention. B places Prague close to Germany and far from London. C required rapid evacuation with installations intact. The transfer cost Czechoslovakia frontier defences while leaving Germany time to strengthen its own position. In March 1939 German forces occupied the Czech lands, gaining access to further industrial resources. Britain then guaranteed Poland and entered war in September when Germany invaded. A judgement must compare the time available to both sides. Britain improved its ability to defend its own airspace, yet lost a potential partner in central Europe. These wider costs make delay alone an inadequate justification.",
+          "zh-HK": "拖延對英國有軍事價值。多得的數月使戰鬥機生產和雷達覆蓋改善，A也記錄張伯倫願意遠行避免即時開戰。然而，禮貌接待的照片不能證明重整軍備是他唯一意圖。B顯示布拉格近德國而遠離倫敦。C要求迅速撤離，設施須保持完好。割地使捷克斯洛伐克失去邊防工事，德國同時也有時間壯大。1939年3月德軍佔領捷克地區，取得更多工業資源。其後英國保證波蘭安全，9月德國侵波，英國參戰。評價須比較雙方如何利用時間。英國保衞本土領空的能力改善，卻失去中歐的潛在夥伴。考慮這些代價，拖延本身不足以證明政策合理。",
+          "zh-CN": "拖延对英国有军事价值。多得的数月使战斗机生产和雷达覆盖改善，A也记录张伯伦愿意远行避免即时开战。然而，礼貌接待的照片不能证明重整军备是他唯一意图。B显示布拉格近德国而远离伦敦。C要求迅速撤离，设施须保持完好。割地使捷克斯洛伐克失去边防工事，德国同时也有时间壮大。1939年3月德军占领捷克地区，取得更多工业资源。其后英国保证波兰安全，9月德国侵波，英国参战。评价须比较双方如何利用时间。英国保卫本土领空的能力改善，却失去中欧的潜在伙伴。考虑这些代价，拖延本身不足以证明政策合理。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use A without assuming a motive it cannot prove.",
+              "zh-HK": "引用A而不武斷推定動機。",
+              "zh-CN": "引用A而不武断推定动机。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Connect B and C to strategic costs.",
+              "zh-HK": "以B和C說明戰略代價。",
+              "zh-CN": "以B和C说明战略代价。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Compare British and German gains by 1939.",
+              "zh-HK": "比較截至1939年英德各自所得。",
+              "zh-CN": "比较截至1939年英德各自所得。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Decide whether time alone justified the costs.",
+              "zh-HK": "判斷時間收益能否獨力抵償代價。",
+              "zh-CN": "判断时间收益能否独力抵偿代价。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Hitler meets Chamberlain outside his residence in the Bavarian Alps.",
+      "zh-HK": "希特拉在巴伐利亞阿爾卑斯山區的住所外迎接張伯倫。",
+      "zh-CN": "希特勒在巴伐利亚阿尔卑斯山区的住所外迎接张伯伦。"
+    }
+  },
+  {
+    "id": "cuba-evidence",
+    "unit": "cuba",
+    "grade": "s6",
+    "title": {
+      "en": "Keeping West Berlin supplied",
+      "zh-HK": "維持西柏林補給",
+      "zh-CN": "维持西柏林补给"
+    },
+    "picture": "atlas/cuba-1.jpg",
+    "map": "cold-war-divided-europe",
+    "citation": {
+      "en": "US Office of the Historian, historical account of the Berlin airlift, 1948–1949.",
+      "zh-HK": "美國國務院歷史辦公室有關1948至1949年柏林空運的歷史記述。",
+      "zh-CN": "美国国务院历史办公室有关1948至1949年柏林空运的历史记述。"
+    },
+    "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
+    "document": {
+      "en": "Western authorities chose air supply rather than forcing a convoy through the blockade. Deliveries initially fell short of requirements. Better organisation and more aircraft later made the operation sustainable. The Soviet government ended the blockade in May 1949.",
+      "zh-HK": "西方當局選擇空運，沒有派車隊強闖封鎖。初期運量未能滿足需要，後來改善調度，增派飛機，行動才能持續。蘇聯政府於1949年5月解除封鎖。",
+      "zh-CN": "西方当局选择空运，没有派车队强闯封锁。初期运量未能满足需要，后来改善调度，增派飞机，行动才能持续。苏联政府于1949年5月解除封锁。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What message might the American photographer convey about relations with Berliners? Explain with A.",
+          "zh-HK": "美國攝影師可能想傳達美方與柏林市民有何關係？據A解釋。",
+          "zh-CN": "美国摄影师可能想传达美方与柏林市民有何关系？据A解释。"
+        },
+        "model": {
+          "en": "The scene suggests that an occupying power had become a provider on whom residents depended. Civilian spectators watch a supply plane overhead and the named airport fixes the encounter in their own city. Their attention need not imply unanimous gratitude.",
+          "zh-HK": "畫面暗示佔領者已成為居民倚靠的供應者。市民注視上空補給機，機場名牌又把場面放在他們自己的城市。注視飛機未必代表一致感激。",
+          "zh-CN": "画面暗示占领者已成为居民倚靠的供应者。市民注视上空补给机，机场名牌又把场面放在他们自己的城市。注视飞机未必代表一致感激。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Infer a public message.",
+              "zh-HK": "推斷公開訊息。",
+              "zh-CN": "推断公开信息。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Relate two visible details to the message.",
+              "zh-HK": "把兩項可見細節與訊息連繫。",
+              "zh-CN": "把两项可见细节与信息连系。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Do A and C provide independent proof of success? Discuss origin and coverage.",
+          "zh-HK": "A和C是否提供互相獨立的成功證據？討論來源和涵蓋範圍。",
+          "zh-CN": "A和C是否提供互相独立的成功证据？讨论来源和涵盖范围。"
+        },
+        "model": {
+          "en": "Both come from American official institutions, so their shared attention to American achievement warrants comparison with German records. A confirms a flight but supplies no figures. C admits initial shortfalls and covers the blockade’s end. It better establishes endurance, though neither proves that every family received adequate fuel.",
+          "zh-HK": "兩者均來自美國官方機構，同樣關注美方成就，宜與德國紀錄比較。A證實有航班，沒有數字。C承認初期不足，兼述解封，較能證明行動持久，但兩者都不能證明每戶均獲足夠燃料。",
+          "zh-CN": "两者均来自美国官方机构，同样关注美方成就，宜与德国记录比较。A证实有航班，没有数字。C承认初期不足，兼述解封，较能证明行动持久，但两者都不能证明每户均获足够燃料。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Explain the significance of shared official origins.",
+              "zh-HK": "解釋同屬美方官方來源的意義。",
+              "zh-CN": "解释同属美方官方来源的意义。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Compare momentary and longer-term evidence.",
+              "zh-HK": "比較瞬間與長期證據。",
+              "zh-CN": "比较瞬间与长期证据。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Geography gave the Soviet Union the decisive advantage in the Berlin crisis.” Assess using A–C and your own knowledge.",
+          "zh-HK": "「地理位置使蘇聯在柏林危機中享有決定性優勢。」試據A至C及所知評價此說。",
+          "zh-CN": "「地理位置使苏联在柏林危机中享有决定性优势。」试据A至C及所知评价此说。"
+        },
+        "model": {
+          "en": "Geography made pressure easy but victory difficult. B shows Berlin well east of Bonn. The later alliance labels must not be projected back into 1948, when the city was divided among four occupying powers inside the Soviet zone. Moscow could interrupt rail and road supply without attacking Western garrisons. C confirms initial shortages. Yet agreed air corridors allowed Western crews to reach airports such as Tempelhof in A. Attacking unarmed transports risked turning a blockade into open war. Additional capacity at Tegel and regular scheduling raised deliveries of coal as well as food. C records Soviet withdrawal of the blockade while Western positions remained. Geography explains who could impose the first costs. Air access, industrial capacity and reluctance to start a shooting war decided whether those costs would force a retreat. They prevented a decisive Soviet advantage.",
+          "zh-HK": "地理位置使施壓容易，取勝卻難。B顯示柏林遠在波恩以東。不能把後來的同盟標籤套到1948年，當時柏林由四國分佔，位於蘇佔區內。莫斯科毋須攻擊西方駐軍即可中斷鐵路和公路補給。C證實初期物資不足。然而，議定的空中走廊讓西方飛機可到達A的滕珀爾霍夫等機場。攻擊無武裝運輸機有令封鎖變成公開戰爭的風險。泰格爾機場提供額外運力，定時調度增加了煤炭和糧食供應。C記錄蘇方解除封鎖，西方仍然留守。地理能解釋誰先令對方付出代價，能否迫使對方退讓則取決於空路、工業實力和避免開火的意願。這些條件使蘇方優勢不足以決勝。",
+          "zh-CN": "地理位置使施压容易，取胜却难。B显示柏林远在波恩以东。不能把后来的同盟标签套到1948年，当时柏林由四国分占，位于苏占区内。莫斯科毋须攻击西方驻军即可中断铁路和公路补给。C证实初期物资不足。然而，议定的空中走廊让西方飞机可到达A的滕珀尔霍夫等机场。攻击无武装运输机有令封锁变成公开战争的风险。泰格尔机场提供额外运力，定时调度增加了煤炭和粮食供应。C记录苏方解除封锁，西方仍然留守。地理能解释谁先令对方付出代价，能否迫使对方退让则取决于空路、工业实力和避免开火的意愿。这些条件使苏方优势不足以决胜。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use B critically with the 1948 occupation arrangements.",
+              "zh-HK": "配合1948年佔領安排審慎運用B。",
+              "zh-CN": "配合1948年占领安排审慎运用B。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Read A with C on the limits of early supply.",
+              "zh-HK": "綜合A和C說明初期補給的局限。",
+              "zh-CN": "综合A和C说明初期补给的局限。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Develop specific knowledge of air access and capacity.",
+              "zh-HK": "詳述空中通道和運力的史實。",
+              "zh-CN": "详述空中通道和运力的史实。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Judge initial leverage against the outcome.",
+              "zh-HK": "對照初期優勢和結果作判斷。",
+              "zh-CN": "对照初期优势和结果作判断。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Spectators beside the Tempelhof sign watch an aircraft approach.",
+      "zh-HK": "滕珀爾霍夫名牌旁的居民觀看飛機降落。",
+      "zh-CN": "滕珀尔霍夫名牌旁的居民观看飞机降落。"
+    }
+  },
+  {
+    "id": "europe-evidence",
+    "unit": "europe",
+    "grade": "s6",
+    "title": {
+      "en": "From hunger to the Marshall Plan",
+      "zh-HK": "從飢餓到馬歇爾計劃",
+      "zh-CN": "从饥饿到马歇尔计划"
+    },
+    "picture": "atlas/europe-1.jpg",
+    "map": "case-europe",
+    "citation": {
+      "en": "George Marshall’s Harvard address of 5 June 1947, preserved by the US National Archives.",
+      "zh-HK": "馬歇爾1947年6月5日在哈佛大學的演說，美國國家檔案館藏。",
+      "zh-CN": "马歇尔1947年6月5日在哈佛大学的演说，美国国家档案馆藏。"
+    },
+    "url": "https://www.archives.gov/milestone-documents/marshall-plan",
+    "document": {
+      "en": "Europe’s need for imported food and essentials exceeded its present means of payment. European governments should agree on their needs and what they could do themselves. The United States could assist in drafting and supporting a joint programme.",
+      "zh-HK": "歐洲進口糧食和必需品的需要超出當時的支付能力。歐洲各國政府應商定所需物資和本身能做的工作。美國可以協助草擬和支援共同計劃。",
+      "zh-CN": "欧洲进口粮食和必需品的需要超出当时的支付能力。欧洲各国政府应商定所需物资和本身能做的工作。美国可以协助草拟和支援共同计划。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What two linked economic difficulties can be inferred from A? Explain the link.",
+          "zh-HK": "從A可推斷哪兩項互有關連的經濟困難？解釋兩者的關係。",
+          "zh-CN": "从A可推断哪两项互有关连的经济困难？解释两者的关系。"
+        },
+        "model": {
+          "en": "The calls for bread and coal suggest inadequate food and fuel supplies. Without coal, railway deliveries and the heating of bakeries could be disrupted. Fuel scarcity could therefore intensify a shortage of bread even where grain was available.",
+          "zh-HK": "要求麵包和煤炭，顯示糧食和燃料供應不足。缺煤可妨礙鐵路運輸和麵包爐加熱，即使有穀物，燃料短缺也可加劇麵包荒。",
+          "zh-CN": "要求面包和煤炭，显示粮食和燃料供应不足。缺煤可妨碍铁路运输和面包炉加热，即使有谷物，燃料短缺也可加剧面包荒。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify the two needs from the placard.",
+              "zh-HK": "從標語找出兩項需要。",
+              "zh-CN": "从标语找出两项需要。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain a plausible connection between them.",
+              "zh-HK": "合理解釋兩者的因果關係。",
+              "zh-CN": "合理解释两者的因果关系。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How far does A corroborate Marshall’s diagnosis in C? Consider scale and timing.",
+          "zh-HK": "A在多大程度上印證C中馬歇爾的診斷？考慮規模與時序。",
+          "zh-CN": "A在多大程度上印证C中马歇尔的诊断？考虑规模与时序。"
+        },
+        "model": {
+          "en": "The March protest predates the June speech, confirming that public demands for essentials were already visible. But Krefeld represents one locality. The slogan does not distinguish a shortage of dollars for imports from a transport failure. Continental trade accounts would test Marshall’s more precise claim.",
+          "zh-HK": "3月示威早於6月演說，證明要求必需品的呼聲早已公開出現。但克雷費爾德只是一處地方。標語未能分辨進口所需美元不足和運輸失靈。要檢驗馬歇爾更具體的說法，須參考全歐貿易賬目。",
+          "zh-CN": "3月示威早于6月演说，证明要求必需品的呼声早已公开出现。但克雷费尔德只是一处地方。标语未能分辨进口所需美元不足和运输失灵。要检验马歇尔更具体的说法，须参考全欧贸易账目。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Establish chronological corroboration.",
+              "zh-HK": "據時序說明能印證之處。",
+              "zh-CN": "据时序说明能印证之处。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a geographical or causal limit and a suitable check.",
+              "zh-HK": "解釋地域或因果上的局限並提出核查方法。",
+              "zh-CN": "解释地域或因果上的局限并提出核查方法。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“The Marshall Plan united Europe.” Assess for 1947–1952 using A–C and your own knowledge.",
+          "zh-HK": "「馬歇爾計劃使歐洲團結起來。」試據A至C及1947至1952年的史實評價此說。",
+          "zh-CN": "「马歇尔计划使欧洲团结起来。」试据A至C及1947至1952年的史实评价此说。"
+        },
+        "model": {
+          "en": "The plan strengthened habits of cooperation among recipients but widened Europe’s political division. A illustrates needs that crossed borders because coal production in one district affected transport elsewhere. C made joint planning part of the proposed response. From 1948 the OEEC gave officials a regular forum for comparing requirements. The European Payments Union in 1950 reduced obstacles to trade among members. Yet B includes Prague as well as Paris. Czechoslovakia initially showed interest in the Paris talks but withdrew under Soviet pressure. Moscow feared American scrutiny and influence over its neighbours. The creation of Comecon in 1949 gave eastern governments an alternative institution. Cooperation between former Western enemies was significant because the programme required repeated decisions about scarce resources. It did little to create institutions spanning the divide. The claim works within the participating group and fails at the continental level.",
+          "zh-HK": "計劃加強受援國合作習慣，卻加深歐洲政治分裂。A顯示跨境需要，一區產煤可影響他處運輸。C把共同規劃列為對策。1948年起歐洲經濟合作組織讓官員定期比較需要，1950年歐洲支付同盟又減少成員間貿易障礙。然而B既有巴黎，也有布拉格。捷克斯洛伐克起初有意參加巴黎會談，後來受蘇聯壓力退出。莫斯科擔心美國審查和影響鄰國。1949年經濟互助委員會成立，東歐政府另有機構。西歐昔日敵國須不斷共同分配稀缺資源，合作意義重大。計劃卻無助建立跨越陣營的制度。此說在參與國之間成立，放諸全歐則不成立。",
+          "zh-CN": "计划加强受援国合作习惯，却加深欧洲政治分裂。A显示跨境需要，一区产煤可影响他处运输。C把共同规划列为对策。1948年起欧洲经济合作组织让官员定期比较需要，1950年欧洲支付同盟又减少成员间贸易障碍。然而B既有巴黎，也有布拉格。捷克斯洛伐克起初有意参加巴黎会谈，后来受苏联压力退出。莫斯科担心美国审查和影响邻国。1949年经济互助委员会成立，东欧政府另有机构。西欧昔日敌国须不断共同分配稀缺资源，合作意义重大。计划却无助建立跨越阵营的制度。此说在参与国之间成立，放诸全欧则不成立。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Relate A and C to joint recovery.",
+              "zh-HK": "連繫A和C與共同復甦。",
+              "zh-CN": "连系A和C与共同复苏。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a concrete institution of cooperation.",
+              "zh-HK": "解釋一個具體合作機構。",
+              "zh-CN": "解释一个具体合作机构。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use Prague on B to develop the eastern response.",
+              "zh-HK": "利用B的布拉格詳述東歐回應。",
+              "zh-CN": "利用B的布拉格详述东欧回应。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Assess unity at two geographical levels.",
+              "zh-HK": "從兩個地域層面評估團結程度。",
+              "zh-CN": "从两个地域层面评估团结程度。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "A Krefeld demonstration with a placard reading “We want coal, we want bread”.",
+      "zh-HK": "克雷費爾德示威者的標語寫上「我們要煤炭，我們要麵包」。",
+      "zh-CN": "克雷费尔德示威者的标语写上「我们要煤炭，我们要面包」。"
+    }
+  },
+  {
+    "id": "planet-evidence",
+    "unit": "planet",
+    "grade": "s6",
+    "title": {
+      "en": "When does a treaty make a difference?",
+      "zh-HK": "條約何時產生實效？",
+      "zh-CN": "条约何时产生实效？"
+    },
+    "picture": "atlas/planet-2.jpg",
+    "map": "senior-planet",
+    "citation": {
+      "en": "UN Environment Programme overview of the Montreal Protocol and its implementation.",
+      "zh-HK": "聯合國環境規劃署對《蒙特利爾議定書》及其執行情況的概述。",
+      "zh-CN": "联合国环境规划署对《蒙特利尔议定书》及其执行情况的概述。"
+    },
+    "url": "https://ozone.unep.org/treaties/montreal-protocol",
+    "document": {
+      "en": "Participating countries phase out production and consumption of controlled substances according to agreed schedules. Developing countries receive different timetables and assistance through a multilateral fund. Parties periodically revise the controls in light of new information.",
+      "zh-HK": "參與國按議定時間表逐步淘汰受管制物質的生產和使用。發展中國家採用不同時間表，並獲多邊基金援助。締約方按新資料定期修訂管制措施。",
+      "zh-CN": "参与国按议定时间表逐步淘汰受管制物质的生产和使用。发展中国家采用不同时间表，并获多边基金援助。缔约方按新资料定期修订管制措施。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "Which two panels in A cannot record observations made by the date of publication? Explain why this matters.",
+          "zh-HK": "A中哪兩幅圖不可能是發表時已有的觀測紀錄？解釋其重要性。",
+          "zh-CN": "A中哪两幅图不可能是发表时已有的观测记录？解释其重要性。"
+        },
+        "model": {
+          "en": "The panels for 2041 and 2065 concern years after the graphic was published in 2015. They represent a projected recovery under assumptions about future conditions. They cannot establish that the predicted improvement actually occurred.",
+          "zh-HK": "2041年和2065年兩圖所示年份均晚於2015年發表日期，代表假設未來條件下預測的復原情況，不能證明預期改善已經發生。",
+          "zh-CN": "2041年和2065年两图所示年份均晚于2015年发表日期，代表假设未来条件下预测的复原情况，不能证明预期改善已经发生。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify both projections.",
+              "zh-HK": "找出兩幅預測圖。",
+              "zh-CN": "找出两幅预测图。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the consequence for proof of recovery.",
+              "zh-HK": "解釋對證明復原的影響。",
+              "zh-CN": "解释对证明复原的影响。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Would the persistence of depleted ozone in A disprove successful implementation of C? Explain using two different measures.",
+          "zh-HK": "A顯示臭氧仍然耗損，能否據此否定C的執行成效？以兩項不同指標解釋。",
+          "zh-CN": "A显示臭氧仍然耗损，能否据此否定C的执行成效？以两项不同指标解释。"
+        },
+        "model": {
+          "en": "C can be tested first by reported production and consumption against the relevant schedule. A concerns ozone in the atmosphere. Long-lived chemicals already released can continue to affect it after industrial use falls. Compliance can therefore precede a measurable environmental improvement.",
+          "zh-HK": "可先把申報的產量和用量與適用時間表比較，檢驗C。A關乎大氣中的臭氧。工業用量下降後，已排出的長期殘留的物質仍可繼續產生影響。因此，履約可以早於可量度的環境改善。",
+          "zh-CN": "可先把申报的产量和用量与适用时间表比较，检验C。A关乎大气中的臭氧。工业用量下降后，已排出的长期残留的物质仍可继续产生影响。因此，履约可以早于可量度的环境改善。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Specify an industrial compliance measure from C.",
+              "zh-HK": "據C提出工業履約指標。",
+              "zh-CN": "据C提出工业履约指标。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain a lag in the atmospheric measure in A.",
+              "zh-HK": "解釋A中大氣指標的滯後。",
+              "zh-CN": "解释A中大气指标的滞后。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Financial assistance mattered more than scientific evidence for international action on ozone by 2000.” Use A–C and your own knowledge to assess this claim.",
+          "zh-HK": "「截至2000年，財政援助比科學證據更能推動保護臭氧層的國際行動。」試據A至C及所知評價此說。",
+          "zh-CN": "「截至2000年，财政援助比科学证据更能推动保护臭氧层的国际行动。」试据A至C及所知评价此说。"
+        },
+        "model": {
+          "en": "Scientific evidence better explains the start of cooperation. Reports of severe Antarctic ozone loss in 1985 made an invisible danger politically urgent. The later reconstruction in A illustrates the problem, though its future panels could not have influenced the negotiators. B distinguishes Montreal from later conferences in Rio and Kyoto. Controls on selected chemicals were agreed at Montreal in 1987 before the financing mechanism was established in London in 1990. C explains why money became important. Different deadlines gave poorer economies time, but a factory also needed capital to change equipment. The Multilateral Fund helped meet agreed additional costs, making wider participation credible. Revised controls continued to depend on scientific assessment. Finance was especially influential when extending implementation to countries with fewer resources. It cannot explain why governments selected these substances or why the first agreement preceded the fund.",
+          "zh-HK": "科學證據較能解釋合作起點。1985年有關南極臭氧嚴重耗損的報告，使看不見的危險成為迫切政治問題。A事後展示問題，未來預測圖卻不可能影響當時談判。B分別標出蒙特利爾和其後開會的里約、京都。1987年蒙特利爾已議定管制若干化學品，早於1990年倫敦設立財政機制。C解釋資金何以重要。不同限期讓窮國有更多時間，工廠仍要資金更換設備。多邊基金分擔議定的額外成本，令廣泛參與更可行。其後修訂管制仍倚賴科學評估。把措施擴展到資源較少的國家時，財政尤其重要，卻不能解釋各國為何挑選這些物質，也不能解釋首項協議何以早於基金。",
+          "zh-CN": "科学证据较能解释合作起点。1985年有关南极臭氧严重耗损的报告，使看不见的危险成为迫切政治问题。A事后展示问题，未来预测图却不可能影响当时谈判。B分别标出蒙特利尔和其后开会的里约、京都。1987年蒙特利尔已议定管制若干化学品，早于1990年伦敦设立财政机制。C解释资金何以重要。不同限期让穷国有更多时间，工厂仍要资金更换设备。多边基金分担议定的额外成本，令广泛参与更可行。其后修订管制仍倚赖科学评估。把措施扩展到资源较少的国家时，财政尤其重要，却不能解释各国为何挑选这些物质，也不能解释首项协议何以早于基金。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Use A without projecting later evidence backwards.",
+              "zh-HK": "運用A而避免以後來資料解釋早年決定。",
+              "zh-CN": "运用A而避免以后来资料解释早年决定。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Distinguish the conference on B and its date from later action.",
+              "zh-HK": "分辨B中相關會議的時間與後續行動。",
+              "zh-CN": "分辨B中相关会议的时间与后续行动。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use C to explain costs and participation.",
+              "zh-HK": "據C解釋成本與參與的關係。",
+              "zh-CN": "据C解释成本与参与的关系。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Rank evidence and finance at different stages.",
+              "zh-HK": "按階段衡量證據與資金的重要性。",
+              "zh-CN": "按阶段衡量证据与资金的重要性。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "NASA graphic published in 2015 with polar views labelled 1971, 2015, 2041 and 2065, and a time axis extending to 2100.",
+      "zh-HK": "美國太空總署2015年發表的圖表，極區圖標明1971、2015、2041和2065年，時間軸伸延至2100年。",
+      "zh-CN": "美国国家航空航天局2015年发表的图表，极区图标明1971、2015、2041和2065年，时间轴伸延至2100年。"
+    }
+  },
+  {
+    "id": "health-evidence",
+    "unit": "health",
+    "grade": "s6",
+    "title": {
+      "en": "Why did the Web spread beyond CERN?",
+      "zh-HK": "萬維網為何走出歐洲核子研究組織？",
+      "zh-CN": "万维网为何走出欧洲核子研究组织？"
+    },
+    "picture": "atlas/health-1.jpg",
+    "map": "case-health",
+    "citation": {
+      "en": "Tim Berners-Lee, Information Management, A Proposal, CERN, March 1989, revised May 1990.",
+      "zh-HK": "伯納斯李在歐洲核子研究組織提交的《資訊管理建議書》，1989年3月，1990年5月修訂。",
+      "zh-CN": "伯纳斯-李在欧洲核子研究组织提交的《信息管理建议书》，1989年3月，1990年5月修订。"
+    },
+    "url": "https://www.w3.org/History/1989/proposal.html",
+    "document": {
+      "en": "At CERN, visiting staff leave frequently and knowledge about projects can disappear with them. Information may be stored on incompatible systems. A web of links would let readers move between related records without forcing everything into one hierarchy.",
+      "zh-HK": "訪問人員經常離開，項目知識可能隨之流失。資料可能存於互不兼容的系統。以連結組成網絡，可讓讀者在相關紀錄間移動，毋須把所有資料編入單一層級。",
+      "zh-CN": "访问人员经常离开，项目知识可能随之流失。资料可能存于互不兼容的系统。以连结组成网络，可让读者在相关记录间移动，毋须把所有资料编入单一层级。"
+    },
+    "parts": [
+      {
+        "question": {
+          "en": "What organisational problem was the author of C trying to solve? Use two details.",
+          "zh-HK": "C的作者試圖解決甚麼機構管理問題？引用兩項細節。",
+          "zh-CN": "C的作者试图解决什么机构管理问题？引用两项细节。"
+        },
+        "model": {
+          "en": "Researchers struggled to recover shared knowledge. Staff departures removed the people who knew how projects fitted together. Incompatible storage then made it difficult for successors to reconstruct those links from records.",
+          "zh-HK": "研究人員難以取回機構累積的共同知識。人員離開使熟悉項目關係的人流失，儲存系統互不兼容又令接任者難以從紀錄重建聯繫。",
+          "zh-CN": "研究人员难以取回机构累积的共同知识。人员离开使熟悉项目关系的人流失，储存系统互不兼容又令接任者难以从记录重建联系。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify loss of institutional knowledge.",
+              "zh-HK": "指出機構知識流失。",
+              "zh-CN": "指出机构知识流失。"
+            },
+            "marks": 1
+          },
+          {
+            "text": {
+              "en": "Explain the effects of turnover and incompatible systems.",
+              "zh-HK": "說明人員流動和系統不兼容的影響。",
+              "zh-CN": "说明人员流动和系统不兼容的影响。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Why might a museum display A beside B? Explain what each adds and what remains unknown.",
+          "zh-HK": "博物館為何可能並列展示A和B？說明兩者各有何貢獻，還有甚麼未明。",
+          "zh-CN": "博物馆为何可能并列展示A和B？说明两者各有何贡献，还有什么未明。"
+        },
+        "model": {
+          "en": "A makes the physical equipment of the first server visible. B places Geneva among distant centres such as Oxford and Hamburg, illustrating why records useful across institutions mattered. The combination connects a single machine with a multinational community. Neither source dates the connection of any particular outside laboratory.",
+          "zh-HK": "A展現首部伺服器的實物。B把日內瓦與相距頗遠的牛津、漢堡等中心並列，說明跨機構查閱紀錄的重要。兩者把一部機器與跨國群體連起來，卻都沒有指明個別外地實驗室何時接入。",
+          "zh-CN": "A展现首部服务器的实物。B把日内瓦与相距颇远的牛津、汉堡等中心并列，说明跨机构查阅记录的重要。两者把一部机器与跨国群体连起来，却都没有指明个别外地实验室何时接入。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Identify complementary evidence from both sources.",
+              "zh-HK": "指出兩則資料的互補作用。",
+              "zh-CN": "指出两则资料的互补作用。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Explain why locations cannot prove actual use.",
+              "zh-HK": "解釋地點為何不能證實實際使用情況。",
+              "zh-CN": "解释地点为何不能证实实际使用情况。"
+            },
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“An individual inventor was chiefly responsible for the spread of the Web in the 1990s.” Assess with A–C and your own knowledge.",
+          "zh-HK": "「1990年代萬維網的普及主要歸功於一位發明家。」試據A至C及所知評價此說。",
+          "zh-CN": "「1990年代万维网的普及主要归功于一位发明家。」试据A至C及所知评价此说。"
+        },
+        "model": {
+          "en": "Berners-Lee supplied a design that travelled well. His proposal in C addressed staff turnover and incompatible systems by linking records. The machine in A shows that a working service followed. B suggests the demand among scientists moving between centres such as Geneva and Oxford, although locations alone do not prove adoption. For wider diffusion other decisions were decisive. Physicists at Stanford set up a North American server in 1991. In 1993 CERN released its Web software into the public domain, reducing the risk that adopters would owe licensing fees. The Mosaic browser developed at Illinois made browsing attractive to a broader audience. These contributions reinforced each other as additional readers encouraged publishers to supply material. The inventor deserves first credit for the initial solution. Institutional openness and independent development better explain how it escaped its original specialist setting.",
+          "zh-HK": "伯納斯李提供了容易推廣的設計。C提出用連結處理人員流動和系統不兼容問題，A的機器顯示其後服務已經運作。B提示穿梭日內瓦和牛津等中心的科學家有這種需要，地點本身卻不能證明已採用。要廣泛普及，其他決定更為關鍵。1991年史丹福的物理學家設立北美伺服器。1993年歐洲核子研究組織把萬維網軟件置於公有領域，減少使用者須繳付許可費的風險。伊利諾伊州開發的Mosaic瀏覽器吸引更廣泛讀者。讀者增加又吸引出版者提供內容，各項貢獻互相加強。最初方案首功歸於發明家，但機構開放和外間開發更能解釋萬維網如何走出專業圈子。",
+          "zh-CN": "伯纳斯-李提供了容易推广的设计。C提出用连结处理人员流动和系统不兼容问题，A的机器显示其后服务已经运作。B提示穿梭日内瓦和牛津等中心的科学家有这种需要，地点本身却不能证明已采用。要广泛普及，其他决定更为关键。1991年斯坦福的物理学家设立北美服务器。1993年欧洲核子研究组织把万维网软件置于公有领域，减少使用者须缴付许可费的风险。伊利诺伊州开发的Mosaic浏览器吸引更广泛读者。读者增加又吸引出版者提供内容，各项贡献互相加强。最初方案首功归于发明家，但机构开放和外间开发更能解释万维网如何走出专业圈子。"
+        },
+        "criteria": [
+          {
+            "text": {
+              "en": "Connect the purpose in C to the evidence in A.",
+              "zh-HK": "把C的目的和A的證據連繫。",
+              "zh-CN": "把C的目的和A的证据连系。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Use B cautiously to infer potential demand.",
+              "zh-HK": "審慎運用B推斷潛在需求。",
+              "zh-CN": "审慎运用B推断潜在需求。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Develop two independent contributions to diffusion.",
+              "zh-HK": "詳述另外兩項推廣因素。",
+              "zh-CN": "详述另外两项推广因素。"
+            },
+            "marks": 2
+          },
+          {
+            "text": {
+              "en": "Weigh invention against later adoption.",
+              "zh-HK": "衡量發明和其後採用的關係。",
+              "zh-CN": "衡量发明和其后采用的关系。"
+            },
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "The preserved black workstation, monitor and keyboard used at CERN.",
+      "zh-HK": "歐洲核子研究組織使用並保存下來的黑色工作站、顯示器和鍵盤。",
+      "zh-CN": "欧洲核子研究组织使用并保存下来的黑色工作站、显示器和键盘。"
+    }
   }
 ]

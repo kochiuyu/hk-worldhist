@@ -17,18 +17,23 @@ function isLocalized(value) {
   return value && typeof value === 'object' && LOCALES.every((locale) => typeof value[locale] === 'string' && value[locale].trim() !== '');
 }
 
-function walkLocalized(value, path) {
+const readingYears = text => [...new Set(text.match(/(?<![0-9])(?:1[4-9]|20)[0-9]{2}(?![0-9])/g))].sort().join(',');
+
+function walkLocalized(value, path, checkYears = false) {
   if (Array.isArray(value)) {
-    value.forEach((item, index) => walkLocalized(item, `${path}[${index}]`));
+    value.forEach((item, index) => walkLocalized(item, `${path}[${index}]`, checkYears));
     return;
   }
   if (!value || typeof value !== 'object') return;
   const keys = Object.keys(value);
   if (keys.includes('zh-HK') || keys.includes('zh-CN') || keys.includes('en')) {
     if (!isLocalized(value)) fail(`Missing locale string at ${path}`);
+    else if (checkYears && LOCALES.some(locale => readingYears(value[locale]) !== readingYears(value.en))) {
+      fail('Check dates across translations at '+path);
+    }
     return;
   }
-  for (const key of keys) walkLocalized(value[key], `${path}.${key}`);
+  for (const key of keys) walkLocalized(value[key], `${path}.${key}`, checkYears);
 }
 
 function walkFiles(dir, acc = []) {
@@ -743,7 +748,6 @@ for (const m of seniorMaps) {
 const textbook = readJson('src/data/textbook.json');
 const bookPhotos = new Set();
 const readingText = new Set();
-const readingYears = text => [...new Set(text.match(/(?<![0-9])(?:1[4-9]|20)[0-9]{2}(?![0-9])/g))].sort().join(',');
 const imageQuestions = new Set();
 const interpretations = new Set();
 walkLocalized(textbook, 'textbook');
@@ -809,7 +813,9 @@ for (const row of textbook) {
 }
 console.log('Textbook studies',textbook.length,'with',bookPhotos.size,'illustrations.');
 const chapterMaps = readJson('src/data/atlas.json');
-walkLocalized(chapterMaps,'atlas');
+walkLocalized(chapterMaps,'atlas',true);
+walkLocalized(papers.filter(p=>p.unit),'challenges',true);
+walkLocalized(essays.filter(e=>e.id.startsWith('e')),'setE',true);
 if (chapterMaps.length!==studies.length) fail('Each senior chapter needs a map and cases');
 const atlasPhotos = new Set(textbook.flatMap(x=>x.images.map(p=>p.sourceUrl)));
 const atlasLinks = new Set();
@@ -818,16 +824,18 @@ for (const [i,chapter] of chapterMaps.entries()) {
   if (id !== studies[i]?.id || points.length !== 3 || photos.length !== 2 || cases.length !== 5 ||
       !existsSync(join('public',base))) fail('Missing atlas material for '+id);
   for (const [j,p] of points.entries()) {
+    if (!p.year || !isLocalized(p.name) || !isLocalized(p.body)) fail('Missing atlas text '+id+' '+j);
     if (!(p.x>=16 && p.x<=384 && p.y>=16 && p.y<=294) ||
         points.slice(0,j).some(q=>Math.hypot(p.x-q.x,p.y-q.y)<31)) fail('Check map position '+id+' '+j);
   }
   for (const p of photos) {
-    if (!existsSync(join('public',p.src)) || !p.licence || !p.credit || !p.sourceUrl.startsWith('https://commons.wikimedia.org/wiki/File:') ||
+    if (!isLocalized(p.title) || !isLocalized(p.caption) || !existsSync(join('public',p.src)) ||
+        !p.licence || !p.credit || !p.sourceUrl.startsWith('https://commons.wikimedia.org/wiki/File:') ||
         atlasPhotos.has(p.sourceUrl)) fail('Check atlas photograph '+p.src);
     atlasPhotos.add(p.sourceUrl);
   }
   for (const [j,c] of cases.entries()) {
-    if (c.id !== id+'-'+(j+1) || c.body.length!==2 ||
+    if (c.id !== id+'-'+(j+1) || !isLocalized(c.heading) || c.body.length!==2 ||
         c.body.some(p=>!isLocalized(p))) fail('Invalid case study '+c.id);
     for (const r of c.refs) {
       if (!r.url.startsWith('https://') || !isLocalized(r.label)) fail('Check reference '+c.id);
@@ -849,11 +857,13 @@ for (const {id} of studies) {
 }
 const synthesis = readJson('src/data/synthesis.json');
 walkLocalized(synthesis,'synthesis');
+walkLocalized(synthesis.filter(s=>s.cases),'caseGuides',true);
 const essayQuestions = new Set(essays.map(e=>e.question.en));
 const selections = new Set();
+const casesById = new Map(chapterMaps.flatMap(a=>a.cases).map(c=>[c.id,c]));
 for (const [i,m] of synthesis.entries()) {
   const lessons = m.refs.map(ref=>textbook.find(l=>l.id===ref));
-  const key = [...m.refs].sort().join('/');
+  const key = (m.cases?'cases/':'notes/')+[...m.refs].sort().join('/');
   if (m.id!=='s'+String(i+1).padStart(2,'0') || ![5,6].includes(m.refs.length) ||
       lessons.some(l=>!l) || new Set(m.refs).size!==m.refs.length || selections.has(key) ||
       essayQuestions.has(m.question.en) || ![m.question,m.opening,m.transition,m.conclusion].every(isLocalized)) {
@@ -862,7 +872,7 @@ for (const [i,m] of synthesis.entries()) {
   }
   essayQuestions.add(m.question.en);
   selections.add(key);
-  const body=[m.opening, ...lessons.flatMap(l=>[...l.notes,l.judgement]),m.transition,m.conclusion];
+  const body=[m.opening, ...lessons.flatMap(l=>m.cases ? casesById.get(l.id).body : [...l.notes,l.judgement]),m.transition,m.conclusion];
   if (body.map(p=>p.en).join(' ').split(/\s+/).length<500 ||
       ['zh-HK','zh-CN'].some(lang=>body.map(p=>p[lang]).join('').length<800)) {
     fail('Incomplete guided response '+m.id);
@@ -882,16 +892,16 @@ for (const [i,p] of plans.entries()) {
 }
 console.log(essayQuestions.size,'essay questions including',plans.length,'paragraph exercises');
 walkLocalized(essays,'essays');
-for (const set of ['a','b','c','d']) {
+for (const set of ['a','b','c','d','e']) {
   for (let n=1; n<=7; n++) {
     if (!essays.some(e=>e.id===set+n)) fail('Missing essay '+set+n);
   }
 }
 for (const e of essays) {
-  if (!/^[abcd][1-7]$/.test(e.id) || !e.units.length || e.units.some(key=>!studies.some(s=>s.id===key)) ||
+  if (!/^[abcde][1-7]$/.test(e.id) || !e.units.length || e.units.some(key=>!studies.some(s=>s.id===key)) ||
       !['question','evidence','analysis'].every(k=>isLocalized(e[k])) ||
       e.model.length<3 || !e.model.every(isLocalized)) fail('Invalid essay '+e.id);
-  if (e.id.startsWith('d') && (e.model.length < 6 ||
+  if (/^[de]/.test(e.id) && (e.model.length < 6 ||
       e.model.map(p=>p.en).join(' ').split(/\s+/).length < 500 ||
       ['zh-HK','zh-CN'].some(lang=>e.model.map(p=>p[lang]).join('').length < 800))) {
     fail('Expected a full-length model essay for '+e.id);
@@ -927,11 +937,17 @@ for (const topic of courses) {
 }
 for (const paper of papers) {
   const junior = curriculum.topics.some(t=>t.id===paper.id);
-  if (!courses.some(c=>c.id===paper.id && c.grade===paper.grade) ||
+  const challenge = chapterMaps.find(c=>c.id===paper.unit);
+  if (paper.unit && (!challenge || paper.id!==paper.unit+'-evidence' ||
+      !studies.some(c=>c.id===paper.unit && !['I','A3ii','B4iiib'].includes(c.code)))) {
+    fail('Invalid challenge paper '+paper.id);
+  }
+  if (!courses.some(c=>c.id===(paper.unit ?? paper.id) && c.grade===paper.grade) ||
       (junior ? !isLocalized(paper.bridge) || !studies.some(s=>s.id===paper.further) : !!paper.further)) {
     fail('Invalid level or study link for '+paper.id);
   }
-  if (!coursePhotoIds.has(paper.picture) || !courseMapIds.has(paper.map) ||
+  const photoExists = challenge ? challenge.photos.some(p=>p.src===paper.picture) : coursePhotoIds.has(paper.picture);
+  if (!photoExists || !courseMapIds.has(paper.map) ||
       !['title','description','citation','document'].every(k=>isLocalized(paper[k])) ||
       (paper.url && !paper.url.startsWith('https://'))) fail('Invalid sources for '+paper.id);
   if (paper.table && (!paper.table.headings.every(isLocalized) || !paper.table.rows.length ||

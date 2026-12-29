@@ -59,7 +59,7 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
                   <p>{p.aim[locale]}</p>
                   <strong>{t(scope(p))}</strong>
                 </> : <>
-                  <span class="kicker">{total(p)} {t('dbqMark')} · {p.further?20:30} {t('dbqTime')}</span>
+                  <span class="kicker">{p.unit && <>{t('dbqAdvanced')} · </>}{total(p)} {t('dbqMark')} · {p.further?20:30} {t('dbqTime')}</span>
                   <h3>{p.title[locale]}</h3>
                   {sourceLabel(p.id)==='extraSource' && <strong>{t('extraSource')}</strong>}
                 </>}

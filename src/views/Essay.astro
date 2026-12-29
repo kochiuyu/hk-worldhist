@@ -4,7 +4,8 @@ import Crumbs from '../components/Crumbs.astro';
 import PaperTools from '../components/PaperTools.astro';
 import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
-import { essays, getStudy } from '../lib/studies';
+import atlas from '../data/atlas.json';
+import { essays, getStudy, hasLongModel } from '../lib/studies';
 import { synthesis, paragraphs } from '../lib/synthesis';
 import { pathFor } from '../lib/textbook';
 import type { Locale } from '../lib/types';
@@ -17,12 +18,16 @@ const standard = essays.find(e=>e.id===id);
 const plan = paragraphs.find(e=>e.id===id);
 const exercise = guided ?? plan;
 const item = (exercise ?? standard)!;
-const facts = exercise?.evidence.map((l,i)=>({
-  link:href(pathFor(l)),
-  caption:l.topics.map((x,j)=>l.dates[j]+' · '+x[locale]).join(' / '),
-  text:[...l.notes,l.judgement].map(p=>p[locale]).join(locale==='en'?' ':''),
-  transition:i===Math.floor(exercise!.refs.length/2)
-}));
+const cases = guided?.cases ? new Map(atlas.flatMap(a=>a.cases).map(c=>[c.id,c])) : null;
+const facts = exercise?.evidence.map((l,i)=>{
+  const example = cases?.get(l.id);
+  return {
+    link:href(pathFor(l))+(example ? '#case' : ''),
+    caption:example?.heading[locale] ?? l.topics.map((x,j)=>l.dates[j]+' · '+x[locale]).join(' / '),
+    body: example ? example.body.map(p=>p[locale]) : [[...l.notes,l.judgement].map(p=>p[locale]).join(locale==='en'?' ':'')],
+    transition:i===Math.floor(exercise!.refs.length/2)
+  };
+});
 const examples = facts?.map(p=>p.caption).join(' • ');
 const criteria = [
   {title:t('essayFocus'), text:t('essayFocusText'), marks:4},
@@ -30,7 +35,7 @@ const criteria = [
   {title:t('essayAnalysis'), text:plan ? t('planReview') : guided ? t('synthTest')+' '+guided.transition[locale] : standard!.analysis[locale], marks:6},
   {title:t('essayJudgement'), text:t('essayJudgeText'), marks:4}
 ];
-const full = !!guided || id.startsWith('d');
+const full = hasLongModel(id);
 const back = href('essays')+'#'+id[0];
 ---
 <Base {locale} current="essays" title={id.toUpperCase()+' · '+item.question[locale]} description={t('essayIntro')}>
@@ -58,13 +63,13 @@ const back = href('essays')+'#'+id[0];
               <p>{l.judgement[locale]}</p>
             </>)}
           </> : guided ? <>
-            <p class="note">{t('synthIntro')}</p>
+            <p class="note">{t(guided.cases?'caseGuideIntro':'synthIntro')}</p>
             <h3>{t('essayFocus')}</h3>
             <p>{guided.opening[locale]}</p>
             {facts!.map(f=><>
               {f.transition && <><h3>{t('synthBridge')}</h3><p>{guided.transition[locale]}</p></>}
               <a class="fact" href={f.link}>{f.caption} →</a>
-              <p>{f.text}</p>
+              {f.body.map(paragraph=><p>{paragraph}</p>)}
             </>)}
             <h3>{t('synthClose')}</h3>
             <p>{guided.conclusion[locale]}</p>
