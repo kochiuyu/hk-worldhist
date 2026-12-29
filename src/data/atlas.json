@@ -1504,5 +1504,1135 @@
         ]
       }
     ]
+  },
+  {
+    "id": "growth",
+    "title": {
+      "en": "Security and sovereignty in the Japanese islands",
+      "zh-HK": "日本列島的防務與主權",
+      "zh-CN": "日本列岛的防务与主权"
+    },
+    "base": "atlas/growth.svg",
+    "points": [
+      {
+        "x": 321.03,
+        "y": 44.29,
+        "year": "1947",
+        "name": {
+          "en": "Tokyo",
+          "zh-HK": "東京",
+          "zh-CN": "东京"
+        },
+        "body": {
+          "en": "The new constitution vested sovereignty in the people. Yet the occupation authorities still operated in the capital, limiting what an elected cabinet could decide.",
+          "zh-HK": "新憲法確立主權在民，但佔領當局仍在首都運作，民選議會產生的內閣決策仍受限制。",
+          "zh-CN": "新宪法确立主权在民，但占领当局仍在首都运作，民选议会产生的内阁决策仍受限制。"
+        }
+      },
+      {
+        "x": 119.88,
+        "y": 103.21,
+        "year": "1952",
+        "name": {
+          "en": "Sasebo",
+          "zh-HK": "佐世保",
+          "zh-CN": "佐世保"
+        },
+        "body": {
+          "en": "Japan recovered sovereignty while American forces retained access to bases. Naval repairs and supplies for the Korean War sustained employment in this port.",
+          "zh-HK": "日本恢復主權，美軍仍可使用基地。韓戰期間，修理軍艦和供應物資維持了港口的就業機會。",
+          "zh-CN": "日本恢复主权，美军仍可使用基地。朝鲜战争期间，修理军舰和供应物资维持了港口的就业机会。"
+        }
+      },
+      {
+        "x": 78.97,
+        "y": 265.71,
+        "year": "1972",
+        "name": {
+          "en": "Naha",
+          "zh-HK": "那霸",
+          "zh-CN": "那霸"
+        },
+        "body": {
+          "en": "Okinawa returned to Japanese administration. Comparing its experience with mainland cities reveals how unevenly the costs of the security alliance fell across Japan.",
+          "zh-HK": "沖繩交還日本管治。與日本本土城市比較，可見各地分擔安保同盟的代價極不平均。",
+          "zh-CN": "冲绳交还日本管治。与日本本土城市比较，可见各地分担安保同盟的代价极不平均。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/growth-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treaty_of_peace_with_japan.jpg",
+        "credit": "U.S. Department of State",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 400,
+        "title": {
+          "en": "Dean Acheson signs the peace treaty with Japan, 1951",
+          "zh-HK": "1951年艾奇遜簽署對日和約",
+          "zh-CN": "1951年艾奇逊签署对日和约"
+        },
+        "caption": {
+          "en": "The delegates sit below an audience in a formal hall. The ceremony made recognition by many governments visible. Check the list of signatories for the absence of either Chinese government before taking this as evidence of an East Asian consensus.",
+          "zh-HK": "代表在觀眾席下方的會堂簽約，公開展示多國的承認。先查核簽署國名單，留意海峽兩岸的政府均沒有簽署，再判斷東亞各方是否已有共識。",
+          "zh-CN": "代表在观众席下方的会堂签约，公开展示多国的承认。先查核签署国名单，留意海峡两岸的政府均没有签署，再判断东亚各方是否已有共识。"
+        }
+      },
+      {
+        "src": "atlas/growth-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1960_Protests_against_the_United_States-Japan_Security_Treaty_07.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 744,
+        "title": {
+          "en": "Crowds outside the Diet, Tokyo, June 1960",
+          "zh-HK": "1960年6月東京國會外的人群",
+          "zh-CN": "1960年6月东京国会外的人群"
+        },
+        "caption": {
+          "en": "Trace the avenues leading to the legislature. Filling these approaches allowed demonstrators to make a parliamentary vote on the security treaty a public confrontation. Their numbers alone cannot distinguish opponents of American bases from critics of the way the vote was conducted.",
+          "zh-HK": "沿道路找出通往國會的入口。示威者聚集各條通道，把國會審議安保條約變成公開對峙。單憑人數無法區分反對美軍基地和不滿表決程序的人。",
+          "zh-CN": "沿道路找出通往国会的入口。示威者聚集各条通道，把国会审议安保条约变成公开对峙。单凭人数无法区分反对美军基地和不满表决程序的人。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "growth-1",
+        "heading": {
+          "en": "A vote in the village",
+          "zh-HK": "農村選票背後的變化",
+          "zh-CN": "农村选票背后的变化"
+        },
+        "body": [
+          {
+            "en": "In pre-war Japan a landlord could collect rice as rent from many families and employ agents to manage the farms. A tenant who quarrelled with a village notable risked losing the land that fed the household. Legal equality at the polling station had limited value where the most influential candidate was also a creditor.",
+            "zh-HK": "戰前日本的地主可向多戶佃農收取實物地租，委託代理人管理農地。佃農得罪地方名望人士，可能失去養活全家的田地。若最有勢力的候選人恰好是債主，選民即使在法律上地位平等，投票時也有顧慮。",
+            "zh-CN": "战前日本的地主可向多户佃农收取实物地租，委托代理人管理农地。佃农得罪地方名望人士，可能失去养活全家的田地。若最有势力的候选人恰好是债主，选民即使在法律上地位平等，投票时也有顾虑。"
+          },
+          {
+            "en": "Under the land reform adopted in 1946, the state bought the holdings of absentee landlords and much of the land other owners rented out. It resold plots to cultivators. Inflation reduced the real cost of fixed payments. New owners gained independence, yet many supported conservative politicians who promised to protect farm prices. Democratisation could strengthen conservative parties.",
+            "zh-HK": "按1946年通過的農地改革法例，政府收購不在村地主的出租地及其他地主的大量出租地，轉售給耕作者。通脹減輕了定額還款的實際負擔。自耕農較能自主，許多人卻支持承諾保障農產品價格的保守派政治家。民主化也可鞏固保守政黨的實力。",
+            "zh-CN": "按1946年通过的农地改革法例，政府收购不在村地主的出租地及其他地主的大量出租地，转售给耕作者。通胀减轻了定额还款的实际负担。自耕农较能自主，许多人却支持承诺保障农产品价格的保守派政治家。民主化也可巩固保守政党的实力。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "National Diet Library · Constitution of Japan, Articles 14 and 15",
+              "zh-HK": "日本國立國會圖書館・《日本國憲法》第14及15條",
+              "zh-CN": "日本国立国会图书馆·《日本国宪法》第14及15条"
+            },
+            "url": "https://www.ndl.go.jp/constitution/e/etc/c01.html"
+          },
+          {
+            "label": {
+              "en": "US Office of the Historian · The occupation and reconstruction of Japan",
+              "zh-HK": "美國國務院歷史辦公室・佔領和重建日本",
+              "zh-CN": "美国国务院历史办公室·占领和重建日本"
+            },
+            "url": "https://history.state.gov/milestones/1945-1952/japan-reconstruction"
+          }
+        ]
+      },
+      {
+        "id": "growth-2",
+        "heading": {
+          "en": "The two clocks of Okinawa",
+          "zh-HK": "沖繩為何遲了二十年才交還？",
+          "zh-CN": "冲绳为何迟了二十年才交还？"
+        },
+        "body": [
+          {
+            "en": "When the peace treaty took effect in 1952, people in Tokyo elected representatives to a sovereign parliament. Under Article 3 the United States continued to administer the Ryukyu Islands. Farmers on Okinawa faced the requisition of land for bases and disputes over rent. Elections to local institutions could do little to alter American military requirements.",
+            "zh-HK": "和約於1952年生效後，東京居民可選出代表，參與享有主權的國家的議會。根據和約第三條，美國繼續管治琉球群島。沖繩農民面對基地徵地和租金糾紛，地方選舉很難改變美軍的用地要求。",
+            "zh-CN": "和约于1952年生效后，东京居民可选出代表，参与享有主权的国家的议会。根据和约第三条，美国继续管治琉球群岛。冲绳农民面对基地征地和租金纠纷，地方选举很难改变美军的用地要求。"
+          },
+          {
+            "en": "After negotiations between Satō and Nixon, Japan resumed administration in 1972. Residents now used the yen and came under the Japanese Constitution, yet extensive bases remained under the security arrangements. A historian measuring independence by control of schools or currency would reach a different date and degree of change from one studying control of military land.",
+            "zh-HK": "經佐藤榮作與尼克遜磋商，日本於1972年恢復管治沖繩。居民改用日圓，受日本憲法保障，但根據安保安排，當地仍保留大片基地。若以學校管理權或貨幣制度衡量自主程度，所得的轉變時間和幅度便會與研究軍事用地控制權有所不同。",
+            "zh-CN": "经佐藤荣作与尼克松磋商，日本于1972年恢复管治冲绳。居民改用日元，受日本宪法保障，但根据安保安排，当地仍保留大片基地。若以学校管理权或货币制度衡量自主程度，所得的转变时间和幅度便会与研究军事用地控制权有所不同。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Japanese Foreign Ministry · Security Treaty, especially Article VI",
+              "zh-HK": "日本外務省・《日美安全保障條約》，參閱第六條",
+              "zh-CN": "日本外务省·《日美安全保障条约》，参阅第六条"
+            },
+            "url": "https://www.mofa.go.jp/region/n-america/us/q&a/ref/1.html"
+          }
+        ]
+      },
+      {
+        "id": "growth-3",
+        "heading": {
+          "en": "The household behind the production line",
+          "zh-HK": "生產線背後的家庭",
+          "zh-CN": "生产线背后的家庭"
+        },
+        "body": [
+          {
+            "en": "In the late 1950s Japanese advertisers promoted the television, washing machine and refrigerator as three treasures of household life. Electricity networks and instalment payments widened the market beyond the wealthy. Each appliance required components from specialised suppliers. With larger orders a manufacturer could spread the cost of expensive machinery over more units and lower prices again.",
+            "zh-HK": "1950年代後期，日本廣告把電視機、洗衣機和雪櫃譽為家庭「三神器」。電網普及和分期付款使普通家庭也能購買。每件電器都需要專門廠商供應零件。訂單增加，生產商便可把昂貴的機器成本攤分到更多產品上，再調低售價。",
+            "zh-CN": "1950年代后期，日本广告把电视机、洗衣机和冰箱誉为家庭「三神器」。电网普及和分期付款使普通家庭也能购买。每件电器都需要专门厂商供应零件。订单增加，生产商便可把昂贵的机器成本摊分到更多产品上，再调低售价。"
+          },
+          {
+            "en": "The resulting cycle depended on how income was distributed. Wage gains negotiated in annual spring labour campaigns helped workers at large companies become customers. Small subcontractors faced pressure to cut costs, often relying on less secure female labour. A rising national ownership rate could therefore coexist with large differences in pay and bargaining power.",
+            "zh-HK": "這個循環取決於收入分配。工會每年透過「春鬥」爭取加薪，大企業工人漸成顧客。小型承包商卻面對削減成本的壓力，往往倚賴就業保障較少的女工。全國電器普及率上升的同時，工資和議價能力仍可相差很遠。",
+            "zh-CN": "这个循环取决于收入分配。工会每年透过「春斗」争取加薪，大企业工人渐成顾客。小型承包商却面对削减成本的压力，往往倚赖就业保障较少的女工。全国电器普及率上升的同时，工资和议价能力仍可相差很远。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "growth-4",
+        "heading": {
+          "en": "Whose losses appeared in the accounts?",
+          "zh-HK": "企業賬目漏算了誰的損失？",
+          "zh-CN": "企业账目漏算了谁的损失？"
+        },
+        "body": [
+          {
+            "en": "A chemical plant at Minamata sustained municipal revenue and provided coveted jobs. Fishing families depended on the same bay for food and earnings. As illnesses spread, selling a catch became difficult even for families without a recognised patient. A company balance sheet could show rising production while household assets and earning capacity collapsed nearby.",
+            "zh-HK": "水俁市的化工廠是市政府重要稅源，職位也很搶手。漁民則靠同一海灣覓食謀生。疾病蔓延後，即使家中無人獲確診，漁獲也難以售出。企業賬目顯示產量上升，附近家庭的資產和謀生能力卻可能急劇下降。",
+            "zh-CN": "水俣市的化工厂是市政府重要税源，职位也很抢手。渔民则靠同一海湾觅食谋生。疾病蔓延后，即使家中无人获确诊，渔获也难以售出。企业账目显示产量上升，附近家庭的资产和谋生能力却可能急剧下降。"
+          },
+          {
+            "en": "In 1968 the central government publicly identified industrial pollution as the cause of Minamata disease. In 1973 the Kumamoto District Court found Chisso liable for damages. Compensation transferred some costs to the polluter. Certification still mattered greatly because the administrative boundary between recognised and unrecognised victims determined access to payments. A count of recipients consequently understates the wider social loss.",
+            "zh-HK": "1968年中央政府公開確認工業污染導致水俁病。1973年熊本地方法院裁定智索公司須負賠償責任，污染者因而承擔部分代價。行政機關認定哪些人是患者，仍大大影響賠償資格。只計算領取賠償的人數，便會低估社會整體損失。",
+            "zh-CN": "1968年中央政府公开确认工业污染导致水俣病。1973年熊本地方法院裁定智索公司须负赔偿责任，污染者因而承担部分代价。行政机关认定哪些人是患者，仍大大影响赔偿资格。只计算领取赔偿的人数，便会低估社会整体损失。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Japanese Ministry of the Environment · Recognising Minamata disease",
+              "zh-HK": "日本環境省・辨識水俁病",
+              "zh-CN": "日本环境省·辨识水俣病"
+            },
+            "url": "https://www.env.go.jp/en/chemi/hs/minamata2002/ch3.html"
+          }
+        ]
+      },
+      {
+        "id": "growth-5",
+        "heading": {
+          "en": "A fund between apology and compensation",
+          "zh-HK": "道歉與賠償之間的基金",
+          "zh-CN": "道歉与赔偿之间的基金"
+        },
+        "body": [
+          {
+            "en": "After the Kōno Statement acknowledged military involvement in the wartime system of sexual servitude, the Japanese government supported the creation of the Asian Women’s Fund in 1995. Private donations financed payments described as atonement money. Government resources supported medical and welfare projects, and prime ministers sent letters of apology to recipients.",
+            "zh-HK": "河野談話承認日軍曾參與戰時性奴役制度的運作。1995年日本政府支持成立亞洲婦女基金，以民間捐款支付「償罪金」，政府則資助醫療和福利項目，首相向受助者發出道歉信。",
+            "zh-CN": "河野谈话承认日军曾参与战时性奴役制度的运作。1995年日本政府支持成立亚洲妇女基金，以民间捐款支付「偿罪金」，政府则资助医疗和福利项目，首相向受助者发出道歉信。"
+          },
+          {
+            "en": "Survivors faced a difficult choice. Some accepted practical help and a personal acknowledgement. Others rejected the distinction between privately financed payments and compensation paid directly by the state, fearing it would weaken demands for legal responsibility. A record of how many payments were made cannot tell us whether the recipients considered the dispute settled. Their testimony is indispensable.",
+            "zh-HK": "倖存者面對艱難抉擇。有人接受實際援助，也重視親自收到道歉信。有人則反對以私人捐款代替國家直接賠償，擔心這會削弱追究法律責任的訴求。即使知道已發放多少筆款項，也無法判斷領款者是否認為爭議已告解決。她們本人的證言不可或缺。",
+            "zh-CN": "幸存者面对艰难抉择。有人接受实际援助，也重视亲自收到道歉信。有人则反对以私人捐款代替国家直接赔偿，担心这会削弱追究法律责任的诉求。即使知道已发放多少笔款项，也无法判断领款者是否认为争议已告解决。她们本人的证言不可或缺。"
+          }
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "id": "asean",
+    "title": {
+      "en": "From confrontation to consultation",
+      "zh-HK": "從對抗到協商",
+      "zh-CN": "从对抗到协商"
+    },
+    "base": "atlas/asean.svg",
+    "points": [
+      {
+        "x": 178.1,
+        "y": 162.17,
+        "year": "1963",
+        "name": {
+          "en": "Kuala Lumpur",
+          "zh-HK": "吉隆坡",
+          "zh-CN": "吉隆坡"
+        },
+        "body": {
+          "en": "The formation of Malaysia prompted opposition from Indonesia. Leaders in the new capital had to defend a federation whose territories were separated by sea.",
+          "zh-HK": "馬來西亞成立，引起印尼反對。新聯邦首都的領導人要保衞隔海相望的領土。",
+          "zh-CN": "马来西亚成立，引起印尼反对。新联邦首都的领导人要保卫隔海相望的领土。"
+        }
+      },
+      {
+        "x": 235.09,
+        "y": 265.71,
+        "year": "1966",
+        "name": {
+          "en": "Jakarta",
+          "zh-HK": "雅加達",
+          "zh-CN": "雅加达"
+        },
+        "body": {
+          "en": "A settlement with Malaysia ended confrontation. Indonesia’s new leadership could turn resources towards economic recovery and seek regional acceptance after internal upheaval.",
+          "zh-HK": "與馬來西亞達成協議，結束對抗。印尼新領導層得以調動資源重建經濟，在內部動亂後爭取鄰國接納。",
+          "zh-CN": "与马来西亚达成协议，结束对抗。印尼新领导层得以调动资源重建经济，在内部动乱后争取邻国接纳。"
+        }
+      },
+      {
+        "x": 164.91,
+        "y": 44.29,
+        "year": "1967",
+        "name": {
+          "en": "Bangkok",
+          "zh-HK": "曼谷",
+          "zh-CN": "曼谷"
+        },
+        "body": {
+          "en": "Five foreign ministers signed the ASEAN Declaration. Meeting on Thai soil helped former adversaries present cooperation as a shared undertaking among neighbours.",
+          "zh-HK": "五國外長簽署《東盟宣言》。在泰國會面，昔日對手得以把合作表述為鄰國共同參與的事業。",
+          "zh-CN": "五国外长签署《东盟宣言》。在泰国会面，昔日对手得以把合作表述为邻国共同参与的事业。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/asean-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Marcoses_and_the_Johnsons_dancing.jpg",
+        "credit": "John F. Kennedy Presidential Library and Museum",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 332,
+        "title": {
+          "en": "The Marcos and Johnson couples, September 1966",
+          "zh-HK": "1966年9月馬可斯夫婦與詹森夫婦",
+          "zh-CN": "1966年9月马科斯夫妇与詹森夫妇"
+        },
+        "caption": {
+          "en": "Formal dress and a shared dance suggest personal friendship. The American presidential collection shows how leaders presented an alliance to the public. The photograph predates martial law by six years, so it cannot establish American approval of that later decision.",
+          "zh-HK": "禮服和共舞營造私人交誼的氣氛。美國總統館藏照片展現領袖如何向公眾呈現盟友關係。照片攝於戒嚴前六年，不能據此斷言美國支持後來的決定。",
+          "zh-CN": "礼服和共舞营造私人交谊的气氛。美国总统馆藏照片展现领袖如何向公众呈现盟友关系。照片摄于戒严前六年，不能据此断言美国支持后来的决定。"
+        }
+      },
+      {
+        "src": "atlas/asean-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASEAN_Press_Briefing_on_Kampuchea_Conference.jpg",
+        "credit": "UN Photo/Yutaka Nagata",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 327,
+        "title": {
+          "en": "An ASEAN press briefing at the United Nations, 1981",
+          "zh-HK": "1981年東盟在聯合國舉行記者會",
+          "zh-CN": "1981年东盟在联合国举行记者会"
+        },
+        "caption": {
+          "en": "Singapore’s Tommy Koh occupies the centre of the panel discussing Cambodia. The United Nations emblem gave a regional group an international platform. Compare the speakers with the people whose political future was being debated. Whose voices would a refugee interview add?",
+          "zh-HK": "新加坡代表許通美居中，出席討論柬埔寨問題的記者會。聯合國徽號顯示區域組織得到國際發言平台。試把發言人與前途受討論影響的人比較，訪問難民能補充誰的聲音？",
+          "zh-CN": "新加坡代表许通美居中，出席讨论柬埔寨问题的记者会。联合国徽号显示区域组织得到国际发言平台。试把发言人与前途受讨论影响的人比较，访问难民能补充谁的声音？"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "asean-1",
+        "heading": {
+          "en": "A common language in a divided colony",
+          "zh-HK": "多語殖民地如何形成共同語言",
+          "zh-CN": "多语殖民地如何形成共同语言"
+        },
+        "body": [
+          {
+            "en": "The Netherlands East Indies included communities speaking hundreds of languages. Dutch opened doors to higher education and government service, but relatively few families could obtain that education. Malay was already familiar to traders across the islands. Newspapers, inexpensive books and voluntary associations extended its use to readers discussing wages, religion and colonial policy.",
+            "zh-HK": "荷屬東印度各族使用數百種語言。通曉荷蘭語有利升學和投身政府，能接受這種教育的家庭卻不多。商旅往來群島，早已習用馬來語。報紙、廉價書刊和民間團體使讀者也用這種語言討論工資、宗教及殖民政策。",
+            "zh-CN": "荷属东印度各族使用数百种语言。通晓荷兰语有利升学和投身政府，能接受这种教育的家庭却不多。商旅往来群岛，早已习用马来语。报纸、廉价书刊和民间团体使读者也用这种语言讨论工资、宗教及殖民政策。"
+          },
+          {
+            "en": "At the Youth Congress in Batavia in 1928, delegates affirmed a language of unity, Indonesian, based on Malay. By declining to privilege Javanese, the language of the largest ethnic group, organisers made a political offer to minorities. A shared vocabulary allowed nationalists to address a wider public even though most people still used local languages at home.",
+            "zh-HK": "1928年巴達維亞青年大會上，代表確認以馬來語為基礎的印尼語為團結國民的共同語言。主辦者沒有優待人口最多的爪哇族的語言，藉此向少數族群表示合作誠意。多數人在家仍說地方語言，民族主義者卻可用共同語言向更廣大群眾傳達主張。",
+            "zh-CN": "1928年巴达维亚青年大会上，代表确认以马来语为基础的印尼语为团结国民的共同语言。主办者没有优待人口最多的爪哇族的语言，借此向少数族群表示合作诚意。多数人在家仍说地方语言，民族主义者却可用共同语言向更广大群众传达主张。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "asean-2",
+        "heading": {
+          "en": "The diplomatic cost of a military victory",
+          "zh-HK": "軍事勝利的外交代價",
+          "zh-CN": "军事胜利的外交代价"
+        },
+        "body": [
+          {
+            "en": "In December 1948 Dutch troops took Yogyakarta and detained Sukarno and Hatta. Occupying the republican capital appeared to remove the government that the Netherlands had been negotiating with. Republican leaders, however, organised an emergency government in Sumatra. Guerrillas continued fighting and foreign correspondents reported the offensive to audiences beyond the archipelago.",
+            "zh-HK": "1948年12月荷軍攻佔日惹，拘留蘇加諾和哈達。荷蘭奪得共和國首都，與它談判的政府看來已瓦解。共和派領袖卻在蘇門答臘組織緊急政府，游擊隊繼續作戰，外國記者也把進攻消息傳到海外。",
+            "zh-CN": "1948年12月荷军攻占日惹，拘留苏加诺和哈达。荷兰夺得共和国首都，与它谈判的政府看来已瓦解。共和派领袖却在苏门答腊组织紧急政府，游击队继续作战，外国记者也把进攻消息传到海外。"
+          },
+          {
+            "en": "Asian governments meeting in New Delhi demanded the restoration of the republic’s leaders. American officials increasingly saw Dutch action as a threat to moderate nationalists who had recently suppressed a communist revolt at Madiun. The United Nations pressed for negotiations. Capturing the capital had widened the international coalition for a transfer of sovereignty, helping explain the Dutch retreat in 1949.",
+            "zh-HK": "亞洲各國政府在新德里開會，要求讓共和國領袖復職。溫和民族主義者剛平定茉莉芬的共產黨叛亂，美國官員日益擔心荷蘭出兵會削弱這批人。聯合國也促請各方談判。攻佔首都反而令更多國家支持移交主權，這有助解釋荷蘭為何在1949年退讓。",
+            "zh-CN": "亚洲各国政府在新德里开会，要求让共和国领袖复职。温和民族主义者刚平定茉莉芬的共产党叛乱，美国官员日益担心荷兰出兵会削弱这批人。联合国也促请各方谈判。攻占首都反而令更多国家支持移交主权，这有助解释荷兰为何在1949年退让。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US Office of the Historian · Decolonisation in Asia and Africa",
+              "zh-HK": "美國國務院歷史辦公室・亞非非殖民地化",
+              "zh-CN": "美国国务院历史办公室·亚非非殖民地化"
+            },
+            "url": "https://history.state.gov/milestones/1945-1952/asia-and-africa"
+          }
+        ]
+      },
+      {
+        "id": "asean-3",
+        "heading": {
+          "en": "A federation without a common market?",
+          "zh-HK": "有聯邦，為何沒有共同市場？",
+          "zh-CN": "有联邦，为何没有共同市场？"
+        },
+        "body": [
+          {
+            "en": "Singapore’s planners wanted factories to absorb workers as entrepôt trade became less able to provide jobs. Joining Malaysia in 1963 promised tariff-free access to a much larger market. Manufacturers elsewhere in the federation worried about competition from a port with established banks, warehouses and shipping connections. Who would gain if customs barriers disappeared immediately?",
+            "zh-HK": "轉口貿易漸難提供足夠職位，新加坡決策者希望工廠吸納勞工。1963年加入馬來西亞，可望免關稅進入更廣大的市場。聯邦其他地區的廠商卻害怕與銀行、貨倉和航運網絡俱全的新加坡競爭。立即撤銷關稅，誰最受惠？",
+            "zh-CN": "转口贸易渐难提供足够职位，新加坡决策者希望工厂吸纳劳工。1963年加入马来西亚，可望免关税进入更广大的市场。联邦其他地区的厂商却害怕与银行、货仓和航运网络俱全的新加坡竞争。立即撤销关税，谁最受惠？"
+          },
+          {
+            "en": "Negotiations over tariffs became entangled with the share of Singapore’s revenue going to the federal government and finance for development in Borneo. Delays weakened the economic case for merger just as rival parties began contesting one another’s political ground. Communal violence in 1964 made bargaining dangerous. Separation in 1965 left Singapore seeking customers farther overseas.",
+            "zh-HK": "關稅談判牽涉新加坡須上繳聯邦的收入比例，以及婆羅洲的發展經費。共同市場遲遲未成，削弱了合併的經濟理據，恰逢對立政黨跨區爭取選民。1964年族群衝突加深談判風險。1965年分家後，新加坡要往更遠的海外市場尋找顧客。",
+            "zh-CN": "关税谈判牵涉新加坡须上缴联邦的收入比例，以及婆罗洲的发展经费。共同市场迟迟未成，削弱了合并的经济理据，恰逢对立政党跨区争取选民。1964年族群冲突加深谈判风险。1965年分家后，新加坡要往更远的海外市场寻找顾客。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US Office of the Historian · Recognition of Singapore",
+              "zh-HK": "美國國務院歷史辦公室・美國承認新加坡的經過",
+              "zh-CN": "美国国务院历史办公室·美国承认新加坡的经过"
+            },
+            "url": "https://history.state.gov/countries/singapore"
+          }
+        ]
+      },
+      {
+        "id": "asean-4",
+        "heading": {
+          "en": "When a term limit became a political issue",
+          "zh-HK": "任期限制如何成為政治問題",
+          "zh-CN": "任期限制如何成为政治问题"
+        },
+        "body": [
+          {
+            "en": "Under the Philippine Constitution of 1935 as amended, a president could serve two consecutive four-year terms. Marcos won in 1965 and secured re-election in 1969 after heavy campaign spending. As the next election approached, a constitutional convention was considering changes to the form of government. The president had a personal stake in the outcome.",
+            "zh-HK": "按菲律賓1935年憲法的修訂條文，總統可連任一次，每屆四年。馬可斯在1965年當選，1969年耗費巨資競選，成功連任。下屆選舉臨近，制憲會議正考慮改變政體，結果直接關乎總統個人前途。",
+            "zh-CN": "按菲律宾1935年宪法的修订条文，总统可连任一次，每届四年。马科斯在1965年当选，1969年耗费巨资竞选，成功连任。下届选举临近，制宪会议正考虑改变政体，结果直接关乎总统个人前途。"
+          },
+          {
+            "en": "In September 1972 the declaration of martial law enabled arrests of opposition figures and restrictions on newspapers. Marcos then claimed approval of a new constitution through citizens’ assemblies in 1973. Procedures for recording consent were fiercely disputed. Comparing the scheduled expiry of his term with the timing of repression helps test his claim that security alone required emergency rule.",
+            "zh-HK": "1972年9月宣布戒嚴後，反對派人物遭逮捕，報業受限制。1973年馬可斯聲稱新憲法已獲公民大會通過，表決程序卻引起激烈爭議。把任期原定屆滿之日與鎮壓時間對照，有助檢驗他聲稱純為維持治安而實施緊急統治的說法。",
+            "zh-CN": "1972年9月宣布戒严后，反对派人物遭逮捕，报业受限制。1973年马科斯声称新宪法已获公民大会通过，表决程序却引起激烈争议。把任期原定届满之日与镇压时间对照，有助检验他声称纯为维持治安而实施紧急统治的说法。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "asean-5",
+        "heading": {
+          "en": "A seat at the United Nations",
+          "zh-HK": "聯合國席位之爭",
+          "zh-CN": "联合国席位之争"
+        },
+        "body": [
+          {
+            "en": "When Vietnamese forces overthrew the Khmer Rouge government in Cambodia in early 1979, Thailand faced a powerful army across its border and a growing refugee emergency. Indonesia, more wary of Chinese influence, had reasons to keep talking to Vietnam. A common ASEAN position required agreement about a limited objective despite these different assessments.",
+            "zh-HK": "1979年初越軍推翻柬埔寨紅色高棉政權，泰國面對邊境外的大軍和日趨嚴重的難民問題。印尼較防範中國勢力，有意與越南保持對話。東盟要採取共同立場，便須在不同判斷中找出有限的共同目標。",
+            "zh-CN": "1979年初越军推翻柬埔寨红色高棉政权，泰国面对边境外的大军和日趋严重的难民问题。印尼较防范中国势力，有意与越南保持对话。东盟要采取共同立场，便须在不同判断中找出有限的共同目标。"
+          },
+          {
+            "en": "The members opposed international recognition of the government installed with Vietnamese support. They campaigned for resolutions demanding withdrawal and helped sustain opposition representation at the United Nations. This gave smaller states collective diplomatic influence. It also exacted a moral price because the Khmer Rouge retained an international role despite its record of mass killing. Diplomatic unity and humanitarian achievement deserve separate judgements.",
+            "zh-HK": "成員國反對國際社會承認越南扶植的政府，爭取通過要求撤軍的決議，協助反對勢力保留在聯合國的代表權。小國集體行動增加了外交影響力，卻也付出道德代價，因為曾大規模殺人的紅色高棉得以繼續在國際舞台活動。外交團結和人道成效須分開評價。",
+            "zh-CN": "成员国反对国际社会承认越南扶植的政府，争取通过要求撤军的决议，协助反对势力保留在联合国的代表权。小国集体行动增加了外交影响力，却也付出道德代价，因为曾大规模杀人的红色高棉得以继续在国际舞台活动。外交团结和人道成效须分开评价。"
+          }
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "id": "july",
+    "title": {
+      "en": "The delivery of an ultimatum",
+      "zh-HK": "最後通牒的傳遞",
+      "zh-CN": "最后通牒的传递"
+    },
+    "base": "atlas/july.svg",
+    "points": [
+      {
+        "x": 112.66,
+        "y": 44.29,
+        "year": "23.7.1914",
+        "name": {
+          "en": "Vienna",
+          "zh-HK": "維也納",
+          "zh-CN": "维也纳"
+        },
+        "body": {
+          "en": "The Habsburg government demanded action against anti-Austrian groups. Its deadline left little opportunity for powers outside the dispute to mediate before the reply.",
+          "zh-HK": "哈布斯堡政府要求塞方對付反奧組織。限期甚短，局外列強很難在塞方答覆前居中斡旋。",
+          "zh-CN": "哈布斯堡政府要求塞方对付反奥组织。限期甚短，局外列强很难在塞方答复前居中斡旋。"
+        }
+      },
+      {
+        "x": 241.86,
+        "y": 197.79,
+        "year": "25.7.1914",
+        "name": {
+          "en": "Belgrade",
+          "zh-HK": "貝爾格萊德",
+          "zh-CN": "贝尔格莱德"
+        },
+        "body": {
+          "en": "Serbia delivered its qualified acceptance. Across the river lay Habsburg territory, exposing the capital to attack and encouraging the government to move south.",
+          "zh-HK": "塞爾維亞有保留地接受要求。河對岸就是奧匈領土，首都容易受襲，政府因而南遷。",
+          "zh-CN": "塞尔维亚有保留地接受要求。河对岸就是奥匈领土，首都容易受袭，政府因而南迁。"
+        }
+      },
+      {
+        "x": 287.34,
+        "y": 265.71,
+        "year": "28.7.1914",
+        "name": {
+          "en": "Niš",
+          "zh-HK": "尼什",
+          "zh-CN": "尼什"
+        },
+        "body": {
+          "en": "The Serbian government received the Austro-Hungarian declaration of war by telegram at its temporary seat. Distance from the frontier offered officials some protection.",
+          "zh-HK": "塞爾維亞政府在臨時駐地收到奧匈宣戰的電報。遠離邊界，官員的安全稍有保障。",
+          "zh-CN": "塞尔维亚政府在临时驻地收到奥匈宣战的电报。远离边界，官员的安全稍有保障。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/july-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bosnia-Herzegovina_and_Sanjak_of_Novibazar.JPG",
+        "credit": "The Century Dictionary and Cyclopedia, Vol X, Map No. 89, Copyright 1897 and 1902; Cyclopedia itself, Copyright 1889, 1890, 1891...1904, The Century Co., New York.",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 456,
+        "title": {
+          "en": "Bosnia and Herzegovina and the Sanjak of Novi Pazar, 1904",
+          "zh-HK": "1904年波斯尼亞和黑塞哥維那與新帕扎爾地區",
+          "zh-CN": "1904年波斯尼亚和黑塞哥维那与新帕扎尔地区"
+        },
+        "caption": {
+          "en": "Locate the strip between Serbia and Montenegro. An atlas could colour territory to suggest a clear division even where Ottoman sovereignty and Habsburg military rights overlapped. Check the date before using it to discuss the annexation of 1908.",
+          "zh-HK": "找出塞爾維亞與黑山之間的狹長地帶。地圖顏色界線分明，鄂圖曼主權和奧匈駐軍權卻可在同一地區並存。討論1908年吞併事件前，須留意製圖年份。",
+          "zh-CN": "找出塞尔维亚与黑山之间的狭长地带。地图颜色界线分明，鄂图曼主权和奥匈驻军权却可在同一地区并存。讨论1908年吞并事件前，须留意制图年份。"
+        }
+      },
+      {
+        "src": "atlas/july-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_First_International_Peace_Conference%2C_the_Hague%2C_May_-_June_1899_HU67224.jpg",
+        "credit": "Unknown author",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 314,
+        "title": {
+          "en": "Delegates at the First Hague Peace Conference, 1899",
+          "zh-HK": "1899年第一次海牙和平會議的代表",
+          "zh-CN": "1899年第一次海牙和平会议的代表"
+        },
+        "caption": {
+          "en": "A large gathering in a royal palace documents investment in diplomacy during the years of arms competition. Look beyond attendance to the agreements reached. Machinery for voluntary arbitration offered little restraint when a government refused to submit a dispute.",
+          "zh-HK": "軍備競賽期間各國仍派大批代表聚首王宮，足見當時也重視外交。除了出席情況，還要考察協議內容。一國政府若拒絕提交爭端，自願仲裁機制便難有約束力。",
+          "zh-CN": "军备竞赛期间各国仍派大批代表聚首王宫，足见当时也重视外交。除了出席情况，还要考察协议内容。一国政府若拒绝提交争端，自愿仲裁机制便难有约束力。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "july-1",
+        "heading": {
+          "en": "The ally who stayed out",
+          "zh-HK": "沒有參戰的盟友",
+          "zh-CN": "没有参战的盟友"
+        },
+        "body": [
+          {
+            "en": "Italy faced France in the Mediterranean and had joined Germany and Austria-Hungary in the Triple Alliance. Yet Italian nationalists wanted Trentino and Trieste from Austria-Hungary. By 1902 Italy had also reached a secret understanding with France on neutrality under specified conditions. A foreign ministry could accumulate several commitments that pointed in different directions.",
+            "zh-HK": "意大利在地中海與法國競爭，遂與德國、奧匈組成三國同盟。意大利民族主義者卻希望從奧匈取得特倫蒂諾和的里雅斯特。到1902年，意大利又與法國秘密諒解，約定在特定情況下保持中立。一國的外交承諾可以互相牴觸。",
+            "zh-CN": "意大利在地中海与法国竞争，遂与德国、奥匈组成三国同盟。意大利民族主义者却希望从奥匈取得特伦蒂诺和的里雅斯特。到1902年，意大利又与法国秘密谅解，约定在特定情况下保持中立。一国的外交承诺可以互相抵触。"
+          },
+          {
+            "en": "In August 1914 Rome argued that the defensive alliance imposed no duty to support an Austrian attack on Serbia. Neutrality allowed Italian ministers to bargain with both sides. The Entente promised territorial gains in the Treaty of London in April 1915. Italy declared war on Austria-Hungary in May. The alliance map of 1914 is therefore a poor guide to the armies facing each other in 1915.",
+            "zh-HK": "1914年8月意大利政府指出同盟屬防衞性質，無義務支持奧匈進攻塞爾維亞。中立使意大利可向雙方討價還價。1915年4月協約國在《倫敦條約》中許以領土，意大利於5月向奧匈宣戰。因此，很難單憑1914年的結盟地圖判斷1915年交戰雙方的陣容。",
+            "zh-CN": "1914年8月意大利政府指出同盟属防卫性质，无义务支持奥匈进攻塞尔维亚。中立使意大利可向双方讨价还价。1915年4月协约国在《伦敦条约》中许以领土，意大利于5月向奥匈宣战。因此，很难单凭1914年的结盟地图判断1915年交战双方的阵容。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "july-2",
+        "heading": {
+          "en": "A panic over ships still on the stocks",
+          "zh-HK": "未下水的軍艦為何引發恐慌？",
+          "zh-CN": "未下水的军舰为何引发恐慌？"
+        },
+        "body": [
+          {
+            "en": "In 1909 British ministers had to estimate how many dreadnoughts Germany could complete several years ahead. Orders for armour and guns might reveal ships before their keels were visible in a yard. Different assumptions about the time needed to assemble components produced very different forecasts of Britain’s margin of superiority.",
+            "zh-HK": "1909年英國大臣要估計德國在數年後能建成多少艘無畏級戰艦。船塢還看不見龍骨，裝甲和艦炮訂單已可能透露造艦計劃。對裝配時間的估計不同，推算出來的英國海軍優勢也相差很遠。",
+            "zh-CN": "1909年英国大臣要估计德国在数年后能建成多少艘无畏级战舰。船坞还看不见龙骨，装甲和舰炮订单已可能透露造舰计划。对装配时间的估计不同，推算出来的英国海军优势也相差很远。"
+          },
+          {
+            "en": "Campaigners demanded eight major ships. The government provided for four with a further four contingent on need, then authorised the second group too. Naval construction competed with money for social reform and helped turn a forecast into a domestic political contest. When using a graph of naval strength, check whether a figure counts ships ordered, launched or actually ready to fight.",
+            "zh-HK": "擴軍人士要求建造八艘主力艦。政府先安排四艘，另四艘視需要而定，後來第二批也獲批准。造艦與社會改革爭奪經費，預測軍力遂成國內政治角力的一環。閱讀海軍實力統計圖時，須分辨數字指已訂購、已下水還是已可作戰的軍艦。",
+            "zh-CN": "扩军人士要求建造八艘主力舰。政府先安排四艘，另四艘视需要而定，后来第二批也获批准。造舰与社会改革争夺经费，预测军力遂成国内政治角力的一环。阅读海军实力统计图时，须分辨数字指已订购、已下水还是已可作战的军舰。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Imperial War Museums · Testing the fleets at Jutland",
+              "zh-HK": "帝國戰爭博物館・日德蘭海戰的艦隊實力考驗",
+              "zh-CN": "帝国战争博物馆·日德兰海战的舰队实力考验"
+            },
+            "url": "https://www.iwm.org.uk/history/what-was-the-battle-of-jutland"
+          }
+        ]
+      },
+      {
+        "id": "july-3",
+        "heading": {
+          "en": "A gunboat and a banking crisis",
+          "zh-HK": "炮艦外交與金融市場",
+          "zh-CN": "炮舰外交与金融市场"
+        },
+        "body": [
+          {
+            "en": "Germany sent the Panther to Agadir in July 1911 after French troops entered Fez. Officials in Berlin hoped that pressure on France would yield colonial compensation in central Africa. British ministers had to consider a different possibility. A German naval foothold on Morocco’s Atlantic coast might threaten shipping routes beyond the Mediterranean.",
+            "zh-HK": "法軍進入非斯後，德國於1911年7月派「豹號」炮艦前往阿加迪爾，企圖向法國施壓，換取中非殖民地補償。英國大臣另有顧慮，德國一旦在摩洛哥的大西洋沿岸建立海軍據點，可能威脅地中海以外的航線。",
+            "zh-CN": "法军进入非斯后，德国于1911年7月派「豹号」炮舰前往阿加迪尔，企图向法国施压，换取中非殖民地补偿。英国大臣另有顾虑，德国一旦在摩洛哥的大西洋沿岸建立海军据点，可能威胁地中海以外的航线。"
+          },
+          {
+            "en": "Lloyd George’s Mansion House speech signalled that Britain would defend its interests. During the confrontation, nervous investors withdrew funds and German banks faced a squeeze on credit. These costs made prolonged uncertainty expensive even before a shot was fired. Germany obtained territory adjoining Cameroon from France, yet financiers had experienced how easily an overseas bargaining tactic could disturb markets at home.",
+            "zh-HK": "勞合佐治在倫敦市長官邸演說，表明英國會捍衞本身利益。對峙期間，投資者不安而撤資，德國銀行信貸緊絀。即使尚未交火，拖延已帶來代價。德國雖從法國取得毗鄰喀麥隆的領土，金融界卻切身體會海外施壓如何擾亂國內市場。",
+            "zh-CN": "劳合佐治在伦敦市长官邸演说，表明英国会捍卫本身利益。对峙期间，投资者不安而撤资，德国银行信贷紧绌。即使尚未交火，拖延已带来代价。德国虽从法国取得毗邻喀麦隆的领土，金融界却切身体会海外施压如何扰乱国内市场。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "july-4",
+        "heading": {
+          "en": "Why Albania mattered to Vienna",
+          "zh-HK": "維也納為何關心阿爾巴尼亞？",
+          "zh-CN": "维也纳为何关心阿尔巴尼亚？"
+        },
+        "body": [
+          {
+            "en": "Serbia’s exports of livestock and farm produce had long depended heavily on routes through Austria-Hungary. A customs dispute beginning in 1906 encouraged Serbian traders to seek alternative markets and transport. During the First Balkan War Serbian forces reached the Adriatic. A port there promised greater freedom from pressure by their northern neighbour.",
+            "zh-HK": "塞爾維亞出口牲畜和農產，長期倚賴途經奧匈的商路。1906年起的關稅糾紛促使塞商另覓市場和運輸路線。第一次巴爾幹戰爭期間，塞軍抵達亞得里亞海，若能取得港口，便較易擺脫北鄰的壓力。",
+            "zh-CN": "塞尔维亚出口牲畜和农产，长期倚赖途经奥匈的商路。1906年起的关税纠纷促使塞商另觅市场和运输路线。第一次巴尔干战争期间，塞军抵达亚得里亚海，若能取得港口，便较易摆脱北邻的压力。"
+          },
+          {
+            "en": "Austria-Hungary and Italy supported an Albanian state and opposed a Serbian outlet on that coast. The ambassadors meeting in London helped establish Albania’s boundaries, leaving many Albanian speakers outside them. Serbia sought compensation in Macedonia, sharpening its quarrel with Bulgaria. A settlement that prevented an immediate confrontation among great powers redistributed grievances among the Balkan states.",
+            "zh-HK": "奧匈和意大利支持阿爾巴尼亞立國，反對塞爾維亞在該處取得出海口。各國大使在倫敦開會，參與劃定阿爾巴尼亞疆界，許多說阿爾巴尼亞語的人卻留在境外。塞爾維亞轉向馬其頓尋求補償，與保加利亞的爭端加劇。列強暫免正面衝突，巴爾幹各國之間又添新怨。",
+            "zh-CN": "奥匈和意大利支持阿尔巴尼亚立国，反对塞尔维亚在该处取得出海口。各国大使在伦敦开会，参与划定阿尔巴尼亚疆界，许多说阿尔巴尼亚语的人却留在境外。塞尔维亚转向马其顿寻求补偿，与保加利亚的争端加剧。列强暂免正面冲突，巴尔干各国之间又添新怨。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "july-5",
+        "heading": {
+          "en": "What did Serbia refuse?",
+          "zh-HK": "塞爾維亞拒絕了甚麼？",
+          "zh-CN": "塞尔维亚拒绝了甚么？"
+        },
+        "body": [
+          {
+            "en": "On 23 July 1914 Austria-Hungary gave Serbia forty-eight hours to reply to its demands. The Serbian government agreed to suppress hostile publications and dissolve a named nationalist organisation. It expressed willingness to accept cooperation compatible with international law. Participation by Austrian officials in judicial proceedings inside Serbia was another matter. Belgrade invoked its constitution and criminal procedure.",
+            "zh-HK": "1914年7月23日奧匈限塞爾維亞在四十八小時內回覆要求。塞政府同意取締敵對刊物，解散指定的民族主義組織，並願接受符合國際法的合作。至於奧匈官員參與塞境內司法程序，塞方則援引本國憲法和刑事訴訟程序加以拒絕。",
+            "zh-CN": "1914年7月23日奥匈限塞尔维亚在四十八小时内回复要求。塞政府同意取缔敌对刊物，解散指定的民族主义组织，并愿接受符合国际法的合作。至于奥匈官员参与塞境内司法程序，塞方则援引本国宪法和刑事诉讼程序加以拒绝。"
+          },
+          {
+            "en": "An Austrian official investigating networks across the frontier might reasonably doubt the effectiveness of a purely Serbian inquiry. Serbian ministers could equally see a precedent for foreign intervention in their courts. Vienna broke off relations after receiving the reply on 25 July. Its willingness to discuss disputed clauses is a better test of its intentions than the length of its demands.",
+            "zh-HK": "調查跨境組織的奧匈官員有理由懷疑單靠塞方調查能否奏效。塞國大臣亦可擔心這會開外國干預司法的先例。7月25日奧匈收到答覆後隨即斷交。要判斷奧匈的意圖，考察它是否願意商議爭議條文，比數算要求有多少項更有用。",
+            "zh-CN": "调查跨境组织的奥匈官员有理由怀疑单靠塞方调查能否奏效。塞国大臣亦可担心这会开外国干预司法的先例。7月25日奥匈收到答复后随即断交。要判断奥匈的意图，考察它是否愿意商议争议条文，比数算要求有多少项更有用。"
+          }
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "id": "versailles",
+    "title": {
+      "en": "Why the western frontier mattered",
+      "zh-HK": "西部邊界為何重要？",
+      "zh-CN": "西部边界为何重要？"
+    },
+    "base": "atlas/versailles.svg",
+    "points": [
+      {
+        "x": 200.95,
+        "y": 265.71,
+        "year": "1920",
+        "name": {
+          "en": "Saarbrücken",
+          "zh-HK": "薩爾布呂肯",
+          "zh-CN": "萨尔布吕肯"
+        },
+        "body": {
+          "en": "France obtained ownership of the Saar coal mines. League administration postponed the choice of sovereignty, giving France access to fuel during reconstruction.",
+          "zh-HK": "法國取得薩爾煤礦的所有權。國聯管治把主權歸屬的決定延後，法國在重建期間得以取得燃料。",
+          "zh-CN": "法国取得萨尔煤矿的所有权。国联管治把主权归属的决定延后，法国在重建期间得以取得燃料。"
+        }
+      },
+      {
+        "x": 201.59,
+        "y": 44.29,
+        "year": "1923",
+        "name": {
+          "en": "Essen",
+          "zh-HK": "埃森",
+          "zh-CN": "埃森"
+        },
+        "body": {
+          "en": "French and Belgian troops occupied this industrial centre to enforce reparations. Workers’ refusal to cooperate made extracting goods far harder than occupying factories.",
+          "zh-HK": "法比軍隊佔領工業重鎮以強制執行賠償條款。工人拒絕合作，取得物資遠比佔領工廠困難。",
+          "zh-CN": "法比军队占领工业重镇以强制执行赔偿条款。工人拒绝合作，取得物资远比占领工厂困难。"
+        }
+      },
+      {
+        "x": 198.41,
+        "y": 96.15,
+        "year": "1936",
+        "name": {
+          "en": "Cologne",
+          "zh-HK": "科隆",
+          "zh-CN": "科隆"
+        },
+        "body": {
+          "en": "German troops entered the demilitarised Rhineland. A frontier defended on both banks of the Rhine would complicate any French advance to assist eastern allies.",
+          "zh-HK": "德軍開入萊茵非軍事區。德國若在萊茵河兩岸設防，法軍要向東進援盟友便更困難。",
+          "zh-CN": "德军开入莱茵非军事区。德国若在莱茵河两岸设防，法军要向东进援盟友便更困难。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/versailles-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-09896%2C_Franz%C3%B6sische_Alpenj%C3%A4ger_in_den_Strassen_Buers.jpg",
+        "credit": "Bundesarchiv, Bild 102-09896 / CC-BY-SA 3.0",
+        "licence": "CC BY-SA 3.0 DE",
+        "width": 500,
+        "height": 337,
+        "title": {
+          "en": "French troops in Buer in the Ruhr, March 1923",
+          "zh-HK": "1923年3月魯爾區布爾街頭的法軍",
+          "zh-CN": "1923年3月鲁尔区布尔街头的法军"
+        },
+        "caption": {
+          "en": "Armed men march past shopfronts. Occupying streets was an observable demonstration of power, while receiving coal required workers to mine, load and dispatch it. A railway freight return would be stronger evidence for judging the success of the occupation.",
+          "zh-HK": "武裝士兵列隊走過商舖，佔領街道展示軍力，取得煤炭卻要工人開採、裝車和發運。若要評估佔領成效，鐵路貨運報表更具說服力。",
+          "zh-CN": "武装士兵列队走过商舖，占领街道展示军力，取得煤炭却要工人开采、装车和发运。若要评估占领成效，铁路货运报表更具说服力。"
+        }
+      },
+      {
+        "src": "atlas/versailles-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H12478%2C_Obersalzberg%2C_M%C3%BCnchener_Abkommen%2C_Vorbereitung.jpg",
+        "credit": "Bundesarchiv, Bild 183-H12478 / Unknown author / CC-BY-SA 3.0",
+        "licence": "CC BY-SA 3.0 DE",
+        "width": 500,
+        "height": 365,
+        "title": {
+          "en": "Hitler receives Chamberlain at the Berghof, 15 September 1938",
+          "zh-HK": "1938年9月15日希特拉在貝格霍夫接見張伯倫",
+          "zh-CN": "1938年9月15日希特勒在贝格霍夫接见张伯伦"
+        },
+        "caption": {
+          "en": "Notice who travelled and who chose the setting. A personal visit allowed Chamberlain to hear Hitler’s demands directly but gave Czechoslovakia little voice at this meeting. This encounter preceded the four-power conference at Munich by a fortnight.",
+          "zh-HK": "留意誰親自遠行，誰選定會面地點。張伯倫得以直接聽取希特拉的要求，捷克斯洛伐克卻難在這次會面發言。兩星期後才召開慕尼黑四國會議。",
+          "zh-CN": "留意谁亲自远行，谁选定会面地点。张伯伦得以直接听取希特勒的要求，捷克斯洛伐克却难在这次会面发言。两星期后才召开慕尼黑四国会议。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "versailles-1",
+        "heading": {
+          "en": "One coalfield, two ways of counting",
+          "zh-HK": "上西里西亞的煤與選票",
+          "zh-CN": "上西里西亚的煤与选票"
+        },
+        "body": [
+          {
+            "en": "Upper Silesia supplied coal to factories well beyond the disputed frontier. In the plebiscite of March 1921 about three voters in five chose Germany. Yet local results varied sharply. A German majority in an industrial town might be surrounded by villages voting for Poland. Counting the district as a whole and counting by commune suggested different frontiers.",
+            "zh-HK": "上西里西亞的煤供應遠至爭議邊界以外的工廠。1921年3月公民投票，約五分之三選民選擇德國，但各地結果懸殊。工業城鎮多數人支持德國，四周村落卻可能傾向波蘭。全區合計和按市鎮點票，會得出不同界線。",
+            "zh-CN": "上西里西亚的煤供应远至争议边界以外的工厂。1921年3月公民投票，约五分之三选民选择德国，但各地结果悬殊。工业城镇多数人支持德国，四周村落却可能倾向波兰。全区合计和按市镇点票，会得出不同界线。"
+          },
+          {
+            "en": "After armed conflict the League recommended partition. Poland received much of the industrial plant despite receiving the smaller share of territory. The Geneva Convention of 1922 provided transitional economic arrangements and minority safeguards. Mine owners still needed railways, workers and customers across the new border. Even a vote supervised by outsiders left officials deciding which economic and political interests to protect.",
+            "zh-HK": "武裝衝突後，國聯建議分割。波蘭所得土地較少，卻取得不少工業設施。1922年《日內瓦公約》提供過渡期經濟安排和少數族群保障。礦主仍需要境外鐵路、工人和顧客。即使投票由外界監督，官員仍須決定優先保護哪些政治和經濟利益。",
+            "zh-CN": "武装冲突后，国联建议分割。波兰所得土地较少，却取得不少工业设施。1922年《日内瓦公约》提供过渡期经济安排和少数族群保障。矿主仍需要境外铁路、工人和顾客。即使投票由外界监督，官员仍须决定优先保护哪些政治和经济利益。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Treaty of Versailles, Part VIII · German obligations",
+              "zh-HK": "《凡爾賽條約》第八部分・德國的賠償責任",
+              "zh-CN": "《凡尔赛条约》第八部分·德国的赔偿责任"
+            },
+            "url": "https://avalon.law.yale.edu/imt/partviii.asp"
+          }
+        ]
+      },
+      {
+        "id": "versailles-2",
+        "heading": {
+          "en": "Why a new banknote bought bread",
+          "zh-HK": "新鈔票為何能換到麵包？",
+          "zh-CN": "新钞票为何能换到面包？"
+        },
+        "body": [
+          {
+            "en": "In autumn 1923 a worker paid in paper marks might rush to buy groceries before prices changed again. Businesses shortened the credit they offered customers. The government’s decision to end passive resistance in the Ruhr in September reduced its need to finance idle firms and workers, but confidence required a credible limit on future spending.",
+            "zh-HK": "1923年秋，工人收到紙馬克後可能立刻買糧，免得物價再升。商戶縮短賒賬期限。9月政府決定停止在魯爾區消極抵抗，毋須再大量資助停工的企業和工人。要重建信心，仍須令人相信政府今後會節制開支。",
+            "zh-CN": "1923年秋，工人收到纸马克后可能立刻买粮，免得物价再升。商户缩短赊账期限。9月政府决定停止在鲁尔区消极抵抗，毋须再大量资助停工的企业和工人。要重建信心，仍须令人相信政府今后会节制开支。"
+          },
+          {
+            "en": "In November the Rentenmark appeared at one unit to a trillion paper marks. Claims on agricultural and industrial property provided backing and the supply was limited. Tax and expenditure changes supported the currency. Prices stabilised before the American loans associated with the Dawes Plan arrived. Chronology distinguishes the measures that stopped runaway inflation from those that supported subsequent recovery.",
+            "zh-HK": "11月發行地租馬克，一元兌一萬億紙馬克，以農業和工業資產作抵押，限制發行量，並調整稅收和開支以穩定幣值。多茲計劃下的美國貸款尚未到位，物價已趨穩定。按時序分析，便能分清哪些措施遏止惡性通脹，哪些支援其後的復甦。",
+            "zh-CN": "11月发行地租马克，一元兑一万亿纸马克，以农业和工业资产作抵押，限制发行量，并调整税收和开支以稳定币值。道威斯计划下的美国贷款尚未到位，物价已趋稳定。按时序分析，便能分清哪些措施遏止恶性通胀，哪些支援其后的复苏。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US Office of the Historian · The Dawes and Young Plans",
+              "zh-HK": "美國國務院歷史辦公室・多茲計劃與楊格計劃",
+              "zh-CN": "美国国务院历史办公室·道威斯计划与杨格计划"
+            },
+            "url": "https://history.state.gov/milestones/1921-1936/dawes"
+          }
+        ]
+      },
+      {
+        "id": "versailles-3",
+        "heading": {
+          "en": "Why did the League succeed at the Greek frontier?",
+          "zh-HK": "國聯為何能平息希臘邊境衝突？",
+          "zh-CN": "国联为何能平息希腊边境冲突？"
+        },
+        "body": [
+          {
+            "en": "In October 1925 a frontier incident near Petrich escalated into a Greek advance into Bulgaria. Sofia appealed to the League and restrained its own troops. The Council demanded a ceasefire and withdrawal. Military observers from major powers could report whether orders had been followed. An inquiry subsequently apportioned responsibility and recommended compensation.",
+            "zh-HK": "1925年10月彼得里奇附近發生邊境事件，希軍隨後攻入保加利亞。保政府向國聯申訴，約束本國部隊。行政院要求停火撤軍，列強派出的軍事觀察員可報告執行情況。調查其後釐定責任，建議賠償。",
+            "zh-CN": "1925年10月彼得里奇附近发生边境事件，希军随后攻入保加利亚。保政府向国联申诉，约束本国部队。行政院要求停火撤军，列强派出的军事观察员可报告执行情况。调查其后厘定责任，建议赔偿。"
+          },
+          {
+            "en": "Several conditions favoured compliance. Neither government could expect a great power to protect a refusal, and withdrawal returned troops to a boundary already recognised by both states. The League offered a way to retreat without appearing simply to submit to a neighbour. The same procedure would be harder to apply when a permanent Council member itself wanted the disputed territory.",
+            "zh-HK": "當時有幾項條件利於執行決定。兩國都難以指望違令後仍獲大國庇護，撤軍也只是退回雙方已承認的邊界。國聯提供下台階，撤退不致顯得屈服於鄰國。若覬覦爭議領土的正是行政院常任理事國，同一套程序便難以奏效。",
+            "zh-CN": "当时有几项条件利于执行决定。两国都难以指望违令后仍获大国庇护，撤军也只是退回双方已承认的边界。国联提供下台阶，撤退不致显得屈服于邻国。若觊觎争议领土的正是行政院常任理事国，同一套程序便难以奏效。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Covenant of the League of Nations, Articles 10–16",
+              "zh-HK": "《國際聯盟盟約》第10至16條",
+              "zh-CN": "《国际联盟盟约》第10至16条"
+            },
+            "url": "https://avalon.law.yale.edu/imt/parti.asp"
+          }
+        ]
+      },
+      {
+        "id": "versailles-4",
+        "heading": {
+          "en": "The election Hitler lost",
+          "zh-HK": "希特拉落敗的一場選舉",
+          "zh-CN": "希特勒落败的一场选举"
+        },
+        "body": [
+          {
+            "en": "In April 1932 Hindenburg defeated Hitler in the second round of the presidential election. Social Democrats urged supporters to back the conservative incumbent as the best available barrier to a Nazi presidency. A vote for Hindenburg could express fear of Hitler even among workers who deeply distrusted the field marshal’s politics.",
+            "zh-HK": "1932年4月總統選舉第二輪投票，興登堡擊敗希特拉。社會民主黨呼籲支持者投票給這位保守派現任總統，視他為阻止納粹黨人當選的最佳人選。即使工人很不信任這名元帥的政見，也可能因畏懼希特拉而支持他。",
+            "zh-CN": "1932年4月总统选举第二轮投票，兴登堡击败希特勒。社会民主党呼吁支持者投票给这位保守派现任总统，视他为阻止纳粹党人当选的最佳人选。即使工人很不信任这名元帅的政见，也可能因畏惧希特勒而支持他。"
+          },
+          {
+            "en": "The constitution gave the president the power to appoint a chancellor. After dismissing Brüning, Hindenburg tried governments under Papen and Schleicher before appointing Hitler in January 1933. Papen believed conservative ministers could contain him. Millions of votes had given Hitler bargaining strength, yet the office through which he dismantled parliamentary democracy came from a president elected partly to keep him out.",
+            "zh-HK": "憲法賦予總統任命總理的權力。興登堡罷免布呂寧後，先後任用巴本和施萊歇爾，1933年1月再委任希特拉。巴本以為保守派閣員能控制他。數百萬選票增加了希特拉的談判籌碼，但他用來摧毀議會民主的職位，卻來自部分選民為阻止他上台而選出的總統。",
+            "zh-CN": "宪法赋予总统任命总理的权力。兴登堡罢免布吕宁后，先后任用巴本和施莱歇尔，1933年1月再委任希特勒。巴本以为保守派阁员能控制他。数百万选票增加了希特勒的谈判筹码，但他用来摧毁议会民主的职位，却来自部分选民为阻止他上台而选出的总统。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "versailles-5",
+        "heading": {
+          "en": "The road through the Suez Canal",
+          "zh-HK": "穿過蘇彝士運河的補給線",
+          "zh-CN": "穿过苏伊士运河的补给线"
+        },
+        "body": [
+          {
+            "en": "Italian forces fighting in Ethiopia needed fuel, vehicles and reinforcements. A ship sailing from an Italian port to Eritrea could use the Suez Canal instead of rounding Africa. Britain had military forces in the canal zone. Closing this route appeared to offer a direct way to make the invasion more expensive.",
+            "zh-HK": "意軍在埃塞俄比亞作戰，需要燃油、車輛和援軍。船隻從意大利前往厄立特里亞，可取道蘇彝士運河，免繞非洲南端。英國在運河區駐軍，封鎖航道看來可直接增加侵略成本。",
+            "zh-CN": "意军在埃塞俄比亚作战，需要燃油、车辆和援军。船只从意大利前往厄立特里亚，可取道苏伊士运河，免绕非洲南端。英国在运河区驻军，封锁航道看来可直接增加侵略成本。"
+          },
+          {
+            "en": "British ministers feared an Italian attack on British positions in the Mediterranean and doubted French backing in a war. The canal also operated under an international convention guaranteeing passage. League sanctions omitted oil, and the canal remained open. The gap between a public commitment to economic pressure and the risks governments would accept became visible to Mussolini well before the conquest was complete.",
+            "zh-HK": "英國大臣擔心意軍襲擊地中海的英國據點，也懷疑法國會否參戰支援。運河另受保障通航的國際公約規管。國聯制裁沒有包括石油，運河亦繼續開放。征服行動尚未完成，墨索里尼已看出各國公開承諾施加經濟壓力，實際願承受的風險卻有限。",
+            "zh-CN": "英国大臣担心意军袭击地中海的英国据点，也怀疑法国会否参战支援。运河另受保障通航的国际公约规管。国联制裁没有包括石油，运河亦继续开放。征服行动尚未完成，墨索里尼已看出各国公开承诺施加经济压力，实际愿承受的风险却有限。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US Office of the Historian · The Kellogg–Briand Pact",
+              "zh-HK": "美國國務院歷史辦公室・《非戰公約》",
+              "zh-CN": "美国国务院历史办公室·《非战公约》"
+            },
+            "url": "https://history.state.gov/milestones/1921-1936/kellogg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wars",
+    "title": {
+      "en": "Supplying the Western Front",
+      "zh-HK": "西線的補給問題",
+      "zh-CN": "西线的补给问题"
+    },
+    "base": "atlas/wars.svg",
+    "points": [
+      {
+        "x": 242.95,
+        "y": 44.29,
+        "year": "1914",
+        "name": {
+          "en": "Brussels",
+          "zh-HK": "布魯塞爾",
+          "zh-CN": "布鲁塞尔"
+        },
+        "body": {
+          "en": "Occupying a major railway junction helped German forces move supplies across Belgium. Damaged lines and long marches still delayed the columns advancing into France.",
+          "zh-HK": "佔領鐵路樞紐，便利德軍橫越比利時運送物資。鐵路受損和長途行軍仍拖慢進入法國的部隊。",
+          "zh-CN": "占领铁路枢纽，便利德军横越比利时运送物资。铁路受损和长途行军仍拖慢进入法国的部队。"
+        }
+      },
+      {
+        "x": 329.69,
+        "y": 265.71,
+        "year": "1916",
+        "name": {
+          "en": "Verdun",
+          "zh-HK": "凡爾登",
+          "zh-CN": "凡尔登"
+        },
+        "body": {
+          "en": "French commanders rotated units through the battle using a tightly regulated road supply system. Traffic control and road repairs helped sustain the defence.",
+          "zh-HK": "法軍嚴格管制公路運輸，安排部隊輪流參戰。交通調度和維修路面有助守軍持久抵抗。",
+          "zh-CN": "法军严格管制公路运输，安排部队轮流参战。交通调度和维修路面有助守军持久抵抗。"
+        }
+      },
+      {
+        "x": 70.31,
+        "y": 170.07,
+        "year": "1918",
+        "name": {
+          "en": "Amiens",
+          "zh-HK": "亞眠",
+          "zh-CN": "亚眠"
+        },
+        "body": {
+          "en": "A German advance threatened this junction linking British and French forces. Its survival helped the Allies maintain contact and concentrate men for their counteroffensive.",
+          "zh-HK": "德軍推進，威脅連接英法部隊的鐵路樞紐。盟軍保住此地，有助維持聯絡，集中兵力反攻。",
+          "zh-CN": "德军推进，威胁连接英法部队的铁路枢纽。盟军保住此地，有助维持联络，集中兵力反攻。"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "src": "atlas/wars-1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_front_1915-16.jpg",
+        "credit": "US Department of History, US Military Academy West Point",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 384,
+        "title": {
+          "en": "A military history map of the Western Front, 1915–16",
+          "zh-HK": "西線軍事史地圖，1915至1916年",
+          "zh-CN": "西线军事史地图，1915至1916年"
+        },
+        "caption": {
+          "en": "Follow the front from the coast towards Switzerland. A continuous line helps explain why commanders struggled to outflank the enemy. The scale compresses advances of a few hundred metres that cost infantry units weeks of fighting.",
+          "zh-HK": "從海岸沿戰線望向瑞士。戰線連綿，說明指揮官為何難以迂迴包抄敵軍。步兵苦戰數星期才推進數百米，在這個比例尺下卻幾乎看不出來。",
+          "zh-CN": "从海岸沿战线望向瑞士。战线连绵，说明指挥官为何难以迂回包抄敌军。步兵苦战数星期才推进数百米，在这个比例尺下却几乎看不出来。"
+        }
+      },
+      {
+        "src": "atlas/wars-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1945-08-01JapWW2BattlefrontAtlas.jpg",
+        "credit": "Army Map Service",
+        "licence": "Public domain",
+        "width": 500,
+        "height": 477,
+        "title": {
+          "en": "The Pacific war on 1 August 1945, US Army Map Service",
+          "zh-HK": "美國陸軍製圖局所示1945年8月1日太平洋戰況",
+          "zh-CN": "美国陆军制图局所示1945年8月1日太平洋战况"
+        },
+        "caption": {
+          "en": "Green and white indicate Japanese control and red Allied control. Compare Japan’s remaining positions in continental Asia with the sea separating them from the home islands. The map shows holdings before Soviet entry into the war against Japan. It cannot measure the fuel available to supply them.",
+          "zh-HK": "綠、白兩色表示日方控制區，紅色表示盟軍控制區。比較日本在亞洲大陸尚存的據點和通往本土的海域。地圖顯示蘇聯參加對日作戰前的形勢，卻無法量度日軍運送補給可用的燃料。",
+          "zh-CN": "绿、白两色表示日方控制区，红色表示盟军控制区。比较日本在亚洲大陆尚存的据点和通往本土的海域。地图显示苏联参加对日作战前的形势，却无法量度日军运送补给可用的燃料。"
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "wars-1",
+        "heading": {
+          "en": "The last mile of a breakthrough",
+          "zh-HK": "突破防線後的最後一段路",
+          "zh-CN": "突破防线后的最后一段路"
+        },
+        "body": [
+          {
+            "en": "Railways could move a division to a railhead in hours. Getting ammunition from there across ground churned by shells was much slower. Horses needed food and water, and a wagon sinking in mud could block traffic for the column behind. Even a successful bombardment destroyed roads that the attackers would soon need themselves.",
+            "zh-HK": "鐵路可在數小時內把一個師送到卸載站。要把彈藥運過滿佈彈坑的土地卻慢得多。馬匹需要糧草和水，一輛馬車陷入泥濘便可能堵塞後方車隊。即使炮轟成功，也會破壞進攻一方即將使用的道路。",
+            "zh-CN": "铁路可在数小时内把一个师送到卸载站。要把弹药运过满布弹坑的土地却慢得多。马匹需要粮草和水，一辆马车陷入泥泞便可能堵塞后方车队。即使炮轰成功，也会破坏进攻一方即将使用的道路。"
+          },
+          {
+            "en": "Meanwhile defenders falling back towards their railways could bring up reserves. Field telephone wires broke under shellfire, so news that infantry had taken a position sometimes reached headquarters too late to redirect supporting guns. Compare the distance gained on the first morning of an offensive with the distance held a week later. The difference measures part of the difficulty of turning surprise into sustained advance.",
+            "zh-HK": "守軍退向己方鐵路，較易調動援軍。野戰電話線常被炸斷，步兵已攻佔陣地的消息傳到指揮部時，有時已來不及調整炮火支援。比較攻勢首個上午推進的距離與一周後守住的範圍，可以看出把突襲優勢化為持續推進有多困難。",
+            "zh-CN": "守军退向己方铁路，较易调动援军。野战电话线常被炸断，步兵已攻占阵地的消息传到指挥部时，有时已来不及调整炮火支援。比较攻势首个上午推进的距离与一周后守住的范围，可以看出把突袭优势化为持续推进有多困难。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "wars-2",
+        "heading": {
+          "en": "Bread across an internal frontier",
+          "zh-HK": "國境之內的糧食關卡",
+          "zh-CN": "国境之内的粮食关卡"
+        },
+        "body": [
+          {
+            "en": "Austria and Hungary shared a monarch and an army, yet maintained separate governments. Before 1914 industrial districts in the Austrian half of the empire depended on Hungarian grain. Wartime shortages prompted Hungarian officials to protect their own consumers. Arguments over quotas grew sharper as the army claimed priority for food and railway wagons.",
+            "zh-HK": "奧地利和匈牙利共戴一君，共用軍隊，卻各有政府。1914年前，帝國奧地利部分的工業區倚賴匈牙利穀物。戰時糧食短缺，匈牙利官員優先保障本地消費者。軍隊又要求優先獲配糧食和火車車廂，配額之爭日益激烈。",
+            "zh-CN": "奥地利和匈牙利共戴一君，共用军队，却各有政府。1914年前，帝国奥地利部分的工业区倚赖匈牙利谷物。战时粮食短缺，匈牙利官员优先保障本地消费者。军队又要求优先获配粮食和火车车厢，配额之争日益激烈。"
+          },
+          {
+            "en": "In January 1918 a cut in the flour ration helped spark strikes around Vienna. Workers linked bread to the demand for peace while negotiators at Brest-Litovsk disputed terms with Soviet Russia. A food crisis had become a challenge to foreign policy. Comparing harvest totals with rations actually delivered to cities reveals why a multinational empire could lose loyalty even where grain still existed.",
+            "zh-HK": "1918年1月削減麵粉配給，觸發維也納一帶工潮。各方正在布列斯特立陶夫斯克與蘇俄爭議和約條件，工人把麵包與和平訴求連在一起。糧食危機演變成對外交政策的挑戰。比較收成總數與實際運抵城市的配糧，便明白為何仍有存糧的多民族帝國也會失去民心。",
+            "zh-CN": "1918年1月削减面粉配给，触发维也纳一带工潮。各方正在布列斯特立陶夫斯克与苏俄争议和约条件，工人把面包与和平诉求连在一起。粮食危机演变成对外交政策的挑战。比较收成总数与实际运抵城市的配粮，便明白为何仍有存粮的多民族帝国也会失去民心。"
+          }
+        ],
+        "refs": []
+      },
+      {
+        "id": "wars-3",
+        "heading": {
+          "en": "How a radar warning became an interception",
+          "zh-HK": "雷達警報如何變成攔截行動",
+          "zh-CN": "雷达警报如何变成拦截行动"
+        },
+        "body": [
+          {
+            "en": "British coastal radar stations could report approaching aircraft, but several stations might count the same formation. At Fighter Command headquarters reports were compared and combined. Observer Corps posts tracked aircraft inland. Group and sector controllers then decided which squadrons to send up and used radio to guide pilots towards the raiders.",
+            "zh-HK": "英國沿岸雷達站能報告敵機來襲，多個站卻可能重複計算同一機群。戰鬥機司令部比對和綜合報告，地面觀察哨追蹤進入內陸的飛機。各級管制員再決定派哪些中隊升空，以無線電引導機師迎擊。",
+            "zh-CN": "英国沿岸雷达站能报告敌机来袭，多个站却可能重复计算同一机群。战斗机司令部比对和综合报告，地面观察哨追踪进入内陆的飞机。各级管制员再决定派哪些中队升空，以无线电引导机师迎击。"
+          },
+          {
+            "en": "Accurate direction saved fuel and allowed pilots to rest between sorties instead of patrolling empty skies. A damaged communications centre could therefore reduce the value of several intact airfields. Judging the defence by the number of fighters built misses this advantage. Operational records showing how often a squadron reached the right height and position in time would test it more directly.",
+            "zh-HK": "準確引導節省燃料，機師也可在兩次出擊之間休息，免在沒有敵機的空域巡邏。通訊中心受損，幾個完好的機場也會效能大減。只計算戰鬥機產量便會忽略這項優勢。要直接檢驗成效，可查閱作戰紀錄，看中隊多少次能及時到達適當高度和位置。",
+            "zh-CN": "准确引导节省燃料，机师也可在两次出击之间休息，免在没有敌机的空域巡逻。通讯中心受损，几个完好的机场也会效能大减。只计算战斗机产量便会忽略这项优势。要直接检验成效，可查阅作战记录，看中队多少次能及时到达适当高度和位置。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "Imperial War Museums · The Battle of Britain",
+              "zh-HK": "帝國戰爭博物館・不列顛空戰",
+              "zh-CN": "帝国战争博物馆·不列颠空战"
+            },
+            "url": "https://www.iwm.org.uk/history/8-things-you-need-to-know-about-the-battle-of-britain"
+          }
+        ]
+      },
+      {
+        "id": "wars-4",
+        "heading": {
+          "en": "What was decided at Wannsee?",
+          "zh-HK": "萬湖會議協調了甚麼？",
+          "zh-CN": "万湖会议协调了甚么？"
+        },
+        "body": [
+          {
+            "en": "By the time senior officials met at Wannsee in January 1942, German killing units and their collaborators had already murdered large numbers of Jews in occupied Soviet territory. The minutes listed Jewish populations across Europe, including countries outside German control. Read against earlier shootings, this list reveals the continental ambition of the programme.",
+            "zh-HK": "高級官員於1942年1月在萬湖開會時，德國屠殺部隊及其合作者已在被佔蘇聯領土上殺害大量猶太人。會議紀錄列出歐洲各地猶太人口，甚至包括德國控制以外的國家。對照早前的槍殺事件，便看出計劃企圖遍及全歐。",
+            "zh-CN": "高级官员于1942年1月在万湖开会时，德国屠杀部队及其合作者已在被占苏联领土上杀害大量犹太人。会议记录列出欧洲各地犹太人口，甚至包括德国控制以外的国家。对照早前的枪杀事件，便看出计划企图遍及全欧。"
+          },
+          {
+            "en": "Participants represented offices concerned with transport arrangements, occupation policy, diplomacy and legal definitions of ancestry. Their cooperation helped organise deportations across jurisdictions. The minutes used evasive administrative language. Test its meaning against deportation lists and the accounts of survivors. Treating the meeting as the beginning of mass murder would obscure both the earlier victims and the purpose of coordinating further persecution.",
+            "zh-HK": "與會官員所處理的事務涉及運輸安排、佔領政策、外交和血統的法律界定。他們互相配合，便利跨區押送。會議紀錄用語含糊，須與押送名冊和倖存者證言互證。若視會議為大屠殺起點，便忽略了早期遇害者和協調進一步迫害的目的。",
+            "zh-CN": "与会官员所处理的事务涉及运输安排、占领政策、外交和血统的法律界定。他们互相配合，便利跨区押送。会议记录用语含糊，须与押送名册和幸存者证言互证。若视会议为大屠杀起点，便忽略了早期遇害者和协调进一步迫害的目的。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US Holocaust Memorial Museum · The Wannsee Conference",
+              "zh-HK": "美國大屠殺紀念館・萬湖會議",
+              "zh-CN": "美国大屠杀纪念馆·万湖会议"
+            },
+            "url": "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution"
+          }
+        ]
+      },
+      {
+        "id": "wars-5",
+        "heading": {
+          "en": "Who could speak for Poland?",
+          "zh-HK": "誰有權代表波蘭？",
+          "zh-CN": "谁有权代表波兰？"
+        },
+        "body": [
+          {
+            "en": "Britain recognised the Polish government in exile in London. As the Red Army advanced, a rival administration backed by Moscow operated from Lublin. At Yalta the Allies agreed to broaden the provisional government in Poland and hold free elections. They left unresolved how opposition parties could campaign while Soviet troops controlled the ground.",
+            "zh-HK": "英國承認設於倫敦的波蘭流亡政府。蘇軍推進期間，莫斯科支持的另一政權以盧布林為基地。盟國在雅爾達同意擴大波蘭臨時政府的代表性，舉行自由選舉。蘇軍控制當地，反對黨如何自由競選卻懸而未決。",
+            "zh-CN": "英国承认设于伦敦的波兰流亡政府。苏军推进期间，莫斯科支持的另一政权以卢布林为基地。盟国在雅尔达同意扩大波兰临时政府的代表性，举行自由选举。苏军控制当地，反对党如何自由竞选却悬而未决。"
+          },
+          {
+            "en": "In June 1945 Stanisław Mikołajczyk returned from exile to join a coalition. Britain and the United States transferred recognition in July. His Peasant Party faced intimidation before the manipulated election of January 1947. Recognition had been exchanged for a promise whose enforcement rested largely with those already holding power. The sequence helps explain later Western distrust of summit agreements.",
+            "zh-HK": "1945年6月米科瓦伊奇克結束流亡，回國加入聯合政府。英美於7月轉而承認新政府。他領導的農民黨在1947年1月受操縱的選舉前遭到恐嚇。英美以外交承認換取承諾，執行卻主要靠既得權力者。這個過程有助解釋西方後來為何不信任高峰會議的協議。",
+            "zh-CN": "1945年6月米科瓦伊奇克结束流亡，回国加入联合政府。英美于7月转而承认新政府。他领导的农民党在1947年1月受操纵的选举前遭到恐吓。英美以外交承认换取承诺，执行却主要靠既得权力者。这个过程有助解释西方后来为何不信任高峰会议的协议。"
+          }
+        ],
+        "refs": [
+          {
+            "label": {
+              "en": "US Office of the Historian · The Yalta Conference",
+              "zh-HK": "美國國務院歷史辦公室・雅爾達會議",
+              "zh-CN": "美国国务院历史办公室·雅尔达会议"
+            },
+            "url": "https://history.state.gov/milestones/1937-1945/yalta-conf"
+          }
+        ]
+      }
+    ]
   }
 ]
