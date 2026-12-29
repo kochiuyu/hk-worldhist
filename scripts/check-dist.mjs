@@ -174,6 +174,7 @@ for (const chapter of chapterMaps) {
 }
 const photoGallery = JSON.parse(readFileSync('src/data/photos.json', 'utf8'));
 for (const picture of [...pictures, ...photoGallery, ...chapterMaps.flatMap(c=>c.photos)]) {
+  if (picture.large && !existsSync(join(DIST,picture.large))) fail('Missing detail image '+picture.large);
   const asset = join(DIST, picture.src);
   if (!existsSync(asset) || statSync(asset).size === 0) fail(`dist missing picture ${picture.src}`);
 }

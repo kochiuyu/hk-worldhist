@@ -1,0 +1,86 @@
+[
+  {
+    "ids": [
+      "hong-kong-20th-century-5",
+      "hong-kong-20th-century-4"
+    ],
+    "title": {
+      "en": "Kai Tak and Chek Lap Kok",
+      "zh-HK": "啟德與赤鱲角",
+      "zh-CN": "启德与赤鱲角"
+    },
+    "question": {
+      "en": "How did moving the airport change the constraints on runway construction? Consider the angle of each photograph.",
+      "zh-HK": "遷移機場怎樣改變興建跑道的限制？想想兩張照片的拍攝角度。",
+      "zh-CN": "迁移机场怎样改变兴建跑道的限制？想想两张照片的拍摄角度。"
+    },
+    "answer": {
+      "en": "Kai Tak’s neighbours and hills limited the space for expansion. Chek Lap Kok’s reclaimed platform allowed parallel runways. The aerial view shows their layout more clearly than the ground-level view at Kai Tak, so use a map to compare exact distances.",
+      "zh-HK": "啟德鄰近民居和山丘，擴建空間有限。赤鱲角的填海平台可容納平行跑道。航拍照片比啟德的地面景觀更能顯示跑道布局，要準確比較距離仍須參考地圖。",
+      "zh-CN": "启德邻近民居和山丘，扩建空间有限。赤鱲角的填海平台可容纳平行跑道。航拍照片比启德的地面景观更能显示跑道布局，要准确比较距离仍须参考地图。"
+    }
+  },
+  {
+    "ids": [
+      "cold-war-1",
+      "cold-war-5"
+    ],
+    "title": {
+      "en": "Berlin in 1961 and 1989",
+      "zh-HK": "1961與1989年的柏林",
+      "zh-CN": "1961与1989年的柏林"
+    },
+    "question": {
+      "en": "What changed in the way people could move through Berlin? What can neither photograph establish about public opinion?",
+      "zh-HK": "人們在柏林市內的通行方式有何轉變？兩張照片都無法證明民意的哪些方面？",
+      "zh-CN": "人们在柏林市内的通行方式有何转变？两张照片都无法证明民意的哪些方面？"
+    },
+    "answer": {
+      "en": "The line of armed guards in 1961 contrasts with civilians welcoming cars through a crossing in 1989. The images show an opening of the border. Neither scene reveals how many people on either side supported political reunification.",
+      "zh-HK": "1961年武裝守衞列隊封路，1989年市民卻在口岸迎接來車。兩圖顯示邊界開放，但無法說明兩邊各有多少人支持政治統一。",
+      "zh-CN": "1961年武装守卫列队封路，1989年市民却在口岸迎接来车。两图显示边界开放，但无法说明两边各有多少人支持政治统一。"
+    }
+  },
+  {
+    "ids": [
+      "islamic-civilisation-eurasia-1",
+      "islamic-civilisation-eurasia-2"
+    ],
+    "title": {
+      "en": "Kairouan and Xi’an",
+      "zh-HK": "凱魯萬與西安",
+      "zh-CN": "凯鲁万与西安"
+    },
+    "question": {
+      "en": "How did two Muslim communities create a gathering space using different building traditions?",
+      "zh-HK": "兩地穆斯林社群怎樣運用不同建築傳統，營造聚會空間？",
+      "zh-CN": "两地穆斯林社群怎样运用不同建筑传统，营造聚会空间？"
+    },
+    "answer": {
+      "en": "Both sites have a paved court beside covered meeting spaces. The arches and square minaret at Kairouan differ from the long tiled roof and turned-up eaves in Xi’an. A shared religious practice could take distinct local architectural forms.",
+      "zh-HK": "兩處都有鋪設地面的庭院，旁邊有上蓋空間。凱魯萬的拱門和方形宣禮塔，與西安的長瓦頂和翹起的屋簷各具特色。同一宗教活動可配合不同的地方建築形式。",
+      "zh-CN": "两处都有铺设地面的庭院，旁边有上盖空间。凯鲁万的拱门和方形宣礼塔，与西安的长瓦顶和翘起的屋簷各具特色。同一宗教活动可配合不同的地方建筑形式。"
+    }
+  },
+  {
+    "ids": [
+      "housing-1",
+      "housing-4"
+    ],
+    "title": {
+      "en": "A changing railway",
+      "zh-HK": "九廣鐵路的變遷",
+      "zh-CN": "九广铁路的变迁"
+    },
+    "question": {
+      "en": "What different roles of the Kowloon–Canton Railway are suggested by its surroundings in 1916 and 1993?",
+      "zh-HK": "從1916年和1993年鐵路沿線的環境，可推斷九廣鐵路發揮了哪些不同作用？",
+      "zh-CN": "从1916年和1993年铁路沿线的环境，可推断九广铁路发挥了哪些不同作用？"
+    },
+    "answer": {
+      "en": "A terminus near the harbour could transfer goods between ships and trains. Flats beside the electrified line suggest a market for daily passenger travel. The pictures show different places. Freight and passenger statistics are needed to test whether one role grew faster than the other.",
+      "zh-HK": "近海的總站方便火車與輪船轉運貨物。電氣化路軌旁的住宅則顯示通勤客運的需求。兩圖地點不同，須參考貨運量和客運量統計，才能比較兩種功能的增長速度。",
+      "zh-CN": "近海的总站方便火车与轮船转运货物。电气化路轨旁的住宅则显示通勤客运的需求。两图地点不同，须参考货运量和客运量统计，才能比较两种功能的增长速度。"
+    }
+  }
+]

@@ -9,6 +9,8 @@ export function setupPhotos(root: HTMLElement) {
   const forward = dialog.querySelector<HTMLButtonElement>('[data-forward]')!;
   const position = dialog.querySelector<HTMLElement>('[data-position]')!;
   const prompt = dialog.querySelector<HTMLElement>('[data-prompt]')!;
+  const examples = Array.from(root.querySelectorAll<HTMLAnchorElement>('[data-pair]'));
+  const response = dialog.querySelector<HTMLDetailsElement>('.pair-answer');
   let sequence: HTMLElement[] = [];
   let current = 0;
 
@@ -16,7 +18,7 @@ export function setupPhotos(root: HTMLElement) {
   function save(view: HTMLElement[]) {
     if (!gallery) return;
     const url = new URL(location.href);
-    if (view.length) url.searchParams.set('view',view.map(p => p.querySelector('input')!.value).join(','));
+    if (view.length) url.searchParams.set('view',view.map(p => p.dataset.id).join(','));
     else url.searchParams.delete('view');
     history.replaceState(history.state, '', url);
   }
@@ -26,14 +28,24 @@ export function setupPhotos(root: HTMLElement) {
     back.hidden = forward.hidden = position.hidden = comparing || sequence.length < 2;
     position.textContent = (current + 1) + ' / ' + sequence.length;
     prompt.hidden = !comparing;
+    const example = comparing && examples.find(a => view.every(item =>
+      a.dataset.pair!.split(',').includes(item.dataset.id!)));
+    prompt.textContent = example ? example.dataset.question! : prompt.dataset.default!;
+    if (response) {
+      response.hidden = !example;
+      response.open = false;
+      response.querySelector('div')!.textContent = example ? example.dataset.answer! : '';
+    }
     display.replaceChildren(...view.map(item => {
       const copy = item.querySelector('.frame')!.cloneNode(true) as HTMLElement;
       const link = copy.querySelector('a')!;
       link.target = '_blank';
       link.rel = 'noopener';
-      link.removeAttribute('aria-label');
       link.querySelector('span')!.textContent = display.dataset.open + ' ↗';
-      copy.querySelector('img')!.loading = 'eager';
+      const image = copy.querySelector('img')!;
+      link.setAttribute('aria-label',display.dataset.open + ' · ' + image.alt);
+      image.src = link.href;
+      image.loading = 'eager';
       return copy;
     }));
     if (!dialog.open) dialog.showModal();
@@ -101,9 +113,23 @@ export function setupPhotos(root: HTMLElement) {
     update();
     previous?.querySelector('input')?.focus({ preventScroll:true });
   };
+  const photosById = new Map(prints.map(print => [print.dataset.id, print]));
+  function lookup(ids: string) {
+    const requested = [...new Set(ids.split(','))];
+    if (requested.length > 2) return [];
+    return requested.map(id => photosById.get(id)).filter((p): p is HTMLElement => !!p);
+  }
+
+  root.querySelector<HTMLElement>('.examples')!.hidden = false;
+  examples.forEach(a => a.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const view = lookup(a.dataset.pair!);
+    if (view.length === 2) render(view);
+  }));
+
   function restore() {
-    const ids = new URLSearchParams(location.search).get('view')?.split(',') ?? [];
-    const view = prints.filter((_, i) => ids.includes(choices[i].value));
+    const view = lookup(new URLSearchParams(location.search).get('view') ?? '');
     if (view.length === 1) show(view[0]);
     if (view.length === 2) render(view);
     update();

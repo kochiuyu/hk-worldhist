@@ -19,7 +19,18 @@
     "height": 375,
     "credit": "Wknight94",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skara_Brae_house_7.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skara_Brae_house_7.jpg",
+    "answer": {
+      "en": "Stone walls survive around the hollows. Turf, timber, hides and other organic roofing materials normally decay much faster than stone, so the original height and covering of the houses are harder to reconstruct.",
+      "zh-HK": "凹地四周仍有石牆。草皮、木材、獸皮等有機材料一般比石頭腐朽得快，所以較難復原房屋原來的高度和屋頂。",
+      "zh-CN": "凹地四周仍有石墙。草皮、木材、兽皮等有机材料一般比石头腐朽得快，所以较难复原房屋原来的高度和屋顶。"
+    },
+    "large": "photos/detail/human-needs-1.jpg",
+    "alt": {
+      "en": "Stone-lined hollows lie beneath grass beside a bay. A protective roof covers one hollow.",
+      "zh-HK": "海灣旁的草地下有石牆圍成的凹地，其中一處蓋上保護頂篷。",
+      "zh-CN": "海湾旁的草地下有石墙围成的凹地，其中一处盖上保护顶篷。"
+    }
   },
   {
     "id": "human-needs-2",
@@ -41,7 +52,18 @@
     "height": 1174,
     "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warka_vase_%28background_retouched%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warka_vase_%28background_retouched%29.jpg",
+    "answer": {
+      "en": "The lower bands show resources such as plants and animals. Higher up, figures carry produce towards a ceremonial scene. The arrangement links agricultural work with offerings at a temple.",
+      "zh-HK": "下層刻有植物和動物等資源，上層人物拿着物產走向儀式場面。這種排列把農業勞動和神廟供奉聯繫起來。",
+      "zh-CN": "下层刻有植物和动物等资源，上层人物拿着物产走向仪式场面。这种排列把农业劳动和神庙供奉联系起来。"
+    },
+    "large": "photos/detail/human-needs-2.jpg",
+    "alt": {
+      "en": "A tall pale stone vessel on a narrow foot has several horizontal bands of relief carving.",
+      "zh-HK": "淺色石瓶高身窄足，瓶身有多層橫列的浮雕。",
+      "zh-CN": "浅色石瓶高身窄足，瓶身有多层横列的浮雕。"
+    }
   },
   {
     "id": "human-needs-3",
@@ -63,7 +85,17 @@
     "height": 221,
     "credit": "Alx R",
     "licence": "CC BY 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egypt%2C_Luxor%2C_Karnak_temple_complex_-_panoramio_-_Alx_R_%284%29_%28lintel%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egypt%2C_Luxor%2C_Karnak_temple_complex_-_panoramio_-_Alx_R_%284%29_%28lintel%29.jpg",
+    "answer": {
+      "en": "The oval cartouches distinguish royal names from nearby signs. Replacing a name could allow a ruler to claim credit for an impressive temple and associate himself with the gods honoured there.",
+      "zh-HK": "橢圓形王名框使王名有別於附近符號。改刻名字可使新王把宏偉神廟的建造功勞歸於自己，也可把自己與廟內供奉的神明聯繫起來。",
+      "zh-CN": "椭圆形王名框使王名有别于附近符号。改刻名字可使新王把宏伟神庙的建造功劳归于自己，也可把自己与庙内供奉的神明联系起来。"
+    },
+    "alt": {
+      "en": "Pairs of long oval frames contain carved symbols on either side of a central design.",
+      "zh-HK": "中央圖案兩旁排列着長橢圓框，框內刻有符號。",
+      "zh-CN": "中央图案两旁排列着长椭圆框，框内刻有符号。"
+    }
   },
   {
     "id": "human-needs-4",
@@ -85,7 +117,18 @@
     "height": 375,
     "credit": "Saqib Qayyum",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjodaro_-_view_of_the_stupa_mound.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjodaro_-_view_of_the_stupa_mound.JPG",
+    "answer": {
+      "en": "Buildings of different dates occupy the same mound. Recording the layers lets archaeologists distinguish material buried by the earlier city from foundations or objects introduced by later builders.",
+      "zh-HK": "同一土丘上可有不同年代的建築。記錄地層有助考古學家分辨哪些遺物來自早期城市，哪些地基或物品是後人加建或帶來的。",
+      "zh-CN": "同一土丘上可有不同年代的建筑。记录地层有助考古学家分辨哪些遗物来自早期城市，哪些地基或物品是后人加建或带来的。"
+    },
+    "large": "photos/detail/human-needs-4.jpg",
+    "alt": {
+      "en": "Low brick walls form rectangular spaces below a mound topped by a rounded structure.",
+      "zh-HK": "磚砌矮牆圍成多個長方形空間，後方土丘頂有圓形建築。",
+      "zh-CN": "砖砌矮墙围成多个长方形空间，后方土丘顶有圆形建筑。"
+    }
   },
   {
     "id": "human-needs-5",
@@ -107,7 +150,18 @@
     "height": 408,
     "credit": "Chez Cåsver (Xuan Che)",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oracle_bones_pit.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oracle_bones_pit.JPG",
+    "answer": {
+      "en": "A concentration suggests deliberate storage or disposal. The words can identify a question put to an ancestor about rain, harvest or warfare and sometimes record what happened afterwards.",
+      "zh-HK": "甲骨集中一處，可能是有人特意收藏或棄置。刻辭則可說明人們就降雨、收成或戰爭向祖先問卜的內容，有時還記下後來的結果。",
+      "zh-CN": "甲骨集中一处，可能是有人特意收藏或弃置。刻辞则可说明人们就降雨、收成或战争向祖先问卜的内容，有时还记下后来的结果。"
+    },
+    "large": "photos/detail/human-needs-5.jpg",
+    "alt": {
+      "en": "A spotlight illuminates a cluster of pale fragments in a deep earthen hollow.",
+      "zh-HK": "射燈照亮深坑中集中擺放的淺色碎片。",
+      "zh-CN": "射灯照亮深坑中集中摆放的浅色碎片。"
+    }
   },
   {
     "id": "european-civilisation-1",
@@ -129,7 +183,18 @@
     "height": 333,
     "credit": "Giles Laurent",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+    "answer": {
+      "en": "Pale buildings stand against the sky above a rocky summit. People could see a shared sacred landmark from different neighbourhoods long before reaching the entrance.",
+      "zh-HK": "淺色建築矗立在岩頂，以天空為背景。不同街區的人遠在到達入口之前，已能看見這個共同的宗教地標。",
+      "zh-CN": "浅色建筑矗立在岩顶，以天空为背景。不同街区的人远在到达入口之前，已能看见这个共同的宗教地标。"
+    },
+    "large": "photos/detail/european-civilisation-1.jpg",
+    "alt": {
+      "en": "Temple columns stand out against the evening sky on the edge of a rocky hill.",
+      "zh-HK": "暮色下，岩山頂部的神廟石柱輪廓分明。",
+      "zh-CN": "暮色下，岩山顶部的神庙石柱轮廓分明。"
+    }
   },
   {
     "id": "european-civilisation-2",
@@ -151,7 +216,18 @@
     "height": 330,
     "credit": "Jebulon",
     "licence": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arch_Septimius_Severus_Column_Phocas_Forum_Romanum_Rome.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arch_Septimius_Severus_Column_Phocas_Forum_Romanum_Rome.jpg",
+    "answer": {
+      "en": "The high central arch draws the eye towards carved scenes and inscriptions. People crossing the Forum repeatedly encountered the emperor’s account of victory during everyday journeys.",
+      "zh-HK": "高大的中央拱門把視線引向浮雕和銘文。人們日常穿過廣場，便會反覆接觸皇帝對軍事勝利的敘述。",
+      "zh-CN": "高大的中央拱门把视线引向浮雕和铭文。人们日常穿过广场，便会反复接触皇帝对军事胜利的叙述。"
+    },
+    "large": "photos/detail/european-civilisation-2.jpg",
+    "alt": {
+      "en": "A tall central arch and lower side arches support a carved upper storey.",
+      "zh-HK": "高大的中央拱門和兩旁較矮的拱門承托刻有浮雕的上層結構。",
+      "zh-CN": "高大的中央拱门和两旁较矮的拱门承托刻有浮雕的上层结构。"
+    }
   },
   {
     "id": "european-civilisation-3",
@@ -173,7 +249,18 @@
     "height": 332,
     "credit": "Wolfgang Staudt",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_HDR.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_HDR.jpg",
+    "answer": {
+      "en": "The stacked arches support a channel high above the valley. A slight continuous fall let gravity carry water towards the city while avoiding a steep descent followed by an uphill climb.",
+      "zh-HK": "多層拱門把水道托在河谷上方。水道持續微微向下傾斜，水便可借重力流向城市，毋須先急降至谷底再爬升。",
+      "zh-CN": "多层拱门把水道托在河谷上方。水道持续微微向下倾斜，水便可借重力流向城市，毋须先急降至谷底再爬升。"
+    },
+    "large": "photos/detail/european-civilisation-3.jpg",
+    "alt": {
+      "en": "Stone arches rise in tiers, with smaller arches supporting a nearly level channel at the top.",
+      "zh-HK": "石拱層層架起，最上層的小拱托着近乎水平的水道。",
+      "zh-CN": "石拱层层架起，最上层的小拱托着近乎水平的水道。"
+    }
   },
   {
     "id": "european-civilisation-4",
@@ -195,7 +282,18 @@
     "height": 295,
     "credit": "Chensiyuan",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg",
+    "answer": {
+      "en": "Compare the number and positions of towers, the gateways and the line of the outer wall. Early drawings or photographs could also reveal which roof shapes were choices made by restorers.",
+      "zh-HK": "比較塔樓數目和位置、城門及外牆走向。早期圖畫或照片也可顯示哪些屋頂形狀是修復者的選擇。",
+      "zh-CN": "比较塔楼数量和位置、城门及外墙走向。早期图画或照片也可显示哪些屋顶形状是修复者的选择。"
+    },
+    "large": "photos/detail/european-civilisation-4.jpg",
+    "alt": {
+      "en": "Two rings of stone walls and round towers surround red-roofed buildings.",
+      "zh-HK": "兩重石牆和圓塔圍繞一片紅頂建築。",
+      "zh-CN": "两重石墙和圆塔围绕一片红顶建筑。"
+    }
   },
   {
     "id": "european-civilisation-5",
@@ -217,7 +315,18 @@
     "height": 751,
     "credit": "MMensler",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chartres_-_Cath%C3%A9drale_%282012.01%29_08.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chartres_-_Cath%C3%A9drale_%282012.01%29_08.jpg",
+    "answer": {
+      "en": "Coloured figures and repeated shapes divide a large story into smaller scenes. A listener could recognise a familiar figure or event in the glass and recall the spoken account without reading a text.",
+      "zh-HK": "彩色人物和反覆出現的圖形把故事分成小場面。聽眾認出玻璃上的人物或事件，即使沒有閱讀文字，也可回想聽過的故事。",
+      "zh-CN": "彩色人物和反复出现的图形把故事分成小场面。听众认出玻璃上的人物或事件，即使没有阅读文字，也可回想听过的故事。"
+    },
+    "large": "photos/detail/european-civilisation-5.jpg",
+    "alt": {
+      "en": "A round panel of coloured glass with a radiating pattern sits above five narrow windows.",
+      "zh-HK": "五扇狹長窗戶上方有一扇彩色玻璃圓窗，圖案由中心向外放射。",
+      "zh-CN": "五扇狭长窗户上方有一扇彩色玻璃圆窗，图案由中心向外放射。"
+    }
   },
   {
     "id": "islamic-civilisation-eurasia-1",
@@ -239,7 +348,17 @@
     "height": 709,
     "credit": "MAREK SZAREJKO from CLONMEL, IRELAND - POLAND",
     "licence": "CC BY-SA 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg",
+    "answer": {
+      "en": "The open centre provides room for large gatherings. People arriving early could wait in the shelter of the covered edges, which offered shade as the sun moved across the courtyard.",
+      "zh-HK": "中央空地能容納大批人群。早到的人可在有蓋的邊廊等候，太陽照射角度改變時仍能找到陰涼處。",
+      "zh-CN": "中央空地能容纳大批人群。早到的人可在有盖的边廊等候，太阳照射角度改变时仍能找到阴凉处。"
+    },
+    "alt": {
+      "en": "A square tower rises above a courtyard edged by long arcades.",
+      "zh-HK": "方塔高出庭院，四周有長長的拱廊。",
+      "zh-CN": "方塔高出庭院，四周有长长的拱廊。"
+    }
   },
   {
     "id": "islamic-civilisation-eurasia-2",
@@ -261,7 +380,18 @@
     "height": 333,
     "credit": "Ronnie Macdonald from Chelmsford, United Kingdom",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xian_Great_Mosque_12_%285459243082%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xian_Great_Mosque_12_%285459243082%29.jpg",
+    "answer": {
+      "en": "Both sites use courtyards. In Xi’an, the sloping tiled roof and projecting eaves resemble other Chinese halls. At Kairouan, a tower rises above long rows of arches surrounding the court.",
+      "zh-HK": "兩處都設庭院。西安清真寺的斜瓦頂和外伸屋簷與中國其他殿堂相似，凱魯萬則有高塔聳立在圍繞庭院的長排拱廊之上。",
+      "zh-CN": "两处都设庭院。西安清真寺的斜瓦顶和外伸屋簷与中国其他殿堂相似，凯鲁万则有高塔耸立在围绕庭院的长排拱廊之上。"
+    },
+    "large": "photos/detail/islamic-civilisation-eurasia-2.jpg",
+    "alt": {
+      "en": "A low hall with a blue-green tiled roof and upturned eaves faces a paved court.",
+      "zh-HK": "鋪有青綠瓦片、屋簷向上翹起的殿堂面向石板庭院。",
+      "zh-CN": "铺有青绿瓦片、屋簷向上翘起的殿堂面向石板庭院。"
+    }
   },
   {
     "id": "islamic-civilisation-eurasia-3",
@@ -283,7 +413,17 @@
     "height": 766,
     "credit": "Juan Laurent",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Court_of_the_Lions%2C_Alhambra_by_Juan_Laurent.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Court_of_the_Lions%2C_Alhambra_by_Juan_Laurent.jpg",
+    "answer": {
+      "en": "Slender columns support repeated arches decorated with intricate patterns. Compare the arrangement of columns and the carved surfaces with dated drawings. The photograph records their condition in 1871, after centuries of alterations.",
+      "zh-HK": "纖細的柱子承托一連串飾有細密花紋的拱門。可把柱列布局和雕花表面與有年代的圖畫比較。照片記錄的是歷經數百年改動後在1871年的面貌。",
+      "zh-CN": "纤细的柱子承托一连串饰有细密花纹的拱门。可把柱列布局和雕花表面与有年代的图画比较。照片记录的是历经数百年改动后在1871年的面貌。"
+    },
+    "alt": {
+      "en": "Slender columns support intricately decorated arches around a bright courtyard.",
+      "zh-HK": "明亮庭院四周，纖細的柱子支撐着裝飾細密的拱門。",
+      "zh-CN": "明亮庭院四周，纤细的柱子支撑着装饰细密的拱门。"
+    }
   },
   {
     "id": "islamic-civilisation-eurasia-4",
@@ -305,7 +445,18 @@
     "height": 375,
     "credit": "Gustavo Jeronimo / MrPanyGoff",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg",
+    "answer": {
+      "en": "The entrances face a common public space. A visiting merchant could bring a manuscript, a new method of calculation or news from another city. Students could translate, copy and carry it onwards.",
+      "zh-HK": "各學院入口朝向同一公共空間。到訪商人可帶來手稿、新的計算方法或外地消息，學生再加以翻譯、抄錄和傳播。",
+      "zh-CN": "各学院入口朝向同一公共空间。到访商人可带来手稿、新的计算方法或外地消息，学生再加以翻译、抄录和传播。"
+    },
+    "large": "photos/detail/islamic-civilisation-eurasia-4.jpg",
+    "alt": {
+      "en": "Monumental gateways with tiled decoration face a single open square.",
+      "zh-HK": "以瓷磚裝飾的高大門樓朝向同一片開闊廣場。",
+      "zh-CN": "以瓷砖装饰的高大门楼朝向同一片开阔广场。"
+    }
   },
   {
     "id": "islamic-civilisation-eurasia-5",
@@ -327,7 +478,18 @@
     "height": 635,
     "credit": "Jacopo Koushan (User:Jacopo188) Photograph by Masoud Safarniya (User:M.safarniya)",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iranian_Astrolabe_14.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iranian_Astrolabe_14.jpg",
+    "answer": {
+      "en": "Gravity keeps the suspended disc vertical. An observer can align a sight with the star and read an angle against a reliable reference. Tilting the disc would change that reading.",
+      "zh-HK": "圓盤懸掛時，重力使它保持垂直。觀測者可用瞄準器對準星體，沿穩定的基準讀取角度。圓盤傾斜會影響讀數。",
+      "zh-CN": "圆盘悬挂时，重力使它保持垂直。观测者可用瞄准器对准星体，沿稳定的基准读取角度。圆盘倾斜会影响读数。"
+    },
+    "large": "photos/detail/islamic-civilisation-eurasia-5.jpg",
+    "alt": {
+      "en": "A circular brass instrument has engraved scales, overlapping pointers and a ring at the top.",
+      "zh-HK": "圓形黃銅儀器刻有尺度，指針交疊，頂部設有圓環。",
+      "zh-CN": "圆形黄铜仪器刻有尺度，指针交叠，顶部设有圆环。"
+    }
   },
   {
     "id": "early-hong-kong-1",
@@ -349,7 +511,18 @@
     "height": 375,
     "credit": "Baycrest",
     "licence": "CC BY-SA 2.5",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kun_Ting_Study_Hall%2C_Ping_Shan_Heritage_Trail.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kun_Ting_Study_Hall%2C_Ping_Shan_Heritage_Trail.JPG",
+    "answer": {
+      "en": "Solid brick walls, beams and carefully finished arches required skilled work. Spending resources on a permanent school suggests the clan expected several generations to benefit from study and examination preparation.",
+      "zh-HK": "堅固的磚牆、屋樑和精細的拱門需要熟練工匠建造。宗族投資興建長久使用的書室，顯示期望多代子弟從讀書和備考中受益。",
+      "zh-CN": "坚固的砖墙、屋梁和精细的拱门需要熟练工匠建造。宗族投资兴建长久使用的书室，显示期望多代子弟从读书和备考中受益。"
+    },
+    "large": "photos/detail/early-hong-kong-1.jpg",
+    "alt": {
+      "en": "Wooden beams span brick walls above a succession of round arches.",
+      "zh-HK": "木樑橫跨磚牆，下方是一連串圓拱門。",
+      "zh-CN": "木梁横跨砖墙，下方是一连串圆拱门。"
+    }
   },
   {
     "id": "early-hong-kong-2",
@@ -371,7 +544,18 @@
     "height": 371,
     "credit": "Chong Fat",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_KatHingWai_EntranceGate_2014.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_KatHingWai_EntranceGate_2014.jpg",
+    "answer": {
+      "en": "A narrow passage interrupts an otherwise long wall. A few guards could check people at this one point and close the gate in danger, reducing the length of boundary that needed constant watching.",
+      "zh-HK": "長牆上只見一道狹窄通道。少數守衞可集中在此查問來人，遇險時關門，減少須經常看守的範圍。",
+      "zh-CN": "长墙上只见一道狭窄通道。少数守卫可集中在此查问来人，遇险时关门，减少须经常看守的范围。"
+    },
+    "large": "photos/detail/early-hong-kong-2.jpg",
+    "alt": {
+      "en": "A narrow doorway opens in a long grey brick wall edged with plants.",
+      "zh-HK": "沿邊種有植物的灰磚長牆中開有一道窄門。",
+      "zh-CN": "沿边种有植物的灰砖长墙中开有一道窄门。"
+    }
   },
   {
     "id": "early-hong-kong-3",
@@ -393,7 +577,18 @@
     "height": 333,
     "credit": "Laszlo Ilyes from Cleveland, Ohio, USA",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_festival_Flying_colors_parade_Cheung_Chau.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_festival_Flying_colors_parade_Cheung_Chau.jpg",
+    "answer": {
+      "en": "Costumed performers need helpers and space to move. Neighbourhood groups prepare costumes and floats, while organisers, shopkeepers and residents agree on routes and make room along busy streets.",
+      "zh-HK": "穿戲服的表演者要有人協助，也需要活動空間。街坊團體準備服飾和彩架，主辦者、商戶和居民則協調路線，在繁忙街道上騰出地方。",
+      "zh-CN": "穿戏服的表演者要有人协助，也需要活动空间。街坊团体准备服饰和彩架，主办者、商户和居民则协调路线，在繁忙街道上腾出地方。"
+    },
+    "large": "photos/detail/early-hong-kong-3.jpg",
+    "alt": {
+      "en": "Dancers in brightly coloured costumes parade past shops and onlookers.",
+      "zh-HK": "身穿鮮艷服飾的舞者巡遊經過店舖和圍觀人群。",
+      "zh-CN": "身穿鲜艳服饰的舞者巡游经过店舖和围观人群。"
+    }
   },
   {
     "id": "early-hong-kong-4",
@@ -415,7 +610,17 @@
     "height": 768,
     "credit": "Baycrest",
     "licence": "CC BY-SA 2.5",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tai_Hang.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tai_Hang.JPG",
+    "answer": {
+      "en": "Matching a surviving street or temple on two maps gives a fixed point. Land added between the old shore and today’s harbour can explain why the sea is now farther away without the village having moved.",
+      "zh-HK": "在兩幅地圖找出仍在的街道或廟宇作定位點。舊岸與今天海港之間新增的土地，可解釋村落即使未曾搬遷，為何今天也遠離海邊。",
+      "zh-CN": "在两幅地图找出仍在的街道或庙宇作定位点。旧岸与今天海港之间新增的土地，可解释村落即使未曾搬迁，为何今天也远离海边。"
+    },
+    "alt": {
+      "en": "Low buildings stand between rows of apartment towers and a wooded hillside.",
+      "zh-HK": "多排高層住宅與林木茂盛的山坡之間有一群矮樓。",
+      "zh-CN": "多排高层住宅与林木茂盛的山坡之间有一群矮楼。"
+    }
   },
   {
     "id": "early-hong-kong-5",
@@ -437,7 +642,18 @@
     "height": 325,
     "credit": "Pascal Leclerc",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tin_Hau_Temple_Causeway_Bay_Hong_Kong.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tin_Hau_Temple_Causeway_Bay_Hong_Kong.jpg",
+    "answer": {
+      "en": "Sailors might build a shrine within easy reach of a landing place. Plotting several temples against an early chart could suggest former anchorages. A temple alone cannot establish a precise route.",
+      "zh-HK": "船民可能在方便登岸之處附近建廟。把多座廟宇的位置與舊海圖對照，可推測往日的停泊地點。單靠一座廟宇難以確定航線。",
+      "zh-CN": "船民可能在方便登岸之处附近建庙。把多座庙宇的位置与旧海图对照，可推测往日的停泊地点。单靠一座庙宇难以确定航线。"
+    },
+    "large": "photos/detail/early-hong-kong-5.jpg",
+    "alt": {
+      "en": "A white-walled temple has green roof tiles and red lanterns near the entrance.",
+      "zh-HK": "白牆廟宇蓋着綠瓦，入口附近掛有紅燈籠。",
+      "zh-CN": "白墙庙宇盖着绿瓦，入口附近挂有红灯笼。"
+    }
   },
   {
     "id": "rise-of-modern-europe-1",
@@ -459,7 +675,18 @@
     "height": 335,
     "credit": "Gary Campbell-Hall",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+    "answer": {
+      "en": "Curved ribs converge far above street level. Builders had to lift heavy materials, prevent the walls from spreading under the load and support unfinished brickwork across a span too wide for ordinary scaffolding.",
+      "zh-HK": "弧形拱肋在離地很高的地方匯合。工匠要把重物吊高，防止牆壁受壓向外傾斜，還要在普通棚架難以跨越的空間支撐未完成的磚構。",
+      "zh-CN": "弧形拱肋在离地很高的地方汇合。工匠要把重物吊高，防止墙壁受压向外倾斜，还要在普通棚架难以跨越的空间支撑未完成的砖构。"
+    },
+    "large": "photos/detail/rise-of-modern-europe-1.jpg",
+    "alt": {
+      "en": "White ribs divide a vast red dome into curved sections above the rooftops.",
+      "zh-HK": "白色拱肋把高出屋頂的巨大紅色穹頂分成多塊弧面。",
+      "zh-CN": "白色拱肋把高出屋顶的巨大红色穹顶分成多块弧面。"
+    }
   },
   {
     "id": "rise-of-modern-europe-2",
@@ -481,7 +708,18 @@
     "height": 312,
     "credit": "NYC Wanderer (Kevin Eng)",
     "licence": "CC BY-SA 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg",
+    "answer": {
+      "en": "A printer could ink and press the same arrangement of movable type onto many sheets before dismantling it. Decorative initials and coloured details could still be added by hand, making individual copies distinctive.",
+      "zh-HK": "印刷工匠可在拆版前反覆上墨，把同一版活字印在多張紙上。首字裝飾和色彩仍可由人手添加，令各冊各有特色。",
+      "zh-CN": "印刷工匠可在拆版前反复上墨，把同一版活字印在多张纸上。首字装饰和色彩仍可由人手添加，令各册各有特色。"
+    },
+    "large": "photos/detail/rise-of-modern-europe-2.jpg",
+    "alt": {
+      "en": "An open book in a display case has two columns of closely spaced text on each page.",
+      "zh-HK": "展櫃內攤開的書本每頁有兩欄排列緊密的文字。",
+      "zh-CN": "展柜内摊开的书本每页有两栏排列紧密的文字。"
+    }
   },
   {
     "id": "rise-of-modern-europe-3",
@@ -503,7 +741,18 @@
     "height": 375,
     "credit": "Toniklemm",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_und_Schlosskirche_Wittenberg_Luftbild_2024_Toni_Klemm.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_und_Schlosskirche_Wittenberg_Luftbild_2024_Toni_Klemm.jpg",
+    "answer": {
+      "en": "Printers could produce many short, affordable copies in readers’ own languages. Travellers carried them to other towns, where booksellers sold them and people read them aloud to neighbours.",
+      "zh-HK": "印刷商可以讀者熟悉的語言大量印製廉價短文。旅客把小冊子帶到其他城鎮，由書商發售，也有人讀給鄰居聽。",
+      "zh-CN": "印刷商可以读者熟悉的语言大量印制廉价短文。旅客把小册子带到其他城镇，由书商发售，也有人读给邻居听。"
+    },
+    "large": "photos/detail/rise-of-modern-europe-3.jpg",
+    "alt": {
+      "en": "A tall church tower and long roof dominate the town skyline at dusk.",
+      "zh-HK": "黃昏時分，高聳的教堂塔樓和長屋頂在市鎮天際線上分外突出。",
+      "zh-CN": "黄昏时分，高耸的教堂塔楼和长屋顶在市镇天际线上分外突出。"
+    }
   },
   {
     "id": "rise-of-modern-europe-4",
@@ -525,7 +774,18 @@
     "height": 408,
     "credit": "Tamorlan",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JamesWattEngine.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JamesWattEngine.jpg",
+    "answer": {
+      "en": "A piston rocks the beam about its centre. A rod transmits that movement to a rotating mechanism, and the large flywheel helps maintain a steady speed to drive machinery.",
+      "zh-HK": "活塞帶動橫樑繞支點上下擺動。連桿把動力傳至旋轉裝置，大飛輪幫助維持穩定轉速，帶動機器運作。",
+      "zh-CN": "活塞带动横梁绕支点上下摆动。连杆把动力传至旋转装置，大飞轮帮助维持稳定转速，带动机器运作。"
+    },
+    "large": "photos/detail/rise-of-modern-europe-4.jpg",
+    "alt": {
+      "en": "A rod connects a large wheel to one end of a pivoting beam on a working model.",
+      "zh-HK": "模型上的連桿把大輪與橫樑的一端連接起來，橫樑可繞支點擺動。",
+      "zh-CN": "模型上的连杆把大轮与横梁的一端连接起来，横梁可绕支点摆动。"
+    }
   },
   {
     "id": "rise-of-modern-europe-5",
@@ -547,7 +807,18 @@
     "height": 262,
     "credit": "ToucanWings",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+    "answer": {
+      "en": "The avenues direct attention towards a single vast residence. The scale of construction and the precisely ordered grounds could suggest a monarch with the wealth and authority to command land and labour.",
+      "zh-HK": "多條大道把視線引向一座宏偉宮殿。建築的規模和園地的整齊布局，可使人感到君主擁有調動土地和人力的財富及權威。",
+      "zh-CN": "多条大道把视线引向一座宏伟宫殿。建筑的规模和园地的整齐布局，可使人感到君主拥有调动土地和人力的财富及权威。"
+    },
+    "large": "photos/detail/rise-of-modern-europe-5.jpg",
+    "alt": {
+      "en": "Long, straight avenues and paired gardens converge on a palace seen from above.",
+      "zh-HK": "從高處看，筆直的長道和兩側對稱的花園伸向中央的宮殿。",
+      "zh-CN": "从高处看，笔直的长道和两侧对称的花园伸向中央的宫殿。"
+    }
   },
   {
     "id": "european-colonial-expansion-1",
@@ -569,7 +840,18 @@
     "height": 477,
     "credit": "Alvesgaspar",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+    "answer": {
+      "en": "The low platform gave guns a position close to the shipping channel. Protecting the river entrance helped keep ships, cargo and the port itself safe at the point where ocean routes converged.",
+      "zh-HK": "低矮平台讓火炮靠近航道。遠洋航線在河口匯聚，守衞這裏有助保障船隻、貨物和港口本身。",
+      "zh-CN": "低矮平台让火炮靠近航道。远洋航线在河口汇聚，守卫这里有助保障船只、货物和港口本身。"
+    },
+    "large": "photos/detail/european-colonial-expansion-1.jpg",
+    "alt": {
+      "en": "A square tower rises from a low, wide stone platform at the water’s edge.",
+      "zh-HK": "水邊有一座方塔，塔下是低矮寬闊的石台。",
+      "zh-CN": "水边有一座方塔，塔下是低矮宽阔的石台。"
+    }
   },
   {
     "id": "european-colonial-expansion-2",
@@ -591,7 +873,18 @@
     "height": 375,
     "credit": "Sandro Senn",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Jesus.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Jesus.jpg",
+    "answer": {
+      "en": "A permanent garrison needed fresh water, food, fuel and materials to repair the walls. Supplies from surrounding communities could arrive more regularly than cargo carried all the way from Portugal.",
+      "zh-HK": "長駐守軍需要淡水、糧食、燃料和修補城牆的材料。周邊社區供應物資，班次可比從葡萄牙遠道運來的船貨穩定。",
+      "zh-CN": "长驻守军需要淡水、粮食、燃料和修补城墙的材料。周边社区供应物资，班次可比从葡萄牙远道运来的船货稳定。"
+    },
+    "large": "photos/detail/european-colonial-expansion-2.jpg",
+    "alt": {
+      "en": "Weathered stone walls and arcaded buildings surround an open yard with trees.",
+      "zh-HK": "風化石牆和拱廊建築圍繞着種有樹木的空地。",
+      "zh-CN": "风化石墙和拱廊建筑围绕着种有树木的空地。"
+    }
   },
   {
     "id": "european-colonial-expansion-3",
@@ -613,7 +906,18 @@
     "height": 333,
     "credit": "Damien Halleux Radermecker",
     "licence": "CC BY-SA 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elmina_Castle_-_Ghana.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elmina_Castle_-_Ghana.jpg",
+    "answer": {
+      "en": "The beach view shows walls, towers and easy access to the sea. It hides the confinement inside the dungeons and the experiences of those forced aboard ships. Testimony, shipping records and interior evidence help recover that history.",
+      "zh-HK": "從海灘可見城牆、塔樓和臨海位置，卻看不見地牢內的囚禁情況和人們被迫登船的經歷。證詞、船運紀錄及堡內遺跡可補充這段歷史。",
+      "zh-CN": "从海滩可见城墙、塔楼和临海位置，却看不见地牢内的囚禁情况和人们被迫登船的经历。证词、船运记录及堡内遗迹可补充这段历史。"
+    },
+    "large": "photos/detail/european-colonial-expansion-3.jpg",
+    "alt": {
+      "en": "A large white fort stands on a low headland above a sandy beach.",
+      "zh-HK": "巨大的白色堡壘建於沙灘上方的低矮岬角。",
+      "zh-CN": "巨大的白色堡垒建于沙滩上方的低矮岬角。"
+    }
   },
   {
     "id": "european-colonial-expansion-4",
@@ -635,7 +939,18 @@
     "height": 281,
     "credit": "Chainwit.",
     "licence": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batavia_City_Hall_%28Jakarta_History_Museum%29_Fatahillah_Square_%282025%29_-_img_02.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batavia_City_Hall_%28Jakarta_History_Museum%29_Fatahillah_Square_%282025%29_-_img_02.jpg",
+    "answer": {
+      "en": "The open square faced the seat of administration. Officials of the Dutch East India Company could announce regulations, assemble guards or stage ceremonies there, making their authority visible to residents and traders.",
+      "zh-HK": "廣場正對行政機關。荷蘭東印度公司官員可在此宣布規例、集合守衞或舉行典禮，讓居民和商人看到公司的管治權力。",
+      "zh-CN": "广场正对行政机关。荷兰东印度公司官员可在此宣布规例、集合守卫或举行典礼，让居民和商人看到公司的管治权力。"
+    },
+    "large": "photos/detail/european-colonial-expansion-4.jpg",
+    "alt": {
+      "en": "A white building with a red roof and central tower faces a wide paved square.",
+      "zh-HK": "一座中央設塔的紅頂白樓面向寬闊的石板廣場。",
+      "zh-CN": "一座中央设塔的红顶白楼面向宽阔的石板广场。"
+    }
   },
   {
     "id": "european-colonial-expansion-5",
@@ -657,7 +972,18 @@
     "height": 375,
     "credit": "Ziko",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_model_dejima_museum_volkenkunde.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_model_dejima_museum_volkenkunde.jpg",
+    "answer": {
+      "en": "The bridge concentrated people and cargo at one point. Officials could check permits, inspect shipments and limit contact beyond the island while still allowing supervised trade.",
+      "zh-HK": "橋樑把人流和貨運集中在一處。官員可查驗許可證、檢查貨物和限制商人與島外接觸，同時容許受監管的貿易。",
+      "zh-CN": "桥梁把人流和货运集中在一处。官员可查验许可证、检查货物和限制商人与岛外接触，同时容许受监管的贸易。"
+    },
+    "large": "photos/detail/european-colonial-expansion-5.jpg",
+    "alt": {
+      "en": "A model of a small island shows tight rows of buildings and a short bridge to the shore.",
+      "zh-HK": "小島模型上，房屋排列緊密，一座短橋連接岸邊。",
+      "zh-CN": "小岛模型上，房屋排列紧密，一座短桥连接岸边。"
+    }
   },
   {
     "id": "united-states-1",
@@ -679,7 +1005,18 @@
     "height": 544,
     "credit": "William Zhang",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liberty_Bell_2017a.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liberty_Bell_2017a.jpg",
+    "answer": {
+      "en": "The inscription calls for liberty throughout the land. Abolitionists used that language to expose the gap between a public promise of freedom and the continued enslavement of people in the United States.",
+      "zh-HK": "銘文呼籲向全地宣告自由。廢奴人士引用這些字句，揭示美國公開宣揚自由與國內仍有人受奴役之間的矛盾。",
+      "zh-CN": "铭文呼吁向全地宣告自由。废奴人士引用这些字句，揭示美国公开宣扬自由与国内仍有人受奴役之间的矛盾。"
+    },
+    "large": "photos/detail/united-states-1.jpg",
+    "alt": {
+      "en": "A crack runs up the side of a large inscribed bell suspended from a wooden support.",
+      "zh-HK": "大鐘懸在木架上，刻有銘文的鐘身有一道向上伸延的裂縫。",
+      "zh-CN": "大钟悬在木架上，刻有铭文的钟身有一道向上伸延的裂缝。"
+    }
   },
   {
     "id": "united-states-2",
@@ -701,7 +1038,18 @@
     "height": 375,
     "credit": "DRosenbach",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erie_Canal%2C_Lock_32.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erie_Canal%2C_Lock_32.jpg",
+    "answer": {
+      "en": "A boat enters the chamber and a gate closes behind it. Letting water in or out raises or lowers the boat to the next section’s level. Boats can then cross uneven country without unloading their cargo.",
+      "zh-HK": "船駛入閘室後，後方閘門關閉。注水或排水使船升降至下一段運河的水位，船隻便可越過高低不平的地區，毋須卸貨。",
+      "zh-CN": "船驶入闸室后，后方闸门关闭。注水或排水使船升降至下一段运河的水位，船只便可越过高低不平的地区，毋须卸货。"
+    },
+    "large": "photos/detail/united-states-2.jpg",
+    "alt": {
+      "en": "Water pours through a closed canal gate below a narrow footbridge.",
+      "zh-HK": "窄行人橋下方，水從關上的運河閘門流出。",
+      "zh-CN": "窄行人桥下方，水从关上的运河闸门流出。"
+    }
   },
   {
     "id": "united-states-3",
@@ -723,7 +1071,17 @@
     "height": 935,
     "credit": "A. J. Russell",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Union_soldiers_entrenched_along_the_west_bank_of_the_Rappahannock_River_at_Fredericksburg%2C_Virginia_%28111-B-157%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Union_soldiers_entrenched_along_the_west_bank_of_the_Rappahannock_River_at_Fredericksburg%2C_Virginia_%28111-B-157%29.jpg",
+    "answer": {
+      "en": "Many soldiers face the camera and remain still. Long exposures blurred rapid motion, and bulky equipment took time to set up. Both conditions made a posed group easier to photograph than an attack.",
+      "zh-HK": "多名士兵面向鏡頭，保持不動。曝光需時，快速動作容易模糊，架設笨重器材也要時間。兩點都使拍攝合照比拍攝進攻容易。",
+      "zh-CN": "多名士兵面向镜头，保持不动。曝光需时，快速动作容易模糊，架设笨重器材也要时间。两点都使拍摄合照比拍摄进攻容易。"
+    },
+    "alt": {
+      "en": "A group of soldiers sits or crouches behind earthworks while others stand above.",
+      "zh-HK": "一群士兵在土壘後坐着或蹲下，另有人站在高處。",
+      "zh-CN": "一群士兵在土垒后坐着或蹲下，另有人站在高处。"
+    }
   },
   {
     "id": "united-states-4",
@@ -745,7 +1103,18 @@
     "height": 664,
     "credit": "Skiba, Justin M.",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Spike_monument_in_Council_Bluffs%2C_Iowa_-_the_Eastern_Terminus_of_the_Union_Pacific_Railroad.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Spike_monument_in_Council_Bluffs%2C_Iowa_-_the_Eastern_Terminus_of_the_Union_Pacific_Railroad.jpg",
+    "answer": {
+      "en": "A spike represents the joining of tracks and the work of construction. Payrolls, letters home, camp remains and accounts of disputes over wages could reveal the workers and conditions behind that symbol.",
+      "zh-HK": "道釘象徵路軌接合和築路勞動。工資帳冊、家書、工地營舍遺跡和工潮紀錄可讓我們了解這個象徵背後的工人及工作環境。",
+      "zh-CN": "道钉象征路轨接合和筑路劳动。工资帐册、家书、工地营舍遗迹和工潮记录可让我们了解这个象征背后的工人及工作环境。"
+    },
+    "large": "photos/detail/united-states-4.jpg",
+    "alt": {
+      "en": "A giant upright railway spike stands on a plinth surrounded by trees.",
+      "zh-HK": "巨型道釘豎立在樹木環繞的基座上。",
+      "zh-CN": "巨型道钉竖立在树木环绕的基座上。"
+    }
   },
   {
     "id": "united-states-5",
@@ -767,7 +1136,17 @@
     "height": 888,
     "credit": "Carol M. Highsmith",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg",
+    "answer": {
+      "en": "Water separated the buildings from the mainland. Officials could direct passengers arriving by ferry through medical checks and interviews before permitting them to continue into the city.",
+      "zh-HK": "水域把建築群與陸地分隔。官員可安排乘渡輪抵達的旅客先接受體檢和面談，再准許他們進入市區。",
+      "zh-CN": "水域把建筑群与陆地分隔。官员可安排乘渡轮抵达的旅客先接受体检和面谈，再准许他们进入市区。"
+    },
+    "alt": {
+      "en": "A compact island with red-roofed buildings and a long waterfront lies in a harbour.",
+      "zh-HK": "港灣內的小島上有多座紅頂建築，沿岸有長長的碼頭。",
+      "zh-CN": "港湾内的小岛上有多座红顶建筑，沿岸有长长的码头。"
+    }
   },
   {
     "id": "hong-kong-late-19th-1",
@@ -789,7 +1168,18 @@
     "height": 667,
     "credit": "WIBEAN~commonswiki (attributed)",
     "licence": "CC BY-SA 2.5",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_SW_Possession_St.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_SW_Possession_St.jpg",
+    "answer": {
+      "en": "The Chinese name Shui Hang Hau means the mouth of a stream or watercourse. It preserves a clue to an older landscape, whereas the English name singles out an event in colonial history.",
+      "zh-HK": "「水坑口」有水道出口的意思，保留昔日地貌的線索。英文名則突出殖民地歷史上的一次事件。",
+      "zh-CN": "“水坑口”有水道出口的意思，保留昔日地貌的线索。英文名则突出殖民地历史上的一次事件。"
+    },
+    "large": "photos/detail/hong-kong-late-19th-1.jpg",
+    "alt": {
+      "en": "A bilingual Possession Street sign stands beside a shop displaying goods on the pavement.",
+      "zh-HK": "水坑口街的中英雙語路牌旁，店舖把貨品陳列在人行道上。",
+      "zh-CN": "水坑口街的中英双语路牌旁，店舖把货品陈列在人行道上。"
+    }
   },
   {
     "id": "hong-kong-late-19th-2",
@@ -811,7 +1201,18 @@
     "height": 333,
     "credit": "Wpcpey",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tai_Kwun_Parade_Ground_201806.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tai_Kwun_Parade_Ground_201806.jpg",
+    "answer": {
+      "en": "Buildings enclose a broad, level space. It could once hold ranks of officers for inspection. With public access, the same open ground can accommodate performances and gatherings without major rebuilding.",
+      "zh-HK": "樓房圍繞一片寬闊平地，從前可讓警員列隊受閱。開放給公眾後，同一空地毋須大規模改建便可舉行表演和聚會。",
+      "zh-CN": "楼房围绕一片宽阔平地，从前可让警员列队受阅。开放给公众后，同一空地毋须大规模改建便可举行表演和聚会。"
+    },
+    "large": "photos/detail/hong-kong-late-19th-2.jpg",
+    "alt": {
+      "en": "Visitors cross a paved square enclosed by low buildings with taller towers beyond.",
+      "zh-HK": "遊人走過矮樓圍繞的廣場，遠處高樓林立。",
+      "zh-CN": "游人走过矮楼围绕的广场，远处高楼林立。"
+    }
   },
   {
     "id": "hong-kong-late-19th-3",
@@ -833,7 +1234,18 @@
     "height": 333,
     "credit": "Richard Mortel from Riyadh, Saudi Arabia",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Man_Mo_Temple%2C_1847-62%2C_Sheung_Wan%2C_Hong_Kong_%2817%29_%2832748033042%29.jpg",
+    "answer": {
+      "en": "The characters identify the civil and martial deities. Inscribed plaques, donor lists and dated bells may record names and contributions. Business directories could then help identify the donors’ occupations and connections.",
+      "zh-HK": "門額標示文武二神。匾額、捐款芳名錄和鑄有年份的鐘，可能載有名字和捐獻資料。再對照商業名錄，便可追查捐款人的行業及人際關係。",
+      "zh-CN": "门额标示文武二神。匾额、捐款芳名录和铸有年份的钟，可能载有名字和捐献资料。再对照商业名录，便可追查捐款人的行业及人际关系。"
+    },
+    "large": "photos/detail/hong-kong-late-19th-3.jpg",
+    "alt": {
+      "en": "Three gold characters above a red doorway read from right to left as Man Mo Temple.",
+      "zh-HK": "紅色大門上方有三個金字，從右向左讀為「文武廟」。",
+      "zh-CN": "红色大门上方有三个金字，从右向左读为“文武庙”。"
+    }
   },
   {
     "id": "hong-kong-late-19th-4",
@@ -855,7 +1267,18 @@
     "height": 417,
     "credit": "Anne and David",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong._Funicular_railway_to_Victoria_Peak._Passing_point.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong._Funicular_railway_to_Victoria_Peak._Passing_point.jpg",
+    "answer": {
+      "en": "The two cars travel in opposite directions on a mostly single-track line. A passing loop provides separate paths at the meeting point, saving the cost and hillside space of laying two tracks all the way.",
+      "zh-HK": "兩車在主要為單軌的路線上反向行駛。會車處另設路軌，讓兩車交錯通過，節省全線鋪設雙軌的費用和山坡空間。",
+      "zh-CN": "两车在主要为单轨的路线上反向行驶。会车处另设路轨，让两车交错通过，节省全线铺设双轨的费用和山坡空间。"
+    },
+    "large": "photos/detail/hong-kong-late-19th-4.jpg",
+    "alt": {
+      "en": "A red tram runs on one of two parallel tracks that converge ahead.",
+      "zh-HK": "一輛紅色纜車駛在其中一組路軌上，兩組平行路軌在前方匯合。",
+      "zh-CN": "一辆红色缆车驶在其中一组路轨上，两组平行路轨在前方汇合。"
+    }
   },
   {
     "id": "hong-kong-late-19th-5",
@@ -877,7 +1300,18 @@
     "height": 375,
     "credit": "Lighthouse1971",
     "licence": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Observatory_Grounds.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Observatory_Grounds.JPG",
+    "answer": {
+      "en": "A growing tree can shade an instrument or shelter it from wind. A new building can store heat. Records of these changes help distinguish a local change in exposure from a longer-term change in climate.",
+      "zh-HK": "長高的樹木會遮蔽儀器或擋風，新建樓宇也會蓄熱。記錄這些變化有助分辨測量環境的局部改變與長期氣候變化。",
+      "zh-CN": "长高的树木会遮蔽仪器或挡风，新建楼宇也会蓄热。记录这些变化有助分辨测量环境的局部改变与长期气候变化。"
+    },
+    "large": "photos/detail/hong-kong-late-19th-5.jpg",
+    "alt": {
+      "en": "Tall trees form a canopy over a path leading up to the observatory grounds.",
+      "zh-HK": "高大樹木的枝葉覆蓋通往天文台的小徑。",
+      "zh-CN": "高大树木的枝叶覆盖通往天文台的小径。"
+    }
   },
   {
     "id": "two-world-wars-1",
@@ -899,7 +1333,18 @@
     "height": 351,
     "credit": "Ernest Brooks",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lancashire_Fusiliers_trench_Beaumont_Hamel_1916.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lancashire_Fusiliers_trench_Beaumont_Hamel_1916.jpg",
+    "answer": {
+      "en": "High walls shield men from view and some direct fire. The narrow floor channels them into a line, making it difficult to pass a wounded man or move supplies in the opposite direction.",
+      "zh-HK": "高壕壁可遮蔽人員，阻擋部分直射火力。狹窄壕底使士兵要排成一列，難以繞過傷兵或逆向運送補給。",
+      "zh-CN": "高壕壁可遮蔽人员，阻挡部分直射火力。狭窄壕底使士兵要排成一列，难以绕过伤兵或逆向运送补给。"
+    },
+    "large": "photos/detail/two-world-wars-1.jpg",
+    "alt": {
+      "en": "Helmeted soldiers stand close together between earthen walls higher than their heads.",
+      "zh-HK": "戴鋼盔的士兵緊靠在一起，兩旁土牆高過頭頂。",
+      "zh-CN": "戴钢盔的士兵紧靠在一起，两旁土墙高过头顶。"
+    }
   },
   {
     "id": "two-world-wars-2",
@@ -921,7 +1366,17 @@
     "height": 1136,
     "credit": "RyanMcK at English Wikipedia",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Versailleshallofmirrors.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Versailleshallofmirrors.jpg",
+    "answer": {
+      "en": "Proclaiming the German Empire in a French royal palace had marked French defeat. Holding the peace ceremony in the same hall allowed France to express a reversal of fortunes and heightened German feelings of humiliation.",
+      "zh-HK": "在法國王宮宣布德意志帝國成立，曾是法國戰敗的標誌。在同一大廳簽約，讓法國表達扭轉敗局的心情，也加深德國人的屈辱感。",
+      "zh-CN": "在法国王宫宣布德意志帝国成立，曾是法国战败的标志。在同一大厅签约，让法国表达扭转败局的心情，也加深德国人的屈辱感。"
+    },
+    "alt": {
+      "en": "A line of gilded lamp stands and chandeliers reflects in tall mirrors.",
+      "zh-HK": "一列鍍金燈座和吊燈映在高大的鏡子裏。",
+      "zh-CN": "一列镀金灯座和吊灯映在高大的镜子里。"
+    }
   },
   {
     "id": "two-world-wars-3",
@@ -943,7 +1398,17 @@
     "height": 705,
     "credit": "John Montgomery",
     "licence": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sihangwarehouseburning.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sihangwarehouseburning.jpg",
+    "answer": {
+      "en": "The water gave spectators in the International Settlement a direct view from a distance. Reports and photographs could reach Chinese and foreign readers quickly, giving the defence significance beyond its immediate military value.",
+      "zh-HK": "河道讓公共租界內的觀眾可隔岸目睹戰況。報道和照片能迅速傳到中外讀者手中，使守衞倉庫一事具有超越當地戰況的意義。",
+      "zh-CN": "河道让公共租界内的观众可隔岸目睹战况。报道和照片能迅速传到中外读者手中，使守卫仓库一事具有超越当地战况的意义。"
+    },
+    "alt": {
+      "en": "Dark smoke billows over a large warehouse next to a river.",
+      "zh-HK": "河畔大型倉庫上空冒出濃煙。",
+      "zh-CN": "河畔大型仓库上空冒出浓烟。"
+    }
   },
   {
     "id": "two-world-wars-4",
@@ -965,7 +1430,18 @@
     "height": 390,
     "credit": "Press Agency photographer",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Britain%27s_Home_Front_1939_-_1945-_Civil_Defence_HU36144.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Britain%27s_Home_Front_1939_-_1945-_Civil_Defence_HU36144.jpg",
+    "answer": {
+      "en": "People hold bulky blankets and pillows while waiting. They expected to spend hours or even a night away from home, so shelter provision affected sleeping arrangements as well as immediate safety.",
+      "zh-HK": "輪候者抱着大件被鋪和枕頭，可見他們預計要離家數小時甚至整夜。防空設施既關乎即時安全，也影響睡眠安排。",
+      "zh-CN": "轮候者抱着大件被铺和枕头，可见他们预计要离家数小时甚至整夜。防空设施既关乎即时安全，也影响睡眠安排。"
+    },
+    "large": "photos/detail/two-world-wars-4.jpg",
+    "alt": {
+      "en": "Adults and children wait along a wall, many carrying pillows or rolled bedding.",
+      "zh-HK": "成人和兒童沿牆等候，多人抱着枕頭或捲起的被鋪。",
+      "zh-CN": "成人和儿童沿墙等候，多人抱着枕头或卷起的被铺。"
+    }
   },
   {
     "id": "two-world-wars-5",
@@ -987,7 +1463,18 @@
     "height": 356,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ve_Day_Celebrations_in_London%2C_8_May_1945_HU41808.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ve_Day_Celebrations_in_London%2C_8_May_1945_HU41808.jpg",
+    "answer": {
+      "en": "Londoners celebrated Germany’s surrender. Hong Kong was still under Japanese occupation. Japan announced acceptance of the surrender terms in August, so the end of fighting in Europe did not end the war in Asia.",
+      "zh-HK": "倫敦市民慶祝德國投降時，香港仍在日軍佔領下。日本到8月才宣布接受投降條件，因此歐洲戰事結束時亞洲戰爭仍在繼續。",
+      "zh-CN": "伦敦市民庆祝德国投降时，香港仍在日军占领下。日本到8月才宣布接受投降条件，因此欧洲战事结束时亚洲战争仍在继续。"
+    },
+    "large": "photos/detail/two-world-wars-5.jpg",
+    "alt": {
+      "en": "A smiling crowd rides on a truck, with people waving from the roof.",
+      "zh-HK": "笑容滿面的人群乘坐貨車，有人在車頂揮手。",
+      "zh-CN": "笑容满面的人群乘坐货车，有人在车顶挥手。"
+    }
   },
   {
     "id": "cold-war-1",
@@ -1009,7 +1496,17 @@
     "height": 800,
     "credit": "Bundesarchiv, Bild 183-85458-0002 / Junge, Peter Heinz / CC-BY-SA",
     "licence": "CC BY-SA 3.0 DE",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-85458-0002%2C_Berlin%2C_Mauerbau%2C_Kampfgruppen_am_Brandenburger_Tor.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-85458-0002%2C_Berlin%2C_Mauerbau%2C_Kampfgruppen_am_Brandenburger_Tor.jpg",
+    "answer": {
+      "en": "Armed personnel could turn pedestrians away before any concrete barrier existed. Workers separated from jobs on the other side might miss a shift immediately and later have to seek new employment.",
+      "zh-HK": "即使尚未建成混凝土屏障，武裝人員也可阻止行人通過。工作地點在邊界另一邊的人可能當天就無法上班，日後更須另覓工作。",
+      "zh-CN": "即使尚未建成混凝土屏障，武装人员也可阻止行人通过。工作地点在边界另一边的人可能当天就无法上班，日后更须另觅工作。"
+    },
+    "alt": {
+      "en": "A line of uniformed men blocks access to a broad street.",
+      "zh-HK": "一排穿制服的人員封鎖寬闊街道的出入口。",
+      "zh-CN": "一排穿制服的人员封锁宽阔街道的出入口。"
+    }
   },
   {
     "id": "cold-war-2",
@@ -1031,7 +1528,17 @@
     "height": 434,
     "credit": "U.S. Defense Department",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Korean_refugees_mid-1950.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Korean_refugees_mid-1950.jpg",
+    "answer": {
+      "en": "People carry portable bundles, leaving heavy tools and most household stores behind. A sudden arrival of families could increase demand for food, shelter and clean water in southern towns faster than deliveries could rise.",
+      "zh-HK": "人們背着便攜的包袱，留下笨重工具和大部分家中存糧。大批家庭突然抵達南方城鎮，對糧食、住處和食水的需求可能增加得比供應更快。",
+      "zh-CN": "人们背着便携的包袱，留下笨重工具和大部分家中存粮。大批家庭突然抵达南方城镇，对粮食、住处和食水的需求可能增加得比供应更快。"
+    },
+    "alt": {
+      "en": "A stream of civilians walks along a road carrying baskets and large bundles.",
+      "zh-HK": "平民攜着籃子和大包行李，沿路結隊步行。",
+      "zh-CN": "平民携着篮子和大包行李，沿路结队步行。"
+    }
   },
   {
     "id": "cold-war-3",
@@ -1053,7 +1560,17 @@
     "height": 431,
     "credit": "Dirck Halstead",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH-53_landing_at_Defense_Attach%C3%A9_Office_compound%2C_Operation_Frequent_Wind.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH-53_landing_at_Defense_Attach%C3%A9_Office_compound%2C_Operation_Frequent_Wind.jpg",
+    "answer": {
+      "en": "The camera captures aircraft and a military guard inside a controlled area. A family’s account might describe how names were checked, who was left outside and how relatives decided whether to separate.",
+      "zh-HK": "鏡頭拍到管制區內的飛機和軍人。家庭的憶述可能提及如何核對名單、誰被擋在外面，以及家人如何決定是否分開。",
+      "zh-CN": "镜头拍到管制区内的飞机和军人。家庭的忆述可能提及如何核对名单、谁被挡在外面，以及家人如何决定是否分开。"
+    },
+    "alt": {
+      "en": "An armed guard watches a helicopter descending over a landing area.",
+      "zh-HK": "一名持槍守衞注視着在停機坪上方降落的直升機。",
+      "zh-CN": "一名持枪守卫注视着在停机坪上方降落的直升机。"
+    }
   },
   {
     "id": "cold-war-4",
@@ -1075,7 +1592,18 @@
     "height": 600,
     "credit": "Neil Armstrong",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903.jpg",
+    "answer": {
+      "en": "The visor reflects the lunar surface and the photographer. A person standing on the Moon made a complex engineering achievement immediately understandable to a worldwide audience and served American claims of scientific leadership.",
+      "zh-HK": "面罩映出月面和攝影者。人在月球上站立的影像讓全球觀眾容易理解複雜的工程成就，也有助美國宣揚其科學領導地位。",
+      "zh-CN": "面罩映出月面和摄影者。人在月球上站立的影像让全球观众容易理解复杂的工程成就，也有助美国宣扬其科学领导地位。"
+    },
+    "large": "photos/detail/cold-war-4.jpg",
+    "alt": {
+      "en": "A white-suited astronaut with a reflective visor casts a long shadow on grey ground.",
+      "zh-HK": "一名穿白色太空衣、戴反光面罩的太空人在灰色地面投下長影。",
+      "zh-CN": "一名穿白色太空衣、戴反光面罩的宇航员在灰色地面投下长影。"
+    }
   },
   {
     "id": "cold-war-5",
@@ -1097,7 +1625,17 @@
     "height": 490,
     "credit": "Bundesarchiv, Bild 183-1989-1118-028 / CC-BY-SA 3.0",
     "licence": "CC BY-SA 3.0 DE",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1118-028%2C_Berlin%2C_Grenz%C3%BCbergang_Bornholmer_Stra%C3%9Fe.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1118-028%2C_Berlin%2C_Grenz%C3%BCbergang_Bornholmer_Stra%C3%9Fe.jpg",
+    "answer": {
+      "en": "Civilians welcome cars across a crossing once guarded against movement. East Germans could visit the West after the border opened in November 1989, while two German states still existed until October 1990.",
+      "zh-HK": "市民在昔日受嚴密看守的口岸迎接來車。1989年11月開放邊界後，東德居民已可到訪西方，兩個德國則一直並存至1990年10月。",
+      "zh-CN": "市民在昔日受严密看守的口岸迎接来车。1989年11月开放边界后，东德居民已可到访西方，两个德国则一直并存至1990年10月。"
+    },
+    "alt": {
+      "en": "A crowd surrounds small cars beneath a banner reading “Test the West”.",
+      "zh-HK": "人群圍着多輛小汽車，上方有一條寫着「Test the West」的橫額。",
+      "zh-CN": "人群围着多辆小汽车，上方有一条写着“Test the West”的横额。"
+    }
   },
   {
     "id": "international-cooperation-1",
@@ -1119,7 +1657,17 @@
     "height": 874,
     "credit": "LPulecio-WMF",
     "licence": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN_HQ_NYC.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN_HQ_NYC.jpg",
+    "answer": {
+      "en": "Staff in the Secretariat prepare reports, translate documents and administer programmes throughout the year. Delegates attend meetings to debate proposals and vote on behalf of their governments.",
+      "zh-HK": "秘書處人員全年撰寫報告、翻譯文件和管理計劃。各國代表則出席會議，代表本國政府辯論提案和投票。",
+      "zh-CN": "秘书处人员全年撰写报告、翻译文件和管理计划。各国代表则出席会议，代表本国政府辩论提案和投票。"
+    },
+    "alt": {
+      "en": "A tall glass slab stands beside a much lower building with a shallow dome.",
+      "zh-HK": "高大的玻璃幕牆大樓旁有一座較矮的圓頂建築。",
+      "zh-CN": "高大的玻璃幕墙大楼旁有一座较矮的圆顶建筑。"
+    }
   },
   {
     "id": "international-cooperation-2",
@@ -1141,7 +1689,18 @@
     "height": 334,
     "credit": "Mikhail Evstafiev (Михаил Евстафьев)",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evstafiev-bosnia-sarajevo-un-holds-head.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evstafiev-bosnia-sarajevo-un-holds-head.jpg",
+    "answer": {
+      "en": "A transport aircraft is coming in behind the peacekeeper. When roads were cut or exposed to fire, an operating airfield allowed relief agencies to deliver food and medicine and evacuate some casualties.",
+      "zh-HK": "維和人員身後有運輸機降落。道路被截斷或受炮火威脅時，機場若能運作，救援組織便可運入糧食和藥物，並撤走部分傷病者。",
+      "zh-CN": "维和人员身后有运输机降落。道路被截断或受炮火威胁时，机场若能运作，救援组织便可运入粮食和药物，并撤走部分伤病者。"
+    },
+    "large": "photos/detail/international-cooperation-2.jpg",
+    "alt": {
+      "en": "A peacekeeper holds a blue UN helmet in place as a transport aircraft lands behind him.",
+      "zh-HK": "一名維和人員用手扶穩藍色聯合國頭盔，身後有運輸機降落。",
+      "zh-CN": "一名维和人员用手扶稳蓝色联合国头盔，身后有运输机降落。"
+    }
   },
   {
     "id": "international-cooperation-3",
@@ -1163,7 +1722,17 @@
     "height": 600,
     "credit": "Mark Knobil from Pittsburgh, usa",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darfur_refugee_camp_in_Chad.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darfur_refugee_camp_in_Chad.jpg",
+    "answer": {
+      "en": "Several water points distributed among clusters of shelters would shorten walks and queues. A planner would need population estimates, safe routes, drainage information and the location of latrines to avoid contamination.",
+      "zh-HK": "把多個供水點分設在各片營舍附近，可縮短步程和輪候時間。規劃者須掌握人口估算、安全路線、排水情況和廁所位置，避免水源受污染。",
+      "zh-CN": "把多个供水点分设在各片营舍附近，可缩短步程和轮候时间。规划者须掌握人口估算、安全路线、排水情况和厕所位置，避免水源受污染。"
+    },
+    "alt": {
+      "en": "Clusters of shelters extend across dusty ground. People walk along a broad open strip.",
+      "zh-HK": "多組簡陋營舍散佈在沙土地上，有人在寬闊空地行走。",
+      "zh-CN": "多组简陋营舍散布在沙土地上，有人在宽阔空地行走。"
+    }
   },
   {
     "id": "international-cooperation-4",
@@ -1185,7 +1754,18 @@
     "height": 333,
     "credit": "© European Union 2023 – Source: EP",
     "licence": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg",
+    "answer": {
+      "en": "Members sit with political groups that include several nationalities. Representatives from one country can therefore sit far apart, while representatives from different countries can work together on the same proposal.",
+      "zh-HK": "議員按跨國政治黨團就座。同國議員可能相隔很遠，不同國家的代表則可在同一黨團內共同推動議案。",
+      "zh-CN": "议员按跨国政治党团就座。同国议员可能相隔很远，不同国家的代表则可在同一党团内共同推动议案。"
+    },
+    "large": "photos/detail/international-cooperation-4.jpg",
+    "alt": {
+      "en": "Curved rows of desks filled with representatives form a semicircle around a central platform.",
+      "zh-HK": "坐滿代表的多排座席圍繞中央講台排成半圓形。",
+      "zh-CN": "坐满代表的多排座席围绕中央讲台排成半圆形。"
+    }
   },
   {
     "id": "international-cooperation-5",
@@ -1207,7 +1787,18 @@
     "height": 333,
     "credit": "NASA",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NanoRacksCubeSatLaunch_ISS038-E-056389.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NanoRacksCubeSatLaunch_ISS038-E-056389.jpg",
+    "answer": {
+      "en": "A team could send a small satellite as part of a larger cargo delivery. Station power, crew time and a shared deployment mechanism allowed several projects to use the same infrastructure.",
+      "zh-HK": "研究團隊可把小型衞星併入大型貨運任務送上太空。太空站的電力、人員和共用釋放裝置讓多個研究計劃共享設施。",
+      "zh-CN": "研究团队可把小型卫星并入大型货运任务送上太空。空间站的电力、人员和共用释放装置让多个研究计划共享设施。"
+    },
+    "large": "photos/detail/international-cooperation-5.jpg",
+    "alt": {
+      "en": "Tiny satellites float between a spacecraft structure and Earth’s curved blue horizon.",
+      "zh-HK": "小型衞星飄浮在太空站組件和地球彎曲的藍色地平線之間。",
+      "zh-CN": "小型卫星飘浮在空间站组件和地球弯曲的蓝色地平线之间。"
+    }
   },
   {
     "id": "hong-kong-20th-century-1",
@@ -1229,7 +1820,17 @@
     "height": 383,
     "credit": "Hong Kong Museum of History / Wrightbus, Iflwlou",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canal_1920s.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canal_1920s.jpg",
+    "answer": {
+      "en": "The tracks continue across the bridge above the canal. A tram could take passengers directly between the two sides without a transfer. The photograph also preserves a view of the water now hidden under the road.",
+      "zh-HK": "電車軌道在橋上橫跨水道，乘客毋須轉車便可直達對岸。照片也保存了今天道路下方水道的昔日面貌。",
+      "zh-CN": "电车轨道在桥上横跨水道，乘客毋须转车便可直达对岸。照片也保存了今天道路下方水道的昔日面貌。"
+    },
+    "alt": {
+      "en": "Two double-decker trams pass on a bridge across an open canal below the hills.",
+      "zh-HK": "山下的明渠上有一座橋，兩輛雙層電車在橋上交會。",
+      "zh-CN": "山下的明渠上有一座桥，两辆双层电车在桥上交会。"
+    }
   },
   {
     "id": "hong-kong-20th-century-2",
@@ -1251,7 +1852,18 @@
     "height": 667,
     "credit": "Veterans of Foreign Wars",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Artillery_Firing_at_Hong_Kong%2C_WWII.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Artillery_Firing_at_Hong_Kong%2C_WWII.JPG",
+    "answer": {
+      "en": "The slope affects the crew’s view of the target. Use a contour map to locate ridges and measure the distance to buildings, then compare these distances with the range and possible firing angles of the gun.",
+      "zh-HK": "山坡影響炮手觀察目標的視線。可用等高線地圖找出山脊、量度建築物距離，再對照火炮射程和可能的射擊角度。",
+      "zh-CN": "山坡影响炮手观察目标的视线。可用等高线地图找出山脊、量度建筑物距离，再对照火炮射程和可能的射击角度。"
+    },
+    "large": "photos/detail/hong-kong-20th-century-2.jpg",
+    "alt": {
+      "en": "A gun crew on a slope stands below a tall plume of smoke.",
+      "zh-HK": "山坡上的炮兵小組上方升起一縷高高的濃煙。",
+      "zh-CN": "山坡上的炮兵小组上方升起一缕高高的浓烟。"
+    }
   },
   {
     "id": "hong-kong-20th-century-3",
@@ -1273,7 +1885,18 @@
     "height": 375,
     "credit": "Wing1990hk",
     "licence": "CC BY 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shek_Kip_Mei_Buildings_2009.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shek_Kip_Mei_Buildings_2009.jpg",
+    "answer": {
+      "en": "Tall towers show a later stage of redevelopment. Photographs and plans of the early blocks would reveal the lower building height, open corridors and communal facilities which later rebuilding altered or removed.",
+      "zh-HK": "高樓反映後期重建的面貌。早期樓宇的照片和平面圖可顯示較低的樓高、開放式走廊及共用設施，這些特色在重建時或已改變或消失。",
+      "zh-CN": "高楼反映后期重建的面貌。早期楼宇的照片和平面图可显示较低的楼高、开放式走廊及共用设施，这些特色在重建时或已改变或消失。"
+    },
+    "large": "photos/detail/hong-kong-20th-century-3.jpg",
+    "alt": {
+      "en": "Older mid-rise blocks stand in front of taller towers, with trees and a playground below.",
+      "zh-HK": "較舊的中層樓宇後方有多幢高樓，下方有樹木和遊樂場。",
+      "zh-CN": "较旧的中层楼宇后方有多幢高楼，下方有树木和游乐场。"
+    }
   },
   {
     "id": "hong-kong-20th-century-4",
@@ -1295,7 +1918,17 @@
     "height": 640,
     "credit": "Wylkie Chan",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bird%27s_eye_view_of_Hong_Kong_International_Airport.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bird%27s_eye_view_of_Hong_Kong_International_Airport.JPG",
+    "answer": {
+      "en": "The long, level platform projects into the sea. Reclamation made room for parallel runways, large terminals and cargo handling away from the dense housing that limited expansion at Kai Tak.",
+      "zh-HK": "平坦而狹長的平台伸入海中。填海提供了平行跑道、大型客運大樓和貨運設施所需的空間，遠離限制啟德擴展的稠密住宅區。",
+      "zh-CN": "平坦而狭长的平台伸入海中。填海提供了平行跑道、大型客运大楼和货运设施所需的空间，远离限制启德扩展的稠密住宅区。"
+    },
+    "alt": {
+      "en": "An airport with parallel runways occupies a broad, flat platform surrounded by water.",
+      "zh-HK": "設有平行跑道的機場坐落在水域環繞的廣闊平地上。",
+      "zh-CN": "设有平行跑道的机场坐落在水域环绕的广阔平地上。"
+    }
   },
   {
     "id": "hong-kong-20th-century-5",
@@ -1308,16 +1941,26 @@
       "zh-CN": "1998年7月2日九龙启德机场"
     },
     "body": {
-      "en": "This photograph was taken days before the airport closed. Compare the nearby buildings and hills with the setting at Chek Lap Kok.",
-      "zh-HK": "拍照後數天機場便關閉。試把附近的樓宇和山勢與赤鱲角機場的環境比較。",
-      "zh-CN": "拍照后数天机场便关闭。试把附近的楼宇和山势与赤鱲角机场的环境比较。"
+      "en": "This photograph was taken days before the airport closed. How did the surrounding buildings and hills affect expansion compared with Chek Lap Kok?",
+      "zh-HK": "拍照後數天機場便關閉。試與赤鱲角比較，附近的樓宇和山勢怎樣影響機場擴建？",
+      "zh-CN": "拍照后数天机场便关闭。试与赤鱲角比较，附近的楼宇和山势怎样影响机场扩建？"
     },
     "src": "photos/hong-kong-20th-century-5.jpg",
     "width": 600,
     "height": 400,
     "credit": "Sl",
     "licence": "CC BY-SA 2.5",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kai-tak-1.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kai-tak-1.jpg",
+    "answer": {
+      "en": "At Kai Tak, high buildings and hills hemmed in the airport. Chek Lap Kok had more open water along the approaches and room to grow. The move also required new road and rail connections to urban districts.",
+      "zh-HK": "啟德周圍是高樓和山丘。赤鱲角的進場航道下方有較多開闊水域，也有擴建空間。遷址同時需要新建道路和鐵路連接市區。",
+      "zh-CN": "启德周围是高楼和山丘。赤鱲角的进场航道下方有较多开阔水域，也有扩建空间。迁址同时需要新建道路和铁路连接市区。"
+    },
+    "alt": {
+      "en": "Airport buildings and densely packed city blocks stand against a mountain ridge.",
+      "zh-HK": "機場建築物和密集樓房背後是連綿山脊。",
+      "zh-CN": "机场建筑物和密集楼房背后是连绵山脊。"
+    }
   },
   {
     "id": "origins-1",
@@ -1339,7 +1982,18 @@
     "height": 375,
     "credit": "ManfredHugh",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Levada_at_Machico.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Levada_at_Machico.jpg",
+    "answer": {
+      "en": "The channel follows the hillside above the fields. Moving water by gravity allowed cane to grow on drier slopes. A grower could own a terrace yet depend on a neighbour upstream for a turn to irrigate.",
+      "zh-HK": "水渠沿着田地上方的山坡伸展，利用水往低處流的原理灌溉較乾旱的蔗田。農戶即使擁有梯田，也可能要與上游鄰戶協商輪流取水。",
+      "zh-CN": "水渠沿着田地上方的山坡伸展，利用水往低处流的原理灌溉较干旱的蔗田。农户即使拥有梯田，也可能要与上游邻户协商轮流取水。"
+    },
+    "large": "photos/detail/origins-1.jpg",
+    "alt": {
+      "en": "A narrow open channel follows a steep green hillside above fields and houses.",
+      "zh-HK": "一條露天窄渠沿青翠山坡伸展，下方是田地和房屋。",
+      "zh-CN": "一条露天窄渠沿青翠山坡伸展，下方是田地和房屋。"
+    }
   },
   {
     "id": "origins-2",
@@ -1361,7 +2015,18 @@
     "height": 300,
     "credit": "xiquinhosilva",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assembly_Room%2C_Independence_Hall%2C_Philadelphia.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assembly_Room%2C_Independence_Hall%2C_Philadelphia.jpg",
+    "answer": {
+      "en": "The tables recall a gathering of male delegates chosen by state legislatures. Letters from women, petitions by free Black people and accounts by enslaved people could reveal quite different expectations of liberty.",
+      "zh-HK": "各州議會選出的男性代表在這些桌旁議事。婦女的書信、自由黑人遞交的請願書和受奴役者的自述，可反映他們對自由的不同期望。",
+      "zh-CN": "各州议会选出的男性代表在这些桌旁议事。妇女的书信、自由黑人递交的请愿书和受奴役者的自述，可反映他们对自由的不同期望。"
+    },
+    "large": "photos/detail/origins-2.jpg",
+    "alt": {
+      "en": "Green-covered tables and wooden chairs stand in groups on a plank floor.",
+      "zh-HK": "鋪上綠布的桌子和木椅分組排列在木地板上。",
+      "zh-CN": "铺上绿布的桌子和木椅分组排列在木地板上。"
+    }
   },
   {
     "id": "origins-3",
@@ -1383,7 +2048,18 @@
     "height": 375,
     "credit": "Peter Fuller",
     "licence": "CC BY-SA 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apprentice_House%2C_Quarry_Bank_Mill_-_geograph.org.uk_-_734182.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apprentice_House%2C_Quarry_Bank_Mill_-_geograph.org.uk_-_734182.jpg",
+    "answer": {
+      "en": "The mill supplied both work and a bed. Leaving could mean losing shelter, while an apprenticeship contract might bind a child to the employer for years.",
+      "zh-HK": "廠方兼供工作和住宿，離職可能同時失去棲身之所。學徒合約還可能規定兒童須為僱主工作多年。",
+      "zh-CN": "厂方兼供工作和住宿，离职可能同时失去栖身之所。学徒合约还可能规定儿童须为雇主工作多年。"
+    },
+    "large": "photos/detail/origins-3.jpg",
+    "alt": {
+      "en": "A white two-storey house with two tall chimneys stands behind a hedge.",
+      "zh-HK": "樹籬後有一幢兩層白屋，屋頂豎着兩座高煙囪。",
+      "zh-CN": "树篱后有一幢两层白屋，屋顶竖着两座高烟囱。"
+    }
   },
   {
     "id": "origins-4",
@@ -1405,7 +2081,18 @@
     "height": 629,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_female_study-abroad_students.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_female_study-abroad_students.jpg",
+    "answer": {
+      "en": "The ages and dress of the five girls are visible. Their selection for an overseas mission made them exceptional. School registers by district would show how far opportunities extended to girls who stayed in Japan.",
+      "zh-HK": "五名女生的年齡差異和服飾清晰可見。她們獲選出國，經歷較特殊。各地學籍紀錄可反映留在日本的女孩有多少入學機會。",
+      "zh-CN": "五名女生的年龄差异和服饰清晰可见。她们获选出国，经历较特殊。各地学籍记录可反映留在日本的女孩有多少入学机会。"
+    },
+    "large": "photos/detail/origins-4.jpg",
+    "alt": {
+      "en": "Five girls of different ages in long dresses pose around a chair.",
+      "zh-HK": "五名年齡不一、身穿長裙的女孩圍坐或站在椅旁。",
+      "zh-CN": "五名年龄不一、身穿长裙的女孩围坐或站在椅旁。"
+    }
   },
   {
     "id": "origins-5",
@@ -1427,7 +2114,18 @@
     "height": 380,
     "credit": "Wikimedia Commons",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:196_Boma._-_La_revu.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:196_Boma._-_La_revu.jpg",
+    "answer": {
+      "en": "The formation places a few men in front of much larger ranks. European officers could command locally recruited soldiers, deploy them along transport routes and use force to compel labour and deliveries.",
+      "zh-HK": "隊列前方只有少數人，後方士兵為數眾多。歐洲軍官可指揮在當地招募的士兵，沿交通線駐防，以武力強迫居民服役和交付物資。",
+      "zh-CN": "队列前方只有少数人，后方士兵为数众多。欧洲军官可指挥在当地招募的士兵，沿交通线驻防，以武力强迫居民服役和交付物资。"
+    },
+    "large": "photos/detail/origins-5.jpg",
+    "alt": {
+      "en": "Uniformed men stand shoulder to shoulder, with several officers in front.",
+      "zh-HK": "穿制服的人並肩列隊，數名軍官站在隊前。",
+      "zh-CN": "穿制服的人并肩列队，数名军官站在队前。"
+    }
   },
   {
     "id": "civic-1",
@@ -1449,7 +2147,18 @@
     "height": 375,
     "credit": "COPYCAT~commonswiki (attributed)",
     "licence": "CC BY-SA 2.5",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HKSW_TungWahHospital_60408_1.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HKSW_TungWahHospital_60408_1.jpg",
+    "answer": {
+      "en": "The decorations extend into the street. Raising subscriptions and coordinating a public event brought directors into contact with shopkeepers and associations. These contacts could also carry petitions to officials.",
+      "zh-HK": "彩飾伸展至街上。醫院總理籌款辦活動，得以聯繫商戶和街坊組織，也可透過這些關係收集意見，向官員請願。",
+      "zh-CN": "彩饰伸展至街上。医院总理筹款办活动，得以联系商户和街坊组织，也可透过这些关系收集意见，向官员请愿。"
+    },
+    "large": "photos/detail/civic-1.jpg",
+    "alt": {
+      "en": "Red banners and strings of decorations extend along a narrow city street.",
+      "zh-HK": "紅色橫額和一串串彩飾沿狹窄街道伸展。",
+      "zh-CN": "红色横额和一串串彩饰沿狭窄街道伸展。"
+    }
   },
   {
     "id": "civic-2",
@@ -1471,7 +2180,18 @@
     "height": 402,
     "credit": "Watson R (Sergeant), No 9 Army Film & Photographic Unit",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JapaneseWarCriminalsHK.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JapaneseWarCriminalsHK.jpg",
+    "answer": {
+      "en": "Guards supervise a line of prisoners. Japan’s surrender ended its occupation, but Britain initially used a military administration to restore order and supplies. Civilian rule resumed in May 1946.",
+      "zh-HK": "守衞看管一列囚犯。日本投降結束了日佔時期，英方先設軍政府恢復秩序和物資供應，至1946年5月才恢復文官統治。",
+      "zh-CN": "守卫看管一列囚犯。日本投降结束了日占时期，英方先设军政府恢复秩序和物资供应，至1946年5月才恢复文官统治。"
+    },
+    "large": "photos/detail/civic-2.jpg",
+    "alt": {
+      "en": "Prisoners stand in a line on a paved yard with uniformed guards nearby.",
+      "zh-HK": "囚犯在鋪有地磚的空地上列隊，旁邊有穿制服的守衞。",
+      "zh-CN": "囚犯在铺有地砖的空地上列队，旁边有穿制服的守卫。"
+    }
   },
   {
     "id": "civic-3",
@@ -1493,7 +2213,18 @@
     "height": 296,
     "credit": "Roger W",
     "licence": "CC BY-SA 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-05-20_The_1967_Hong_Kong_riot.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-05-20_The_1967_Hong_Kong_riot.jpg",
+    "answer": {
+      "en": "An elevated view shows the crowd’s distribution in relation to the building and road. It cannot establish whether a particular participant was an organiser, a supporter or simply passing through.",
+      "zh-HK": "俯視角度可見人群在大樓和道路旁的分布。要分辨個別人士是組織者、支持者還是途人，則須進一步訪問。",
+      "zh-CN": "俯视角度可见人群在大楼和道路旁的分布。要分辨个别人士是组织者、支持者还是途人，则须进一步访问。"
+    },
+    "large": "photos/detail/civic-3.jpg",
+    "alt": {
+      "en": "Viewed over the roofs of two vehicles, a crowd fills the pavement outside a stone building.",
+      "zh-HK": "越過兩輛車的車頂俯視，石建築外的行人路擠滿人群。",
+      "zh-CN": "越过两辆车的车顶俯视，石建筑外的行人路挤满人群。"
+    }
   },
   {
     "id": "civic-4",
@@ -1515,7 +2246,18 @@
     "height": 375,
     "credit": "WiNG",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HKLCB_ConferenceRoomA.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HKLCB_ConferenceRoomA.jpg",
+    "answer": {
+      "en": "Compare the registered electorate per seat for geographical and functional constituencies. Identical chairs can seat legislators returned by electorates of very different sizes and qualifications.",
+      "zh-HK": "比較地方選區與功能界別每席所對應的登記選民人數。座椅雖相同，選出議員的選民人數和資格卻可以相差很遠。",
+      "zh-CN": "比较地方选区与功能界别每席所对应的登记选民人数。座椅虽相同，选出议员的选民人数和资格却可以相差很远。"
+    },
+    "large": "photos/detail/civic-4.jpg",
+    "alt": {
+      "en": "People sit at tiers of desks facing the centre of a wood-panelled chamber.",
+      "zh-HK": "人們坐在一排排階梯式座席，面向木牆會議室的中央。",
+      "zh-CN": "人们坐在一排排阶梯式座席，面向木墙会议室的中央。"
+    }
   },
   {
     "id": "civic-5",
@@ -1537,7 +2279,18 @@
     "height": 375,
     "credit": "Odessa3",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Legislative_Council_building.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Legislative_Council_building.JPG",
+    "answer": {
+      "en": "The same colonnade has framed judicial and legislative work. To test legal continuity across 1997, compare the earlier ordinance, Article 8 of the Basic Law and any subsequent amendment or ruling.",
+      "zh-HK": "同一柱廊背後曾進行司法及立法工作。要查證1997年前後法律如何延續，可比較原有條例、《基本法》第八條及其後的修訂或判決。",
+      "zh-CN": "同一柱廊背后曾进行司法及立法工作。要查证1997年前后法律如何延续，可比较原有条例、《基本法》第八条及其后的修订或判决。"
+    },
+    "large": "photos/detail/civic-5.jpg",
+    "alt": {
+      "en": "Tall stone columns and round arches line the pavement.",
+      "zh-HK": "高聳石柱和圓拱沿行人路排列。",
+      "zh-CN": "高耸石柱和圆拱沿行人路排列。"
+    }
   },
   {
     "id": "housing-1",
@@ -1559,7 +2312,17 @@
     "height": 333,
     "credit": "User Wrightbus on zh.wikipedia",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kcr_tst_1916.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kcr_tst_1916.jpg",
+    "answer": {
+      "en": "Tracks beside the harbour shortened the land journey between railway and ship. Fewer transfers by cart meant less handling, less time in storage and less risk of damaged cargo.",
+      "zh-HK": "路軌接近海旁，縮短貨物從火車運到輪船的陸路程。減少用車轉運，可節省裝卸和存倉時間，亦可降低貨物損壞的風險。",
+      "zh-CN": "路轨接近海旁，缩短货物从火车运到轮船的陆路程。减少用车转运，可节省装卸和存仓时间，亦可降低货物损坏的风险。"
+    },
+    "alt": {
+      "en": "A train stands beside platforms where tracks fan out towards the harbour.",
+      "zh-HK": "列車停在月台旁，數條路軌向海港方向散開。",
+      "zh-CN": "列车停在月台旁，数条路轨向海港方向散开。"
+    }
   },
   {
     "id": "housing-2",
@@ -1581,7 +2344,18 @@
     "height": 333,
     "credit": "Mk2010",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chai_Wan_Factory_Estate_%28Hong_Kong%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chai_Wan_Factory_Estate_%28Hong_Kong%29.jpg",
+    "answer": {
+      "en": "One firm might cut cloth, another sew it and a third pack the finished garments. An exporter claiming local origin could need subcontracting records to show where the required stages took place.",
+      "zh-HK": "裁布、縫製和包裝可由三家工場分別負責。出口商申報本地產地時，可能要出示分判紀錄，證明指定工序在何處完成。",
+      "zh-CN": "裁布、缝制和包装可由三家工场分别负责。出口商申报本地产地时，可能要出示分判记录，证明指定工序在何处完成。"
+    },
+    "large": "photos/detail/housing-2.jpg",
+    "alt": {
+      "en": "Open walkways link rows of small units in low yellow blocks surrounded by taller flats.",
+      "zh-HK": "黃色矮樓以露天走廊連接一列列小單位，四周是更高的住宅樓宇。",
+      "zh-CN": "黄色矮楼以露天走廊连接一列列小单位，四周是更高的住宅楼宇。"
+    }
   },
   {
     "id": "housing-3",
@@ -1603,7 +2377,18 @@
     "height": 375,
     "credit": "WiNG",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_MeiHoHouse2007.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_MeiHoHouse2007.jpg",
+    "answer": {
+      "en": "A central connecting block served both wings of the H-shaped building. In early resettlement blocks, this arrangement allowed many households to share toilets and washing facilities, at the cost of privacy.",
+      "zh-HK": "工字形大廈中央的連接部分可供兩翼住戶使用。早期徙置大廈把廁所和洗滌設施設在這裏，方便多戶共用，代價是私隱較少。",
+      "zh-CN": "工字形大厦中央的连接部分可供两翼住户使用。早期徙置大厦把厕所和洗涤设施设在这里，方便多户共用，代价是私隐较少。"
+    },
+    "large": "photos/detail/housing-3.jpg",
+    "alt": {
+      "en": "Two long wings with open corridors meet at a central section facing a paved yard.",
+      "zh-HK": "兩翼長廊在中央部分相連，面向鋪好的空地。",
+      "zh-CN": "两翼长廊在中央部分相连，面向铺好的空地。"
+    }
   },
   {
     "id": "housing-4",
@@ -1625,7 +2410,18 @@
     "height": 352,
     "credit": "Bahnfrend",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KCRC_Metro_Cammell_train%2C_1993.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KCRC_Metro_Cammell_train%2C_1993.JPG",
+    "answer": {
+      "en": "The flats stand close to the railway. Compare morning departures, running times to Kowloon and evening return services with factory and office hours. A short distance to the track alone says little about waiting time.",
+      "zh-HK": "住宅鄰近鐵路。可把早班車的開出時間、往九龍的車程和傍晚回程班次，與工廠及辦公室的上下班時間比較。接近路軌也可能要久候列車。",
+      "zh-CN": "住宅邻近铁路。可把早班车的开出时间、往九龙的车程和傍晚回程班次，与工厂及办公室的上下班时间比较。接近路轨也可能要久候列车。"
+    },
+    "large": "photos/detail/housing-4.jpg",
+    "alt": {
+      "en": "Overhead wires follow a curving railway past a cluster of high-rise flats.",
+      "zh-HK": "架空電纜沿彎曲路軌伸展，旁邊是一組高層住宅。",
+      "zh-CN": "架空电缆沿弯曲路轨伸展，旁边是一组高层住宅。"
+    }
   },
   {
     "id": "housing-5",
@@ -1647,7 +2443,17 @@
     "height": 675,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Julie_Yeh_Feng.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Julie_Yeh_Feng.jpg",
+    "answer": {
+      "en": "The close portrait makes the face recognisable. A distributor could reuse it on posters in several cities while changing the text, dubbing or subtitles to reach different language communities.",
+      "zh-HK": "近鏡肖像使觀眾容易認出影星。發行商可在多個城市的海報沿用同一照片，再調整文字、配音或字幕，吸引不同語言社群。",
+      "zh-CN": "近镜肖像使观众容易认出影星。发行商可在多个城市的海报沿用同一照片，再调整文字、配音或字幕，吸引不同语言社群。"
+    },
+    "alt": {
+      "en": "A woman with dark wavy hair looks towards the camera against a plain background.",
+      "zh-HK": "一名深色曲髮女子在素色背景前望向鏡頭。",
+      "zh-CN": "一名深色曲发女子在素色背景前望向镜头。"
+    }
   },
   {
     "id": "republic-1",
@@ -1669,7 +2475,17 @@
     "height": 261,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zizhengyuan.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zizhengyuan.jpg",
+    "answer": {
+      "en": "The rows of members conceal how they obtained their seats. Half the seats were filled by imperial appointment. Indirect selection through provincial assemblies and a restricted franchise further limited popular influence.",
+      "zh-HK": "整齊的隊列沒有顯示議席來源。欽選議員佔半數，其餘議席經各省諮議局間接選出，加上選民資格受限，民眾影響力有限。",
+      "zh-CN": "整齐的队列没有显示议席来源。钦选议员占半数，其余议席经各省咨议局间接选出，加上选民资格受限，民众影响力有限。"
+    },
+    "alt": {
+      "en": "Several rows of officials pose in front of a building with shuttered windows.",
+      "zh-HK": "官員排成數行，在有百葉窗的大樓前合照。",
+      "zh-CN": "官员排成数行，在有百叶窗的大楼前合照。"
+    }
   },
   {
     "id": "republic-2",
@@ -1691,7 +2507,18 @@
     "height": 734,
     "credit": "Wikimedia Commons",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sung_Chiao-jen.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sung_Chiao-jen.jpg",
+    "answer": {
+      "en": "A strong showing in parliament gave Song’s party a claim to govern. If the president could determine the cabinet’s membership and retain the army’s loyalty, a parliamentary majority alone could not implement its programme.",
+      "zh-HK": "國民黨在國會取得優勢，有理由要求執政。若總統能左右內閣人選，又掌握軍隊，該黨單憑國會優勢仍難推行政綱。",
+      "zh-CN": "国民党在国会取得优势，有理由要求执政。若总统能左右内阁人选，又掌握军队，该党单凭国会优势仍难推行政纲。"
+    },
+    "large": "photos/detail/republic-2.jpg",
+    "alt": {
+      "en": "A man with a moustache wears a high collar and dark jacket.",
+      "zh-HK": "一名蓄鬍子的男子穿着高領襯衣和深色外套。",
+      "zh-CN": "一名蓄胡子的男子穿着高领衬衣和深色外套。"
+    }
   },
   {
     "id": "republic-3",
@@ -1713,7 +2540,18 @@
     "height": 390,
     "credit": "Sidney David Gamble",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arrested_Students_Going_to_Jail.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arrested_Students_Going_to_Jail.jpg",
+    "answer": {
+      "en": "The date establishes that arrests continued into June. A Beijing street gives no measure of national participation. Shanghai strike notices and merchants’ boycott records would show whether action spread beyond students and the capital.",
+      "zh-HK": "日期證明拘捕持續到6月。北京一條街道無法反映全國參與程度。上海的罷工通告和商人罷市紀錄，可顯示行動有否擴展至學生和首都以外。",
+      "zh-CN": "日期证明拘捕持续到6月。北京一条街道无法反映全国参与程度。上海的罢工通告和商人罢市记录，可显示行动有否扩展至学生和首都以外。"
+    },
+    "large": "photos/detail/republic-3.jpg",
+    "alt": {
+      "en": "Uniformed men escort a group down a broad street lined with low shops.",
+      "zh-HK": "穿制服的人押送一群人走過兩旁有低矮店舖的大街。",
+      "zh-CN": "穿制服的人押送一群人走过两旁有低矮店舖的大街。"
+    }
   },
   {
     "id": "republic-4",
@@ -1735,7 +2573,18 @@
     "height": 375,
     "credit": "そらみみ (Soramimi)",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_library_of_Tsinghua_University.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_library_of_Tsinghua_University.JPG",
+    "answer": {
+      "en": "A permanent library required capital, books and trained staff. Rural instructors might borrow a room and teach after fieldwork. Their classes left fewer buildings, so attendance lists and village accounts are especially useful.",
+      "zh-HK": "固定圖書館要有建築經費、藏書和專職人員。農村教師可借用房間，待農民收工後授課。這類課堂少有校舍留存，點名冊和村中帳簿便格外有用。",
+      "zh-CN": "固定图书馆要有建筑经费、藏书和专职人员。农村教师可借用房间，待农民收工后授课。这类课堂少有校舍留存，点名册和村中帐簿便格外有用。"
+    },
+    "large": "photos/detail/republic-4.jpg",
+    "alt": {
+      "en": "Steps lead up to a brick building with high arched windows. Bicycles stand outside.",
+      "zh-HK": "梯級通往一幢設有高拱窗的磚樓，門外停放單車。",
+      "zh-CN": "梯级通往一幢设有高拱窗的砖楼，门外停放单车。"
+    }
   },
   {
     "id": "republic-5",
@@ -1757,7 +2606,17 @@
     "height": 307,
     "credit": "ROC government",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1945_Chiang_Kai-shek_inspected_Chinese_soldiers_with_shoes_made_of_straw.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1945_Chiang_Kai-shek_inspected_Chinese_soldiers_with_shoes_made_of_straw.jpg",
+    "answer": {
+      "en": "Straw sandals suggest modest equipment as early as 1945. Compare later military pay and procurement budgets with monthly shoe and rice prices. Prices outrunning pay would explain how nominal increases could leave soldiers worse off.",
+      "zh-HK": "草鞋顯示早在1945年裝備已較簡陋。把其後的軍餉和採購預算與每月鞋價、米價比較。若物價升幅超過軍餉，士兵即使加薪，生活也可能更艱苦。",
+      "zh-CN": "草鞋显示早在1945年装备已较简陋。把其后的军饷和采购预算与每月鞋价、米价比较。若物价升幅超过军饷，士兵即使加薪，生活也可能更艰苦。"
+    },
+    "alt": {
+      "en": "A visiting party faces ranks of uniformed men, some wearing straw sandals.",
+      "zh-HK": "一行視察人員面向列隊的士兵，部分士兵穿着草鞋。",
+      "zh-CN": "一行视察人员面向列队的士兵，部分士兵穿着草鞋。"
+    }
   },
   {
     "id": "mao-1",
@@ -1779,7 +2638,18 @@
     "height": 344,
     "credit": "高晶 at Chinese Wikipedia",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_People%27s_Political_Consultative_Conference.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_People%27s_Political_Consultative_Conference.jpg",
+    "answer": {
+      "en": "Article 22 identified the National People’s Congress as the sole organ exercising state legislative power. The CPPCC brought parties and social groups together for consultation. An official building tells us little about this division of powers.",
+      "zh-HK": "第二十二條規定全國人民代表大會是行使國家立法權的唯一機關。政協匯聚各黨派及社會團體進行協商。單看辦公大樓，難以分辨兩者的職權。",
+      "zh-CN": "第二十二条规定全国人民代表大会是行使国家立法权的唯一机关。政协汇聚各党派及社会团体进行协商。单看办公大楼，难以分辨两者的职权。"
+    },
+    "large": "photos/detail/mao-1.jpg",
+    "alt": {
+      "en": "The national emblem hangs over a broad gateway framed by trees.",
+      "zh-HK": "國徽懸在寬闊的門樓上，兩旁有樹木。",
+      "zh-CN": "国徽悬在宽阔的门楼上，两旁有树木。"
+    }
   },
   {
     "id": "mao-2",
@@ -1801,7 +2671,18 @@
     "height": 648,
     "credit": "袁苓",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_people%27s_pride.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_people%27s_pride.jpg",
+    "answer": {
+      "en": "Rows of vehicles and an assembled crowd made an industrial milestone visible. A domestically made truck symbolised a new capacity to build machinery, whereas increased cloth output was dispersed across many factories and shops.",
+      "zh-HK": "一列列車輛和聚集的人群突出了工業成就。國產貨車象徵製造機械的新能力，棉布增產的成果則分散在各地工廠和商店。",
+      "zh-CN": "一列列车辆和聚集的人群突出了工业成就。国产货车象征制造机械的新能力，棉布增产的成果则分散在各地工厂和商店。"
+    },
+    "large": "photos/detail/mao-2.jpg",
+    "alt": {
+      "en": "A crowd surrounds rows of vehicles in a factory yard.",
+      "zh-HK": "廠內空地上，人群圍着一排排車輛。",
+      "zh-CN": "厂内空地上，人群围着一排排车辆。"
+    }
   },
   {
     "id": "mao-3",
@@ -1823,7 +2704,18 @@
     "height": 675,
     "credit": "Chen Zhengqing (1917–1966)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950_Portrait_%283x4_cropped%29%282%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950_Portrait_%283x4_cropped%29%282%29.jpg",
+    "answer": {
+      "en": "An official portrait presents a stable image of leadership. Compare the record of Mao’s February address with the edited text published in June. Differences in the criteria for acceptable criticism could alter how readers understood the invitation to speak.",
+      "zh-HK": "標準像塑造穩定的領袖形象。可把2月講話紀錄與6月發表的修訂稿比較。判斷批評是否恰當的準則若有改動，讀者對鼓勵發言的理解也會改變。",
+      "zh-CN": "标准像塑造稳定的领袖形象。可把2月讲话记录与6月发表的修订稿比较。判断批评是否恰当的准则若有改动，读者对鼓励发言的理解也会改变。"
+    },
+    "large": "photos/detail/mao-3.jpg",
+    "alt": {
+      "en": "A man in a buttoned tunic turns slightly away from the camera.",
+      "zh-HK": "一名穿扣領中山裝的男子微微側向鏡頭一旁。",
+      "zh-CN": "一名穿扣领中山装的男子微微侧向镜头一旁。"
+    }
   },
   {
     "id": "mao-4",
@@ -1845,7 +2737,18 @@
     "height": 388,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:People%27s_commune_canteen2.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:People%27s_commune_canteen2.jpg",
+    "answer": {
+      "en": "Crowded tables convey collective enthusiasm and apparent plenty. A selected meal cannot represent a whole season. Grain deliveries, procurement quotas and the number of diners would help estimate the food available per person over time.",
+      "zh-HK": "滿座的飯桌營造集體熱情和豐衣足食的印象。精選的一餐難以代表全季。糧食入庫量、徵購額和用膳人數可幫助估算一段時間內每人的實際口糧。",
+      "zh-CN": "满座的饭桌营造集体热情和丰衣足食的印象。精选的一餐难以代表全季。粮食入库量、征购额和用膳人数可帮助估算一段时间内每人的实际口粮。"
+    },
+    "large": "photos/detail/mao-4.jpg",
+    "alt": {
+      "en": "Adults and children sit close together at tables crowded with bowls and plates.",
+      "zh-HK": "大人和小孩圍坐在擠滿碗碟的桌旁。",
+      "zh-CN": "大人和小孩围坐在挤满碗碟的桌旁。"
+    }
   },
   {
     "id": "mao-5",
@@ -1867,7 +2770,18 @@
     "height": 332,
     "credit": "galaygobi",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PekingUniversityPic6.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PekingUniversityPic6.jpg",
+    "answer": {
+      "en": "Recommendation gave work units and local officials influence over selection, favouring applicants with strong endorsements. The restored entrance examination rewarded academic preparation, giving an advantage to those with access to books and time to revise.",
+      "zh-HK": "推薦制讓工作單位和地方幹部參與選拔，獲大力推薦者較有利。恢復高考後，學科準備變得重要，有書本和時間溫習的考生較佔優勢。",
+      "zh-CN": "推荐制让工作单位和地方干部参与选拔，获大力推荐者较有利。恢复高考后，学科准备变得重要，有书本和时间温习的考生较占优势。"
+    },
+    "large": "photos/detail/mao-5.jpg",
+    "alt": {
+      "en": "A stone lion guards an ornate red gateway with a tiled roof.",
+      "zh-HK": "一座石獅立在有瓦頂和彩繪的紅色大門前。",
+      "zh-CN": "一座石狮立在有瓦顶和彩绘的红色大门前。"
+    }
   },
   {
     "id": "reform-1",
@@ -1889,7 +2803,18 @@
     "height": 395,
     "credit": "Unknown author or not provided",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored.jpg",
+    "answer": {
+      "en": "The ceremony signals political willingness to cooperate. Machinery import contracts, technicians’ reports and factory output records could show whether equipment arrived, workers learned to use it and production changed.",
+      "zh-HK": "儀式反映雙方有意合作。機器進口合約、技術員報告和工廠產量紀錄可分別查證設備有否運抵、工人是否掌握技術，以及生產有何變化。",
+      "zh-CN": "仪式反映双方有意合作。机器进口合约、技术员报告和工厂产量记录可分别查证设备有否运抵、工人是否掌握技术，以及生产有何变化。"
+    },
+    "large": "photos/detail/reform-1.jpg",
+    "alt": {
+      "en": "Two men in dark overcoats stand at a lectern with microphones in front of a white building.",
+      "zh-HK": "兩名穿深色大衣的男子站在白色建築前設有咪高峰的講台旁。",
+      "zh-CN": "两名穿深色大衣的男子站在白色建筑前设有麦克风的讲台旁。"
+    }
   },
   {
     "id": "reform-2",
@@ -1911,7 +2836,18 @@
     "height": 335,
     "credit": "Takeaway",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuanyang_hani_farmer.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuanyang_hani_farmer.jpg",
+    "answer": {
+      "en": "Keeping more of the extra output could encourage a family to work longer. On steep terraces manual carrying limited expansion. A family able to hire a tractor on level ground could cultivate more land in the same time.",
+      "zh-HK": "家庭可保留更多增產收益，因而願意投入更多勞力。陡峭梯田依賴人力搬運，限制了擴產。平原農戶若能租用拖拉機，同樣時間內便可耕作更多土地。",
+      "zh-CN": "家庭可保留更多增产收益，因而愿意投入更多劳力。陡峭梯田依赖人力搬运，限制了扩产。平原农户若能租用拖拉机，同样时间内便可耕作更多土地。"
+    },
+    "large": "photos/detail/reform-2.jpg",
+    "alt": {
+      "en": "A farmer carries a bundle of plants on a pole resting on one shoulder.",
+      "zh-HK": "農民把一束植物掛在長桿上，扛在肩頭。",
+      "zh-CN": "农民把一束植物挂在长杆上，扛在肩头。"
+    }
   },
   {
     "id": "reform-3",
@@ -1933,7 +2869,18 @@
     "height": 274,
     "credit": "Steve Jurvetson from Menlo Park, USA",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electronics_factory_in_Shenzhen.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electronics_factory_in_Shenzhen.jpg",
+    "answer": {
+      "en": "Each worker could repeat a specialised operation while the next station completed another. This reduced time spent changing tools and made it easier to check quality at particular stages.",
+      "zh-HK": "各工人專責重複一道工序，再交下一工位接手。這可節省轉換工具的時間，也方便在指定環節檢查品質。",
+      "zh-CN": "各工人专责重复一道工序，再交下一工位接手。这可节省转换工具的时间，也方便在指定环节检查品质。"
+    },
+    "large": "photos/detail/reform-3.jpg",
+    "alt": {
+      "en": "Workers wearing white caps and gowns sit in a row at individual workstations.",
+      "zh-HK": "戴白帽、穿白袍的工人並排坐在各自的工位前。",
+      "zh-CN": "戴白帽、穿白袍的工人并排坐在各自的工位前。"
+    }
   },
   {
     "id": "reform-4",
@@ -1955,7 +2902,18 @@
     "height": 260,
     "credit": "《人民画报》",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1962-04_1962%E5%B9%B4_%E9%9E%8D%E5%B1%B1%E9%92%A2%E9%93%81_%E5%A4%A7%E9%92%A2%E9%94%AD.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1962-04_1962%E5%B9%B4_%E9%9E%8D%E5%B1%B1%E9%92%A2%E9%93%81_%E5%A4%A7%E9%92%A2%E9%94%AD.jpg",
+    "answer": {
+      "en": "An enterprise delivered a quota at a planned price. It could sell additional output at a negotiated market price. The difference followed the route of sale, so the metal could look identical in both transactions.",
+      "zh-HK": "企業按計劃價格交付指定數量，額外產量則可按市場議價出售。價格取決於銷售途徑，因此兩宗交易中的鋼錠可以完全相同。",
+      "zh-CN": "企业按计划价格交付指定数量，额外产量则可按市场议价出售。价格取决于销售途径，因此两宗交易中的钢锭可以完全相同。"
+    },
+    "large": "photos/detail/reform-4.jpg",
+    "alt": {
+      "en": "Inside a dark mill, rows of metal ingots extend along the production floor.",
+      "zh-HK": "昏暗的廠房內，一排排金屬錠沿生產場地伸展。",
+      "zh-CN": "昏暗的厂房内，一排排金属锭沿生产场地伸展。"
+    }
   },
   {
     "id": "reform-5",
@@ -1977,7 +2935,18 @@
     "height": 328,
     "credit": "Nixon White House Photo Office / US National Archives",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Premier_Chou_En-Lai_Shake_Hands_at_the_Nixons%27_Arrival_in_Peking%2C_China_-_DPLA_-_315dbcc0e8b46e1bc678fde12bef9eb8.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Premier_Chou_En-Lai_Shake_Hands_at_the_Nixons%27_Arrival_in_Peking%2C_China_-_DPLA_-_315dbcc0e8b46e1bc678fde12bef9eb8.jpg",
+    "answer": {
+      "en": "A widely circulated handshake signalled that former adversaries could negotiate. It reassured prospective partners and attracted Moscow’s attention while allowing difficult issues such as Taiwan to remain under negotiation.",
+      "zh-HK": "廣泛刊載的握手照片顯示昔日對手可以談判，既讓有意合作的各方安心，也引起蘇聯關注。雙方仍可繼續磋商台灣等棘手問題。",
+      "zh-CN": "广泛刊载的握手照片显示昔日对手可以谈判，既让有意合作的各方安心，也引起苏联关注。双方仍可继续磋商台湾等棘手问题。"
+    },
+    "large": "photos/detail/reform-5.jpg",
+    "alt": {
+      "en": "Two men shake hands beside aircraft steps while others watch from a line.",
+      "zh-HK": "兩人在飛機舷梯旁握手，其他人列隊觀看。",
+      "zh-CN": "两人在飞机舷梯旁握手，其他人列队观看。"
+    }
   },
   {
     "id": "japan-1",
@@ -1999,7 +2968,17 @@
     "height": 348,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hibiya_Incendiary_Incident1.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hibiya_Incendiary_Incident1.JPG",
+    "answer": {
+      "en": "A densely packed park shows that organisers could mobilise people in Tokyo. Compare newspaper editorials from several prefectures, police reports and petitions to see whether objections also arose outside the capital.",
+      "zh-HK": "公園人頭湧湧，反映主辦者在東京有動員能力。可比較多個府縣的報章社論、警方報告及請願書，查證首都以外是否也有反對聲音。",
+      "zh-CN": "公园人头涌涌，反映主办者在东京有动员能力。可比较多个府县的报章社论、警方报告及请愿书，查证首都以外是否也有反对声音。"
+    },
+    "alt": {
+      "en": "A dense crowd in hats gathers around a raised platform among trees.",
+      "zh-HK": "戴帽的人群密集地圍在樹叢間的高台旁。",
+      "zh-CN": "戴帽的人群密集地围在树丛间的高台旁。"
+    }
   },
   {
     "id": "japan-2",
@@ -2021,7 +3000,17 @@
     "height": 381,
     "credit": "宮内省 · Imperial Household Ministry",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_Tomioka_Silk_Mill.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_Tomioka_Silk_Mill.JPG",
+    "answer": {
+      "en": "Long rows allowed supervisors to compare several workers and machines at a glance. Factory shifts imposed common hours, while a household could fit silk reeling around farm work and care responsibilities.",
+      "zh-HK": "工位排列成行，監工可一眼比較多名工人和機器的情況。工廠有劃一的輪班時間，家庭繅絲則可配合農務和照顧家人的需要。",
+      "zh-CN": "工位排列成行，监工可一眼比较多名工人和机器的情况。工厂有划一的轮班时间，家庭缫丝则可配合农务和照顾家人的需要。"
+    },
+    "alt": {
+      "en": "Two long lines of machines run parallel beneath exposed roof beams, with people in the aisle.",
+      "zh-HK": "外露屋樑下兩列機器平行伸展，中間通道上站着人。",
+      "zh-CN": "外露屋梁下两列机器平行伸展，中间通道上站着人。"
+    }
   },
   {
     "id": "japan-3",
@@ -2043,7 +3032,18 @@
     "height": 366,
     "credit": "Harris & Ewing, photographer",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Conference_on_Limitation_of_Armaments%2C_Washington%2C_D.C..jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Conference_on_Limitation_of_Armaments%2C_Washington%2C_D.C..jpg",
+    "answer": {
+      "en": "Seating shows many delegations but cannot identify each treaty’s parties. Five naval powers accepted limits on capital ships. Nine powers, including China, signed commitments on Chinese sovereignty and commercial opportunity.",
+      "zh-HK": "座位顯示有多國與會，卻難以辨認各約的締約國。五個海軍強國接受主力艦限制。包括中國在內的九國則簽約承諾尊重中國主權和商業機會均等。",
+      "zh-CN": "座位显示有多国与会，却难以辨认各约的缔约国。五个海军强国接受主力舰限制。包括中国在内的九国则签约承诺尊重中国主权和商业机会均等。"
+    },
+    "large": "photos/detail/japan-3.jpg",
+    "alt": {
+      "en": "Delegates sit around long tables on three sides of a central space, with spectators above.",
+      "zh-HK": "代表沿中央空地三邊的長桌就座，上層有人旁觀。",
+      "zh-CN": "代表沿中央空地三边的长桌就座，上层有人旁观。"
+    }
   },
   {
     "id": "japan-4",
@@ -2065,7 +3065,17 @@
     "height": 261,
     "credit": "Wikimedia Commons",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Troops_occupying_Nagata-cho_1.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Troops_occupying_Nagata-cho_1.jpg",
+    "answer": {
+      "en": "Local occupation of streets shows the rebels could deploy troops. Compare their orders with the emperor’s instructions to suppress the rising and the commands sent to loyal units. The army was divided over the uprising.",
+      "zh-HK": "佔據街道顯示叛軍能調動部分兵力。把叛軍命令與天皇要求鎮壓的指示和忠於政府的部隊接獲的命令比較，可見軍內對兵變意見分歧。",
+      "zh-CN": "占据街道显示叛军能调动部分兵力。把叛军命令与天皇要求镇压的指示和忠于政府的部队接获的命令比较，可见军内对兵变意见分歧。"
+    },
+    "alt": {
+      "en": "Soldiers stand in a snow-covered street in front of a building with arched entrances.",
+      "zh-HK": "士兵站在積雪街道上，背後的建築物有多個拱門。",
+      "zh-CN": "士兵站在积雪街道上，背后的建筑物有多个拱门。"
+    }
   },
   {
     "id": "japan-5",
@@ -2087,7 +3097,17 @@
     "height": 313,
     "credit": "唐古樵",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wuhan_1938.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wuhan_1938.jpg",
+    "answer": {
+      "en": "The crew needed ammunition, food and water even when the front barely moved. Requisitioning carts and grain could remove transport and food from nearby villages and leave fewer hands for farm work.",
+      "zh-HK": "即使戰線變化不大，機槍組仍需彈藥、食物和水。徵用車輛和糧食會減少鄰村的運力及口糧，調派民夫也會減少農村勞動力。",
+      "zh-CN": "即使战线变化不大，机枪组仍需弹药、食物和水。征用车辆和粮食会减少邻村的运力及口粮，调派民夫也会减少农村劳动力。"
+    },
+    "alt": {
+      "en": "Soldiers shelter beside a machine gun among broken bricks and rubble.",
+      "zh-HK": "士兵在碎磚和瓦礫之間一挺機槍旁掩蔽。",
+      "zh-CN": "士兵在碎砖和瓦砾之间一挺机枪旁掩蔽。"
+    }
   },
   {
     "id": "growth-1",
@@ -2109,7 +3129,18 @@
     "height": 441,
     "credit": "Ray Olson",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_street_stal_1945_SLNSW_FL9537650.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_street_stal_1945_SLNSW_FL9537650.jpg",
+    "answer": {
+      "en": "Official procurement prices could be fixed while shortages drove up what buyers paid through other channels. The stall shows exchange taking place. Its legal status and actual prices require further evidence.",
+      "zh-HK": "政府收購價可以固定，短缺卻可能推高其他渠道的售價。照片顯示有人擺賣，交易是否合法和實際價格如何則要另找證據。",
+      "zh-CN": "政府收购价可以固定，短缺却可能推高其他渠道的售价。照片显示有人摆卖，交易是否合法和实际价格如何则要另找证据。"
+    },
+    "large": "photos/detail/growth-1.jpg",
+    "alt": {
+      "en": "Shoppers bend over food laid out on low stalls beside a busy road.",
+      "zh-HK": "繁忙道路旁，顧客俯身查看矮攤檔上的食物。",
+      "zh-CN": "繁忙道路旁，顾客俯身查看矮摊档上的食物。"
+    }
   },
   {
     "id": "growth-2",
@@ -2131,7 +3162,18 @@
     "height": 288,
     "credit": "Amoriver Information",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadena_AB_Okinawa_Japan.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadena_AB_Okinawa_Japan.jpg",
+    "answer": {
+      "en": "The runway lies close to developed land. Japan resumed administration of Okinawa, while the United States retained the use of bases under security arrangements. Residents continued to live beside military operations.",
+      "zh-HK": "跑道鄰近已發展地區。日本恢復管治沖繩，美國仍可依據安全安排使用基地，居民繼續在軍事活動附近生活。",
+      "zh-CN": "跑道邻近已发展地区。日本恢复管治冲绳，美国仍可依据安全安排使用基地，居民继续在军事活动附近生活。"
+    },
+    "large": "photos/detail/growth-2.jpg",
+    "alt": {
+      "en": "A runway, a belt of trees and a road occupy a broad strip in front of a built-up area.",
+      "zh-HK": "跑道、林帶和公路佔據樓宇前的一大片土地。",
+      "zh-CN": "跑道、林带和公路占据楼宇前的一大片土地。"
+    }
   },
   {
     "id": "growth-3",
@@ -2153,7 +3195,17 @@
     "height": 663,
     "credit": "Helsingin kaupunginmuseo",
     "licence": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoover_0307_pulsator_washing_machine_%281%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoover_0307_pulsator_washing_machine_%281%29.jpg",
+    "answer": {
+      "en": "Compare appliance prices and electricity bills with disposable household income. A family also needed a reliable connection and water supply. A surviving Hoover machine cannot establish the date of widespread adoption in Japan.",
+      "zh-HK": "可把售價和電費與家庭可支配收入比較，還要考慮供電和供水是否穩定。現存的胡佛牌洗衣機無法證明日本家庭何時普遍使用洗衣機。",
+      "zh-CN": "可把售价和电费与家庭可支配收入比较，还要考虑供电和供水是否稳定。现存的胡佛牌洗衣机无法证明日本家庭何时普遍使用洗衣机。"
+    },
+    "alt": {
+      "en": "A cream-coloured appliance has a top lid, a handle and a power cord.",
+      "zh-HK": "米白色電器有頂蓋、把手和電線。",
+      "zh-CN": "米白色电器有顶盖、把手和电线。"
+    }
   },
   {
     "id": "growth-4",
@@ -2175,7 +3227,18 @@
     "height": 375,
     "credit": "Waka77",
     "licence": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minamata_City_Hall_20110514.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minamata_City_Hall_20110514.JPG",
+    "answer": {
+      "en": "Residents could approach a local health office. Municipal records might show clusters of illness and long-term care needs. Company accounts recorded sales and expenses but could omit losses borne by fishing families.",
+      "zh-HK": "居民可向地方衞生部門求助。市政府紀錄或能顯示疾病集中的地區和長期照顧需要。公司帳目記下收支，卻可能漏去漁民家庭承受的損失。",
+      "zh-CN": "居民可向地方卫生部门求助。市政府记录或能显示疾病集中的地区和长期照顾需要。公司账目记下收支，却可能漏去渔民家庭承受的损失。"
+    },
+    "large": "photos/detail/growth-4.jpg",
+    "alt": {
+      "en": "Cars are parked outside a long office building with several flags on its roof.",
+      "zh-HK": "多輛汽車停在長形辦公樓前，樓頂豎有數面旗幟。",
+      "zh-CN": "多辆汽车停在长形办公楼前，楼顶竖有数面旗帜。"
+    }
   },
   {
     "id": "growth-5",
@@ -2197,7 +3260,18 @@
     "height": 375,
     "credit": "Oronsay",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Peace_-_Comfort_Women_01.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Peace_-_Comfort_Women_01.jpg",
+    "answer": {
+      "en": "The empty seat invites a visitor to sit beside the figure. Its location in Australia shows that remembrance spread through communities overseas. It cannot establish whether individual survivors regarded compensation as sufficient.",
+      "zh-HK": "空椅邀請參觀者坐在少女像旁。紀念像設於澳洲，顯示海外社群也參與紀念。單憑雕像，難以斷定個別倖存者是否認為賠償足夠。",
+      "zh-CN": "空椅邀请参观者坐在少女像旁。纪念像设于澳洲，显示海外社群也参与纪念。单凭雕像，难以断定个别幸存者是否认为赔偿足够。"
+    },
+    "large": "photos/detail/growth-5.jpg",
+    "alt": {
+      "en": "A bronze girl sits next to an empty chair, with flowers at her feet.",
+      "zh-HK": "青銅少女像坐在空椅旁，腳邊放有鮮花。",
+      "zh-CN": "青铜少女像坐在空椅旁，脚边放有鲜花。"
+    }
   },
   {
     "id": "asean-1",
@@ -2219,7 +3293,18 @@
     "height": 339,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MuseumSumpahPemuda-20-PerhimpunanPelajarPelajarIndonesia.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MuseumSumpahPemuda-20-PerhimpunanPelajarPelajarIndonesia.jpg",
+    "answer": {
+      "en": "Members could circulate one newspaper or resolution across islands. Adopting Indonesian as a language of unity gave the movement a shared political vocabulary without requiring members to abandon the languages spoken at home.",
+      "zh-HK": "成員可在各島傳閱同一份報紙或決議。採用印尼語作為團結的語言，讓運動有共同的政治用語，成員仍可在家使用自己的語言。",
+      "zh-CN": "成员可在各岛传阅同一份报纸或决议。采用印尼语作为团结的语言，让运动有共同的政治用语，成员仍可在家使用自己的语言。"
+    },
+    "large": "photos/detail/asean-1.jpg",
+    "alt": {
+      "en": "A framed photograph shows several rows of young people in light and dark clothing.",
+      "zh-HK": "相框內，一群穿深淺色衣服的青年分成幾排合照。",
+      "zh-CN": "相框内，一群穿深浅色衣服的青年分成几排合照。"
+    }
   },
   {
     "id": "asean-2",
@@ -2241,7 +3326,18 @@
     "height": 376,
     "credit": "Joop van Bilsen for Anefo",
     "licence": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soevereiniteitsoverdracht_Indonesi%C3%AB._Koningin_Juliana_tekent_de_akte%2C_Bestanddeelnr_934-5295.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soevereiniteitsoverdracht_Indonesi%C3%AB._Koningin_Juliana_tekent_de_akte%2C_Bestanddeelnr_934-5295.jpg",
+    "answer": {
+      "en": "Negotiators could point to the formal handover as proof that talks secured recognition. Guerrillas could argue that their continuing resistance made Dutch control too costly and forced a return to negotiations. Both accounts explain part of the outcome.",
+      "zh-HK": "談判代表可舉正式移交儀式，說明會談贏得承認。游擊隊員則可指出，持續抵抗使荷蘭難以負擔統治成本，被迫重返談判桌。兩者各能解釋部分結果。",
+      "zh-CN": "谈判代表可举正式移交仪式，说明会谈赢得承认。游击队员则可指出，持续抵抗使荷兰难以负担统治成本，被迫重返谈判桌。两者各能解释部分结果。"
+    },
+    "large": "photos/detail/asean-2.jpg",
+    "alt": {
+      "en": "Delegates sit around a table covered with papers while others stand behind them.",
+      "zh-HK": "代表圍坐在放滿文件的桌旁，另有人站在後方。",
+      "zh-CN": "代表围坐在放满文件的桌旁，另有人站在后方。"
+    }
   },
   {
     "id": "asean-3",
@@ -2263,7 +3359,17 @@
     "height": 667,
     "credit": "J. Crowther of Australian News and Information Bureau, Canberra",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goh_Keng_Swee%2C_1967_%283x4_crop%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goh_Keng_Swee%2C_1967_%283x4_crop%29.jpg",
+    "answer": {
+      "en": "Compare the promised timetable for a common market with customs schedules, tariff decisions and shipments between Singapore and the rest of Malaysia. These could reveal whether barriers persisted despite the political union.",
+      "zh-HK": "把建立共同市場的時間表，與關稅表、徵稅決定和新加坡與馬來西亞其他地區之間的貨運紀錄比較，可查證政治合併後貿易壁壘是否仍在。",
+      "zh-CN": "把建立共同市场的时间表，与关税表、征税决定和新加坡与马来西亚其他地区之间的货运记录比较，可查证政治合并后贸易壁垒是否仍在。"
+    },
+    "alt": {
+      "en": "A man in a light suit and dark tie stands in front of a noticeboard.",
+      "zh-HK": "一名穿淺色西裝、打深色領帶的男子站在布告板前。",
+      "zh-CN": "一名穿浅色西装、打深色领带的男子站在布告板前。"
+    }
   },
   {
     "id": "asean-4",
@@ -2285,7 +3391,18 @@
     "height": 772,
     "credit": "Senate of the Philippines",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senator_Ferdinand_E._Marcos.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senator_Ferdinand_E._Marcos.jpg",
+    "answer": {
+      "en": "The formal headshot presents a senator working within an elected legislature. Under martial law Marcos governed through presidential decrees and detained opponents, greatly weakening the checks associated with that earlier office.",
+      "zh-HK": "正式頭像呈現一位在民選立法機關任職的參議員。戒嚴後，馬可斯以總統令施政並拘禁反對者，早年議會所代表的制衡作用大為削弱。",
+      "zh-CN": "正式头像呈现一位在民选立法机关任职的参议员。戒严后，马科斯以总统令施政并拘禁反对者，早年议会所代表的制衡作用大为削弱。"
+    },
+    "large": "photos/detail/asean-4.jpg",
+    "alt": {
+      "en": "A man in an open-necked shirt poses for a formal head-and-shoulders portrait.",
+      "zh-HK": "一名穿開領襯衣的男子拍攝正式半身照。",
+      "zh-CN": "一名穿开领衬衣的男子拍摄正式半身照。"
+    }
   },
   {
     "id": "asean-5",
@@ -2307,7 +3424,18 @@
     "height": 707,
     "credit": "Tung Duong",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnam_Cambodia_Friendshiip_Monument.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnam_Cambodia_Friendshiip_Monument.jpg",
+    "answer": {
+      "en": "The word “friendship” casts the overthrow of the Khmer Rouge as assistance to Cambodians. ASEAN governments focused at the UN on the continued presence of Vietnamese forces and called for withdrawal and self-determination.",
+      "zh-HK": "「友誼」二字把推翻赤柬政權詮釋為援助柬埔寨人民。東盟各國在聯合國則着眼於越軍繼續駐留，要求撤軍和讓柬埔寨人民自決。",
+      "zh-CN": "“友谊”二字把推翻红色高棉政权诠释为援助柬埔寨人民。东盟各国在联合国则着眼于越军继续驻留，要求撤军和让柬埔寨人民自决。"
+    },
+    "large": "photos/detail/asean-5.jpg",
+    "alt": {
+      "en": "A tall memorial rises from a pale plinth, with figures below a pointed gilded roof.",
+      "zh-HK": "高聳紀念碑立於淺色基座上，人物雕像上方是金色尖頂。",
+      "zh-CN": "高耸纪念碑立于浅色基座上，人物雕像上方是金色尖顶。"
+    }
   },
   {
     "id": "july-1",
@@ -2321,15 +3449,26 @@
     },
     "body": {
       "en": "Italy stayed out of the war in 1914. What diplomatic evidence explains the change of policy in 1915?",
-      "zh-HK": "意大利在1914年保持中立，到照片拍攝時已派兵參戰。哪些外交文件可解釋1915年的政策轉變？",
-      "zh-CN": "意大利在1914年保持中立，到照片拍摄时已派兵参战。哪些外交文件可解释1915年的政策转变？"
+      "zh-HK": "意大利在1914年保持中立。哪些外交文件可解釋1915年的政策轉變？",
+      "zh-CN": "意大利在1914年保持中立。哪些外交文件可解释1915年的政策转变？"
     },
     "src": "photos/july-1.jpg",
     "width": 500,
     "height": 682,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Italian_Army_during_the_First_World_War_Q53420.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Italian_Army_during_the_First_World_War_Q53420.jpg",
+    "answer": {
+      "en": "Italy argued that the defensive Triple Alliance did not oblige it to support Austria-Hungary’s attack on Serbia. The secret Treaty of London offered territorial gains for joining the Entente. Italy declared war on Austria-Hungary in May 1915.",
+      "zh-HK": "意大利認為三國同盟屬防禦性質，無義務支持奧匈進攻塞爾維亞。《倫敦密約》承諾以領土回報意大利加入協約國一方。意大利於1915年5月向奧匈宣戰。",
+      "zh-CN": "意大利认为三国同盟属防御性质，无义务支持奥匈进攻塞尔维亚。《伦敦密约》承诺以领土回报意大利加入协约国一方。意大利于1915年5月向奥匈宣战。"
+    },
+    "large": "photos/detail/july-1.jpg",
+    "alt": {
+      "en": "A soldier in profile holds a rifle and wears a heavy pack strapped high on his back.",
+      "zh-HK": "一名側身站立的士兵手持步槍，背上綁着大背囊。",
+      "zh-CN": "一名侧身站立的士兵手持步枪，背上绑着大背囊。"
+    }
   },
   {
     "id": "july-2",
@@ -2351,7 +3490,18 @@
     "height": 380,
     "credit": "HM Stationery Office",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Dreadnought_2_days_after_keel_laid.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Dreadnought_2_days_after_keel_laid.jpg",
+    "answer": {
+      "en": "A rival seeing the frames already in position might revise its estimate of when Britain could put new ships to sea. To avoid falling behind, it could seek funds for more ships before the first was tested.",
+      "zh-HK": "對手見船架已初具規模，可能把英國新艦服役的估計日期推前。為免落後，即使首艦尚未試航，也可能要求撥款增建軍艦。",
+      "zh-CN": "对手见船架已初具规模，可能把英国新舰服役的估计日期推前。为免落后，即使首舰尚未试航，也可能要求拨款增建军舰。"
+    },
+    "large": "photos/detail/july-2.jpg",
+    "alt": {
+      "en": "Curving steel ribs rise on both sides of the keel in a shipyard.",
+      "zh-HK": "船塢內，彎曲的鋼架從龍骨兩側向上伸展。",
+      "zh-CN": "船坞内，弯曲的钢架从龙骨两侧向上伸展。"
+    }
   },
   {
     "id": "july-3",
@@ -2373,7 +3523,18 @@
     "height": 327,
     "credit": "Joseph Boussuge",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1_1907_01.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1_1907_01.jpg",
+    "answer": {
+      "en": "The offshore warship and smoke show that naval pressure in Morocco had previously involved real fighting. Fear of another confrontation could lead investors to withdraw funds or refuse short-term loans before a shot was fired at Agadir.",
+      "zh-HK": "離岸軍艦和煙霧顯示，在摩洛哥施加海軍壓力曾引發實戰。投資者憂慮再起衝突，可能在阿加迪爾尚未開火時已撤走資金，或拒絕提供短期貸款。",
+      "zh-CN": "离岸军舰和烟雾显示，在摩洛哥施加海军压力曾引发实战。投资者忧虑再起冲突，可能在阿加迪尔尚未开火时已撤走资金，或拒绝提供短期贷款。"
+    },
+    "large": "photos/detail/july-3.jpg",
+    "alt": {
+      "en": "A warship lies offshore amid clouds of white smoke. The print bears a postal stamp.",
+      "zh-HK": "軍艦位於岸外，周圍有白煙，照片上蓋有郵戳。",
+      "zh-CN": "军舰位于岸外，周围有白烟，照片上盖有邮戳。"
+    }
   },
   {
     "id": "july-4",
@@ -2395,7 +3556,18 @@
     "height": 448,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montenegrin_heavy_cannon%2C_1912.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montenegrin_heavy_cannon%2C_1912.jpg",
+    "answer": {
+      "en": "A gun team has to negotiate a river crossing. Reliable port access would ease the movement of supplies and reduce dependence on neighbours. This helps explain why Serbia sought an outlet and Austria-Hungary wanted to block it.",
+      "zh-HK": "炮隊要設法渡河。穩定的出海通道方便運送補給，也可減少對鄰國的依賴。這有助解釋塞爾維亞爭取出海口和奧匈加以阻撓的原因。",
+      "zh-CN": "炮队要设法渡河。稳定的出海通道方便运送补给，也可减少对邻国的依赖。这有助解释塞尔维亚争取出海口和奥匈加以阻挠的原因。"
+    },
+    "large": "photos/detail/july-4.jpg",
+    "alt": {
+      "en": "A team moves a heavy gun through shallow water below a steep hillside.",
+      "zh-HK": "一隊人在陡峭山坡下的淺水中運送重炮。",
+      "zh-CN": "一队人在陡峭山坡下的浅水中运送重炮。"
+    }
   },
   {
     "id": "july-5",
@@ -2417,7 +3589,18 @@
     "height": 642,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mobilization_order_is_read_out_in_Berlin%2C_1_August_1914.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mobilization_order_is_read_out_in_Berlin%2C_1_August_1914.jpg",
+    "answer": {
+      "en": "The officer is surrounded by people anxious to hear an order that could separate families. Curiosity, fear and enthusiasm could all draw spectators. Diaries and letters would give better evidence of private reactions.",
+      "zh-HK": "軍官身邊聚集了急於聽取命令的人，因為動員可能令家人分離。好奇、恐懼和興奮都可吸引人到場。日記和書信較能反映個人感受。",
+      "zh-CN": "军官身边聚集了急于听取命令的人，因为动员可能令家人分离。好奇、恐惧和兴奋都可吸引人到场。日记和书信较能反映个人感受。"
+    },
+    "large": "photos/detail/july-5.jpg",
+    "alt": {
+      "en": "A uniformed officer stands above a dense crowd gathered around him.",
+      "zh-HK": "一名穿制服的軍官站在高處，四周擠滿人群。",
+      "zh-CN": "一名穿制服的军官站在高处，四周挤满人群。"
+    }
   },
   {
     "id": "versailles-1",
@@ -2439,7 +3622,18 @@
     "height": 374,
     "credit": "Bundesarchiv, Bild 146-1985-010-10 / CC-BY-SA 3.0",
     "licence": "CC BY-SA 3.0 DE",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1985-010-10%2C_Oppeln%2C_Erwartung_der_Wahlergebnisse.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1985-010-10%2C_Oppeln%2C_Erwartung_der_Wahlergebnisse.jpg",
+    "answer": {
+      "en": "A town square concentrated urban voters in the photographer’s field of view. Voting patterns differed between industrial settlements and rural communes. A regional total could therefore conceal local majorities in favour of the other state.",
+      "zh-HK": "城鎮廣場把市區選民集中在鏡頭前。工業聚落與農村各有不同的投票取向，全區總票數因而可能掩蓋部分地方多數人選擇另一國的情況。",
+      "zh-CN": "城镇广场把市区选民集中在镜头前。工业聚落与农村各有不同的投票取向，全区总票数因而可能掩盖部分地方多数人选择另一国的情况。"
+    },
+    "large": "photos/detail/versailles-1.jpg",
+    "alt": {
+      "en": "A crowd gathers on a pavement outside shopfronts, with carts in the road.",
+      "zh-HK": "人群聚集在店舖外的行人路上，路上停有車輛。",
+      "zh-CN": "人群聚集在店舖外的行人路上，路上停有车辆。"
+    }
   },
   {
     "id": "versailles-2",
@@ -2461,7 +3655,18 @@
     "height": 316,
     "credit": "Bundesarchiv, Bild 183-R1215-506 / CC-BY-SA 3.0",
     "licence": "CC BY-SA 3.0 DE",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R1215-506%2C_Berlin%2C_Reichsbank%2C_Geldauflieferungsstelle.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R1215-506%2C_Berlin%2C_Reichsbank%2C_Geldauflieferungsstelle.jpg",
+    "answer": {
+      "en": "The bundles fill much of the room. Divide their face value by the price of a loaf on the same date, then repeat with later daily prices. During hyperinflation the number of loaves could shrink rapidly.",
+      "zh-HK": "成捆紙幣佔據室內大片空間。把票面總值除以當天一個麵包的售價，再用往後每天的價格重算。惡性通脹下，可購麵包的數量會迅速減少。",
+      "zh-CN": "成捆纸币占据室内大片空间。把票面总值除以当天一个面包的售价，再用往后每天的价格重算。恶性通胀下，可购面包的数量会迅速减少。"
+    },
+    "large": "photos/detail/versailles-2.jpg",
+    "alt": {
+      "en": "Bundles of paper money are stacked almost to the shoulders of the people behind them.",
+      "zh-HK": "紙鈔捆積成堆，幾乎高及後方人員的肩膀。",
+      "zh-CN": "纸钞捆积成堆，几乎高及后方人员的肩膀。"
+    }
   },
   {
     "id": "versailles-3",
@@ -2483,7 +3688,18 @@
     "height": 333,
     "credit": "Bundesarchiv, Bild 102-00678 / CC-BY-SA 3.0",
     "licence": "CC BY-SA 3.0 DE",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00678%2C_Genf.-_Haus_des_V%C3%B6lkerbundrates.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00678%2C_Genf.-_Haus_des_V%C3%B6lkerbundrates.jpg",
+    "answer": {
+      "en": "Officials could receive reports and arrange meetings. The League still needed governments to observe a ceasefire and withdraw troops. Its secretariat had no army of its own to carry out those orders.",
+      "zh-HK": "職員能接收報告和安排會議，但國聯仍要各國政府遵守停火決定並撤軍。秘書處沒有自己的軍隊執行命令。",
+      "zh-CN": "职员能接收报告和安排会议，但国联仍要各国政府遵守停火决定并撤军。秘书处没有自己的军队执行命令。"
+    },
+    "large": "photos/detail/versailles-3.jpg",
+    "alt": {
+      "en": "A sign bearing Woodrow Wilson’s name stands between shrubs outside a symmetrical building.",
+      "zh-HK": "對稱大樓前的灌木之間豎有寫着威爾遜名字的牌子。",
+      "zh-CN": "对称大楼前的灌木之间竖有写着威尔逊名字的牌子。"
+    }
   },
   {
     "id": "versailles-4",
@@ -2505,7 +3721,18 @@
     "height": 357,
     "credit": "Bundesarchiv, Bild 102-13227 / CC-BY-SA 3.0",
     "licence": "CC BY-SA 3.0 DE",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-13227%2C_Paul_von_Hindenburg.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-13227%2C_Paul_von_Hindenburg.jpg",
+    "answer": {
+      "en": "The microphone carried Hindenburg’s speech into homes far from the meeting place. Compare radio ownership and local election returns, then consider age and party loyalties. Listening figures alone cannot identify individual votes.",
+      "zh-HK": "咪高峰把興登堡的聲音傳到遠方家庭。可比較各地收音機普及率與選舉結果，再考慮年齡和政黨取向。收聽人數無法直接反映個別選票的歸屬。",
+      "zh-CN": "麦克风把兴登堡的声音传到远方家庭。可比较各地收音机普及率与选举结果，再考虑年龄和政党取向。收听人数无法直接反映个别选票的归属。"
+    },
+    "large": "photos/detail/versailles-4.jpg",
+    "alt": {
+      "en": "A white-haired man reads from sheets of paper into a large circular microphone.",
+      "zh-HK": "一名白髮男子對着大型圓形咪高峰讀稿。",
+      "zh-CN": "一名白发男子对着大型圆形麦克风读稿。"
+    }
   },
   {
     "id": "versailles-5",
@@ -2527,7 +3754,18 @@
     "height": 375,
     "credit": "AashayBaindur",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capesize_bulk_carrier_at_Suez_Canal_Bridge.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capesize_bulk_carrier_at_Suez_Canal_Bridge.JPG",
+    "answer": {
+      "en": "The ship follows a confined channel. Passage through Suez shortened the voyage from Italy to Red Sea ports serving the invasion of Ethiopia. A closure would have forced a much longer sea route around southern Africa.",
+      "zh-HK": "船隻沿狹窄航道前行。經蘇彝士可縮短由意大利前往紅海港口的航程，方便供應入侵埃塞俄比亞的部隊。若運河封閉，便要繞道非洲南端。",
+      "zh-CN": "船只沿狭窄航道前行。经苏伊士可缩短由意大利前往红海港口的航程，方便供应入侵埃塞俄比亚的部队。若运河封闭，便要绕道非洲南端。"
+    },
+    "large": "photos/detail/versailles-5.jpg",
+    "alt": {
+      "en": "A ship’s cargo holds stretch towards a bridge spanning a straight waterway.",
+      "zh-HK": "從船上越過一列貨艙，可見前方有大橋橫跨筆直水道。",
+      "zh-CN": "从船上越过一列货舱，可见前方有大桥横跨笔直水道。"
+    }
   },
   {
     "id": "wars-1",
@@ -2549,7 +3787,18 @@
     "height": 365,
     "credit": "Ernest Brooks",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Somme%2C_July-november_1916_Q724.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Somme%2C_July-november_1916_Q724.jpg",
+    "answer": {
+      "en": "A single wagon takes up much of the road. A crater could force a whole column to halt or detour. Infantry moving ahead might run short of ammunition before reinforcements and guns caught up.",
+      "zh-HK": "一輛馬車已佔去大半路面。一個彈坑可使整支車隊停下或繞路，前進的步兵可能在援軍和大炮趕到前已缺乏彈藥。",
+      "zh-CN": "一辆马车已占去大半路面。一个弹坑可使整支车队停下或绕路，前进的步兵可能在援军和大炮赶到前已缺乏弹药。"
+    },
+    "large": "photos/detail/wars-1.jpg",
+    "alt": {
+      "en": "Soldiers walk beside a horse-drawn covered wagon on a narrow road.",
+      "zh-HK": "士兵沿窄路前進，旁邊有一輛有篷馬車。",
+      "zh-CN": "士兵沿窄路前进，旁边有一辆有篷马车。"
+    }
   },
   {
     "id": "wars-2",
@@ -2571,7 +3820,18 @@
     "height": 355,
     "credit": "Austro-Hungarian Army (1914)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%81V_armoured_train.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%81V_armoured_train.jpg",
+    "answer": {
+      "en": "A military train occupied track and locomotive capacity also needed for food deliveries. Wartime priority for the army and Hungarian restrictions on grain transfers could leave Vienna short even when grain existed elsewhere.",
+      "zh-HK": "軍用列車佔用運糧也需要的路軌和機車。戰時軍隊享有優先權，加上匈牙利限制糧食外運，其他地方有糧也未必能解決維也納的缺糧問題。",
+      "zh-CN": "军用列车占用运粮也需要的路轨和机车。战时军队享有优先权，加上匈牙利限制粮食外运，其他地方有粮也未必能解决维也纳的缺粮问题。"
+    },
+    "large": "photos/detail/wars-2.jpg",
+    "alt": {
+      "en": "Men stand beside a train covered in thick metal plating with small openings.",
+      "zh-HK": "幾人站在列車旁，車身覆有開了小孔的厚金屬板。",
+      "zh-CN": "几人站在列车旁，车身覆有开了小孔的厚金属板。"
+    }
   },
   {
     "id": "wars-3",
@@ -2593,7 +3853,18 @@
     "height": 366,
     "credit": "Stanley Arthur Devon",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_RAF_Fighter_Command%27s_Sector_%27G%27_Operations_Room_at_Duxford%2C_Cambridgeshire%2C_September_1940._CH1401.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_RAF_Fighter_Command%27s_Sector_%27G%27_Operations_Room_at_Duxford%2C_Cambridgeshire%2C_September_1940._CH1401.jpg",
+    "answer": {
+      "en": "Reports had to be checked for duplicates, plotted and updated as aircraft moved. Controllers could then choose a squadron and direct it by radio. The table and staff show the human work between warning and interception.",
+      "zh-HK": "來報須先核對，剔除重複資料，標在圖上，再按飛機動向更新。指揮員才可選派中隊，以無線電引導攔截。標圖桌和人員顯示預警後仍需大量人手處理。",
+      "zh-CN": "来报须先核对，剔除重复资料，标在图上，再按飞机动向更新。指挥员才可选派中队，以无线电引导拦截。标图桌和人员显示预警后仍需大量人手处理。"
+    },
+    "large": "photos/detail/wars-3.jpg",
+    "alt": {
+      "en": "Personnel work on two levels with headsets, papers and a plotting table.",
+      "zh-HK": "工作人員分佈在上下兩層，使用耳機、文件和標圖桌。",
+      "zh-CN": "工作人员分布在上下两层，使用耳机、文件和标图桌。"
+    }
   },
   {
     "id": "wars-4",
@@ -2615,7 +3886,18 @@
     "height": 250,
     "credit": "A.Savin",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haus_der_Wannsee-Konferenz_02-2014.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haus_der_Wannsee-Konferenz_02-2014.jpg",
+    "answer": {
+      "en": "Reports by German mobile killing units documented mass shootings in the occupied Soviet territories in 1941. The meeting brought officials together to coordinate deportation and genocide already under way. The building alone cannot establish when killing began.",
+      "zh-HK": "德軍別動隊的報告記載了1941年在蘇聯佔領區進行的大規模槍殺。會議召集各部門官員協調已在進行的驅逐和種族滅絕行動。僅看會址無從確定屠殺何時開始。",
+      "zh-CN": "德军别动队的报告记载了1941年在苏联占领区进行的大规模枪杀。会议召集各部门官员协调已在进行的驱逐和种族灭绝行动。仅看会址无从确定屠杀何时开始。"
+    },
+    "large": "photos/detail/wars-4.jpg",
+    "alt": {
+      "en": "A symmetrical villa stands behind a lawn between bare trees.",
+      "zh-HK": "一幢左右對稱的別墅坐落在草坪後、光禿的樹木之間。",
+      "zh-CN": "一幢左右对称的别墅坐落在草坪后、光秃的树木之间。"
+    }
   },
   {
     "id": "wars-5",
@@ -2637,7 +3919,18 @@
     "height": 396,
     "credit": "U.S. Army Signal Corps Collection",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_1945_Churchill%2C_Stalin%2C_Roosevelt.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_1945_Churchill%2C_Stalin%2C_Roosevelt.jpg",
+    "answer": {
+      "en": "From left sit Churchill, Roosevelt and Stalin. Neither the Polish government in exile in London nor the Soviet-backed authorities in Poland had an equal seat at the summit, although the composition of Poland’s government was under discussion.",
+      "zh-HK": "左起為邱吉爾、羅斯福和史太林。會議討論波蘭政府的組成，流亡倫敦的波蘭政府和蘇聯支持的波蘭當局卻都沒有平等的與會席位。",
+      "zh-CN": "左起为丘吉尔、罗斯福和斯大林。会议讨论波兰政府的组成，流亡伦敦的波兰政府和苏联支持的波兰当局却都没有平等的与会席位。"
+    },
+    "large": "photos/detail/wars-5.jpg",
+    "alt": {
+      "en": "Three men sit side by side outdoors, with military officers and officials standing behind.",
+      "zh-HK": "三名男子在戶外並排坐着，軍官和官員站在後方。",
+      "zh-CN": "三名男子在户外并排坐着，军官和官员站在后方。"
+    }
   },
   {
     "id": "cuba-1",
@@ -2659,7 +3952,18 @@
     "height": 368,
     "credit": "U.S. Department of Agriculture",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-74_Globemaster_unloading_flour_at_Berlin_Gatow_during_Operation_Vittles.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-74_Globemaster_unloading_flour_at_Berlin_Gatow_during_Operation_Vittles.jpg",
+    "answer": {
+      "en": "A large plane could carry only a fraction of the city’s food and fuel. Adding the cargo actually delivered each day, including days of fog, allows a comparison with daily civilian needs.",
+      "zh-HK": "大型運輸機一次也只能運送全市所需糧食和燃料的一小部分。把每日實際運抵的貨量加起來，連大霧天氣也計算在內，才可與市民每日需求比較。",
+      "zh-CN": "大型运输机一次也只能运送全市所需粮食和燃料的一小部分。把每日实际运抵的货量加起来，连大雾天气也计算在内，才可与市民每日需求比较。"
+    },
+    "large": "photos/detail/cuba-1.jpg",
+    "alt": {
+      "en": "People gather under a large aircraft wing beside bundles of freight.",
+      "zh-HK": "人群聚在大型飛機的機翼下，旁邊堆着成捆貨物。",
+      "zh-CN": "人群聚在大型飞机的机翼下，旁边堆着成捆货物。"
+    }
   },
   {
     "id": "cuba-2",
@@ -2681,7 +3985,18 @@
     "height": 501,
     "credit": "Cecil W. Stoughton",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Lyndon_B._Johnson_signs_Gulf_of_Tonkin_resolution_-_NARA_-_192484.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Lyndon_B._Johnson_signs_Gulf_of_Tonkin_resolution_-_NARA_-_192484.jpg",
+    "answer": {
+      "en": "Congress authorised the president to take “all necessary measures” to repel armed attacks and prevent further aggression. The broad wording left considerable room to escalate the fighting without asking for a separate vote on each operation.",
+      "zh-HK": "國會授權總統採取「一切必要措施」擊退武裝攻擊並防止進一步侵略。寬泛的措辭讓總統有相當大的空間擴大戰事，毋須逐次行動徵求國會表決。",
+      "zh-CN": "国会授权总统采取“一切必要措施”击退武装攻击并防止进一步侵略。宽泛的措辞让总统有相当大的空间扩大战事，毋须逐次行动征求国会表决。"
+    },
+    "large": "photos/detail/cuba-2.jpg",
+    "alt": {
+      "en": "A man in a dark suit sits at a desk with documents, flanked by flags.",
+      "zh-HK": "一名穿深色西裝的男子坐在放有文件的書桌前，兩旁豎有旗幟。",
+      "zh-CN": "一名穿深色西装的男子坐在放有文件的书桌前，两旁竖有旗帜。"
+    }
   },
   {
     "id": "cuba-3",
@@ -2703,7 +4018,18 @@
     "height": 344,
     "credit": "Stanley Tretick",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy%2C_Nikita_Khruchchev_1961.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy%2C_Nikita_Khruchchev_1961.jpg",
+    "answer": {
+      "en": "Dated messages exchanged in October 1962 show how the terms changed. Compare them with records of Robert Kennedy’s meeting with Soviet ambassador Anatoly Dobrynin to uncover the private discussion of missiles in Turkey.",
+      "zh-HK": "1962年10月互通的函電顯示條件如何改變。與羅拔·甘迺迪會見蘇聯大使多勃雷寧的紀錄比較，還可了解雙方私下如何討論土耳其境內的導彈。",
+      "zh-CN": "1962年10月互通的函电显示条件如何改变。与罗伯特·肯尼迪会见苏联大使多勃雷宁的记录比较，还可了解双方私下如何讨论土耳其境内的导弹。"
+    },
+    "large": "photos/detail/cuba-3.jpg",
+    "alt": {
+      "en": "Two leaders sit side by side facing the same direction in a formal portrait.",
+      "zh-HK": "兩位領袖並排坐着，面向同一方向合照。",
+      "zh-CN": "两位领袖并排坐着，面向同一方向合照。"
+    }
   },
   {
     "id": "cuba-4",
@@ -2725,7 +4051,18 @@
     "height": 305,
     "credit": "Bundesarchiv, Bild 183-P0801-026 / Horst Sturm / CC-BY-SA 3.0",
     "licence": "CC BY-SA 3.0 DE",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-P0801-026%2C_Helsinki%2C_KSZE-Konferenz%2C_Schlussakte.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-P0801-026%2C_Helsinki%2C_KSZE-Konferenz%2C_Schlussakte.jpg",
+    "answer": {
+      "en": "Cameras made it difficult for signatories to deny their public commitments. Monitoring groups could quote the text, document particular violations and send reports abroad, increasing the diplomatic cost of repression.",
+      "zh-HK": "鏡頭記下簽署一刻，令各國難以否認公開承諾。監察團體可引述條文，記錄個別侵權事件並把報告送往國外，提高鎮壓的外交代價。",
+      "zh-CN": "镜头记下签署一刻，令各国难以否认公开承诺。监察团体可引述条文，记录个别侵权事件并把报告送往国外，提高镇压的外交代价。"
+    },
+    "large": "photos/detail/cuba-4.jpg",
+    "alt": {
+      "en": "Officials lean over documents while cameras point towards the signing table.",
+      "zh-HK": "官員俯身簽署文件，攝影機對準簽字桌。",
+      "zh-CN": "官员俯身签署文件，摄影机对准签字桌。"
+    }
   },
   {
     "id": "cuba-5",
@@ -2747,7 +4084,18 @@
     "height": 574,
     "credit": "Ivtorov",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1991-August-Moscow-2.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1991-August-Moscow-2.jpg",
+    "answer": {
+      "en": "Mourners could reject the use of force yet still favour a reformed union. The gathering also represents one city. Referendum results from individual republics would give stronger evidence about independence.",
+      "zh-HK": "悼念者可以反對使用武力，同時仍支持改革後的聯盟。集會也只反映一個城市的情況。各加盟共和國的公投結果較能反映獨立意願。",
+      "zh-CN": "悼念者可以反对使用武力，同时仍支持改革后的联盟。集会也只反映一个城市的情况。各加盟共和国的公投结果较能反映独立意愿。"
+    },
+    "large": "photos/detail/cuba-5.jpg",
+    "alt": {
+      "en": "A long line of people stretches along a broad Moscow road beside vehicles.",
+      "zh-HK": "莫斯科寬闊的馬路旁，車輛和人龍沿路伸延。",
+      "zh-CN": "莫斯科宽阔的马路旁，车辆和人龙沿路伸延。"
+    }
   },
   {
     "id": "middle-1",
@@ -2769,7 +4117,18 @@
     "height": 374,
     "credit": "תא\"ל ניר מאור מוזיאון ההעפלה וחיל הים",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BritsLvHaifa3061948.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BritsLvHaifa3061948.jpg",
+    "answer": {
+      "en": "Legal authority ended on a specified date, but personnel and equipment had to be assembled and shipped out. British uniforms at Haifa in June show a military presence after the mandate ended, without proving continued British civilian government.",
+      "zh-HK": "法定管治權在指定日期終止，集結和運走人員及裝備卻需時。6月海法仍見英軍，顯示當地尚有駐軍，無法據此斷定英國仍在行使民政權力。",
+      "zh-CN": "法定管治权在指定日期终止，集结和运走人员及装备却需时。6月海法仍见英军，显示当地尚有驻军，无法据此断定英国仍在行使民政权力。"
+    },
+    "large": "photos/detail/middle-1.jpg",
+    "alt": {
+      "en": "Men stand on a waterfront beside a flagpole and a British flag.",
+      "zh-HK": "海旁有人站在旗桿和英國國旗附近。",
+      "zh-CN": "海旁有人站在旗杆和英国国旗附近。"
+    }
   },
   {
     "id": "middle-2",
@@ -2791,7 +4150,18 @@
     "height": 375,
     "credit": "user:hardscarf",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shatila_-_street_view_%281%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shatila_-_street_view_%281%29.jpg",
+    "answer": {
+      "en": "Multi-storey buildings flank a narrow lane, suggesting long-term settlement. Registration cards, birth certificates and family letters could link children born in Lebanon to relatives displaced from particular towns and villages.",
+      "zh-HK": "狹巷兩旁是多層樓房，可見長期聚居的跡象。登記證、出生證明和家書可把在黎巴嫩出生的下一代與從個別城鎮村落流離到此的親人聯繫起來。",
+      "zh-CN": "狭巷两旁是多层楼房，可见长期聚居的迹象。登记证、出生证明和家书可把在黎巴嫩出生的下一代与从个别城镇村落流离到此的亲人联系起来。"
+    },
+    "large": "photos/detail/middle-2.jpg",
+    "alt": {
+      "en": "A narrow market street between multi-storey buildings is crossed by overhead cables.",
+      "zh-HK": "兩排多層樓房之間有狹窄市集街道，半空架滿電線。",
+      "zh-CN": "两排多层楼房之间有狭窄市集街道，半空架满电线。"
+    }
   },
   {
     "id": "middle-3",
@@ -2813,7 +4183,18 @@
     "height": 347,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_Crossing.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_Crossing.jpg",
+    "answer": {
+      "en": "A line of vehicles could cross once a bridgehead was secured. Holding ground on both banks affected military bargaining power and the routes that could reopen to shipping. An agreement needed to specify where each army would stand.",
+      "zh-HK": "建立橋頭陣地後，車隊便可渡河。控制兩岸土地影響軍事談判的籌碼和恢復通航的範圍。協議須訂明兩軍各自駐守的位置。",
+      "zh-CN": "建立桥头阵地后，车队便可渡河。控制两岸土地影响军事谈判的筹码和恢复通航的范围。协议须订明两军各自驻守的位置。"
+    },
+    "large": "photos/detail/middle-3.jpg",
+    "alt": {
+      "en": "Armoured vehicles cross the water in a line along a temporary bridge.",
+      "zh-HK": "裝甲車輛在臨時橋上排成一列渡河。",
+      "zh-CN": "装甲车辆在临时桥上排成一列渡河。"
+    }
   },
   {
     "id": "middle-4",
@@ -2835,7 +4216,18 @@
     "height": 375,
     "credit": "smr shalaby",
     "licence": "CC BY 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taba_border_crossing_-_Egyptian_side.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taba_border_crossing_-_Egyptian_side.jpg",
+    "answer": {
+      "en": "Where hills approach the sea, shifting a line a short distance can transfer control of a beach, road or hotel. Historical boundary records and arbitration helped determine which state exercised jurisdiction at Taba.",
+      "zh-HK": "山海相接之處，界線稍移便可改變海灘、道路或酒店的管轄權。歷史邊界紀錄和仲裁有助確定塔巴由哪一國管轄。",
+      "zh-CN": "山海相接之处，界线稍移便可改变海滩、道路或酒店的管辖权。历史边界记录和仲裁有助确定塔巴由哪一国管辖。"
+    },
+    "large": "photos/detail/middle-4.jpg",
+    "alt": {
+      "en": "A road and buildings occupy a narrow strip between a barren hillside and the sea.",
+      "zh-HK": "道路和樓房位於荒山與大海之間的狹長地帶。",
+      "zh-CN": "道路和楼房位于荒山与大海之间的狭长地带。"
+    }
   },
   {
     "id": "middle-5",
@@ -2857,7 +4249,18 @@
     "height": 226,
     "credit": "Bantosh~commonswiki (attributed)",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jericho_checkpoint_2005.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jericho_checkpoint_2005.jpg",
+    "answer": {
+      "en": "A watchtower overlooks vehicles approaching a controlled lane. Travellers recording their arrival and departure times on several days could show whether queues and inspections made a short route unpredictable.",
+      "zh-HK": "瞭望塔俯視駛近受管制車道的車輛。旅客若連日記下抵達和離開時間，可顯示排隊及檢查會否令短途行程也變得難以預計。",
+      "zh-CN": "瞭望塔俯视驶近受管制车道的车辆。旅客若连日记下抵达和离开时间，可显示排队及检查会否令短途行程也变得难以预计。"
+    },
+    "large": "photos/detail/middle-5.jpg",
+    "alt": {
+      "en": "Cars and a military vehicle are beside a raised watchtower and road barriers.",
+      "zh-HK": "汽車與軍車旁有高架瞭望塔和路障。",
+      "zh-CN": "汽车与军车旁有高架瞭望塔和路障。"
+    }
   },
   {
     "id": "balkans-1",
@@ -2879,7 +4282,18 @@
     "height": 375,
     "credit": "spaceman117",
     "licence": "CC BY 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fabrike_Radnicima_-_panoramio.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fabrike_Radnicima_-_panoramio.jpg",
+    "answer": {
+      "en": "The slogan promised workers a say in managing enterprises. Workers’ council minutes could show which investments they approved. Bank lending conditions and transfers to regional funds might reveal limits on their choices.",
+      "zh-HK": "口號承諾工人可參與管理企業。工人委員會會議紀錄顯示他們批准了哪些投資。銀行貸款條件及撥入地區基金的款項，則可反映選擇受到甚麼限制。",
+      "zh-CN": "口号承诺工人可参与管理企业。工人委员会会议记录显示他们批准了哪些投资。银行贷款条件及拨入地区基金的款项，则可反映选择受到什么限制。"
+    },
+    "large": "photos/detail/balkans-1.jpg",
+    "alt": {
+      "en": "A stone plaque on a wall ends with the words “Fabrike radnicima”.",
+      "zh-HK": "牆上石牌的末行刻有「Fabrike radnicima」。",
+      "zh-CN": "墙上石牌的末行刻有“Fabrike radnicima”。"
+    }
   },
   {
     "id": "balkans-2",
@@ -2901,7 +4315,17 @@
     "height": 317,
     "credit": "User:Kos93",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serb_T-55_Battle_of_the_Barracks.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serb_T-55_Battle_of_the_Barracks.JPG",
+    "answer": {
+      "en": "A disabled tank stands close to damaged houses. Front lines, checkpoints and blocked roads could shift within a recognised border. A dated local road report would be safer evidence of a possible journey.",
+      "zh-HK": "失去作戰能力的坦克停在受損房屋旁。即使法定邊界不變，境內的戰線、檢查站和封路位置也會移動。查考某天能否通行，當地當日的路況紀錄較可靠。",
+      "zh-CN": "失去作战能力的坦克停在受损房屋旁。即使法定边界不变，境内的战线、检查站和封路位置也会移动。查考某天能否通行，当地当日的路况记录较可靠。"
+    },
+    "alt": {
+      "en": "A tank with a damaged turret stands beside houses with exposed roof timbers.",
+      "zh-HK": "炮塔受損的坦克旁有多幢屋頂木架外露的房屋。",
+      "zh-CN": "炮塔受损的坦克旁有多幢屋顶木架外露的房屋。"
+    }
   },
   {
     "id": "balkans-3",
@@ -2923,7 +4347,18 @@
     "height": 375,
     "credit": "BiHVolim",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarajevo_Tunnel_%282%29.JPG"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarajevo_Tunnel_%282%29.JPG",
+    "answer": {
+      "en": "The low entrance is partly hidden by vegetation. People and small loads could pass in sequence. Narrow passages limited movement in both directions and could not replace a road carrying trucks full of food.",
+      "zh-HK": "低矮洞口半隱於草木之間，人員和少量物資可依次通過。狹窄通道限制雙向交通，難以取代可讓滿載糧食的貨車行駛的道路。",
+      "zh-CN": "低矮洞口半隐于草木之间，人员和少量物资可依次通过。狭窄通道限制双向交通，难以取代可让满载粮食的货车行驶的道路。"
+    },
+    "large": "photos/detail/balkans-3.jpg",
+    "alt": {
+      "en": "A low, dark opening cuts into a grassy bank beside a tree.",
+      "zh-HK": "樹旁長滿草的土坡上有低矮的黑色洞口。",
+      "zh-CN": "树旁长满草的土坡上有低矮的黑色洞口。"
+    }
   },
   {
     "id": "balkans-4",
@@ -2945,7 +4380,18 @@
     "height": 339,
     "credit": "Paalso Paal Sørensen 1996",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serberne_flytter.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serberne_flytter.jpg",
+    "answer": {
+      "en": "Packing up meant leaving property and neighbours behind. Even with a right of return, a family might find its home damaged or occupied and fear renewed intimidation. A claims office could restore title more readily than personal safety.",
+      "zh-HK": "家庭收拾行裝離去，留下房產和鄰里關係。即使有回鄉權，房屋也可能已損毀或被佔用，家人亦會擔心再受恐嚇。恢復業權比恢復人身安全容易。",
+      "zh-CN": "家庭收拾行装离去，留下房产和邻里关系。即使有回乡权，房屋也可能已损毁或被占用，家人亦会担心再受恐吓。恢复业权比恢复人身安全容易。"
+    },
+    "large": "photos/detail/balkans-4.jpg",
+    "alt": {
+      "en": "People and household goods gather around steps outside a house with a picket fence.",
+      "zh-HK": "圍有木欄的屋外，幾人站在梯級旁，周圍散放家當。",
+      "zh-CN": "围有木栏的屋外，几人站在梯级旁，周围散放家当。"
+    }
   },
   {
     "id": "balkans-5",
@@ -2967,7 +4413,17 @@
     "height": 477,
     "credit": "Wikimedia Commons",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rugova-Dole.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rugova-Dole.jpg",
+    "answer": {
+      "en": "A later meeting with an American politician tells us about contacts abroad. Attendance registers, teachers’ notebooks and household contributions would better show how Kosovo Albanian communities maintained classes in private homes.",
+      "zh-HK": "與美國政治人物的事後合照反映對外聯繫。點名冊、教師筆記和家庭捐款紀錄較能顯示科索沃阿爾巴尼亞族社群如何在民居維持教學。",
+      "zh-CN": "与美国政治人物的事后合照反映对外联系。点名册、教师笔记和家庭捐款记录较能显示科索沃阿尔巴尼亚族社群如何在民居维持教学。"
+    },
+    "alt": {
+      "en": "Two men stand shoulder to shoulder for a photograph in front of a wooden cabinet.",
+      "zh-HK": "兩名男子在木櫃前並肩站立合照。",
+      "zh-CN": "两名男子在木柜前并肩站立合照。"
+    }
   },
   {
     "id": "africa-1",
@@ -2980,16 +4436,27 @@
       "zh-CN": "2014年开普敦第六区"
     },
     "body": {
-      "en": "Notice the gaps between the surviving buildings. What would maps from before the forced removals reveal about the streets and families once here?",
-      "zh-HK": "留意現存樓宇之間的空地。強迫遷徙前的地圖能反映哪些昔日街道和住戶的資料？",
-      "zh-CN": "留意现存楼宇之间的空地。强迫迁徙前的地图能反映哪些昔日街道和住户的资料？"
+      "en": "The camera frames one row of houses. What would maps and directories from before the forced removals reveal about this district?",
+      "zh-HK": "鏡頭只攝下一列房屋。強迫遷徙前的地圖和住址名冊，可補充哪些有關這一區的資料？",
+      "zh-CN": "镜头只摄下一列房屋。强迫迁徙前的地图和住址名册，可补充哪些有关这一区的资料？"
     },
     "src": "photos/africa-1.jpg",
     "width": 500,
     "height": 333,
     "credit": "HelenOnline",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:District_Six_houses.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:District_Six_houses.jpg",
+    "answer": {
+      "en": "A present-day row of houses tells us little about the extent of clearance. Matching earlier street plans and plot numbers to directories or rent records could reveal which homes vanished and who lived there.",
+      "zh-HK": "今日一列房屋難以反映清拆的範圍。把早期街道圖和地段編號與住址名冊或租金紀錄對照，可查出哪些房屋已消失，以及當年住戶的身分。",
+      "zh-CN": "今日一列房屋难以反映清拆的范围。把早期街道图和地段编号与住址名册或租金记录对照，可查出哪些房屋已消失，以及当年住户的身份。"
+    },
+    "large": "photos/detail/africa-1.jpg",
+    "alt": {
+      "en": "Red, grey and pink house fronts rise above a brick wall, with a hill in the distance.",
+      "zh-HK": "磚牆後可見紅、灰、粉紅色的樓房正面，遠處有小山。",
+      "zh-CN": "砖墙后可见红、灰、粉红色的楼房正面，远处有小山。"
+    }
   },
   {
     "id": "africa-2",
@@ -3011,7 +4478,18 @@
     "height": 327,
     "credit": "Davinci77",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uniegebou.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uniegebou.jpg",
+    "answer": {
+      "en": "The march converged on the national executive’s offices. This framed restrictions on women’s movement as a national policy requiring political change and demonstrated organisation across local communities.",
+      "zh-HK": "遊行隊伍匯聚中央政府辦公地點，表明限制婦女行動自由是需要從政治上改變的全國政策，也展示不同地區婦女聯合動員的能力。",
+      "zh-CN": "游行队伍汇聚中央政府办公地点，表明限制妇女行动自由是需要从政治上改变的全国政策，也展示不同地区妇女联合动员的能力。"
+    },
+    "large": "photos/detail/africa-2.jpg",
+    "alt": {
+      "en": "Twin towers flank a curved building overlooking terraced gardens and a statue.",
+      "zh-HK": "弧形建築兩端各有一座塔樓，前方是梯級花園和雕像。",
+      "zh-CN": "弧形建筑两端各有一座塔楼，前方是梯级花园和雕像。"
+    }
   },
   {
     "id": "africa-3",
@@ -3033,7 +4511,18 @@
     "height": 375,
     "credit": "flowcomm",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DurbanHarbor.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DurbanHarbor.jpg",
+    "answer": {
+      "en": "Factories relied on roads, warehouses and docks. A work stoppage delaying inputs or export shipments could leave workers in other businesses idle, giving strikers leverage beyond their own workplace.",
+      "zh-HK": "工廠依賴道路、貨倉和碼頭。停工若延誤原料到廠或出口付運，其他企業的工人也可能被迫停工，因而擴大罷工者的談判籌碼。",
+      "zh-CN": "工厂依赖道路、货仓和码头。停工若延误原料到厂或出口付运，其他企业的工人也可能被迫停工，因而扩大罢工者的谈判筹码。"
+    },
+    "large": "photos/detail/africa-3.jpg",
+    "alt": {
+      "en": "A group of tall commercial buildings overlooks harbour basins and piers.",
+      "zh-HK": "多座商業大樓俯瞰港池和碼頭。",
+      "zh-CN": "多座商业大楼俯瞰港池和码头。"
+    }
   },
   {
     "id": "africa-4",
@@ -3055,7 +4544,18 @@
     "height": 332,
     "credit": "White House/ Ronald Reagan Presidential Library",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reagan_with_Desmond_TutuC26199-10.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reagan_with_Desmond_TutuC26199-10.jpg",
+    "answer": {
+      "en": "Compare the dates of campaign appeals with banks’ decisions on renewing loans. Internal credit reports could help distinguish pressure from campaigners from concern about repayment risk during political unrest.",
+      "zh-HK": "把運動呼籲的日期與銀行續貸決定的日期比較。內部信貸報告有助分辨銀行受到運動壓力，還是擔心政局動盪影響還款能力。",
+      "zh-CN": "把运动呼吁的日期与银行续贷决定的日期比较。内部信贷报告有助分辨银行受到运动压力，还是担心政局动荡影响还款能力。"
+    },
+    "large": "photos/detail/africa-4.jpg",
+    "alt": {
+      "en": "Two men stand facing each other and shake hands in an office.",
+      "zh-HK": "兩名男子在辦公室內相向而立，握手交談。",
+      "zh-CN": "两名男子在办公室内相向而立，握手交谈。"
+    }
   },
   {
     "id": "africa-5",
@@ -3077,7 +4577,18 @@
     "height": 500,
     "credit": "Alan Stanton",
     "licence": "CC BY-SA 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_-_2_%2823620586840%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_-_2_%2823620586840%29.jpg",
+    "answer": {
+      "en": "Hearing transcripts could show what applicants disclosed about particular acts. Interviews with relatives could reveal whether the new information brought answers, distress or dissatisfaction with the loss of a possible prosecution.",
+      "zh-HK": "聆訊紀錄可顯示申請者交代了哪些具體行為。訪問家屬則可了解新資料有否解開疑團、引起傷痛，或使家屬因失去刑事追訴機會而不滿。",
+      "zh-CN": "聆讯记录可显示申请者交代了哪些具体行为。访问家属则可了解新资料有否解开疑团、引起伤痛，或使家属因失去刑事追诉机会而不满。"
+    },
+    "large": "photos/detail/africa-5.jpg",
+    "alt": {
+      "en": "A dark sculpted head looks upwards from a plinth bearing an inscription.",
+      "zh-HK": "深色人頭雕像仰望上方，底座刻有文字。",
+      "zh-CN": "深色人头雕像仰望上方，底座刻有文字。"
+    }
   },
   {
     "id": "peacekeeping-1",
@@ -3090,16 +4601,27 @@
       "zh-CN": "纽约联合国大会会议厅"
     },
     "body": {
-      "en": "Look at the rows of delegations. Why could a majority in this hall recommend action without securing a binding Security Council decision?",
-      "zh-HK": "觀察各國代表的座位。為何大會可憑多數票建議採取行動，卻未必能促成安理會通過有約束力的決議？",
-      "zh-CN": "观察各国代表的座位。为何大会可凭多数票建议采取行动，却未必能促成安理会通过有约束力的决议？"
+      "en": "Look at the rows of delegations. Why could a majority in this hall recommend action even if the Security Council could not agree?",
+      "zh-HK": "觀察各國代表的座位。即使安理會無法達成協議，為何大會仍可憑多數票建議採取行動？",
+      "zh-CN": "观察各国代表的座位。即使安理会无法达成协议，为何大会仍可凭多数票建议采取行动？"
     },
     "src": "photos/peacekeeping-1.jpg",
     "width": 500,
     "height": 375,
     "credit": "Nils Huenerfuerst",
     "licence": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_in_2026.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_in_2026.jpg",
+    "answer": {
+      "en": "Each member has one General Assembly vote. Under the Uniting for Peace procedure, the Assembly may recommend collective measures when the Council is blocked. A veto by a permanent member can still prevent a substantive Council resolution.",
+      "zh-HK": "每個會員國在大會有一票。按「聯合一致共策和平」程序，安理會陷入僵局時，大會可建議集體措施。常任理事國的否決票仍能阻止安理會通過實質決議。",
+      "zh-CN": "每个会员国在大会有一票。按“联合一致共策和平”程序，安理会陷入僵局时，大会可建议集体措施。常任理事国的否决票仍能阻止安理会通过实质决议。"
+    },
+    "large": "photos/detail/peacekeeping-1.jpg",
+    "alt": {
+      "en": "Curved rows of desks face a gold-coloured wall bearing the UN emblem.",
+      "zh-HK": "多排弧形座席面向飾有聯合國徽號的金色牆壁。",
+      "zh-CN": "多排弧形座席面向饰有联合国徽号的金色墙壁。"
+    }
   },
   {
     "id": "peacekeeping-2",
@@ -3121,7 +4643,18 @@
     "height": 329,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swedish_peacekeepers_evacuating_their_position_during_the_Six_Day_War.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swedish_peacekeepers_evacuating_their_position_during_the_Six_Day_War.jpg",
+    "answer": {
+      "en": "Vehicles and equipment required fuel, maintenance and replacement. Troop-contributing countries supplied personnel and equipment, while UN members debated how the organisation should reimburse and finance those contributions.",
+      "zh-HK": "車輛和裝備涉及燃料、維修和補充開支。派兵國須提供人員及器材，聯合國會員國則要商討如何償付這些費用和籌集經費。",
+      "zh-CN": "车辆和装备涉及燃料、维修和补充开支。派兵国须提供人员及器材，联合国会员国则要商讨如何偿付这些费用和筹集经费。"
+    },
+    "large": "photos/detail/peacekeeping-2.jpg",
+    "alt": {
+      "en": "Uniformed personnel and vehicles gather near low buildings beside a road.",
+      "zh-HK": "穿制服的人員和車輛聚集在路旁的低矮建築附近。",
+      "zh-CN": "穿制服的人员和车辆聚集在路旁的低矮建筑附近。"
+    }
   },
   {
     "id": "peacekeeping-3",
@@ -3143,7 +4676,17 @@
     "height": 593,
     "credit": "Unknown author",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tshombe_with_Operation_Unokat_casualty_cropped.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tshombe_with_Operation_Unokat_casualty_cropped.jpg",
+    "answer": {
+      "en": "Compare the mining company’s copper shipments with its tax and royalty payments. Payments directed to Katanga’s authorities could fund their administration while depriving the central government of revenue.",
+      "zh-HK": "把礦業公司的銅出口量與稅款和礦產專利費紀錄比較。款項若交給加丹加當局，可資助其行政運作，同時減少中央政府的收入。",
+      "zh-CN": "把矿业公司的铜出口量与税款和矿产专利费记录比较。款项若交给加丹加当局，可资助其行政运作，同时减少中央政府的收入。"
+    },
+    "alt": {
+      "en": "A man in a pale suit and dark tie faces the camera against a dark background.",
+      "zh-HK": "一名穿淺色西裝、打深色領帶的男子在深色背景前面向鏡頭。",
+      "zh-CN": "一名穿浅色西装、打深色领带的男子在深色背景前面向镜头。"
+    }
   },
   {
     "id": "peacekeeping-4",
@@ -3165,7 +4708,18 @@
     "height": 750,
     "credit": "Mboesch",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lefkosia-green-line.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lefkosia-green-line.jpg",
+    "answer": {
+      "en": "A street ends at a controlled point. A pupil living near a school on the opposite side might need a long detour to a permitted crossing, making a short walk on the map a much longer daily journey.",
+      "zh-HK": "街道在管制點前中斷。學生即使住在對面學校附近，也可能要繞遠路到指定口岸過境。地圖上的短途步程，實際每天可能費時甚多。",
+      "zh-CN": "街道在管制点前中断。学生即使住在对面学校附近，也可能要绕远路到指定口岸过境。地图上的短途步程，实际每天可能费时甚多。"
+    },
+    "large": "photos/detail/peacekeeping-4.jpg",
+    "alt": {
+      "en": "Parked cars line a narrow street leading towards a small post above the buildings.",
+      "zh-HK": "窄街旁停着汽車，前方樓宇上可見小型哨站。",
+      "zh-CN": "窄街旁停着汽车，前方楼宇上可见小型哨站。"
+    }
   },
   {
     "id": "peacekeeping-5",
@@ -3187,7 +4741,18 @@
     "height": 342,
     "credit": "Tomsudani",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ictr_office_3.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ictr_office_3.jpg",
+    "answer": {
+      "en": "A witness might need transport, travel documents, accommodation and interpretation. Giving evidence about neighbours or officials could expose relatives at home to retaliation, making confidentiality and protection important.",
+      "zh-HK": "證人可能需要交通安排、旅行證件、住宿和傳譯。指證鄰居或官員可能令留鄉親屬遭報復，因此保密和保護證人的安排十分重要。",
+      "zh-CN": "证人可能需要交通安排、旅行证件、住宿和传译。指证邻居或官员可能令留乡亲属遭报复，因此保密和保护证人的安排十分重要。"
+    },
+    "large": "photos/detail/peacekeeping-5.jpg",
+    "alt": {
+      "en": "Palm trees and a fence stand outside an entrance marked with the UN emblem.",
+      "zh-HK": "飾有聯合國徽號的入口外有棕櫚樹和圍欄。",
+      "zh-CN": "饰有联合国徽号的入口外有棕榈树和围栏。"
+    }
   },
   {
     "id": "europe-1",
@@ -3195,9 +4760,9 @@
     "grade": "s6",
     "kind": "archive",
     "title": {
-      "en": "US aid supplies carried by donkey in Greece, 1952",
-      "zh-HK": "1952年希臘以驢運送美援物資",
-      "zh-CN": "1952年希腊以驴运送美援物资"
+      "en": "An animal-drawn cart carrying US aid in Greece, 1952",
+      "zh-HK": "1952年希臘以畜力車運送美援物資",
+      "zh-CN": "1952年希腊以畜力车运送美援物资"
     },
     "body": {
       "en": "Follow the packages from the port to their final users. What local knowledge would planners need to turn a national allocation into effective relief?",
@@ -3209,7 +4774,17 @@
     "height": 496,
     "credit": "Usconsulate",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MarshallDonkey.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MarshallDonkey.jpg",
+    "answer": {
+      "en": "The loaded cart shows a local alternative to motor transport. Planners needed to know which villages were accessible, what loads a path could take and which households had received aid already.",
+      "zh-HK": "滿載的畜力車顯示當地也可用牲畜代替汽車運送物資。規劃人員要知道哪些村落可以通達、山徑適合運送多少貨物，以及哪些家庭已經領取援助。",
+      "zh-CN": "满载的畜力车显示当地也可用牲畜代替汽车运送物资。规划人员要知道哪些村落可以通达、山径适合运送多少货物，以及哪些家庭已经领取援助。"
+    },
+    "alt": {
+      "en": "Packages with printed labels are stacked on a cart harnessed to a draught animal.",
+      "zh-HK": "貼有標籤的包裹堆放在一輛由牲畜拉動的車上。",
+      "zh-CN": "贴有标签的包裹堆放在一辆由牲畜拉动的车上。"
+    }
   },
   {
     "id": "europe-2",
@@ -3231,7 +4806,18 @@
     "height": 377,
     "credit": "Joop van Bilsen for Anefo",
     "licence": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vogelsang_%28West-Duitsland%29._Legeroefeningen_32e_regiment._Centuriontanks_en_infa%2C_Bestanddeelnr_050-0522.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vogelsang_%28West-Duitsland%29._Legeroefeningen_32e_regiment._Centuriontanks_en_infa%2C_Bestanddeelnr_050-0522.jpg",
+    "answer": {
+      "en": "Dutch vehicles could train on German soil under agreed procedures while remaining part of a national force. A common army would have required participating states to transfer more authority over recruitment, command and finance.",
+      "zh-HK": "荷蘭軍車可按協定程序在德國演習，部隊仍屬荷蘭。建立共同軍隊則要求參與國移交更多徵兵、指揮和財政權力。",
+      "zh-CN": "荷兰军车可按协定程序在德国演习，部队仍属荷兰。建立共同军队则要求参与国移交更多征兵、指挥和财政权力。"
+    },
+    "large": "photos/detail/europe-2.jpg",
+    "alt": {
+      "en": "A column of tanks follows a dirt track through low scrub.",
+      "zh-HK": "坦克隊伍沿着矮灌木間的泥路前行。",
+      "zh-CN": "坦克队伍沿着矮灌木间的泥路前行。"
+    }
   },
   {
     "id": "europe-3",
@@ -3253,7 +4839,18 @@
     "height": 375,
     "credit": "Hanna Penzer",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg",
+    "answer": {
+      "en": "A higher guaranteed price benefited producers but could raise costs for consumers and the common budget. Governments disagreed over who benefited, who paid and whether a state could block a decision that affected its farmers.",
+      "zh-HK": "提高保證價格有利生產者，卻可能增加消費者和共同預算的負擔。各國對誰受益、誰付款，以及一國能否阻止影響本國農民的決定，各有不同意見。",
+      "zh-CN": "提高保证价格有利生产者，却可能增加消费者和共同预算的负担。各国对谁受益、谁付款，以及一国能否阻止影响本国农民的决定，各有不同意见。"
+    },
+    "large": "photos/detail/europe-3.jpg",
+    "alt": {
+      "en": "A glass frontage displays photographs of livestock and farming under roadside trees.",
+      "zh-HK": "路旁樹蔭下的玻璃外牆展示牲畜和農業照片。",
+      "zh-CN": "路旁树荫下的玻璃外墙展示牲畜和农业照片。"
+    }
   },
   {
     "id": "europe-4",
@@ -3275,7 +4872,18 @@
     "height": 373,
     "credit": "Stefan64",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitzungssaal_EuGH.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitzungssaal_EuGH.jpg",
+    "answer": {
+      "en": "Bosman wanted to move to a club in another member state after his contract expired. A transfer fee could obstruct the free movement of workers. A national court referred the European law question to the Court of Justice.",
+      "zh-HK": "波士文希望合約期滿後轉往另一會員國的球會。徵收轉會費可能妨礙勞工自由流動，於是國內法院把涉及歐洲法律的問題轉交歐洲法院裁決。",
+      "zh-CN": "博斯曼希望合约期满后转往另一会员国的俱乐部。征收转会费可能妨碍劳工自由流动，于是国内法院把涉及欧洲法律的问题转交欧洲法院裁决。"
+    },
+    "large": "photos/detail/europe-4.jpg",
+    "alt": {
+      "en": "Several rows of desks face a raised bench in a wood-panelled courtroom.",
+      "zh-HK": "木牆法庭內，幾排桌子面向高起的法官席。",
+      "zh-CN": "木墙法庭内，几排桌子面向高起的法官席。"
+    }
   },
   {
     "id": "europe-5",
@@ -3297,7 +4905,18 @@
     "height": 385,
     "credit": "Thomas Wolf, www.foto-tw.de",
     "licence": "CC BY-SA 3.0 DE",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg",
+    "answer": {
+      "en": "Compare bank statements, interbank settlements and conversion rates from 1999. Participating countries fixed their exchange rates to the euro, which banks could use for electronic transactions before the introduction of euro cash in 2002.",
+      "zh-HK": "可比較1999年起的銀行結單、銀行間結算紀錄和兌換率。參與國把本國貨幣與歐元的兌換率固定下來，銀行在2002年歐元現金面世前已可使用歐元作電子交易。",
+      "zh-CN": "可比较1999年起的银行结单、银行间结算记录和兑换率。参与国把本国货币与欧元的兑换率固定下来，银行在2002年欧元现金面世前已可使用欧元作电子交易。"
+    },
+    "large": "photos/detail/europe-5.jpg",
+    "alt": {
+      "en": "An angular glass tower rises behind a lower red-brick building.",
+      "zh-HK": "一座稜角分明的玻璃高樓聳立在較矮的紅磚樓後。",
+      "zh-CN": "一座棱角分明的玻璃高楼耸立在较矮的红砖楼后。"
+    }
   },
   {
     "id": "planet-1",
@@ -3319,7 +4938,18 @@
     "height": 375,
     "credit": "David Cowhig",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danshan_Nongguang_Village_Bulletin_board.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danshan_Nongguang_Village_Bulletin_board.jpg",
+    "answer": {
+      "en": "A notice of fees distinguishes sums owed from sums collected. It reveals enforcement and payment difficulties. A birth register counts children, including those whose families owed no fee. The two totals measure different things.",
+      "zh-HK": "收費公告區分應繳和實收款項，反映執行和收款情況。出生登記涵蓋所有登記的兒童，包括家庭毋須繳費者。兩者所量度的事物不同。",
+      "zh-CN": "收费公告区分应缴和实收款项，反映执行和收款情况。出生登记涵盖所有登记的儿童，包括家庭毋须缴费者。两者所量度的事物不同。"
+    },
+    "large": "photos/detail/planet-1.jpg",
+    "alt": {
+      "en": "Figures in coloured chalk fill columns on a village noticeboard.",
+      "zh-HK": "村務公開欄上以不同顏色粉筆分欄寫滿數字。",
+      "zh-CN": "村务公开栏上以不同颜色粉笔分栏写满数字。"
+    }
   },
   {
     "id": "planet-2",
@@ -3341,7 +4971,18 @@
     "height": 281,
     "credit": "DP Singh Bhullar (Bhullargraphic)",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_agricultural_fields_in_Punjab%2C_India.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_agricultural_fields_in_Punjab%2C_India.jpg",
+    "answer": {
+      "en": "Farmers with savings or secure credit could absorb a bad season more easily than borrowers facing immediate repayment. The field boundaries are visible, but the picture cannot tell us whether several plots belonged to one farmer.",
+      "zh-HK": "有儲蓄或穩定信貸的農戶，比急須還款的借貸者較易渡過收成欠佳的一季。田界清楚可見，卻無法據此判斷多塊田是否同屬一戶。",
+      "zh-CN": "有储蓄或稳定信贷的农户，比急须还款的借贷者较易渡过收成欠佳的一季。田界清楚可见，却无法据此判断多块田是否同属一户。"
+    },
+    "large": "photos/detail/planet-2.jpg",
+    "alt": {
+      "en": "Small roads and straight boundaries divide green farmland into plots of different sizes.",
+      "zh-HK": "小路和筆直的田界把綠油油的農田分成大小不同的田塊。",
+      "zh-CN": "小路和笔直的田界把绿油油的农田分成大小不同的田块。"
+    }
   },
   {
     "id": "planet-3",
@@ -3363,7 +5004,17 @@
     "height": 420,
     "credit": "NASA LANCE FIRMS / ESDIS",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DeforestationinBrazil2.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DeforestationinBrazil2.jpg",
+    "answer": {
+      "en": "Regular pale patches interrupt the forest cover. Comparing dated images at the same scale allows an estimate of change in area. Ownership, logging permits and responsibility for clearing require documentary evidence.",
+      "zh-HK": "規則的淺色地塊打斷原有林地。比較不同日期、相同比例的影像，可估算面積變化。業權、伐木許可和開墾責任則須以文件查證。",
+      "zh-CN": "规则的浅色地块打断原有林地。比较不同日期、相同比例的影像，可估算面积变化。业权、伐木许可和开垦责任则须以文件查证。"
+    },
+    "alt": {
+      "en": "Small pale rectangles and branching lines interrupt dark green forest cover.",
+      "zh-HK": "深綠色林地之間散佈淺色小方塊和分支狀線條。",
+      "zh-CN": "深绿色林地之间散布浅色小方块和分支状线条。"
+    }
   },
   {
     "id": "planet-4",
@@ -3385,7 +5036,17 @@
     "height": 515,
     "credit": "Magi Media at the English-language Wikipedia",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monitor_refer.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monitor_refer.jpg",
+    "answer": {
+      "en": "The housing of the cooling unit conceals the refrigerant. Check the model plate, manufacturer’s specification and refill history. Some early machines used other substances, so age alone cannot identify a CFC appliance.",
+      "zh-HK": "冷卻裝置的外殼遮蔽了製冷劑。須核對型號銘牌、廠方規格和補充製冷劑的紀錄。部分早期機器使用其他物質，不能單憑機齡斷定含有氯氟化碳。",
+      "zh-CN": "冷却装置的外壳遮蔽了制冷剂。须核对型号铭牌、厂方规格和补充制冷剂的记录。部分早期机器使用其他物质，不能单凭机龄断定含有氯氟化碳。"
+    },
+    "alt": {
+      "en": "A cylindrical metal unit sits on top of a white cabinet raised on four legs.",
+      "zh-HK": "白色櫃身由四腳支撐，頂部裝有圓筒形金屬裝置。",
+      "zh-CN": "白色柜身由四脚支撑，顶部装有圆筒形金属装置。"
+    }
   },
   {
     "id": "planet-5",
@@ -3407,7 +5068,18 @@
     "height": 333,
     "credit": "663highland",
     "licence": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:230603_Kyoto_International_Conference_Center_Kyoto_Japan01s3.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:230603_Kyoto_International_Conference_Center_Kyoto_Japan01s3.jpg",
+    "answer": {
+      "en": "Find the base year, the emissions in that year, the gases covered and the target period. A small percentage of a large national total can represent more tonnes than a much larger percentage of a small total.",
+      "zh-HK": "須查明基準年、該年排放量、涵蓋的氣體和目標期。排放總量大的國家即使削減百分比較小，實際減少的噸數也可能更多。",
+      "zh-CN": "须查明基准年、该年排放量、涵盖的气体和目标期。排放总量大的国家即使削减百分比较小，实际减少的吨数也可能更多。"
+    },
+    "large": "photos/detail/planet-5.jpg",
+    "alt": {
+      "en": "Sloping concrete walls rise above a landscaped garden beside a broad driveway.",
+      "zh-HK": "寬闊車道旁，傾斜的混凝土外牆聳立在園林之上。",
+      "zh-CN": "宽阔车道旁，倾斜的混凝土外墙耸立在园林之上。"
+    }
   },
   {
     "id": "health-1",
@@ -3429,7 +5101,18 @@
     "height": 306,
     "credit": "heb@Wikimedia Commons",
     "licence": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UNICEF_world_warehouse_gate.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UNICEF_world_warehouse_gate.jpg",
+    "answer": {
+      "en": "A warehouse could dispatch vaccines, syringes and cold boxes. A local budget still had to cover nurses’ salaries and the fuel or electricity to keep vaccines cool after delivery.",
+      "zh-HK": "倉庫可發送疫苗、針筒和冷藏箱。到貨後，地方財政仍要負擔護士薪酬，以及維持疫苗低溫所需的燃料或電費。",
+      "zh-CN": "仓库可发送疫苗、针筒和冷藏箱。到货后，地方财政仍要负担护士薪酬，以及维持疫苗低温所需的燃料或电费。"
+    },
+    "large": "photos/detail/health-1.jpg",
+    "alt": {
+      "en": "A blue UNICEF sign marks a door in a long, almost windowless warehouse.",
+      "zh-HK": "一道長而幾乎沒有窗戶的倉庫外牆上，門口有藍色聯合國兒童基金會標誌。",
+      "zh-CN": "一道长而几乎没有窗户的仓库外墙上，门口有蓝色联合国儿童基金会标志。"
+    }
   },
   {
     "id": "health-2",
@@ -3451,7 +5134,18 @@
     "height": 330,
     "credit": "PV2 Andrew W. McGalliard",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somali_boy_receives_a_polio_vaccination.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somali_boy_receives_a_polio_vaccination.jpg",
+    "answer": {
+      "en": "A trained vaccinator needs a dose and sterile equipment. Matching dated immunisation cards with a register of children in the district would reveal missing doses and children who had never attended the clinic.",
+      "zh-HK": "受訓的接種人員須備有疫苗和無菌器材。把記有接種日期的疫苗卡與區內兒童名冊核對，可找出漏種和從未到診的兒童。",
+      "zh-CN": "受训的接种人员须备有疫苗和无菌器材。把记有接种日期的疫苗卡与区内儿童名册核对，可找出漏种和从未到诊的儿童。"
+    },
+    "large": "photos/detail/health-2.jpg",
+    "alt": {
+      "en": "A health worker gives an injection in a child’s upper arm as an adult supports the child.",
+      "zh-HK": "一名成人扶着孩子，醫護人員在孩子上臂注射疫苗。",
+      "zh-CN": "一名成人扶着孩子，医护人员在孩子上臂注射疫苗。"
+    }
   },
   {
     "id": "health-3",
@@ -3473,7 +5167,18 @@
     "height": 333,
     "credit": "IAEA Imagebank (Dean Calma / IAEA)",
     "licence": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IAEA_Expert_Mission_%2802011232%29_%2852318506586%29.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IAEA_Expert_Mission_%2802011232%29_%2852318506586%29.jpg",
+    "answer": {
+      "en": "The team wears protective clothing for work in a conflict zone. Verification requires permission to enter, safe transport and access to instruments and records. An international mandate cannot itself guarantee safe passage.",
+      "zh-HK": "小組穿上防護裝備，準備在衝突地區工作。核查要取得進入許可、安排安全交通，並能查閱儀器和紀錄。單靠國際授權無法保證安全通行。",
+      "zh-CN": "小组穿上防护装备，准备在冲突地区工作。核查要取得进入许可、安排安全交通，并能查阅仪器和记录。单靠国际授权无法保证安全通行。"
+    },
+    "large": "photos/detail/health-3.jpg",
+    "alt": {
+      "en": "A group poses in matching dark protective vests and caps.",
+      "zh-HK": "一組人員穿着相同的深色防護背心、戴着帽子合照。",
+      "zh-CN": "一组人员穿着相同的深色防护背心、戴着帽子合照。"
+    }
   },
   {
     "id": "health-4",
@@ -3495,7 +5200,18 @@
     "height": 375,
     "credit": "Max Braun",
     "licence": "CC BY-SA 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Where_the_WEB_was_born.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Where_the_WEB_was_born.jpg",
+    "answer": {
+      "en": "CERN’s declaration of 30 April 1993 put its Web software in the public domain. Others could copy and adapt the code without paying a licence fee, helping institutions set up independent servers.",
+      "zh-HK": "歐洲核子研究組織於1993年4月30日宣布把萬維網軟件置於公有領域。其他人可免費複製及修改程式碼，方便不同機構自行設立伺服器。",
+      "zh-CN": "欧洲核子研究组织于1993年4月30日宣布把万维网软件置于公有领域。其他人可免费复制及修改程序代码，方便不同机构自行设立服务器。"
+    },
+    "large": "photos/detail/health-4.jpg",
+    "alt": {
+      "en": "The plaque reads “Where the WEB was born” beside a block of smaller text.",
+      "zh-HK": "牌匾一側以大字寫着「萬維網誕生地」，旁邊是較小的說明文字。",
+      "zh-CN": "牌匾一侧以大字写着“万维网诞生地”，旁边是较小的说明文字。"
+    }
   },
   {
     "id": "health-5",
@@ -3517,6 +5233,17 @@
     "height": 385,
     "credit": "NASA",
     "licence": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASTP_handshake_-_cropped.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASTP_handshake_-_cropped.jpg",
+    "answer": {
+      "en": "Engineers needed compatible docking mechanisms and a seal around the hatch. A docking module served as an airlock between spacecraft using different cabin pressures and atmospheres. The crews also needed a shared sequence for opening the hatches.",
+      "zh-HK": "工程師要配合兩船的對接裝置並確保艙口密封。兩船的艙壓和空氣成分不同，對接艙可用作氣閘。兩組人員亦須議定開啟艙口的次序。",
+      "zh-CN": "工程师要配合两船的对接装置并确保舱口密封。两船的舱压和空气成分不同，对接舱可用作气闸。两组人员亦须议定开启舱口的次序。"
+    },
+    "large": "photos/detail/health-5.jpg",
+    "alt": {
+      "en": "Two crew members reach towards one another through a circular spacecraft hatch.",
+      "zh-HK": "兩名太空人隔着圓形艙口向對方伸手。",
+      "zh-CN": "两名宇航员隔着圆形舱口向对方伸手。"
+    }
   }
 ]

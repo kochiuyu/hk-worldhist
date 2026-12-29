@@ -846,6 +846,12 @@ for (const [i,chapter] of chapterMaps.entries()) {
 console.log(chapterMaps.length,'chapter maps with',atlasLinks.size,'additional references.');
 const gallery = readJson('src/data/photos.json');
 walkLocalized(gallery,'photos',true);
+const photoPairs = readJson('src/data/photo-pairs.json');
+walkLocalized(photoPairs,'photo pairs',true);
+for (const pair of photoPairs) {
+  if (pair.ids.length !== 2 || new Set(pair.ids).size !== 2 || pair.ids.some(id => !gallery.some(p => p.id===id)) ||
+      ![pair.title, pair.question, pair.answer].every(isLocalized)) fail('Invalid photograph comparison '+pair.ids);
+}
 const expectedGallery = new Map();
 for (const topic of [...curriculum.topics, ...studies]) {
   for (let i = 1; i <= 5; i++) expectedGallery.set(topic.id+'-'+i, topic);
@@ -856,12 +862,15 @@ for (const p of gallery) {
   const topic = expectedGallery.get(p.id);
   if (!topic || p.unit !== topic.id || p.grade !== topic.grade) fail('Check photograph topic '+p.id);
   expectedGallery.delete(p.id);
-  if (!['archive','later','compare'].includes(p.kind) || !isLocalized(p.title) || !isLocalized(p.body) ||
+  if (!['archive','later','compare'].includes(p.kind) || !isLocalized(p.title) || !isLocalized(p.body) || !isLocalized(p.answer) || !isLocalized(p.alt) ||
       !p.credit.trim() || !/^(Public domain|CC0|CC BY(-SA)? (2\.0|2\.5|3\.0|4\.0)( DE)?)$/.test(p.licence) ||
       !p.sourceUrl.startsWith('https://commons.wikimedia.org/wiki/File:') || photoKeys.has(fileKey(p.sourceUrl))) {
     fail('Check photograph description, duplicate source or rights for '+p.id);
   }
   photoKeys.add(fileKey(p.sourceUrl));
+  if (p.large && (p.large !== 'photos/detail/'+p.id+'.jpg' || !existsSync(join('public',p.large)))) {
+    fail('Missing or mismatched large photograph '+p.id);
+  }
   if (p.src !== 'photos/'+p.id+'.jpg' || !existsSync(join('public',p.src)) || !(p.width>0 && p.height>0)) {
     fail('Check photograph file for '+p.id);
   }

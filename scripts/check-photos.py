@@ -42,8 +42,30 @@ with sync_playwright() as pw:
         assert prints.count() == len(photos)
         assert prints.locator('strong').all_text_contents() == [p['title'][lang] for p in photos]
         assert prints.locator('small a:first-child').evaluate_all('links=>links.map(a=>a.href)') == [p['sourceUrl'] for p in photos]
+        assert prints.locator('details > div').all_text_contents() == [p['answer'][lang] for p in photos]
+        assert not prints.locator('details[open]').count()
+        assert prints.locator('img').evaluate_all('imgs=>imgs.map(img=>img.alt)') == [p['alt'][lang] for p in photos]
         loaded(prints.locator('img'))
+        assert not page.evaluate("performance.getEntriesByType('resource').some(r=>r.name.includes('/photos/detail/'))")
+        if lang == 'en':
+            assert prints.locator('.inspect').evaluate_all("""async links => {
+              for (let i=0; i<links.length; i+=5) {
+                await Promise.all(links.slice(i,i+5).map(a => {
+                  const image = new Image();
+                  image.src = a.href;
+                  return image.decode();
+                }));
+              }
+              return true;
+            }""")
         fits(page)
+        for link in page.locator('[data-pair]').all():
+            link.click()
+            comparison = page.locator('dialog[open] .pair-answer')
+            comparison.locator('summary').click()
+            assert comparison.locator('div').inner_text() == link.get_attribute('data-answer')
+            fits(page)
+            page.keyboard.press('Escape')
         query = page.locator('[data-filter=query]')
         query.fill('no-such-topic-12345')
         assert page.locator('[data-empty]').is_visible()
@@ -59,6 +81,9 @@ with sync_playwright() as pw:
         assert 'view=' in page.url
         page.reload()
         loaded(dialog.locator('img'))
+        assert dialog.locator('img').evaluate_all("imgs=>imgs.every(img=>img.src === img.parentElement.href)")
+        dialog.locator('summary').first.click()
+        assert dialog.locator('.display details[open] > div').is_visible()
         fits(page)
         page.keyboard.press('Escape')
         page.locator('[data-clear-filters]').click()
@@ -87,11 +112,15 @@ with sync_playwright() as pw:
         for unit, section in chapters.items():
             page.goto(home + section + '/' + unit + '/')
             assert prints.count() == 5
+            assert prints.locator('details > div').all_text_contents() == [p['answer'][lang] for p in photos if p['unit']==unit]
             loaded(prints.locator('img'))
             fits(page)
             prints.first.locator('.inspect').click()
             loaded(dialog.locator('img'))
             assert dialog.locator('.prompt').is_visible()
+            dialog.locator('summary').click()
+            answer = next(p['answer'][lang] for p in photos if p['unit']==unit)
+            assert dialog.locator('details[open] > div').inner_text() == answer
             fits(page)
             page.keyboard.press('Escape')
             page.locator('dialog.lightbox').wait_for(state='hidden')

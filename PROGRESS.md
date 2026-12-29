@@ -116,4 +116,5 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 
 - Added 60 photographs to the twelve junior chapters and one photograph to each of the 100 senior cases. Each photo links to its source record and has captions and observation questions in English, Traditional Chinese and Simplified Chinese.
 - Added a searchable gallery, chapter selections, a keyboard-accessible viewer, and side-by-side comparison. For example, compare [Berlin in 1961 and 1989](https://kochiuyu.github.io/hk-worldhist/photos/?view=cold-war-1,cold-war-5) or [Kai Tak and Chek Lap Kok](https://kochiuyu.github.io/hk-worldhist/photos/?view=hong-kong-20th-century-4,hong-kong-20th-century-5).
+- Wrote visual descriptions and suggested answers in all three languages, with four guided comparisons. The viewer uses 127 additional high-resolution copies for closer inspection.
 - Added checks for image coverage, credits, local files, translation dates, filter behaviour and classroom links. Later views include surviving buildings, objects and models. They need to be interpreted alongside evidence from the period.

@@ -114,7 +114,8 @@ with sync_playwright() as playwright:
                 case = atlases[unit]['cases'][int(index)-1]
                 photo = photos[row['id']]
                 assert page.locator('#case .print img').get_attribute('src').endswith('/' + photo['src'])
-                assert page.locator('#case .prompt').inner_text() == photo['body'][lang]
+                assert page.locator('#case .question').inner_text() == photo['body'][lang]
+                assert page.locator('#case .prompt details > div').text_content() == photo['answer'][lang]
                 assert page.locator('#case h3').inner_text() == case['heading'][lang]
                 assert page.locator('#case p').all_text_contents() == [p[lang] for p in case['body']]
                 assert page.locator('#case a').last.get_attribute('href').endswith('/'+unit+'/#atlas')
