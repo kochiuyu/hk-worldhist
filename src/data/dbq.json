@@ -5385,5 +5385,1884 @@
       "zh-HK": "歐洲核子研究組織使用並保存下來的黑色工作站、顯示器和鍵盤。",
       "zh-CN": "欧洲核子研究组织使用并保存下来的黑色工作站、显示器和键盘。"
     }
+  },
+  {
+    "id": "civic-visual",
+    "unit": "civic",
+    "grade": "s4",
+    "title": {
+      "en": "Could Hong Kong hold out in 1941?",
+      "zh-HK": "1941年的香港能否持久抗戰？",
+      "zh-CN": "1941年的香港能否持久抗战？"
+    },
+    "picture": "visual-civic",
+    "map": "visual-civic",
+    "mapNote": {
+      "en": "Japanese advances are shown by arrows. Dates mark the breach at Shing Mun, the evacuation of Kowloon and the landing on Hong Kong Island. The coastline is modern.",
+      "zh-HK": "箭嘴表示日軍進攻方向。日期分別標示城門防線被突破、守軍撤出九龍和日軍登陸港島。圖示現代海岸線。",
+      "zh-CN": "箭嘴表示日军进攻方向。日期分别标示城门防线被突破、守军撤出九龙和日军登陆港岛。图示现代海岸线。"
+    },
+    "description": {
+      "en": "Officers sit around a table lit by candles. Two uniformed men stand behind them. Several faces turn towards the left of the frame.",
+      "zh-HK": "軍官圍桌而坐，桌上點着蠟燭。兩名穿制服的人站在後方，數人轉向畫面左方。",
+      "zh-CN": "军官围桌而坐，桌上点着蜡烛。两名穿制服的人站在后方，数人转向画面左方。"
+    },
+    "document": {
+      "en": "Churchill recalled that he had expected the US fleet at Hawaii to discourage a general Japanese offensive. Britain had sent Hong Kong as many reinforcements as its advisers considered sufficient to defend the island for a long time.",
+      "zh-HK": "邱吉爾憶述，他原以為駐夏威夷的美國艦隊會令日本不敢全面進攻。英國依照顧問的意見增援香港，認為兵力已足以長期守住港島。",
+      "zh-CN": "丘吉尔忆述，他原以为驻夏威夷的美国舰队会令日本不敢全面进攻。英国依照顾问的意见增援香港，认为兵力已足以长期守住港岛。"
+    },
+    "citation": {
+      "en": "Winston Churchill, House of Commons debate on the war situation, 27 January 1942 (paraphrase)",
+      "zh-HK": "邱吉爾在英國下議院戰況辯論的發言，1942年1月27日（撮述）",
+      "zh-CN": "丘吉尔在英国下议院战况辩论的发言，1942年1月27日（撮述）"
+    },
+    "url": "https://api.parliament.uk/historic-hansard/commons/1942/jan/27/war-situation",
+    "parts": [
+      {
+        "question": {
+          "en": "How could an editor use A to convey a sense of Japanese authority? Identify one limit of that interpretation.",
+          "zh-HK": "編輯可怎樣利用資料甲突出日軍的權威？指出這種詮釋的一項局限。",
+          "zh-CN": "编辑可怎样利用材料甲突出日军的权威？指出这种诠释的一项局限。"
+        },
+        "model": {
+          "en": "An editor could draw attention to the Japanese officers standing behind the seated British party. Their position and the concentration of uniformed personnel could make the British appear closely supervised. The picture shows a moment in the talks and cannot tell us who proposed a particular condition.",
+          "zh-HK": "編輯可突出站在英方人員身後的日軍軍官。他們所站的位置和在場多名軍人可使人覺得英方受到嚴密監視。照片只顯示談判一刻，無法交代某項條件由誰提出。",
+          "zh-CN": "编辑可突出站在英方人员身后的日军军官。他们所站的位置和在场多名军人可使人觉得英方受到严密监视。照片只显示谈判一刻，无法交代某项条件由谁提出。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify the position of the standing or seated officers.",
+              "zh-HK": "指出軍官站立或就座的位置。",
+              "zh-CN": "指出军官站立或就座的位置。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Explain how the arrangement might suggest supervision.",
+              "zh-HK": "解釋這種安排如何令人聯想到監視。",
+              "zh-CN": "解释这种安排如何令人联想到监视。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Specify a detail of the negotiations beyond the frame.",
+              "zh-HK": "指出照片無法交代的一項談判細節。",
+              "zh-CN": "指出照片无法交代的一项谈判细节。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Use A and B to test the precise expectation about the island in C. Why does your choice of starting date matter?",
+          "zh-HK": "利用資料甲、乙檢驗資料丙對港島的具體預期。為何選擇哪一天起計會影響判斷？",
+          "zh-CN": "利用材料甲、乙检验材料丙对港岛的具体预期。为何选择哪一天起计会影响判断？"
+        },
+        "model": {
+          "en": "B dates the breach at Shing Mun to 9–10 December and the evacuation of Kowloon to the 13th. Counting from either includes time before the Japanese landed on the island. From the North Point landing on the 18th to the surrender talks in A on the 25th only seven days elapsed. That is poor support for prolonged resistance to a landing, although C supplies no numerical target and defenders had faced earlier bombardment.",
+          "zh-HK": "乙顯示城門防線在12月9至10日被突破，守軍13日撤出九龍。由任何一天起計都包括日軍登島前的時間。從18日日軍登陸北角至甲所示25日商討投降，僅隔七天。這難以支持守軍能在日軍登島後長期抵抗的預期。不過，丙沒有訂明期限，守軍在登陸前亦已受到炮轟。",
+          "zh-CN": "乙显示城门防线在12月9至10日被突破，守军13日撤出九龙。由任何一天起计都包括日军登岛前的时间。从18日日军登陆北角至甲所示25日商讨投降，仅隔七天。这难以支持守军能在日军登岛后长期抵抗的预期。不过，丙没有订明期限，守军在登陆前亦已受到炮轰。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Distinguish the mainland fighting from the landing by using two dated stages in B.",
+              "zh-HK": "利用乙中兩個有日期的階段，區分內地戰鬥與登島作戰。",
+              "zh-CN": "利用乙中两个有日期的阶段，区分内地战斗与登岛作战。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Relate the interval ending in A to C’s imprecise forecast.",
+              "zh-HK": "算出截至甲所示事件的時間，並評估丙所說的「長期」有多準確。",
+              "zh-CN": "算出截至甲所示事件的时间，并评估丙所说的「长期」有多准确。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Strategic isolation explains the rapid surrender better than events on the local battlefield.” How far do you agree? Use A–C and your own knowledge.",
+          "zh-HK": "「戰略上的孤立比本地戰場的形勢更能解釋香港迅速投降的原因。」你在多大程度上同意？試據資料甲至丙及所知作答。",
+          "zh-CN": "「战略上的孤立比本地战场的形势更能解释香港迅速投降的原因。」你在多大程度上同意？试据材料甲至丙及所知作答。"
+        },
+        "model": {
+          "en": "Isolation explains why defeat was difficult to avert. The timing owes more to the collapse of successive local positions. In C Churchill counted on American deterrence. Japan’s attack on Pearl Harbor undermined that assumption, and the sinking of Prince of Wales and Repulse off Malaya on 10 December reduced the prospect of British naval relief. Sending Canadian battalions in November had increased numbers without securing a supply route.\n\nYet isolation alone supplies no date for surrender. B shows that within days of the breach at Shing Mun the defenders had given up Kowloon. Japanese guns could now fire across a narrow harbour. The landing near North Point on 18 December brought the fighting onto the island. The subsequent Japanese drive towards Wong Nai Chung Gap disrupted movement between the defending forces.\n\nBy 25 December British officers were discussing surrender in A. That photograph establishes an endpoint, while Churchill, explaining defeat to Parliament afterwards, had reason to emphasise the advice he received. Even allowing for that bias, the sequence in B best explains why a garrison with little hope of rescue lasted only a week after the landing.",
+          "zh-HK": "戰略孤立令守軍難以避免戰敗，但接連失守更能解釋投降的時間。丙中邱吉爾寄望美國能威懾日本。日本偷襲珍珠港使這個假設落空，12月10日英艦威爾斯親王號和反擊號在馬來亞外海沉沒，英國派海軍解圍的機會亦隨之減少。11月加拿大軍隊來港雖增加兵力，卻未能確保補給線暢通。\n\n然而，單憑孤立難以解釋守軍何時投降。乙顯示城門防線被突破後數天，守軍已撤出九龍。日軍可隔着狹窄的海港向港島炮轟。12月18日日軍在北角一帶登陸，戰火蔓延至港島。日軍其後向黃泥涌峽推進，阻礙各部守軍互相支援。\n\n到12月25日，英軍軍官已如甲所示商討投降。照片可確定抵抗結束的時間。邱吉爾事後向國會解釋敗因，有理由強調自己依循專業意見。即使考慮到這個立場，乙所示的戰局演變，仍最能解釋孤立無援的守軍為何在日軍登島後僅支持了一星期。",
+          "zh-CN": "战略孤立令守军难以避免战败，但接连失守更能解释投降的时间。丙中丘吉尔寄望美国能威慑日本。日本偷袭珍珠港使这个假设落空，12月10日英舰威尔士亲王号和反击号在马来亚外海沉没，英国派海军解围的机会亦随之减少。11月加拿大军队来港虽增加兵力，却未能确保补给线畅通。\n\n然而，单凭孤立难以解释守军何时投降。乙显示城门防线被突破后数天，守军已撤出九龙。日军可隔着狭窄的海港向港岛炮轰。12月18日日军在北角一带登陆，战火蔓延至港岛。日军其后向黄泥涌峡推进，阻碍各部守军互相支援。\n\n到12月25日，英军军官已如甲所示商讨投降。照片可确定抵抗结束的时间。丘吉尔事后向国会解释败因，有理由强调自己依循专业意见。即使考虑到这个立场，乙所示的战局演变，仍最能解释孤立无援的守军为何在日军登岛后仅支持了一星期。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Test C’s strategic assumptions against events outside Hong Kong.",
+              "zh-HK": "以香港以外的戰事檢驗丙的戰略假設。",
+              "zh-CN": "以香港以外的战事检验丙的战略假设。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain how the loss of successive positions in B weakened resistance.",
+              "zh-HK": "解釋乙所示的據點接連失守如何削弱防禦。",
+              "zh-CN": "解释乙所示的据点接连失守如何削弱防御。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Connect A’s date to specific knowledge about the fighting or reinforcement.",
+              "zh-HK": "結合甲的日期及有關戰況或增援的具體史實。",
+              "zh-CN": "结合甲的日期及有关战况或增援的具体史实。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Weigh the causes of eventual defeat against those explaining its speed.",
+              "zh-HK": "比較導致最終戰敗與加速戰敗的因素，作出判斷。",
+              "zh-CN": "比较导致最终战败与加速战败的因素，作出判断。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "housing-visual",
+    "unit": "housing",
+    "grade": "s4",
+    "title": {
+      "en": "Why move Hong Kong’s airport?",
+      "zh-HK": "香港為何要遷建機場？",
+      "zh-CN": "香港为何要迁建机场？"
+    },
+    "picture": "visual-housing",
+    "map": "visual-housing",
+    "mapNote": {
+      "en": "The dashed line follows the main links of the airport railway opened in 1998. It omits intermediate stops. Modern reclamation is visible.",
+      "zh-HK": "虛線概示1998年通車的機場鐵路走向，省略中途站。海岸線包括近年的填海範圍。",
+      "zh-CN": "虚线概示1998年通车的机场铁路走向，省略中途站。海岸线包括近年的填海范围。"
+    },
+    "description": {
+      "en": "A low-flying aircraft passes above a built-up area beside a divided highway. Blocks of flats extend towards the hills.",
+      "zh-HK": "客機在分隔行車的公路旁低飛，掠過市區，住宅樓宇一直延伸至山邊。",
+      "zh-CN": "客机在分隔行车的公路旁低飞，掠过市区，住宅楼宇一直延伸至山边。"
+    },
+    "document": {
+      "en": "International traffic at Kai Tak in 1996. The rankings compare airports worldwide within each category. A smaller rank number indicates higher traffic.",
+      "zh-HK": "1996年啟德機場的國際客貨運量。排名按各類運量在全球機場中所佔的位置計算，數字越小，排名越高。",
+      "zh-CN": "1996年启德机场的国际客货运量。排名按各类运量在全球机场中所占的位置计算，数字越小，排名越高。"
+    },
+    "citation": {
+      "en": "Hong Kong Civil Aviation Department, Kai Tak Airport 1925–1998 (figures regrouped)",
+      "zh-HK": "香港民航處，啟德機場1925至1998年歷史資料（數字經重整）",
+      "zh-CN": "香港民航处，启德机场1925至1998年历史资料（数字经重整）"
+    },
+    "url": "https://www.cad.gov.hk/english/kaitak.html",
+    "parts": [
+      {
+        "question": {
+          "en": "A resident calls A “proof that noise made life unbearable every night”. Which part of the claim is plausible and which needs further evidence?",
+          "zh-HK": "有居民說甲「證明每晚的噪音都令人無法忍受」。哪部分說法合理？哪部分需要更多證據？",
+          "zh-CN": "有居民说甲「证明每晚的噪音都令人无法忍受」。哪部分说法合理？哪部分需要更多证据？"
+        },
+        "model": {
+          "en": "The jet appears low beside rows of flats. Engines so close to homes could disturb many households during an approach. One daylight exposure records neither the noise level indoors nor the frequency of night flights. Night movement logs and residents’ reports would test the claim about repeated distress.",
+          "zh-HK": "客機在成排住宅旁低飛，發動機如此接近民居，降落時可能滋擾不少住戶。但一張日間照片既沒有記錄室內聲量，也沒有顯示夜航班次。可查閱夜間航班紀錄和居民的陳述，檢驗他們是否每晚受滋擾。",
+          "zh-CN": "客机在成排住宅旁低飞，发动机如此接近民居，降落时可能滋扰不少住户。但一张日间照片既没有记录室内声量，也没有显示夜航班次。可查阅夜间航班记录和居民的陈述，检验他们是否每晚受滋扰。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Cite a visible spatial detail.",
+              "zh-HK": "引用可見的空間細節。",
+              "zh-CN": "引用可见的空间细节。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Infer a plausible effect on residents.",
+              "zh-HK": "推斷對居民的合理影響。",
+              "zh-CN": "推断对居民的合理影响。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify a precise evidential gap concerning night-time conditions.",
+              "zh-HK": "具體指出有關夜間情況的證據缺口。",
+              "zh-CN": "具体指出有关夜间情况的证据缺口。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "An analyst argues that passengers mattered more because 29.5 exceeds 1.56. Critique the calculation and offer a defensible comparison from C.",
+          "zh-HK": "有分析員因29.5大於1.56，便認為客運較重要。評論這種算法，並從丙提出一項有根據的比較。",
+          "zh-CN": "有分析员因29.5大于1.56，便认为客运较重要。评论这种算法，并从丙提出一项有根据的比较。"
+        },
+        "model": {
+          "en": "The first figure counts passenger movements in millions and the second counts millions of tonnes of freight. Their ratio cannot measure relative economic value. In the corresponding international rankings, Kai Tak placed first for cargo and third for passengers. Freight therefore stood higher relative to competing airports. Even this comparison cannot show which earned more, since neither freight rates nor ticket revenues appear.",
+          "zh-HK": "前者以百萬人次計算，後者以百萬公噸計算，兩者相除無法衡量相對經濟價值。按各自的國際排名，啟德貨運居首，客運排第三。就與其他機場競爭的名次而言，貨運較突出。即使如此，丙沒有運費或票務收入，仍不能判斷哪項收益較高。",
+          "zh-CN": "前者以百万人次计算，后者以百万公吨计算，两者相除无法衡量相对经济价值。按各自的国际排名，启德货运居首，客运排第三。就与其他机场竞争的名次而言，货运较突出。即使如此，丙没有运费或票务收入，仍不能判断哪项收益较高。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Identify the two units and explain why the inference fails.",
+              "zh-HK": "辨別兩項單位，解釋推論為何不成立。",
+              "zh-CN": "辨别两项单位，解释推论为何不成立。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use both ranks to reach a conclusion limited to relative standing.",
+              "zh-HK": "運用兩項排名，得出只限於相對地位的結論。",
+              "zh-CN": "运用两项排名，得出只限于相对地位的结论。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was moving the airport in 1998 chiefly a response to urban pressures or part of a wider economic strategy? Use A–C and your own knowledge.",
+          "zh-HK": "1998年遷建機場主要是為了紓緩市區壓力，還是配合更廣泛的經濟策略？試據甲至丙及所知作答。",
+          "zh-CN": "1998年迁建机场主要是为了纾缓市区压力，还是配合更广泛的经济策略？试据甲至丙及所知作答。"
+        },
+        "model": {
+          "en": "Urban pressure made moving attractive. In A the approach passes directly over a dense district. Noise affected residents and buildings under flight paths faced height restrictions. B shows how relocation to Chek Lap Kok took the airport away from the heart of Kowloon. Releasing the old site also created opportunities for redevelopment.\n\nEconomic considerations better explain the scale of the investment. C places Kai Tak first worldwide for international cargo in 1996. As factories moved into the Pearl River Delta, Hong Kong still arranged finance, transport and overseas sales. A single runway squeezed between city and harbour limited room to expand the handling of urgent exports. High traffic indicates the stakes, though the table alone cannot establish maximum capacity.\n\nA distant airport carried a cost in access. B shows a railway linking the island site to Kowloon and Central via Tsing Yi. The Lantau Link opened in 1997 and the Airport Express began service in 1998. Investing in these connections protected the time advantage of air transport. The decision to build a connected regional gateway therefore went well beyond what was needed to reduce noise.",
+          "zh-HK": "市區壓力令遷建機場有其吸引力。甲所見航道直接經過人口稠密區，噪音滋擾居民，航道下的建築物亦受高度限制。乙顯示遷往赤鱲角可使機場遠離九龍市中心，舊址也可騰出作重建用途。\n\n經濟考慮更能解釋投資的規模。丙顯示1996年啟德的國際貨運量居全球首位。工廠遷往珠江三角洲後，香港仍負責融資、運輸和海外銷售。啟德只有一條跑道，夾在市區與海港之間，難以擴充設施應付講求時效的出口貨運。高運量反映所涉利益重大，但單憑表中數字無法確定運力上限。\n\n新機場較遠，往來市區需時。乙顯示鐵路經青衣把機場與九龍和中環連接起來。青嶼幹線於1997年通車，機場快綫則於1998年投入服務。投資興建這些交通設施，有助保持空運快捷的優勢。因此，建設交通便捷的區域航空樞紐，目的遠超減少噪音。",
+          "zh-CN": "市区压力令迁建机场有其吸引力。甲所见航道直接经过人口稠密区，噪音滋扰居民，航道下的建筑物亦受高度限制。乙显示迁往赤鱲角可使机场远离九龙市中心，旧址也可腾出作重建用途。\n\n经济考虑更能解释投资的规模。丙显示1996年启德的国际货运量居全球首位。工厂迁往珠江三角洲后，香港仍负责融资、运输和海外销售。启德只有一条跑道，夹在市区与海港之间，难以扩充设施应付讲求时效的出口货运。高运量反映所涉利益重大，但单凭表中数字无法确定运力上限。\n\n新机场较远，往来市区需时。乙显示铁路经青衣把机场与九龙和中环连接起来。青屿干线于1997年通车，机场快线则于1998年投入服务。投资兴建这些交通设施，有助保持空运快捷的优势。因此，建设交通便捷的区域航空枢纽，目的远超减少噪音。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Connect a feature in A to a concrete urban constraint.",
+              "zh-HK": "把甲的一項特徵與具體的城市發展限制聯繫起來。",
+              "zh-CN": "把甲的一项特征与具体的城市发展限制联系起来。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use C and knowledge of Hong Kong’s trading role to explain demand.",
+              "zh-HK": "運用丙及香港貿易角色的史實解釋需求。",
+              "zh-CN": "运用丙及香港贸易角色的史实解释需求。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Relate B’s change of location to a named transport investment.",
+              "zh-HK": "結合乙所示的選址變動和一項具名的交通基建。",
+              "zh-CN": "结合乙所示的选址变动和一项具名的交通基建。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain which motive better accounts for the chosen solution.",
+              "zh-HK": "解釋哪項動機更能說明當局採用的方案。",
+              "zh-CN": "解释哪项动机更能说明当局采用的方案。"
+            }
+          }
+        ]
+      }
+    ],
+    "table": {
+      "headings": [
+        {
+          "en": "Traffic",
+          "zh-HK": "類別",
+          "zh-CN": "类别"
+        },
+        {
+          "en": "Millions",
+          "zh-HK": "數量（百萬）",
+          "zh-CN": "数量（百万）"
+        },
+        {
+          "en": "Rank",
+          "zh-HK": "排名",
+          "zh-CN": "排名"
+        }
+      ],
+      "labels": [
+        {
+          "en": "Passengers",
+          "zh-HK": "客運人次",
+          "zh-CN": "客运人次"
+        },
+        {
+          "en": "Cargo (tonnes)",
+          "zh-HK": "貨運（公噸）",
+          "zh-CN": "货运（公吨）"
+        }
+      ],
+      "rows": [
+        [
+          "29.5",
+          "3"
+        ],
+        [
+          "1.56",
+          "1"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "republic-visual",
+    "unit": "republic",
+    "grade": "s4",
+    "title": {
+      "en": "Did the fall of Lashio seal off China?",
+      "zh-HK": "臘戍失守後，中國是否完全被封鎖？",
+      "zh-CN": "腊戍失守后，中国是否完全被封锁？"
+    },
+    "picture": "visual-republic",
+    "map": "visual-republic",
+    "mapNote": {
+      "en": "Dashes show the road from Lashio, linked by rail to Rangoon. The arrow indicates the Hump airlift. Dots trace the new Ledo Road to its junction with the Burma Road near Mong Yu. Routes are approximate.",
+      "zh-HK": "虛線表示仰光至臘戍的鐵路及由臘戍起的滇緬公路。箭嘴表示駝峰空運方向。點線表示由利多至芒友附近滇緬公路交匯處的新公路。走向為示意。",
+      "zh-CN": "虚线表示仰光至腊戍的铁路及由腊戍起的滇缅公路。箭嘴表示驼峰空运方向。点线表示由利多至芒友附近滇缅公路交汇处的新公路。走向为示意。"
+    },
+    "description": {
+      "en": "Workers stand among broken rocks on a narrow ledge beside a steep slope. Several wield long-handled tools.",
+      "zh-HK": "工人在陡坡旁狹窄的路面上工作，四周滿佈碎石，數人手持長柄工具。",
+      "zh-CN": "工人在陡坡旁狭窄的路面上工作，四周满布碎石，数人手持长柄工具。"
+    },
+    "document": {
+      "en": "The gravel road from Lashio to Kunming carried vital supplies to China. Japan intended to cut it. The US Army historian describes the fall of Lashio on 29 April 1942 as completing Japan’s blockade of China by closing the Burma Road.",
+      "zh-HK": "臘戍至昆明的碎石路為中國運送重要物資，日軍有意切斷此路。美軍戰史作者認為，1942年4月29日臘戍失守，滇緬公路中斷，日本遂完成對中國的封鎖。",
+      "zh-CN": "腊戍至昆明的碎石路为中国运送重要物资，日军有意切断此路。美军战史作者认为，1942年4月29日腊戍失守，滇缅公路中断，日本遂完成对中国的封锁。"
+    },
+    "citation": {
+      "en": "US Army Center of Military History, Burma, 1942 (campaign history, paraphrased)",
+      "zh-HK": "美國陸軍軍史中心《緬甸，1942年》（戰史撮述）",
+      "zh-CN": "美国陆军军史中心《缅甸，1942年》（战史撮述）"
+    },
+    "url": "https://www.ibiblio.org/hyperwar/USA/USA-C-Burma/index.html",
+    "parts": [
+      {
+        "question": {
+          "en": "Infer one bottleneck in restoring road transport from two details in A.",
+          "zh-HK": "從甲的兩項細節推斷恢復公路運輸的一個瓶頸。",
+          "zh-CN": "从甲的两项细节推断恢复公路运输的一个瓶颈。"
+        },
+        "model": {
+          "en": "The narrow shelf against a steep slope left little space for a lorry to bypass fallen rock. Men using hand tools had to break and shift the debris in small loads. Clearing even a short obstruction could therefore delay traffic along the whole route.",
+          "zh-HK": "路面緊貼陡坡，貨車難以繞過落石。工人用手動工具打碎和搬走石塊，每次只能處理少量。即使只有一小段路受阻，清理工作也可能拖慢全線運輸。",
+          "zh-CN": "路面紧贴陡坡，货车难以绕过落石。工人用手工工具打碎和搬走石块，每次只能处理少量。即使只有一小段路受阻，清理工作也可能拖慢全线运输。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify a terrain constraint.",
+              "zh-HK": "指出一項地形限制。",
+              "zh-CN": "指出一项地形限制。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify evidence about the means of work.",
+              "zh-HK": "指出施工方法的證據。",
+              "zh-CN": "指出施工方法的证据。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Explain the resulting delay to through traffic.",
+              "zh-HK": "解釋如何阻延全線通車。",
+              "zh-CN": "解释如何阻延全线通车。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Use B to give one reason to accept and one reason to qualify the historian’s use of “completing” in C. Pay attention to time.",
+          "zh-HK": "據乙提出一個理由支持丙中「完成」封鎖的說法，再提出一個理由加以修正。須留意時間先後。",
+          "zh-CN": "据乙提出一个理由支持丙中「完成」封锁的说法，再提出一个理由加以修正。须留意时间先后。"
+        },
+        "model": {
+          "en": "Lashio connected the railway from Rangoon to the road into Yunnan. Holding it severed that through route even if the road eastwards survived. Yet B covers several years. Flights from India bypassed Lashio, and the Ledo Road eventually joined the surviving section farther north. The description fits the immediate loss of the Burma corridor better than it fits all forms of access through 1945. The later road cannot be assumed operational in April 1942.",
+          "zh-HK": "臘戍連接仰光來的鐵路與通往雲南的公路。即使東段公路仍在，控制臘戍也足以截斷這條聯運線。可是乙涵蓋數年，從印度出發的飛機可繞過臘戍，後來利多公路又在北面接上尚存的路段。這說法較適合形容緬甸通道即時中斷，難以概括直至1945年的各種交通。不能假定新路在1942年4月已通車。",
+          "zh-CN": "腊戍连接仰光来的铁路与通往云南的公路。即使东段公路仍在，控制腊戍也足以截断这条联运线。可是乙涵盖数年，从印度出发的飞机可绕过腊戍，后来利多公路又在北面接上尚存的路段。这说法较适合形容缅甸通道即时中断，难以概括直至1945年的各种交通。不能假定新路在1942年4月已通车。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain the significance of the rail and road junction.",
+              "zh-HK": "解釋鐵路與公路交匯處的重要性。",
+              "zh-CN": "解释铁路与公路交汇处的重要性。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Identify a bypass and distinguish the date of the cut from the period mapped.",
+              "zh-HK": "指出一條繞道，區分中斷日期與地圖涵蓋的時期。",
+              "zh-CN": "指出一条绕道，区分中断日期与地图涵盖的时期。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Reopening the road was the key to China’s ability to keep fighting from 1942 to 1945.” Assess this view with A–C and your own knowledge.",
+          "zh-HK": "「重開公路是中國在1942至1945年間得以持續抗戰的關鍵。」試據甲至丙及所知評析此說。",
+          "zh-CN": "「重开公路是中国在1942至1945年间得以持续抗战的关键。」试据甲至丙及所知评析此说。"
+        },
+        "model": {
+          "en": "Reopening the road strengthened China late in the war. Its absence for most of the period makes it hard to treat reopening as the main reason China stayed in the war. C explains why the Allies valued a route that could take heavy supplies inland. B shows how a new approach from Ledo through Myitkyina could connect India to Kunming without recovering Rangoon first.\n\nThe work still under way in A in 1944 helps explain the delay. Allied forces also had to overcome Japanese resistance in northern Burma. The first through convoy from India reached Kunming in February 1945. Its arrival could increase supplies for the final campaigns but cannot account for resistance during the previous two years.\n\nIn the meantime the Hump airlift shown in B carried fuel and equipment despite high mountains and severe weather. Within China, the Nationalist government had moved to Chongqing and industry had been relocated inland. These moves preserved an administrative and productive base even when imported supplies were scarce. For explaining continuity, domestic survival and the air bridge deserve greater weight than the late restoration of a land route.",
+          "zh-HK": "公路重開在戰爭後期增強了中國的實力，但這段時期大部分時間公路仍未通車，難以視重開公路為持續抗戰的主因。丙說明盟軍為何重視可運送重型物資至內陸的通道。乙顯示新路由利多經密支那接通印度與昆明，毋須先收復仰光。\n\n甲顯示工人到1944年仍在搶修，有助解釋延誤。盟軍還須克服日軍在緬北的抵抗。首支由印度出發直達昆明的車隊在1945年2月抵達。這有助增加最後階段的補給，卻無法解釋此前兩年中國如何抵抗。\n\n期間，乙所示的駝峰空運克服高山和惡劣天氣，運送燃料和裝備。國民政府早已遷至重慶，工業亦遷往內地。即使進口物資短缺，這些措施仍保存了行政和生產基礎。要解釋抗戰何以持續，國內保存實力和維持空運比後期恢復陸路更重要。",
+          "zh-CN": "公路重开在战争后期增强了中国的实力，但这段时期大部分时间公路仍未通车，难以视重开公路为持续抗战的主因。丙说明盟军为何重视可运送重型物资至内陆的通道。乙显示新路由利多经密支那接通印度与昆明，毋须先收复仰光。\n\n甲显示工人到1944年仍在抢修，有助解释延误。盟军还须克服日军在缅北的抵抗。首支由印度出发直达昆明的车队在1945年2月抵达。这有助增加最后阶段的补给，却无法解释此前两年中国如何抵抗。\n\n期间，乙所示的驼峰空运克服高山和恶劣天气，运送燃料和装备。国民政府早已迁至重庆，工业亦迁往内地。即使进口物资短缺，这些措施仍保存了行政和生产基础。要解释抗战何以持续，国内保存实力和维持空运比后期恢复陆路更重要。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain the strategic value of reopening using B and C.",
+              "zh-HK": "據乙、丙解釋重開公路的戰略價值。",
+              "zh-CN": "据乙、丙解释重开公路的战略价值。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use A and the date of through traffic to test the period covered.",
+              "zh-HK": "利用甲及全線通車的時間檢驗論點能解釋哪段時期。",
+              "zh-CN": "利用甲及全线通车的时间检验论点能解释哪段时期。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Develop an alternative explanation with specific wartime knowledge.",
+              "zh-HK": "以具體戰時史實闡述另一解釋。",
+              "zh-CN": "以具体战时史实阐述另一解释。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Weigh sustained resistance against the gains in the final campaign.",
+              "zh-HK": "衡量持續抗戰與最後階段增援兩者的相對重要性。",
+              "zh-CN": "衡量持续抗战与最后阶段增援两者的相对重要性。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reform-visual",
+    "unit": "reform",
+    "grade": "s4",
+    "title": {
+      "en": "What did Deng’s US tour reveal about China’s opening?",
+      "zh-HK": "從鄧小平訪美看中國對外開放",
+      "zh-CN": "从邓小平访美看中国对外开放"
+    },
+    "picture": "visual-reform",
+    "map": "visual-reform",
+    "mapNote": {
+      "en": "Arrows give the sequence of selected stops. Washington hosted official talks, Atlanta a car plant visit, Houston a space centre visit and the Seattle area an aircraft plant visit.",
+      "zh-HK": "箭嘴按先後次序連接部分行程。鄧小平在華盛頓會談，在亞特蘭大參觀車廠，在侯斯頓參觀太空中心，並在西雅圖附近參觀飛機製造廠。",
+      "zh-CN": "箭嘴按先后次序连接部分行程。邓小平在华盛顿会谈，在亚特兰大参观汽车厂，在休斯敦参观航天中心，并在西雅图附近参观飞机制造厂。"
+    },
+    "description": {
+      "en": "Deng faces a man speaking and gesturing at close range. A group gathers around them.",
+      "zh-HK": "鄧小平面向一名在近處邊說話邊做手勢的男子，眾人圍在兩人身旁。",
+      "zh-CN": "邓小平面向一名在近处边说话边做手势的男子，众人围在两人身旁。"
+    },
+    "document": {
+      "en": "The United States and the People’s Republic of China established diplomatic relations on 1 January 1979 and opened embassies on 1 March. Washington ended diplomatic recognition of the Republic of China. The Taiwan Relations Act became law in April, providing for continued unofficial relations with Taiwan.",
+      "zh-HK": "美國與中華人民共和國於1979年1月1日建交，3月1日開設大使館。美國撤銷對中華民國的外交承認。4月《台灣關係法》生效，為美國與台灣維持非官方關係提供法律依據。",
+      "zh-CN": "美国与中华人民共和国于1979年1月1日建交，3月1日开设大使馆。美国撤销对中华民国的外交承认。4月《台湾关系法》生效，为美国与台湾维持非官方关系提供法律依据。"
+    },
+    "citation": {
+      "en": "US Department of State, Office of the Historian, account of China policy under Carter (summary)",
+      "zh-HK": "美國國務院史家辦公室，卡達政府對華政策回顧（撮述）",
+      "zh-CN": "美国国务院史家办公室，卡特政府对华政策回顾（撮述）"
+    },
+    "url": "https://history.state.gov/milestones/1977-1980/china-policy",
+    "parts": [
+      {
+        "question": {
+          "en": "How could NASA present its own role through A? Give one inference and one caution about the photograph’s origin.",
+          "zh-HK": "美國太空總署可透過甲呈現自身甚麼角色？提出一項推論，並就照片來源提出一項保留。",
+          "zh-CN": "美国国家航空航天局可透过甲呈现自身什么角色？提出一项推论，并就照片来源提出一项保留。"
+        },
+        "model": {
+          "en": "The visiting leader stands with hands clasped, facing the speaker amid a crowd. NASA could present its technical staff as intermediaries in the new relationship. As host and producer of the picture, it could select a cordial briefing without recording any restrictions on what the visitors could inspect.",
+          "zh-HK": "來訪領袖站在人群中，雙手交疊，面向講解者。總署可藉此把技術人員塑造成促進兩國新關係的橋樑。總署既是東道主，也是照片提供者，可選取氣氛融洽的場面，省略參觀範圍受到的限制。",
+          "zh-CN": "来访领袖站在人群中，双手交叠，面向讲解者。总署可借此把技术人员塑造成促进两国新关系的桥梁。总署既是东道主，也是照片提供者，可选取气氛融洽的场面，省略参观范围受到的限制。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Cite a visual cue from the encounter.",
+              "zh-HK": "引用會面的一項可見細節。",
+              "zh-CN": "引用会面的一项可见细节。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Infer the role the agency might claim.",
+              "zh-HK": "推斷總署可能強調的角色。",
+              "zh-CN": "推断总署可能强调的角色。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Explain a specific selection effect arising from authorship.",
+              "zh-HK": "解釋拍攝機構的身分如何影響畫面取捨。",
+              "zh-CN": "解释拍摄机构的身份如何影响画面取舍。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Deng went to Houston to secure US recognition.” Test both the timing and the implied purpose against A–C.",
+          "zh-HK": "「鄧小平前往侯斯頓是為了爭取美國承認。」利用甲至丙，分別從時間及目的兩方面檢驗此說。",
+          "zh-CN": "「邓小平前往休斯敦是为了争取美国承认。」利用甲至丙，分别从时间及目的两方面检验此说。"
+        },
+        "model": {
+          "en": "C puts diplomatic recognition on 1 January. The 2 February visit in A came afterwards, although embassies opened only in March. Confusing those two steps reverses cause and effect. In B, Houston was one of several stops involving technology, alongside car and aircraft production, while formal talks took place in Washington. Houston therefore fits a programme of technical contacts following recognition. The itinerary cannot tell us exactly what Deng said in private.",
+          "zh-HK": "丙顯示兩國於1月1日建交。甲所示的2月2日參觀在建交之後，雖然大使館到3月才開設。混淆兩個步驟會倒置因果。乙顯示侯斯頓與汽車、飛機生產基地同屬多個技術考察點，正式會談則在華盛頓進行。因此侯斯頓一站較符合建交後拓展技術交流的安排。行程無法揭示鄧小平私下談話的確切內容。",
+          "zh-CN": "丙显示两国于1月1日建交。甲所示的2月2日参观在建交之后，虽然大使馆到3月才开设。混淆两个步骤会倒置因果。乙显示休斯敦与汽车、飞机生产基地同属多个技术考察点，正式会谈则在华盛顿进行。因此休斯敦一站较符合建交后拓展技术交流的安排。行程无法揭示邓小平私下谈话的确切内容。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Compare A with the two diplomatic milestones in C.",
+              "zh-HK": "以甲對照丙的兩個外交里程碑。",
+              "zh-CN": "以甲对照丙的两个外交里程碑。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Infer a purpose from the contrast between stops in B.",
+              "zh-HK": "比較乙中不同地點的活動以推斷目的。",
+              "zh-CN": "比较乙中不同地点的活动以推断目的。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How far did normalisation with the United States drive China’s opening to the outside world by the early 1980s? Use A–C and your own knowledge.",
+          "zh-HK": "截至1980年代初，中美關係正常化在多大程度上推動了中國對外開放？試據甲至丙及所知作答。",
+          "zh-CN": "截至1980年代初，中美关系正常化在多大程度上推动了中国对外开放？试据甲至丙及所知作答。"
+        },
+        "model": {
+          "en": "Normalisation widened access to American expertise. The embassies in C provided permanent channels through which officials could arrange exchanges. The briefing in A and the factory visits in B show why access mattered. Chinese leaders could investigate techniques used in advanced manufacturing as well as space research. A visit alone, however, establishes neither a purchase nor the adoption of a production method.\n\nThe initiative for reform also came from within China. In December 1978 the Third Plenary Session of the Eleventh Central Committee shifted the emphasis towards economic modernisation. That decision preceded formal recognition in C. In 1980 China established special economic zones including Shenzhen. Local incentives and proximity to Hong Kong helped attract capital and manufacturing expertise from sources well beyond the United States.\n\nThe two processes reinforced each other. Nixon’s 1972 visit had already begun a rapprochement, so some contact preceded the exchange of ambassadors. Conversely, the Taiwan Relations Act in C shows that normalisation left political disagreements unresolved. I would give greater weight to China’s domestic policy choices because they determined where and on what terms foreign contacts could change production.",
+          "zh-HK": "關係正常化擴闊了中國接觸美國專業知識的途徑。丙提及的大使館提供常設渠道，方便官員安排交流。甲的講解和乙的工廠參觀顯示接觸的價值。中國領導人既可考察太空研究，也可了解先進製造技術。不過，參觀本身無法證明中國已購買設備或採用某種生產方法。\n\n改革的動力也來自中國內部。1978年12月，中共十一屆三中全會把工作重點轉向經濟現代化，早於丙所載的正式建交。1980年中國設立深圳等經濟特區。當地優惠政策及毗鄰香港的優勢，有助從美國以外的地方引入資金與生產技術。\n\n兩者互相促進。尼克遜於1972年訪華，已開始改善關係，部分接觸早於互派大使。另一方面，丙所述《台灣關係法》顯示建交後政治分歧仍在。我認為中國本身的政策抉擇較重要，因為這些政策決定對外接觸能在何地、以甚麼條件改變生產方式。",
+          "zh-CN": "关系正常化扩阔了中国接触美国专业知识的途径。丙提及的大使馆提供常设渠道，方便官员安排交流。甲的讲解和乙的工厂参观显示接触的价值。中国领导人既可考察太空研究，也可了解先进制造技术。不过，参观本身无法证明中国已购买设备或采用某种生产方法。\n\n改革的动力也来自中国内部。1978年12月，中共十一届三中全会把工作重点转向经济现代化，早于丙所载的正式建交。1980年中国设立深圳等经济特区。当地优惠政策及毗邻香港的优势，有助从美国以外的地方引入资金与生产技术。\n\n两者互相促进。尼克松于1972年访华，已开始改善关系，部分接触早于互派大使。另一方面，丙所述《台湾关系法》显示建交后政治分歧仍在。我认为中国本身的政策抉择较重要，因为这些政策决定对外接触能在何地、以什么条件改变生产方式。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use A and B to distinguish technical access from proven transfer.",
+              "zh-HK": "據甲、乙區分接觸技術與已證實的技術轉移。",
+              "zh-CN": "据甲、乙区分接触技术与已证实的技术转移。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain how a diplomatic change or continuing dispute in C affected relations.",
+              "zh-HK": "解釋丙的一項外交變化或持續爭議如何影響兩國關係。",
+              "zh-CN": "解释丙的一项外交变化或持续争议如何影响两国关系。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Develop a dated example of domestic reform tied to opening.",
+              "zh-HK": "以有時間根據的國內改革實例說明如何促進開放。",
+              "zh-CN": "以有时间根据的国内改革实例说明如何促进开放。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Compare the explanatory weight of diplomatic access and domestic decisions.",
+              "zh-HK": "比較外交渠道及國內決策對開放的影響力。",
+              "zh-CN": "比较外交渠道及国内决策对开放的影响力。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "growth-visual",
+    "unit": "growth",
+    "grade": "s5",
+    "title": {
+      "en": "Did the bullet train create Japan’s economic miracle?",
+      "zh-HK": "新幹線造就了日本的經濟奇蹟嗎？",
+      "zh-CN": "新干线造就了日本的经济奇迹吗？"
+    },
+    "picture": "visual-growth",
+    "map": "visual-growth",
+    "mapNote": {
+      "en": "Dashes show the high-speed corridor and selected stations in 1964. Niigata is included for comparison. The diagram does not show conventional railways.",
+      "zh-HK": "虛線標示1964年的高速鐵路走廊及部分車站，另標新潟作比較。圖中省略一般鐵路。",
+      "zh-CN": "虚线标示1964年的高速铁路走廊及部分车站，另标新潟作比较。图中省略一般铁路。"
+    },
+    "description": {
+      "en": "A streamlined white and blue train runs below a web of overhead cables. Multi-storey buildings rise immediately behind the tracks.",
+      "zh-HK": "藍白色列車的車頭呈流線形，上方電纜交錯，路軌後方高樓林立。",
+      "zh-CN": "蓝白色列车的车头呈流线形，上方电缆交错，路轨后方高楼林立。"
+    },
+    "document": {
+      "en": "Looking back on the Tokaido Shinkansen, its operator reports approximately seven billion passenger journeys since the opening in 1964. It describes the link between Tokyo, Nagoya and Osaka as an artery supporting Japan’s economic growth. The total includes journeys well beyond the period of rapid growth.",
+      "zh-HK": "東海道新幹線營運商回顧，自1964年通車以來，乘客累計約七十億人次。該公司形容這條連接東京、名古屋和大阪的路線是支撐日本經濟增長的動脈。累計數字包括高速增長期結束後多年的乘客人次。",
+      "zh-CN": "东海道新干线运营商回顾，自1964年通车以来，乘客累计约七十亿人次。该公司形容这条连接东京、名古屋和大阪的路线是支撑日本经济增长的动脉。累计数字包括高速增长期结束后多年的乘客人次。"
+    },
+    "citation": {
+      "en": "Central Japan Railway Company, About the Shinkansen (company retrospective, paraphrased)",
+      "zh-HK": "東海旅客鐵道株式會社，新幹線介紹（公司回顧撮述）",
+      "zh-CN": "东海旅客铁道株式会社，新干线介绍（公司回顾撮述）"
+    },
+    "url": "https://global.jr-central.co.jp/en/company/about_shinkansen/",
+    "parts": [
+      {
+        "question": {
+          "en": "Give two details from A that a publicity designer could combine to associate the railway with modern Japan. Explain the connection.",
+          "zh-HK": "宣傳設計者可把甲中哪兩項細節結合起來，把鐵路與現代日本聯繫起來？解釋兩者的關係。",
+          "zh-CN": "宣传设计者可把甲中哪两项细节结合起来，把铁路与现代日本联系起来？解释两者的关系。"
+        },
+        "model": {
+          "en": "The rounded nose of the train suggests engineering for speed. The dense background of high-rise buildings suggests a concentration of offices and urban activity. Placing both in the same frame allows a designer to present fast travel as the means of keeping a busy modern city working.",
+          "zh-HK": "圓滑的車頭令人聯想到追求速度的工程設計，背景的密集高樓則令人想到辦公室集中、市區活動頻繁。兩者同時入鏡，可使觀者把高速交通視作維持現代繁忙城市運作的工具。",
+          "zh-CN": "圆滑的车头令人联想到追求速度的工程设计，背景的密集高楼则令人想到办公室集中、市区活动频繁。两者同时入镜，可使观者把高速交通视作维持现代繁忙城市运作的工具。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify an engineering feature.",
+              "zh-HK": "指出一項工程特徵。",
+              "zh-CN": "指出一项工程特征。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify a feature of the setting.",
+              "zh-HK": "指出一項周圍環境的特徵。",
+              "zh-CN": "指出一项周围环境的特征。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Explain their combined publicity effect.",
+              "zh-HK": "解釋兩者如何共同產生宣傳效果。",
+              "zh-CN": "解释两者如何共同产生宣传效果。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How representative are A and C of travel across Japan in the 1960s? Use B and distinguish geographical from statistical coverage.",
+          "zh-HK": "甲和丙在多大程度上代表1960年代全日本的出行情況？參考乙，分別考慮地域及統計範圍。",
+          "zh-CN": "甲和丙在多大程度上代表1960年代全日本的出行情况？参考乙，分别考虑地域及统计范围。"
+        },
+        "model": {
+          "en": "In B, Tokyo, where A was taken, sits on a corridor along the Pacific side. Niigata lies outside it. Travellers there might have used conventional services omitted from B. The operator’s seven billion counts journeys over many decades, so regular commuters can appear repeatedly and later journeys swell the total. We would need a breakdown for the 1960s and comparable figures for other regions to generalise about Japanese travellers.",
+          "zh-HK": "乙顯示甲的拍攝地東京位處太平洋沿岸走廊，新潟則在走廊以外。當地乘客可能使用乙省略的一般鐵路。營運商的七十億是數十年的累計人次，經常乘搭的通勤者可重複計算，後期乘客也計算在內。要推論日本人的整體出行情況，還須有1960年代的分項數字和其他地區的可比數據。",
+          "zh-CN": "乙显示甲的拍摄地东京位处太平洋沿岸走廊，新潟则在走廊以外。当地乘客可能使用乙省略的一般铁路。运营商的七十亿是数十年的累计人次，经常乘搭的通勤者可重复计算，后期乘客也计算在内。要推论日本人的整体出行情况，还须有1960年代的分项数字和其他地区的可比数据。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Locate A in B and explain a regional omission.",
+              "zh-HK": "在乙定位甲，解釋遺漏了哪類地區。",
+              "zh-CN": "在乙定位甲，解释遗漏了哪类地区。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain how the unit and period of C affect representativeness.",
+              "zh-HK": "解釋丙的統計單位及涵蓋時期如何影響代表性。",
+              "zh-CN": "解释丙的统计单位及涵盖时期如何影响代表性。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Up to 1973, was high-speed rail more a cause or a consequence of Japan’s rapid growth? Use A–C and your own knowledge.",
+          "zh-HK": "截至1973年，高速鐵路主要是日本經濟高速增長的原因還是結果？試據甲至丙及所知作答。",
+          "zh-CN": "截至1973年，高速铁路主要是日本经济高速增长的原因还是结果？试据甲至丙及所知作答。"
+        },
+        "model": {
+          "en": "The initial line owed more to growth already under way. US procurement during the Korean War stimulated Japanese industry in the early 1950s. Rising output and urban employment put pressure on the conventional Tokaido line well before the 1964 opening in C. B shows a route linking established metropolitan markets. This choice reduced the risk of building an expensive railway where demand might never develop.\n\nOnce running, the railway reinforced growth. The electrified train in A illustrates investment in sophisticated equipment. Faster journeys between the cities in B allowed managers to visit suppliers and return sooner. Moving passengers onto dedicated tracks also released capacity on the older line for freight. These effects could spread beyond ticket sales.\n\nC is useful evidence of sustained demand, but the operator has a commercial interest in crediting its service with national prosperity. Neither the cumulative total nor one Tokyo photograph measures extra output before the oil shock of 1973. Because industrial expansion preceded the railway and helped determine its route, I regard the line primarily as a response that then accelerated activity along a particular corridor.",
+          "zh-HK": "首條新幹線較大程度源於已經開始的增長。1950年代初韓戰期間，美軍特需訂貨刺激日本工業。產量及城市就業增加，早在丙所載的1964年通車前，已為東海道舊線帶來壓力。乙所示路線連接既有的大都會市場，可減低斥巨資在需求未明的地方築路的風險。\n\n通車後，鐵路又推動增長。甲的電氣化列車反映對精密設備的投資。乙中各城市之間的車程縮短，管理人員可更快往返供應商的廠房。客運轉用專線也可騰出舊線運力作貨運用途。效益因而超越車票收益。\n\n丙能反映持續需求，但營運商有商業誘因把國家繁榮歸功於其服務。累計人次和一張東京照片均無法量度1973年石油危機前的額外產量。工業擴張早於新幹線出現，並影響選線，故我認為鐵路主要回應既有需求，其後再加快沿線的經濟活動。",
+          "zh-CN": "首条新干线较大程度源于已经开始的增长。1950年代初朝鲜战争期间，美军特需订单刺激日本工业。产量及城市就业增加，早在丙所载的1964年通车前，已为东海道旧线带来压力。乙所示路线连接既有的大都会市场，可减低斥巨资在需求未明的地方筑路的风险。\n\n通车后，铁路又推动增长。甲的电气化列车反映对精密设备的投资。乙中各城市之间的车程缩短，管理人员可更快往返供应商的厂房。客运转用专线也可腾出旧线运力作货运用途。效益因而超越车票收益。\n\n丙能反映持续需求，但运营商有商业诱因把国家繁荣归功于其服务。累计人次和一张东京照片均无法量度1973年石油危机前的额外产量。工业扩张早于新干线出现，并影响选线，故我认为铁路主要回应既有需求，其后再加快沿线的经济活动。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain an independent source of growth before the line opened.",
+              "zh-HK": "解釋通車前另一項經濟增長動力。",
+              "zh-CN": "解释通车前另一项经济增长动力。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Link the geography in B to prior demand.",
+              "zh-HK": "把乙的路線分布與既有需求聯繫起來。",
+              "zh-CN": "把乙的路线分布与既有需求联系起来。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use A or C to develop a mechanism by which rail could stimulate growth.",
+              "zh-HK": "利用甲或丙闡述鐵路刺激增長的具體途徑。",
+              "zh-CN": "利用甲或丙阐述铁路刺激增长的具体途径。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Evaluate the operator’s evidence when deciding the stronger causal direction.",
+              "zh-HK": "衡量營運商的證據，判斷哪個因果方向較有說服力。",
+              "zh-CN": "衡量运营商的证据，判断哪个因果方向较有说服力。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "july-visual",
+    "unit": "july",
+    "grade": "s5",
+    "title": {
+      "en": "Belgium and Britain’s decision for war",
+      "zh-HK": "比利時與英國參戰的決定",
+      "zh-CN": "比利时与英国参战的决定"
+    },
+    "picture": "visual-july",
+    "map": "visual-july",
+    "mapNote": {
+      "en": "Arrows trace the approximate direction of the German advance through Belgium into France. The marked ports show the two sides of the Channel. No refugee route is plotted.",
+      "zh-HK": "箭嘴概示德軍經比利時進入法國的方向。港口分列海峽兩岸。圖中沒有標示難民路線。",
+      "zh-CN": "箭嘴概示德军经比利时进入法国的方向。港口分列海峡两岸。图中没有标示难民路线。"
+    },
+    "description": {
+      "en": "People walk along a tree-lined road with laden carts, livestock and bicycles. The line continues into the distance.",
+      "zh-HK": "人們帶着滿載物品的馬車、牲畜和單車，沿林蔭大道步行，隊伍延伸至遠處。",
+      "zh-CN": "人们带着满载物品的马车、牲畜和自行车，沿林荫大道步行，队伍延伸至远处。"
+    },
+    "document": {
+      "en": "Grey invoked the 1839 guarantee of Belgian neutrality. He also reported that on the previous day he had assured the French ambassador that the British fleet would protect French coasts or shipping against a German fleet coming through the Channel or North Sea. This assurance depended on parliamentary support and did not itself bind Britain to enter the war.",
+      "zh-HK": "葛雷提及1839年保障比利時中立的條約。他又說，前一天曾向法國大使保證，如德國艦隊經英倫海峽或北海襲擊法國海岸或船隻，英國艦隊會予以保護。此保證須獲國會支持，本身並無約束英國參戰的效力。",
+      "zh-CN": "格雷提及1839年保障比利时中立的条约。他又说，前一天曾向法国大使保证，如德国舰队经英伦海峡或北海袭击法国海岸或船只，英国舰队会予以保护。此保证须获国会支持，本身并无约束英国参战的效力。"
+    },
+    "citation": {
+      "en": "Sir Edward Grey, British Foreign Secretary, House of Commons speech, 3 August 1914 (abridged paraphrase)",
+      "zh-HK": "英國外相葛雷於1914年8月3日在下議院的演說（節錄撮述）",
+      "zh-CN": "英国外相格雷于1914年8月3日在下议院的演说（节录撮述）"
+    },
+    "url": "https://api.parliament.uk/historic-hansard/commons/1914/aug/03/statement-by-sir-edward-grey",
+    "parts": [
+      {
+        "question": {
+          "en": "A newspaper captions A “Belgian families flee towards Britain on 4 August”. Which elements can be retained and which should be removed? Explain.",
+          "zh-HK": "報章為甲配上「8月4日，比利時家庭逃往英國」的圖說。哪些內容可以保留？哪些應刪去？解釋原因。",
+          "zh-CN": "报章为甲配上「8月4日，比利时家庭逃往英国」的图说。哪些内容可以保留？哪些应删去？解释原因。"
+        },
+        "model": {
+          "en": "The record identifies Belgian refugees. Laden carts and livestock suggest households moving with possessions, though relationships cannot be verified. The record gives only the year, so the precise day should go. Neither the road nor its users display a destination. Britain should also be omitted.",
+          "zh-HK": "紀錄確認他們是比利時難民。滿載的車和牲畜顯示可能有住戶攜帶家當遷移，但親屬關係無法核實。紀錄只提供年份，應刪去確實日期。道路和行人都沒有顯示目的地，亦應刪去英國。",
+          "zh-CN": "记录确认他们是比利时难民。满载的车和牲畜显示可能有住户携带家当迁移，但亲属关系无法核实。记录只提供年份，应删去确实日期。道路和行人都没有显示目的地，亦应删去英国。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Support a defensible description with a visible detail.",
+              "zh-HK": "以畫面細節支持可保留的描述。",
+              "zh-CN": "以画面细节支持可保留的描述。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Explain why the day is unverified.",
+              "zh-HK": "解釋日期何以未能核實。",
+              "zh-CN": "解释日期何以未能核实。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Explain why the destination is unverified.",
+              "zh-HK": "解釋目的地何以未能核實。",
+              "zh-CN": "解释目的地何以未能核实。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How does B help explain the assurance in C? Identify one important difference between the threat imagined by Grey and the movement plotted.",
+          "zh-HK": "乙怎樣幫助解釋丙中葛雷的保證？指出他設想的威脅與圖中行動的一項重要差異。",
+          "zh-CN": "乙怎样帮助解释丙中格雷的保证？指出他设想的威胁与图中行动的一项重要差异。"
+        },
+        "model": {
+          "en": "Dover and Calais face each other across a narrow stretch of water. German naval action against the nearby French coast could therefore also threaten approaches to British ports. That helps explain the offer of fleet protection. Yet B traces a land advance through Liège and Brussels towards France. It cannot establish that German ships entered the Channel or that the condition in Grey’s assurance was fulfilled.",
+          "zh-HK": "多佛和加來隔着狹窄水道相望。德國海軍若襲擊附近的法國海岸，也可能威脅英國港口的進出航道，故英國願提供艦隊保護。然而，乙標示的是經列日、布魯塞爾向法國推進的陸路攻勢，無法證明德艦已進入海峽，或葛雷保證中所列的條件已經出現。",
+          "zh-CN": "多弗和加来隔着狭窄水道相望。德国海军若袭击附近的法国海岸，也可能威胁英国港口的进出航道，故英国愿提供舰队保护。然而，乙标示的是经列日、布鲁塞尔向法国推进的陆路攻势，无法证明德舰已进入海峡，或格雷保证中所列的条件已经出现。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use the position of two ports to explain a shared strategic interest.",
+              "zh-HK": "利用兩港位置解釋共同的戰略利益。",
+              "zh-CN": "利用两港位置解释共同的战略利益。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Distinguish the sea contingency in C from the land advance in B.",
+              "zh-HK": "區分丙中假設的海上威脅與乙中的陸路進軍。",
+              "zh-CN": "区分丙中假设的海上威胁与乙中的陆路进军。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was defending Belgian neutrality the decisive reason Britain entered the war on 4 August 1914? Use A–C and your own knowledge.",
+          "zh-HK": "維護比利時中立是否英國於1914年8月4日參戰的決定性原因？試據甲至丙及所知作答。",
+          "zh-CN": "维护比利时中立是否英国于1914年8月4日参战的决定性原因？试据甲至丙及所知作答。"
+        },
+        "model": {
+          "en": "Belgian neutrality was decisive for the timing and public justification of entry. Germany demanded passage through Belgium on 2 August. Belgium refused and German troops crossed the frontier on 4 August. The guarantee invoked in C then gave Britain a specific ground for its ultimatum. When no satisfactory reply came, Britain entered the war that evening.\n\nBritain already had reasons to prevent France’s defeat. The Entente Cordiale of 1904 had eased colonial disputes and subsequent naval arrangements left France concentrating much of its fleet in the Mediterranean. Grey’s conditional assurance on 2 August preceded the invasion. B explains why a hostile power dominating the opposite coast mattered to Britain even in the absence of a treaty guarantee.\n\nThe refugees in A could strengthen later public sympathy. Without an exact date or evidence of British circulation the photograph cannot explain the Cabinet’s decision. Grey himself was persuading Parliament, so his appeal to honour may emphasise the most persuasive argument. On balance the Belgian breach converted an existing strategic interest into an immediate and politically defensible reason to fight.",
+          "zh-HK": "維護比利時中立對參戰時間及向公眾解釋參戰理由起決定作用。德國於8月2日要求借道比利時，遭拒後於8月4日越境。丙提及的中立保證遂為英國發出最後通牒提供具體理據。德國未作滿意答覆，英國當晚參戰。\n\n英國本已有理由阻止法國戰敗。1904年《英法協約》緩和殖民地爭端，隨後的海軍安排使法國把大批艦隻集中在地中海。葛雷在8月2日作出的有條件保證早於入侵。乙說明即使沒有條約保證，敵國控制海峽對岸也會威脅英國。\n\n甲的難民景象可加深公眾其後的同情，但沒有確實日期及照片在英國流傳的證據，便無法用以解釋內閣的決定。葛雷本人正游說國會，訴諸道義或因這最能說服議員。總括而言，比利時中立遭破壞，把既有的戰略利益轉化為迫切而在政治上站得住腳的參戰理由。",
+          "zh-CN": "维护比利时中立对参战时间及向公众解释参战理由起决定作用。德国于8月2日要求借道比利时，遭拒后于8月4日越境。丙提及的中立保证遂为英国发出最后通牒提供具体理据。德国未作满意答复，英国当晚参战。\n\n英国本已有理由阻止法国战败。1904年《英法协约》缓和殖民地争端，随后的海军安排使法国把大批舰只集中在地中海。格雷在8月2日作出的有条件保证早于入侵。乙说明即使没有条约保证，敌国控制海峡对岸也会威胁英国。\n\n甲的难民景象可加深公众其后的同情，但没有确实日期及照片在英国流传的证据，便无法用以解释内阁的决定。格雷本人正游说国会，诉诸道义或因这最能说服议员。总括而言，比利时中立遭破坏，把既有的战略利益转化为迫切而在政治上站得住脚的参战理由。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Establish the sequence connecting the guarantee in C with entry.",
+              "zh-HK": "交代由丙的中立保證到參戰的事件次序及關係。",
+              "zh-CN": "交代由丙的中立保证到参战的事件次序及关系。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Develop an earlier strategic motive using B and outside knowledge.",
+              "zh-HK": "結合乙與所知，闡述早已存在的戰略動機。",
+              "zh-CN": "结合乙与所知，阐述早已存在的战略动机。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Assess the timing of A and the persuasive purpose of C.",
+              "zh-HK": "評估甲的時間局限及丙的游說目的。",
+              "zh-CN": "评估甲的时间局限及丙的游说目的。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Distinguish an immediate trigger from a longer-term motive in the verdict.",
+              "zh-HK": "作結論時區分直接導火線與長遠動機。",
+              "zh-CN": "作结论时区分直接导火线与长远动机。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "versailles-visual",
+    "unit": "versailles",
+    "grade": "s5",
+    "title": {
+      "en": "Could sanctions have stopped Mussolini?",
+      "zh-HK": "制裁能否阻止墨索里尼？",
+      "zh-CN": "制裁能否阻止墨索里尼？"
+    },
+    "picture": "visual-versailles",
+    "map": "visual-versailles",
+    "mapNote": {
+      "en": "Dashes indicate sea access from the Mediterranean via Suez to the ports of Massawa in Italian Eritrea and Mogadishu in Italian Somaliland. Arrows show the two axes of invasion.",
+      "zh-HK": "虛線表示從地中海經蘇彝士前往意屬厄立特里亞馬薩瓦港及意屬索馬里摩加迪沙港的海路。箭嘴表示兩路入侵方向。",
+      "zh-CN": "虚线表示从地中海经苏伊士前往意属厄立特里亚马萨瓦港及意属索马里摩加迪沙港的海路。箭嘴表示两路入侵方向。"
+    },
+    "description": {
+      "en": "Armed men on foot cross open ground alongside several motor vehicles. More troops stretch across the slope in the background.",
+      "zh-HK": "持槍士兵徒步穿過開闊地，旁邊有數輛汽車，遠處斜坡上還有大批部隊。",
+      "zh-CN": "持枪士兵徒步穿过开阔地，旁边有数辆汽车，远处斜坡上还有大批部队。"
+    },
+    "document": {
+      "en": "When a member resorted to war in breach of Articles 12, 13 or 15, other members undertook to sever trade and financial relations immediately. The Council would recommend what military, naval or air forces members should contribute to uphold the Covenant.",
+      "zh-HK": "如會員國違反第12、13或15條而訴諸戰爭，其他會員國承諾立即斷絕與該國的貿易及金融關係。行政院會建議各會員國應派出多少陸海空軍以維護盟約。",
+      "zh-CN": "如会员国违反第12、13或15条而诉诸战争，其他会员国承诺立即断绝与该国的贸易及金融关系。理事会会建议各会员国应派出多少陆海空军以维护盟约。"
+    },
+    "citation": {
+      "en": "Covenant of the League of Nations, Article 16, first two paragraphs (abridged paraphrase)",
+      "zh-HK": "《國際聯盟盟約》第16條首兩段（節錄撮述）",
+      "zh-CN": "《国际联盟盟约》第16条首两段（节录撮述）"
+    },
+    "url": "https://avalon.law.yale.edu/20th_century/leagcov.asp",
+    "parts": [
+      {
+        "question": {
+          "en": "What kind of embargo does A suggest might disrupt the advance? Explain both its potential and a limit to the inference.",
+          "zh-HK": "從甲推斷哪一類禁運可能妨礙進軍。解釋其潛在作用及此推論的一項局限。",
+          "zh-CN": "从甲推断哪一类禁运可能妨碍进军。解释其潜在作用及此推论的一项局限。"
+        },
+        "model": {
+          "en": "An oil embargo could immobilise the trucks visible among the troops, slowing deliveries of food and ammunition. Many soldiers are walking, however. The view cannot establish what share of transport depended on fuel, or how much the army had already stockpiled.",
+          "zh-HK": "禁止輸出石油可使士兵旁的貨車無法行駛，拖慢糧食和彈藥運送。不過，許多士兵正徒步前進。單憑畫面無法判斷運輸多大程度依賴燃油，也無法得知軍隊已有多少儲備。",
+          "zh-CN": "禁止输出石油可使士兵旁的货车无法行驶，拖慢粮食和弹药运送。不过，许多士兵正徒步前进。单凭画面无法判断运输多大程度依赖燃油，也无法得知军队已有多少储备。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify a plausible embargo from visible equipment.",
+              "zh-HK": "據可見裝備提出合理的禁運項目。",
+              "zh-CN": "据可见装备提出合理的禁运项目。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Explain a specific supply consequence.",
+              "zh-HK": "解釋對補給的具體影響。",
+              "zh-CN": "解释对补给的具体影响。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify what the photograph cannot establish about dependence.",
+              "zh-HK": "指出照片無法確定的依賴程度。",
+              "zh-CN": "指出照片无法确定的依赖程度。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Why would closing the Suez Canal have involved a different decision from suspending trade? Use both B and the language of C.",
+          "zh-HK": "為何封鎖蘇彝士運河與中止貿易涉及不同的決定？試據乙和丙的措辭解釋。",
+          "zh-CN": "为何封锁苏伊士运河与中止贸易涉及不同的决定？试据乙和丙的措辞解释。"
+        },
+        "model": {
+          "en": "C describes severing trade as an immediate undertaking. On military contributions the Council could recommend action, leaving governments to supply forces. In B the routes to Massawa and Mogadishu share a passage through Suez. Denying passage to Italian transports could thus hit both fronts, but stopping ships against resistance might require naval enforcement. The trade clause by itself says nothing explicit about forcibly closing this international waterway.",
+          "zh-HK": "丙把斷絕貿易列為即時履行的承諾。至於軍事行動，行政院可提出建議，實際派兵則有賴各國政府。乙中通往馬薩瓦和摩加迪沙的海路均經蘇彝士。拒絕意大利運輸船通過可打擊兩條戰線，但若船隻反抗，可能要動用海軍執行。貿易條文本身沒有明文要求以武力封閉這條國際水道。",
+          "zh-CN": "丙把断绝贸易列为即时履行的承诺。至于军事行动，理事会可提出建议，实际派兵则有赖各国政府。乙中通往马萨瓦和摩加迪沙的海路均经苏伊士。拒绝意大利运输船通过可打击两条战线，但若船只反抗，可能要动用海军执行。贸易条文本身没有明文要求以武力封闭这条国际水道。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Compare the different obligations expressed in C.",
+              "zh-HK": "比較丙所述兩類義務的差異。",
+              "zh-CN": "比较丙所述两类义务的差异。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use the common passage in B to explain both leverage and risk.",
+              "zh-HK": "利用乙的共同通道解釋施壓作用與風險。",
+              "zh-CN": "利用乙的共同通道解释施压作用与风险。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Was the League’s failure over Ethiopia in 1935–1936 due more to members’ choices or to weaknesses in collective security itself? Use A–C and your own knowledge.",
+          "zh-HK": "1935至1936年間，國聯未能處理埃塞俄比亞危機，主要源於會員國的抉擇，還是集體安全制度本身的弱點？試據甲至丙及所知作答。",
+          "zh-CN": "1935至1936年间，国联未能处理埃塞俄比亚危机，主要源于会员国的抉择，还是集体安全制度本身的弱点？试据甲至丙及所知作答。"
+        },
+        "model": {
+          "en": "The League possessed economic tools which its leading members used selectively. C envisaged a sweeping break in trade, yet the sanctions introduced in November 1935 omitted oil. A illustrates one likely cost to an army using motor vehicles if fuel became scarce. It cannot prove that stocks would have run out before victory.\n\nB suggests a second opportunity. Keeping Suez open preserved the short Mediterranean route to both Italian colonies. Britain and France feared confrontation with Mussolini while Germany was rearming. The Hoare–Laval proposals of December 1935, which would have conceded much Ethiopian territory to Italy, reveal their willingness to pursue compromise even after sanctions began.\n\nInstitutional limits made caution easier. The League had no standing force to implement recommendations under C. The United States, a potential oil supplier, was outside the League, and Italy could seek alternatives. Tighter controls therefore offered no certainty of success. Even so, the choice to leave major channels open while Italy advanced to Addis Ababa in May 1936 explains more directly why the measures actually tried exerted too little pressure.",
+          "zh-HK": "國聯有經濟手段，主要會員國卻選擇性地運用。丙設想廣泛斷絕貿易，但1935年11月實施的制裁沒有包括石油。甲說明使用汽車的軍隊在燃料短缺時可能面對的困難，卻不能證明勝利前儲備必會耗盡。\n\n乙顯示另一個機會。蘇彝士運河保持開放，意大利仍可經地中海捷徑通往兩處殖民地。德國正重整軍備，英法害怕與墨索里尼衝突。1935年12月的賀爾－賴伐爾方案擬把大片埃塞俄比亞領土讓給意大利，顯示兩國即使已開始制裁，仍願妥協。\n\n制度限制使各國更容易採取保守態度。國聯沒有常備軍執行丙所述的建議，可能供油的美國又非會員國，意大利可另覓供應。因此加強管制也未必成功。儘管如此，意軍在1936年5月攻抵亞的斯亞貝巴前，各國選擇維持主要供應渠道暢通，更直接解釋了實際措施為何未能施加足夠壓力。",
+          "zh-CN": "国联有经济手段，主要会员国却选择性地运用。丙设想广泛断绝贸易，但1935年11月实施的制裁没有包括石油。甲说明使用汽车的军队在燃料短缺时可能面对的困难，却不能证明胜利前储备必会耗尽。\n\n乙显示另一个机会。苏伊士运河保持开放，意大利仍可经地中海捷径通往两处殖民地。德国正重整军备，英法害怕与墨索里尼冲突。1935年12月的霍尔－赖伐尔方案拟把大片埃塞俄比亚领土让给意大利，显示两国即使已开始制裁，仍愿妥协。\n\n制度限制使各国更容易采取保守态度。国联没有常备军执行丙所述的建议，可能供油的美国又非会员国，意大利可另觅供应。因此加强管制也未必成功。尽管如此，意军在1936年5月攻抵亚的斯亚贝巴前，各国选择维持主要供应渠道畅通，更直接解释了实际措施为何未能施加足够压力。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Test the trade commitment against sanctions actually imposed and evidence in A.",
+              "zh-HK": "對照貿易承諾、實際制裁和甲的證據。",
+              "zh-CN": "对照贸易承诺、实际制裁和甲的证据。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Link B to a specific diplomatic calculation by Britain or France.",
+              "zh-HK": "把乙與英國或法國的具體外交考慮聯繫起來。",
+              "zh-CN": "把乙与英国或法国的具体外交考虑联系起来。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain a structural limit on enforcement with C and relevant knowledge.",
+              "zh-HK": "利用丙及所知解釋執行制裁的一項制度限制。",
+              "zh-CN": "利用丙及所知解释执行制裁的一项制度限制。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Weigh responsibility without assuming a hypothetical embargo must succeed.",
+              "zh-HK": "衡量責任，避免假定禁運必然奏效。",
+              "zh-CN": "衡量责任，避免假定禁运必然奏效。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wars-visual",
+    "unit": "wars",
+    "grade": "s5",
+    "title": {
+      "en": "Supplying Normandy after D-Day",
+      "zh-HK": "登陸日後如何補給諾曼第？",
+      "zh-CN": "登陆日后如何补给诺曼第？"
+    },
+    "picture": "visual-wars",
+    "map": "visual-wars",
+    "mapNote": {
+      "en": "Arrows show the general direction of the Channel crossings. The two marked beach sites received artificial harbours. Cherbourg was a permanent port. Arrows omit exact convoy tracks.",
+      "zh-HK": "箭嘴概示橫渡海峽的方向，並非船隊的實際航線。標出的兩處灘頭設有人造港，瑟堡則是原有港口。",
+      "zh-CN": "箭嘴概示横渡海峡的方向，并非船队的实际航线。标出的两处滩头设有人造港，瑟堡则是原有港口。"
+    },
+    "description": {
+      "en": "Long narrow structures extend from the shore towards a line of platforms. Farther out, a separate barrier curves round the anchorage.",
+      "zh-HK": "狹長結構從岸邊伸向一列平台，更遠處另有一道屏障環繞錨地。",
+      "zh-CN": "狭长结构从岸边伸向一列平台，更远处另有一道屏障环绕锚地。"
+    },
+    "document": {
+      "en": "On 6 June 1944 naval forces landed over 132,000 ground troops on Normandy’s beaches. The Royal Navy guarded daily convoys during the build-up. From D-Day through 30 June Allied navies landed over 850,000 men, 148,000 vehicles and 570,000 tons of stores across the beaches.",
+      "zh-HK": "1944年6月6日，海軍把逾132,000名地面部隊官兵送上諾曼第各灘頭。其後英國皇家海軍每天護送船隊。由登陸日至6月30日，盟國海軍合共在各灘頭運送逾850,000人、148,000輛車及570,000噸物資登岸。",
+      "zh-CN": "1944年6月6日，海军把逾132,000名地面部队官兵送上诺曼第各滩头。其后英国皇家海军每天护送船队。由登陆日至6月30日，盟国海军合共在各滩头运送逾850,000人、148,000辆车及570,000吨物资登岸。"
+    },
+    "citation": {
+      "en": "Imperial War Museums, How D-Day Was Fought From the Sea (figures and summary)",
+      "zh-HK": "帝國戰爭博物館，從海上看登陸日的作戰（數字及撮述）",
+      "zh-CN": "帝国战争博物馆，从海上看登陆日的作战（数字及撮述）"
+    },
+    "url": "https://www.iwm.org.uk/history/how-d-day-was-fought-from-the-sea",
+    "parts": [
+      {
+        "question": {
+          "en": "Identify two separate features in A and explain how they worked together to unload ships.",
+          "zh-HK": "辨認甲中兩項分開的設施，解釋它們怎樣配合卸貨。",
+          "zh-CN": "辨认甲中两项分开的设施，解释它们怎样配合卸货。"
+        },
+        "model": {
+          "en": "An outer line partly encloses the ships, suggesting a breakwater sheltering the water behind it. Long piers or roadways reach the unloading platforms from the beach. A vessel could discharge in calmer, deeper water and vehicles could carry its cargo ashore without waiting for it to beach.",
+          "zh-HK": "外圍一道屏障半包圍船隻，應是保護內側水面的防波堤。長棧橋或車道從海灘伸至卸貨平台。船隻可在較深而平靜的水域卸貨，再由車輛把貨物運上岸，毋須等船隻搶灘。",
+          "zh-CN": "外围一道屏障半包围船只，应是保护内侧水面的防波堤。长栈桥或车道从海滩伸至卸货平台。船只可在较深而平静的水域卸货，再由车辆把货物运上岸，毋须等船只抢滩。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Locate the outer barrier.",
+              "zh-HK": "指出外圍屏障的位置。",
+              "zh-CN": "指出外围屏障的位置。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify the shore connection.",
+              "zh-HK": "辨別連接陸地的設施。",
+              "zh-CN": "辨别连接陆地的设施。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Explain how shelter and access combined.",
+              "zh-HK": "解釋掩護水面和連接陸地如何配合。",
+              "zh-CN": "解释掩护水面和连接陆地如何配合。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "A pupil adds 132,000 to 850,000 and credits Mulberry B with the result. Explain two independent errors using A–C.",
+          "zh-HK": "一名學生把132,000與850,000相加，並把所得人數全歸功於「桑樹乙」港。利用甲至丙解釋兩項互相獨立的錯誤。",
+          "zh-CN": "一名学生把132,000与850,000相加，并把所得人数全归功于「桑树乙」港。利用甲至丙解释两项互相独立的错误。"
+        },
+        "model": {
+          "en": "The interval in C starts on D-Day, so the men landed on 6 June already fall within the larger figure. Adding them counts the first day twice, and both numbers are lower bounds. C also combines several beaches. B marks two artificial harbour sites, while A shows only Arromanches in October. Neither the map nor the later photograph allocates any particular share of June’s landings to that harbour.",
+          "zh-HK": "丙的統計由登陸日起計，6月6日上岸的官兵已包括在較大的數字內，相加會重複計算首日人數，而且兩數均只是下限。丙也合計了多個灘頭。乙標出兩處人造港，甲則只顯示10月的阿羅芒什。地圖和事後照片都無法分辨6月有多少人經該港登岸。",
+          "zh-CN": "丙的统计由登陆日起计，6月6日上岸的官兵已包括在较大的数字内，相加会重复计算首日人数，而且两数均只是下限。丙也合计了多个滩头。乙标出两处人造港，甲则只显示10月的阿罗芒什。地图和事后照片都无法分辨6月有多少人经该港登岸。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain the overlapping dates and consequent double count.",
+              "zh-HK": "解釋日期重疊如何導致重複計算。",
+              "zh-CN": "解释日期重叠如何导致重复计算。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Contrast the coverage of C with the place and date of A using B.",
+              "zh-HK": "借助乙，對照丙的涵蓋範圍與甲的地點及日期。",
+              "zh-CN": "借助乙，对照丙的涵盖范围与甲的地点及日期。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“To sustain the Normandy beachhead in June 1944, artificial harbours mattered more than control of the sea.” How far do you agree? Use A–C and your own knowledge.",
+          "zh-HK": "「要在1944年6月鞏固諾曼第灘頭陣地，人造港比制海權更重要。」你在多大程度上同意？試據甲至丙及所知作答。",
+          "zh-CN": "「要在1944年6月巩固诺曼第滩头阵地，人造港比制海权更重要。」你在多大程度上同意？试据甲至丙及所知作答。"
+        },
+        "model": {
+          "en": "Artificial harbours addressed a serious local problem. B places the permanent port of Cherbourg west of the marked beaches. It remained in German hands until late June and demolition delayed its use. The shelter and roadways visible in A show how the Allies could unload heavy vehicles without first capturing an intact port. The October photograph alone cannot establish June throughput.\n\nThe storm beginning on 19 June exposed the limits of that solution. The American harbour off Omaha was wrecked, while the British installation at Arromanches was repaired. Landing craft continued to discharge over open beaches when conditions allowed. The large totals in C therefore reflect several ways of getting ashore.\n\nAll these methods depended on ships reaching the French coast repeatedly. Minesweepers opened lanes and escorts guarded the daily convoys described in C. Without those crossings even a perfectly functioning pier could not replenish ammunition or replace vehicles. Sea control could not prevent storm damage, but it sustained every route across the Channel in B. I therefore rank it above a valuable facility which had partial substitutes.",
+          "zh-HK": "人造港解決了灘頭的一大困難。乙顯示原有港口瑟堡位於圖中灘頭以西，至6月底才脫離德軍控制，港口遭破壞又延誤啟用。甲所見的掩護設施和車道，顯示盟軍毋須先奪取完整港口便可卸下重型車輛。不過，單憑10月的照片無法確定6月的吞吐量。\n\n6月19日開始的風暴暴露此方案的局限。奧馬哈灘外的美軍人造港被毀，阿羅芒什的英軍設施則獲修復。情況許可時，登陸艇仍可直接在海灘卸貨。因此丙的龐大總數包括多種登岸方式。\n\n各種方式都有賴船隻反覆抵達法國海岸。掃雷艦開闢航道，護航艦保護丙所述的每日船隊。若船隻無法渡海，碼頭即使運作完善，也不能補充彈藥或替換車輛。制海權無法阻止風暴破壞，卻維繫乙中每條橫渡海峽的路線。人造港雖有價值，仍有部分替代方法，故我認為制海權更重要。",
+          "zh-CN": "人造港解决了滩头的一大困难。乙显示原有港口瑟堡位于图中滩头以西，至6月底才脱离德军控制，港口遭破坏又延误启用。甲所见的掩护设施和车道，显示盟军毋须先夺取完整港口便可卸下重型车辆。不过，单凭10月的照片无法确定6月的吞吐量。\n\n6月19日开始的风暴暴露此方案的局限。奥马哈滩外的美军人造港被毁，阿罗芒什的英军设施则获修复。情况许可时，登陆艇仍可直接在海滩卸货。因此丙的庞大总数包括多种登岸方式。\n\n各种方式都有赖船只反复抵达法国海岸。扫雷舰开辟航道，护航舰保护丙所述的每日船队。若船只无法渡海，码头即使运作完善，也不能补充弹药或替换车辆。制海权无法阻止风暴破坏，却维系乙中每条横渡海峡的路线。人造港虽有价值，仍有部分替代方法，故我认为制海权更重要。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use A and B to explain the problem before Cherbourg was usable.",
+              "zh-HK": "利用甲、乙解釋瑟堡可供使用前的困難。",
+              "zh-CN": "利用甲、乙解释瑟堡可供使用前的困难。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain what the storm or open-beach operations reveal about alternatives.",
+              "zh-HK": "解釋風暴或海灘卸貨反映有哪些替代方法。",
+              "zh-CN": "解释风暴或海滩卸货反映有哪些替代方法。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Connect an operation at sea to the continuing supply needs in C.",
+              "zh-HK": "把一項海上行動與丙反映的持續補給需要聯繫起來。",
+              "zh-CN": "把一项海上行动与丙反映的持续补给需要联系起来。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Compare the dependence of different landing methods on each factor.",
+              "zh-HK": "比較各種登岸方式對兩項因素的依賴程度。",
+              "zh-CN": "比较各种登岸方式对两项因素的依赖程度。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cuba-visual",
+    "unit": "cuba",
+    "grade": "s6",
+    "title": {
+      "en": "What did Inchon decide?",
+      "zh-HK": "仁川登陸決定了甚麼？",
+      "zh-CN": "仁川登陆决定了什么？"
+    },
+    "picture": "visual-cuba",
+    "map": "visual-cuba",
+    "mapNote": {
+      "en": "Arrows indicate the North Korean advance in summer. Dashes show the sea approach to Inchon in September. Dates for Seoul refer to its fall and subsequent recovery by UN and South Korean forces.",
+      "zh-HK": "箭嘴概示北韓軍隊夏季南下方向，虛線為9月仁川登陸的海上進路。漢城的日期指失守及其後由聯合國軍和南韓軍隊收復的時間。",
+      "zh-CN": "箭嘴概示朝鲜军队夏季南下方向，虚线为9月仁川登陆的海上进路。汉城的日期指失守及其后由联合国军和韩国军队收复的时间。"
+    },
+    "description": {
+      "en": "Small craft leave several trails in the water between a large warship and a smoke-covered waterfront. The view is from above.",
+      "zh-HK": "從空中俯瞰，數艘小艇在大型軍艦與濃煙籠罩的岸邊之間留下多道航跡。",
+      "zh-CN": "从空中俯瞰，数艘小艇在大型军舰与浓烟笼罩的岸边之间留下多道航迹。"
+    },
+    "document": {
+      "en": "At 10 a.m. a party left by road to follow the South Korean government south. Muccio remained at defence headquarters and planned to leave at 3 p.m., possibly continuing to Taejon after dark if conditions worsened. If air evacuation failed, up to 150 could travel by road.",
+      "zh-HK": "上午10時，一批人乘車跟隨南韓政府南撤。穆喬仍在國防總部，計劃下午3時離開。如局勢惡化，或會入夜後繼續前往大田。若空運撤離失敗，最多可安排150人循陸路離開。",
+      "zh-CN": "上午10时，一批人乘车跟随韩国政府南撤。穆乔仍在国防总部，计划下午3时离开。如局势恶化，或会入夜后继续前往大田。若空运撤离失败，最多可安排150人循陆路离开。"
+    },
+    "citation": {
+      "en": "US Ambassador John Muccio to the Secretary of State, Seoul, 27 June 1950, FRUS, vol. VII, document 107 (telegram summarised)",
+      "zh-HK": "美國大使穆喬由漢城致國務卿的電報，1950年6月27日，《美國外交文件》第七卷文件107（撮述）",
+      "zh-CN": "美国大使穆乔由汉城致国务卿的电报，1950年6月27日，《美国外交文件》第七卷文件107（撮述）"
+    },
+    "url": "https://history.state.gov/historicaldocuments/frus1950v07/d107",
+    "parts": [
+      {
+        "question": {
+          "en": "Does C warrant the headline “150 escape Seoul by road as US ambassador flees”? Distinguish three levels of certainty.",
+          "zh-HK": "「美國大使逃離漢城，150人乘車脫險」這標題是否有丙的支持？區分三種確定程度。",
+          "zh-CN": "「美国大使逃离汉城，150人乘车脱险」这标题是否有丙的支持？区分三种确定程度。"
+        },
+        "model": {
+          "en": "Only one departure is confirmed. A party left at 10 a.m. The ambassador was still at headquarters and his 3 p.m. departure was a plan. The 150 refers to maximum capacity in a contingency if the airlift failed. The message confirms neither that failure nor arrival at safety.",
+          "zh-HK": "電報只證實上午10時有一批人離開。大使仍在總部，下午3時離開只是計劃。150人是空運失敗時後備方案的最高運載人數。電報既沒有證實空運失敗，也沒有證實眾人安全抵達。",
+          "zh-CN": "电报只证实上午10时有一批人离开。大使仍在总部，下午3时离开只是计划。150人是空运失败时后备方案的最高运载人数。电报既没有证实空运失败，也没有证实众人安全抵达。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify the completed movement.",
+              "zh-HK": "辨別已完成的行動。",
+              "zh-CN": "辨别已完成的行动。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Distinguish the ambassador’s intention.",
+              "zh-HK": "辨別大使的意向。",
+              "zh-CN": "辨别大使的意向。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Interpret 150 as a conditional maximum.",
+              "zh-HK": "說明150是有條件的上限。",
+              "zh-CN": "说明150是有条件的上限。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How does the location in B change the military significance of the activity visible in A? Explain two distinct advantages.",
+          "zh-HK": "乙所示的地點如何影響甲中行動的軍事意義？解釋兩項不同的優勢。",
+          "zh-CN": "乙所示的地点如何影响甲中行动的军事意义？解释两项不同的优势。"
+        },
+        "model": {
+          "en": "A shows craft approaching by sea. B places Inchon on the west coast far behind the North Korean forces that had advanced towards Pusan. A landing there could threaten the supply routes of troops fighting in the south. Inchon was also close to Seoul. Once ashore, forces had a short approach to the capital, allowing them to recover a major communications centre and restore government authority. The photograph alone cannot confirm either result.",
+          "zh-HK": "甲顯示小艇從海路靠岸。乙顯示仁川位於西岸，遠在向釜山推進的北韓軍隊後方。從該處登陸可威脅在南部作戰的部隊的補給線。仁川又靠近漢城，登岸後部隊可沿較短路線攻向首都，收復交通樞紐和恢復政府管治。單憑照片不能確認兩項結果。",
+          "zh-CN": "甲显示小艇从海路靠岸。乙显示仁川位于西岸，远在向釜山推进的朝鲜军队后方。从该处登陆可威胁在南部作战的部队的补给线。仁川又靠近汉城，登岸后部队可沿较短路线攻向首都，收复交通枢纽和恢复政府管治。单凭照片不能确认两项结果。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Connect the approach in A to the exposed rear of the southern advance in B.",
+              "zh-HK": "把甲的進路與乙中南下部隊暴露的後方聯繫起來。",
+              "zh-CN": "把甲的进路与乙中南下部队暴露的后方联系起来。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain a separate advantage arising from proximity to Seoul.",
+              "zh-HK": "解釋接近漢城帶來的另一項優勢。",
+              "zh-CN": "解释接近汉城带来的另一项优势。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Inchon decided the outcome of the Korean War.” Assess the claim across the period 1950–1953 using A–C and your own knowledge.",
+          "zh-HK": "「仁川登陸決定了韓戰的結局。」試據甲至丙及所知，就1950至1953年的戰局評析此說。",
+          "zh-CN": "「仁川登陆决定了朝鲜战争的结局。」试据甲至丙及所知，就1950至1953年的战局评析此说。"
+        },
+        "model": {
+          "en": "Inchon helped decide whether South Korea could survive the initial attack. The preparations to leave Seoul in C show how threatened the government was in June. By September the defenders had held a perimeter around Pusan. The landing seen in A, coupled with a breakout from the south, exposed North Korean forces to attack from two directions. Seoul was recovered that month as B indicates.\n\nThat reversal required other decisions. Security Council resolutions in June called for withdrawal and recommended assistance to South Korea. US intervention brought naval and air power, while the defence of Pusan kept a base for reinforcements. Had the perimeter collapsed, the landing force would have lacked a complementary offensive from the south.\n\nThe final division owed much to events outside B’s time span. UN forces advanced north of the 38th parallel, prompting Chinese intervention later in 1950. The front eventually stabilised near the old dividing line. Negotiations produced an armistice in July 1953 with neither side unifying Korea. Inchon reversed the summer offensive, but the entry of another major power helped determine the limits of that success.",
+          "zh-HK": "仁川登陸對南韓能否抵擋最初的進攻十分關鍵。丙中撤離漢城的準備反映6月政府面臨的威脅。至9月，守軍已守住釜山一帶的防線。甲所示登陸配合南部突圍，使北韓軍隊面對兩面夾擊。乙顯示漢城於該月收復。\n\n逆轉戰局也有賴其他決定。聯合國安理會在6月通過決議，要求撤軍並建議援助南韓。美國介入帶來海空力量，守住釜山則保留了增援基地。若防線崩潰，登陸部隊便缺少來自南方的配合攻勢。\n\n最終分裂的局面很大程度源於乙所涵蓋時期以後的事件。聯合國軍越過三八線北上，促使中國在1950年稍後參戰。戰線最終在舊分界線附近穩定下來。談判促成1953年7月停戰，雙方均未能統一朝鮮半島。仁川登陸扭轉夏季戰局，但另一大國介入限制了這場勝利的成果。",
+          "zh-CN": "仁川登陆对韩国能否抵挡最初的进攻十分关键。丙中撤离汉城的准备反映6月政府面临的威胁。至9月，守军已守住釜山一带的防线。甲所示登陆配合南部突围，使朝鲜军队面对两面夹击。乙显示汉城于该月收复。\n\n逆转战局也有赖其他决定。联合国安理会在6月通过决议，要求撤军并建议援助韩国。美国介入带来海空力量，守住釜山则保留了增援基地。若防线崩溃，登陆部队便缺少来自南方的配合攻势。\n\n最终分裂的局面很大程度源于乙所涵盖时期以后的事件。联合国军越过三八线北上，促使中国在1950年稍后参战。战线最终在旧分界线附近稳定下来。谈判促成1953年7月停战，双方均未能统一朝鲜半岛。仁川登陆扭转夏季战局，但另一大国介入限制了这场胜利的成果。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use C and the change shown by A and B to establish a reversal.",
+              "zh-HK": "結合丙與甲、乙所示變化說明戰局逆轉。",
+              "zh-CN": "结合丙与甲、乙所示变化说明战局逆转。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain a condition that made the counter-offensive possible.",
+              "zh-HK": "解釋使反攻成為可能的一項條件。",
+              "zh-CN": "解释使反攻成为可能的一项条件。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Trace a later development through to the armistice.",
+              "zh-HK": "追溯其後一項發展如何影響停戰局面。",
+              "zh-CN": "追溯其后一项发展如何影响停战局面。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Weigh a campaign turning point against the ultimate outcome.",
+              "zh-HK": "衡量戰役轉捩點與最終結局的關係。",
+              "zh-CN": "衡量战役转捩点与最终结局的关系。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "europe-visual",
+    "unit": "europe",
+    "grade": "s6",
+    "title": {
+      "en": "Britain’s choice between Europe and America?",
+      "zh-HK": "英國要在歐洲與美國之間取捨嗎？",
+      "zh-CN": "英国要在欧洲与美国之间取舍吗？"
+    },
+    "picture": "visual-europe",
+    "map": "visual-europe",
+    "mapNote": {
+      "en": "The six founders signed the EEC treaty in 1957. Three countries joined in 1973. Dashes mark the Channel crossing. FRG means West Germany.",
+      "zh-HK": "數字表示簽署歐洲經濟共同體創始條約的年份（1957年）或加入年份（1973年）。虛線表示橫越英倫海峽的通道。標籤表示國家，並非首都。",
+      "zh-CN": "数字表示签署欧洲经济共同体创始条约的年份（1957年）或加入年份（1973年）。虚线表示横越英伦海峡的通道。标签表示国家，并非首都。"
+    },
+    "description": {
+      "en": "Heath and Nixon smile as they shake hands outdoors, with microphones in front of them.",
+      "zh-HK": "希思和尼克遜在戶外微笑握手，身前有咪高峰。",
+      "zh-CN": "希思和尼克松在户外微笑握手，身前有麦克风。"
+    },
+    "document": {
+      "en": "On 5 June 1975 the UK electorate voted on remaining in the European Community. Yes meant stay. The table excludes invalid ballots from both voting rows. A registered elector could also abstain.",
+      "zh-HK": "1975年6月5日，英國就是否留在歐洲共同體舉行公投。贊成即留在共同體。贊成票和反對票均不包括廢票。登記選民也可不投票。",
+      "zh-CN": "1975年6月5日，英国就是否留在欧洲共同体举行公投。赞成即留在共同体。赞成票和反对票均不包括废票。登记选民也可不投票。"
+    },
+    "citation": {
+      "en": "House of Commons Library, briefing paper 7253, 13 July 2015, referendum results (regrouped)",
+      "zh-HK": "英國下議院圖書館，2015年7月13日第7253號簡報，公投結果（重整）",
+      "zh-CN": "英国下议院图书馆，2015年7月13日第7253号简报，公投结果（重整）"
+    },
+    "url": "https://researchbriefings.files.parliament.uk/documents/CBP-7253/CBP-7253.pdf",
+    "parts": [
+      {
+        "question": {
+          "en": "What message about relations was suitable for public consumption in A? Explain why this image might conceal disagreement.",
+          "zh-HK": "甲適合向公眾傳達甚麼雙邊關係訊息？解釋此影像為何可能掩蓋分歧。",
+          "zh-CN": "甲适合向公众传达什么双边关系信息？解释此影像为何可能掩盖分歧。"
+        },
+        "model": {
+          "en": "The leaders smile and shake hands in front of microphones, suggesting open friendship and willingness to work together. A White House arrival is a ceremonial occasion. Both men had an incentive to display courtesy before the press even if negotiations behind closed doors proved difficult.",
+          "zh-HK": "兩位領袖在咪高峰前微笑握手，表現公開友好及合作意願。白宮迎賓屬禮節場合，即使閉門談判出現困難，雙方仍有理由在傳媒面前表現禮貌。",
+          "zh-CN": "两位领袖在麦克风前微笑握手，表现公开友好及合作意愿。白宫迎宾属礼节场合，即使闭门谈判出现困难，双方仍有理由在传媒面前表现礼貌。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Cite a visible gesture.",
+              "zh-HK": "引用可見的動作。",
+              "zh-CN": "引用可见的动作。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Infer a public message.",
+              "zh-HK": "推斷向公眾傳達的訊息。",
+              "zh-CN": "推断向公众传达的信息。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Link possible concealment to the occasion or photographer.",
+              "zh-HK": "把可能的隱瞞與場合或攝影者身分聯繫起來。",
+              "zh-CN": "把可能的隐瞒与场合或摄影者身份联系起来。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Over two thirds of registered electors endorsed membership.” Use C to reconstruct how the mistake arose. Show both percentages to one decimal place.",
+          "zh-HK": "「超過三分之二的登記選民支持會籍。」利用丙重構這錯誤如何產生。列出兩個百分比，取至小數點後一位。",
+          "zh-CN": "「超过三分之二的登记选民支持会籍。」利用丙重构这错误如何产生。列出两个百分比，取至小数点后一位。"
+        },
+        "model": {
+          "en": "Valid votes totalled 17,378,581 + 8,470,073 = 25,848,654. Dividing Yes votes by that total gives 67.2%, just over two thirds. Dividing the same Yes votes by all 40,456,877 registered electors gives only 43.0%. The claim substitutes the smaller denominator. We cannot count everyone outside the valid vote as an opponent either, since abstention does not record a preference.",
+          "zh-HK": "有效票共17,378,581 + 8,470,073 = 25,848,654票。贊成票除以此數得67.2%，略多於三分之二。以相同贊成票數除以全部40,456,877名登記選民，則只有43.0%。這說法誤用了較小的分母。也不能把所有沒有投下有效票的人算作反對者，因為沒有投票並未表明取向。",
+          "zh-CN": "有效票共17,378,581 + 8,470,073 = 25,848,654票。赞成票除以此数得67.2%，略多于三分之二。以相同赞成票数除以全部40,456,877名登记选民，则只有43.0%。这说法误用了较小的分母。也不能把所有没有投下有效票的人算作反对者，因为没有投票并未表明取向。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Construct the valid-vote denominator and obtain 67.2%.",
+              "zh-HK": "計出有效票總數為分母，得67.2%。",
+              "zh-CN": "计出有效票总数为分母，得67.2%。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Calculate the electorate share of 43.0% and explain the mistaken claim.",
+              "zh-HK": "計出佔登記選民的43.0%，解釋原說法的錯誤。",
+              "zh-CN": "计出占登记选民的43.0%，解释原说法的错误。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Did joining the European Communities in 1973 replace Britain’s Atlantic ties with a European commitment? Use A–C and your own knowledge up to the end of the 1970s.",
+          "zh-HK": "1973年加入歐洲共同體後，英國對歐洲的承擔是否取代了其跨大西洋聯繫？試據甲至丙及所知，論述至1970年代末。",
+          "zh-CN": "1973年加入欧洲共同体后，英国对欧洲的承担是否取代了其跨大西洋联系？试据甲至丙及所知，论述至1970年代末。"
+        },
+        "model": {
+          "en": "Accession marked a real change in economic policy. B places Britain alongside Ireland and Denmark in the enlargement of a community founded by six states. After de Gaulle blocked British applications in 1963 and 1967, joining meant accepting common rules and adjusting to a common external tariff. This constrained Britain’s freedom to set its own terms of trade with partners outside Europe.\n\nYet A records Heath in Washington only a month after entry. The handshake was ceremonial, but Britain also remained a member of NATO. Its Polaris submarine force used American missiles under agreements dating from the 1960s. Continuing defence cooperation supplies stronger evidence of enduring Atlantic ties than a public greeting alone.\n\nThe referendum in C followed renegotiation under Wilson. A clear majority of valid votes favoured staying, giving membership democratic support. Voters were never asked to choose between the Community and NATO, however. Since the commitments operated in different fields, Britain could accept closer European economic integration while continuing to depend on the United States for important elements of its security.",
+          "zh-HK": "加入共同體標誌經濟政策確有轉變。乙顯示英國與愛爾蘭和丹麥一同加入由六國創立的共同體。戴高樂在1963年和1967年阻撓英國申請後，英國終於加入，意味要接受共同規則，逐步採用共同對外關稅，限制其自行釐定與歐洲以外伙伴貿易條件的自由。\n\n可是甲顯示希思在加入僅一個月後已到華盛頓。握手雖屬禮儀，英國也確實繼續留在北約。根據1960年代的協議，英國潛艇部隊採用美製北極星導彈。持續的防務合作比一次公開迎賓更能證明跨大西洋聯繫仍在。\n\n丙的公投在韋爾遜政府重新談判後舉行。明顯過半的有效票贊成留下，為會籍提供民意基礎。然而，選民從未被要求在共同體和北約之間二選一。由於兩種承擔涉及不同範疇，英國可在加強歐洲經濟整合的同時，繼續在重要安全事務上依賴美國。",
+          "zh-CN": "加入共同体标志经济政策确有转变。乙显示英国与爱尔兰和丹麦一同加入由六国创立的共同体。戴高乐在1963年和1967年阻挠英国申请后，英国终于加入，意味要接受共同规则，逐步采用共同对外关税，限制其自行厘定与欧洲以外伙伴贸易条件的自由。\n\n可是甲显示希思在加入仅一个月后已到华盛顿。握手虽属礼仪，英国也确实继续留在北约。根据1960年代的协议，英国潜艇部队采用美制北极星导弹。持续的防务合作比一次公开迎宾更能证明跨大西洋联系仍在。\n\n丙的公投在威尔逊政府重新谈判后举行。明显过半的有效票赞成留下，为会籍提供民意基础。然而，选民从未被要求在共同体和北约之间二选一。由于两种承担涉及不同范畴，英国可在加强欧洲经济整合的同时，继续在重要安全事务上依赖美国。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain a concrete policy consequence of the enlargement mapped in B.",
+              "zh-HK": "解釋乙所示擴大會籍的一項具體政策後果。",
+              "zh-CN": "解释乙所示扩大会籍的一项具体政策后果。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Test A against a substantive example of Atlantic cooperation.",
+              "zh-HK": "以跨大西洋合作的實例檢驗甲。",
+              "zh-CN": "以跨大西洋合作的实例检验甲。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain what C authorised and what choice it did not offer.",
+              "zh-HK": "解釋丙支持了哪項決定，又沒有讓選民作哪種選擇。",
+              "zh-CN": "解释丙支持了哪项决定，又没有让选民作哪种选择。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Judge whether economic and security commitments were mutually exclusive.",
+              "zh-HK": "判斷經濟與安全承擔是否互相排斥。",
+              "zh-CN": "判断经济与安全承担是否互相排斥。"
+            }
+          }
+        ]
+      }
+    ],
+    "table": {
+      "headings": [
+        {
+          "en": "UK, 1975",
+          "zh-HK": "英國，1975年",
+          "zh-CN": "英国，1975年"
+        },
+        {
+          "en": "People",
+          "zh-HK": "人數",
+          "zh-CN": "人数"
+        }
+      ],
+      "labels": [
+        {
+          "en": "Yes",
+          "zh-HK": "贊成",
+          "zh-CN": "赞成"
+        },
+        {
+          "en": "No",
+          "zh-HK": "反對",
+          "zh-CN": "反对"
+        },
+        {
+          "en": "Registered electors",
+          "zh-HK": "登記選民",
+          "zh-CN": "登记选民"
+        }
+      ],
+      "rows": [
+        [
+          "17378581"
+        ],
+        [
+          "8470073"
+        ],
+        [
+          "40456877"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "planet-visual",
+    "unit": "planet",
+    "grade": "s6",
+    "title": {
+      "en": "Who drained the Aral Sea?",
+      "zh-HK": "誰令鹹海乾涸？",
+      "zh-CN": "谁令咸海干涸？"
+    },
+    "picture": "visual-planet",
+    "map": "visual-planet",
+    "mapNote": {
+      "en": "Blue lines trace simplified river courses to the approximate 1960 shoreline. The two ports were on opposite shores. The course of a river does not indicate how much water reached the lake in a particular year.",
+      "zh-HK": "藍線概示兩河流至約1960年湖岸的路線，兩港分處南北岸。河道走向並不表示某年實際流入湖泊的水量。",
+      "zh-CN": "蓝线概示两河流至约1960年湖岸的路线，两港分处南北岸。河道走向并不表示某年实际流入湖泊的水量。"
+    },
+    "description": {
+      "en": "A person walks across exposed ground in front of a ship resting on a flat expanse. Pale deposits stretch towards the horizon.",
+      "zh-HK": "一人在船前的裸地步行，船身擱在平地上，淡色沉積物延伸至地平線。",
+      "zh-CN": "一人在船前的裸地步行，船身搁在平地上，淡色沉积物延伸至地平线。"
+    },
+    "document": {
+      "en": "In the 1960s the Soviet Union began major diversions from the two rivers for cotton and other crops. By 2000 the lake covered only a fraction of its 1960 area. A dam completed in 2005 retained water in the north. Fisheries there recovered as less water flowed south.",
+      "zh-HK": "蘇聯在1960年代開始大規模引取兩河河水灌溉棉花及其他農作物。到2000年，湖面只餘1960年的一小部分。2005年落成的水壩把水留在北部，當地漁業復甦，流向南部的水量則減少。",
+      "zh-CN": "苏联在1960年代开始大规模引取两河河水灌溉棉花及其他农作物。到2000年，湖面只余1960年的一小部分。2005年落成的水坝把水留在北部，当地渔业复苏，流向南部的水量则减少。"
+    },
+    "citation": {
+      "en": "NASA Earth Observatory, World of Change, Shrinking Aral Sea (satellite study summarised)",
+      "zh-HK": "美國太空總署地球觀測站，鹹海萎縮的衞星影像研究（撮述）",
+      "zh-CN": "美国国家航空航天局地球观测站，咸海萎缩的卫星影像研究（撮述）"
+    },
+    "url": "https://earthobservatory.nasa.gov/world-of-change/AralSea",
+    "parts": [
+      {
+        "question": {
+          "en": "What inference about livelihoods is consistent with A? Why is A alone weak evidence for conditions in 1990?",
+          "zh-HK": "可從甲合理推斷當地居民的生計受到甚麼影響？為何單靠甲難以說明1990年的情況？",
+          "zh-CN": "可从甲合理推断当地居民的生计受到什么影响？为何单靠甲难以说明1990年的情况？"
+        },
+        "model": {
+          "en": "A person can walk on exposed ground beside a ship that appears stranded. Boat crews may have lost access to navigable water, making fishing from this location difficult. The picture was taken in 2003, thirteen years after 1990. It cannot date the grounding or tell us where the shore lay in the earlier year.",
+          "zh-HK": "船隻看來擱淺，附近裸露的地面可供人步行。船員可能已無法駛入通航水域，難以從該處出船捕魚。照片攝於2003年，距1990年已有十三年，不能確定船隻何時擱淺，亦不能顯示早年的岸線位置。",
+          "zh-CN": "船只看来搁浅，附近裸露的地面可供人步行。船员可能已无法驶入通航水域，难以从该处出船捕鱼。照片摄于2003年，距1990年已有十三年，不能确定船只何时搁浅，亦不能显示早年的岸线位置。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Cite a physical detail in A.",
+              "zh-HK": "引用甲中的一項環境細節。",
+              "zh-CN": "引用甲中的一项环境细节。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Explain a plausible consequence for work.",
+              "zh-HK": "解釋對謀生可能帶來的後果。",
+              "zh-CN": "解释对谋生可能带来的后果。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify a dating problem affecting the inference.",
+              "zh-HK": "指出影響推論的年代問題。",
+              "zh-CN": "指出影响推论的年代问题。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "Use B and C to explain why the same water project could benefit one port while disadvantaging another. What extra measurement would test your inference?",
+          "zh-HK": "利用乙、丙解釋同一水利工程為何可令一個港口受惠，另一個卻蒙受損失。可用哪項額外量度檢驗推論？",
+          "zh-CN": "利用乙、丙解释同一水利工程为何可令一个港口受惠，另一个却蒙受损失。可用哪项额外量度检验推论？"
+        },
+        "model": {
+          "en": "B places Aralsk near the northern inflow of the Syr Darya and Muynak near the Amu Darya in the south. The dam in C retained more northern water, allowing fish stocks near Aralsk to recover. Less overflow reached the south, reducing the water available to Muynak even if its own river flow stayed constant. Comparing annual salinity or water levels near both ports before and after 2005 would test whether their conditions diverged.",
+          "zh-HK": "乙顯示阿拉爾斯克鄰近北面錫爾河的入湖處，穆伊納克則近南面阿姆河。丙的水壩留住北部湖水，有利阿拉爾斯克附近魚群恢復。流向南方的溢流水量減少，即使阿姆河流量不變，穆伊納克可得的水量仍會減少。比較2005年前後兩港附近每年的鹽度或水位，便可檢驗兩地情況是否分化。",
+          "zh-CN": "乙显示阿拉尔斯克邻近北面锡尔河的入湖处，穆伊纳克则近南面阿姆河。丙的水坝留住北部湖水，有利阿拉尔斯克附近鱼群恢复。流向南方的溢流水量减少，即使阿姆河流量不变，穆伊纳克可得的水量仍会减少。比较2005年前后两港附近每年的盐度或水位，便可检验两地情况是否分化。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Match the ports to their positions and explain the northern benefit.",
+              "zh-HK": "辨別兩港的位置，解釋北部如何受惠。",
+              "zh-CN": "辨别两港的位置，解释北部如何受惠。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Trace a possible downstream cost.",
+              "zh-HK": "指出水量重新分配可能造成的南部損失。",
+              "zh-CN": "指出水量重新分配可能造成的南部损失。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Specify a comparable measurement across places and time.",
+              "zh-HK": "提出可跨地點及時期比較的具體量度。",
+              "zh-CN": "提出可跨地点及时期比较的具体量度。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“Natural conditions made the collapse of the Aral Sea inevitable.” Assess the claim for 1960–2000. Use A–C and your own knowledge, distinguishing later evidence.",
+          "zh-HK": "「自然環境令鹹海萎縮無可避免。」試據甲至丙及所知，就1960至2000年評析此說，並區分事後證據。",
+          "zh-CN": "「自然环境令咸海萎缩无可避免。」试据甲至丙及所知，就1960至2000年评析此说，并区分事后证据。"
+        },
+        "model": {
+          "en": "Natural conditions made the lake vulnerable. In a dry continental climate evaporation is high. The Aral Sea is a closed basin, and B shows its dependence on two rivers. Years of poor snowmelt could reduce their inflow. Yet evaporation had also occurred when the lake was much larger. Vulnerability by itself cannot explain the timing of the decline.\n\nC dates large diversions for irrigated farming to the 1960s. Soviet cotton targets encouraged expansion into arid land, and seepage from unlined canals meant that more water had to be withdrawn for a given crop. With less fresh water replacing evaporation, the lake contracted and salts became more concentrated. Fish populations and fishing communities suffered.\n\nA illustrates a possible consequence in 2003. For the period in question, C’s comparison between 1960 and 2000 carries more weight. Later recovery of northern fisheries after the dam also suggests that water management could change outcomes, although it does not prove that every loss was reversible. I therefore see political choices about allocating water as the main explanation for the speed and scale of shrinkage.",
+          "zh-HK": "自然條件令湖泊容易受損。乾燥的大陸性氣候使蒸發量大。鹹海是內流湖，乙顯示它依靠兩河補給。融雪量偏低的年份，入湖水量可能減少。然而湖面較大時同樣有蒸發，環境脆弱本身無法解釋萎縮的時間。\n\n丙指出大規模引水灌溉始於1960年代。蘇聯的棉花生產指標鼓勵在乾旱地區擴種，缺乏防滲層的渠道又流失水分，種植同量作物要引取更多河水。淡水補給不足以抵銷蒸發，湖面縮小，鹽分濃度上升，魚群與漁民社區同受打擊。\n\n甲顯示2003年可能出現的後果。就題定時期而言，丙比較1960年與2000年的湖面更有說服力。後來築壩後北部漁業復甦，也顯示水資源管理可改變結果，雖然不足以證明所有損失都能挽回。因此，我認為分配水源的政策抉擇最能解釋萎縮的速度和規模。",
+          "zh-CN": "自然条件令湖泊容易受损。干燥的大陆性气候使蒸发量大。咸海是内流湖，乙显示它依靠两河补给。融雪量偏低的年份，入湖水量可能减少。然而湖面较大时同样有蒸发，环境脆弱本身无法解释萎缩的时间。\n\n丙指出大规模引水灌溉始于1960年代。苏联的棉花生产指标鼓励在干旱地区扩种，缺乏防渗层的渠道又流失水分，种植同量作物要引取更多河水。淡水补给不足以抵销蒸发，湖面缩小，盐分浓度上升，鱼群与渔民社区同受打击。\n\n甲显示2003年可能出现的后果。就题定时期而言，丙比较1960年与2000年的湖面更有说服力。后来筑坝后北部渔业复苏，也显示水资源管理可改变结果，虽然不足以证明所有损失都能挽回。因此，我认为分配水源的政策抉择最能解释萎缩的速度和规模。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use B and environmental knowledge to explain vulnerability.",
+              "zh-HK": "利用乙及環境知識解釋湖泊為何脆弱。",
+              "zh-CN": "利用乙及环境知识解释湖泊为何脆弱。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Trace a policy in C through water loss to a human consequence.",
+              "zh-HK": "從丙的一項政策追溯水量流失及對人的後果。",
+              "zh-CN": "从丙的一项政策追溯水量流失及对人的后果。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Weigh the dates of A and C against the stated period.",
+              "zh-HK": "按題定時期衡量甲、丙不同年代證據的價值。",
+              "zh-CN": "按题定时期衡量甲、丙不同年代证据的价值。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain why the evidence supports or challenges inevitability.",
+              "zh-HK": "解釋證據如何支持或質疑「無可避免」的說法。",
+              "zh-CN": "解释证据如何支持或质疑「无可避免」的说法。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health-visual",
+    "unit": "health",
+    "grade": "s6",
+    "title": {
+      "en": "Did Apollo–Soyuz end the space race?",
+      "zh-HK": "阿波羅號與聯盟號對接結束了太空競賽嗎？",
+      "zh-CN": "阿波罗号与联盟号对接结束了太空竞赛吗？"
+    },
+    "picture": "visual-health",
+    "map": "visual-health",
+    "mapNote": {
+      "en": "Each dotted line pairs a national mission control centre with its launch site. Both craft launched on 15 July and docked in orbit on 17 July. The two panels have different scales. Lines do not represent flight paths.",
+      "zh-HK": "點線分別連接美蘇各自的任務控制中心和發射場。兩船於7月15日升空，17日在軌道上對接。上下兩圖的比例尺不同，點線並非飛行路線。",
+      "zh-CN": "点线分别连接美苏各自的任务控制中心和发射场。两船于7月15日升空，17日在轨道上对接。上下两图的比例尺不同，点线并非飞行路线。"
+    },
+    "description": {
+      "en": "Two smiling crew members wear headsets, their heads close together and oriented in opposite directions. One garment bears a NASA patch.",
+      "zh-HK": "兩名戴耳機的太空人面露笑容，頭部貼近而方向相反，其中一人的衣服有美國太空總署徽章。",
+      "zh-CN": "两名戴耳机的宇航员面露笑容，头部贴近而方向相反，其中一人的衣服有美国国家航空航天局徽章。"
+    },
+    "document": {
+      "en": "Article IV prohibits placing nuclear weapons or other weapons of mass destruction in Earth orbit. It reserves the Moon and other celestial bodies for peaceful purposes. Article V requires all possible assistance to astronauts in accident, distress or emergency landing on another party’s territory or the high seas.",
+      "zh-HK": "第四條禁止把核武器或其他大規模毀滅性武器送入地球軌道，並規定月球及其他天體只供和平用途。第五條規定，太空人遇意外、陷入危難或在另一締約國領土或公海緊急降落時，締約國須盡力援助。",
+      "zh-CN": "第四条禁止把核武器或其他大规模杀伤性武器送入地球轨道，并规定月球及其他天体只供和平用途。第五条规定，宇航员遇意外、陷入危难或在另一缔约国领土或公海紧急降落时，缔约国须尽力援助。"
+    },
+    "citation": {
+      "en": "United Nations, Outer Space Treaty, 1967, Articles IV and V (selected provisions paraphrased)",
+      "zh-HK": "聯合國，1967年《外層空間條約》第四、五條（選段撮述）",
+      "zh-CN": "联合国，1967年《外层空间条约》第四、五条（选段撮述）"
+    },
+    "url": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+    "parts": [
+      {
+        "question": {
+          "en": "How could A convey both international fellowship and national identity? Explain the tension using visible evidence.",
+          "zh-HK": "甲如何同時表達跨國情誼與國家身分？以畫面證據解釋兩者的張力。",
+          "zh-CN": "甲如何同时表达跨国情谊与国家身份？以画面证据解释两者的张力。"
+        },
+        "model": {
+          "en": "The men smile with their heads almost touching in a cramped cabin. The relaxed proximity suggests trust across national lines. Yet the NASA badge remains legible. Viewers can celebrate two colleagues sharing a spacecraft while still identifying one as the representative of a particular national programme.",
+          "zh-HK": "兩人在狹小艙內頭部幾乎相貼，面帶笑容，輕鬆親近的姿態令人感到跨國互信。不過，衣服上的美國太空總署徽章仍清晰可辨。觀者既可讚賞兩人同艙合作，也能認出其中一人代表某國的太空計劃。",
+          "zh-CN": "两人在狭小舱内头部几乎相贴，面带笑容，轻松亲近的姿态令人感到跨国互信。不过，衣服上的美国国家航空航天局徽章仍清晰可辨。观者既可赞赏两人同舱合作，也能认出其中一人代表某国的太空计划。"
+        },
+        "criteria": [
+          {
+            "marks": 1,
+            "text": {
+              "en": "Cite an expression or posture suggesting trust.",
+              "zh-HK": "指出反映互信的表情或姿態。",
+              "zh-CN": "指出反映互信的表情或姿态。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Identify a national marker.",
+              "zh-HK": "指出一項國家身分標記。",
+              "zh-CN": "指出一项国家身份标记。"
+            }
+          },
+          {
+            "marks": 1,
+            "text": {
+              "en": "Explain how both messages coexist.",
+              "zh-HK": "解釋兩種訊息如何並存。",
+              "zh-CN": "解释两种信息如何并存。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "“B records the fulfilment of a legal duty imposed by C.” Explain one connection and one objection to this reading.",
+          "zh-HK": "「乙記錄了履行丙所規定的法律責任的行動。」提出一項聯繫及一項反駁。",
+          "zh-CN": "「乙记录了履行丙所规定的法律责任的行动。」提出一项联系及一项反驳。"
+        },
+        "model": {
+          "en": "B shows separate launch and control centres coordinating a docking two days after launch. Learning to connect different craft could make it easier to assist astronauts in distress, consistent with Article V in C. Yet the map records a scheduled joint flight. It identifies no accident or emergency landing. The treaty provisions quoted do not require this particular experiment, so a shared humanitarian aim cannot establish legal compulsion.",
+          "zh-HK": "乙顯示兩國各有發射場及控制中心，協調兩船在升空兩天後對接。掌握不同飛船的對接技術可方便救助遇險太空人，符合丙第五條的精神。可是地圖記錄的是預定的聯合飛行，沒有指出發生意外或緊急降落。所引條文沒有要求進行這項特定試驗，故共同的人道目標不足以證明存在法律強制性。",
+          "zh-CN": "乙显示两国各有发射场及控制中心，协调两船在升空两天后对接。掌握不同飞船的对接技术可方便救助遇险宇航员，符合丙第五条的精神。可是地图记录的是预定的联合飞行，没有指出发生意外或紧急降落。所引条文没有要求进行这项特定试验，故共同的人道目标不足以证明存在法律强制性。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain how a specific operation in B could serve Article V.",
+              "zh-HK": "解釋乙的一項具體行動如何有助實踐第五條。",
+              "zh-CN": "解释乙的一项具体行动如何有助实践第五条。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Distinguish a planned test from a situation triggering the quoted duty.",
+              "zh-HK": "區分預定試驗與觸發所引法律責任的情況。",
+              "zh-CN": "区分预定试验与触发所引法律责任的情况。"
+            }
+          }
+        ]
+      },
+      {
+        "question": {
+          "en": "How far did scientific cooperation overcome US–Soviet rivalry between 1967 and 1983? Use A–C and your own knowledge.",
+          "zh-HK": "1967至1983年間，科學合作在多大程度上克服了美蘇競爭？試據甲至丙及所知作答。",
+          "zh-CN": "1967至1983年间，科学合作在多大程度上克服了美苏竞争？试据甲至丙及所知作答。"
+        },
+        "model": {
+          "en": "Cooperation went beyond the friendly image in A. A bilateral agreement in 1972 prepared the way for Apollo–Soyuz. Engineers needed a compatible docking system and a module allowing crews to move between cabins with different atmospheric pressures. B’s separate launch sites and common docking date show that both sides had to coordinate real operations while retaining national control centres.\n\nC also records limits accepted during the Cold War. The prohibition on orbiting weapons of mass destruction reduced one danger, while assistance to astronauts recognised a shared risk. Yet the quoted ban leaves room for military reconnaissance satellites. The broader peaceful-use rule in the extract concerns celestial bodies. Extending it to every military use of Earth orbit would exaggerate agreement.\n\nAfter Soviet intervention in Afghanistan in 1979, relations deteriorated. In 1983 Reagan announced the Strategic Defense Initiative, which envisaged research into space-based means of intercepting missiles. The announcement alone shows how security competition could shape research priorities, even without deployment. Cooperation overcame practical barriers in a specific mission and created lasting rules, but it left strategic rivalry largely intact.",
+          "zh-HK": "合作超越甲中友好的形象。1972年的雙邊協議為阿波羅號與聯盟號合作鋪路。工程師要設計兼容的對接系統和過渡艙，讓太空人在氣壓不同的船艙間往來。乙顯示發射地點各異，對接日期卻相同，說明雙方保留各自控制中心之餘，也要協調實際操作。\n\n丙亦記錄雙方在冷戰中接受的限制。禁止大規模毀滅性武器進入軌道減少了一項危險，救援太空人的規定則反映雙方承認風險共通。然而，所引禁令仍容許使用軍事偵察衞星。節錄中更廣泛的和平用途規定適用於天體，若引申至地球軌道上一切軍事用途，便會誇大共識。\n\n蘇聯於1979年出兵阿富汗後，兩國關係惡化。1983年列根公布「戰略防禦計劃」，構思研究從太空攔截導彈的方法。即使尚未部署，這項公布已反映安全競爭能影響研究重點。合作克服了個別任務的技術障礙，亦確立持久規則，但戰略競爭大致仍在。",
+          "zh-CN": "合作超越甲中友好的形象。1972年的双边协议为阿波罗号与联盟号合作铺路。工程师要设计兼容的对接系统和过渡舱，让宇航员在气压不同的船舱间往来。乙显示发射地点各异，对接日期却相同，说明双方保留各自控制中心之余，也要协调实际操作。\n\n丙亦记录双方在冷战中接受的限制。禁止大规模杀伤性武器进入轨道减少了一项危险，救援宇航员的规定则反映双方承认风险共通。然而，所引禁令仍容许使用军事侦察卫星。节录中更广泛的和平用途规定适用于天体，若引申至地球轨道上一切军事用途，便会夸大共识。\n\n苏联于1979年出兵阿富汗后，两国关系恶化。1983年里根公布「战略防御计划」，构思研究从太空拦截导弹的方法。即使尚未部署，这项公布已反映安全竞争能影响研究重点。合作克服了个别任务的技术障碍，亦确立持久规则，但战略竞争大致仍在。"
+        },
+        "criteria": [
+          {
+            "marks": 2,
+            "text": {
+              "en": "Use A, B and a technical example to substantiate cooperation.",
+              "zh-HK": "運用甲、乙及一項技術實例證明合作。",
+              "zh-CN": "运用甲、乙及一项技术实例证明合作。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Explain both the scope and a limit of C.",
+              "zh-HK": "解釋丙的適用範圍及一項局限。",
+              "zh-CN": "解释丙的适用范围及一项局限。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Develop a dated example of renewed rivalry affecting science.",
+              "zh-HK": "以有年代根據的實例說明競爭再起如何影響科學。",
+              "zh-CN": "以有年代根据的实例说明竞争再起如何影响科学。"
+            }
+          },
+          {
+            "marks": 2,
+            "text": {
+              "en": "Judge change across the period at both technical and strategic levels.",
+              "zh-HK": "從技術與戰略兩個層面判斷整段時期的變化。",
+              "zh-CN": "从技术与战略两个层面判断整段时期的变化。"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

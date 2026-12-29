@@ -549,5 +549,233 @@
     "width": 960,
     "height": 720,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg"
+  },
+  {
+    "id": "visual-civic",
+    "src": "history/visual-civic.jpg",
+    "width": 960,
+    "height": 578,
+    "credit": "Mainichi Shimbun, Japan",
+    "title": {
+      "en": "Major General Maltby discusses surrender arrangements, Peninsula Hotel, Kowloon, 25 December 1941",
+      "zh-HK": "1941年12月25日，莫德庇少將在九龍半島酒店商討投降安排",
+      "zh-CN": "1941年12月25日，莫德庇少将在九龙半岛酒店商讨投降安排"
+    },
+    "alt": {
+      "en": "Officers sit around a table lit by candles. Two uniformed men stand behind them. Several faces turn towards the left of the frame.",
+      "zh-HK": "軍官圍桌而坐，桌上點着蠟燭。兩名穿制服的人站在後方，數人轉向畫面左方。",
+      "zh-CN": "军官围桌而坐，桌上点着蜡烛。两名穿制服的人站在后方，数人转向画面左方。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_HK_05.jpg"
+  },
+  {
+    "id": "visual-housing",
+    "src": "history/visual-housing.jpg",
+    "width": 960,
+    "height": 540,
+    "credit": "ken93110",
+    "title": {
+      "en": "A jet approaches Kai Tak over Kowloon Tsai, before the airport closed in 1998 (exact date unknown)",
+      "zh-HK": "啟德機場於1998年關閉前，客機飛越九龍仔準備降落（確實日期不詳）",
+      "zh-CN": "启德机场于1998年关闭前，客机飞越九龙仔准备降落（确实日期不详）"
+    },
+    "alt": {
+      "en": "A low-flying aircraft passes above a built-up area beside a divided highway. Blocks of flats extend towards the hills.",
+      "zh-HK": "客機在分隔行車的公路旁低飛，掠過市區，住宅樓宇一直延伸至山邊。",
+      "zh-CN": "客机在分隔行车的公路旁低飞，掠过市区，住宅楼宇一直延伸至山边。"
+    },
+    "licence": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kowloon_Tsai%2C_Hong_Kong_-_panoramio_%281%29.jpg"
+  },
+  {
+    "id": "visual-republic",
+    "src": "history/visual-republic.jpg",
+    "width": 960,
+    "height": 786,
+    "credit": "United States. Army. Signal Corps.",
+    "title": {
+      "en": "Chinese and Burmese labourers reopening the Burma Road in south-west China, 1944",
+      "zh-HK": "1944年中緬工人在中國西南部搶修滇緬公路",
+      "zh-CN": "1944年中缅工人在中国西南部抢修滇缅公路"
+    },
+    "alt": {
+      "en": "Workers stand among broken rocks on a narrow ledge beside a steep slope. Several wield long-handled tools.",
+      "zh-HK": "工人在陡坡旁狹窄的路面上工作，四周滿佈碎石，數人手持長柄工具。",
+      "zh-CN": "工人在陡坡旁狭窄的路面上工作，四周满布碎石，数人手持长柄工具。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Workers_with_hand_tools_building_Burma_Road2.jpg"
+  },
+  {
+    "id": "visual-reform",
+    "src": "history/visual-reform.jpg",
+    "width": 960,
+    "height": 1000,
+    "credit": "NASA",
+    "title": {
+      "en": "Deng Xiaoping and Zhuo Lin at the Johnson Space Center, Houston, 2 February 1979",
+      "zh-HK": "1979年2月2日，鄧小平與卓琳在侯斯頓約翰遜太空中心",
+      "zh-CN": "1979年2月2日，邓小平与卓琳在休斯敦约翰逊航天中心"
+    },
+    "alt": {
+      "en": "Deng faces a man speaking and gesturing at close range. A group gathers around them.",
+      "zh-HK": "鄧小平面向一名在近處邊說話邊做手勢的男子，眾人圍在兩人身旁。",
+      "zh-CN": "邓小平面向一名在近处边说话边做手势的男子，众人围在两人身旁。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visit_of_Chinese_Vice_Premier_Deng_Xiaoping_to_Johnson_Space_Center_-_GPN-2002-000077.jpg"
+  },
+  {
+    "id": "visual-growth",
+    "src": "history/visual-growth.jpg",
+    "width": 960,
+    "height": 591,
+    "credit": "Roger Wollstadt",
+    "title": {
+      "en": "A 0 series Shinkansen near Yūrakuchō, Tokyo, 5 May 1967",
+      "zh-HK": "1967年5月5日，東京有樂町附近的零系新幹線列車",
+      "zh-CN": "1967年5月5日，东京有乐町附近的零系新干线列车"
+    },
+    "alt": {
+      "en": "A streamlined white and blue train runs below a web of overhead cables. Multi-storey buildings rise immediately behind the tracks.",
+      "zh-HK": "藍白色列車的車頭呈流線形，上方電纜交錯，路軌後方高樓林立。",
+      "zh-CN": "蓝白色列车的车头呈流线形，上方电缆交错，路轨后方高楼林立。"
+    },
+    "licence": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_series_Yurakucho_19670505.jpg"
+  },
+  {
+    "id": "visual-july",
+    "src": "history/visual-july.jpg",
+    "width": 960,
+    "height": 612,
+    "credit": "Unknown author",
+    "title": {
+      "en": "Belgian refugees, 1914 (location and day unidentified)",
+      "zh-HK": "1914年的比利時難民（地點及日期未詳）",
+      "zh-CN": "1914年的比利时难民（地点及日期未详）"
+    },
+    "alt": {
+      "en": "People walk along a tree-lined road with laden carts, livestock and bicycles. The line continues into the distance.",
+      "zh-HK": "人們帶着滿載物品的馬車、牲畜和單車，沿林蔭大道步行，隊伍延伸至遠處。",
+      "zh-CN": "人们带着满载物品的马车、牲畜和自行车，沿林荫大道步行，队伍延伸至远处。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belgian_refugees_1914.jpg"
+  },
+  {
+    "id": "visual-versailles",
+    "src": "history/visual-versailles.jpg",
+    "width": 960,
+    "height": 752,
+    "credit": "Unknown author",
+    "title": {
+      "en": "Italian colonial troops in Ethiopia, exact date unknown",
+      "zh-HK": "意大利殖民地部隊在埃塞俄比亞，確實日期不詳",
+      "zh-CN": "意大利殖民地部队在埃塞俄比亚，确实日期不详"
+    },
+    "alt": {
+      "en": "Armed men on foot cross open ground alongside several motor vehicles. More troops stretch across the slope in the background.",
+      "zh-HK": "持槍士兵徒步穿過開闊地，旁邊有數輛汽車，遠處斜坡上還有大批部隊。",
+      "zh-CN": "持枪士兵徒步穿过开阔地，旁边有数辆汽车，远处斜坡上还有大批部队。"
+    },
+    "licence": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Column_of_Italian_colonial_troops_in_Ethiopia.jpg"
+  },
+  {
+    "id": "visual-wars",
+    "src": "history/visual-wars.jpg",
+    "width": 960,
+    "height": 706,
+    "credit": "Royal Air Force official photographer",
+    "title": {
+      "en": "Mulberry B artificial harbour at Arromanches, aerial photograph, 27 October 1944",
+      "zh-HK": "1944年10月27日從空中拍攝的阿羅芒什「桑樹乙」人造港",
+      "zh-CN": "1944年10月27日从空中拍摄的阿罗芒什「桑树乙」人造港"
+    },
+    "alt": {
+      "en": "Long narrow structures extend from the shore towards a line of platforms. Farther out, a separate barrier curves round the anchorage.",
+      "zh-HK": "狹長結構從岸邊伸向一列平台，更遠處另有一道屏障環繞錨地。",
+      "zh-CN": "狭长结构从岸边伸向一列平台，更远处另有一道屏障环绕锚地。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MulberryB_-_Piers.jpg"
+  },
+  {
+    "id": "visual-cuba",
+    "src": "history/visual-cuba.jpg",
+    "width": 960,
+    "height": 962,
+    "credit": "U.S. Marine Air Group 12 / Naval History and Heritage Command, NH 42351",
+    "title": {
+      "en": "Landing craft approach Red Beach at Inchon, 15 September 1950",
+      "zh-HK": "1950年9月15日，登陸艇駛近仁川紅灘",
+      "zh-CN": "1950年9月15日，登陆艇驶近仁川红滩"
+    },
+    "alt": {
+      "en": "Small craft leave several trails in the water between a large warship and a smoke-covered waterfront. The view is from above.",
+      "zh-HK": "從空中俯瞰，數艘小艇在大型軍艦與濃煙籠罩的岸邊之間留下多道航跡。",
+      "zh-CN": "从空中俯瞰，数艘小艇在大型军舰与浓烟笼罩的岸边之间留下多道航迹。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landing_craft_approaching_Inchon%2C_Korea%2C_on_15_September_1950_%28NH_42351%29.jpg"
+  },
+  {
+    "id": "visual-europe",
+    "src": "history/visual-europe.jpg",
+    "width": 960,
+    "height": 643,
+    "credit": "Nixon White House Photo Office, U.S. National Archives",
+    "title": {
+      "en": "US President Richard Nixon greets British Prime Minister Edward Heath, White House, 1 February 1973",
+      "zh-HK": "1973年2月1日，美國總統尼克遜在白宮迎接英國首相希思",
+      "zh-CN": "1973年2月1日，美国总统尼克松在白宫迎接英国首相希思"
+    },
+    "alt": {
+      "en": "Heath and Nixon smile as they shake hands outdoors, with microphones in front of them.",
+      "zh-HK": "希思和尼克遜在戶外微笑握手，身前有咪高峰。",
+      "zh-CN": "希思和尼克松在户外微笑握手，身前有麦克风。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Prime_Minister_Edward_Heath_shake_hands_upon_Heath%27s_Arrival_at_the_White_House.jpg"
+  },
+  {
+    "id": "visual-planet",
+    "src": "history/visual-planet.jpg",
+    "width": 960,
+    "height": 720,
+    "credit": "User:Staecker",
+    "title": {
+      "en": "A stranded ship near Aralsk, Kazakhstan, 29 April 2003 (later evidence)",
+      "zh-HK": "2003年4月29日哈薩克斯坦阿拉爾斯克附近擱淺的船隻（事後證據）",
+      "zh-CN": "2003年4月29日哈萨克斯坦阿拉尔斯克附近搁浅的船只（事后证据）"
+    },
+    "alt": {
+      "en": "A person walks across exposed ground in front of a ship resting on a flat expanse. Pale deposits stretch towards the horizon.",
+      "zh-HK": "一人在船前的裸地步行，船身擱在平地上，淡色沉積物延伸至地平線。",
+      "zh-CN": "一人在船前的裸地步行，船身搁在平地上，淡色沉积物延伸至地平线。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aralship2.jpg"
+  },
+  {
+    "id": "visual-health",
+    "src": "history/visual-health.jpg",
+    "width": 960,
+    "height": 640,
+    "credit": "NASA",
+    "title": {
+      "en": "Alexei Leonov and Donald Slayton in the Soyuz orbital module, July 1975",
+      "zh-HK": "1975年7月，列昂諾夫和斯萊頓在聯盟號軌道艙內",
+      "zh-CN": "1975年7月，列昂诺夫和斯莱顿在联盟号轨道舱内"
+    },
+    "alt": {
+      "en": "Two smiling crew members wear headsets, their heads close together and oriented in opposite directions. One garment bears a NASA patch.",
+      "zh-HK": "兩名戴耳機的太空人面露笑容，頭部貼近而方向相反，其中一人的衣服有美國太空總署徽章。",
+      "zh-CN": "两名戴耳机的宇航员面露笑容，头部贴近而方向相反，其中一人的衣服有美国国家航空航天局徽章。"
+    },
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astronaut_Donald_K._Slayton_and_cosmonaut_Aleksey_A._Leonov_in_the_Soyuz_Orbital_Module.jpg"
   }
 ]

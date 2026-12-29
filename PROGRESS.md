@@ -118,3 +118,10 @@ Read the EDB guide pp. 102–105 for Topics 8–9. Check each image against its 
 - Added a searchable gallery, chapter selections, a keyboard-accessible viewer, and side-by-side comparison. For example, compare [Berlin in 1961 and 1989](https://kochiuyu.github.io/hk-worldhist/photos/?view=cold-war-1,cold-war-5) or [Kai Tak and Chek Lap Kok](https://kochiuyu.github.io/hk-worldhist/photos/?view=hong-kong-20th-century-4,hong-kong-20th-century-5).
 - Wrote visual descriptions and suggested answers in all three languages, with four guided comparisons. The viewer uses 127 additional high-resolution copies for closer inspection.
 - Added checks for image coverage, credits, local files, translation dates, filter behaviour and classroom links. Later views include surviving buildings, objects and models. They need to be interpreted alongside evidence from the period.
+
+## S4–S6 photo and map challenges
+
+- Added [12 original 15-mark papers](https://kochiuyu.github.io/hk-worldhist/dbq/#visual) with a photograph, a zoomable teaching map and a linked source in each. All 36 parts have worked answers and mark allocations in English, Traditional Chinese and Simplified Chinese. The practice section in each corresponding senior chapter links to the paper.
+- S4 covers the fall of Hong Kong, Kai Tak, wartime supplies to China and Deng Xiaoping’s US tour. S5 covers the Tokaido Shinkansen, Belgium in 1914, the Ethiopian crisis and supplying Normandy. S6 covers Inchon, Britain and European integration, the Aral Sea and Apollo–Soyuz.
+- The maps use Natural Earth coastlines and schematic routes. The Aral Sea outline approximates the lake around 1960. The 2003 photograph and later dam evidence are identified as retrospective. Source summaries and proposed marks are teaching materials.
+- Added labelled data rows for the Kai Tak and referendum exercises. The marking key separates the extended answers into paragraphs. The interactive checks include the visual index, chapter links, table labels, map notes and worksheet printing.

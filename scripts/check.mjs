@@ -972,7 +972,14 @@ for (const topic of courses) {
 for (const paper of papers) {
   const junior = curriculum.topics.some(t=>t.id===paper.id);
   const challenge = chapterMaps.find(c=>c.id===paper.unit);
-  if (paper.unit && (!challenge || paper.id!==paper.unit+'-evidence' ||
+  const visual = paper.unit && paper.id === paper.unit+'-visual';
+  if (visual && (!isLocalized(paper.mapNote) || !paper.url ||
+      paper.picture !== 'visual-'+paper.unit || paper.map !== 'visual-'+paper.unit ||
+      !seniorPhotos.some(p=>p.id===paper.picture) || !seniorMaps.some(m=>m.id===paper.map && isLocalized(m.reading)) ||
+      !['en','zh-HK','zh-CN'].every(l=>paper.parts[2]?.model?.[l]?.split('\n\n').length >= 2))) {
+    fail('Incomplete visual sources for '+paper.id);
+  }
+  if (paper.unit && (!challenge || (!visual && paper.id!==paper.unit+'-evidence') ||
       !studies.some(c=>c.id===paper.unit && !['I','A3ii','B4iiib'].includes(c.code)))) {
     fail('Invalid challenge paper '+paper.id);
   }
@@ -980,13 +987,16 @@ for (const paper of papers) {
       (junior ? !isLocalized(paper.bridge) || !studies.some(s=>s.id===paper.further) : !!paper.further)) {
     fail('Invalid level or study link for '+paper.id);
   }
-  const photoExists = challenge ? challenge.photos.some(p=>p.src===paper.picture) : coursePhotoIds.has(paper.picture);
+  const photoExists = challenge && !visual ? challenge.photos.some(p=>p.src===paper.picture) : coursePhotoIds.has(paper.picture);
   if (!photoExists || !courseMapIds.has(paper.map) ||
       !['title','description','citation','document'].every(k=>isLocalized(paper[k])) ||
       (paper.url && !paper.url.startsWith('https://'))) fail('Invalid sources for '+paper.id);
-  if (paper.table && (!paper.table.headings.every(isLocalized) || !paper.table.rows.length ||
-      paper.table.rows.some(row=>row.length!==paper.table.headings.length || row.some(n=>!Number.isFinite(Number(n)))))) {
-    fail('Invalid data table in '+paper.id);
+  if (paper.table) {
+    const { headings, labels, rows } = paper.table;
+    if (!headings.every(isLocalized) || !rows.length ||
+        (labels && (labels.length !== rows.length || !labels.every(isLocalized))) ||
+        rows.some(row=>row.length !== headings.length - (labels ? 1 : 0) ||
+          row.some(n=>!Number.isFinite(Number(n))))) fail('Invalid data table in '+paper.id);
   }
   const totals = [3, 4, junior ? 5 : 8];
   if (paper.parts.length !== totals.length) fail('Missing question in '+paper.id);

@@ -2176,5 +2176,1349 @@
         "d": "M153.7,192.5L190.4,72.6"
       }
     ]
+  },
+  {
+    "reading": {
+      "en": "The first arrow runs south from Shing Mun to Kowloon. The second crosses the harbour from the Kowloon side to North Point, east of Victoria.",
+      "zh-HK": "第一支箭嘴由城門向南指向九龍，第二支由九龍一方橫越海港，指向維多利亞城以東的北角。",
+      "zh-CN": "第一支箭嘴由城门向南指向九龙，第二支由九龙一方横越海港，指向维多利亚城以东的北角。"
+    },
+    "id": "visual-civic",
+    "base": "visual-civic",
+    "title": {
+      "en": "The attack on Hong Kong, December 1941",
+      "zh-HK": "1941年12月日軍進攻香港",
+      "zh-CN": "1941年12月日军进攻香港"
+    },
+    "paths": [
+      {
+        "type": "move",
+        "d": "M130.8,57.1L157.3,110.1L180.1,177.4"
+      },
+      {
+        "type": "move",
+        "d": "M274.9,167.2L269.2,191.7L260.7,206.9"
+      }
+    ],
+    "points": [
+      {
+        "type": "battle",
+        "x": 130.8,
+        "y": 44.9,
+        "dx": 10,
+        "dy": 4,
+        "label": {
+          "en": "Shing Mun · 9–10 Dec",
+          "zh-HK": "城門 · 12月9至10日",
+          "zh-CN": "城门 · 12月9至10日"
+        }
+      },
+      {
+        "type": "site",
+        "x": 183.9,
+        "y": 185.6,
+        "dx": -18,
+        "dy": 2,
+        "label": {
+          "en": "Kowloon · 13 Dec",
+          "zh-HK": "九龍 · 12月13日",
+          "zh-CN": "九龙 · 12月13日"
+        }
+      },
+      {
+        "type": "site",
+        "x": 255.9,
+        "y": 214.1,
+        "dx": 0,
+        "dy": 23,
+        "label": {
+          "en": "North Point · 18 Dec",
+          "zh-HK": "北角 · 12月18日",
+          "zh-CN": "北角 · 12月18日"
+        }
+      },
+      {
+        "type": "site",
+        "x": 149.8,
+        "y": 236.6,
+        "dx": -9,
+        "dy": 6,
+        "label": {
+          "en": "Victoria",
+          "zh-HK": "維多利亞城",
+          "zh-CN": "维多利亚城"
+        }
+      },
+      {
+        "type": "site",
+        "x": 259.7,
+        "y": 165.2,
+        "dx": 9,
+        "dy": -2,
+        "label": {
+          "en": "Kowloon Bay",
+          "zh-HK": "九龍灣",
+          "zh-CN": "九龙湾"
+        }
+      },
+      {
+        "type": "region",
+        "x": 176.3,
+        "y": 287.6,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Hong Kong Island",
+          "zh-HK": "香港島",
+          "zh-CN": "香港岛"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "Kai Tak lies east of Kowloon station. Chek Lap Kok is west of the city, off northern Lantau. The railway runs east via Tsing Yi, then south through Kowloon to Central.",
+      "zh-HK": "啟德在九龍站以東，赤鱲角位於市區以西、大嶼山北岸對開。鐵路東行經青衣，再南下經九龍至中環。",
+      "zh-CN": "启德在九龙站以东，赤鱲角位于市区以西、大屿山北岸对开。铁路东行经青衣，再南下经九龙至中环。"
+    },
+    "id": "visual-housing",
+    "base": "visual-housing",
+    "title": {
+      "en": "Hong Kong’s airport move, 1998",
+      "zh-HK": "1998年香港機場搬遷",
+      "zh-CN": "1998年香港机场搬迁"
+    },
+    "paths": [
+      {
+        "type": "route",
+        "d": "M81.7,154.1L93.6,174.7L160.0,136.2L225.5,114.6L251.9,136.2L274.0,164.4L270.6,183.2"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 81.7,
+        "y": 154.1,
+        "dx": 0,
+        "dy": 21,
+        "label": {
+          "en": "Chek Lap Kok",
+          "zh-HK": "赤鱲角",
+          "zh-CN": "赤鱲角"
+        }
+      },
+      {
+        "type": "site",
+        "x": 306.4,
+        "y": 147.5,
+        "dx": 10,
+        "dy": 7,
+        "label": {
+          "en": "Kai Tak",
+          "zh-HK": "啟德",
+          "zh-CN": "启德"
+        }
+      },
+      {
+        "type": "site",
+        "x": 226.4,
+        "y": 114.6,
+        "dx": 0,
+        "dy": -12,
+        "label": {
+          "en": "Tsing Yi",
+          "zh-HK": "青衣",
+          "zh-CN": "青衣"
+        }
+      },
+      {
+        "type": "site",
+        "x": 274.0,
+        "y": 164.4,
+        "dx": 13,
+        "dy": 22,
+        "label": {
+          "en": "Kowloon",
+          "zh-HK": "九龍",
+          "zh-CN": "九龙"
+        }
+      },
+      {
+        "type": "site",
+        "x": 270.6,
+        "y": 183.2,
+        "dx": 0,
+        "dy": 33,
+        "label": {
+          "en": "Central",
+          "zh-HK": "中環",
+          "zh-CN": "中环"
+        }
+      },
+      {
+        "type": "region",
+        "x": 123.4,
+        "y": 229.2,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Lantau",
+          "zh-HK": "大嶼山",
+          "zh-CN": "大屿山"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "From Rangoon the route leads north through Lashio, then east to Kunming. The route from Ledo joins north of Lashio. The air route crosses to Kunming from Chabua, west of Ledo.",
+      "zh-HK": "路線由仰光北上經臘戍，再向東至昆明。利多公路在臘戍以北接上原路。空運由利多以西的查布亞飛往昆明。",
+      "zh-CN": "路线由仰光北上经腊戍，再向东至昆明。利多公路在腊戍以北接上原路。空运由利多以西的查布亚飞往昆明。"
+    },
+    "id": "visual-republic",
+    "base": "visual-republic",
+    "title": {
+      "en": "Supply routes to Kunming, 1942–45",
+      "zh-HK": "1942至1945年通往昆明的補給線",
+      "zh-CN": "1942至1945年通往昆明的补给线"
+    },
+    "paths": [
+      {
+        "type": "route",
+        "d": "M163.2,236.4L161.6,136.2L195.0,117.6L199.2,95.5L217.0,88.2L223.4,75.2L244.6,65.9L294.4,76.7"
+      },
+      {
+        "type": "move",
+        "d": "M142.4,29.8L174.0,13.2L206.0,17.4L244.0,44.6L289.3,73.5"
+      },
+      {
+        "type": "ties",
+        "d": "M155.2,33.1L162.0,48.4L188.0,70.1L199.2,95.5"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 142.4,
+        "y": 29.8,
+        "dx": -10,
+        "dy": 4,
+        "label": {
+          "en": "Chabua",
+          "zh-HK": "查布亞",
+          "zh-CN": "查布亚"
+        }
+      },
+      {
+        "type": "site",
+        "x": 155.2,
+        "y": 33.1,
+        "dx": 13,
+        "dy": 6,
+        "label": {
+          "en": "Ledo",
+          "zh-HK": "利多",
+          "zh-CN": "利多"
+        }
+      },
+      {
+        "type": "site",
+        "x": 188.0,
+        "y": 70.1,
+        "dx": -11,
+        "dy": -2,
+        "label": {
+          "en": "Myitkyina",
+          "zh-HK": "密支那",
+          "zh-CN": "密支那"
+        }
+      },
+      {
+        "type": "site",
+        "x": 195.0,
+        "y": 117.6,
+        "dx": 9,
+        "dy": 21,
+        "label": {
+          "en": "Lashio",
+          "zh-HK": "臘戍",
+          "zh-CN": "腊戍"
+        }
+      },
+      {
+        "type": "site",
+        "x": 163.2,
+        "y": 236.4,
+        "dx": 10,
+        "dy": 5,
+        "label": {
+          "en": "Rangoon",
+          "zh-HK": "仰光",
+          "zh-CN": "仰光"
+        }
+      },
+      {
+        "type": "site",
+        "x": 294.4,
+        "y": 76.7,
+        "dx": 10,
+        "dy": 6,
+        "label": {
+          "en": "Kunming",
+          "zh-HK": "昆明",
+          "zh-CN": "昆明"
+        }
+      },
+      {
+        "type": "region",
+        "x": 268.0,
+        "y": 31.0,
+        "dx": 14,
+        "dy": 2,
+        "label": {
+          "en": "Yunnan",
+          "zh-HK": "雲南",
+          "zh-CN": "云南"
+        }
+      },
+      {
+        "type": "region",
+        "x": 120.0,
+        "y": 184.1,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Burma",
+          "zh-HK": "緬甸",
+          "zh-CN": "缅甸"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "The arrows lead from Washington to Atlanta, then west to Houston and north-west to Seattle on the Pacific coast.",
+      "zh-HK": "箭嘴由華盛頓指向亞特蘭大，再西行至侯斯頓，最後向西北指向太平洋沿岸的西雅圖。",
+      "zh-CN": "箭嘴由华盛顿指向亚特兰大，再西行至休斯敦，最后向西北指向太平洋沿岸的西雅图。"
+    },
+    "id": "visual-reform",
+    "base": "visual-reform",
+    "title": {
+      "en": "Deng Xiaoping’s US itinerary, January–February 1979",
+      "zh-HK": "1979年1至2月鄧小平訪美行程",
+      "zh-CN": "1979年1至2月邓小平访美行程"
+    },
+    "paths": [
+      {
+        "type": "move",
+        "d": "M336.3,138.6L293.9,178.9"
+      },
+      {
+        "type": "move",
+        "d": "M289.6,183.0L225.3,214.7"
+      },
+      {
+        "type": "move",
+        "d": "M219.9,217.3L53.2,67.6"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 336.3,
+        "y": 138.6,
+        "dx": -10,
+        "dy": -7,
+        "label": {
+          "en": "Washington",
+          "zh-HK": "華盛頓",
+          "zh-CN": "华盛顿"
+        }
+      },
+      {
+        "type": "site",
+        "x": 289.6,
+        "y": 183.0,
+        "dx": 8,
+        "dy": 17,
+        "label": {
+          "en": "Atlanta",
+          "zh-HK": "亞特蘭大",
+          "zh-CN": "亚特兰大"
+        }
+      },
+      {
+        "type": "site",
+        "x": 219.9,
+        "y": 217.3,
+        "dx": 0,
+        "dy": 22,
+        "label": {
+          "en": "Houston",
+          "zh-HK": "侯斯頓",
+          "zh-CN": "休斯敦"
+        }
+      },
+      {
+        "type": "site",
+        "x": 48.7,
+        "y": 63.6,
+        "dx": 10,
+        "dy": -5,
+        "label": {
+          "en": "Seattle",
+          "zh-HK": "西雅圖",
+          "zh-CN": "西雅图"
+        }
+      },
+      {
+        "type": "region",
+        "x": 190.5,
+        "y": 94.7,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "United States",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "The line runs west from Tokyo via Shizuoka, Nagoya and Kyoto to Shin-Osaka along the Pacific side of Honshu. Niigata lies to the north on the opposite coast.",
+      "zh-HK": "鐵路沿本州太平洋一側，由東京西行，經靜岡、名古屋和京都至新大阪。新潟在北面的另一側海岸。",
+      "zh-CN": "铁路沿本州太平洋一侧，由东京西行，经静冈、名古屋和京都至新大阪。新潟在北面的另一侧海岸。"
+    },
+    "id": "visual-growth",
+    "base": "visual-growth",
+    "title": {
+      "en": "The Tokaido Shinkansen at its opening, 1964",
+      "zh-HK": "1964年東海道新幹線通車",
+      "zh-CN": "1964年东海道新干线通车"
+    },
+    "paths": [
+      {
+        "type": "route",
+        "d": "M326.7,156.1L319.0,165.2L292.3,186.5L269.7,184.9L255.9,194.0L222.1,208.4L178.5,183.3L148.2,175.3L121.0,192.9L107.7,206.8"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 326.7,
+        "y": 156.1,
+        "dx": -10,
+        "dy": -11,
+        "label": {
+          "en": "Tokyo",
+          "zh-HK": "東京",
+          "zh-CN": "东京"
+        }
+      },
+      {
+        "type": "site",
+        "x": 255.9,
+        "y": 194.0,
+        "dx": 10,
+        "dy": 15,
+        "label": {
+          "en": "Shizuoka",
+          "zh-HK": "靜岡",
+          "zh-CN": "静冈"
+        }
+      },
+      {
+        "type": "site",
+        "x": 178.5,
+        "y": 183.3,
+        "dx": 0,
+        "dy": 24,
+        "label": {
+          "en": "Nagoya",
+          "zh-HK": "名古屋",
+          "zh-CN": "名古屋"
+        }
+      },
+      {
+        "type": "site",
+        "x": 121.0,
+        "y": 192.9,
+        "dx": -10,
+        "dy": -20,
+        "label": {
+          "en": "Kyoto",
+          "zh-HK": "京都",
+          "zh-CN": "京都"
+        }
+      },
+      {
+        "type": "site",
+        "x": 107.7,
+        "y": 206.8,
+        "dx": -9,
+        "dy": 19,
+        "label": {
+          "en": "Shin-Osaka",
+          "zh-HK": "新大阪",
+          "zh-CN": "新大阪"
+        }
+      },
+      {
+        "type": "site",
+        "x": 289.2,
+        "y": 36.3,
+        "dx": -10,
+        "dy": 4,
+        "label": {
+          "en": "Niigata",
+          "zh-HK": "新潟",
+          "zh-CN": "新潟"
+        }
+      },
+      {
+        "type": "water",
+        "x": 234.4,
+        "y": 268.3,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Pacific Ocean",
+          "zh-HK": "太平洋",
+          "zh-CN": "太平洋"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "Dover and Calais face each other across the narrow Channel. The arrow runs west from Aachen via Liège to Brussels and then south-west towards Paris.",
+      "zh-HK": "多佛與加來隔着狹窄的海峽相望。箭嘴由亞琛向西經列日至布魯塞爾，再向西南指向巴黎。",
+      "zh-CN": "多弗与加来隔着狭窄的海峡相望。箭嘴由亚琛向西经列日至布鲁塞尔，再向西南指向巴黎。"
+    },
+    "id": "visual-july",
+    "base": "visual-july",
+    "title": {
+      "en": "The western approaches, August 1914",
+      "zh-HK": "1914年8月西線進軍方向",
+      "zh-CN": "1914年8月西线进军方向"
+    },
+    "paths": [
+      {
+        "type": "move",
+        "d": "M281.0,130.2L263.3,136.9L220.9,126.4L207.0,144.5L183.7,174.1L170.4,202.7"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 115.1,
+        "y": 113.0,
+        "dx": -10,
+        "dy": -4,
+        "label": {
+          "en": "Dover",
+          "zh-HK": "多佛",
+          "zh-CN": "多弗"
+        }
+      },
+      {
+        "type": "site",
+        "x": 134.3,
+        "y": 121.6,
+        "dx": -6,
+        "dy": 20,
+        "label": {
+          "en": "Calais",
+          "zh-HK": "加來",
+          "zh-CN": "加来"
+        }
+      },
+      {
+        "type": "site",
+        "x": 220.9,
+        "y": 126.4,
+        "dx": 0,
+        "dy": -12,
+        "label": {
+          "en": "Brussels",
+          "zh-HK": "布魯塞爾",
+          "zh-CN": "布鲁塞尔"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 263.3,
+        "y": 136.9,
+        "dx": 0,
+        "dy": 22,
+        "label": {
+          "en": "Liège",
+          "zh-HK": "列日",
+          "zh-CN": "列日"
+        }
+      },
+      {
+        "type": "site",
+        "x": 281.0,
+        "y": 130.2,
+        "dx": 8,
+        "dy": -8,
+        "label": {
+          "en": "Aachen",
+          "zh-HK": "亞琛",
+          "zh-CN": "亚琛"
+        }
+      },
+      {
+        "type": "site",
+        "x": 151.3,
+        "y": 221.3,
+        "dx": -10,
+        "dy": 6,
+        "label": {
+          "en": "Paris",
+          "zh-HK": "巴黎",
+          "zh-CN": "巴黎"
+        }
+      },
+      {
+        "type": "region",
+        "x": 240.0,
+        "y": 271.8,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "France",
+          "zh-HK": "法國",
+          "zh-CN": "法国"
+        }
+      },
+      {
+        "type": "water",
+        "x": 174.6,
+        "y": 59.6,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "North Sea",
+          "zh-HK": "北海",
+          "zh-CN": "北海"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "The route south from Suez branches towards Massawa and around the Horn of Africa to Mogadishu. Arrows approach Ethiopia from the north and south-east.",
+      "zh-HK": "由蘇彝士南下的航線分成兩支，一支到馬薩瓦，另一支繞過非洲之角到摩加迪沙。箭嘴由北方與東南方指向埃塞俄比亞。",
+      "zh-CN": "由苏伊士南下的航线分成两支，一支到马萨瓦，另一支绕过非洲之角到摩加迪沙。箭嘴由北方与东南方指向埃塞俄比亚。"
+    },
+    "id": "visual-versailles",
+    "base": "visual-versailles",
+    "title": {
+      "en": "Italian supply lines and Ethiopia, 1935–36",
+      "zh-HK": "1935至1936年意軍補給線與埃塞俄比亞",
+      "zh-CN": "1935至1936年意军补给线与埃塞俄比亚"
+    },
+    "paths": [
+      {
+        "type": "route",
+        "d": "M70.6,9.4L109.4,16.3L112.4,28.2L129.4,56.4L176.5,112.7L209.4,153.1L193.5,163.4"
+      },
+      {
+        "type": "route",
+        "d": "M209.4,153.1L239.4,191.6L271.8,199.2L338.8,194.5L341.2,216.1L294.1,272.4L262.6,290.7"
+      },
+      {
+        "type": "move",
+        "d": "M193.5,163.4L194.1,187.9L186.8,219.4"
+      },
+      {
+        "type": "move",
+        "d": "M262.6,290.7L247.1,247.1L225.9,222.6"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 112.4,
+        "y": 28.2,
+        "dx": 11,
+        "dy": 4,
+        "label": {
+          "en": "Suez Canal",
+          "zh-HK": "蘇彝士運河",
+          "zh-CN": "苏伊士运河"
+        }
+      },
+      {
+        "type": "site",
+        "x": 193.5,
+        "y": 163.4,
+        "dx": -11,
+        "dy": 0,
+        "label": {
+          "en": "Massawa",
+          "zh-HK": "馬薩瓦",
+          "zh-CN": "马萨瓦"
+        }
+      },
+      {
+        "type": "site",
+        "x": 262.6,
+        "y": 290.7,
+        "dx": -10,
+        "dy": 4,
+        "label": {
+          "en": "Mogadishu",
+          "zh-HK": "摩加迪沙",
+          "zh-CN": "摩加迪沙"
+        }
+      },
+      {
+        "type": "site",
+        "x": 185.4,
+        "y": 225.2,
+        "dx": -10,
+        "dy": 4,
+        "label": {
+          "en": "Addis Ababa",
+          "zh-HK": "亞的斯亞貝巴",
+          "zh-CN": "亚的斯亚贝巴"
+        }
+      },
+      {
+        "type": "region",
+        "x": 94.1,
+        "y": 99.6,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Egypt",
+          "zh-HK": "埃及",
+          "zh-CN": "埃及"
+        }
+      },
+      {
+        "type": "region",
+        "x": 155.3,
+        "y": 199.2,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Ethiopia",
+          "zh-HK": "埃塞俄比亞",
+          "zh-CN": "埃塞俄比亚"
+        }
+      },
+      {
+        "type": "region",
+        "x": 280.0,
+        "y": 108.0,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Arabia",
+          "zh-HK": "阿拉伯半島",
+          "zh-CN": "阿拉伯半岛"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "Southampton and Portsmouth lie north of the Channel. On the French coast, Cherbourg lies west of Omaha, which is west of Arromanches.",
+      "zh-HK": "修咸頓和樸次茅斯位於海峽以北。法國沿岸由西至東依次為瑟堡、奧馬哈灘和阿羅芒什。",
+      "zh-CN": "南安普敦和朴次茅斯位于海峡以北。法国沿岸由西至东依次为瑟堡、奥马哈滩和阿罗芒什。"
+    },
+    "id": "visual-wars",
+    "base": "visual-wars",
+    "title": {
+      "en": "Normandy’s supply problem, June 1944",
+      "zh-HK": "1944年6月諾曼第的補給難題",
+      "zh-CN": "1944年6月诺曼第的补给难题"
+    },
+    "paths": [
+      {
+        "type": "move",
+        "d": "M146.7,68.7L168.7,126.6L180.5,213.8"
+      },
+      {
+        "type": "move",
+        "d": "M166.7,79.5L182.0,126.6L197.7,216.8"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 146.7,
+        "y": 68.7,
+        "dx": -9,
+        "dy": -4,
+        "label": {
+          "en": "Southampton",
+          "zh-HK": "修咸頓",
+          "zh-CN": "南安普敦"
+        }
+      },
+      {
+        "type": "site",
+        "x": 166.7,
+        "y": 79.5,
+        "dx": 10,
+        "dy": 11,
+        "label": {
+          "en": "Portsmouth",
+          "zh-HK": "樸次茅斯",
+          "zh-CN": "朴次茅斯"
+        }
+      },
+      {
+        "type": "site",
+        "x": 132.0,
+        "y": 193.3,
+        "dx": -10,
+        "dy": -5,
+        "label": {
+          "en": "Cherbourg",
+          "zh-HK": "瑟堡",
+          "zh-CN": "瑟堡"
+        }
+      },
+      {
+        "type": "site",
+        "x": 181.3,
+        "y": 219.7,
+        "dx": -10,
+        "dy": 22,
+        "label": {
+          "en": "Omaha · A",
+          "zh-HK": "奧馬哈灘 · A",
+          "zh-CN": "奥马哈滩 · A"
+        }
+      },
+      {
+        "type": "site",
+        "x": 198.7,
+        "y": 222.7,
+        "dx": 9,
+        "dy": 9,
+        "label": {
+          "en": "Arromanches · B",
+          "zh-HK": "阿羅芒什 · B",
+          "zh-CN": "阿罗芒什 · B"
+        }
+      },
+      {
+        "type": "region",
+        "x": 220.0,
+        "y": 275.7,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Normandy",
+          "zh-HK": "諾曼第",
+          "zh-CN": "诺曼第"
+        }
+      },
+      {
+        "type": "water",
+        "x": 298.0,
+        "y": 151.1,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Channel",
+          "zh-HK": "英倫海峽",
+          "zh-CN": "英伦海峡"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "The summer arrow passes Seoul towards Pusan in the south-east. The sea route reaches Inchon on the west coast near Seoul, well north of Pusan.",
+      "zh-HK": "夏季攻勢的箭嘴經漢城指向東南方的釜山。海路通往西岸鄰近漢城的仁川，遠在釜山以北。",
+      "zh-CN": "夏季攻势的箭嘴经汉城指向东南方的釜山。海路通往西岸邻近汉城的仁川，远在釜山以北。"
+    },
+    "id": "visual-cuba",
+    "base": "visual-cuba",
+    "title": {
+      "en": "Korea, June–September 1950",
+      "zh-HK": "1950年6至9月的朝鮮半島",
+      "zh-CN": "1950年6至9月的朝鲜半岛"
+    },
+    "paths": [
+      {
+        "type": "move",
+        "d": "M194.6,98.8L202.9,132.9L220.0,180.2L251.8,199.6"
+      },
+      {
+        "type": "route",
+        "d": "M60.7,259.6L112.5,162.8L190.0,136.8"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 158.9,
+        "y": 76.3,
+        "dx": -10,
+        "dy": -1,
+        "label": {
+          "en": "Pyongyang",
+          "zh-HK": "平壤",
+          "zh-CN": "平壤"
+        }
+      },
+      {
+        "type": "site",
+        "x": 202.9,
+        "y": 132.9,
+        "dx": 11,
+        "dy": -2,
+        "label": {
+          "en": "Seoul · Jun / Sep",
+          "zh-HK": "漢城 · 6月及9月",
+          "zh-CN": "汉城 · 6月及9月"
+        }
+      },
+      {
+        "type": "battle",
+        "x": 190.0,
+        "y": 136.8,
+        "dx": -16,
+        "dy": -7,
+        "label": {
+          "en": "Inchon · 15 Sep",
+          "zh-HK": "仁川 · 9月15日",
+          "zh-CN": "仁川 · 9月15日"
+        }
+      },
+      {
+        "type": "site",
+        "x": 276.4,
+        "y": 228.6,
+        "dx": -11,
+        "dy": 13,
+        "label": {
+          "en": "Pusan",
+          "zh-HK": "釜山",
+          "zh-CN": "釜山"
+        }
+      },
+      {
+        "type": "region",
+        "x": 205.4,
+        "y": 41.1,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "North Korea",
+          "zh-HK": "北韓",
+          "zh-CN": "朝鲜"
+        }
+      },
+      {
+        "type": "region",
+        "x": 210.7,
+        "y": 218.2,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "South Korea",
+          "zh-HK": "南韓",
+          "zh-CN": "韩国"
+        }
+      },
+      {
+        "type": "water",
+        "x": 51.8,
+        "y": 193.0,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Yellow Sea",
+          "zh-HK": "黃海",
+          "zh-CN": "黄海"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "The six founding states cluster on the continent. Britain and Ireland lie off its north-west coast. Denmark is immediately north of West Germany.",
+      "zh-HK": "六個創始國集中在歐洲大陸。英國和愛爾蘭位於大陸西北岸對開，丹麥則在西德正北。",
+      "zh-CN": "六个创始国集中在欧洲大陆。英国和爱尔兰位于大陆西北岸对开，丹麦则在西德正北。"
+    },
+    "id": "visual-europe",
+    "base": "visual-europe",
+    "title": {
+      "en": "European Communities, the Six and the 1973 entrants",
+      "zh-HK": "歐洲共同體六個創始國與1973年加入的三國",
+      "zh-CN": "欧洲共同体六个创始国与1973年加入的三国"
+    },
+    "paths": [
+      {
+        "type": "route",
+        "d": "M188.1,122.0L195.0,124.8"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 67.3,
+        "y": 86.8,
+        "dx": 0,
+        "dy": 24,
+        "label": {
+          "en": "Ireland · 1973",
+          "zh-HK": "愛爾蘭 · 1973",
+          "zh-CN": "爱尔兰 · 1973"
+        }
+      },
+      {
+        "type": "site",
+        "x": 141.0,
+        "y": 68.2,
+        "dx": -8,
+        "dy": -8,
+        "label": {
+          "en": "UK · 1973",
+          "zh-HK": "英國 · 1973",
+          "zh-CN": "英国 · 1973"
+        }
+      },
+      {
+        "type": "site",
+        "x": 289.5,
+        "y": 46.5,
+        "dx": -5,
+        "dy": -12,
+        "label": {
+          "en": "Denmark · 1973",
+          "zh-HK": "丹麥 · 1973",
+          "zh-CN": "丹麦 · 1973"
+        }
+      },
+      {
+        "type": "site",
+        "x": 240.6,
+        "y": 105.1,
+        "dx": 8,
+        "dy": -17,
+        "label": {
+          "en": "Netherlands · 1957",
+          "zh-HK": "荷蘭 · 1957",
+          "zh-CN": "荷兰 · 1957"
+        }
+      },
+      {
+        "type": "site",
+        "x": 226.9,
+        "y": 126.5,
+        "dx": -13,
+        "dy": 17,
+        "label": {
+          "en": "Belgium · 1957",
+          "zh-HK": "比利時 · 1957",
+          "zh-CN": "比利时 · 1957"
+        }
+      },
+      {
+        "type": "site",
+        "x": 249.3,
+        "y": 145.5,
+        "dx": -11,
+        "dy": 28,
+        "label": {
+          "en": "Luxembourg · 1957",
+          "zh-HK": "盧森堡 · 1957",
+          "zh-CN": "卢森堡 · 1957"
+        }
+      },
+      {
+        "type": "site",
+        "x": 301.0,
+        "y": 131.8,
+        "dx": 0,
+        "dy": 34,
+        "label": {
+          "en": "FRG · 1957",
+          "zh-HK": "西德 · 1957",
+          "zh-CN": "西德 · 1957"
+        }
+      },
+      {
+        "type": "site",
+        "x": 202.4,
+        "y": 199.3,
+        "dx": 0,
+        "dy": 25,
+        "label": {
+          "en": "France · 1957",
+          "zh-HK": "法國 · 1957",
+          "zh-CN": "法国 · 1957"
+        }
+      },
+      {
+        "type": "site",
+        "x": 329.4,
+        "y": 252.5,
+        "dx": -11,
+        "dy": 4,
+        "label": {
+          "en": "Italy · 1957",
+          "zh-HK": "意大利 · 1957",
+          "zh-CN": "意大利 · 1957"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "The Syr Darya approaches the north of the lake near Aralsk from the east. The Amu Darya flows north-west past Nukus to the southern shore near Muynak.",
+      "zh-HK": "錫爾河從東面流入阿拉爾斯克附近的北部湖區，阿姆河往西北經努庫斯流至穆伊納克附近的南岸。",
+      "zh-CN": "锡尔河从东面流入阿拉尔斯克附近的北部湖区，阿姆河往西北经努库斯流至穆伊纳克附近的南岸。"
+    },
+    "id": "visual-planet",
+    "base": "visual-planet",
+    "title": {
+      "en": "Rivers feeding the Aral Sea before large-scale diversion",
+      "zh-HK": "大規模引水前流入鹹海的河流",
+      "zh-CN": "大规模引水前流入咸海的河流"
+    },
+    "paths": [
+      {
+        "type": "river",
+        "d": "M358.3,189.9L325.2,195.7L275.1,204.4L260.9,188.9L269.6,158.9L217.4,119.2L158.8,104.6L140.9,94.4L132.2,94.9"
+      },
+      {
+        "type": "river",
+        "d": "M299.1,261.6L260.9,269.3L213.9,260.6L183.8,230.6L139.1,191.8L115.0,165.5L109.6,144.3L115.5,132.1"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 150.8,
+        "y": 81.4,
+        "dx": -8,
+        "dy": -5,
+        "label": {
+          "en": "Aralsk",
+          "zh-HK": "阿拉爾斯克",
+          "zh-CN": "阿拉尔斯克"
+        }
+      },
+      {
+        "type": "site",
+        "x": 104.7,
+        "y": 140.1,
+        "dx": -9,
+        "dy": 11,
+        "label": {
+          "en": "Muynak",
+          "zh-HK": "穆伊納克",
+          "zh-CN": "穆伊纳克"
+        }
+      },
+      {
+        "type": "site",
+        "x": 217.4,
+        "y": 119.2,
+        "dx": 8,
+        "dy": -7,
+        "label": {
+          "en": "Kyzylorda",
+          "zh-HK": "克孜勒奧爾達",
+          "zh-CN": "克孜勒奥尔达"
+        }
+      },
+      {
+        "type": "site",
+        "x": 115.0,
+        "y": 165.5,
+        "dx": -8,
+        "dy": 23,
+        "label": {
+          "en": "Nukus",
+          "zh-HK": "努庫斯",
+          "zh-CN": "努库斯"
+        }
+      },
+      {
+        "type": "water",
+        "x": 69.6,
+        "y": 114.3,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Aral Sea",
+          "zh-HK": "鹹海",
+          "zh-CN": "咸海"
+        }
+      },
+      {
+        "type": "water",
+        "x": 292.2,
+        "y": 152.5,
+        "dx": 0,
+        "dy": -7,
+        "label": {
+          "en": "Syr Darya",
+          "zh-HK": "錫爾河",
+          "zh-CN": "锡尔河"
+        }
+      },
+      {
+        "type": "water",
+        "x": 222.6,
+        "y": 228.6,
+        "dx": 7,
+        "dy": -5,
+        "label": {
+          "en": "Amu Darya",
+          "zh-HK": "阿姆河",
+          "zh-CN": "阿姆河"
+        }
+      },
+      {
+        "type": "region",
+        "x": 215.7,
+        "y": 42.6,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Kazakhstan",
+          "zh-HK": "哈薩克斯坦",
+          "zh-CN": "哈萨克斯坦"
+        }
+      },
+      {
+        "type": "region",
+        "x": 207.0,
+        "y": 184.1,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Uzbekistan",
+          "zh-HK": "烏茲別克斯坦",
+          "zh-CN": "乌兹别克斯坦"
+        }
+      }
+    ]
+  },
+  {
+    "reading": {
+      "en": "In the upper panel Houston is west of Kennedy Space Center on the Florida coast. In the lower panel Moscow is north-west of Baikonur.",
+      "zh-HK": "上圖顯示侯斯頓在佛羅里達沿岸的甘迺迪太空中心以西。下圖顯示莫斯科在拜科努爾西北方。",
+      "zh-CN": "上图显示休斯敦在佛罗里达沿岸的肯尼迪航天中心以西。下图显示莫斯科在拜科努尔西北方。"
+    },
+    "id": "visual-health",
+    "base": "visual-health",
+    "title": {
+      "en": "Apollo–Soyuz, July 1975",
+      "zh-HK": "1975年7月阿波羅號與聯盟號",
+      "zh-CN": "1975年7月阿波罗号与联盟号"
+    },
+    "paths": [
+      {
+        "type": "ties",
+        "d": "M141.9,80.8L279.5,91.5"
+      },
+      {
+        "type": "ties",
+        "d": "M142.6,190.6L302.1,270.3"
+      }
+    ],
+    "points": [
+      {
+        "type": "site",
+        "x": 141.9,
+        "y": 80.8,
+        "dx": 0,
+        "dy": -19,
+        "label": {
+          "en": "Houston · Control",
+          "zh-HK": "侯斯頓 · 控制中心",
+          "zh-CN": "休斯敦 · 控制中心"
+        }
+      },
+      {
+        "type": "site",
+        "x": 279.5,
+        "y": 91.5,
+        "dx": -9,
+        "dy": 24,
+        "label": {
+          "en": "Kennedy · Launch",
+          "zh-HK": "甘迺迪 · 發射場",
+          "zh-CN": "肯尼迪 · 发射场"
+        }
+      },
+      {
+        "type": "site",
+        "x": 142.6,
+        "y": 190.6,
+        "dx": 11,
+        "dy": 3,
+        "label": {
+          "en": "Moscow · Control",
+          "zh-HK": "莫斯科 · 控制中心",
+          "zh-CN": "莫斯科 · 控制中心"
+        }
+      },
+      {
+        "type": "site",
+        "x": 302.1,
+        "y": 270.3,
+        "dx": -11,
+        "dy": 15,
+        "label": {
+          "en": "Baikonur · Launch",
+          "zh-HK": "拜科努爾 · 發射場",
+          "zh-CN": "拜科努尔 · 发射场"
+        }
+      },
+      {
+        "type": "region",
+        "x": 200.0,
+        "y": 21.7,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "USA",
+          "zh-HK": "美國",
+          "zh-CN": "美国"
+        }
+      },
+      {
+        "type": "region",
+        "x": 125.0,
+        "y": 238.0,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "USSR",
+          "zh-HK": "蘇聯",
+          "zh-CN": "苏联"
+        }
+      },
+      {
+        "type": "water",
+        "x": 341.9,
+        "y": 60.8,
+        "dx": 0,
+        "dy": 0,
+        "label": {
+          "en": "Atlantic",
+          "zh-HK": "大西洋",
+          "zh-CN": "大西洋"
+        }
+      }
+    ]
   }
 ]

@@ -40,6 +40,7 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
   </details>}
   <nav class="jump no-print" aria-label={heading}>
     {grades.map(g=><a href={'#'+g}>{g.toUpperCase()}</a>)}
+    {!senior && <a href="#visual">{t('dbqVisual')}</a>}
   </nav>
   {grades.map(grade=>{
     const entries = (senior ? studies : papers).filter(p=>p.grade===grade);
@@ -59,7 +60,7 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
                   <p>{p.aim[locale]}</p>
                   <strong>{t(scope(p))}</strong>
                 </> : <>
-                  <span class="kicker">{p.unit && <>{t('dbqAdvanced')} · </>}{total(p)} {t('dbqMark')} · {p.further?20:30} {t('dbqTime')}</span>
+                  <span class="kicker">{p.unit && <>{t(p.mapNote ? 'dbqVisual' : 'dbqAdvanced')} · </>}{total(p)} {t('dbqMark')} · {p.further?20:30} {t('dbqTime')}</span>
                   <h3>{p.title[locale]}</h3>
                   {sourceLabel(p.id)==='extraSource' && <strong>{t('extraSource')}</strong>}
                 </>}
@@ -74,8 +75,23 @@ const grades = senior ? ['s4','s5','s6'] : ['s1','s2','s3','s4','s5','s6'];
       </ul>
     </section>
   })}
+  {!senior && <section class="no-print" id="visual">
+    <h2>{t('dbqVisual')}</h2>
+    <div class="shelf">
+      {grades.filter(g=>g>='s4').map(grade=><div>
+        <h3>{grade.toUpperCase()}</h3>
+        {papers.filter(p=>p.grade===grade && p.mapNote).map(p=>
+          <a class="preview" href={href('dbq/'+p.id)}>
+            <img src={base+studyPhoto(p.picture).src} loading="lazy" alt="" width="80" height="60"/>
+            {p.title[locale]}
+          </a>)}
+      </div>)}
+    </div>
+  </section>}
 </Base>
 <style>
+.preview {display:flex;align-items:center;gap:.7rem;line-height:1.4;padding:.6rem 0;border-top:1px solid var(--line)}
+.preview img {object-fit:contain;background:var(--sheet);flex:none}
 .outline {margin-top:1.5rem;background:var(--sheet);padding:.2rem 1rem;border:1px solid var(--line)}
 .outline summary {padding:.65rem 0;cursor:pointer;font-weight:bold;color:var(--teal)}
 .outline div {display:grid;grid-template-columns:1fr 2fr;gap:.5rem;border-top:1px solid var(--line);padding:.7rem 0}

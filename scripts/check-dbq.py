@@ -14,7 +14,7 @@ units = json.loads(Path('src/data/senior.json').read_text())
 
 def check_print(page, count=3, spaces=None):
     page.evaluate('window.print=()=>{}')
-    page.locator('summary').first.click()
+    page.locator('[data-paper] summary').first.click()
     page.locator('textarea').first.fill('Student draft <1>')
     for mode in ('paper', 'key', 'responses'):
         page.locator('[data-output=' + mode + ']').click()
@@ -40,6 +40,11 @@ with sync_playwright() as playwright:
             url = base + prefix + section + '/'
             page.goto(url)
             assert page.locator('.study').count() == len(rows)
+            if section == 'dbq':
+                visual = [p for p in papers if p['id'].endswith('-visual')]
+                assert page.locator('#visual a').count() == len(visual)
+                for p in visual:
+                    assert page.locator('#visual a[href$="/dbq/'+p['id']+'/"]').count() == 1
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), url
             for row in rows:
                 page.goto(url + row['id'] + '/')
@@ -60,6 +65,9 @@ with sync_playwright() as playwright:
                     })''')
                     assert page.locator('#investigation output b').inner_text() == '15'
                     assert page.locator('.layout section').count() == len(row['sections'])
+                    for p in papers:
+                        if p.get('unit') == row['id'] and p.get('mapNote'):
+                            assert page.locator('#practice a[href$="/dbq/'+p['id']+'/"]').count() == 1
                     if row['code'] != 'I':
                         assert page.locator('#practice a[href*="/essays/"]').count() > 0
                 if section == 'dbq':
@@ -70,10 +78,25 @@ with sync_playwright() as playwright:
                     assert page.locator('details[open]').count() == 0
                     assert page.locator('.sources figure').count() == 3
                     svg = page.locator('.map svg')
+                    if row.get('mapNote'):
+                        assert svg.evaluate("""s=>{
+                            const frame=s.getBoundingClientRect()
+                            const labels=[...s.querySelectorAll('text')].map(t=>t.getBoundingClientRect())
+                            return labels.every((a,i)=>a.left>=frame.left && a.right<=frame.right &&
+                                a.top>=frame.top && a.bottom<=frame.bottom &&
+                                labels.slice(i+1).every(b=>a.right<=b.left || b.right<=a.left ||
+                                    a.bottom<=b.top || b.bottom<=a.top))
+                        }"""), page.url
                     before = svg.bounding_box()['width']
                     page.locator('.zoom input').press('ArrowRight')
                     assert svg.bounding_box()['width'] > before > 0
-                    if row['id'] in ('human-needs', 'cuba', 'civic-evidence'):
+                    if row.get('mapNote'):
+                        assert row['mapNote'][lang] in page.locator('#source-b figcaption').inner_text()
+                        assert page.locator('#source-c a').get_attribute('href') == row['url']
+                        if 'table' in row:
+                            labels = [v[lang] for v in row['table']['labels']]
+                            assert page.locator('tbody th').all_text_contents() == labels
+                    if row['id'] in ('human-needs', 'cuba', 'civic-evidence', 'housing-visual'):
                         check_print(page)
                         page.locator('.shortcuts a').nth(1).click()
                         assert page.url.endswith('#source-b')
