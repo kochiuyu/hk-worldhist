@@ -1042,6 +1042,17 @@ for (const sim of s1Sims) {
     if (!factionIds.has(territory.faction)) fail(`simulation ${sim.id} territory ${territory.id} has unknown faction`);
     const nums = [...String(territory.d).matchAll(/-?\d+(?:\.\d+)?/g)].map(Number);
     for (let i = 0; i < nums.length; i += 2) inFrame(nums[i], nums[i + 1], 960, 640, `simulation ${sim.id} territory ${territory.id}`);
+    const corners = [];
+    for (let i = 0; i < nums.length; i += 2) {
+      const pt = [nums[i], nums[i + 1]];
+      if (!corners.some((seen) => seen[0] === pt[0] && seen[1] === pt[1])) corners.push(pt);
+    }
+    const axisAligned = corners.length === 4
+      && corners.every((pt, index) => {
+        const next = corners[(index + 1) % corners.length];
+        return pt[0] === next[0] || pt[1] === next[1];
+      });
+    if (axisAligned) fail(`simulation ${sim.id} territory ${territory.id} is a 4-corner axis-aligned rectangle`);
     if (territory.label) inFrame(territory.label.x, territory.label.y, 960, 640, `simulation ${sim.id} label ${territory.id}`);
   }
   for (const capital of sim.capitals) {

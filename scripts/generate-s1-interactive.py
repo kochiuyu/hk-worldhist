@@ -1291,4 +1291,7 @@ def build_diags():
 if __name__ == "__main__":
     build_sims()
     build_diags()
+    # Territory boxes are only a temporary scaffold; replace them with land-clipped outlines.
+    import runpy
+    runpy.run_path(str(ROOT / "scripts" / "shape-s1-territories.py"), run_name="__main__")
     print("done")
