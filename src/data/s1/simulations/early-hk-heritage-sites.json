@@ -1,0 +1,384 @@
+{
+  "id": "early-hk-heritage-sites",
+  "grade": "s1",
+  "topicId": "early-hong-kong",
+  "section": "early-groups",
+  "baseMapId": "hong-kong-prd",
+  "title": {
+    "en": "Archaeological and coastal heritage sites",
+    "zh-HK": "考古與海岸古蹟",
+    "zh-CN": "考古与海岸古迹"
+  },
+  "subtitle": {
+    "en": "Wong Tei Tung, Lei Cheng Uk, Tuen Mun and Tai O.",
+    "zh-HK": "黃地峒、李鄭屋、屯門與大澳。",
+    "zh-CN": "黄地峒、李郑屋、屯门与大澳。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise ancient borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確古界。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确古界。"
+  },
+  "balanceMode": "network",
+  "openingLabel": {
+    "en": "Sites",
+    "zh-HK": "遺址分布",
+    "zh-CN": "遗址分布"
+  },
+  "factions": [
+    {
+      "id": "stone",
+      "name": {
+        "en": "Stone Age sites",
+        "zh-HK": "石器遺址",
+        "zh-CN": "石器遗址"
+      },
+      "color": "#c45c26",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "han",
+      "name": {
+        "en": "Han tomb",
+        "zh-HK": "漢墓",
+        "zh-CN": "汉墓"
+      },
+      "color": "#7a2e24",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "coast",
+      "name": {
+        "en": "Coastal towns",
+        "zh-HK": "沿海市鎮",
+        "zh-CN": "沿海市镇"
+      },
+      "color": "#0e3d4a",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "saikung",
+      "faction": "stone",
+      "name": {
+        "en": "Sai Kung",
+        "zh-HK": "西貢",
+        "zh-CN": "西贡"
+      },
+      "capitalId": "wongtei",
+      "annexedYear": null,
+      "d": "M776.1 300.5L762.6 295.9L768.9 283.7L774.4 283.7L776.6 300.1ZM809.0 217.9L820.5 233.7L810.4 275.5L792.3 288.7L792.6 284.8L778.5 277.2L776.7 265.2L768.1 273.0L758.0 276.1L743.7 263.0L739.6 263.0L737.7 250.4L759.9 211.5L793.6 201.2L795.7 206.5L798.1 202.8L804.3 211.3L806.0 218.5Z",
+      "label": {
+        "x": 778.1,
+        "y": 218.2
+      },
+      "labelEn": {
+        "x": 778.1,
+        "y": 218.2
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Wong Tei Tung near Sham Chung has debated stone finds.",
+        "zh-HK": "深涌附近黃地峒的石器年代曾有爭議。",
+        "zh-CN": "深涌附近黄地峒的石器年代曾有争议。"
+      }
+    },
+    {
+      "id": "shamshuipo",
+      "faction": "han",
+      "name": {
+        "en": "Sham Shui Po",
+        "zh-HK": "深水埗",
+        "zh-CN": "深水埗"
+      },
+      "capitalId": "leicheng",
+      "annexedYear": null,
+      "d": "M608.5 349.9L615.9 358.6L615.9 365.6L620.5 367.3L642.7 353.4L644.7 325.6L624.5 311.7L602.3 322.8L595.1 340.0Z",
+      "label": {
+        "x": 626.5,
+        "y": 345.7
+      },
+      "labelEn": {
+        "x": 626.5,
+        "y": 345.7
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Lei Cheng Uk is an Eastern Han tomb in urban Kowloon.",
+        "zh-HK": "李鄭屋是九龍市區的東漢墓。",
+        "zh-CN": "李郑屋是九龙市区的东汉墓。"
+      }
+    },
+    {
+      "id": "tuenmun",
+      "faction": "coast",
+      "name": {
+        "en": "Tuen Mun",
+        "zh-HK": "屯門",
+        "zh-CN": "屯门"
+      },
+      "capitalId": "tuenmun",
+      "annexedYear": null,
+      "d": "M405.5 296.3L409.2 292.4L429.1 289.3L418.7 277.3L425.1 268.4L427.4 278.3L431.2 279.3L437.2 296.7L442.1 298.6L460.8 286.6L466.9 250.4L442.6 228.2L412.3 239.3L396.1 269.9L402.2 295.0Z",
+      "label": {
+        "x": 439.5,
+        "y": 276.2
+      },
+      "labelEn": {
+        "x": 439.5,
+        "y": 276.2
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Tuen Mun was a coastal and maritime point in the Hong Kong region.",
+        "zh-HK": "屯門是香港地區的沿海和海上據點。",
+        "zh-CN": "屯门是香港地区的沿海和海上据点。"
+      }
+    },
+    {
+      "id": "taio",
+      "faction": "coast",
+      "name": {
+        "en": "Tai O",
+        "zh-HK": "大澳",
+        "zh-CN": "大澳"
+      },
+      "capitalId": "taio",
+      "annexedYear": null,
+      "d": "M313.1 440.4L303.8 449.7L310.0 456.0L310.0 464.7L302.4 467.3L302.4 481.1L295.1 481.1L309.2 489.7L329.4 473.0L331.5 442.4L320.4 432.3Z",
+      "label": {
+        "x": 313.3,
+        "y": 471.0
+      },
+      "labelEn": {
+        "x": 313.3,
+        "y": 471.0
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Tai O keeps a fishing-harbour heritage on Lantau.",
+        "zh-HK": "大澳在大嶼山保存漁港傳承。",
+        "zh-CN": "大澳在大屿山保存渔港传承。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "wongtei",
+      "faction": "stone",
+      "name": {
+        "en": "Wong Tei Tung",
+        "zh-HK": "黃地峒",
+        "zh-CN": "黄地峒"
+      },
+      "x": 783.2,
+      "y": 243.5,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "The 2007 report by Tracey Lu questioned an early Palaeolithic date.",
+        "zh-HK": "呂烈丹2007年報告質疑早期舊石器斷代。",
+        "zh-CN": "吕烈丹2007年报告质疑早期旧石器断代。"
+      },
+      "territoryId": "saikung"
+    },
+    {
+      "id": "leicheng",
+      "faction": "han",
+      "name": {
+        "en": "Lei Cheng Uk",
+        "zh-HK": "李鄭屋",
+        "zh-CN": "李郑屋"
+      },
+      "x": 616.4,
+      "y": 340.9,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "The brick tomb shows Han-period presence in the region.",
+        "zh-HK": "磚室墓顯示漢代已有人在這地區活動。",
+        "zh-CN": "砖室墓显示汉代已有人在这地区活动。"
+      },
+      "territoryId": "shamshuipo"
+    },
+    {
+      "id": "tuenmun",
+      "faction": "coast",
+      "name": {
+        "en": "Tuen Mun",
+        "zh-HK": "屯門",
+        "zh-CN": "屯门"
+      },
+      "x": 430.5,
+      "y": 263.0,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "A coastal gateway facing the Pearl River approaches.",
+        "zh-HK": "面向珠江口航道的沿海門戶。",
+        "zh-CN": "面向珠江口航道的沿海门户。"
+      },
+      "territoryId": "tuenmun"
+    },
+    {
+      "id": "taio",
+      "faction": "coast",
+      "name": {
+        "en": "Tai O",
+        "zh-HK": "大澳",
+        "zh-CN": "大澳"
+      },
+      "x": 308.2,
+      "y": 453.6,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Tai O’s boat parade is one of the four official heritage cases.",
+        "zh-HK": "大澳遊涌是四個官方非遺個案之一。",
+        "zh-CN": "大澳游涌是四个官方非遗个案之一。"
+      },
+      "territoryId": "taio"
+    }
+  ],
+  "phases": [
+    {
+      "id": "p0",
+      "year": -3000,
+      "yearLabel": {
+        "en": "Prehistory to Han",
+        "zh-HK": "史前至漢代",
+        "zh-CN": "史前至汉代"
+      },
+      "stepLabel": {
+        "en": "Early sites",
+        "zh-HK": "早期遺址",
+        "zh-CN": "早期遗址"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Stone Age and Han evidence",
+        "zh-HK": "石器與漢代證據",
+        "zh-CN": "石器与汉代证据"
+      },
+      "summary": {
+        "en": "Hong Kong’s human story includes Stone Age sites and the Lei Cheng Uk Han tomb.",
+        "zh-HK": "香港的人類歷史包括石器遺址和李鄭屋漢墓。",
+        "zh-CN": "香港的人类历史包括石器遗址和李郑屋汉墓。"
+      },
+      "keyTakeaway": {
+        "en": "Chipped tools alone cannot date Wong Tei Tung.",
+        "zh-HK": "單憑打製石器不能為黃地峒斷代。",
+        "zh-CN": "单凭打制石器不能为黄地峒断代。"
+      },
+      "ownership": {
+        "saikung": "stone",
+        "shamshuipo": "han",
+        "tuenmun": "coast",
+        "taio": "coast"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "wongtei",
+        "leicheng"
+      ],
+      "relatedFigures": []
+    },
+    {
+      "id": "p1",
+      "year": 1800,
+      "yearLabel": {
+        "en": "Coastal heritage",
+        "zh-HK": "海岸傳承",
+        "zh-CN": "海岸传承"
+      },
+      "stepLabel": {
+        "en": "Harbours",
+        "zh-HK": "屯門與大澳",
+        "zh-CN": "屯门与大澳"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Tuen Mun and Tai O",
+        "zh-HK": "屯門與大澳",
+        "zh-CN": "屯门与大澳"
+      },
+      "summary": {
+        "en": "Coastal settlements show how sea routes and fishing shaped local life.",
+        "zh-HK": "沿海聚落顯示航道和漁業如何塑造地方生活。",
+        "zh-CN": "沿海聚落显示航道和渔业如何塑造地方生活。"
+      },
+      "keyTakeaway": {
+        "en": "Heritage sites connect archaeology with living communities.",
+        "zh-HK": "古蹟把考古與仍然生活其中的社群連起來。",
+        "zh-CN": "古迹把考古与仍然生活其中的社群连起来。"
+      },
+      "ownership": {
+        "saikung": "stone",
+        "shamshuipo": "han",
+        "tuenmun": "coast",
+        "taio": "coast"
+      },
+      "arrows": [
+        {
+          "id": "c1",
+          "from": [
+            434.5,
+            264.3
+          ],
+          "to": [
+            313.3,
+            459.1
+          ],
+          "controlPoint": [
+            373.9,
+            349.7
+          ],
+          "label": {
+            "en": "Coastal link",
+            "zh-HK": "海岸連繫",
+            "zh-CN": "海岸连系"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "sea"
+        }
+      ],
+      "highlightCapitals": [
+        "tuenmun",
+        "taio"
+      ],
+      "relatedFigures": []
+    }
+  ]
+}

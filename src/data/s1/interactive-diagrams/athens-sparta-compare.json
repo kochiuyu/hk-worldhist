@@ -1,0 +1,317 @@
+{
+  "id": "athens-sparta-compare",
+  "grade": "s1",
+  "topicId": "european-civilisation",
+  "section": "greece",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Athens democracy and Sparta oligarchy",
+    "zh-HK": "雅典民主與斯巴達寡頭",
+    "zh-CN": "雅典民主与斯巴达寡头"
+  },
+  "subtitle": {
+    "en": "Two Greek models of citizenship and rule.",
+    "zh-HK": "兩種希臘公民與統治模式。",
+    "zh-CN": "两种希腊公民与统治模式。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "ath",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 60,
+      "y": 40,
+      "w": 280,
+      "h": 80,
+      "label": {
+        "en": "Athens",
+        "zh-HK": "雅典",
+        "zh-CN": "雅典"
+      },
+      "note": {
+        "en": "A polis that developed citizen democracy.",
+        "zh-HK": "發展出公民民主的城邦。",
+        "zh-CN": "发展出公民民主的城邦。"
+      }
+    },
+    {
+      "id": "spa",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 620,
+      "y": 40,
+      "w": 280,
+      "h": 80,
+      "label": {
+        "en": "Sparta",
+        "zh-HK": "斯巴達",
+        "zh-CN": "斯巴达"
+      },
+      "note": {
+        "en": "An oligarchy ruled by a narrow citizen elite.",
+        "zh-HK": "由少數公民精英統治的寡頭政體。",
+        "zh-CN": "由少数公民精英统治的寡头政体。"
+      }
+    },
+    {
+      "id": "assy",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 60,
+      "y": 180,
+      "w": 280,
+      "h": 80,
+      "label": {
+        "en": "Assembly",
+        "zh-HK": "公民大會",
+        "zh-CN": "公民大会"
+      },
+      "note": {
+        "en": "Male citizens debated and voted.",
+        "zh-HK": "男性公民辯論和投票。",
+        "zh-CN": "男性公民辩论和投票。"
+      }
+    },
+    {
+      "id": "agoge",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 620,
+      "y": 180,
+      "w": 280,
+      "h": 80,
+      "label": {
+        "en": "Military training",
+        "zh-HK": "軍事訓練",
+        "zh-CN": "军事训练"
+      },
+      "note": {
+        "en": "Spartan life centred on war and discipline.",
+        "zh-HK": "斯巴達生活以戰爭和紀律為中心。",
+        "zh-CN": "斯巴达生活以战争和纪律为中心。"
+      }
+    },
+    {
+      "id": "limit",
+      "kind": "band",
+      "tone": "ink",
+      "x": 340,
+      "y": 340,
+      "w": 280,
+      "h": 90,
+      "label": {
+        "en": "Shared limits",
+        "zh-HK": "共同限制",
+        "zh-CN": "共同限制"
+      },
+      "note": {
+        "en": "Women, foreigners and enslaved people were excluded from rule.",
+        "zh-HK": "婦女、外邦人和奴隸被排除在統治之外。",
+        "zh-CN": "妇女、外邦人和奴隶被排除在统治之外。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "ath",
+      "to": "assy",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "spa",
+      "to": "agoge",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "assy",
+      "to": "limit",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "agoge",
+      "to": "limit",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "main",
+      "label": {
+        "en": "Athens",
+        "zh-HK": "雅典",
+        "zh-CN": "雅典"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Citizens",
+            "zh-HK": "公民",
+            "zh-CN": "公民"
+          },
+          "summary": {
+            "en": "Athens widened participation after Cleisthenes.",
+            "zh-HK": "克里斯提尼之後，雅典擴大公民參與。",
+            "zh-CN": "克里斯提尼之后，雅典扩大公民参与。"
+          },
+          "takeaway": {
+            "en": "Democracy here meant citizen rule, not modern universal suffrage.",
+            "zh-HK": "這裏的民主指公民統治，並非現代普選。",
+            "zh-CN": "这里的民主指公民统治，并非现代普选。"
+          },
+          "visibleNodes": [
+            "ath",
+            "assy"
+          ],
+          "highlightNodes": [
+            "ath"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Limits",
+            "zh-HK": "限制",
+            "zh-CN": "限制"
+          },
+          "summary": {
+            "en": "Athenian democracy still excluded many residents.",
+            "zh-HK": "雅典民主仍排除許多居民。",
+            "zh-CN": "雅典民主仍排除许多居民。"
+          },
+          "takeaway": {
+            "en": "Ask who could speak in the assembly.",
+            "zh-HK": "要問誰能在公民大會發言。",
+            "zh-CN": "要问谁能在公民大会发言。"
+          },
+          "visibleNodes": [
+            "ath",
+            "assy",
+            "limit"
+          ],
+          "highlightNodes": [
+            "limit"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": {
+        "en": "Sparta",
+        "zh-HK": "斯巴達",
+        "zh-CN": "斯巴达"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Oligarchy",
+            "zh-HK": "寡頭",
+            "zh-CN": "寡头"
+          },
+          "summary": {
+            "en": "Sparta kept power with a small citizen body and two kings.",
+            "zh-HK": "斯巴達把權力留在少數公民和兩位國王手中。",
+            "zh-CN": "斯巴达把权力留在少数公民和两位国王手中。"
+          },
+          "takeaway": {
+            "en": "Military training shaped Spartan citizenship.",
+            "zh-HK": "軍事訓練塑造斯巴達公民身分。",
+            "zh-CN": "军事训练塑造斯巴达公民身份。"
+          },
+          "visibleNodes": [
+            "spa",
+            "agoge"
+          ],
+          "highlightNodes": [
+            "spa"
+          ],
+          "visibleEdges": [
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Compare",
+            "zh-HK": "比較",
+            "zh-CN": "比较"
+          },
+          "summary": {
+            "en": "Both poleis excluded large groups from power.",
+            "zh-HK": "兩個城邦都把大批人口排除在權力之外。",
+            "zh-CN": "两个城邦都把大批人口排除在权力之外。"
+          },
+          "takeaway": {
+            "en": "Compare institutions, not only battles.",
+            "zh-HK": "比較制度，而不只比較戰役。",
+            "zh-CN": "比较制度，而不只比较战役。"
+          },
+          "visibleNodes": [
+            "spa",
+            "agoge",
+            "limit",
+            "ath"
+          ],
+          "highlightNodes": [
+            "limit"
+          ],
+          "visibleEdges": [
+            "e2",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e4"
+          ]
+        }
+      ]
+    }
+  ]
+}

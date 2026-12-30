@@ -1,0 +1,447 @@
+{
+  "id": "festivals-heritage-compare",
+  "grade": "s1",
+  "topicId": "early-hong-kong",
+  "section": "heritage-compare",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Comparing festivals and conservation",
+    "zh-HK": "比較節慶與非遺保育",
+    "zh-CN": "比较节庆与非遗保育"
+  },
+  "subtitle": {
+    "en": "Place, community, change and how heritage is kept.",
+    "zh-HK": "地方、社群、變遷，以及傳承如何保存。",
+    "zh-CN": "地方、社群、变迁，以及传承如何保存。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "jiao",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 40,
+      "y": 36,
+      "w": 200,
+      "h": 76,
+      "label": {
+        "en": "Jiao",
+        "zh-HK": "太平清醮",
+        "zh-CN": "太平清醮"
+      },
+      "note": {
+        "en": "Island community and Pak Tai.",
+        "zh-HK": "島上社群與北帝。",
+        "zh-CN": "岛上社群与北帝。"
+      }
+    },
+    {
+      "id": "fire",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 270,
+      "y": 36,
+      "w": 200,
+      "h": 76,
+      "label": {
+        "en": "Fire dragon",
+        "zh-HK": "火龍",
+        "zh-CN": "火龙"
+      },
+      "note": {
+        "en": "Hakka village memory in Tai Hang.",
+        "zh-HK": "大坑客家村落記憶。",
+        "zh-CN": "大坑客家村落记忆。"
+      }
+    },
+    {
+      "id": "taio",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500,
+      "y": 36,
+      "w": 200,
+      "h": 76,
+      "label": {
+        "en": "Tai O",
+        "zh-HK": "大澳",
+        "zh-CN": "大澳"
+      },
+      "note": {
+        "en": "Fishing associations and boats.",
+        "zh-HK": "漁民團體與船艇。",
+        "zh-CN": "渔民团体与船艇。"
+      }
+    },
+    {
+      "id": "yulan",
+      "kind": "card",
+      "tone": "ink",
+      "x": 730,
+      "y": 36,
+      "w": 190,
+      "h": 76,
+      "label": {
+        "en": "Yu Lan",
+        "zh-HK": "盂蘭",
+        "zh-CN": "盂兰"
+      },
+      "note": {
+        "en": "Chiu Chow migrant networks.",
+        "zh-HK": "潮籍移民網絡。",
+        "zh-CN": "潮籍移民网络。"
+      }
+    },
+    {
+      "id": "place",
+      "kind": "band",
+      "tone": "paper",
+      "x": 200,
+      "y": 180,
+      "w": 250,
+      "h": 76,
+      "label": {
+        "en": "Place",
+        "zh-HK": "地方",
+        "zh-CN": "地方"
+      },
+      "note": {
+        "en": "Each rite is tied to a harbour, island or street.",
+        "zh-HK": "每項儀式都連着港口、島嶼或街道。",
+        "zh-CN": "每项仪式都连着港口、岛屿或街道。"
+      }
+    },
+    {
+      "id": "people",
+      "kind": "band",
+      "tone": "paper",
+      "x": 510,
+      "y": 180,
+      "w": 250,
+      "h": 76,
+      "label": {
+        "en": "Community",
+        "zh-HK": "社群",
+        "zh-CN": "社群"
+      },
+      "note": {
+        "en": "Organisers keep skills and stories.",
+        "zh-HK": "主辦者保存技藝和故事。",
+        "zh-CN": "主办者保存技艺和故事。"
+      }
+    },
+    {
+      "id": "risk",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 200,
+      "y": 320,
+      "w": 250,
+      "h": 76,
+      "label": {
+        "en": "Change",
+        "zh-HK": "變遷",
+        "zh-CN": "变迁"
+      },
+      "note": {
+        "en": "Urban life can weaken transmission.",
+        "zh-HK": "城市生活可能削弱傳承。",
+        "zh-CN": "城市生活可能削弱传承。"
+      }
+    },
+    {
+      "id": "keep",
+      "kind": "card",
+      "tone": "jade",
+      "x": 510,
+      "y": 320,
+      "w": 250,
+      "h": 76,
+      "label": {
+        "en": "Conservation",
+        "zh-HK": "保育",
+        "zh-CN": "保育"
+      },
+      "note": {
+        "en": "Listing, education and community practice.",
+        "zh-HK": "名錄、教育和社群實踐。",
+        "zh-CN": "名录、教育和社群实践。"
+      }
+    },
+    {
+      "id": "judge",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 450,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "Compare and judge",
+        "zh-HK": "比較與判斷",
+        "zh-CN": "比较与判断"
+      },
+      "note": {
+        "en": "Ask who benefits and who keeps the rite alive.",
+        "zh-HK": "要問誰受益、誰使儀式延續。",
+        "zh-CN": "要问谁受益、谁使仪式延续。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "jiao",
+      "to": "place",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "fire",
+      "to": "place",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "taio",
+      "to": "people",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "yulan",
+      "to": "people",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "place",
+      "to": "risk",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "people",
+      "to": "keep",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e7",
+      "from": "risk",
+      "to": "judge",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e8",
+      "from": "keep",
+      "to": "judge",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "compare",
+      "label": {
+        "en": "Compare",
+        "zh-HK": "比較",
+        "zh-CN": "比较"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Four rites",
+            "zh-HK": "四項儀式",
+            "zh-CN": "四项仪式"
+          },
+          "summary": {
+            "en": "The four festivals belong to different communities.",
+            "zh-HK": "四項節慶屬於不同社群。",
+            "zh-CN": "四项节庆属于不同社群。"
+          },
+          "takeaway": {
+            "en": "Name the community before comparing the show.",
+            "zh-HK": "比較場面之前，先指出社群。",
+            "zh-CN": "比较场面之前，先指出社群。"
+          },
+          "visibleNodes": [
+            "jiao",
+            "fire",
+            "taio",
+            "yulan"
+          ],
+          "highlightNodes": [
+            "jiao",
+            "fire",
+            "taio",
+            "yulan"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Place",
+            "zh-HK": "地方",
+            "zh-CN": "地方"
+          },
+          "summary": {
+            "en": "Place and community explain why each rite looks different.",
+            "zh-HK": "地方和社群解釋各項儀式為何不同。",
+            "zh-CN": "地方和社群解释各项仪式为何不同。"
+          },
+          "takeaway": {
+            "en": "A fishing harbour is not the same as an island jiao.",
+            "zh-HK": "漁港與島上太平清醮並不相同。",
+            "zh-CN": "渔港与岛上太平清醮并不相同。"
+          },
+          "visibleNodes": [
+            "jiao",
+            "fire",
+            "taio",
+            "yulan",
+            "place",
+            "people"
+          ],
+          "highlightNodes": [
+            "place",
+            "people"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e1",
+            "e3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "label": {
+        "en": "Conservation",
+        "zh-HK": "保育",
+        "zh-CN": "保育"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Change",
+            "zh-HK": "變遷",
+            "zh-CN": "变迁"
+          },
+          "summary": {
+            "en": "Migration and urban growth change how rites are held.",
+            "zh-HK": "移民和城市發展改變儀式的舉行方式。",
+            "zh-CN": "移民和城市发展改变仪式的举行方式。"
+          },
+          "takeaway": {
+            "en": "Heritage can survive in new settings.",
+            "zh-HK": "傳承可以在新環境中延續。",
+            "zh-CN": "传承可以在新环境中延续。"
+          },
+          "visibleNodes": [
+            "place",
+            "people",
+            "risk"
+          ],
+          "highlightNodes": [
+            "risk"
+          ],
+          "visibleEdges": [
+            "e5"
+          ],
+          "highlightEdges": [
+            "e5"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Keep alive",
+            "zh-HK": "保存",
+            "zh-CN": "保存"
+          },
+          "summary": {
+            "en": "Conservation needs community practice, not only a list.",
+            "zh-HK": "保育需要社群實踐，而不只是名錄。",
+            "zh-CN": "保育需要社群实践，而不只是名录。"
+          },
+          "takeaway": {
+            "en": "Judge heritage by who still performs it.",
+            "zh-HK": "判斷傳承，要看誰仍在實踐。",
+            "zh-CN": "判断传承，要看谁仍在实践。"
+          },
+          "visibleNodes": [
+            "place",
+            "people",
+            "risk",
+            "keep",
+            "judge"
+          ],
+          "highlightNodes": [
+            "keep",
+            "judge"
+          ],
+          "visibleEdges": [
+            "e5",
+            "e6",
+            "e7",
+            "e8"
+          ],
+          "highlightEdges": [
+            "e6",
+            "e8"
+          ]
+        }
+      ]
+    }
+  ]
+}

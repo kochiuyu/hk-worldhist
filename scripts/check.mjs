@@ -1007,6 +1007,108 @@ for (const paper of papers) {
   });
 }
 console.log(`Source practice covers ${papers.length} papers, ${papers.flatMap(p=>p.parts).length} marked parts, ${essays.length} essays and ${studies.length} senior studies with ${investigations.length} investigations.`);
+
+const simMaps = {};
+for (const name of readdirSync('src/data/simulations')) {
+  if (!name.endsWith('-base-map.json')) continue;
+  const map = readJson(join('src/data/simulations', name));
+  simMaps[map.id] = map;
+  if (map.width !== 960 || map.height !== 640 || map.viewBox !== '0 0 960 640') fail(`base map ${map.id} must be 960×640`);
+  walkLocalized(map, `sim-map.${map.id}`);
+}
+const s1Sims = readdirSync('src/data/s1/simulations').filter((name) => name.endsWith('.json')).map((name) => readJson(join('src/data/s1/simulations', name)));
+const s1Diags = readdirSync('src/data/s1/interactive-diagrams').filter((name) => name.endsWith('.json')).map((name) => readJson(join('src/data/s1/interactive-diagrams', name)));
+if (s1Sims.length < 10) fail(`need 10+ S1 map simulations, got ${s1Sims.length}`);
+if (s1Diags.length < 20) fail(`need 20+ S1 interactive diagrams, got ${s1Diags.length}`);
+if (s1Sims.length + s1Diags.length < 30) fail(`need >= 30 unique S1 interactive SVGs, got ${s1Sims.length + s1Diags.length}`);
+const svgIds = new Set();
+const topicSections = Object.fromEntries(topics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
+function inFrame(x, y, w, h, label) {
+  if (![x, y].every(Number.isFinite) || x < 0 || y < 0 || x > w || y > h) fail(`${label} is outside the ${w}×${h} frame`);
+}
+for (const sim of s1Sims) {
+  walkLocalized(sim, `s1.sim.${sim.id}`);
+  if (!sim.id || svgIds.has(sim.id)) fail(`duplicate or missing interactive SVG id ${sim.id}`);
+  svgIds.add(sim.id);
+  if (sim.grade !== 's1' || !topicSections[sim.topicId] || !topicSections[sim.topicId].has(sim.section)) fail(`invalid topic/section for simulation ${sim.id}`);
+  for (const section of sim.alsoSections ?? []) {
+    if (!topicSections[sim.topicId].has(section)) fail(`invalid alsoSection ${section} on ${sim.id}`);
+  }
+  if (!simMaps[sim.baseMapId]) fail(`simulation ${sim.id} missing base map ${sim.baseMapId}`);
+  if (sim.periodId || sim.comicId) fail(`simulation ${sim.id} should not use periodId or comics links`);
+  const factionIds = new Set(sim.factions.map((faction) => faction.id));
+  const territoryIds = new Set(sim.territories.map((territory) => territory.id));
+  for (const territory of sim.territories) {
+    if (!factionIds.has(territory.faction)) fail(`simulation ${sim.id} territory ${territory.id} has unknown faction`);
+    const nums = [...String(territory.d).matchAll(/-?\d+(?:\.\d+)?/g)].map(Number);
+    for (let i = 0; i < nums.length; i += 2) inFrame(nums[i], nums[i + 1], 960, 640, `simulation ${sim.id} territory ${territory.id}`);
+    const corners = [];
+    for (let i = 0; i < nums.length; i += 2) {
+      const pt = [nums[i], nums[i + 1]];
+      if (!corners.some((seen) => seen[0] === pt[0] && seen[1] === pt[1])) corners.push(pt);
+    }
+    const axisAligned = corners.length === 4
+      && corners.every((pt, index) => {
+        const next = corners[(index + 1) % corners.length];
+        return pt[0] === next[0] || pt[1] === next[1];
+      });
+    if (axisAligned) fail(`simulation ${sim.id} territory ${territory.id} is a 4-corner axis-aligned rectangle`);
+    if (territory.label) inFrame(territory.label.x, territory.label.y, 960, 640, `simulation ${sim.id} label ${territory.id}`);
+  }
+  for (const capital of sim.capitals) {
+    inFrame(capital.x, capital.y, 960, 640, `simulation ${sim.id} capital ${capital.id}`);
+    if (capital.territoryId && !territoryIds.has(capital.territoryId)) fail(`simulation ${sim.id} capital ${capital.id} unknown territory`);
+  }
+  if (!sim.phases?.length) fail(`simulation ${sim.id} has no phases`);
+  for (const phase of sim.phases) {
+    for (const territoryId of territoryIds) {
+      if (!phase.ownership?.[territoryId] || !factionIds.has(phase.ownership[territoryId])) fail(`simulation ${sim.id} phase ${phase.id} missing ownership for ${territoryId}`);
+    }
+    for (const arrow of phase.arrows ?? []) {
+      inFrame(arrow.from[0], arrow.from[1], 960, 640, `simulation ${sim.id} arrow ${arrow.id} from`);
+      inFrame(arrow.to[0], arrow.to[1], 960, 640, `simulation ${sim.id} arrow ${arrow.id} to`);
+    }
+  }
+}
+for (const diagram of s1Diags) {
+  walkLocalized(diagram, `s1.diag.${diagram.id}`);
+  if (!diagram.id || svgIds.has(diagram.id)) fail(`duplicate or missing interactive SVG id ${diagram.id}`);
+  svgIds.add(diagram.id);
+  if (diagram.grade !== 's1' || diagram.viewBox !== '0 0 960 560' || !topicSections[diagram.topicId] || !topicSections[diagram.topicId].has(diagram.section)) {
+    fail(`invalid interactive diagram ${diagram.id}`);
+  }
+  for (const section of diagram.alsoSections ?? []) {
+    if (!topicSections[diagram.topicId].has(section)) fail(`invalid alsoSection ${section} on ${diagram.id}`);
+  }
+  const nodeIds = new Set(diagram.nodes.map((node) => node.id));
+  const edgeIds = new Set(diagram.edges.map((edge) => edge.id));
+  for (const node of diagram.nodes) {
+    if (node.x < 0 || node.y < 0 || node.x + node.w > 960 || node.y + node.h > 560) fail(`diagram ${diagram.id} node ${node.id} outside frame`);
+  }
+  for (const edge of diagram.edges) {
+    if (!nodeIds.has(edge.from) || !nodeIds.has(edge.to)) fail(`diagram ${diagram.id} edge ${edge.id} references a missing node`);
+  }
+  if (!diagram.modes?.length) fail(`diagram ${diagram.id} has no modes`);
+  for (const mode of diagram.modes) {
+    if (!mode.steps?.length) fail(`diagram ${diagram.id} mode ${mode.id} has no steps`);
+    for (const step of mode.steps) {
+      for (const id of step.highlightNodes ?? []) {
+        if (!(step.visibleNodes ?? []).includes(id)) fail(`diagram ${diagram.id} highlights hidden node ${id}`);
+      }
+      for (const id of step.highlightEdges ?? []) {
+        if (!(step.visibleEdges ?? []).includes(id)) fail(`diagram ${diagram.id} highlights hidden edge ${id}`);
+      }
+      for (const id of [...(step.visibleNodes ?? []), ...(step.highlightNodes ?? [])]) {
+        if (!nodeIds.has(id)) fail(`diagram ${diagram.id} step ${step.id} unknown node ${id}`);
+      }
+      for (const id of [...(step.visibleEdges ?? []), ...(step.highlightEdges ?? [])]) {
+        if (!edgeIds.has(id)) fail(`diagram ${diagram.id} step ${step.id} unknown edge ${id}`);
+      }
+    }
+  }
+}
+console.log(`${s1Sims.length} S1 map simulations and ${s1Diags.length} S1 interactive diagrams`);
+
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);

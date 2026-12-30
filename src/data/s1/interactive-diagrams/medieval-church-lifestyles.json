@@ -1,0 +1,396 @@
+{
+  "id": "medieval-church-lifestyles",
+  "grade": "s1",
+  "topicId": "european-civilisation",
+  "section": "church",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Church, monasteries and medieval lives",
+    "zh-HK": "教會、修道院與中世紀生活",
+    "zh-CN": "教会、修道院与中世纪生活"
+  },
+  "subtitle": {
+    "en": "Faith, learning and the lives of social classes.",
+    "zh-HK": "信仰、學術與各階層生活。",
+    "zh-CN": "信仰、学术与各阶层生活。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "pope",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 28,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "Church",
+        "zh-HK": "教會",
+        "zh-CN": "教会"
+      },
+      "note": {
+        "en": "The Christian Church guided belief and learning.",
+        "zh-HK": "基督宗教教會引導信仰和學術。",
+        "zh-CN": "基督宗教教会引导信仰和学术。"
+      }
+    },
+    {
+      "id": "monk",
+      "kind": "card",
+      "tone": "jade",
+      "x": 60,
+      "y": 160,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Monasteries",
+        "zh-HK": "修道院",
+        "zh-CN": "修道院"
+      },
+      "note": {
+        "en": "Monks prayed, copied books and farmed.",
+        "zh-HK": "修士祈禱、抄書和耕作。",
+        "zh-CN": "修士祈祷、抄书和耕作。"
+      }
+    },
+    {
+      "id": "gothic",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 650,
+      "y": 160,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Gothic churches",
+        "zh-HK": "哥德式教堂",
+        "zh-CN": "哥特式教堂"
+      },
+      "note": {
+        "en": "Cathedrals showed faith, skill and civic pride.",
+        "zh-HK": "主教座堂展現信仰、技藝和城市自豪。",
+        "zh-CN": "主教座堂展现信仰、技艺和城市自豪。"
+      }
+    },
+    {
+      "id": "noble",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 60,
+      "y": 320,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Nobles",
+        "zh-HK": "貴族",
+        "zh-CN": "贵族"
+      },
+      "note": {
+        "en": "Castles, hunting and war training.",
+        "zh-HK": "城堡、狩獵和軍事訓練。",
+        "zh-CN": "城堡、狩猎和军事训练。"
+      }
+    },
+    {
+      "id": "town",
+      "kind": "card",
+      "tone": "jade",
+      "x": 280,
+      "y": 320,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Townspeople",
+        "zh-HK": "市民",
+        "zh-CN": "市民"
+      },
+      "note": {
+        "en": "Merchants and guild craft workers.",
+        "zh-HK": "商人和行會工匠。",
+        "zh-CN": "商人和行会工匠。"
+      }
+    },
+    {
+      "id": "peasant",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 320,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Peasants",
+        "zh-HK": "農民",
+        "zh-CN": "农民"
+      },
+      "note": {
+        "en": "The majority who carried heavy labour.",
+        "zh-HK": "佔多數並承擔繁重勞動的人。",
+        "zh-CN": "占多数并承担繁重劳动的人。"
+      }
+    },
+    {
+      "id": "clergy",
+      "kind": "card",
+      "tone": "ink",
+      "x": 720,
+      "y": 320,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Clergy",
+        "zh-HK": "神職人員",
+        "zh-CN": "神职人员"
+      },
+      "note": {
+        "en": "Prayer, teaching and Church lands.",
+        "zh-HK": "祈禱、教學和教會土地。",
+        "zh-CN": "祈祷、教学和教会土地。"
+      }
+    },
+    {
+      "id": "uni",
+      "kind": "band",
+      "tone": "paper",
+      "x": 355,
+      "y": 450,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "Universities",
+        "zh-HK": "大學",
+        "zh-CN": "大学"
+      },
+      "note": {
+        "en": "Medieval schools grew from Church learning.",
+        "zh-HK": "中世紀學校由教會學術發展而來。",
+        "zh-CN": "中世纪学校由教会学术发展而来。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "pope",
+      "to": "monk",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "pope",
+      "to": "gothic",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "monk",
+      "to": "uni",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "gothic",
+      "to": "clergy",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "noble",
+      "to": "peasant",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "main",
+      "label": {
+        "en": "Church",
+        "zh-HK": "教會",
+        "zh-CN": "教会"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Monks",
+            "zh-HK": "修士",
+            "zh-CN": "修士"
+          },
+          "summary": {
+            "en": "Benedictine houses organised prayer and work.",
+            "zh-HK": "本篤會院舍組織祈禱與勞動。",
+            "zh-CN": "本笃会院舍组织祈祷与劳动。"
+          },
+          "takeaway": {
+            "en": "Monasteries preserved books.",
+            "zh-HK": "修道院保存書籍。",
+            "zh-CN": "修道院保存书籍。"
+          },
+          "visibleNodes": [
+            "pope",
+            "monk"
+          ],
+          "highlightNodes": [
+            "monk"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Learning",
+            "zh-HK": "學術",
+            "zh-CN": "学术"
+          },
+          "summary": {
+            "en": "Gothic cathedrals and universities grew with the Church.",
+            "zh-HK": "哥德式主教座堂和大學隨教會發展。",
+            "zh-CN": "哥特式主教座堂和大学随教会发展。"
+          },
+          "takeaway": {
+            "en": "Faith and learning were linked.",
+            "zh-HK": "信仰與學術互相連繫。",
+            "zh-CN": "信仰与学术互相连系。"
+          },
+          "visibleNodes": [
+            "pope",
+            "monk",
+            "gothic",
+            "uni"
+          ],
+          "highlightNodes": [
+            "gothic",
+            "uni"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e2",
+            "e3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": {
+        "en": "Lifestyles",
+        "zh-HK": "生活方式",
+        "zh-CN": "生活方式"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Classes",
+            "zh-HK": "階層",
+            "zh-CN": "阶层"
+          },
+          "summary": {
+            "en": "Nobles, clergy, townspeople and peasants lived differently.",
+            "zh-HK": "貴族、神職、市民和農民生活不同。",
+            "zh-CN": "贵族、神职、市民和农民生活不同。"
+          },
+          "takeaway": {
+            "en": "Daily life followed rank and work.",
+            "zh-HK": "日常生活隨身分和職業而異。",
+            "zh-CN": "日常生活随身份和职业而异。"
+          },
+          "visibleNodes": [
+            "noble",
+            "town",
+            "peasant",
+            "clergy"
+          ],
+          "highlightNodes": [
+            "peasant"
+          ],
+          "visibleEdges": [
+            "e5"
+          ],
+          "highlightEdges": [
+            "e5"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Church role",
+            "zh-HK": "教會角色",
+            "zh-CN": "教会角色"
+          },
+          "summary": {
+            "en": "Clergy served parishes and held land.",
+            "zh-HK": "神職人員服務堂區並擁有土地。",
+            "zh-CN": "神职人员服务堂区并拥有土地。"
+          },
+          "takeaway": {
+            "en": "Compare a castle, a workshop and a village.",
+            "zh-HK": "比較城堡、作坊和村落。",
+            "zh-CN": "比较城堡、作坊和村落。"
+          },
+          "visibleNodes": [
+            "pope",
+            "noble",
+            "town",
+            "peasant",
+            "clergy",
+            "gothic"
+          ],
+          "highlightNodes": [
+            "clergy"
+          ],
+          "visibleEdges": [
+            "e2",
+            "e4",
+            "e5"
+          ],
+          "highlightEdges": [
+            "e4"
+          ]
+        }
+      ]
+    }
+  ],
+  "alsoSections": [
+    "medieval-life"
+  ]
+}

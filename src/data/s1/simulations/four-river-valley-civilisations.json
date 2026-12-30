@@ -1,0 +1,381 @@
+{
+  "id": "four-river-valley-civilisations",
+  "grade": "s1",
+  "topicId": "human-needs",
+  "section": "civilisations",
+  "alsoSections": [
+    "fertile-crescent",
+    "nile",
+    "indus",
+    "huanghe"
+  ],
+  "baseMapId": "afro-eurasia-rivers",
+  "title": {
+    "en": "Four river-valley civilisations",
+    "zh-HK": "四大河谷文明",
+    "zh-CN": "四大河谷文明"
+  },
+  "subtitle": {
+    "en": "Fertile Crescent, Nile, Indus and Huang He.",
+    "zh-HK": "新月沃土、尼羅河、印度河與黃河。",
+    "zh-CN": "新月沃土、尼罗河、印度河与黄河。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise ancient borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確古界。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确古界。"
+  },
+  "balanceMode": "conflict",
+  "openingLabel": {
+    "en": "Four valleys",
+    "zh-HK": "四大河谷",
+    "zh-CN": "四大河谷"
+  },
+  "factions": [
+    {
+      "id": "mesopotamia",
+      "name": {
+        "en": "Mesopotamia",
+        "zh-HK": "美索不達米亞",
+        "zh-CN": "美索不达米亚"
+      },
+      "color": "#c45c26",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "egypt",
+      "name": {
+        "en": "Egypt",
+        "zh-HK": "埃及",
+        "zh-CN": "埃及"
+      },
+      "color": "#0e3d4a",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "indus",
+      "name": {
+        "en": "Indus",
+        "zh-HK": "印度河",
+        "zh-CN": "印度河"
+      },
+      "color": "#3d6b4f",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "huanghe",
+      "name": {
+        "en": "Huang He",
+        "zh-HK": "黃河",
+        "zh-CN": "黄河"
+      },
+      "color": "#7a2e24",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "crescent",
+      "faction": "mesopotamia",
+      "name": {
+        "en": "Fertile Crescent",
+        "zh-HK": "新月沃土",
+        "zh-CN": "新月沃土"
+      },
+      "capitalId": "babylon",
+      "annexedYear": null,
+      "d": "M352.4 243.2L372.2 189.9L390.6 177.1L411.6 185.6L428.7 209.1L436.6 238.9L427.4 258.1L409.0 249.6L387.9 230.4L370.8 234.7L357.7 247.5Z",
+      "label": {
+        "x": 401.1,
+        "y": 198.4
+      },
+      "labelEn": {
+        "x": 401.1,
+        "y": 198.4
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Cities, writing and law developed between the Tigris and Euphrates.",
+        "zh-HK": "底格里斯河與幼發拉底河之間發展出城市、文字和法律。",
+        "zh-CN": "底格里斯河与幼发拉底河之间发展出城市、文字和法律。"
+      }
+    },
+    {
+      "id": "nile",
+      "faction": "egypt",
+      "name": {
+        "en": "Nile Valley",
+        "zh-HK": "尼羅河谷",
+        "zh-CN": "尼罗河谷"
+      },
+      "capitalId": "memphis",
+      "annexedYear": null,
+      "d": "M330.9 242.6L330.2 242.2L330.6 243.2L329.4 244.3L328.8 243.0L327.3 242.2L328.1 240.2L329.7 241.7L328.0 239.6L325.6 240.4L322.7 238.9L322.2 240.4L319.3 240.9L321.7 239.3L318.3 240.4L317.1 242.6L315.9 242.5L314.3 243.8L313.0 273.1L310.4 307.2L311.7 337.1L322.2 339.2L332.7 320.0L334.0 285.9L330.1 260.3L332.3 244.3Z",
+      "label": {
+        "x": 325.4,
+        "y": 286.1
+      },
+      "labelEn": {
+        "x": 325.4,
+        "y": 286.1
+      },
+      "showLabel": false,
+      "note": {
+        "en": "The Nile flood supported farming and a united kingdom under pharaohs.",
+        "zh-HK": "尼羅河泛濫支持農耕，並形成法老統治的統一王國。",
+        "zh-CN": "尼罗河泛滥支持农耕，并形成法老统治的统一王国。"
+      }
+    },
+    {
+      "id": "indus",
+      "faction": "indus",
+      "name": {
+        "en": "Indus Valley",
+        "zh-HK": "印度河谷",
+        "zh-CN": "印度河谷"
+      },
+      "capitalId": "harappa",
+      "annexedYear": null,
+      "d": "M567.7 324.1L569.8 322.0L582.6 305.1L594.4 275.2L603.6 243.2L599.7 219.7L585.2 217.6L573.4 241.1L564.2 270.9L555.0 296.5L555.3 303.5L556.9 306.9L557.0 310.8L560.0 311.9L560.9 318.1L562.6 321.3L563.2 320.9L563.3 322.0L564.3 321.8L564.6 321.0L566.2 322.6L566.6 321.5L566.9 323.8Z",
+      "label": {
+        "x": 578.6,
+        "y": 277.6
+      },
+      "labelEn": {
+        "x": 578.6,
+        "y": 277.6
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Harappa and Mohenjo-daro show planned towns and drainage.",
+        "zh-HK": "哈拉帕和摩亨佐-達羅顯示規劃市鎮和排水系統。",
+        "zh-CN": "哈拉帕和摩亨佐-达罗显示规划市镇和排水系统。"
+      }
+    },
+    {
+      "id": "huanghe",
+      "faction": "huanghe",
+      "name": {
+        "en": "Huang He Valley",
+        "zh-HK": "黃河谷",
+        "zh-CN": "黄河谷"
+      },
+      "capitalId": "anyang",
+      "annexedYear": null,
+      "d": "M844.3 221.9L862.7 213.3L883.7 200.5L895.6 183.5L887.7 166.4L869.3 164.3L848.2 174.9L831.1 189.9L823.2 204.8L825.9 217.6Z",
+      "label": {
+        "x": 861.4,
+        "y": 208.0
+      },
+      "labelEn": {
+        "x": 861.4,
+        "y": 208.0
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Early Chinese states grew along the Huang He with bronze and oracle bones.",
+        "zh-HK": "早期中國政權沿黃河發展，並有青銅器和甲骨。",
+        "zh-CN": "早期中国政权沿黄河发展，并有青铜器和甲骨。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "babylon",
+      "faction": "mesopotamia",
+      "name": {
+        "en": "Babylon",
+        "zh-HK": "巴比倫",
+        "zh-CN": "巴比伦"
+      },
+      "x": 410.3,
+      "y": 229.3,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "A major Mesopotamian city linked with Hammurabi’s later law collection.",
+        "zh-HK": "美索不達米亞大城，與後來漢謨拉比的法典相關。",
+        "zh-CN": "美索不达米亚大城，与后来汉谟拉比的法典相关。"
+      },
+      "territoryId": "crescent"
+    },
+    {
+      "id": "memphis",
+      "faction": "egypt",
+      "name": {
+        "en": "Memphis",
+        "zh-HK": "孟斐斯",
+        "zh-CN": "孟菲斯"
+      },
+      "x": 323.5,
+      "y": 258.1,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "An early capital near the Nile delta.",
+        "zh-HK": "尼羅河三角洲附近的早期都城。",
+        "zh-CN": "尼罗河三角洲附近的早期都城。"
+      },
+      "territoryId": "nile"
+    },
+    {
+      "id": "harappa",
+      "faction": "indus",
+      "name": {
+        "en": "Harappa",
+        "zh-HK": "哈拉帕",
+        "zh-CN": "哈拉帕"
+      },
+      "x": 597.7,
+      "y": 249.6,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "One of the best-known Indus cities.",
+        "zh-HK": "最著名的印度河城市之一。",
+        "zh-CN": "最著名的印度河城市之一。"
+      },
+      "territoryId": "indus"
+    },
+    {
+      "id": "anyang",
+      "faction": "huanghe",
+      "name": {
+        "en": "Anyang",
+        "zh-HK": "安陽",
+        "zh-CN": "安阳"
+      },
+      "x": 869.9,
+      "y": 190.9,
+      "label": {
+        "dx": -16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -14
+      },
+      "note": {
+        "en": "A Shang centre associated with oracle-bone records.",
+        "zh-HK": "與甲骨紀錄相關的商代中心。",
+        "zh-CN": "与甲骨纪录相关的商代中心。"
+      },
+      "territoryId": "huanghe"
+    }
+  ],
+  "phases": [
+    {
+      "id": "p0",
+      "year": -3500,
+      "yearLabel": {
+        "en": "c. 3500–3000 BCE",
+        "zh-HK": "約公元前3500–3000年",
+        "zh-CN": "约公元前3500–3000年"
+      },
+      "stepLabel": {
+        "en": "Cities",
+        "zh-HK": "城市興起",
+        "zh-CN": "城市兴起"
+      },
+      "fallen": null,
+      "label": {
+        "en": "River valleys support cities",
+        "zh-HK": "河谷孕育城市",
+        "zh-CN": "河谷孕育城市"
+      },
+      "summary": {
+        "en": "Irrigation and surplus grain allowed larger settlements in the four valleys.",
+        "zh-HK": "灌溉和餘糧讓四大河谷出現較大聚落。",
+        "zh-CN": "灌溉和余粮让四大河谷出现较大聚落。"
+      },
+      "keyTakeaway": {
+        "en": "A civilisation in this lesson has cities, writing, government, religion, crafts and trade.",
+        "zh-HK": "本課所說的文明具備城市、文字、政府、宗教、工藝和貿易。",
+        "zh-CN": "本课所说的文明具备城市、文字、政府、宗教、工艺和贸易。"
+      },
+      "ownership": {
+        "crescent": "mesopotamia",
+        "nile": "egypt",
+        "indus": "indus",
+        "huanghe": "huanghe"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "babylon",
+        "memphis",
+        "harappa",
+        "anyang"
+      ],
+      "relatedFigures": [
+        "hammurabi",
+        "khufu",
+        "yu-the-great"
+      ]
+    },
+    {
+      "id": "p1",
+      "year": -1750,
+      "yearLabel": {
+        "en": "c. 1750 BCE",
+        "zh-HK": "約公元前1750年",
+        "zh-CN": "约公元前1750年"
+      },
+      "stepLabel": {
+        "en": "Laws",
+        "zh-HK": "法典與王權",
+        "zh-CN": "法典与王权"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Kings, laws and monuments",
+        "zh-HK": "君王、法律與紀念建築",
+        "zh-CN": "君王、法律与纪念建筑"
+      },
+      "summary": {
+        "en": "Hammurabi’s Babylon, Egyptian pyramids and Shang bronze culture show organised states.",
+        "zh-HK": "漢謨拉比的巴比倫、埃及金字塔和商代青銅文化顯示有組織的國家。",
+        "zh-CN": "汉谟拉比的巴比伦、埃及金字塔和商代青铜文化显示有组织的国家。"
+      },
+      "keyTakeaway": {
+        "en": "Each valley used writing for rule, ritual or record-keeping.",
+        "zh-HK": "各河谷以文字服務統治、祭祀或記事。",
+        "zh-CN": "各河谷以文字服务统治、祭祀或记事。"
+      },
+      "ownership": {
+        "crescent": "mesopotamia",
+        "nile": "egypt",
+        "indus": "indus",
+        "huanghe": "huanghe"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "babylon",
+        "memphis",
+        "anyang"
+      ],
+      "relatedFigures": [
+        "hammurabi",
+        "khufu",
+        "fu-hao"
+      ]
+    }
+  ]
+}

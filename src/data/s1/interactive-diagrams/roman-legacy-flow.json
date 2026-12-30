@@ -1,0 +1,313 @@
+{
+  "id": "roman-legacy-flow",
+  "grade": "s1",
+  "topicId": "european-civilisation",
+  "section": "rome",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Roman law, engineering and legacy",
+    "zh-HK": "羅馬法、工程與遺產",
+    "zh-CN": "罗马法、工程与遗产"
+  },
+  "subtitle": {
+    "en": "How Roman institutions outlasted the western throne.",
+    "zh-HK": "羅馬制度如何在西部皇位結束後延續。",
+    "zh-CN": "罗马制度如何在西部皇位结束后延续。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "tables",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 60,
+      "y": 40,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Twelve Tables",
+        "zh-HK": "十二銅表法",
+        "zh-CN": "十二铜表法"
+      },
+      "note": {
+        "en": "Early written Roman law, c. 450 BCE.",
+        "zh-HK": "早期成文羅馬法，約公元前450年。",
+        "zh-CN": "早期成文罗马法，约公元前450年。"
+      }
+    },
+    {
+      "id": "roads",
+      "kind": "card",
+      "tone": "jade",
+      "x": 355,
+      "y": 40,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Roads and aqueducts",
+        "zh-HK": "道路與水道",
+        "zh-CN": "道路与水道"
+      },
+      "note": {
+        "en": "Engineering moved armies, goods and water.",
+        "zh-HK": "工程運送軍隊、貨物和水。",
+        "zh-CN": "工程运送军队、货物和水。"
+      }
+    },
+    {
+      "id": "latin",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 650,
+      "y": 40,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Latin and cities",
+        "zh-HK": "拉丁語與城市",
+        "zh-CN": "拉丁语与城市"
+      },
+      "note": {
+        "en": "Language, forums and citizenship spread.",
+        "zh-HK": "語言、廣場和公民權向外傳播。",
+        "zh-CN": "语言、广场和公民权向外传播。"
+      }
+    },
+    {
+      "id": "church",
+      "kind": "card",
+      "tone": "ink",
+      "x": 200,
+      "y": 220,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Christian Empire",
+        "zh-HK": "基督宗教帝國",
+        "zh-CN": "基督宗教帝国"
+      },
+      "note": {
+        "en": "Later emperors supported the Church.",
+        "zh-HK": "後來的皇帝支持教會。",
+        "zh-CN": "后来的皇帝支持教会。"
+      }
+    },
+    {
+      "id": "east",
+      "kind": "card",
+      "tone": "jade",
+      "x": 510,
+      "y": 220,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Byzantine East",
+        "zh-HK": "拜占庭東方",
+        "zh-CN": "拜占庭东方"
+      },
+      "note": {
+        "en": "Justinian collected Roman law.",
+        "zh-HK": "查士丁尼彙編羅馬法。",
+        "zh-CN": "查士丁尼汇编罗马法。"
+      }
+    },
+    {
+      "id": "legacy",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 390,
+      "w": 250,
+      "h": 90,
+      "label": {
+        "en": "Later Europe",
+        "zh-HK": "後世歐洲",
+        "zh-CN": "后世欧洲"
+      },
+      "note": {
+        "en": "Law, roads and Latin shaped medieval and modern Europe.",
+        "zh-HK": "法律、道路和拉丁語影響中世紀和近代歐洲。",
+        "zh-CN": "法律、道路和拉丁语影响中世纪和近代欧洲。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "tables",
+      "to": "legacy",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "roads",
+      "to": "legacy",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "latin",
+      "to": "legacy",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "church",
+      "to": "legacy",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "east",
+      "to": "legacy",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "legacy",
+      "label": {
+        "en": "Legacy",
+        "zh-HK": "遺產",
+        "zh-CN": "遗产"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Law",
+            "zh-HK": "法律",
+            "zh-CN": "法律"
+          },
+          "summary": {
+            "en": "The Twelve Tables made law public.",
+            "zh-HK": "十二銅表法使法律公開。",
+            "zh-CN": "十二铜表法使法律公开。"
+          },
+          "takeaway": {
+            "en": "Written law limited arbitrary judgement.",
+            "zh-HK": "成文法限制任意判決。",
+            "zh-CN": "成文法限制任意判决。"
+          },
+          "visibleNodes": [
+            "tables",
+            "legacy"
+          ],
+          "highlightNodes": [
+            "tables"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Works",
+            "zh-HK": "工程",
+            "zh-CN": "工程"
+          },
+          "summary": {
+            "en": "Roads and aqueducts served the empire.",
+            "zh-HK": "道路和水道服務帝國。",
+            "zh-CN": "道路和水道服务帝国。"
+          },
+          "takeaway": {
+            "en": "Engineering was a tool of rule.",
+            "zh-HK": "工程是統治工具。",
+            "zh-CN": "工程是统治工具。"
+          },
+          "visibleNodes": [
+            "tables",
+            "roads",
+            "latin",
+            "legacy"
+          ],
+          "highlightNodes": [
+            "roads"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "After Rome",
+            "zh-HK": "羅馬之後",
+            "zh-CN": "罗马之后"
+          },
+          "summary": {
+            "en": "The Church and Byzantium carried Roman traditions forward.",
+            "zh-HK": "教會和拜占庭把羅馬傳統延續下去。",
+            "zh-CN": "教会和拜占庭把罗马传统延续下去。"
+          },
+          "takeaway": {
+            "en": "476 ended a western throne, not every Roman habit.",
+            "zh-HK": "476年結束西部皇位，並非結束所有羅馬習慣。",
+            "zh-CN": "476年结束西部皇位，并非结束所有罗马习惯。"
+          },
+          "visibleNodes": [
+            "tables",
+            "roads",
+            "latin",
+            "church",
+            "east",
+            "legacy"
+          ],
+          "highlightNodes": [
+            "legacy"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "highlightEdges": [
+            "e4",
+            "e5"
+          ]
+        }
+      ]
+    }
+  ]
+}

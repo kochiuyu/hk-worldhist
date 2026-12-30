@@ -1,0 +1,369 @@
+{
+  "id": "islamic-science-contributions",
+  "grade": "s1",
+  "topicId": "islamic-civilisation-eurasia",
+  "section": "achievements",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Islamic science, medicine and architecture",
+    "zh-HK": "伊斯蘭科學、醫學與建築",
+    "zh-CN": "伊斯兰科学、医学与建筑"
+  },
+  "subtitle": {
+    "en": "Achievements that later reached Europe.",
+    "zh-HK": "後來傳到歐洲的成就。",
+    "zh-CN": "后来传到欧洲的成就。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "math",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Algebra",
+        "zh-HK": "代數",
+        "zh-CN": "代数"
+      },
+      "note": {
+        "en": "Al-Khwarizmi’s algebra later reached Europe.",
+        "zh-HK": "花拉子米的代數後來傳到歐洲。",
+        "zh-CN": "花拉子米的代数后来传到欧洲。"
+      }
+    },
+    {
+      "id": "num",
+      "kind": "card",
+      "tone": "jade",
+      "x": 270,
+      "y": 40,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Numerals",
+        "zh-HK": "數字",
+        "zh-CN": "数字"
+      },
+      "note": {
+        "en": "Hindu-Arabic numerals spread widely.",
+        "zh-HK": "印度-阿拉伯數字廣泛流傳。",
+        "zh-CN": "印度-阿拉伯数字广泛流传。"
+      }
+    },
+    {
+      "id": "med",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 40,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Medicine",
+        "zh-HK": "醫學",
+        "zh-CN": "医学"
+      },
+      "note": {
+        "en": "Ibn Sina’s Canon was studied for centuries.",
+        "zh-HK": "伊本·西那的《醫典》被研讀數百年。",
+        "zh-CN": "伊本·西那的《医典》被研读数百年。"
+      }
+    },
+    {
+      "id": "opt",
+      "kind": "card",
+      "tone": "ink",
+      "x": 730,
+      "y": 40,
+      "w": 190,
+      "h": 80,
+      "label": {
+        "en": "Optics",
+        "zh-HK": "光學",
+        "zh-CN": "光学"
+      },
+      "note": {
+        "en": "Ibn al-Haytham studied light and vision.",
+        "zh-HK": "伊本·海什木研究光與視覺。",
+        "zh-CN": "伊本·海什木研究光与视觉。"
+      }
+    },
+    {
+      "id": "map",
+      "kind": "card",
+      "tone": "jade",
+      "x": 200,
+      "y": 200,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Geography",
+        "zh-HK": "地理",
+        "zh-CN": "地理"
+      },
+      "note": {
+        "en": "Al-Idrisi made world maps for a Norman king.",
+        "zh-HK": "伊德里西為諾曼國王繪製世界地圖。",
+        "zh-CN": "伊德里西为诺曼国王绘制世界地图。"
+      }
+    },
+    {
+      "id": "arch",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 510,
+      "y": 200,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Architecture",
+        "zh-HK": "建築",
+        "zh-CN": "建筑"
+      },
+      "note": {
+        "en": "Mosques, courtyards and geometric design.",
+        "zh-HK": "清真寺、庭院和幾何設計。",
+        "zh-CN": "清真寺、庭院和几何设计。"
+      }
+    },
+    {
+      "id": "impact",
+      "kind": "band",
+      "tone": "paper",
+      "x": 355,
+      "y": 360,
+      "w": 250,
+      "h": 90,
+      "label": {
+        "en": "Impact on Europe",
+        "zh-HK": "對歐洲的影響",
+        "zh-CN": "对欧洲的影响"
+      },
+      "note": {
+        "en": "Islamic learning entered European schools and crafts.",
+        "zh-HK": "伊斯蘭學問進入歐洲學校和工藝。",
+        "zh-CN": "伊斯兰学问进入欧洲学校和工艺。"
+      }
+    },
+    {
+      "id": "travel",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 355,
+      "y": 470,
+      "w": 250,
+      "h": 60,
+      "label": {
+        "en": "Travellers",
+        "zh-HK": "旅行者",
+        "zh-CN": "旅行者"
+      },
+      "note": {
+        "en": "Ibn Battuta recorded a wide Islamic world.",
+        "zh-HK": "伊本·白圖泰記錄廣闊的伊斯蘭世界。",
+        "zh-CN": "伊本·白图泰记录广阔的伊斯兰世界。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "math",
+      "to": "impact",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "num",
+      "to": "impact",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "med",
+      "to": "impact",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "map",
+      "to": "impact",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "arch",
+      "to": "impact",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "impact",
+      "to": "travel",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "fields",
+      "label": {
+        "en": "Fields",
+        "zh-HK": "範疇",
+        "zh-CN": "范畴"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Maths",
+            "zh-HK": "數學",
+            "zh-CN": "数学"
+          },
+          "summary": {
+            "en": "Algebra and numerals transformed calculation.",
+            "zh-HK": "代數和數字改變了計算。",
+            "zh-CN": "代数和数字改变了计算。"
+          },
+          "takeaway": {
+            "en": "The word algebra comes from Arabic.",
+            "zh-HK": "algebra一詞來自阿拉伯語。",
+            "zh-CN": "algebra一词来自阿拉伯语。"
+          },
+          "visibleNodes": [
+            "math",
+            "num",
+            "impact"
+          ],
+          "highlightNodes": [
+            "math"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Medicine",
+            "zh-HK": "醫學",
+            "zh-CN": "医学"
+          },
+          "summary": {
+            "en": "Ibn Sina and other physicians organised medical knowledge.",
+            "zh-HK": "伊本·西那等醫生整理醫學知識。",
+            "zh-CN": "伊本·西那等医生整理医学知识。"
+          },
+          "takeaway": {
+            "en": "Optics and geography widened observation.",
+            "zh-HK": "光學和地理擴闊了觀察。",
+            "zh-CN": "光学和地理扩阔了观察。"
+          },
+          "visibleNodes": [
+            "math",
+            "num",
+            "med",
+            "opt",
+            "map",
+            "impact"
+          ],
+          "highlightNodes": [
+            "med"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Buildings",
+            "zh-HK": "建築",
+            "zh-CN": "建筑"
+          },
+          "summary": {
+            "en": "Islamic architecture used courtyards and geometry.",
+            "zh-HK": "伊斯蘭建築運用庭院和幾何。",
+            "zh-CN": "伊斯兰建筑运用庭院和几何。"
+          },
+          "takeaway": {
+            "en": "Travel writing recorded the civilisation’s range.",
+            "zh-HK": "遊記記錄這個文明的範圍。",
+            "zh-CN": "游记记录这个文明的范围。"
+          },
+          "visibleNodes": [
+            "math",
+            "num",
+            "med",
+            "opt",
+            "map",
+            "arch",
+            "impact",
+            "travel"
+          ],
+          "highlightNodes": [
+            "arch",
+            "impact"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e5"
+          ]
+        }
+      ]
+    }
+  ]
+}

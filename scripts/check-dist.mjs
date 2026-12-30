@@ -73,6 +73,8 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}timeline/`);
   expected.push(`${prefix}figures/`);
   expected.push(`${prefix}glossary/`);
+  expected.push(`${prefix}simulations/`);
+  expected.push(`${prefix}diagrams/`);
   expected.push(`${prefix}revision/`);
   expected.push(`${prefix}revision/missed/`);
   for (const topic of s1Topics) expected.push(`${prefix}s1/${topic.id}/`);
@@ -179,6 +181,24 @@ for (const picture of [...pictures, ...photoGallery, ...chapterMaps.flatMap(c=>c
 for (const map of maps) {
   const asset = join(DIST, 'maps', `${map.base}.svg`);
   if (!existsSync(asset) || statSync(asset).size === 0) fail(`dist missing map ${map.base}.svg`);
+}
+
+const s1Sims = readdirSync('src/data/s1/simulations').filter((name) => name.endsWith('.json')).map((name) => JSON.parse(readFileSync(join('src/data/s1/simulations', name), 'utf8')));
+const s1Diags = readdirSync('src/data/s1/interactive-diagrams').filter((name) => name.endsWith('.json')).map((name) => JSON.parse(readFileSync(join('src/data/s1/interactive-diagrams', name), 'utf8')));
+if (s1Sims.length + s1Diags.length < 30) fail(`need >= 30 unique S1 interactive SVGs, got ${s1Sims.length + s1Diags.length}`);
+for (const prefix of localePrefixes) {
+  const simHub = readFileSync(join(DIST, `${prefix}simulations/index.html`), 'utf8');
+  const diagHub = readFileSync(join(DIST, `${prefix}diagrams/index.html`), 'utf8');
+  for (const sim of s1Sims) {
+    if (!simHub.includes(`id="sim-${sim.id}"`) || !simHub.includes(`data-map-sim="${sim.id}"`)) fail(`${prefix}simulations/ missing ${sim.id}`);
+    const lesson = readFileSync(join(DIST, `${prefix}s1/${sim.topicId}/index.html`), 'utf8');
+    if (!lesson.includes(`id="sim-${sim.id}"`) || !lesson.includes(`data-map-sim="${sim.id}"`)) fail(`${prefix}s1/${sim.topicId}/ missing simulation ${sim.id}`);
+  }
+  for (const diagram of s1Diags) {
+    if (!diagHub.includes(`id="diag-${diagram.id}"`) || !diagHub.includes(`data-interactive-diagram="${diagram.id}"`)) fail(`${prefix}diagrams/ missing ${diagram.id}`);
+    const lesson = readFileSync(join(DIST, `${prefix}s1/${diagram.topicId}/index.html`), 'utf8');
+    if (!lesson.includes(`id="diag-${diagram.id}"`) || !lesson.includes(`data-interactive-diagram="${diagram.id}"`)) fail(`${prefix}s1/${diagram.topicId}/ missing diagram ${diagram.id}`);
+  }
 }
 
 if (errors.length) {

@@ -1,0 +1,425 @@
+{
+  "id": "four-river-valley-compare",
+  "grade": "s1",
+  "topicId": "human-needs",
+  "section": "comparison",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Comparing the four river valleys",
+    "zh-HK": "比較四大河谷",
+    "zh-CN": "比较四大河谷"
+  },
+  "subtitle": {
+    "en": "Shared needs and different scripts, cities and rulers.",
+    "zh-HK": "共同需要，以及不同的文字、城市和統治者。",
+    "zh-CN": "共同需要，以及不同的文字、城市和统治者。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "fc",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Fertile Crescent",
+        "zh-HK": "新月沃土",
+        "zh-CN": "新月沃土"
+      },
+      "note": {
+        "en": "Cuneiform, city-states and later empires.",
+        "zh-HK": "楔形文字、城邦和後來的帝國。",
+        "zh-CN": "楔形文字、城邦和后来的帝国。"
+      }
+    },
+    {
+      "id": "nile",
+      "kind": "card",
+      "tone": "jade",
+      "x": 270,
+      "y": 40,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Nile",
+        "zh-HK": "尼羅河",
+        "zh-CN": "尼罗河"
+      },
+      "note": {
+        "en": "Hieroglyphs, pharaohs and pyramids.",
+        "zh-HK": "象形文字、法老和金字塔。",
+        "zh-CN": "象形文字、法老和金字塔。"
+      }
+    },
+    {
+      "id": "indus",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 40,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Indus",
+        "zh-HK": "印度河",
+        "zh-CN": "印度河"
+      },
+      "note": {
+        "en": "Planned towns; script not yet fully read.",
+        "zh-HK": "規劃市鎮；文字尚未完全解讀。",
+        "zh-CN": "规划市镇；文字尚未完全解读。"
+      }
+    },
+    {
+      "id": "hh",
+      "kind": "card",
+      "tone": "ink",
+      "x": 730,
+      "y": 40,
+      "w": 190,
+      "h": 80,
+      "label": {
+        "en": "Huang He",
+        "zh-HK": "黃河",
+        "zh-CN": "黄河"
+      },
+      "note": {
+        "en": "Oracle bones, bronze and early dynasties.",
+        "zh-HK": "甲骨、青銅和早期王朝。",
+        "zh-CN": "甲骨、青铜和早期王朝。"
+      }
+    },
+    {
+      "id": "water",
+      "kind": "band",
+      "tone": "paper",
+      "x": 200,
+      "y": 200,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "River water",
+        "zh-HK": "河水",
+        "zh-CN": "河水"
+      },
+      "note": {
+        "en": "Each valley depended on a major river.",
+        "zh-HK": "每個河谷都依賴大河。",
+        "zh-CN": "每个河谷都依赖大河。"
+      }
+    },
+    {
+      "id": "write",
+      "kind": "band",
+      "tone": "paper",
+      "x": 510,
+      "y": 200,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Writing",
+        "zh-HK": "文字",
+        "zh-CN": "文字"
+      },
+      "note": {
+        "en": "Scripts differed, but all kept records.",
+        "zh-HK": "文字不同，但都用以記事。",
+        "zh-CN": "文字不同，但都用以记事。"
+      }
+    },
+    {
+      "id": "city",
+      "kind": "card",
+      "tone": "jade",
+      "x": 200,
+      "y": 360,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Cities",
+        "zh-HK": "城市",
+        "zh-CN": "城市"
+      },
+      "note": {
+        "en": "Ur, Memphis, Harappa and Shang centres.",
+        "zh-HK": "烏爾、孟斐斯、哈拉帕和商代中心。",
+        "zh-CN": "乌尔、孟菲斯、哈拉帕和商代中心。"
+      }
+    },
+    {
+      "id": "rule",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 510,
+      "y": 360,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Rule",
+        "zh-HK": "統治",
+        "zh-CN": "统治"
+      },
+      "note": {
+        "en": "Kings or elites organised labour and defence.",
+        "zh-HK": "君王或精英組織勞動和防衛。",
+        "zh-CN": "君王或精英组织劳动和防卫。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "fc",
+      "to": "water",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "nile",
+      "to": "water",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "indus",
+      "to": "write",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "hh",
+      "to": "write",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "water",
+      "to": "city",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "write",
+      "to": "rule",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "rivers",
+      "label": {
+        "en": "Rivers",
+        "zh-HK": "河流",
+        "zh-CN": "河流"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Water",
+            "zh-HK": "水源",
+            "zh-CN": "水源"
+          },
+          "summary": {
+            "en": "All four civilisations grew beside great rivers.",
+            "zh-HK": "四大文明都在大河旁興起。",
+            "zh-CN": "四大文明都在大河旁兴起。"
+          },
+          "takeaway": {
+            "en": "Start a comparison with the shared setting.",
+            "zh-HK": "比較先從共同環境開始。",
+            "zh-CN": "比较先从共同环境开始。"
+          },
+          "visibleNodes": [
+            "fc",
+            "nile",
+            "indus",
+            "hh",
+            "water"
+          ],
+          "highlightNodes": [
+            "water"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e1",
+            "e2"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Cities",
+            "zh-HK": "城市",
+            "zh-CN": "城市"
+          },
+          "summary": {
+            "en": "Surplus grain supported urban centres.",
+            "zh-HK": "餘糧支持城市中心。",
+            "zh-CN": "余粮支持城市中心。"
+          },
+          "takeaway": {
+            "en": "City plans differed, but specialised work appeared.",
+            "zh-HK": "城市規劃不同，但都出現分工。",
+            "zh-CN": "城市规划不同，但都出现分工。"
+          },
+          "visibleNodes": [
+            "fc",
+            "nile",
+            "indus",
+            "hh",
+            "water",
+            "write",
+            "city",
+            "rule"
+          ],
+          "highlightNodes": [
+            "city"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "label": {
+        "en": "Writing and rule",
+        "zh-HK": "文字與統治",
+        "zh-CN": "文字与统治"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Scripts",
+            "zh-HK": "文字",
+            "zh-CN": "文字"
+          },
+          "summary": {
+            "en": "Cuneiform, hieroglyphs, Indus signs and oracle bones.",
+            "zh-HK": "楔形文字、象形文字、印度河符號和甲骨。",
+            "zh-CN": "楔形文字、象形文字、印度河符号和甲骨。"
+          },
+          "takeaway": {
+            "en": "Writing served temples, palaces and memory.",
+            "zh-HK": "文字服務廟宇、王宮和記憶。",
+            "zh-CN": "文字服务庙宇、王宫和记忆。"
+          },
+          "visibleNodes": [
+            "fc",
+            "nile",
+            "indus",
+            "hh",
+            "write"
+          ],
+          "highlightNodes": [
+            "write"
+          ],
+          "visibleEdges": [
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e3",
+            "e4"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Power",
+            "zh-HK": "權力",
+            "zh-CN": "权力"
+          },
+          "summary": {
+            "en": "Each valley developed organised rule.",
+            "zh-HK": "每個河谷都發展出有組織的統治。",
+            "zh-CN": "每个河谷都发展出有组织的统治。"
+          },
+          "takeaway": {
+            "en": "Compare evidence, not only famous names.",
+            "zh-HK": "比較證據，而不只比較名人。",
+            "zh-CN": "比较证据，而不只比较名人。"
+          },
+          "visibleNodes": [
+            "fc",
+            "nile",
+            "indus",
+            "hh",
+            "water",
+            "write",
+            "city",
+            "rule"
+          ],
+          "highlightNodes": [
+            "rule"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e6"
+          ]
+        }
+      ]
+    }
+  ],
+  "alsoSections": [
+    "indus",
+    "huanghe"
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "id": "roman-republic-empire",
+  "grade": "s1",
+  "topicId": "european-civilisation",
+  "section": "rome",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Roman Republic and Empire",
+    "zh-HK": "羅馬共和與帝國",
+    "zh-CN": "罗马共和与帝国"
+  },
+  "subtitle": {
+    "en": "Checks and balances, then imperial rule.",
+    "zh-HK": "先看制衡，再看帝國統治。",
+    "zh-CN": "先看制衡，再看帝国统治。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "consul",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 60,
+      "y": 40,
+      "w": 240,
+      "h": 76,
+      "label": {
+        "en": "Consuls",
+        "zh-HK": "執政官",
+        "zh-CN": "执政官"
+      },
+      "note": {
+        "en": "Two consuls held executive power for one year.",
+        "zh-HK": "兩名執政官掌行政權，任期一年。",
+        "zh-CN": "两名执政官掌行政权，任期一年。"
+      }
+    },
+    {
+      "id": "senate",
+      "kind": "card",
+      "tone": "jade",
+      "x": 360,
+      "y": 40,
+      "w": 240,
+      "h": 76,
+      "label": {
+        "en": "Senate",
+        "zh-HK": "元老院",
+        "zh-CN": "元老院"
+      },
+      "note": {
+        "en": "Senior magistrates advised and guided policy.",
+        "zh-HK": "資深官員提供意見並引導政策。",
+        "zh-CN": "资深官员提供意见并引导政策。"
+      }
+    },
+    {
+      "id": "assembly",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 660,
+      "y": 40,
+      "w": 240,
+      "h": 76,
+      "label": {
+        "en": "Assemblies",
+        "zh-HK": "公民大會",
+        "zh-CN": "公民大会"
+      },
+      "note": {
+        "en": "Citizens voted on laws and magistrates.",
+        "zh-HK": "公民投票決定法律和官員。",
+        "zh-CN": "公民投票决定法律和官员。"
+      }
+    },
+    {
+      "id": "check",
+      "kind": "band",
+      "tone": "ink",
+      "x": 360,
+      "y": 180,
+      "w": 240,
+      "h": 76,
+      "label": {
+        "en": "Checks",
+        "zh-HK": "制衡",
+        "zh-CN": "制衡"
+      },
+      "note": {
+        "en": "Colleagues and vetoes limited ambition.",
+        "zh-HK": "同僚和否決權限制野心。",
+        "zh-CN": "同僚和否决权限制野心。"
+      }
+    },
+    {
+      "id": "aug",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 200,
+      "y": 330,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Augustus",
+        "zh-HK": "奧古斯都",
+        "zh-CN": "奥古斯都"
+      },
+      "note": {
+        "en": "The first emperor kept republican forms.",
+        "zh-HK": "首位皇帝保留共和形式。",
+        "zh-CN": "首位皇帝保留共和形式。"
+      }
+    },
+    {
+      "id": "army",
+      "kind": "card",
+      "tone": "jade",
+      "x": 510,
+      "y": 330,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Army and provinces",
+        "zh-HK": "軍隊與行省",
+        "zh-CN": "军队与行省"
+      },
+      "note": {
+        "en": "Imperial power rested on soldiers and governors.",
+        "zh-HK": "帝國權力依靠士兵和總督。",
+        "zh-CN": "帝国权力依靠士兵和总督。"
+      }
+    },
+    {
+      "id": "law",
+      "kind": "band",
+      "tone": "paper",
+      "x": 355,
+      "y": 450,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "Roman law",
+        "zh-HK": "羅馬法",
+        "zh-CN": "罗马法"
+      },
+      "note": {
+        "en": "Law continued from Republic to Empire.",
+        "zh-HK": "法律由共和延續到帝國。",
+        "zh-CN": "法律由共和延续到帝国。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "consul",
+      "to": "check",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "senate",
+      "to": "check",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "assembly",
+      "to": "check",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "check",
+      "to": "aug",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "aug",
+      "to": "army",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e6",
+      "from": "army",
+      "to": "law",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "main",
+      "label": {
+        "en": "Republic",
+        "zh-HK": "共和",
+        "zh-CN": "共和"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Offices",
+            "zh-HK": "官職",
+            "zh-CN": "官职"
+          },
+          "summary": {
+            "en": "Consuls, Senate and assemblies shared power.",
+            "zh-HK": "執政官、元老院和公民大會分享權力。",
+            "zh-CN": "执政官、元老院和公民大会分享权力。"
+          },
+          "takeaway": {
+            "en": "Annual office reduced the chance of kingship.",
+            "zh-HK": "一年任期減低再出現王政的機會。",
+            "zh-CN": "一年任期减低再出现王政的机会。"
+          },
+          "visibleNodes": [
+            "consul",
+            "senate",
+            "assembly",
+            "check"
+          ],
+          "highlightNodes": [
+            "check"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Strain",
+            "zh-HK": "壓力",
+            "zh-CN": "压力"
+          },
+          "summary": {
+            "en": "Expansion and rival generals strained the Republic.",
+            "zh-HK": "擴張和將領相爭使共和承受壓力。",
+            "zh-CN": "扩张和将领相争使共和承受压力。"
+          },
+          "takeaway": {
+            "en": "Julius Caesar’s rise showed the crisis.",
+            "zh-HK": "凱撒崛起顯示這場危機。",
+            "zh-CN": "凯撒崛起显示这场危机。"
+          },
+          "visibleNodes": [
+            "consul",
+            "senate",
+            "assembly",
+            "check"
+          ],
+          "highlightNodes": [
+            "senate"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": {
+        "en": "Empire",
+        "zh-HK": "帝國",
+        "zh-CN": "帝国"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Augustus",
+            "zh-HK": "奧古斯都",
+            "zh-CN": "奥古斯都"
+          },
+          "summary": {
+            "en": "After 27 BCE Augustus held supreme power.",
+            "zh-HK": "公元前27年後奧古斯都掌握最高權力。",
+            "zh-CN": "公元前27年后奥古斯都掌握最高权力。"
+          },
+          "takeaway": {
+            "en": "The Empire kept some republican titles.",
+            "zh-HK": "帝國保留部分共和職銜。",
+            "zh-CN": "帝国保留部分共和职衔。"
+          },
+          "visibleNodes": [
+            "aug",
+            "army",
+            "law"
+          ],
+          "highlightNodes": [
+            "aug"
+          ],
+          "visibleEdges": [
+            "e5",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e5"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Provinces",
+            "zh-HK": "行省",
+            "zh-CN": "行省"
+          },
+          "summary": {
+            "en": "Governors, roads and law bound the empire.",
+            "zh-HK": "總督、道路和法律把帝國連起來。",
+            "zh-CN": "总督、道路和法律把帝国连起来。"
+          },
+          "takeaway": {
+            "en": "Compare who held power in 509 BCE and 27 BCE.",
+            "zh-HK": "比較公元前509年與公元前27年誰掌權。",
+            "zh-CN": "比较公元前509年与公元前27年谁掌权。"
+          },
+          "visibleNodes": [
+            "check",
+            "aug",
+            "army",
+            "law"
+          ],
+          "highlightNodes": [
+            "law"
+          ],
+          "visibleEdges": [
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e6"
+          ]
+        }
+      ]
+    }
+  ]
+}

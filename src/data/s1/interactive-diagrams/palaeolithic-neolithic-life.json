@@ -1,0 +1,350 @@
+{
+  "id": "palaeolithic-neolithic-life",
+  "grade": "s1",
+  "topicId": "human-needs",
+  "section": "stone-age",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Palaeolithic and Neolithic life",
+    "zh-HK": "舊石器與新石器生活",
+    "zh-CN": "旧石器与新石器生活"
+  },
+  "subtitle": {
+    "en": "Compare mobile foraging with settled farming.",
+    "zh-HK": "比較流動採集與定居農耕。",
+    "zh-CN": "比较流动采集与定居农耕。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "old",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 40,
+      "y": 40,
+      "w": 260,
+      "h": 78,
+      "label": {
+        "en": "Old Stone Age",
+        "zh-HK": "舊石器時代",
+        "zh-CN": "旧石器时代"
+      },
+      "note": {
+        "en": "Chipped tools, fire, hunting and gathering.",
+        "zh-HK": "打製石器、用火、捕獵和採集。",
+        "zh-CN": "打制石器、用火、捕猎和采集。"
+      }
+    },
+    {
+      "id": "new",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 660,
+      "y": 40,
+      "w": 260,
+      "h": 78,
+      "label": {
+        "en": "New Stone Age",
+        "zh-HK": "新石器時代",
+        "zh-CN": "新石器时代"
+      },
+      "note": {
+        "en": "Farming, herding, polished tools and pottery.",
+        "zh-HK": "農耕、畜牧、磨製石器和陶器。",
+        "zh-CN": "农耕、畜牧、磨制石器和陶器。"
+      }
+    },
+    {
+      "id": "move",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 40,
+      "y": 180,
+      "w": 260,
+      "h": 78,
+      "label": {
+        "en": "Mobile groups",
+        "zh-HK": "流動群體",
+        "zh-CN": "流动群体"
+      },
+      "note": {
+        "en": "Many foragers moved with seasons and game.",
+        "zh-HK": "許多採集者隨季節和獵物遷徙。",
+        "zh-CN": "许多采集者随季节和猎物迁徙。"
+      }
+    },
+    {
+      "id": "settle",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 660,
+      "y": 180,
+      "w": 260,
+      "h": 78,
+      "label": {
+        "en": "Settled villages",
+        "zh-HK": "定居村落",
+        "zh-CN": "定居村落"
+      },
+      "note": {
+        "en": "Farming supported more permanent settlements.",
+        "zh-HK": "農耕支持較固定的聚落。",
+        "zh-CN": "农耕支持较固定的聚落。"
+      }
+    },
+    {
+      "id": "hk",
+      "kind": "band",
+      "tone": "ink",
+      "x": 350,
+      "y": 320,
+      "w": 260,
+      "h": 86,
+      "label": {
+        "en": "Hong Kong evidence",
+        "zh-HK": "香港證據",
+        "zh-CN": "香港证据"
+      },
+      "note": {
+        "en": "Wong Tei Tung, Sham Wan, Tai Wan and Ma Wan.",
+        "zh-HK": "黃地峒、深灣、大灣和馬灣。",
+        "zh-CN": "黄地峒、深湾、大湾和马湾。"
+      }
+    },
+    {
+      "id": "arch",
+      "kind": "card",
+      "tone": "paper",
+      "x": 350,
+      "y": 440,
+      "w": 260,
+      "h": 78,
+      "label": {
+        "en": "Archaeology",
+        "zh-HK": "考古證據",
+        "zh-CN": "考古证据"
+      },
+      "note": {
+        "en": "No writing survives, so objects and layers matter.",
+        "zh-HK": "沒有文字留存，所以器物和地層很重要。",
+        "zh-CN": "没有文字留存，所以器物和地层很重要。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "old",
+      "to": "move",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "new",
+      "to": "settle",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "move",
+      "to": "hk",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "settle",
+      "to": "hk",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "hk",
+      "to": "arch",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "main",
+      "label": {
+        "en": "Old Stone Age",
+        "zh-HK": "舊石器",
+        "zh-CN": "旧石器"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Tools",
+            "zh-HK": "石器",
+            "zh-CN": "石器"
+          },
+          "summary": {
+            "en": "Old Stone Age people made chipped tools.",
+            "zh-HK": "舊石器人製作打製石器。",
+            "zh-CN": "旧石器人制作打制石器。"
+          },
+          "takeaway": {
+            "en": "Technology alone cannot date every find.",
+            "zh-HK": "單憑技術不能為每件發現斷代。",
+            "zh-CN": "单凭技术不能为每件发现断代。"
+          },
+          "visibleNodes": [
+            "old",
+            "move"
+          ],
+          "highlightNodes": [
+            "old"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Hong Kong",
+            "zh-HK": "香港",
+            "zh-CN": "香港"
+          },
+          "summary": {
+            "en": "Hong Kong has both Old and New Stone Age evidence.",
+            "zh-HK": "香港同時有舊石器和新石器證據。",
+            "zh-CN": "香港同时有旧石器和新石器证据。"
+          },
+          "takeaway": {
+            "en": "Read site dates carefully.",
+            "zh-HK": "閱讀遺址年代要小心。",
+            "zh-CN": "阅读遗址年代要小心。"
+          },
+          "visibleNodes": [
+            "old",
+            "move",
+            "hk",
+            "arch"
+          ],
+          "highlightNodes": [
+            "hk"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e3",
+            "e5"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": {
+        "en": "New Stone Age",
+        "zh-HK": "新石器",
+        "zh-CN": "新石器"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Farming",
+            "zh-HK": "農耕",
+            "zh-CN": "农耕"
+          },
+          "summary": {
+            "en": "New Stone Age communities farmed and made pottery.",
+            "zh-HK": "新石器社群從事農耕並製作陶器。",
+            "zh-CN": "新石器社群从事农耕并制作陶器。"
+          },
+          "takeaway": {
+            "en": "Settled life changed daily work.",
+            "zh-HK": "定居生活改變了日常勞動。",
+            "zh-CN": "定居生活改变了日常劳动。"
+          },
+          "visibleNodes": [
+            "new",
+            "settle"
+          ],
+          "highlightNodes": [
+            "new"
+          ],
+          "visibleEdges": [
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Villages",
+            "zh-HK": "村落",
+            "zh-CN": "村落"
+          },
+          "summary": {
+            "en": "Sham Wan, Tai Wan and Ma Wan are local Neolithic sites.",
+            "zh-HK": "深灣、大灣和馬灣是本地新石器遺址。",
+            "zh-CN": "深湾、大湾和马湾是本地新石器遗址。"
+          },
+          "takeaway": {
+            "en": "Archaeology links Hong Kong to a wider prehistoric world.",
+            "zh-HK": "考古把香港連到更廣的史前世界。",
+            "zh-CN": "考古把香港连到更广的史前世界。"
+          },
+          "visibleNodes": [
+            "new",
+            "settle",
+            "hk",
+            "arch"
+          ],
+          "highlightNodes": [
+            "settle",
+            "hk"
+          ],
+          "visibleEdges": [
+            "e2",
+            "e4",
+            "e5"
+          ],
+          "highlightEdges": [
+            "e4"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -12,8 +12,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -47,6 +47,98 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+
+  simulations:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+        env:
+          ASTRO_TELEMETRY_DISABLED: 1
+
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Chromium and CJK fonts
+        run: |
+          npx --yes playwright@1.66.1 install --with-deps chromium
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+
+      - name: Check simulations
+        run: |
+          CHROMIUM_PATH="$(find "${HOME}/.cache/ms-playwright" -type f \( -name chrome -o -name chromium \) | head -n 1)"
+          if [ -z "${CHROMIUM_PATH}" ]; then
+            echo "Playwright Chromium binary not found" >&2
+            exit 1
+          fi
+          echo "Using Chromium at ${CHROMIUM_PATH}"
+          export CHROMIUM_PATH
+          npm run check:simulations
+
+  diagrams:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+        env:
+          ASTRO_TELEMETRY_DISABLED: 1
+
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Chromium and CJK fonts
+        run: |
+          npx --yes playwright@1.66.1 install --with-deps chromium
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+
+      - name: Check diagrams
+        run: |
+          CHROMIUM_PATH="$(find "${HOME}/.cache/ms-playwright" -type f \( -name chrome -o -name chromium \) | head -n 1)"
+          if [ -z "${CHROMIUM_PATH}" ]; then
+            echo "Playwright Chromium binary not found" >&2
+            exit 1
+          fi
+          echo "Using Chromium at ${CHROMIUM_PATH}"
+          export CHROMIUM_PATH
+          npm run check:diagrams
 
   deploy:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
