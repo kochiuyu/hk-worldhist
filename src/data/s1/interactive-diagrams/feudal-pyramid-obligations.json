@@ -1,0 +1,314 @@
+{
+  "id": "feudal-pyramid-obligations",
+  "grade": "s1",
+  "topicId": "european-civilisation",
+  "section": "feudal",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Feudal pyramid and mutual duties",
+    "zh-HK": "封建金字塔與相互義務",
+    "zh-CN": "封建金字塔与相互义务"
+  },
+  "subtitle": {
+    "en": "Land, loyalty and service in medieval Europe.",
+    "zh-HK": "中世紀歐洲的土地、效忠與服務。",
+    "zh-CN": "中世纪欧洲的土地、效忠与服务。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "king",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 28,
+      "w": 250,
+      "h": 68,
+      "label": {
+        "en": "King",
+        "zh-HK": "國王",
+        "zh-CN": "国王"
+      },
+      "note": {
+        "en": "The king stood at the top of the feudal order.",
+        "zh-HK": "國王位居封建秩序頂端。",
+        "zh-CN": "国王位居封建秩序顶端。"
+      }
+    },
+    {
+      "id": "lords",
+      "kind": "card",
+      "tone": "jade",
+      "x": 355,
+      "y": 140,
+      "w": 250,
+      "h": 68,
+      "label": {
+        "en": "Great lords",
+        "zh-HK": "大領主",
+        "zh-CN": "大领主"
+      },
+      "note": {
+        "en": "Nobles held land from the king.",
+        "zh-HK": "貴族從國王取得土地。",
+        "zh-CN": "贵族从国王取得土地。"
+      }
+    },
+    {
+      "id": "knights",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 355,
+      "y": 252,
+      "w": 250,
+      "h": 68,
+      "label": {
+        "en": "Knights",
+        "zh-HK": "騎士",
+        "zh-CN": "骑士"
+      },
+      "note": {
+        "en": "Vassals owed military service.",
+        "zh-HK": "封臣須服軍役。",
+        "zh-CN": "封臣须服军役。"
+      }
+    },
+    {
+      "id": "peasants",
+      "kind": "card",
+      "tone": "ink",
+      "x": 355,
+      "y": 364,
+      "w": 250,
+      "h": 68,
+      "label": {
+        "en": "Peasants",
+        "zh-HK": "農民",
+        "zh-CN": "农民"
+      },
+      "note": {
+        "en": "Most people farmed and owed dues.",
+        "zh-HK": "大多數人耕田並繳納義務。",
+        "zh-CN": "大多数人耕田并缴纳义务。"
+      }
+    },
+    {
+      "id": "duty",
+      "kind": "band",
+      "tone": "paper",
+      "x": 40,
+      "y": 200,
+      "w": 230,
+      "h": 90,
+      "label": {
+        "en": "Mutual duties",
+        "zh-HK": "相互義務",
+        "zh-CN": "相互义务"
+      },
+      "note": {
+        "en": "Land and protection in return for loyalty and service.",
+        "zh-HK": "以土地和保護換取效忠與服務。",
+        "zh-CN": "以土地和保护换取效忠与服务。"
+      }
+    },
+    {
+      "id": "church",
+      "kind": "card",
+      "tone": "jade",
+      "x": 690,
+      "y": 200,
+      "w": 230,
+      "h": 90,
+      "label": {
+        "en": "Church lords",
+        "zh-HK": "教會領主",
+        "zh-CN": "教会领主"
+      },
+      "note": {
+        "en": "Bishops and abbots could also hold land.",
+        "zh-HK": "主教和修道院院長也可擁有土地。",
+        "zh-CN": "主教和修道院院长也可拥有土地。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "king",
+      "to": "lords",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "lords",
+      "to": "knights",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "knights",
+      "to": "peasants",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "lords",
+      "to": "duty",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "left",
+      "toAnchor": "right"
+    },
+    {
+      "id": "e5",
+      "from": "lords",
+      "to": "church",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "pyramid",
+      "label": {
+        "en": "Pyramid",
+        "zh-HK": "金字塔",
+        "zh-CN": "金字塔"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "King",
+            "zh-HK": "國王",
+            "zh-CN": "国王"
+          },
+          "summary": {
+            "en": "The king granted land to great lords.",
+            "zh-HK": "國王把土地授予大領主。",
+            "zh-CN": "国王把土地授予大领主。"
+          },
+          "takeaway": {
+            "en": "Land was the basis of power.",
+            "zh-HK": "土地是權力的基礎。",
+            "zh-CN": "土地是权力的基础。"
+          },
+          "visibleNodes": [
+            "king",
+            "lords"
+          ],
+          "highlightNodes": [
+            "king"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Vassals",
+            "zh-HK": "封臣",
+            "zh-CN": "封臣"
+          },
+          "summary": {
+            "en": "Lords granted land to knights for military service.",
+            "zh-HK": "領主把土地授予騎士，換取軍役。",
+            "zh-CN": "领主把土地授予骑士，换取军役。"
+          },
+          "takeaway": {
+            "en": "A vassal owed loyalty to his lord.",
+            "zh-HK": "封臣須向領主效忠。",
+            "zh-CN": "封臣须向领主效忠。"
+          },
+          "visibleNodes": [
+            "king",
+            "lords",
+            "knights",
+            "duty"
+          ],
+          "highlightNodes": [
+            "knights",
+            "duty"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e2",
+            "e4"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Peasants",
+            "zh-HK": "農民",
+            "zh-CN": "农民"
+          },
+          "summary": {
+            "en": "Peasants farmed the land and owed labour or dues.",
+            "zh-HK": "農民耕種土地，並須提供勞役或繳納義務。",
+            "zh-CN": "农民耕种土地，并须提供劳役或缴纳义务。"
+          },
+          "takeaway": {
+            "en": "The pyramid rested on peasant work.",
+            "zh-HK": "金字塔建基於農民的勞動。",
+            "zh-CN": "金字塔建基于农民的劳动。"
+          },
+          "visibleNodes": [
+            "king",
+            "lords",
+            "knights",
+            "peasants",
+            "duty",
+            "church"
+          ],
+          "highlightNodes": [
+            "peasants"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

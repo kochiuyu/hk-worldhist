@@ -1,0 +1,330 @@
+{
+  "id": "walled-village-feng-shui",
+  "grade": "s1",
+  "topicId": "early-hong-kong",
+  "section": "early-groups",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Walled village defence and feng shui",
+    "zh-HK": "圍村防衛與風水布局",
+    "zh-CN": "围村防卫与风水布局"
+  },
+  "subtitle": {
+    "en": "Walls, gates, hills and water in village planning.",
+    "zh-HK": "村落規劃中的牆、門、山與水。",
+    "zh-CN": "村落规划中的墙、门、山与水。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "wall",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 28,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "Walled village",
+        "zh-HK": "圍村",
+        "zh-CN": "围村"
+      },
+      "note": {
+        "en": "Walls and a gate protected the settlement.",
+        "zh-HK": "圍牆和閘門保護聚落。",
+        "zh-CN": "围墙和闸门保护聚落。"
+      }
+    },
+    {
+      "id": "gate",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 60,
+      "y": 160,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Gate and lane",
+        "zh-HK": "閘門與巷",
+        "zh-CN": "闸门与巷"
+      },
+      "note": {
+        "en": "A controlled entrance organised defence.",
+        "zh-HK": "受控制的入口組織防衛。",
+        "zh-CN": "受控制的入口组织防卫。"
+      }
+    },
+    {
+      "id": "watch",
+      "kind": "card",
+      "tone": "jade",
+      "x": 660,
+      "y": 160,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Watch and arms",
+        "zh-HK": "瞭望與防衛",
+        "zh-CN": "瞭望与防卫"
+      },
+      "note": {
+        "en": "Villagers watched for raids and pirates.",
+        "zh-HK": "村民防範劫掠和海盜。",
+        "zh-CN": "村民防范劫掠和海盗。"
+      }
+    },
+    {
+      "id": "hill",
+      "kind": "card",
+      "tone": "ink",
+      "x": 60,
+      "y": 320,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Hill behind",
+        "zh-HK": "背山",
+        "zh-CN": "背山"
+      },
+      "note": {
+        "en": "A hill at the back was a common feng shui setting.",
+        "zh-HK": "背山是常見的風水格局。",
+        "zh-CN": "背山是常见的风水格局。"
+      }
+    },
+    {
+      "id": "water",
+      "kind": "card",
+      "tone": "paper",
+      "x": 660,
+      "y": 320,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Water in front",
+        "zh-HK": "面水",
+        "zh-CN": "面水"
+      },
+      "note": {
+        "en": "Water in front was valued for livelihood and feng shui.",
+        "zh-HK": "面水有利生活，也符合風水觀念。",
+        "zh-CN": "面水有利生活，也符合风水观念。"
+      }
+    },
+    {
+      "id": "layout",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 450,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "Village layout",
+        "zh-HK": "村落布局",
+        "zh-CN": "村落布局"
+      },
+      "note": {
+        "en": "Defence and feng shui shaped the plan.",
+        "zh-HK": "防衛和風水塑造村落格局。",
+        "zh-CN": "防卫和风水塑造村落格局。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "wall",
+      "to": "gate",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "wall",
+      "to": "watch",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "gate",
+      "to": "hill",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "watch",
+      "to": "water",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "hill",
+      "to": "layout",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "water",
+      "to": "layout",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "village",
+      "label": {
+        "en": "Village",
+        "zh-HK": "村落",
+        "zh-CN": "村落"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Walls",
+            "zh-HK": "圍牆",
+            "zh-CN": "围墙"
+          },
+          "summary": {
+            "en": "Walls answered insecurity in the countryside.",
+            "zh-HK": "圍牆回應鄉郊的不安。",
+            "zh-CN": "围墙回应乡郊的不安。"
+          },
+          "takeaway": {
+            "en": "A gate controlled who entered.",
+            "zh-HK": "閘門控制誰可進入。",
+            "zh-CN": "闸门控制谁可进入。"
+          },
+          "visibleNodes": [
+            "wall",
+            "gate",
+            "watch"
+          ],
+          "highlightNodes": [
+            "wall"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Feng shui",
+            "zh-HK": "風水",
+            "zh-CN": "风水"
+          },
+          "summary": {
+            "en": "Many villages sat with a hill behind and water in front.",
+            "zh-HK": "許多村落背山面水。",
+            "zh-CN": "许多村落背山面水。"
+          },
+          "takeaway": {
+            "en": "Feng shui linked landscape with wellbeing.",
+            "zh-HK": "風水把地貌與安穩連在一起。",
+            "zh-CN": "风水把地貌与安稳连在一起。"
+          },
+          "visibleNodes": [
+            "wall",
+            "gate",
+            "watch",
+            "hill",
+            "water"
+          ],
+          "highlightNodes": [
+            "hill",
+            "water"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e3",
+            "e4"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Plan",
+            "zh-HK": "格局",
+            "zh-CN": "格局"
+          },
+          "summary": {
+            "en": "Defence and feng shui together shaped the village plan.",
+            "zh-HK": "防衛與風水共同塑造村落格局。",
+            "zh-CN": "防卫与风水共同塑造村落格局。"
+          },
+          "takeaway": {
+            "en": "Read a village as both a home and a stronghold.",
+            "zh-HK": "把村落同時看作家園和防衛據點。",
+            "zh-CN": "把村落同时看作家园和防卫据点。"
+          },
+          "visibleNodes": [
+            "wall",
+            "gate",
+            "watch",
+            "hill",
+            "water",
+            "layout"
+          ],
+          "highlightNodes": [
+            "layout"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e5",
+            "e6"
+          ]
+        }
+      ]
+    }
+  ]
+}

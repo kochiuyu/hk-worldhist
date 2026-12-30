@@ -1,0 +1,318 @@
+{
+  "id": "house-of-wisdom-translation",
+  "grade": "s1",
+  "topicId": "islamic-civilisation-eurasia",
+  "section": "achievements",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "House of Wisdom and translation",
+    "zh-HK": "智慧宮與翻譯運動",
+    "zh-CN": "智慧宫与翻译运动"
+  },
+  "subtitle": {
+    "en": "From Baghdad’s translations to later Europe.",
+    "zh-HK": "由巴格達翻譯到後來的歐洲。",
+    "zh-CN": "由巴格达翻译到后来的欧洲。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "greek",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 76,
+      "label": {
+        "en": "Greek works",
+        "zh-HK": "希臘著作",
+        "zh-CN": "希腊著作"
+      },
+      "note": {
+        "en": "Philosophy, medicine and science.",
+        "zh-HK": "哲學、醫學和科學。",
+        "zh-CN": "哲学、医学和科学。"
+      }
+    },
+    {
+      "id": "pers",
+      "kind": "card",
+      "tone": "jade",
+      "x": 270,
+      "y": 40,
+      "w": 200,
+      "h": 76,
+      "label": {
+        "en": "Persian works",
+        "zh-HK": "波斯著作",
+        "zh-CN": "波斯著作"
+      },
+      "note": {
+        "en": "Administration and learning.",
+        "zh-HK": "行政與學問。",
+        "zh-CN": "行政与学问。"
+      }
+    },
+    {
+      "id": "india",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 40,
+      "w": 200,
+      "h": 76,
+      "label": {
+        "en": "Indian works",
+        "zh-HK": "印度著作",
+        "zh-CN": "印度著作"
+      },
+      "note": {
+        "en": "Numerals and astronomy.",
+        "zh-HK": "數字和天文。",
+        "zh-CN": "数字和天文。"
+      }
+    },
+    {
+      "id": "house",
+      "kind": "seal",
+      "tone": "ink",
+      "x": 355,
+      "y": 180,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "House of Wisdom",
+        "zh-HK": "智慧宮",
+        "zh-CN": "智慧宫"
+      },
+      "note": {
+        "en": "Baghdad scholars translated and commented.",
+        "zh-HK": "巴格達學者翻譯並評註。",
+        "zh-CN": "巴格达学者翻译并评注。"
+      }
+    },
+    {
+      "id": "arabic",
+      "kind": "band",
+      "tone": "paper",
+      "x": 355,
+      "y": 310,
+      "w": 250,
+      "h": 76,
+      "label": {
+        "en": "Arabic versions",
+        "zh-HK": "阿拉伯文本",
+        "zh-CN": "阿拉伯文本"
+      },
+      "note": {
+        "en": "Translation also corrected and taught.",
+        "zh-HK": "翻譯同時訂正和教學。",
+        "zh-CN": "翻译同时订正和教学。"
+      }
+    },
+    {
+      "id": "europe",
+      "kind": "card",
+      "tone": "jade",
+      "x": 355,
+      "y": 430,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Later Europe",
+        "zh-HK": "後來的歐洲",
+        "zh-CN": "后来的欧洲"
+      },
+      "note": {
+        "en": "European translators used Arabic versions.",
+        "zh-HK": "歐洲譯者使用阿拉伯文本。",
+        "zh-CN": "欧洲译者使用阿拉伯文本。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "greek",
+      "to": "house",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "pers",
+      "to": "house",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "india",
+      "to": "house",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "house",
+      "to": "arabic",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "arabic",
+      "to": "europe",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "translate",
+      "label": {
+        "en": "Translation",
+        "zh-HK": "翻譯",
+        "zh-CN": "翻译"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Sources",
+            "zh-HK": "來源",
+            "zh-CN": "来源"
+          },
+          "summary": {
+            "en": "Scholars gathered Greek, Persian and Indian works.",
+            "zh-HK": "學者收集希臘、波斯和印度著作。",
+            "zh-CN": "学者收集希腊、波斯和印度著作。"
+          },
+          "takeaway": {
+            "en": "Baghdad sat on major trade routes.",
+            "zh-HK": "巴格達位於主要商路。",
+            "zh-CN": "巴格达位于主要商路。"
+          },
+          "visibleNodes": [
+            "greek",
+            "pers",
+            "india",
+            "house"
+          ],
+          "highlightNodes": [
+            "house"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Arabic",
+            "zh-HK": "阿拉伯文",
+            "zh-CN": "阿拉伯文"
+          },
+          "summary": {
+            "en": "The House of Wisdom did not merely copy.",
+            "zh-HK": "智慧宮並非只是抄寫。",
+            "zh-CN": "智慧宫并非只是抄写。"
+          },
+          "takeaway": {
+            "en": "Scholars corrected, commented and taught.",
+            "zh-HK": "學者訂正、評註並教學。",
+            "zh-CN": "学者订正、评注并教学。"
+          },
+          "visibleNodes": [
+            "greek",
+            "pers",
+            "india",
+            "house",
+            "arabic"
+          ],
+          "highlightNodes": [
+            "arabic"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e4"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Europe",
+            "zh-HK": "歐洲",
+            "zh-CN": "欧洲"
+          },
+          "summary": {
+            "en": "Later European translators recovered Greek learning through Arabic.",
+            "zh-HK": "後來歐洲譯者經阿拉伯文本重拾希臘學問。",
+            "zh-CN": "后来欧洲译者经阿拉伯文本重拾希腊学问。"
+          },
+          "takeaway": {
+            "en": "Transmission is part of the achievement.",
+            "zh-HK": "傳播本身也是成就的一部分。",
+            "zh-CN": "传播本身也是成就的一部分。"
+          },
+          "visibleNodes": [
+            "greek",
+            "pers",
+            "india",
+            "house",
+            "arabic",
+            "europe"
+          ],
+          "highlightNodes": [
+            "europe"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "highlightEdges": [
+            "e5"
+          ]
+        }
+      ]
+    }
+  ]
+}

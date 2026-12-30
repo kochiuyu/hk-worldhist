@@ -1,0 +1,343 @@
+{
+  "id": "early-hk-clans-communities",
+  "grade": "s1",
+  "topicId": "early-hong-kong",
+  "section": "early-groups",
+  "baseMapId": "hong-kong-prd",
+  "title": {
+    "en": "Clans and coastal communities",
+    "zh-HK": "宗族與沿海社群",
+    "zh-CN": "宗族与沿海社群"
+  },
+  "subtitle": {
+    "en": "Five Great Clans, Hakka, Tanka and Hoklo in early Hong Kong.",
+    "zh-HK": "早期香港的五大族、客家、蜑家與鶴佬。",
+    "zh-CN": "早期香港的五大族、客家、蜑家与鹤佬。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise ancient borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確古界。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确古界。"
+  },
+  "balanceMode": "conflict",
+  "openingLabel": {
+    "en": "Punti clans",
+    "zh-HK": "本地宗族",
+    "zh-CN": "本地宗族"
+  },
+  "factions": [
+    {
+      "id": "tang",
+      "name": {
+        "en": "Tang clan",
+        "zh-HK": "鄧族",
+        "zh-CN": "邓族"
+      },
+      "color": "#7a2e24",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "clans",
+      "name": {
+        "en": "Other great clans",
+        "zh-HK": "其他大族",
+        "zh-CN": "其他大族"
+      },
+      "color": "#c45c26",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "hakka",
+      "name": {
+        "en": "Hakka",
+        "zh-HK": "客家",
+        "zh-CN": "客家"
+      },
+      "color": "#3d6b4f",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "boat",
+      "name": {
+        "en": "Tanka and Hoklo",
+        "zh-HK": "蜑家與鶴佬",
+        "zh-CN": "蜑家与鹤佬"
+      },
+      "color": "#0e3d4a",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "kamtin",
+      "faction": "tang",
+      "name": {
+        "en": "Kam Tin",
+        "zh-HK": "錦田",
+        "zh-CN": "锦田"
+      },
+      "capitalId": "kamtin",
+      "annexedYear": null,
+      "d": "M495.2 222.6L545.7 222.6L545.7 167.0L495.2 167.0Z",
+      "label": {
+        "x": 520.5,
+        "y": 206.6
+      },
+      "labelEn": {
+        "x": 520.5,
+        "y": 206.6
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Kam Tin is closely associated with the Tang clan.",
+        "zh-HK": "錦田與鄧族關係密切。",
+        "zh-CN": "锦田与邓族关系密切。"
+      }
+    },
+    {
+      "id": "north",
+      "faction": "clans",
+      "name": {
+        "en": "Northern plains",
+        "zh-HK": "北部平原",
+        "zh-CN": "北部平原"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M555.8 139.1L656.8 139.1L656.8 41.7L555.8 41.7Z",
+      "label": {
+        "x": 606.3,
+        "y": 63.7
+      },
+      "labelEn": {
+        "x": 606.3,
+        "y": 63.7
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Hau, Pang, Liu and Man settled New Territories plains from Song–Yuan times.",
+        "zh-HK": "侯、彭、廖、文等族自宋元時期定居新界平原。",
+        "zh-CN": "侯、彭、廖、文等族自宋元时期定居新界平原。"
+      }
+    },
+    {
+      "id": "hills",
+      "faction": "hakka",
+      "name": {
+        "en": "Hill villages",
+        "zh-HK": "丘陵村落",
+        "zh-CN": "丘陵村落"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M616.4 389.6L737.7 389.6L737.7 250.4L616.4 250.4Z",
+      "label": {
+        "x": 677.0,
+        "y": 272.4
+      },
+      "labelEn": {
+        "x": 677.0,
+        "y": 272.4
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Hakka families later farmed hill land less occupied by the earlier clans.",
+        "zh-HK": "客家家庭後來耕種較少被先至宗族佔用的丘陵地。",
+        "zh-CN": "客家家庭后来耕种较少被先至宗族占用的丘陵地。"
+      }
+    },
+    {
+      "id": "coast",
+      "faction": "boat",
+      "name": {
+        "en": "Western coast",
+        "zh-HK": "西岸水域",
+        "zh-CN": "西岸水域"
+      },
+      "capitalId": "taio",
+      "annexedYear": null,
+      "d": "M272.8 556.5L505.3 556.5L505.3 417.4L272.8 417.4Z",
+      "label": {
+        "x": 389.1,
+        "y": 540.5
+      },
+      "labelEn": {
+        "x": 389.1,
+        "y": 540.5
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Tanka and Hoklo communities lived by fishing and boats.",
+        "zh-HK": "蜑家和鶴佬社群以捕魚和船艇為生。",
+        "zh-CN": "蜑家和鹤佬社群以捕鱼和船艇为生。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "kamtin",
+      "faction": "tang",
+      "name": {
+        "en": "Kam Tin",
+        "zh-HK": "錦田",
+        "zh-CN": "锦田"
+      },
+      "x": 518.4,
+      "y": 193.4,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Tang ancestral halls and villages remain a local landmark.",
+        "zh-HK": "鄧氏祠堂和村落至今仍是地方標誌。",
+        "zh-CN": "邓氏祠堂和村落至今仍是地方标志。"
+      },
+      "territoryId": "kamtin"
+    },
+    {
+      "id": "taio",
+      "faction": "boat",
+      "name": {
+        "en": "Tai O",
+        "zh-HK": "大澳",
+        "zh-CN": "大澳"
+      },
+      "x": 313.3,
+      "y": 459.1,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "A fishing settlement linked with boat people and the dragon-boat parade.",
+        "zh-HK": "與水上人和龍舟遊涌相關的漁村。",
+        "zh-CN": "与水上人和龙舟游涌相关的渔村。"
+      },
+      "territoryId": "coast"
+    }
+  ],
+  "phases": [
+    {
+      "id": "p0",
+      "year": 1100,
+      "yearLabel": {
+        "en": "Song–Yuan",
+        "zh-HK": "宋元時期",
+        "zh-CN": "宋元时期"
+      },
+      "stepLabel": {
+        "en": "Five clans",
+        "zh-HK": "五大族定居",
+        "zh-CN": "五大族定居"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Five Great Clans settle the plains",
+        "zh-HK": "五大族定居平原",
+        "zh-CN": "五大族定居平原"
+      },
+      "summary": {
+        "en": "The Tang, Hau, Pang, Liu and Man are the Five Great Clans of the New Territories.",
+        "zh-HK": "新界五大族是鄧、侯、彭、廖、文。",
+        "zh-CN": "新界五大族是邓、侯、彭、廖、文。"
+      },
+      "keyTakeaway": {
+        "en": "They are often called Punti because they arrived earlier than later migrants.",
+        "zh-HK": "他們常被稱為本地人，因為比後來移民較早到達。",
+        "zh-CN": "他们常被称为本地人，因为比后来移民较早到达。"
+      },
+      "ownership": {
+        "kamtin": "tang",
+        "north": "clans",
+        "hills": "clans",
+        "coast": "boat"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "kamtin"
+      ],
+      "relatedFigures": []
+    },
+    {
+      "id": "p1",
+      "year": 1700,
+      "yearLabel": {
+        "en": "Later migrants",
+        "zh-HK": "後來移民",
+        "zh-CN": "后来移民"
+      },
+      "stepLabel": {
+        "en": "Hakka boats",
+        "zh-HK": "客家與水上人",
+        "zh-CN": "客家与水上人"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Hakka, Tanka and Hoklo communities",
+        "zh-HK": "客家、蜑家與鶴佬社群",
+        "zh-CN": "客家、蜑家与鹤佬社群"
+      },
+      "summary": {
+        "en": "Hakka farmers and coastal boat people added new communities to the region.",
+        "zh-HK": "客家農戶和沿海水上人為這地區增添新社群。",
+        "zh-CN": "客家农户和沿海水上人为这地区增添新社群。"
+      },
+      "keyTakeaway": {
+        "en": "Clan halls, villages and fishing harbours still shape local heritage.",
+        "zh-HK": "宗祠、村落和漁港至今仍塑造地方傳承。",
+        "zh-CN": "宗祠、村落和渔港至今仍塑造地方传承。"
+      },
+      "ownership": {
+        "kamtin": "tang",
+        "north": "clans",
+        "hills": "hakka",
+        "coast": "boat"
+      },
+      "arrows": [
+        {
+          "id": "m1",
+          "from": [
+            656.8,
+            111.3
+          ],
+          "to": [
+            677.1,
+            320.0
+          ],
+          "controlPoint": [
+            667.0,
+            205.7
+          ],
+          "label": {
+            "en": "Hakka hills",
+            "zh-HK": "客家上山",
+            "zh-CN": "客家上山"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "migration"
+        }
+      ],
+      "highlightCapitals": [
+        "kamtin",
+        "taio"
+      ],
+      "relatedFigures": []
+    }
+  ]
+}

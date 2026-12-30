@@ -1,0 +1,452 @@
+{
+  "id": "civilisation-six-pillars",
+  "grade": "s1",
+  "topicId": "human-needs",
+  "section": "civilisations",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Features of a civilisation",
+    "zh-HK": "文明的特徵",
+    "zh-CN": "文明的特征"
+  },
+  "subtitle": {
+    "en": "Writing, cities, government, religion, crafts and trade.",
+    "zh-HK": "文字、城市、政府、宗教、工藝與貿易。",
+    "zh-CN": "文字、城市、政府、宗教、工艺与贸易。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "civ",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 350,
+      "y": 30,
+      "w": 260,
+      "h": 70,
+      "label": {
+        "en": "Civilisation",
+        "zh-HK": "文明",
+        "zh-CN": "文明"
+      },
+      "note": {
+        "en": "The lesson uses six linked features.",
+        "zh-HK": "課文用六項互相關連的特徵。",
+        "zh-CN": "课文用六项互相关连的特征。"
+      }
+    },
+    {
+      "id": "writing",
+      "kind": "card",
+      "tone": "jade",
+      "x": 40,
+      "y": 160,
+      "w": 260,
+      "h": 90,
+      "label": {
+        "en": "Writing",
+        "zh-HK": "文字",
+        "zh-CN": "文字"
+      },
+      "note": {
+        "en": "Records laws, rituals and accounts.",
+        "zh-HK": "記錄法律、祭祀和帳目。",
+        "zh-CN": "记录法律、祭祀和帐目。"
+      }
+    },
+    {
+      "id": "cities",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 350,
+      "y": 160,
+      "w": 260,
+      "h": 90,
+      "label": {
+        "en": "Cities",
+        "zh-HK": "城市",
+        "zh-CN": "城市"
+      },
+      "note": {
+        "en": "Dense settlements with specialised work.",
+        "zh-HK": "人口密集並有分工的聚落。",
+        "zh-CN": "人口密集并有分工的聚落。"
+      }
+    },
+    {
+      "id": "gov",
+      "kind": "card",
+      "tone": "jade",
+      "x": 660,
+      "y": 160,
+      "w": 260,
+      "h": 90,
+      "label": {
+        "en": "Government",
+        "zh-HK": "政府",
+        "zh-CN": "政府"
+      },
+      "note": {
+        "en": "Rulers, officials and laws keep order.",
+        "zh-HK": "統治者、官員和法律維持秩序。",
+        "zh-CN": "统治者、官员和法律维持秩序。"
+      }
+    },
+    {
+      "id": "religion",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 40,
+      "y": 320,
+      "w": 260,
+      "h": 90,
+      "label": {
+        "en": "Religion",
+        "zh-HK": "宗教",
+        "zh-CN": "宗教"
+      },
+      "note": {
+        "en": "Temples and rituals organised belief.",
+        "zh-HK": "廟宇和儀式組織信仰。",
+        "zh-CN": "庙宇和仪式组织信仰。"
+      }
+    },
+    {
+      "id": "crafts",
+      "kind": "card",
+      "tone": "jade",
+      "x": 350,
+      "y": 320,
+      "w": 260,
+      "h": 90,
+      "label": {
+        "en": "Crafts",
+        "zh-HK": "工藝",
+        "zh-CN": "工艺"
+      },
+      "note": {
+        "en": "Metalwork, pottery and building skills.",
+        "zh-HK": "金屬、陶器和建築技術。",
+        "zh-CN": "金属、陶器和建筑技术。"
+      }
+    },
+    {
+      "id": "trade",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 660,
+      "y": 320,
+      "w": 260,
+      "h": 90,
+      "label": {
+        "en": "Trade",
+        "zh-HK": "貿易",
+        "zh-CN": "贸易"
+      },
+      "note": {
+        "en": "Exchange of goods within and beyond the valley.",
+        "zh-HK": "河谷內外的物資交換。",
+        "zh-CN": "河谷内外的物资交换。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "from": "civ",
+      "to": "writing",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e1",
+      "from": "civ",
+      "to": "cities",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "civ",
+      "to": "gov",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "civ",
+      "to": "religion",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "civ",
+      "to": "crafts",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "civ",
+      "to": "trade",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "pillars",
+      "label": {
+        "en": "Six features",
+        "zh-HK": "六項特徵",
+        "zh-CN": "六项特征"
+      },
+      "steps": [
+        {
+          "id": "s0",
+          "label": {
+            "en": "Writing",
+            "zh-HK": "文字",
+            "zh-CN": "文字"
+          },
+          "summary": {
+            "en": "Records laws, rituals and accounts.",
+            "zh-HK": "記錄法律、祭祀和帳目。",
+            "zh-CN": "记录法律、祭祀和帐目。"
+          },
+          "takeaway": {
+            "en": "Each feature supports the others.",
+            "zh-HK": "各項特徵互相支持。",
+            "zh-CN": "各项特征互相支持。"
+          },
+          "visibleNodes": [
+            "civ",
+            "writing"
+          ],
+          "highlightNodes": [
+            "writing"
+          ],
+          "visibleEdges": [
+            "e0"
+          ],
+          "highlightEdges": [
+            "e0"
+          ]
+        },
+        {
+          "id": "s1",
+          "label": {
+            "en": "Cities",
+            "zh-HK": "城市",
+            "zh-CN": "城市"
+          },
+          "summary": {
+            "en": "Dense settlements with specialised work.",
+            "zh-HK": "人口密集並有分工的聚落。",
+            "zh-CN": "人口密集并有分工的聚落。"
+          },
+          "takeaway": {
+            "en": "Each feature supports the others.",
+            "zh-HK": "各項特徵互相支持。",
+            "zh-CN": "各项特征互相支持。"
+          },
+          "visibleNodes": [
+            "civ",
+            "writing",
+            "cities"
+          ],
+          "highlightNodes": [
+            "cities"
+          ],
+          "visibleEdges": [
+            "e0",
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Government",
+            "zh-HK": "政府",
+            "zh-CN": "政府"
+          },
+          "summary": {
+            "en": "Rulers, officials and laws keep order.",
+            "zh-HK": "統治者、官員和法律維持秩序。",
+            "zh-CN": "统治者、官员和法律维持秩序。"
+          },
+          "takeaway": {
+            "en": "Each feature supports the others.",
+            "zh-HK": "各項特徵互相支持。",
+            "zh-CN": "各项特征互相支持。"
+          },
+          "visibleNodes": [
+            "civ",
+            "writing",
+            "cities",
+            "gov"
+          ],
+          "highlightNodes": [
+            "gov"
+          ],
+          "visibleEdges": [
+            "e0",
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Religion",
+            "zh-HK": "宗教",
+            "zh-CN": "宗教"
+          },
+          "summary": {
+            "en": "Temples and rituals organised belief.",
+            "zh-HK": "廟宇和儀式組織信仰。",
+            "zh-CN": "庙宇和仪式组织信仰。"
+          },
+          "takeaway": {
+            "en": "Each feature supports the others.",
+            "zh-HK": "各項特徵互相支持。",
+            "zh-CN": "各项特征互相支持。"
+          },
+          "visibleNodes": [
+            "civ",
+            "writing",
+            "cities",
+            "gov",
+            "religion"
+          ],
+          "highlightNodes": [
+            "religion"
+          ],
+          "visibleEdges": [
+            "e0",
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Crafts",
+            "zh-HK": "工藝",
+            "zh-CN": "工艺"
+          },
+          "summary": {
+            "en": "Metalwork, pottery and building skills.",
+            "zh-HK": "金屬、陶器和建築技術。",
+            "zh-CN": "金属、陶器和建筑技术。"
+          },
+          "takeaway": {
+            "en": "Each feature supports the others.",
+            "zh-HK": "各項特徵互相支持。",
+            "zh-CN": "各项特征互相支持。"
+          },
+          "visibleNodes": [
+            "civ",
+            "writing",
+            "cities",
+            "gov",
+            "religion",
+            "crafts"
+          ],
+          "highlightNodes": [
+            "crafts"
+          ],
+          "visibleEdges": [
+            "e0",
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e4"
+          ]
+        },
+        {
+          "id": "s5",
+          "label": {
+            "en": "Trade",
+            "zh-HK": "貿易",
+            "zh-CN": "贸易"
+          },
+          "summary": {
+            "en": "Exchange of goods within and beyond the valley.",
+            "zh-HK": "河谷內外的物資交換。",
+            "zh-CN": "河谷内外的物资交换。"
+          },
+          "takeaway": {
+            "en": "Each feature supports the others.",
+            "zh-HK": "各項特徵互相支持。",
+            "zh-CN": "各项特征互相支持。"
+          },
+          "visibleNodes": [
+            "civ",
+            "writing",
+            "cities",
+            "gov",
+            "religion",
+            "crafts",
+            "trade"
+          ],
+          "highlightNodes": [
+            "trade"
+          ],
+          "visibleEdges": [
+            "e0",
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "highlightEdges": [
+            "e5"
+          ]
+        }
+      ]
+    }
+  ]
+}

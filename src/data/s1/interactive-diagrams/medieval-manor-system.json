@@ -1,0 +1,328 @@
+{
+  "id": "medieval-manor-system",
+  "grade": "s1",
+  "topicId": "european-civilisation",
+  "section": "feudal",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "The medieval manor",
+    "zh-HK": "中世紀莊園",
+    "zh-CN": "中世纪庄园"
+  },
+  "subtitle": {
+    "en": "Strips, mill, court and labour dues.",
+    "zh-HK": "條地、磨坊、法庭與勞役。",
+    "zh-CN": "条地、磨坊、法庭与劳役。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "lord",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 30,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "Lord’s manor",
+        "zh-HK": "領主莊園",
+        "zh-CN": "领主庄园"
+      },
+      "note": {
+        "en": "The manor was a rural unit of land and power.",
+        "zh-HK": "莊園是土地與權力的農村單位。",
+        "zh-CN": "庄园是土地与权力的农村单位。"
+      }
+    },
+    {
+      "id": "strips",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 60,
+      "y": 160,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Open strips",
+        "zh-HK": "敞田條地",
+        "zh-CN": "敞田条地"
+      },
+      "note": {
+        "en": "Peasants farmed scattered strips.",
+        "zh-HK": "農民耕種分散的條地。",
+        "zh-CN": "农民耕种分散的条地。"
+      }
+    },
+    {
+      "id": "mill",
+      "kind": "card",
+      "tone": "jade",
+      "x": 660,
+      "y": 160,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Mill and oven",
+        "zh-HK": "磨坊與烤爐",
+        "zh-CN": "磨坊与烤炉"
+      },
+      "note": {
+        "en": "Peasants paid to use the lord’s mill.",
+        "zh-HK": "農民使用領主磨坊須付費用。",
+        "zh-CN": "农民使用领主磨坊须付费用。"
+      }
+    },
+    {
+      "id": "court",
+      "kind": "card",
+      "tone": "ink",
+      "x": 60,
+      "y": 310,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Manor court",
+        "zh-HK": "莊園法庭",
+        "zh-CN": "庄园法庭"
+      },
+      "note": {
+        "en": "Local disputes and labour fines were heard here.",
+        "zh-HK": "地方糾紛和勞役罰款在此審理。",
+        "zh-CN": "地方纠纷和劳役罚款在此审理。"
+      }
+    },
+    {
+      "id": "work",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 660,
+      "y": 310,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Labour dues",
+        "zh-HK": "勞役義務",
+        "zh-CN": "劳役义务"
+      },
+      "note": {
+        "en": "Families worked the lord’s land at busy seasons.",
+        "zh-HK": "農忙時家庭要為領主土地工作。",
+        "zh-CN": "农忙时家庭要为领主土地工作。"
+      }
+    },
+    {
+      "id": "self",
+      "kind": "band",
+      "tone": "paper",
+      "x": 355,
+      "y": 440,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Self-sufficient",
+        "zh-HK": "自給自足",
+        "zh-CN": "自给自足"
+      },
+      "note": {
+        "en": "Most food and goods were produced locally.",
+        "zh-HK": "大部分糧食和物品在本地生產。",
+        "zh-CN": "大部分粮食和物品在本地生产。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "lord",
+      "to": "strips",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "lord",
+      "to": "mill",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "strips",
+      "to": "court",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "mill",
+      "to": "work",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "court",
+      "to": "self",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "work",
+      "to": "self",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "manor",
+      "label": {
+        "en": "Manor",
+        "zh-HK": "莊園",
+        "zh-CN": "庄园"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Land",
+            "zh-HK": "土地",
+            "zh-CN": "土地"
+          },
+          "summary": {
+            "en": "The lord held the manor; peasants farmed strips.",
+            "zh-HK": "領主擁有莊園，農民耕種條地。",
+            "zh-CN": "领主拥有庄园，农民耕种条地。"
+          },
+          "takeaway": {
+            "en": "A manor was both a farm and a lordship.",
+            "zh-HK": "莊園既是農場，也是領主權力單位。",
+            "zh-CN": "庄园既是农场，也是领主权力单位。"
+          },
+          "visibleNodes": [
+            "lord",
+            "strips"
+          ],
+          "highlightNodes": [
+            "strips"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Dues",
+            "zh-HK": "義務",
+            "zh-CN": "义务"
+          },
+          "summary": {
+            "en": "Mill fees, labour and the manor court bound villagers.",
+            "zh-HK": "磨坊費、勞役和莊園法庭約束村民。",
+            "zh-CN": "磨坊费、劳役和庄园法庭约束村民。"
+          },
+          "takeaway": {
+            "en": "Read court rolls for daily obligations.",
+            "zh-HK": "閱讀法庭紀錄可看到日常義務。",
+            "zh-CN": "阅读法庭纪录可看到日常义务。"
+          },
+          "visibleNodes": [
+            "lord",
+            "strips",
+            "mill",
+            "court",
+            "work"
+          ],
+          "highlightNodes": [
+            "work",
+            "mill"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e2",
+            "e4"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Local life",
+            "zh-HK": "地方生活",
+            "zh-CN": "地方生活"
+          },
+          "summary": {
+            "en": "The manor aimed to supply most daily needs.",
+            "zh-HK": "莊園力求供應大部分日常所需。",
+            "zh-CN": "庄园力求供应大部分日常所需。"
+          },
+          "takeaway": {
+            "en": "Self-sufficiency did not mean equality.",
+            "zh-HK": "自給自足並不代表平等。",
+            "zh-CN": "自给自足并不代表平等。"
+          },
+          "visibleNodes": [
+            "lord",
+            "strips",
+            "mill",
+            "court",
+            "work",
+            "self"
+          ],
+          "highlightNodes": [
+            "self"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e5",
+            "e6"
+          ]
+        }
+      ]
+    }
+  ]
+}

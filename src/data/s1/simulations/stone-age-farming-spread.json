@@ -1,0 +1,433 @@
+{
+  "id": "stone-age-farming-spread",
+  "grade": "s1",
+  "topicId": "human-needs",
+  "section": "stone-age",
+  "baseMapId": "afro-eurasia-rivers",
+  "title": {
+    "en": "Out of Africa and the spread of farming",
+    "zh-HK": "走出非洲與農耕傳播",
+    "zh-CN": "走出非洲与农耕传播"
+  },
+  "subtitle": {
+    "en": "Follow mobile foragers, then settled farming villages.",
+    "zh-HK": "先看流動採集狩獵，再看定居農耕村落。",
+    "zh-CN": "先看流动采集狩猎，再看定居农耕村落。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise ancient borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確古界。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确古界。"
+  },
+  "balanceMode": "network",
+  "openingLabel": {
+    "en": "Foragers",
+    "zh-HK": "採集狩獵",
+    "zh-CN": "采集狩猎"
+  },
+  "factions": [
+    {
+      "id": "foragers",
+      "name": {
+        "en": "Mobile foragers",
+        "zh-HK": "流動採集者",
+        "zh-CN": "流动采集者"
+      },
+      "color": "#3d4f7a",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "farmers",
+      "name": {
+        "en": "Farming villages",
+        "zh-HK": "農耕村落",
+        "zh-CN": "农耕村落"
+      },
+      "color": "#c45c26",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "unlinked",
+      "name": {
+        "en": "Not yet settled",
+        "zh-HK": "尚未定居",
+        "zh-CN": "尚未定居"
+      },
+      "color": "#8a6230",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "africa",
+      "faction": "foragers",
+      "name": {
+        "en": "Africa",
+        "zh-HK": "非洲",
+        "zh-CN": "非洲"
+      },
+      "capitalId": "rift",
+      "annexedYear": null,
+      "d": "M171.0 576.0L394.5 576.0L394.5 277.3L171.0 277.3Z",
+      "label": {
+        "x": 282.8,
+        "y": 299.3
+      },
+      "labelEn": {
+        "x": 282.8,
+        "y": 299.3
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Many early human communities lived in Africa before later dispersals.",
+        "zh-HK": "許多早期人類社群先在非洲生活，其後才向外擴散。",
+        "zh-CN": "许多早期人类社群先在非洲生活，其后才向外扩散。"
+      }
+    },
+    {
+      "id": "levant",
+      "faction": "unlinked",
+      "name": {
+        "en": "Levant",
+        "zh-HK": "黎凡特",
+        "zh-CN": "黎凡特"
+      },
+      "capitalId": "jericho",
+      "annexedYear": null,
+      "d": "M328.8 266.7L394.5 266.7L394.5 170.7L328.8 170.7Z",
+      "label": {
+        "x": 361.6,
+        "y": 197.6
+      },
+      "labelEn": {
+        "x": 361.6,
+        "y": 197.6
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Southwest Asia later became a core area of early farming.",
+        "zh-HK": "西南亞後來成為早期農耕的核心地區。",
+        "zh-CN": "西南亚后来成为早期农耕的核心地区。"
+      }
+    },
+    {
+      "id": "europe",
+      "faction": "unlinked",
+      "name": {
+        "en": "Europe",
+        "zh-HK": "歐洲",
+        "zh-CN": "欧洲"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M65.8 170.7L302.5 170.7L302.5 21.3L65.8 21.3Z",
+      "label": {
+        "x": 184.2,
+        "y": 154.7
+      },
+      "labelEn": {
+        "x": 184.2,
+        "y": 154.7
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Farming later spread into Europe from Southwest Asia.",
+        "zh-HK": "農耕其後由西南亞傳入歐洲。",
+        "zh-CN": "农耕其后由西南亚传入欧洲。"
+      }
+    },
+    {
+      "id": "asia",
+      "faction": "unlinked",
+      "name": {
+        "en": "East and South Asia",
+        "zh-HK": "東亞與南亞",
+        "zh-CN": "东亚与南亚"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M578.6 362.7L920.5 362.7L920.5 128.0L578.6 128.0Z",
+      "label": {
+        "x": 749.5,
+        "y": 150.0
+      },
+      "labelEn": {
+        "x": 749.5,
+        "y": 150.0
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Farming also developed in other river regions of Asia.",
+        "zh-HK": "亞洲其他河谷地區也發展出農耕。",
+        "zh-CN": "亚洲其他河谷地区也发展出农耕。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "rift",
+      "faction": "foragers",
+      "name": {
+        "en": "East Africa",
+        "zh-HK": "東非",
+        "zh-CN": "东非"
+      },
+      "x": 355.1,
+      "y": 490.7,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "The lesson treats Africa as the starting region of early human dispersal.",
+        "zh-HK": "課文把非洲視為早期人類擴散的起始地區。",
+        "zh-CN": "课文把非洲视为早期人类扩散的起始地区。"
+      },
+      "territoryId": "africa"
+    },
+    {
+      "id": "jericho",
+      "faction": "farmers",
+      "name": {
+        "en": "Jericho area",
+        "zh-HK": "耶利哥一帶",
+        "zh-CN": "耶利哥一带"
+      },
+      "x": 351.1,
+      "y": 235.7,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Early farming villages appeared in Southwest Asia around 10000 BCE.",
+        "zh-HK": "約公元前10000年，西南亞出現早期農耕村落。",
+        "zh-CN": "约公元前10000年，西南亚出现早期农耕村落。"
+      },
+      "territoryId": "levant"
+    }
+  ],
+  "phases": [
+    {
+      "id": "p0",
+      "year": -100000,
+      "yearLabel": {
+        "en": "Deep prehistory",
+        "zh-HK": "遠古史前",
+        "zh-CN": "远古史前"
+      },
+      "stepLabel": {
+        "en": "Foragers",
+        "zh-HK": "採集狩獵",
+        "zh-CN": "采集狩猎"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Mobile Old Stone Age life",
+        "zh-HK": "舊石器流動生活",
+        "zh-CN": "旧石器流动生活"
+      },
+      "summary": {
+        "en": "People made chipped tools, used fire, hunted and gathered, and often moved with the seasons.",
+        "zh-HK": "人們製作打製石器、用火、捕獵採集，並常隨季節遷徙。",
+        "zh-CN": "人们制作打制石器、用火、捕猎采集，并常随季节迁徙。"
+      },
+      "keyTakeaway": {
+        "en": "Without writing, archaeology is the main evidence for this long period.",
+        "zh-HK": "當時沒有文字，考古是認識這段漫長時期的主要證據。",
+        "zh-CN": "当时没有文字，考古是认识这段漫长时期的主要证据。"
+      },
+      "ownership": {
+        "africa": "foragers",
+        "levant": "foragers",
+        "europe": "foragers",
+        "asia": "foragers"
+      },
+      "arrows": [
+        {
+          "id": "a1",
+          "from": [
+            355.1,
+            490.7
+          ],
+          "to": [
+            348.5,
+            245.3
+          ],
+          "controlPoint": [
+            351.8,
+            344.0
+          ],
+          "label": {
+            "en": "Dispersal",
+            "zh-HK": "向外擴散",
+            "zh-CN": "向外扩散"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "migration"
+        }
+      ],
+      "highlightCapitals": [
+        "rift"
+      ],
+      "relatedFigures": []
+    },
+    {
+      "id": "p1",
+      "year": -10000,
+      "yearLabel": {
+        "en": "c. 10000 BCE",
+        "zh-HK": "約公元前10000年",
+        "zh-CN": "约公元前10000年"
+      },
+      "stepLabel": {
+        "en": "Farming",
+        "zh-HK": "開始農耕",
+        "zh-CN": "开始农耕"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Farming begins in Southwest Asia",
+        "zh-HK": "西南亞開始農耕",
+        "zh-CN": "西南亚开始农耕"
+      },
+      "summary": {
+        "en": "Some communities cultivated cereals, herded animals, polished tools and made pottery.",
+        "zh-HK": "一些社群種植穀物、畜牧、磨製石器並製作陶器。",
+        "zh-CN": "一些社群种植谷物、畜牧、磨制石器并制作陶器。"
+      },
+      "keyTakeaway": {
+        "en": "Settled villages replaced a fully mobile life for these groups.",
+        "zh-HK": "對這些群體來說，定居村落取代了完全流動的生活。",
+        "zh-CN": "对这些群体来说，定居村落取代了完全流动的生活。"
+      },
+      "ownership": {
+        "africa": "foragers",
+        "levant": "farmers",
+        "europe": "unlinked",
+        "asia": "unlinked"
+      },
+      "arrows": [
+        {
+          "id": "a2",
+          "from": [
+            351.1,
+            235.7
+          ],
+          "to": [
+            249.9,
+            96.0
+          ],
+          "controlPoint": [
+            300.5,
+            145.8
+          ],
+          "label": {
+            "en": "Into Europe",
+            "zh-HK": "傳入歐洲",
+            "zh-CN": "传入欧洲"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "migration"
+        }
+      ],
+      "highlightCapitals": [
+        "jericho"
+      ],
+      "relatedFigures": []
+    },
+    {
+      "id": "p2",
+      "year": -7000,
+      "yearLabel": {
+        "en": "Later New Stone Age",
+        "zh-HK": "新石器較後階段",
+        "zh-CN": "新石器较后阶段"
+      },
+      "stepLabel": {
+        "en": "Spread",
+        "zh-HK": "農耕傳播",
+        "zh-CN": "农耕传播"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Farming spreads across Afro-Eurasia",
+        "zh-HK": "農耕在亞非歐傳播",
+        "zh-CN": "农耕在亚非欧传播"
+      },
+      "summary": {
+        "en": "Food production and village life spread, though many groups still foraged.",
+        "zh-HK": "食物生產和村落生活向外傳播，但仍有許多群體繼續採集狩獵。",
+        "zh-CN": "食物生产和村落生活向外传播，但仍有许多群体继续采集狩猎。"
+      },
+      "keyTakeaway": {
+        "en": "The Hong Kong region also has New Stone Age sites such as Sham Wan, Tai Wan and Ma Wan.",
+        "zh-HK": "香港地區也有深灣、大灣和馬灣等新石器遺址。",
+        "zh-CN": "香港地区也有深湾、大湾和马湾等新石器遗址。"
+      },
+      "ownership": {
+        "africa": "farmers",
+        "levant": "farmers",
+        "europe": "farmers",
+        "asia": "farmers"
+      },
+      "arrows": [
+        {
+          "id": "a3",
+          "from": [
+            348.5,
+            234.7
+          ],
+          "to": [
+            631.2,
+            256.0
+          ],
+          "controlPoint": [
+            489.9,
+            217.3
+          ],
+          "label": {
+            "en": "Asian farming",
+            "zh-HK": "亞洲農耕",
+            "zh-CN": "亚洲农耕"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "migration"
+        }
+      ],
+      "highlightCapitals": [
+        "jericho"
+      ],
+      "relatedFigures": []
+    }
+  ]
+}

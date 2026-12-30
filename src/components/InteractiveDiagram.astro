@@ -1,0 +1,546 @@
+---
+import { uiText } from '../lib/data';
+import { arrowHeadPath, edgeGeometry, edgeLabelOffset, layoutNodeText } from '../lib/interactive-diagrams';
+import type { InteractiveDiagramData, Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  diagram: InteractiveDiagramData;
+  headingLevel?: 'h2' | 'h3';
+}
+
+const { locale, diagram, headingLevel = 'h2' } = Astro.props;
+const Heading = headingLevel;
+const uid = `diag-${diagram.id}`;
+const nodes = new Map(diagram.nodes.map((node) => [node.id, node]));
+const firstMode = diagram.modes[0];
+const firstStep = firstMode.steps[0];
+const payload = {
+  locale,
+  diagram,
+  ui: {
+    play: uiText('simPlay', locale),
+    pause: uiText('simPause', locale),
+    inspect: uiText('diagramInspect', locale),
+    close: uiText('simCloseCard', locale),
+  },
+};
+
+function visible(ids: string[], id: string) {
+  return ids.includes(id);
+}
+---
+
+<section
+  class="interactive-diagram"
+  id={uid}
+  data-interactive-diagram={diagram.id}
+  data-mode={firstMode.id}
+  data-step="0"
+  aria-labelledby={`${uid}-title`}
+>
+  <header class="interactive-diagram-head">
+    <p class="kicker">{diagram.kicker?.[locale] ?? uiText('diagramKicker', locale)}</p>
+    <Heading id={`${uid}-title`}>{diagram.title[locale]}</Heading>
+    <p class="lede">{diagram.subtitle[locale]}</p>
+    <p class="note">{diagram.disclaimer[locale]}</p>
+  </header>
+
+  <div class="interactive-mode-tabs no-print" role="tablist" aria-label={uiText('diagramModes', locale)}>
+    {diagram.modes.map((mode, index) => (
+      <button
+        type="button"
+        role="tab"
+        id={`${uid}-mode-${mode.id}`}
+        data-diagram-mode={mode.id}
+        aria-selected={index === 0 ? 'true' : 'false'}
+        aria-controls={`${uid}-panel`}
+      >
+        {mode.label[locale]}
+      </button>
+    ))}
+  </div>
+
+  <div class="interactive-diagram-layout" id={`${uid}-panel`} role="tabpanel">
+    <figure class="interactive-diagram-figure">
+      <div class="interactive-diagram-svg-wrap">
+        <svg
+          viewBox={diagram.viewBox}
+          role="img"
+          aria-labelledby={`${uid}-title`}
+          data-diagram-svg
+        >
+          <rect class="paper" x="8" y="8" width="944" height="544" rx="4"></rect>
+          <rect class="neatline" x="16" y="16" width="928" height="528"></rect>
+          <g class="edges">
+            {diagram.edges.map((edge) => {
+              const geometry = edgeGeometry(edge, nodes);
+              const shown = visible(firstStep.visibleEdges, edge.id);
+              const hot = visible(firstStep.highlightEdges, edge.id);
+              return (
+                <g
+                  class:list={['diagram-edge', { 'is-hot': hot, 'is-off': !shown, 'is-dashed': edge.style === 'dashed', [`tone-${edge.tone}`]: true }]}
+                  data-edge={edge.id}
+                >
+                  <path class="edge-halo" d={geometry.d}></path>
+                  <path class="edge-stem" d={geometry.d}></path>
+                  <path class="edge-head" d={arrowHeadPath(geometry.tip, geometry.neck)}></path>
+                </g>
+              );
+            })}
+          </g>
+          <g class="nodes">
+            {diagram.nodes.map((node) => {
+              const shown = visible(firstStep.visibleNodes, node.id);
+              const hot = visible(firstStep.highlightNodes, node.id);
+              const cx = node.x + node.w / 2;
+              const textLayout = layoutNodeText(node, locale);
+              return (
+                <g
+                  class:list={['diagram-node', `kind-${node.kind}`, `tone-${node.tone}`, { 'is-hot': hot, 'is-off': !shown }]}
+                  data-node={node.id}
+                  tabindex={shown ? 0 : -1}
+                  role="button"
+                  aria-pressed="false"
+                  aria-hidden={shown ? 'false' : 'true'}
+                  aria-label={`${node.label[locale]}。${uiText('diagramInspect', locale)}`}
+                >
+                  <rect class="node-card" x={node.x} y={node.y} width={node.w} height={node.h} rx={node.kind === 'seal' ? 3 : 2}></rect>
+                  <rect class="node-inner" x={node.x + 4} y={node.y + 4} width={node.w - 8} height={node.h - 8} rx="1"></rect>
+                  <text
+                    class="node-label"
+                    x={cx}
+                    y={textLayout.labelYs[0]}
+                    text-anchor="middle"
+                    dominant-baseline="central"
+                    style={`font-size:${textLayout.labelFontSize}px`}
+                  >
+                    {textLayout.labelLines.map((line, i) => (
+                      <tspan x={cx} y={textLayout.labelYs[i]}>{line}</tspan>
+                    ))}
+                  </text>
+                  {textLayout.subLines.length > 0 && (
+                    <text
+                      class="node-sublabel"
+                      x={cx}
+                      y={textLayout.subYs[0]}
+                      text-anchor="middle"
+                      dominant-baseline="central"
+                      style={`font-size:${textLayout.subFontSize}px`}
+                    >
+                      {textLayout.subLines.map((line, i) => (
+                        <tspan x={cx} y={textLayout.subYs[i]}>{line}</tspan>
+                      ))}
+                    </text>
+                  )}
+                </g>
+              );
+            })}
+          </g>
+          <g class="edge-labels">
+            {diagram.edges.filter((edge) => edge.label).map((edge) => {
+              const geometry = edgeGeometry(edge, nodes);
+              const offset = edgeLabelOffset(edge, locale);
+              const shown = visible(firstStep.visibleEdges, edge.id);
+              const hot = visible(firstStep.highlightEdges, edge.id);
+              return (
+                <g
+                  class:list={['diagram-edge-label', { 'is-hot': hot, 'is-off': !shown }]}
+                  data-edge-label={edge.id}
+                >
+                  <text
+                    class="edge-label"
+                    x={geometry.labelX + offset.x}
+                    y={geometry.labelY + offset.y}
+                    text-anchor="middle"
+                  >
+                    {edge.label![locale]}
+                  </text>
+                </g>
+              );
+            })}
+          </g>
+        </svg>
+      </div>
+      <figcaption>
+        {diagram.disclaimer[locale]}
+        <span class="scroll-hint"> {uiText('diagramScrollHint', locale)}</span>
+      </figcaption>
+    </figure>
+
+    <div class="interactive-diagram-controls no-print">
+      <div class="transport">
+        <button type="button" data-diagram-play aria-pressed="false">{uiText('simPlay', locale)}</button>
+        <button type="button" data-diagram-prev>{uiText('simPrev', locale)}</button>
+        <button type="button" data-diagram-next>{uiText('simNext', locale)}</button>
+        <button type="button" data-diagram-reset>{uiText('simReset', locale)}</button>
+      </div>
+      <ol class="step-scrubber" data-step-scrubber style={`--step-count: ${firstMode.steps.length}`}>
+        {firstMode.steps.map((step, index) => (
+          <li>
+            <button type="button" class:list={['step-chip', { 'is-current': index === 0 }]} data-diagram-step={index} aria-current={index === 0 ? 'step' : undefined}>
+              {step.label[locale]}
+            </button>
+          </li>
+        ))}
+      </ol>
+    </div>
+
+    <aside class="interactive-diagram-side">
+      <div class="step-copy">
+        <p class="step-kicker" data-step-label>{firstStep.label[locale]}</p>
+        <p data-step-summary>{firstStep.summary[locale]}</p>
+        <p class="takeaway" data-step-takeaway>{firstStep.takeaway[locale]}</p>
+      </div>
+      <div class="inspect-card" data-inspect-card>
+        <div class="inspect-head">
+          <h3 data-inspect-title>{uiText('diagramInspectHint', locale)}</h3>
+          <button type="button" class="inspect-close" data-inspect-close hidden>{uiText('simCloseCard', locale)}</button>
+        </div>
+        <p data-inspect-body>{uiText('diagramInspectBody', locale)}</p>
+      </div>
+    </aside>
+  </div>
+
+  <script type="application/json" data-diagram-payload set:html={JSON.stringify(payload).replaceAll('<', '\\u003c')}></script>
+</section>
+
+<script>
+  type Localized = Record<string, string>;
+  type Step = {
+    id: string;
+    label: Localized;
+    summary: Localized;
+    takeaway: Localized;
+    visibleNodes: string[];
+    highlightNodes: string[];
+    visibleEdges: string[];
+    highlightEdges: string[];
+  };
+  type Mode = { id: string; label: Localized; steps: Step[] };
+  type Node = { id: string; label: Localized; note: Localized };
+  type Payload = {
+    locale: string;
+    diagram: { modes: Mode[]; nodes: Node[] };
+    ui: Record<string, string>;
+  };
+
+  function boot(root: HTMLElement) {
+    const raw = root.querySelector('[data-diagram-payload]')?.textContent;
+    if (!raw) return;
+    const payload = JSON.parse(raw) as Payload;
+    const { locale, diagram, ui } = payload;
+    const nodes = new Map(diagram.nodes.map((node) => [node.id, node]));
+    const playBtn = root.querySelector<HTMLButtonElement>('[data-diagram-play]')!;
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let modeIndex = 0;
+    let stepIndex = 0;
+    let timer: number | undefined;
+
+    function currentMode() {
+      return diagram.modes[modeIndex];
+    }
+
+    function stopPlay() {
+      if (timer) window.clearInterval(timer);
+      timer = undefined;
+      playBtn.textContent = ui.play;
+      playBtn.setAttribute('aria-pressed', 'false');
+    }
+
+    function fillInspect(title: string, body: string, closable: boolean) {
+      root.querySelector('[data-inspect-title]')!.textContent = title;
+      root.querySelector('[data-inspect-body]')!.textContent = body;
+      root.querySelector<HTMLButtonElement>('[data-inspect-close]')!.hidden = !closable;
+    }
+
+    function renderScrubber() {
+      const list = root.querySelector('[data-step-scrubber]')!;
+      const mode = currentMode();
+      list.replaceChildren();
+      (list as HTMLElement).style.setProperty('--step-count', String(mode.steps.length));
+      mode.steps.forEach((step, index) => {
+        const item = document.createElement('li');
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'step-chip';
+        button.dataset.diagramStep = String(index);
+        button.textContent = step.label[locale];
+        button.addEventListener('click', () => { stopPlay(); applyStep(index); });
+        item.append(button);
+        list.append(item);
+      });
+    }
+
+    function applyStep(next: number) {
+      const mode = currentMode();
+      stepIndex = Math.max(0, Math.min(mode.steps.length - 1, next));
+      const step = mode.steps[stepIndex];
+      root.dataset.mode = mode.id;
+      root.dataset.step = String(stepIndex);
+      root.querySelector('[data-step-label]')!.textContent = step.label[locale];
+      root.querySelector('[data-step-summary]')!.textContent = step.summary[locale];
+      root.querySelector('[data-step-takeaway]')!.textContent = step.takeaway[locale];
+
+      root.querySelectorAll<SVGGElement>('[data-node]').forEach((node) => {
+        const id = node.dataset.node!;
+        const shown = step.visibleNodes.includes(id);
+        const hot = step.highlightNodes.includes(id);
+        node.classList.toggle('is-off', !shown);
+        node.classList.toggle('is-hot', hot);
+        node.setAttribute('tabindex', shown ? '0' : '-1');
+        node.setAttribute('aria-hidden', shown ? 'false' : 'true');
+        node.setAttribute('aria-pressed', 'false');
+      });
+      root.querySelectorAll<SVGGElement>('[data-edge]').forEach((edge) => {
+        const id = edge.dataset.edge!;
+        edge.classList.toggle('is-off', !step.visibleEdges.includes(id));
+        edge.classList.toggle('is-hot', step.highlightEdges.includes(id));
+      });
+      root.querySelectorAll<SVGGElement>('[data-edge-label]').forEach((label) => {
+        const id = label.dataset.edgeLabel!;
+        label.classList.toggle('is-off', !step.visibleEdges.includes(id));
+        label.classList.toggle('is-hot', step.highlightEdges.includes(id));
+      });
+      root.querySelectorAll<HTMLButtonElement>('[data-diagram-step]').forEach((button) => {
+        const current = Number(button.dataset.diagramStep) === stepIndex;
+        button.classList.toggle('is-current', current);
+        if (current) button.setAttribute('aria-current', 'step');
+        else button.removeAttribute('aria-current');
+      });
+      fillInspect(ui.inspect, '', false);
+      root.querySelector('[data-inspect-body]')!.textContent = root.getAttribute('data-inspect-default') || '';
+    }
+
+    function applyMode(next: number) {
+      modeIndex = Math.max(0, Math.min(diagram.modes.length - 1, next));
+      root.querySelectorAll<HTMLButtonElement>('[data-diagram-mode]').forEach((button) => {
+        const current = button.dataset.diagramMode === currentMode().id;
+        button.setAttribute('aria-selected', current ? 'true' : 'false');
+      });
+      renderScrubber();
+      applyStep(0);
+    }
+
+    root.setAttribute('data-inspect-default', root.querySelector('[data-inspect-body]')!.textContent || '');
+
+    root.querySelectorAll<HTMLButtonElement>('[data-diagram-mode]').forEach((button, index) => {
+      button.addEventListener('click', () => { stopPlay(); applyMode(index); });
+    });
+    root.querySelector('[data-diagram-prev]')!.addEventListener('click', () => { stopPlay(); applyStep(stepIndex - 1); });
+    root.querySelector('[data-diagram-next]')!.addEventListener('click', () => { stopPlay(); applyStep(stepIndex + 1); });
+    root.querySelector('[data-diagram-reset]')!.addEventListener('click', () => { stopPlay(); applyStep(0); });
+    playBtn.addEventListener('click', () => {
+      if (timer) {
+        stopPlay();
+        return;
+      }
+      playBtn.textContent = ui.pause;
+      playBtn.setAttribute('aria-pressed', 'true');
+      timer = window.setInterval(() => {
+        if (stepIndex >= currentMode().steps.length - 1) {
+          stopPlay();
+          return;
+        }
+        applyStep(stepIndex + 1);
+      }, reduceMotion ? 3200 : 2400);
+    });
+    root.querySelector('[data-inspect-close]')!.addEventListener('click', () => {
+      fillInspect(ui.inspect, root.getAttribute('data-inspect-default') || '', false);
+      root.querySelectorAll('[data-node]').forEach((node) => node.setAttribute('aria-pressed', 'false'));
+    });
+
+    function inspect(id: string) {
+      const node = nodes.get(id);
+      if (!node) return;
+      fillInspect(node.label[locale], node.note[locale], true);
+      root.querySelectorAll('[data-node]').forEach((item) => {
+        item.setAttribute('aria-pressed', item.getAttribute('data-node') === id ? 'true' : 'false');
+      });
+    }
+
+    root.querySelectorAll<SVGGElement>('[data-node]').forEach((node) => {
+      node.addEventListener('click', () => inspect(node.dataset.node!));
+      node.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          inspect(node.dataset.node!);
+        }
+      });
+    });
+
+    applyMode(0);
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-interactive-diagram]').forEach(boot);
+</script>
+
+<style>
+  .interactive-diagram {
+    margin: 1.4rem 0 2rem;
+    padding: 1rem 1.15rem 1.25rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--teal);
+    border-radius: 3px;
+    box-shadow: 0 1px 3px rgba(26, 24, 20, 0.05);
+  }
+  .interactive-diagram-head { margin-bottom: 0.7rem; }
+  .interactive-diagram-head h2, .interactive-diagram-head h3 { margin: 0 0 0.25rem; }
+  .interactive-diagram-head .lede, .interactive-diagram-head .note { margin: 0.25rem 0; }
+  .interactive-diagram-head .note { font-size: 0.88rem; max-width: none; }
+  .interactive-mode-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0 0 0.85rem;
+  }
+  .interactive-mode-tabs button {
+    min-height: 44px;
+    padding: 0.35rem 0.8rem;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    font-weight: 650;
+  }
+  .interactive-mode-tabs button[aria-selected="true"] {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: var(--on-teal);
+  }
+  .interactive-diagram-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .interactive-diagram-figure { margin: 0; min-width: 0; }
+  .interactive-diagram-svg-wrap { overflow-x: auto; }
+  .interactive-diagram-figure svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #f7f1e4;
+    border: 1px solid #b7aa94;
+    border-radius: 2px;
+    box-shadow: 0 2px 10px rgba(26, 24, 20, 0.07);
+  }
+  .interactive-diagram-figure figcaption { margin-top: 0.4rem; color: var(--muted); font-size: 0.86rem; }
+  .scroll-hint { display: none; }
+  .paper { fill: #f7f1e4; }
+  .neatline { fill: none; stroke: #8e8575; stroke-width: 1.3; }
+  .diagram-node { cursor: pointer; }
+  .diagram-node.is-off, .diagram-edge.is-off, .diagram-edge-label.is-off { display: none; }
+  .node-card { fill: #fffdf8; stroke: #7a2e24; stroke-width: 1.6; }
+  .node-inner { fill: none; stroke: #d5cbbd; stroke-width: 0.9; }
+  .tone-jade .node-card { stroke: #0e3d4a; }
+  .tone-ochre .node-card { stroke: #8a6230; fill: #f8efd8; }
+  .tone-cinnabar .node-card { stroke: #7a2e24; fill: #f8ece6; }
+  .tone-ink .node-card { stroke: #1a1814; fill: #efe6d4; }
+  .tone-paper .node-card { stroke: #8e8575; }
+  .kind-seal .node-card { stroke-width: 2.2; }
+  .diagram-node.is-hot .node-card { stroke-width: 2.7; filter: drop-shadow(0 0 0.4px #7a2e24); }
+  .diagram-node:focus-visible .node-card { stroke: #0e3d4a; stroke-width: 2.8; }
+  .node-label, .node-sublabel, .edge-label {
+    font-family: var(--serif);
+    fill: #1a1814;
+    pointer-events: none;
+  }
+  .node-label { font-size: 24px; font-weight: 700; }
+  .node-sublabel { font-size: 17px; fill: #2f2a24; }
+  .edge-label { font-size: 18px; font-weight: 700; fill: #6d1c16; paint-order: stroke; stroke: #f7f1e4; stroke-width: 4.5px; stroke-linejoin: round; }
+  .edge-halo { fill: none; stroke: #f7f1e4; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+  .edge-stem { fill: none; stroke: #3f3a33; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
+  .edge-head { fill: #3f3a33; stroke: #f7f1e4; stroke-width: 0.4; }
+  .diagram-edge.is-dashed .edge-stem { stroke-dasharray: 6 4; }
+  .diagram-edge.is-hot .edge-stem { stroke: #7a2e24; stroke-width: 2.8; }
+  .diagram-edge.is-hot .edge-head { fill: #7a2e24; }
+  .tone-jade .edge-stem { stroke: #0e3d4a; }
+  .tone-jade .edge-head { fill: #0e3d4a; }
+  .tone-ochre .edge-stem { stroke: #8a6230; }
+  .tone-ochre .edge-head { fill: #8a6230; }
+  .tone-cinnabar .edge-stem { stroke: #7a2e24; }
+  .tone-cinnabar .edge-head { fill: #7a2e24; }
+  .interactive-diagram-side {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 1rem 1.5rem;
+    align-items: start;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--line);
+  }
+  .step-copy { min-width: 0; }
+  .step-kicker { margin: 0; color: var(--brick); font-weight: 700; letter-spacing: 0.04em; }
+  .interactive-diagram-side p { margin: 0.35rem 0; }
+  .takeaway { margin-top: 0.55rem; padding: 0.55rem 0.75rem; background: #e3ebe7; border-left: 3px solid var(--teal); border-radius: 0 3px 3px 0; }
+  .inspect-card {
+    margin: 0;
+    padding: 0.75rem 0.85rem;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--teal);
+    border-radius: 3px;
+  }
+  .inspect-head { display: flex; justify-content: space-between; gap: 0.6rem; align-items: start; }
+  .inspect-card h3 { margin: 0; font-size: 1.05rem; }
+  .interactive-diagram-controls { margin-top: 0; }
+  .transport { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .transport button, .inspect-close, .step-chip {
+    min-height: 44px;
+    padding: 0.35rem 0.8rem;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+  }
+  .transport [data-diagram-play] {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: var(--on-teal);
+    font-weight: 600;
+  }
+  .transport [data-diagram-play]:hover {
+    background: var(--teal-deep);
+    border-color: var(--teal-deep);
+    color: var(--on-teal);
+  }
+  .step-scrubber {
+    display: grid;
+    grid-template-columns: repeat(var(--step-count, 4), minmax(0, 1fr));
+    gap: 0.35rem;
+    margin: 0.65rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .step-chip, :global(.step-chip) {
+    width: 100%;
+    font-size: 0.86rem;
+    min-height: 44px;
+    padding: 0.35rem 0.7rem;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+  }
+  .step-chip.is-current, .step-chip:hover, :global(.step-chip.is-current), :global(.step-chip:hover) {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: var(--on-teal);
+  }
+  .step-chip.is-current, :global(.step-chip.is-current) { box-shadow: inset 0 3px 0 var(--sand); }
+  :global(html[lang="en"]) .node-label { font-size: 20px; }
+  :global(html[lang="en"]) .node-sublabel { font-size: 15.5px; }
+  :global(html[lang="en"]) .edge-label { font-size: 16px; }
+  @media (max-width: 58rem) {
+    .interactive-diagram { padding: 0.8rem 0.75rem 1rem; }
+  }
+  @media (max-width: 52rem) {
+    .interactive-diagram-side { grid-template-columns: minmax(0, 1fr); gap: 0.85rem; }
+    .step-scrubber { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 28rem) {
+    .interactive-diagram-svg-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .interactive-diagram-figure svg { min-width: 46rem; }
+    .scroll-hint { display: inline; }
+  }
+</style>

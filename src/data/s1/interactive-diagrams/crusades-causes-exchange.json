@@ -1,0 +1,330 @@
+{
+  "id": "crusades-causes-exchange",
+  "grade": "s1",
+  "topicId": "islamic-civilisation-eurasia",
+  "section": "eurasia-contact",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Crusades: causes, wars and exchange",
+    "zh-HK": "十字軍：起因、戰事與交流",
+    "zh-CN": "十字军：起因、战事与交流"
+  },
+  "subtitle": {
+    "en": "Religious aims, political motives and later contact.",
+    "zh-HK": "宗教目標、政治動機與後來的接觸。",
+    "zh-CN": "宗教目标、政治动机与后来的接触。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "call",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 28,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "1095 call",
+        "zh-HK": "1095年號召",
+        "zh-CN": "1095年号召"
+      },
+      "note": {
+        "en": "Urban II preached the First Crusade.",
+        "zh-HK": "烏爾班二世號召第一次十字軍。",
+        "zh-CN": "乌尔班二世号召第一次十字军。"
+      }
+    },
+    {
+      "id": "faith",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 60,
+      "y": 150,
+      "w": 240,
+      "h": 76,
+      "label": {
+        "en": "Religious aim",
+        "zh-HK": "宗教目標",
+        "zh-CN": "宗教目标"
+      },
+      "note": {
+        "en": "Crusaders sought Jerusalem and holy places.",
+        "zh-HK": "十字軍尋求耶路撒冷和聖地。",
+        "zh-CN": "十字军寻求耶路撒冷和圣地。"
+      }
+    },
+    {
+      "id": "power",
+      "kind": "card",
+      "tone": "jade",
+      "x": 660,
+      "y": 150,
+      "w": 240,
+      "h": 76,
+      "label": {
+        "en": "Power and land",
+        "zh-HK": "權力與土地",
+        "zh-CN": "权力与土地"
+      },
+      "note": {
+        "en": "Lords also sought land and status.",
+        "zh-HK": "領主也尋求土地和地位。",
+        "zh-CN": "领主也寻求土地和地位。"
+      }
+    },
+    {
+      "id": "war",
+      "kind": "band",
+      "tone": "ink",
+      "x": 355,
+      "y": 270,
+      "w": 250,
+      "h": 76,
+      "label": {
+        "en": "Wars 1096–1291",
+        "zh-HK": "1096–1291戰事",
+        "zh-CN": "1096–1291战事"
+      },
+      "note": {
+        "en": "Several crusades fought in the Levant.",
+        "zh-HK": "多次十字軍在黎凡特作戰。",
+        "zh-CN": "多次十字军在黎凡特作战。"
+      }
+    },
+    {
+      "id": "saladin",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 60,
+      "y": 390,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Saladin",
+        "zh-HK": "薩拉丁",
+        "zh-CN": "萨拉丁"
+      },
+      "note": {
+        "en": "Saladin recovered Jerusalem in 1187.",
+        "zh-HK": "薩拉丁在1187年收復耶路撒冷。",
+        "zh-CN": "萨拉丁在1187年收复耶路撒冷。"
+      }
+    },
+    {
+      "id": "exch",
+      "kind": "card",
+      "tone": "jade",
+      "x": 660,
+      "y": 390,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Unintended exchange",
+        "zh-HK": "意外交流",
+        "zh-CN": "意外交流"
+      },
+      "note": {
+        "en": "Goods, techniques and learning moved with the wars.",
+        "zh-HK": "貨物、技術和學問隨戰事流動。",
+        "zh-CN": "货物、技术和学问随战事流动。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "call",
+      "to": "faith",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "call",
+      "to": "power",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "faith",
+      "to": "war",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "power",
+      "to": "war",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "war",
+      "to": "saladin",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "war",
+      "to": "exch",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "crusades",
+      "label": {
+        "en": "Crusades",
+        "zh-HK": "十字軍",
+        "zh-CN": "十字军"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Causes",
+            "zh-HK": "起因",
+            "zh-CN": "起因"
+          },
+          "summary": {
+            "en": "The 1095 call mixed faith with politics.",
+            "zh-HK": "1095年的號召混合了信仰與政治。",
+            "zh-CN": "1095年的号召混合了信仰与政治。"
+          },
+          "takeaway": {
+            "en": "Separate stated aims from other motives.",
+            "zh-HK": "把公開目標與其他動機分開。",
+            "zh-CN": "把公开目标与其他动机分开。"
+          },
+          "visibleNodes": [
+            "call",
+            "faith",
+            "power"
+          ],
+          "highlightNodes": [
+            "call"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e1",
+            "e2"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Wars",
+            "zh-HK": "戰事",
+            "zh-CN": "战事"
+          },
+          "summary": {
+            "en": "Crusades continued from 1096 to 1291.",
+            "zh-HK": "十字軍由1096年延續至1291年。",
+            "zh-CN": "十字军由1096年延续至1291年。"
+          },
+          "takeaway": {
+            "en": "Saladin’s 1187 victory was a turning point.",
+            "zh-HK": "薩拉丁1187年的勝利是轉折。",
+            "zh-CN": "萨拉丁1187年的胜利是转折。"
+          },
+          "visibleNodes": [
+            "call",
+            "faith",
+            "power",
+            "war",
+            "saladin"
+          ],
+          "highlightNodes": [
+            "war",
+            "saladin"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "highlightEdges": [
+            "e5"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Exchange",
+            "zh-HK": "交流",
+            "zh-CN": "交流"
+          },
+          "summary": {
+            "en": "War also carried goods and knowledge.",
+            "zh-HK": "戰爭也傳送貨物和知識。",
+            "zh-CN": "战争也传送货物和知识。"
+          },
+          "takeaway": {
+            "en": "Unintended contact can outlast a campaign.",
+            "zh-HK": "意外的接觸可以比戰役更持久。",
+            "zh-CN": "意外的接触可以比战役更持久。"
+          },
+          "visibleNodes": [
+            "call",
+            "faith",
+            "power",
+            "war",
+            "saladin",
+            "exch"
+          ],
+          "highlightNodes": [
+            "exch"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e6"
+          ]
+        }
+      ]
+    }
+  ]
+}

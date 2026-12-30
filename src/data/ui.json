@@ -1,447 +1,2522 @@
 {
-  "photoPairAnswer": {"en": "Suggested comparison", "zh-HK": "比較示例", "zh-CN": "比较示例"},
-  "photoAnswer": {"en": "Suggested answer", "zh-HK": "參考答案", "zh-CN": "参考答案"},
-  "photoNav": {"en": "Photos", "zh-HK": "照片", "zh-CN": "照片"},
-  "photoTitle": {"en": "History in photographs", "zh-HK": "從照片讀歷史", "zh-CN": "从照片读历史"},
-  "photoLead": {"en": "Choose a photograph to inspect it, or select two to compare. Read the date carefully. A later view can show what survives, while an archive photograph records a moment in the past.", "zh-HK": "按照片可放大細看，也可選取兩張作比較。留意拍攝日期，舊照記下當年的一刻，後來拍攝的照片則可反映哪些事物保存至今。", "zh-CN": "点击照片可放大查看，也可选取两张作比较。留意拍摄日期，旧照记录当年的一刻，后来拍摄的照片则可反映哪些事物保存至今。"},
-  "photoArchive": {"en": "Archive photograph", "zh-HK": "歷史照片", "zh-CN": "历史照片"},
-  "photoLater": {"en": "Later view", "zh-HK": "後來拍攝", "zh-CN": "后来拍摄"},
-  "photoCompare": {"en": "For comparison", "zh-HK": "對照照片", "zh-CN": "对照照片"},
-  "photoBrowse": {"en": "Browse the gallery", "zh-HK": "瀏覽相集", "zh-CN": "浏览相册"},
-  "photoSet": {"en": "All five photos and questions", "zh-HK": "查看五張照片及研習問題", "zh-CN": "查看五张照片及研习问题"},
-  "photoOpen": {"en": "Enlarge", "zh-HK": "放大", "zh-CN": "放大"},
-  "photoMatch": {"en": "Select to compare", "zh-HK": "選作比較", "zh-CN": "选作比较"},
-  "photoSide": {"en": "Compare photos", "zh-HK": "比較照片", "zh-CN": "比较照片"},
-  "photoAnother": {"en": "Select one more photo", "zh-HK": "再選一張照片", "zh-CN": "再选一张照片"},
-  "photoPrompt": {"en": "What similarities or differences can you see? Use a detail from each photograph and consider whether the photographer’s position affects your comparison.", "zh-HK": "兩幅照片有何異同？各舉一項細節，並考慮拍攝角度如何影響你的比較。", "zh-CN": "两张照片有何异同？各举一项细节，并考虑拍摄角度如何影响你的比较。"},
-  "photoType": {"en": "Type of photograph", "zh-HK": "照片類別", "zh-CN": "照片类别"},
-  "photoBack": {"en": "Previous photograph", "zh-HK": "上一張照片", "zh-CN": "上一张照片"},
-  "photoNext": {"en": "Next photograph", "zh-HK": "下一張照片", "zh-CN": "下一张照片"},
-  "photoCount": {"en": "photographs", "zh-HK": "張照片", "zh-CN": "张照片"},
-  "photoFrom": {"en": "Read the lesson", "zh-HK": "閱讀課文", "zh-CN": "阅读课文"},
-  "photoPage": {"en": "Open image", "zh-HK": "開啟圖片", "zh-CN": "打开图片"},
-  "caseGuideTitle": {"en":"Essays using case studies","zh-HK":"運用個案研習作答","zh-CN":"运用个案研习作答"},
-  "caseGuideIntro": {"en":"This worked plan links an opening argument, a comparison and a judgement to evidence from the case studies. Each heading links to the reading. Select the details that support your own answer.","zh-HK":"這份示例以個案研習的史實支持開首立論、比較和結論。按各段標題可重讀個案。試選取能支持自己答案的細節。","zh-CN":"这份示例以个案研习的史实支持开首立论、比较和结论。点击各段标题可重读个案。试选取能支持自己答案的细节。"},
-  "dbqVisual": {"en":"Photo and map challenges", "zh-HK":"照片與地圖進階題", "zh-CN":"照片与地图进阶题"},
-  "dbqAdvanced": {"en":"Source challenge", "zh-HK":"進階史料題", "zh-CN":"进阶史料题"},
-  "chapterAtlas": {"en": "Places and pictures", "zh-HK": "地圖與影像", "zh-CN": "地图与影像"},
-  "atlasNote": {"en": "Select a place to highlight it. Approximate locations on a modern coastline.", "zh-HK": "選擇地名以標示位置。海岸線按現代地貌繪製，地點為約略位置。", "zh-CN": "选择地名以标示位置。海岸线按现代地貌绘制，地点为约略位置。"},
-  "strandI": {"en": "The making of the modern world", "zh-HK": "現代世界的形成", "zh-CN": "现代世界的形成"},
-  "strandA1": {"en": "Hong Kong", "zh-HK": "香港", "zh-CN": "香港"},
-  "strandA2": {"en": "China", "zh-HK": "中國", "zh-CN": "中国"},
-  "strandA3i": {"en": "Japan", "zh-HK": "日本", "zh-CN": "日本"},
-  "strandA3ii": {"en": "Southeast Asia", "zh-HK": "東南亞", "zh-CN": "东南亚"},
-  "strandB4i": {"en": "International relations, 1900–14", "zh-HK": "1900至14年國際關係", "zh-CN": "1900至14年国际关系"},
-  "strandB4ii": {"en": "World wars and peace settlements", "zh-HK": "兩次世界大戰與和平安排", "zh-CN": "两次世界大战与和平安排"},
-  "strandB4iiia": {"en": "The Cold War", "zh-HK": "冷戰", "zh-CN": "冷战"},
-  "strandB4iiib": {"en": "Other conflicts and peacemaking", "zh-HK": "其他衝突及締造和平", "zh-CN": "其他冲突及缔造和平"},
-  "strandB5i": {"en": "Economic cooperation", "zh-HK": "經濟合作", "zh-CN": "经济合作"},
-  "strandB5ii": {"en": "Social and cultural cooperation", "zh-HK": "社會與文化合作", "zh-CN": "社会与文化合作"},
-  "scopeI": {"en": "Background", "zh-HK": "背景知識", "zh-CN": "背景知识"},
-  "scopeBoth": {"en": "Papers 1 & 2", "zh-HK": "卷一及卷二", "zh-CN": "卷一及卷二"},
-  "scopeEssay": {"en": "Paper 2 only", "zh-HK": "只考卷二", "zh-CN": "只考卷二"},
-  "scopeExtra": {"en": "Further examples", "zh-HK": "延伸例子", "zh-CN": "延伸例子"},
-  "extraSource": {"en": "Extra source practice outside Paper 1", "zh-HK": "卷一範圍以外的延伸史料練習", "zh-CN": "卷一范围以外的延伸史料练习"},
-  "examOne": {"en": "Paper 1 · 60% · 2 hours", "zh-HK": "卷一・60%・2小時", "zh-CN": "卷一・60%・2小时"},
-  "examOneInfo": {"en": "Attempt all data-based questions. Each practice page below is a single exercise. Check the author, audience and date before comparing what the sources can establish.", "zh-HK": "須作答全部資料題。每個練習頁為一道題目。先辨認作者、受眾與日期，再比較各資料能證明甚麼。", "zh-CN": "须作答全部资料题。每个练习页为一道题目。先辨认作者、受众与日期，再比较各资料能证明甚么。"},
-  "examTwo": {"en": "Paper 2 · 40% · 90 minutes", "zh-HK": "卷二・40%・90分鐘", "zh-CN": "卷二・40%・90分钟"},
-  "examTwoInfo": {"en": "Choose two essays from seven. Southeast Asia, Arab–Israeli conflict, the Balkans, apartheid and related UN efforts are examined only in Paper 2.", "zh-HK": "七題論述題選答兩題。東南亞、阿以衝突、巴爾幹、南非種族隔離及相關聯合國行動只在卷二考核。", "zh-CN": "七题论述题选答两题。东南亚、阿以冲突、巴尔干、南非种族隔离及相关联合国行动只在卷二考核。"},
-  "framework": {"en": "HKEAA assessment frameworks, 2026–2029", "zh-HK": "考評局2026至2029年評核大綱", "zh-CN": "考评局2026至2029年评核大纲"},
-  "essays": {"en": "Essay questions", "zh-HK": "論述題", "zh-CN": "论述题"},
-  "essayTitle": {"en": "Paper 2 • Essay practice", "zh-HK": "卷二・論述題練習", "zh-CN": "卷二・论述题练习"},
-  "essayIntro": {"en": "Pick two questions from the same set and allow 45 minutes for each. Plan a judgement, compare explanations with dated evidence and address a counterargument. The models illustrate one defensible approach. The 20-mark rubric is for self-assessment and is independent of HKEAA marking guidelines.", "zh-HK": "每組七題，選答兩題，每題建議用45分鐘。先訂立判斷，引用有年份的證據比較解釋及回應反方。示例展示一種可成立的論證。20分準則供自評，並非考評局評卷指引。", "zh-CN": "每组七题，选答两题，每题建议用45分钟。先订立判断，引用有年份的证据比较解释及回应反方。示例展示一种可成立的论证。20分准则供自评，并非考评局评卷指引。"},
-  "essaySet": {"en": "Practice set", "zh-HK": "練習組別", "zh-CN": "练习组别"},
-  "essayWrite": {"en": "Write your essay", "zh-HK": "撰寫論述", "zh-CN": "撰写论述"},
-  "essayReview": {"en": "Review the relevant chapters", "zh-HK": "重溫相關課文", "zh-CN": "重温相关课文"},
-  "essayFocus": {"en": "Argument", "zh-HK": "論點", "zh-CN": "论点"},
-  "essayFocusText": {"en": "Define the issue, the period and your test for importance or change. State a position that answers the exact question.", "zh-HK": "界定議題、時段和衡量重要性或變化的準則，提出切合問題的立場。", "zh-CN": "界定议题、时段和衡量重要性或变化的准则，提出切合问题的立场。"},
-  "essayEvidence": {"en": "Evidence", "zh-HK": "史實", "zh-CN": "史实"},
-  "essayAnalysis": {"en": "Analysis", "zh-HK": "分析", "zh-CN": "分析"},
-  "essayJudgement": {"en": "Judgement", "zh-HK": "判斷", "zh-CN": "判断"},
-  "essayJudgeText": {"en": "Answer a plausible objection and explain why the balance of evidence supports your final judgement across the period.", "zh-HK": "回應合理反駁，解釋整段時期的證據為何支持最後判斷。", "zh-CN": "回应合理反驳，解释整段时期的证据为何支持最后判断。"},
-  "essayBands": {"en": "Award zero for absent or irrelevant work. For each 4-mark category, give 1 for an assertion, 2 for partial support, 3 for clear reasoning and 4 for a sustained, precise case. For each 6-mark category, give 1–2 for isolated points, 3–4 for relevant developed examples and 5–6 for accurate, well-connected treatment across the question. Credit equivalent evidence and other supported conclusions.", "zh-HK": "欠答或離題給零分。每項四分準則中，只下斷語得一分，局部支持得兩分，推理清晰得三分，貫徹而準確得四分。每項六分準則中，零散要點得一至兩分，切題並有例證發展得三至四分，準確連貫並涵蓋全題得五至六分。接受其他合適證據和有理據的結論。", "zh-CN": "欠答或离题给零分。每项四分准则中，只下断语得一分，局部支持得两分，推理清晰得三分，贯彻而准确得四分。每项六分准则中，零散要点得一至两分，切题并有例证发展得三至四分，准确连贯并涵盖全题得五至六分。接受其他合适证据和有理据的结论。"},
-  "essayPrint": {"en": "Print question sets", "zh-HK": "列印各組題目", "zh-CN": "列印各组题目"},
-  "courseRead": {"en": "Chapter sections", "zh-HK": "本章各節", "zh-CN": "本章各节"},
-  "coursePractice": {"en": "Practise this topic", "zh-HK": "課題練習", "zh-CN": "课题练习"},
-  "courseOutline": {"en": "Find a chapter by syllabus section", "zh-HK": "按課程分項找課文", "zh-CN": "按课程分项找课文"},
-  "year4": {"en": "Foundations, Hong Kong, China and Japan", "zh-HK": "導論、香港、中國及日本", "zh-CN": "导论、香港、中国及日本"},
-  "year5": {"en": "Post-war Asia and the world wars", "zh-HK": "戰後亞洲與兩次世界大戰", "zh-CN": "战后亚洲与两次世界大战"},
-  "year6": {"en": "Conflict and cooperation since 1945", "zh-HK": "1945年後的衝突與合作", "zh-CN": "1945年后的冲突与合作"},
-  "investigation": {"en": "Source investigation", "zh-HK": "史料探究", "zh-CN": "史料探究"},
-  "sourceText": {"en": "Document", "zh-HK": "文獻", "zh-CN": "文献"},
-  "caseNotes": {"en": "Historical context", "zh-HK": "歷史背景", "zh-CN": "历史背景"},
-  "caseTask": {"en": "Attempt the question using all three sources and your own knowledge. Read the historical context below for help.", "zh-HK": "運用全部三項資料及個人所知作答。如需提示，可參閱下方歷史背景。", "zh-CN": "运用全部三项资料及个人所知作答。如需提示，可参阅下方历史背景。"},
-  "longModels": {"en": "Full-length model essays", "zh-HK": "完整示範論文", "zh-CN": "完整示范论文"},
-  "shortModels": {"en": "Concise model answers", "zh-HK": "精簡示範答案", "zh-CN": "精简示范答案"},
-  "bookFurther": {"en": "Further reading", "zh-HK": "延伸閱讀", "zh-CN": "延伸阅读"},
-  "bookWiki": {"en": "Wikipedia", "zh-HK": "維基百科", "zh-CN": "维基百科"},
-  "bookWHORef": {"en": "World Health Organization", "zh-HK": "世界衞生組織", "zh-CN": "世界卫生组织"},
-  "bookTitle": {"en": "Chapter studies", "zh-HK": "分題研習", "zh-CN": "分题研习"},
-  "bookTimeline": {"en": "Illustrated timeline", "zh-HK": "圖解時序", "zh-CN": "图解时序"},
-  "bookOpen": {"en": "Read and practise", "zh-HK": "閱讀及練習", "zh-CN": "阅读及练习"},
-  "bookIntro": {"en": "Trace the two events on the timeline. Use the readings and figures to decide which explanation fits the evidence.", "zh-HK": "沿時間線追溯兩件史事，結合課文和統計資料，判斷哪個解釋較符合證據。", "zh-CN": "沿时间线追溯两件史事，结合课文和统计资料，判断哪个解释较符合证据。"},
-  "bookRead": {"en": "Paired readings", "zh-HK": "課文對讀", "zh-CN": "课文对读"},
-  "bookData": {"en": "Statistical evidence", "zh-HK": "統計資料", "zh-CN": "统计资料"},
-  "bookPoint": {"en": "Historical argument", "zh-HK": "歷史論證", "zh-CN": "历史论证"},
-  "bookMore": {"en": "Historical background", "zh-HK": "歷史脈絡", "zh-CN": "历史脉络"},
-  "bookPlace": {"en": "Place", "zh-HK": "地區", "zh-CN": "地区"},
-  "bookP": {"en": "Estimated population · people", "zh-HK": "估算人口・人", "zh-CN": "估算人口・人"},
-  "bookG": {"en": "GDP per person · 2011 international dollars", "zh-HK": "人均本地生產總值・2011年國際元", "zh-CN": "人均本地生产总值・2011年国际元"},
-  "bookL": {"en": "Life expectancy at birth · years", "zh-HK": "出生時預期壽命・年", "zh-CN": "出生时预期寿命・年"},
-  "bookScale": {"en": "The numbered points match the columns in the table. They show approximate locations on a modern map. Historical borders and political control varied.", "zh-HK": "地圖上的編號與表格各欄相符。圓點標示現代地圖上的大概位置。歷史上的疆界和管治範圍曾有變化。", "zh-CN": "地图上的编号与表格各栏相符。圆点标示现代地图上的大概位置。历史上的疆界和管治范围曾有变化。"},
-  "bookMap": {"en": "Coastlines from Natural Earth. Figures compiled by Our World in Data. Early values are reconstructions. Figures are rounded.", "zh-HK": "海岸線取自Natural Earth。數字由Our World in Data彙編，早期數據屬重建估算，已取近似值。", "zh-CN": "海岸线取自Natural Earth。数字由Our World in Data汇编，早期数据属重建估算，已取近似值。"},
-  "bookLimitP": {"en": "A headcount combines births, deaths and migration. Use independent evidence before attributing a change to one policy or event.", "zh-HK": "人口總數同受出生、死亡及遷移影響。歸因於單一政策或事件前，須有獨立證據。", "zh-CN": "人口总数同受出生、死亡及迁移影响。归因於单一政策或事件前，须有独立证据。"},
-  "bookLimitG": {"en": "An inflation-adjusted average can rise even if industrial workers, farmers or particular regions lose income.", "zh-HK": "即使工人、農民或某些地區收入下降，扣除通脹後的整體平均值仍可能上升。", "zh-CN": "即使工人、农民或某些地区收入下降，扣除通胀后的整体平均值仍可能上升。"},
-  "bookLimitL": {"en": "The estimate summarises mortality at different ages in one period. It cannot isolate the contribution of medical care from food, sanitation or war.", "zh-HK": "估算綜合某時期不同年齡的死亡情況，無法把醫療作用與食物、衞生及戰爭的影響分開。", "zh-CN": "估算综合某时期不同年龄的死亡情况，无法把医疗作用与食物、衞生及战争的影响分开。"},
-  "bookMapDate": {"en": "Year", "zh-HK": "年份", "zh-CN": "年份"},
-  "bookChange": {"en": "Change over the period", "zh-HK": "期內變動", "zh-CN": "期内变动"},
-  "bookUnits": {"en": "years", "zh-HK": "年", "zh-CN": "年"},
-  "bookEvidence": {"en": "Use two dated details from A and B. Explain a link between them and consider a different interpretation.", "zh-HK": "引用甲乙兩項有年份的細節，解釋兩者的關係，並考慮另一種詮釋。", "zh-CN": "引用甲乙两项有年份的细节，解释两者的关系，并考虑另一种诠释。"},
-  "bookCompare": {"en": "Calculate the percentage change from the first year to the last for places 1 and 2 in C. Which change is greater? Keep the signs and show your working.", "zh-HK": "計算資料丙中1號和2號地區由首年至末年的百分比變化。哪個變動值較大？保留正負號並列出算式。", "zh-CN": "计算资料丙中1号和2号地区由首年至末年的百分比变化。哪个变动值较大？保留正负号并列出算式。"},
-  "bookTrust": {"en": "A classmate claims the figures alone establish the cause of the change. Assess that claim and suggest one additional source that would test it.", "zh-HK": "同學聲稱單憑數字足以確定變化原因。評價此說，並提出一種可驗證的補充史料。", "zh-CN": "同学声称单凭数字足以确定变化原因。评价此说，并提出一种可验证的补充史料。"},
-  "bookBenchP": {"en": "Compare migration records and birth and death registers for the same years. A net inflow could raise the total even during a mortality crisis.", "zh-HK": "對照同期遷徙紀錄及出生死亡登記。即使死亡激增，人口淨流入也可能推高總數。", "zh-CN": "对照同期迁徙纪录及出生死亡登记。即使死亡激增，人口净流入也可能推高总数。"},
-  "bookBenchL": {"en": "Compare ages and causes of death in local registers with the dates when water or health services reached each district. A trend already under way would weaken a claim about a new service.", "zh-HK": "對照地方死亡登記的年齡及原因與各區供水或醫療服務開辦年份。若趨勢早已出現，歸功於新服務的說法便較弱。", "zh-CN": "对照地方死亡登记的年龄及原因与各区供水或医疗服务开办年份。若趋势早已出现，归功于新服务的说法便较弱。"},
-  "bookBenchG": {"en": "Compare household budgets or wage records for the period with industrial output. If gains went mainly to owners, output per person could rise without equivalent real wage growth.", "zh-HK": "比較同期家庭收支或工資紀錄與工業產量。若利益主要歸東主，人均產出可上升而實質工資未有同幅增長。", "zh-CN": "比较同期家庭收支或工资纪录与工业产量。若利益主要归东主，人均产出可上升而实质工资未有同幅增长。"},
-  "bookWinner": {"en": "Larger percentage change", "zh-HK": "較大的百分比變動", "zh-CN": "较大的百分比变动"},
-  "bookRubric1": {"en": "One mark for each correct calculation and one for a valid comparison.", "zh-HK": "每項正確計算各一分，有效比較一分。", "zh-CN": "每项正确计算各一分，有效比较一分。"},
-  "bookRubric2": {"en": "Identify a limitation, explain its effect on the inference, name an independent record and specify what to check in it. One mark each.", "zh-HK": "指出限制、解釋對推論的影響、提出獨立紀錄及指明核對內容，各一分。", "zh-CN": "指出限制、解释对推论的影响、提出独立纪录及指明核对内容，各一分。"},
-  "bookRubric3": {"en": "Two marks each for explaining the first event, the second event, their relationship and a qualified judgement. Accept other supported interpretations.", "zh-HK": "解釋首件事、次件事、兩者關係及有條件的判斷，各兩分。接受其他有理據的詮釋。", "zh-CN": "解释首件事、次件事、两者关系及有条件的判断，各两分。接受其他有理据的诠释。"},
-  "bookExercise": {"en": "Document and data exercise", "zh-HK": "文獻及數據練習", "zh-CN": "文献及数据练习"},
-  "bookReveal": {"en": "Reveal the worked comparison and marking guide", "zh-HK": "顯示示範比較及評分指引", "zh-CN": "显示示范比较及评分指引"},
-  "bookGuide": {"en": "Read the photograph caption before using it as evidence. Later photographs can show commemoration or survival of a building, but cannot establish what people thought at the time.", "zh-HK": "使用圖片作證前先閱讀圖說。後來照片可反映紀念方式或建築物留存，難以證明當時人的想法。", "zh-CN": "使用图片作证前先阅读图说。后来照片可反映纪念方式或建筑物留存，难以证明当时人的想法。"},
-  "synthBank": {"en": "Guided essays", "zh-HK": "導讀論述題", "zh-CN": "导读论述题"},
-  "synthIntro": {"en": "Choose a chapter or compare across chapters. Each worked example combines the course’s dated explanations with an opening argument, a transition and a verdict written for the question. Follow the evidence links to check context. Comparisons are extension practice.", "zh-HK": "選一章或跨章比較。每篇示例把課文的史實解說與為題目撰寫的立論、轉折和結論結合。可循史實連結查閱背景。跨章比較屬延伸練習。", "zh-CN": "选一章或跨章比较。每篇示例把课文的史实解说与为题目撰写的立论、转折和结论结合。可循史实连结查阅背景。跨章比较属延伸练习。"},
-  "synthSingle": {"en": "Chapter arguments", "zh-HK": "章節論證", "zh-CN": "章节论证"},
-  "synthCross": {"en": "Cross-chapter comparisons", "zh-HK": "跨章比較", "zh-CN": "跨章比较"},
-  "synthBridge": {"en": "Develop the argument", "zh-HK": "推進論證", "zh-CN": "推进论证"},
-  "synthClose": {"en": "Weigh the evidence", "zh-HK": "衡量證據", "zh-CN": "衡量证据"},
-  "synthFacts": {"en": "Support each side of the argument with precise examples. Possible evidence includes", "zh-HK": "運用準確例子支持論證各方。可引用的史實包括", "zh-CN": "运用准确例子支持论证各方。可引用的史实包括"},
-  "synthTest": {"en": "Explain how the examples fit together. Address the following point or develop a supported alternative.", "zh-HK": "解釋例子之間的關係。可回應以下觀點，或提出有史實支持的其他見解。", "zh-CN": "解释例子之间的关系。可回应以下观点，或提出有史实支持的其他见解。"},
-  "synthFilter": {"en": "Find questions by chapter", "zh-HK": "按章節篩選題目", "zh-CN": "按章节筛选题目"},
-  "synthAll": {"en": "All chapters", "zh-HK": "全部章節", "zh-CN": "全部章节"},
-  "synthNoResults": {"en": "No matches in this section.", "zh-HK": "此部分沒有相關題目。", "zh-CN": "此部分没有相关题目。"},
-  "synthMore": {"en": "Explore other questions", "zh-HK": "其他相關論述題", "zh-CN": "其他相关论述题"},
-  "caseInfer": {"en": "Award 1 mark for the relevant detail or quantity, 1 for interpreting it accurately and 1 for a supported inference or completed calculation.", "zh-HK": "相關細節或數量佔1分，準確解讀佔1分，有據推論或完成計算佔1分。", "zh-CN": "相关细节或数量占1分，准确解读占1分，有据推论或完成计算占1分。"},
-  "caseCompare": {"en": "Award up to 2 marks for each of two distinct points. Give 1 for identifying a relevant feature or check and 1 for explaining how it affects the conclusion.", "zh-HK": "兩個不同要點各佔2分。指出相關特徵或核實方法得1分，解釋如何影響結論再得1分。", "zh-CN": "两个不同要点各占2分。指出相关特征或核实方法得1分，解释如何影响结论再得1分。"},
-  "planTitle": {"en": "Essay paragraphs", "zh-HK": "論述分段示例", "zh-CN": "论述分段示例"},
-  "planIntro": {"en": "Write a full answer first. The model develops one paragraph. Add a contrasting case from the linked studies, then explain which evidence carries more weight. Use the 20-mark scheme on your whole essay.", "zh-HK": "先嘗試寫出完整答案。示例發展一段論證，請從所連結的分題加入對照例子，再解釋哪些證據較有力。以20分準則評估整篇文章。", "zh-CN": "先尝试写出完整答案。示例发展一段论证，请从所连结的分题加入对照例子，再解释哪些证据较有力。以20分准则评估整篇文章。"},
-  "planReview": {"en": "Test this interpretation against the two linked studies. Explain one qualification and how it changes your judgement.", "zh-HK": "用兩篇相關分題檢驗這個詮釋。解釋一項保留及其如何影響你的判斷。", "zh-CN": "用两篇相关分题检验这个诠释。解释一项保留及其如何影响你的判断。"},
-  "planAction": {"en": "Practise a full response", "zh-HK": "練習撰寫全文", "zh-CN": "练习撰写全文"},
-  "planSample": {"en": "Sample paragraph", "zh-HK": "示範段落", "zh-CN": "示范段落"},
-  "planStudy": {"en": "Further arguments", "zh-HK": "延伸論證", "zh-CN": "延伸论证"},
-  "planConnect": {"en": "Connect these two studies", "zh-HK": "聯繫兩篇分題", "zh-CN": "联系两篇分题"},
-  "bookList": {"en": "Compare sources and practise", "zh-HK": "比較史料及練習", "zh-CN": "比较史料及练习"},
-  "bookDrills": {"en": "Each senior chapter also includes a 15-mark investigation and five exercises with historical readings and data. Check the syllabus label on each chapter for exam scope.", "zh-HK": "高中每章另有一道15分史料探究和五道歷史閱讀及數據練習。考核範圍請參閱各章標示。", "zh-CN": "高中每章另有一道15分史料探究和五道历史阅读及数据练习。考核范围请参阅各章标示。"},
-  "bookSenior": {"en": "Choose a chapter for the core text, five illustrated studies, a timeline, additional arguments and a source investigation.", "zh-HK": "選擇章節，閱讀核心課文、五篇圖文分題、時序及延伸論證，再完成史料探究。", "zh-CN": "选择章节，阅读核心课文、五篇图文分题、时序及延伸论证，再完成史料探究。"},
-  "bookImageTask": {"en": "Visual evidence", "zh-HK": "圖像證據", "zh-CN": "图像证据"},
-  "bookImageMark": {"en": "Award up to 2 marks for using precise details from the images or captions and up to 2 for explaining what the evidence can establish, its limits or how to test the inference. Credit other supported readings.", "zh-HK": "準確運用圖片或圖說細節佔2分，解釋證據能確立的結論、局限或核實方法佔2分。接受其他有據解讀。", "zh-CN": "准确运用图片或图说细节占2分，解释证据能确立的结论、局限或核实方法占2分。接受其他有据解读。"},
-  "bookDelta": {"en": "Using the first two locations on the map in C, subtract the first observation from the last for each place. Keep the signs. Which change is larger?", "zh-HK": "按丙圖首兩地，各以末年數值減首年數值。保留正負號。哪個變動值較大？", "zh-CN": "按丙图首两地，各以末年数值减首年数值。保留正负号。哪个变动值较大？"},
-  "bookGap": {"en": "Find the absolute gap between places 1 and 2 on the map in C in the first and last years shown. Did the gap widen, narrow or stay the same?", "zh-HK": "計算丙圖1號與2號地區在首年和末年數值相差的絕對值。差距擴闊、收窄還是不變？", "zh-CN": "计算丙图1号与2号地区在首年和末年数值相差的绝对值。差距扩阔、收窄还是不变？"},
-  "bookRatio": {"en": "Divide the figure for place 1 on map C by that for place 2, first in the earliest year and then in the latest. How did their relative position change?", "zh-HK": "按丙圖以1號地區數值除以2號地區數值，分別計算首年及末年比率。兩地相對位置有何變化？", "zh-CN": "按丙图以1号地区数值除以2号地区数值，分别计算首年及末年比率。两地相对位置有何变化？"},
-  "bookRange": {"en": "For each of places 1 and 2 on map C, subtract the lowest observation from the highest. Which place has the greater range in the original units?", "zh-HK": "丙圖1號和2號地區各以最高觀測值減最低值。按原有單位，哪個地區的極差較大？", "zh-CN": "丙图1号和2号地区各以最高观测值减最低值。按原有单位，哪个地区的极差较大？"},
-  "bookRise": {"en": "Increased", "zh-HK": "上升", "zh-CN": "上升"},
-  "bookFall": {"en": "Decreased", "zh-HK": "下降", "zh-CN": "下降"},
-  "bookEven": {"en": "Equal", "zh-HK": "相等", "zh-CN": "相等"},
-  "bookHigher": {"en": "Larger value", "zh-HK": "數值較大", "zh-CN": "数值较大"},
-  "bookExtension": {"en": "Further check on causation", "zh-HK": "再檢驗因果關係", "zh-CN": "再检验因果关系"},
-  "bookInterpret": {"en": "Interpret the figures", "zh-HK": "解讀數字", "zh-CN": "解读数字"},
-  "bookImageHint": {"en": "Study the two illustrations and their captions.", "zh-HK": "研讀兩幅插圖及圖說。", "zh-CN": "研读两幅插图及图说。"},
-  "bookMatch": {"en": "Link this to an essay", "zh-HK": "以此撰寫論述", "zh-CN": "以此撰写论述"},
-  "bookIndexed": {"en": "Relative change from the first observation", "zh-HK": "相對首次觀測的變化", "zh-CN": "相对首次观测的变化"},
-  "bookIndexNote": {"en": "The first year for each place equals 100. An index of 120 means a rise of 20% in that place. Compare rates of change here and actual levels in the table. Only the selected observations are shown.", "zh-HK": "每地首年設為100，指數120表示該地上升20%。在此比較相對變化，實際水平見原表。只列選定觀測年份。", "zh-CN": "每地首年设为100，指数120表示该地上升20%。在此比较相对变化，实际水平见原表。只列选定观测年份。"},
-  "bookSearch": {"en": "Find a chapter study", "zh-HK": "搜尋分題", "zh-CN": "搜寻分题"},
-  "bookKeywords": {"en": "Search by year, name or topic in English or Chinese", "zh-HK": "按年份、人物或主題搜尋，可輸入中英文", "zh-CN": "按年份、人物或主题搜寻，可输入中英文"},
-  "bookExample": {"en": "Try 1919, Locarno or Hong Kong", "zh-HK": "試輸入1919、羅加諾或香港", "zh-CN": "试输入1919、罗加诺或香港"},
-  "bookFound": {"en": "Matching studies", "zh-HK": "符合的分題", "zh-CN": "符合的分题"},
-  "bookReset": {"en": "Clear search", "zh-HK": "清除搜尋", "zh-CN": "清除搜寻"},
-  "bookNothing": {"en": "Try another name or year, or clear the filters to browse the full list.", "zh-HK": "可試其他名稱或年份，或清除篩選瀏覽全部分題。", "zh-CN": "可试其他名称或年份，或清除筛选浏览全部分题。"},
-  "bookExercises": {"en": "Source and data exercises", "zh-HK": "史料及數據練習", "zh-CN": "史料及数据练习"},
-  "bookScope": {"en": "Paper scope", "zh-HK": "考核範圍", "zh-CN": "考核范围"},
-  "bookChoice": {"en": "Study route", "zh-HK": "學習途徑", "zh-CN": "学习途径"},
-  "bookDocuments": {"en": "Compare the evidence", "zh-HK": "比較證據", "zh-CN": "比较证据"},
-  "bookTest": {"en": "Test an interpretation", "zh-HK": "檢驗詮釋", "zh-CN": "检验诠释"},
-  "bookExplain": {"en": "Show a worked explanation", "zh-HK": "查看示範解說", "zh-CN": "查看示范解说"},
-  "bookWeigh": {"en": "Weigh a second explanation", "zh-HK": "衡量另一個解釋", "zh-CN": "衡量另一个解释"},
-  "bookMethod": {"en": "Use one dated detail from each account. Explain how the events are connected, weigh the point below and give a reasoned judgement.", "zh-HK": "從兩則記述各引用一項有年份的細節，解釋事件之間的關係，並考慮下列問題，作出有理據的判斷。", "zh-CN": "从两则记述各引用一项有年份的细节，解释事件之间的关系，并考虑下列问题，作出有理据的判断。"},
-  "bookRecall": {"en": "Before checking, identify a detail that could change your answer.", "zh-HK": "先找出一項可能改變你答案的細節，再核對解說。", "zh-CN": "先找出一项可能改变你答案的细节，再核对解说。"},
-  "bookBack": {"en": "Back to the comparison", "zh-HK": "返回比較", "zh-CN": "返回比较"},
-  "bookCheckSource": {"en": "Review sources", "zh-HK": "重溫資料", "zh-CN": "重温资料"},
-  "bookReturn": {"en": "Return to my answer", "zh-HK": "返回作答", "zh-CN": "返回作答"},
-  "bookDecision": {"en": "Reach a judgement", "zh-HK": "作出判斷", "zh-CN": "作出判断"},
-  "bookPrevious": {"en": "Previous study", "zh-HK": "上一分題", "zh-CN": "上一分题"},
-  "bookNext": {"en": "Next study", "zh-HK": "下一分題", "zh-CN": "下一分题"},
-  "bookViews": {"en": "The dates in the comparison refer to events. Check each caption to see when the image was made. Distinguish the historical evidence from the author’s interpretation.", "zh-HK": "對照欄的年份指事件發生的時間。請查看圖說，核對圖像的製作年代，並分辨史實與作者的詮釋。", "zh-CN": "对照栏的年份指事件发生的时间。请查看图说，核对图像的制作年代，并分辨史实与作者的诠释。"},
-  "bookTip": {"en": "For each two-mark criterion, give one mark for a relevant point and the second for explaining it with evidence. Credit other supported interpretations.", "zh-HK": "每項兩分準則中，提出切題論點得一分，以史實解釋再得一分。接受其他有理據的詮釋。", "zh-CN": "每项两分准则中，提出切题论点得一分，以史实解释再得一分。接受其他有理据的诠释。"},
-  "bookFirstMark": {"en": "Explain how the first event bears on the question.", "zh-HK": "解釋第一件事與問題的關係。", "zh-CN": "解释第一件事与问题的关系。"},
-  "bookSecondMark": {"en": "Explain how the second event bears on the question.", "zh-HK": "解釋第二件事與問題的關係。", "zh-CN": "解释第二件事与问题的关系。"},
-  "bookLinkMark": {"en": "Explain a connection or difference between the two events.", "zh-HK": "解釋兩件事的聯繫或分別。", "zh-CN": "解释两件事的联系或分别。"},
-  "bookVerdictMark": {"en": "Weigh an alternative explanation and justify your judgement.", "zh-HK": "衡量另一種解釋，並說明判斷的理據。", "zh-CN": "衡量另一种解释，并说明判断的理据。"},
-  "seniorNav": {"en": "S4–S6", "zh-HK": "中四至中六", "zh-CN": "中四至中六"},
-  "seniorTitle": {"en": "HKDSE History • S4–S6", "zh-HK": "高中歷史科・中四至中六", "zh-CN": "高中历史科・中四至中六"},
-  "seniorIntro": {"en": "Start with the making of the modern world, then study twentieth-century Asia and international conflict and cooperation. The 20 chapters follow the curriculum guide, pages 8–14. The year groups suggest a reading order.", "zh-HK": "由現代世界的形成開始，研習二十世紀亞洲發展及國際衝突與合作。20章按課程指引第8至14頁編排，年級為建議閱讀次序。", "zh-CN": "由现代世界的形成开始，研习二十世纪亚洲发展及国际冲突与合作。20章按课程指引第8至14页编排，年级为建议阅读次序。"},
-  "themeA": {"en": "A · Modernisation and transformation in Asia", "zh-HK": "甲・亞洲的現代化與蛻變", "zh-CN": "甲・亚洲的现代化与蜕变"},
-  "themeB": {"en": "B · Conflict and cooperation in the world", "zh-HK": "乙・世界的衝突與協作", "zh-CN": "乙・世界的冲突与协作"},
-  "seniorGuide": {"en": "History Curriculum and Assessment Guide (S4–S6)", "zh-HK": "《歷史科課程及評估指引》（中四至中六）", "zh-CN": "《历史科课程及评估指引》（中四至中六）"},
-  "dbqNav": {"en": "Source papers", "zh-HK": "資料題", "zh-CN": "资料题"},
-  "dbqTitle": {"en": "Data-based questions", "zh-HK": "歷史資料題", "zh-CN": "历史资料题"},
-  "dbqIntro": {"en": "Study a picture, a map and a written or numerical source. Build an argument and check your work against a model answer and marking scheme. These original exercises use suggested marks and timings. They are not official HKEAA papers.", "zh-HK": "研讀圖片、地圖及文字或數據資料，建立論點，再參考示例答案和評分準則核對。這些原創練習採用建議分數和時間，並非考評局官方試題。", "zh-CN": "研读图片、地图及文字或数据资料，建立论点，再参考示例答案和评分准则核对。这些原创练习采用建议分数和时间，并非考评局官方试题。"},
-  "dbqNotice": {"en": "Original practice • Suggested marks and time", "zh-HK": "原創練習・建議分數及時間", "zh-CN": "原创练习・建议分数及时间"},
-  "dbqGo": {"en": "Attempt the data-based question", "zh-HK": "作答資料題", "zh-CN": "作答资料题"},
-  "dbqLink": {"en": "Practise with sources", "zh-HK": "資料題練習", "zh-CN": "资料题练习"},
-  "optionalRead": {"en": "Further reading (optional)", "zh-HK": "延伸閱讀（選讀）", "zh-CN": "延伸阅读（选读）"},
-  "goSenior": {"en": "Explore the senior topic", "zh-HK": "延伸至高中專題", "zh-CN": "延伸至高中专题"},
-  "juniorReview": {"en": "Revisit a junior lesson", "zh-HK": "重溫初中課文", "zh-CN": "重温初中课文"},
-  "seniorStudy": {"en": "Read the senior study", "zh-HK": "閱讀高中專題", "zh-CN": "阅读高中专题"},
-  "dbqMark": {"en": "marks", "zh-HK": "分", "zh-CN": "分"},
-  "dbqTime": {"en": "min", "zh-HK": "分鐘", "zh-CN": "分钟"},
-  "dbqSource": {"en": "Source", "zh-HK": "資料", "zh-CN": "资料"},
-  "dbqMap": {"en": "Study map using modern Natural Earth geography. Place markers are for comparison. They do not show political boundaries.", "zh-HK": "教學示意圖以Natural Earth現代地理資料繪製，地點標記供比較，並不表示政治邊界。", "zh-CN": "教学示意图以Natural Earth现代地理资料绘制，地点标记供比较，并不表示政治边界。"},
-  "dbqRead": {"en": "Read the sources", "zh-HK": "研讀資料", "zh-CN": "研读资料"},
-  "dbqWrite": {"en": "Write your answers", "zh-HK": "撰寫答案", "zh-CN": "撰写答案"},
-  "dbqGuide": {"en": "Cite a precise detail, explain what it suggests and consider what the source cannot establish. Use your own knowledge where asked.", "zh-HK": "引述具體細節，解釋推論並考慮資料的局限。按題目要求運用所學知識。", "zh-CN": "引述具体细节，解释推论并考虑资料的局限。按题目要求运用所学知识。"},
-  "dbqDraft": {"en": "Your response", "zh-HK": "你的答案", "zh-CN": "你的答案"},
-  "dbqPrivacy": {"en": "Answers and marks stay on this page until you leave or reload. Print your responses to keep a copy.", "zh-HK": "答案和自評分數只保留至離開或重新載入本頁。可列印作答以保存副本。", "zh-CN": "答案和自评分数只保留至离开或重新载入本页。可列印作答以保存副本。"},
-  "dbqShow": {"en": "Model answer and marking scheme", "zh-HK": "示例答案及評分準則", "zh-CN": "示例答案及评分准则"},
-  "dbqModel": {"en": "One possible answer", "zh-HK": "參考答案", "zh-CN": "参考答案"},
-  "dbqScheme": {"en": "Marking scheme", "zh-HK": "評分準則", "zh-CN": "评分准则"},
-  "dbqCredit": {"en": "Accept other conclusions supported by evidence. Award each point once. For a two-mark criterion give one for a relevant point and two when evidence and reasoning support it.", "zh-HK": "接受有證據支持的其他結論。同一得分點只計一次。每項兩分準則，提出相關論點得一分，有證據及解釋支持得兩分。", "zh-CN": "接受有证据支持的其他结论。同一得分点只计一次。每项两分准则，提出相关论点得一分，有证据及解释支持得两分。"},
-  "dbqScore": {"en": "Self-assessed total", "zh-HK": "自評總分", "zh-CN": "自评总分"},
-  "dbqPaper": {"en": "Print question paper", "zh-HK": "列印題目", "zh-CN": "列印题目"},
-  "dbqKey": {"en": "Print marking scheme", "zh-HK": "列印評分準則", "zh-CN": "列印评分准则"},
-  "dbqCopy": {"en": "Print my responses", "zh-HK": "列印我的答案", "zh-CN": "列印我的答案"},
-  "dbqZoom": {"en": "Open full-size image", "zh-HK": "查看原大圖片", "zh-CN": "查看原大图片"},
-  "dbqMore": {"en": "More papers", "zh-HK": "更多資料題", "zh-CN": "更多资料题"},
-  "dbqGrade": {"en": "S1–S3 practice", "zh-HK": "中一至中三練習", "zh-CN": "中一至中三练习"},
-  "dbqExtract": {"en": "Document extract and context", "zh-HK": "文獻節錄及背景", "zh-CN": "文献节录及背景"},
-  "dbqPrimary": {"en": "Source summary", "zh-HK": "資料摘要", "zh-CN": "资料摘要"},
-  "dbqHome": {"en": "Work with evidence", "zh-HK": "史料研習", "zh-CN": "史料研习"},
-  "seniorHome": {"en": "Study the S4–S6 syllabus in 20 chapters. Practise with historical sources or write an essay and use the marking scheme to check your argument.", "zh-HK": "透過20章研習高中課程，運用史料作答或撰寫論述，參照評分準則檢視論證。", "zh-CN": "透过20章研习高中课程，运用史料作答或撰写论述，参照评分准则检视论证。"},
-  "dbqDoc": {"en": "Read the source record", "zh-HK": "查閱資料出處", "zh-CN": "查阅资料出处"},
-  "dbqBack": {"en": "Back to sources", "zh-HK": "返回資料", "zh-CN": "返回资料"},
-  "courses": {"en": "Courses", "zh-HK": "課程", "zh-CN": "课程"},
-  "practiceMenu": {"en": "Practice", "zh-HK": "練習", "zh-CN": "练习"},
-  "resourcesMenu": {"en": "Resources", "zh-HK": "資源", "zh-CN": "资源"},
-  "yearHeading": {"en": "Browse by year", "zh-HK": "按年級瀏覽", "zh-CN": "按年级浏览"},
-  "allChapters": {"en": "All chapters", "zh-HK": "所有章節", "zh-CN": "所有章节"},
-  "relatedChapters": {"en": "Related chapters", "zh-HK": "相關章節", "zh-CN": "相关章节"},
-  "filterLanguages": {"en": "中文 / English", "zh-HK": "中文 / English", "zh-CN": "中文 / English"},
-  "browseChapters": {"en": "Chapters", "zh-HK": "章節", "zh-CN": "章节"},
-  "yearPractice": {"en": "Practice and revision", "zh-HK": "練習與溫習", "zh-CN": "练习与复习"},
-  "studyTools": {"en": "Study tools", "zh-HK": "學習工具", "zh-CN": "学习工具"},
-  "courseSearch": {"en": "Search topics and questions", "zh-HK": "搜尋章節、人物及試題", "zh-CN": "搜索章节、人物和试题"},
-  "year-s1": {"en": "The Ancient World", "zh-HK": "古代世界", "zh-CN": "古代世界"},
-  "year-s2": {"en": "The Modern World", "zh-HK": "近代世界", "zh-CN": "近代世界"},
-  "year-s3": {"en": "The World Since 1900", "zh-HK": "當代世界", "zh-CN": "当代世界"},
-  "year-s4": {"en": "Hong Kong and East Asia", "zh-HK": "香港與東亞", "zh-CN": "香港与东亚"},
-  "year-s5": {"en": "Asia and the World Wars", "zh-HK": "亞洲與兩次世界大戰", "zh-CN": "亚洲与两次世界大战"},
-  "year-s6": {"en": "Conflict and Cooperation", "zh-HK": "衝突與合作", "zh-CN": "冲突与合作"},
-  "seniorSequence": {"en": "The order of the HKDSE chapters across S4–S6 is a suggested study plan. Your school may teach them in a different order.", "zh-HK": "中四至中六的章節按建議研習次序排列，學校可按需要調整教學進度。", "zh-CN": "中四至中六的章节按建议研习次序排列，学校可按需要调整教学进度。"},
-  "courseProgress": {"en": "Course navigation", "zh-HK": "課程導覽", "zh-CN": "课程导航"},
-  "s4Intro": {"en": "Trace the making of the modern world and examine political and social change in Hong Kong, China and Japan.", "zh-HK": "追溯現代世界的形成，探究香港、中國及日本的政治與社會變遷。", "zh-CN": "追溯现代世界的形成，探究香港、中国及日本的政治与社会变迁。"},
-  "s5Intro": {"en": "Study Japan’s recovery and Southeast Asian independence, then investigate the origins and consequences of the two world wars.", "zh-HK": "研習日本的復興與東南亞各國的獨立，再探究兩次世界大戰的成因與影響。", "zh-CN": "研习日本的复兴与东南亚各国的独立，再探究两次世界大战的成因与影响。"},
-  "s6Intro": {"en": "Examine conflicts since 1945 and explore how countries worked together on peace, trade, health and the environment.", "zh-HK": "探討1945年以來的衝突，以及各國如何在和平、貿易、衞生和環境方面合作。", "zh-CN": "探讨1945年以来的冲突，以及各国如何在和平、贸易、卫生和环境方面合作。"},
-  "siteTitle": {"en": "Hong Kong World History", "zh-HK": "香港世界歷史", "zh-CN": "香港世界历史"},
-  "siteByline": {"en": "Secondary 1–6", "zh-HK": "中一至中六", "zh-CN": "中一至中六"},
-  "skip": { "en": "Skip to content", "zh-HK": "跳至內容", "zh-CN": "跳至内容" },
-  "navS1": { "en": "S1", "zh-HK": "中一", "zh-CN": "中一" },
-  "navS2": { "en": "S2", "zh-HK": "中二", "zh-CN": "中二" },
-  "navS3": { "en": "S3", "zh-HK": "中三", "zh-CN": "中三" },
-  "navTimeline": { "en": "Timeline", "zh-HK": "年表", "zh-CN": "年表" },
-  "navFigures": { "en": "Figures", "zh-HK": "人物", "zh-CN": "人物" },
-  "navGlossary": { "en": "Glossary", "zh-HK": "詞彙", "zh-CN": "词汇" },
-  "navRevision": { "en": "Revision & Quizzes", "zh-HK": "溫習與自測", "zh-CN": "温习与自测" },
-  "language": { "en": "Language", "zh-HK": "語言", "zh-CN": "语言" },
-  "menu": { "en": "Menu", "zh-HK": "選單", "zh-CN": "选单" },
-  "levels": { "en": "S1–S3", "zh-HK": "中一至中三", "zh-CN": "中一至中三" },
-  "subject": {"en": "World History", "zh-HK": "世界歷史", "zh-CN": "世界历史"},
-  "homeKicker": { "en": "EDB 2019 History Curriculum Guide", "zh-HK": "教育局 2019《歷史科課程指引》", "zh-CN": "教育局 2019《历史科课程指引》" },
-  "homeTitle": {"en": "World History (S1–S6)", "zh-HK": "歷史科（中一至中六）", "zh-CN": "历史科（中一至中六）"},
-  "homeLede": {"en": "Explore the ancient and modern world through maps, photographs and historical sources.", "zh-HK": "從古代文明到現代世界，透過地圖、照片及歷史文獻，探索不同時代的故事。", "zh-CN": "从古代文明到现代世界，透过地图、照片及历史文献，探索不同时代的故事。"},
-  "startS1": { "en": "Start S1 revision", "zh-HK": "開始中一溫習", "zh-CN": "开始中一温习" },
-  "startS2": { "en": "Start S2 revision", "zh-HK": "開始中二溫習", "zh-CN": "开始中二温习" },
-  "startS3": { "en": "Start S3 revision", "zh-HK": "開始中三溫習", "zh-CN": "开始中三温习" },
-  "twelveTopics": { "en": "Twelve curriculum topics", "zh-HK": "十二個課程課題", "zh-CN": "十二个课程课题" },
-  "yearAllocation": { "en": "About 50 lessons a year, or 150 lessons over three years. Suggested periods below follow the 2019 Guide.", "zh-HK": "每年約 50 節，三年共 150 節。下列建議課節依據 2019 年課程指引。", "zh-CN": "每年约 50 节，三年共 150 节。下列建议课节依据 2019 年课程指引。" },
-  "lessons": { "en": "lessons", "zh-HK": "節", "zh-CN": "节" },
-  "suggestedLessons": { "en": "Suggested", "zh-HK": "建議", "zh-CN": "建议" },
-  "outline": { "en": "Curriculum details", "zh-HK": "學習要求與延伸內容", "zh-CN": "学习要求与延伸内容" },
-  "expected": { "en": "Expected learning content", "zh-HK": "預期學習內容", "zh-CN": "预期学习内容" },
-  "extended": { "en": "Extended Part", "zh-HK": "延伸部分", "zh-CN": "延伸部分" },
-  "foundation": { "en": "Foundation Part", "zh-HK": "基礎部分", "zh-CN": "基础部分" },
-  "extendedNote": { "en": "Teachers may decide whether to teach this part, or guide students to learn it themselves, according to progress, ability and interest.", "zh-HK": "教師可按教學進度、學生能力和興趣選擇是否教授，或協助學生自學。", "zh-CN": "教师可按教学进度、学生能力和兴趣选择是否教授，或协助学生自学。" },
-  "comingSoon": { "en": "Coming soon", "zh-HK": "即將推出", "zh-CN": "即将推出" },
-  "available": { "en": "Available", "zh-HK": "已推出", "zh-CN": "已推出" },
-  "print": { "en": "Print study notes", "zh-HK": "列印溫習筆記", "zh-CN": "打印温习笔记" },
-  "studyNotes": { "en": "Study notes", "zh-HK": "溫習筆記", "zh-CN": "温习笔记" },
-  "keyPoints": { "en": "Key points", "zh-HK": "溫習要點", "zh-CN": "温习要点" },
-  "relatedFigures": { "en": "Related figures", "zh-HK": "相關人物", "zh-CN": "相关人物" },
-  "relatedTopics": { "en": "Related topics", "zh-HK": "相關課題", "zh-CN": "相关课题" },
-  "topicQuiz": { "en": "Topic self-check", "zh-HK": "本課題自測", "zh-CN": "本课题自测" },
-  "filterGrade": { "en": "Grade", "zh-HK": "年級", "zh-CN": "年级" },
-  "filterTopic": { "en": "Topic", "zh-HK": "課題", "zh-CN": "课题" },
-  "filterAll": { "en": "All", "zh-HK": "全部", "zh-CN": "全部" },
-  "searchGlossary": { "en": "Search glossary", "zh-HK": "搜尋詞彙", "zh-CN": "搜索词汇" },
-  "searchPeople": { "en": "Search names or deeds", "zh-HK": "搜尋人物或事跡", "zh-CN": "搜寻人物或事迹" },
-  "searchEvents": { "en": "Search events or dates", "zh-HK": "搜尋事件或年份", "zh-CN": "搜寻事件或年份" },
-  "filterHelp": { "en": "Search in English or Chinese", "zh-HK": "可用繁體、簡體或英文搜尋", "zh-CN": "可用繁体、简体或英文搜寻" },
-  "filterClear": { "en": "Clear filters", "zh-HK": "清除篩選", "zh-CN": "清除筛选" },
-  "noResults": { "en": "No matching items.", "zh-HK": "沒有符合的項目。", "zh-CN": "没有符合的项目。" },
-  "checkAnswer": { "en": "Check Answer", "zh-HK": "核對答案", "zh-CN": "核对答案" },
-  "reset": { "en": "Clear choice", "zh-HK": "清除選擇", "zh-CN": "清除选择" },
-  "chooseFirst": { "en": "Choose an option, then check again.", "zh-HK": "請先選擇一個選項，再核對答案。", "zh-CN": "请先选择一个选项，再核对答案。" },
-  "correct": { "en": "✓ Correct.", "zh-HK": "✓ 正確。", "zh-CN": "✓ 正确。" },
-  "incorrect": { "en": "Not quite. Read the explanation below.", "zh-HK": "答錯了，請看下方的題解。", "zh-CN": "答错了，请看下方的题解。" },
-  "seeNotes": { "en": "Back to the related notes", "zh-HK": "返回相關筆記", "zh-CN": "返回相关笔记" },
-  "retryMissed": { "en": "Retry missed questions", "zh-HK": "重做本練習的錯題", "zh-CN": "重做本练习的错题" },
-  "clearProgress": { "en": "Clear quiz results", "zh-HK": "清除答題紀錄", "zh-CN": "清除答题记录" },
-  "progressSummary": { "en": "Quiz progress", "zh-HK": "答題紀錄", "zh-CN": "答题记录" },
-  "answered": { "en": "Answered", "zh-HK": "已作答", "zh-CN": "已作答" },
-  "missed": { "en": "To retry", "zh-HK": "待重溫", "zh-CN": "待重温" },
-  "s1Intro": {"en": "Trace the first civilisations from prehistoric times to the 14th century. Explore how ideas travelled between Europe and Asia, and what early settlements reveal about Hong Kong.", "zh-HK": "從史前時期到14世紀，追溯早期文明的興起，探討歐亞文化交流，並從聚落遺址認識早期香港。", "zh-CN": "从史前时期到14世纪，追溯早期文明的兴起，探讨欧亚文化交流，并从聚落遗址认识早期香港。"},
-  "s2Intro": {"en": "Explore how new ideas and overseas expansion changed Europe from the 15th to the 19th century. Follow the founding of the United States and the growth of colonial Hong Kong.", "zh-HK": "探討15至19世紀的新思潮和海外擴張如何改變歐洲，並追溯美國的建立和香港開埠後的發展。", "zh-CN": "探讨15至19世纪的新思潮和海外扩张如何改变欧洲，并追溯美国的建立和香港开埠后的发展。"},
-  "s3Intro": {"en": "Examine how the world wars and the Cold War reshaped international relations. Explore how countries worked together for peace and how Hong Kong changed in the 20th century.", "zh-HK": "探究兩次世界大戰和冷戰如何改變國際關係，了解各國如何合力維持和平，以及20世紀香港的轉變。", "zh-CN": "探究两次世界大战和冷战如何改变国际关系，了解各国如何合力维持和平，以及20世纪香港的转变。"},
-  "upcomingIntro": { "en": "The official EDB topic titles, suggested periods, enquiry questions and expected learning content are listed below. Full study notes and quizzes are coming soon.", "zh-HK": "以下列出教育局官方課題名稱、建議課節、探究問題及預期學習內容。完整溫習筆記與自測即將推出。", "zh-CN": "以下列出教育局官方课题名称、建议课节、探究问题及预期学习内容。完整温习笔记与自测即将推出。" },
-  "guideLinkEn": { "en": "History Curriculum Guide (Secondary 1–3) (2019), English", "zh-HK": "《歷史科課程指引（中一至中三）》（2019）英文版", "zh-CN": "《历史科课程指引（中一至中三）》（2019）英文版" },
-  "guideLinkZh": { "en": "History Curriculum Guide (Secondary 1–3) (2019), Chinese", "zh-HK": "《歷史科課程指引（中一至中三）》（2019）中文版", "zh-CN": "《历史科课程指引（中一至中三）》（2019）中文版" },
-  "glossaryLink": { "en": "An English–Chinese Glossary of Terms Commonly Used in the Teaching of History", "zh-HK": "《中學歷史科常用英漢辭彙》", "zh-CN": "《中学历史科常用英汉辞汇》" },
-  "footerNote": {"en": "Junior lessons follow the EDB 2019 guide. The senior course follows the History Curriculum and Assessment Guide. Practice questions and marking schemes are original. Maps are schematic.", "zh-HK": "初中課文依據教育局2019年指引，高中依據《歷史科課程及評估指引》。練習及評分準則為原創，地圖屬示意圖。", "zh-CN": "初中课文依据教育局2019年指引，高中依据《历史科课程及评估指引》。练习及评分准则为原创，地图属示意图。"},
-  "notFound": { "en": "Page not found", "zh-HK": "找不到此頁", "zh-CN": "找不到此页" },
-  "backHome": { "en": "Back to home", "zh-HK": "返回首頁", "zh-CN": "返回首页" },
-  "dates": { "en": "Dates", "zh-HK": "年代", "zh-CN": "年代" },
-  "role": { "en": "Role", "zh-HK": "身份", "zh-CN": "身份" },
-  "significance": { "en": "Key deeds and significance", "zh-HK": "重要事蹟與意義", "zh-CN": "重要事迹与意义" },
-  "caseStudy": { "en": "Case study", "zh-HK": "個案研習", "zh-CN": "个案研习" },
-  "allS1Quiz": { "en": "S1 mixed self-check", "zh-HK": "中一綜合自測", "zh-CN": "中一综合自测" },
-  "allS2Quiz": { "en": "S2 mixed self-check", "zh-HK": "中二綜合自測", "zh-CN": "中二综合自测" },
-  "allS3Quiz": { "en": "S3 mixed self-check", "zh-HK": "中三綜合自測", "zh-CN": "中三综合自测" },
-  "revisionIntro": {"en": "Choose a year and topic to find quizzes, source papers and investigations. Quizzes save progress on this device. Use the marking schemes to check written answers.", "zh-HK": "按年級及課題尋找自測、資料題和史料探究。自測進度儲存在本機，書面作答可參考評分準則自行核對。", "zh-CN": "按年级及课题查找自测、资料题和史料探究。自测进度保存在本机，书面作答可参考评分标准自行核对。"},
-  "timelineIntro": {"en": "Explore events from S1 to S6. Open an entry to read the background or follow a link to the chapter. Approximate dates are marked “c.”", "zh-HK": "瀏覽中一至中六的歷史事件。展開條目可閱讀背景或前往相關章節。「約」表示概略年代。", "zh-CN": "浏览中一至中六的历史事件。展开条目可阅读背景或前往相关章节。“约”表示大致年代。"},
-  "figuresIntro": { "en": "Key S1–S3 figures from Topics 1–12. Filter by grade or topic, search in English or Chinese, and hide names to practise recall.", "zh-HK": "中一至中三課題 1 至 12 的主要人物。可按年級或課題篩選，並隱藏姓名作回想練習。", "zh-CN": "中一至中三课题 1 至 12 的主要人物。可按年级或课题筛选，并隐藏姓名作回想练习。" },
-  "glossaryIntro": { "en": "EDB-aligned S1–S3 terms. Search, filter by topic, and hide definitions to practise recall. Dotted terms in lessons open a short explanation.", "zh-HK": "配合教育局辭彙的中一至中三詞語。可搜尋、按課題篩選，並隱藏解釋作回想練習。課題中有點線的詞語可即時查看簡釋。", "zh-CN": "配合教育局辞汇的中一至中三词条。可搜索、按课题筛选，并隐藏解释作回想练习。课题中有点线的词语可即时查看简释。" },
-  "breadcrumbHome": { "en": "Home", "zh-HK": "首頁", "zh-CN": "首页" },
-  "s1": { "en": "S1", "zh-HK": "中一", "zh-CN": "中一" },
-  "s2": { "en": "S2", "zh-HK": "中二", "zh-CN": "中二" },
-  "s3": { "en": "S3", "zh-HK": "中三", "zh-CN": "中三" },
-  "resultCount": { "en": "Items shown", "zh-HK": "顯示項目", "zh-CN": "显示项目" },
-  "termClose": { "en": "Close definition", "zh-HK": "關閉詞語解釋", "zh-CN": "关闭词语解释" },
-  "termFull": { "en": "View full glossary entry", "zh-HK": "查看完整詞條", "zh-CN": "查看完整词条" },
-  "termExample": { "en": "Example", "zh-HK": "例子", "zh-CN": "例子" },
-  "termHint": { "en": "Select a term with a dotted underline to see its meaning and an example.", "zh-HK": "點按有點線的詞語，查看解釋和例子。", "zh-CN": "点按有点线的词语，查看解释和例子。" },
-  "printScope": { "en": "Only the questions shown will print.", "zh-HK": "只列印目前顯示的題目。", "zh-CN": "只打印当前显示的题目。" },
-  "className": { "en": "Class", "zh-HK": "班別", "zh-CN": "班别" },
-  "studentName": { "en": "Name", "zh-HK": "姓名", "zh-CN": "姓名" },
-  "answerSheet": { "en": "Answer key", "zh-HK": "答案及題解", "zh-CN": "答案及题解" },
-  "worksheet": { "en": "Practice sheet", "zh-HK": "練習", "zh-CN": "练习" },
-  "printKey": { "en": "Print answer key", "zh-HK": "列印答案及題解", "zh-CN": "打印答案及题解" },
-  "printWorksheet": { "en": "Print blank quiz", "zh-HK": "列印空白練習", "zh-CN": "打印空白练习" },
-  "viewResults": { "en": "See quiz progress", "zh-HK": "查看答題紀錄", "zh-CN": "查看答题记录" },
-  "nextQuestion": { "en": "Next question", "zh-HK": "下一題", "zh-CN": "下一题" },
-  "wordNote": { "en": "Words and context", "zh-HK": "字詞與背景", "zh-CN": "字词与背景" },
-  "practiceAgain": { "en": "Choose another quiz", "zh-HK": "其他練習", "zh-CN": "其他练习" },
-  "rightAnswer": { "en": "Correct answer", "zh-HK": "正確答案", "zh-CN": "正确答案" },
-  "answerKey": { "en": "Check against the answer", "zh-HK": "參考答案", "zh-CN": "参考答案" },
-  "questions": { "en": "questions", "zh-HK": "題", "zh-CN": "题" },
-  "quizTopics": { "en": "By topic", "zh-HK": "分課題自測", "zh-CN": "分课题自测" },
-  "quizGroups": { "en": "Skill sets", "zh-HK": "技能練習", "zh-CN": "技能练习" },
-  "scriptNeeded": { "en": "Enable JavaScript to save results and retry missed questions.", "zh-HK": "請啟用 JavaScript 以儲存答題紀錄及重做錯題。", "zh-CN": "请启用 JavaScript 以保存答题记录及重做错题。" },
-  "saveWarning": { "en": "This browser can’t save results. You can still check answers on this page.", "zh-HK": "瀏覽器無法儲存紀錄。你仍可在本頁核對答案。", "zh-CN": "浏览器无法保存记录。你仍可在本页核对答案。" },
-  "progressNote": { "en": "Each question counts once, using your latest checked answer. Results stay in this browser and carry across languages.", "zh-HK": "每題只計最後一次核對的答案。紀錄只儲存在這個瀏覽器內，各語言版本共用。", "zh-CN": "每题只计最后一次核对的答案。记录只保存在这个浏览器中，各语言版本共用。" },
-  "correctCount": { "en": "Correct", "zh-HK": "答對", "zh-CN": "答对" },
-  "cancel": { "en": "Cancel", "zh-HK": "取消", "zh-CN": "取消" },
-  "clearYes": { "en": "Clear all results", "zh-HK": "確定清除", "zh-CN": "确定清除" },
-  "clearPrompt": { "en": "Clear all results and missed questions in this browser?", "zh-HK": "確定清除這個瀏覽器內所有答題紀錄和錯題嗎？", "zh-CN": "确定清除这个浏览器内所有答题记录和错题吗？" },
-  "cleared": { "en": "Quiz results cleared from this browser.", "zh-HK": "已清除本機的答題紀錄。", "zh-CN": "已清除本机的答题记录。" },
-  "redoMissed": { "en": "Retry remaining questions", "zh-HK": "重做餘下錯題", "zh-CN": "重做余下错题" },
-  "reviewDone": { "en": "You’ve corrected every question in this review. You can still read the explanations below.", "zh-HK": "已答對本次所有錯題。你仍可在下方查看題解。", "zh-CN": "已答对本次所有错题。你仍可在下方查看题解。" },
-  "noMissed": { "en": "There are no missed questions to retry. Try the S1, S2 or S3 mixed quiz.", "zh-HK": "目前沒有需要重溫的錯題。可試做中一、中二或中三綜合自測。", "zh-CN": "目前没有需要重温的错题。可试做中一、中二或中三综合自测。" },
-  "missedIntro": { "en": "Here are the questions you last missed. After you get one right, its explanation stays here until you leave.", "zh-HK": "這裏集合上次答錯的題目。答對後，題解會保留在本頁。", "zh-CN": "这里集合上次答错的题目。答对后，题解会保留在本页。" },
-  "allMissed": { "en": "Review missed questions", "zh-HK": "錯題重溫", "zh-CN": "错题重温" },
-  "resumeQuiz": { "en": "Go to first unanswered question", "zh-HK": "前往第一道未作答的題目", "zh-CN": "前往第一道未作答的题目" },
-  "forgetLesson": { "en": "Remove last lesson from this device", "zh-HK": "移除上次閱讀紀錄", "zh-CN": "移除上次阅读记录" },
-  "resume": { "en": "Continue studying", "zh-HK": "繼續上次的課題", "zh-CN": "继续上次的课题" },
-  "currentTopic": { "en": "Topic", "zh-HK": "課題", "zh-CN": "课题" },
-  "quizOnly": { "en": "Open quiz separately", "zh-HK": "另開自測頁", "zh-CN": "另开自测页" },
-  "toTop": { "en": "Back to top", "zh-HK": "返回頁首", "zh-CN": "返回页首" },
-  "topicNav": { "en": "Topic navigation", "zh-HK": "課題導覽", "zh-CN": "课题导览" },
-  "nextTopic": { "en": "Next topic", "zh-HK": "下一課題", "zh-CN": "下一课题" },
-  "previousTopic": { "en": "Previous topic", "zh-HK": "上一課題", "zh-CN": "上一课题" },
-  "terms": { "en": "Key terms", "zh-HK": "本課詞彙", "zh-CN": "本课词汇" },
-  "contents": { "en": "In this lesson", "zh-HK": "本課目錄", "zh-CN": "本课目录" },
-  "periodNav": { "en": "Topic guide", "zh-HK": "課題導覽", "zh-CN": "课题导览" },
-  "mapPin": { "en": "Place", "zh-HK": "地點", "zh-CN": "地点" },
-  "mapHint": { "en": "Recall each place, then select a number to check.", "zh-HK": "回想各個地名，再按編號核對。", "zh-CN": "回想各个地名，再按编号核对。" },
-  "mapRestore": { "en": "Show all place names", "zh-HK": "顯示全部地名", "zh-CN": "显示全部地名" },
-  "mapConceal": { "en": "Hide place names", "zh-HK": "隱藏地名", "zh-CN": "隐藏地名" },
-  "atlasTopic": { "en": "View lesson map", "zh-HK": "查看課題地圖", "zh-CN": "查看课题地图" },
-  "atlasTrade": { "en": "Trade routes", "zh-HK": "商路", "zh-CN": "商路" },
-  "atlasRoute": { "en": "Route", "zh-HK": "路線", "zh-CN": "路线" },
-  "atlasRiver": { "en": "River", "zh-HK": "河流", "zh-CN": "河流" },
-  "atlasMove": { "en": "Movement", "zh-HK": "移動方向", "zh-CN": "移动方向" },
-  "atlasTies": { "en": "Links", "zh-HK": "聯繫", "zh-CN": "联系" },
-  "atlasBattle": { "en": "Conflict", "zh-HK": "衝突", "zh-CN": "冲突" },
-  "atlasCapital": { "en": "Capital or centre", "zh-HK": "都城或中心", "zh-CN": "都城或中心" },
-  "atlasPlace": { "en": "Place", "zh-HK": "地點", "zh-CN": "地点" },
-  "atlasNorth": { "en": "N", "zh-HK": "北", "zh-CN": "北" },
-  "atlasStudy": { "en": "Read the related notes", "zh-HK": "閱讀相關筆記", "zh-CN": "阅读相关笔记" },
-  "atlasAnswer": { "en": "Show explanation", "zh-HK": "查看解說", "zh-CN": "查看解说" },
-  "atlasRead": { "en": "Read the map", "zh-HK": "讀圖思考", "zh-CN": "读图思考" },
-  "atlasTitle": { "en": "Explore the maps", "zh-HK": "歷史地圖研習", "zh-CN": "历史地图研习" },
-  "schematicNote": { "en": "This is a schematic study diagram. It marks places and routes relevant to the topic and is not a to-scale map of historical borders.", "zh-HK": "此圖為溫習用示意圖，只標示課題相關的方位與路線，並非按比例繪製的歷史疆界圖。", "zh-CN": "此图为温习用示意图，只标示课题相关的方位与路线，并非按比例绘制的历史疆界图。" },
-  "lessonMap": { "en": "Lesson map", "zh-HK": "課題地圖", "zh-CN": "课题地图" },
-  "pictureStudies": { "en": "Picture studies", "zh-HK": "圖像研習", "zh-CN": "图像研习" },
-  "pictureLead": { "en": "Look at each photograph, read the caption, then open the study question. Credits and licences are listed under each image.", "zh-HK": "先看每張照片和說明，再打開研習問題。每張圖片下方列明照片來源與授權。", "zh-CN": "先看每张照片和说明，再打开研习问题。每张图片下方列明照片来源与授权。" },
-  "studyDiagrams": { "en": "Study diagrams", "zh-HK": "溫習示意圖", "zh-CN": "温习示意图" },
-  "pictureQuizLead": { "en": "Look at each photograph, then choose the statement that the picture can support.", "zh-HK": "先看每張照片，再選出該圖片能夠支持的說法。", "zh-CN": "先看每张照片，再选出该图片能够支持的说法。" },
-  "tryMap": { "en": "Try the self-check", "zh-HK": "試做自測", "zh-CN": "试做自测" },
-  "checkedHint": { "en": "Select one answer, then choose Check Answer.", "zh-HK": "選擇一個答案，再按「核對答案」。", "zh-CN": "选择一个答案，再按「核对答案」。" },
-  "sourcePractice": { "en": "Source study", "zh-HK": "史料研習", "zh-CN": "史料研习" },
-  "sourceReading": { "en": "Study note", "zh-HK": "研習說明", "zh-CN": "研习说明" },
-  "sourceIntro": { "en": "Read each short source extract, then choose the statement that the extract can support.", "zh-HK": "先讀每段簡短史料，再選出該段文字能夠支持的說法。", "zh-CN": "先读每段简短史料，再选出该段文字能够支持的说法。" },
-  "sourceLead": { "en": "Practise reading a short extract and deciding what it can support.", "zh-HK": "練習閱讀簡短史料，判斷它能支持甚麼說法。", "zh-CN": "练习阅读简短史料，判断它能支持什么说法。" },
-  "mapQuizLead": { "en": "Use the schematic maps to locate places, routes and regions.", "zh-HK": "用地圖找出地點、路線和區域。", "zh-CN": "用地图找出地点、路线和区域。" },
-  "mapQuizIntro": { "en": "Check north and the legend first. Historical locations are approximate.", "zh-HK": "先看方位和圖例。歷史地點只標示大概位置。", "zh-CN": "先看方位和图例。历史地点只标示大概位置。" },
-  "causesLead": { "en": "Choose the best explanation of a cause or a consequence.", "zh-HK": "選出對原因或影響最合理的解釋。", "zh-CN": "选出对原因或影响最合理的解释。" },
-  "timelineQuizLead": { "en": "Put events in order, then explain the links between them.", "zh-HK": "先把事件由早到晚排列，再找出事件之間的聯繫。", "zh-CN": "先把事件由早到晚排列，再找出事件之间的联系。" },
-  "timelinePractice": { "en": "Practise chronology", "zh-HK": "時序練習", "zh-CN": "时序练习" },
-  "timelineConnections": { "en": "Terms and people", "zh-HK": "相關詞彙與人物", "zh-CN": "相关词汇与人物" },
-  "timelineOutcome": { "en": "Events and consequences", "zh-HK": "經過與影響", "zh-CN": "经过与影响" },
-  "timelineBackground": { "en": "Background", "zh-HK": "背景", "zh-CN": "背景" },
-  "timelineCollapse": { "en": "Compact view", "zh-HK": "精簡溫習", "zh-CN": "精简温习" },
-  "timelineExpand": { "en": "Expand all", "zh-HK": "詳讀全部", "zh-CN": "详读全部" },
-  "timelineExtension": { "en": "Extension", "zh-HK": "延伸", "zh-CN": "延伸" },
-  "timelineSupplement": { "en": "Supplementary", "zh-HK": "補充", "zh-CN": "补充" },
-  "timelineCore": { "en": "Core", "zh-HK": "重點", "zh-CN": "重点" },
-  "timelineLevel": { "en": "Study focus", "zh-HK": "溫習分類", "zh-CN": "温习分类" },
-  "timelineGuide": {"en": "Use the year and topic filters to narrow the timeline. Core, supplementary and extension labels apply to S1–S3.", "zh-HK": "按年級及課題篩選年表。「重點」、「補充」及「延伸」標籤適用於中一至中三。", "zh-CN": "按年级及课题筛选年表。“重点”、“补充”及“延伸”标签适用于中一至中三。"},
-  "sectionDates": { "en": "Dates and events", "zh-HK": "對照年表", "zh-CN": "对照年表" },
-  "allQuestions": { "en": "Show all questions", "zh-HK": "顯示全部題目", "zh-CN": "显示全部题目" },
-  "studySources": { "en": "Start practice", "zh-HK": "開始研習", "zh-CN": "开始研习" },
-  "hideDates": { "en": "Hide dates", "zh-HK": "隱藏年份", "zh-CN": "隐藏年份" },
-  "showDates": { "en": "Show all dates", "zh-HK": "顯示所有年份", "zh-CN": "显示所有年份" },
-  "showDate": { "en": "Reveal date", "zh-HK": "查看年份", "zh-CN": "查看年份" },
-  "hideNames": { "en": "Hide names", "zh-HK": "隱藏姓名", "zh-CN": "隐藏姓名" },
-  "showNames": { "en": "Show all names", "zh-HK": "顯示所有姓名", "zh-CN": "显示所有姓名" },
-  "showName": { "en": "Reveal name", "zh-HK": "查看姓名", "zh-CN": "查看姓名" },
-  "hideDefinitions": { "en": "Hide definitions", "zh-HK": "隱藏解釋", "zh-CN": "隐藏解释" },
-  "showDefinitions": { "en": "Show all definitions", "zh-HK": "顯示所有解釋", "zh-CN": "显示所有解释" },
-  "showDefinition": { "en": "Reveal definition", "zh-HK": "查看解釋", "zh-CN": "查看解释" },
-  "profile": { "en": "View profile", "zh-HK": "人物詳情", "zh-CN": "人物详情" },
-  "evidenceHint": { "en": "Consider the evidence", "zh-HK": "試想一想", "zh-CN": "试想一想" },
-  "inquiry": {"en": "Source investigation", "zh-HK": "史料探究", "zh-CN": "史料探究"},
-  "draftHint": {"en": "Draft your response here. It disappears when you leave.", "zh-HK": "在此草擬答案，離開網頁後不會保留。", "zh-CN": "在此草拟答案，离开网页后不会保留。"},
-  "model": {"en": "Model response and marking guide", "zh-HK": "參考答案及評分指引", "zh-CN": "参考答案及评分指引"},
-  "rubric": {"en": "Self-assessment · 4 marks", "zh-HK": "自評・共4分", "zh-CN": "自评・共4分"},
-  "claim": {"en": "1 · State a conclusion that answers the question.", "zh-HK": "1分・提出回應題目的結論。", "zh-CN": "1分・提出回应题目的结论。"},
-  "evidence": {"en": "2 · Explain how two specific details support your reasoning (1 each).", "zh-HK": "2分・解釋兩項具體細節如何支持論點（各1分）。", "zh-CN": "2分・解释两项具体细节如何支持论点（各1分）。"},
-  "limits": {"en": "1 · Explain a limitation or an alternative interpretation.", "zh-HK": "1分・解釋一項局限或另一種詮釋。", "zh-CN": "1分・解释一项局限或另一种诠释。"},
-  "collection": {"en": "Study library", "zh-HK": "學習資源庫", "zh-CN": "学习资源库"},
-  "filterLibrary": {"en": "Search by title, place or topic", "zh-HK": "搜尋標題、地點或課題", "zh-CN": "搜寻标题、地点或课题"},
-  "zoomMap": {"en": "Enlarge map", "zh-HK": "放大地圖", "zh-CN": "放大地图"},
-  "progressText": {"en": "Reading progress", "zh-HK": "閱讀進度", "zh-CN": "阅读进度"},
-  "anyTopic": {"en": "All topics", "zh-HK": "全部課題", "zh-CN": "全部课题"},
-  "allItems": {"en": "All resources", "zh-HK": "全部資源", "zh-CN": "全部资源"},
-  "closeImage": {"en": "Close image", "zh-HK": "關閉圖片", "zh-CN": "关闭图片"},
-  "evidenceLab": {"en": "Written practice", "zh-HK": "寫作練習", "zh-CN": "写作练习"},
-  "compareYears": {"en": "Compare historical maps", "zh-HK": "比較歷史地圖", "zh-CN": "比较历史地图"},
-  "layerGuide": {"en": "Select a year, then zoom and scroll to inspect the original labels. The maps use different scales and projections. Compare places and boundaries rather than apparent size.", "zh-HK": "選擇年份後放大及捲動，查看原圖標記。各圖的比例尺及投影方法不同，宜比較地名與邊界，避免直接比較圖上面積。", "zh-CN": "选择年份后放大及卷动，查看原图标记。各图的比例尺及投影方法不同，宜比较地名与边界，避免直接比较图上面积。"}
+  "photoPairAnswer": {
+    "en": "Suggested comparison",
+    "zh-HK": "比較示例",
+    "zh-CN": "比较示例"
+  },
+  "photoAnswer": {
+    "en": "Suggested answer",
+    "zh-HK": "參考答案",
+    "zh-CN": "参考答案"
+  },
+  "photoNav": {
+    "en": "Photos",
+    "zh-HK": "照片",
+    "zh-CN": "照片"
+  },
+  "photoTitle": {
+    "en": "History in photographs",
+    "zh-HK": "從照片讀歷史",
+    "zh-CN": "从照片读历史"
+  },
+  "photoLead": {
+    "en": "Choose a photograph to inspect it, or select two to compare. Read the date carefully. A later view can show what survives, while an archive photograph records a moment in the past.",
+    "zh-HK": "按照片可放大細看，也可選取兩張作比較。留意拍攝日期，舊照記下當年的一刻，後來拍攝的照片則可反映哪些事物保存至今。",
+    "zh-CN": "点击照片可放大查看，也可选取两张作比较。留意拍摄日期，旧照记录当年的一刻，后来拍摄的照片则可反映哪些事物保存至今。"
+  },
+  "photoArchive": {
+    "en": "Archive photograph",
+    "zh-HK": "歷史照片",
+    "zh-CN": "历史照片"
+  },
+  "photoLater": {
+    "en": "Later view",
+    "zh-HK": "後來拍攝",
+    "zh-CN": "后来拍摄"
+  },
+  "photoCompare": {
+    "en": "For comparison",
+    "zh-HK": "對照照片",
+    "zh-CN": "对照照片"
+  },
+  "photoBrowse": {
+    "en": "Browse the gallery",
+    "zh-HK": "瀏覽相集",
+    "zh-CN": "浏览相册"
+  },
+  "photoSet": {
+    "en": "All five photos and questions",
+    "zh-HK": "查看五張照片及研習問題",
+    "zh-CN": "查看五张照片及研习问题"
+  },
+  "photoOpen": {
+    "en": "Enlarge",
+    "zh-HK": "放大",
+    "zh-CN": "放大"
+  },
+  "photoMatch": {
+    "en": "Select to compare",
+    "zh-HK": "選作比較",
+    "zh-CN": "选作比较"
+  },
+  "photoSide": {
+    "en": "Compare photos",
+    "zh-HK": "比較照片",
+    "zh-CN": "比较照片"
+  },
+  "photoAnother": {
+    "en": "Select one more photo",
+    "zh-HK": "再選一張照片",
+    "zh-CN": "再选一张照片"
+  },
+  "photoPrompt": {
+    "en": "What similarities or differences can you see? Use a detail from each photograph and consider whether the photographer’s position affects your comparison.",
+    "zh-HK": "兩幅照片有何異同？各舉一項細節，並考慮拍攝角度如何影響你的比較。",
+    "zh-CN": "两张照片有何异同？各举一项细节，并考虑拍摄角度如何影响你的比较。"
+  },
+  "photoType": {
+    "en": "Type of photograph",
+    "zh-HK": "照片類別",
+    "zh-CN": "照片类别"
+  },
+  "photoBack": {
+    "en": "Previous photograph",
+    "zh-HK": "上一張照片",
+    "zh-CN": "上一张照片"
+  },
+  "photoNext": {
+    "en": "Next photograph",
+    "zh-HK": "下一張照片",
+    "zh-CN": "下一张照片"
+  },
+  "photoCount": {
+    "en": "photographs",
+    "zh-HK": "張照片",
+    "zh-CN": "张照片"
+  },
+  "photoFrom": {
+    "en": "Read the lesson",
+    "zh-HK": "閱讀課文",
+    "zh-CN": "阅读课文"
+  },
+  "photoPage": {
+    "en": "Open image",
+    "zh-HK": "開啟圖片",
+    "zh-CN": "打开图片"
+  },
+  "caseGuideTitle": {
+    "en": "Essays using case studies",
+    "zh-HK": "運用個案研習作答",
+    "zh-CN": "运用个案研习作答"
+  },
+  "caseGuideIntro": {
+    "en": "This worked plan links an opening argument, a comparison and a judgement to evidence from the case studies. Each heading links to the reading. Select the details that support your own answer.",
+    "zh-HK": "這份示例以個案研習的史實支持開首立論、比較和結論。按各段標題可重讀個案。試選取能支持自己答案的細節。",
+    "zh-CN": "这份示例以个案研习的史实支持开首立论、比较和结论。点击各段标题可重读个案。试选取能支持自己答案的细节。"
+  },
+  "dbqVisual": {
+    "en": "Photo and map challenges",
+    "zh-HK": "照片與地圖進階題",
+    "zh-CN": "照片与地图进阶题"
+  },
+  "dbqAdvanced": {
+    "en": "Source challenge",
+    "zh-HK": "進階史料題",
+    "zh-CN": "进阶史料题"
+  },
+  "chapterAtlas": {
+    "en": "Places and pictures",
+    "zh-HK": "地圖與影像",
+    "zh-CN": "地图与影像"
+  },
+  "atlasNote": {
+    "en": "Select a place to highlight it. Approximate locations on a modern coastline.",
+    "zh-HK": "選擇地名以標示位置。海岸線按現代地貌繪製，地點為約略位置。",
+    "zh-CN": "选择地名以标示位置。海岸线按现代地貌绘制，地点为约略位置。"
+  },
+  "strandI": {
+    "en": "The making of the modern world",
+    "zh-HK": "現代世界的形成",
+    "zh-CN": "现代世界的形成"
+  },
+  "strandA1": {
+    "en": "Hong Kong",
+    "zh-HK": "香港",
+    "zh-CN": "香港"
+  },
+  "strandA2": {
+    "en": "China",
+    "zh-HK": "中國",
+    "zh-CN": "中国"
+  },
+  "strandA3i": {
+    "en": "Japan",
+    "zh-HK": "日本",
+    "zh-CN": "日本"
+  },
+  "strandA3ii": {
+    "en": "Southeast Asia",
+    "zh-HK": "東南亞",
+    "zh-CN": "东南亚"
+  },
+  "strandB4i": {
+    "en": "International relations, 1900–14",
+    "zh-HK": "1900至14年國際關係",
+    "zh-CN": "1900至14年国际关系"
+  },
+  "strandB4ii": {
+    "en": "World wars and peace settlements",
+    "zh-HK": "兩次世界大戰與和平安排",
+    "zh-CN": "两次世界大战与和平安排"
+  },
+  "strandB4iiia": {
+    "en": "The Cold War",
+    "zh-HK": "冷戰",
+    "zh-CN": "冷战"
+  },
+  "strandB4iiib": {
+    "en": "Other conflicts and peacemaking",
+    "zh-HK": "其他衝突及締造和平",
+    "zh-CN": "其他冲突及缔造和平"
+  },
+  "strandB5i": {
+    "en": "Economic cooperation",
+    "zh-HK": "經濟合作",
+    "zh-CN": "经济合作"
+  },
+  "strandB5ii": {
+    "en": "Social and cultural cooperation",
+    "zh-HK": "社會與文化合作",
+    "zh-CN": "社会与文化合作"
+  },
+  "scopeI": {
+    "en": "Background",
+    "zh-HK": "背景知識",
+    "zh-CN": "背景知识"
+  },
+  "scopeBoth": {
+    "en": "Papers 1 & 2",
+    "zh-HK": "卷一及卷二",
+    "zh-CN": "卷一及卷二"
+  },
+  "scopeEssay": {
+    "en": "Paper 2 only",
+    "zh-HK": "只考卷二",
+    "zh-CN": "只考卷二"
+  },
+  "scopeExtra": {
+    "en": "Further examples",
+    "zh-HK": "延伸例子",
+    "zh-CN": "延伸例子"
+  },
+  "extraSource": {
+    "en": "Extra source practice outside Paper 1",
+    "zh-HK": "卷一範圍以外的延伸史料練習",
+    "zh-CN": "卷一范围以外的延伸史料练习"
+  },
+  "examOne": {
+    "en": "Paper 1 · 60% · 2 hours",
+    "zh-HK": "卷一・60%・2小時",
+    "zh-CN": "卷一・60%・2小时"
+  },
+  "examOneInfo": {
+    "en": "Attempt all data-based questions. Each practice page below is a single exercise. Check the author, audience and date before comparing what the sources can establish.",
+    "zh-HK": "須作答全部資料題。每個練習頁為一道題目。先辨認作者、受眾與日期，再比較各資料能證明甚麼。",
+    "zh-CN": "须作答全部资料题。每个练习页为一道题目。先辨认作者、受众与日期，再比较各资料能证明甚么。"
+  },
+  "examTwo": {
+    "en": "Paper 2 · 40% · 90 minutes",
+    "zh-HK": "卷二・40%・90分鐘",
+    "zh-CN": "卷二・40%・90分钟"
+  },
+  "examTwoInfo": {
+    "en": "Choose two essays from seven. Southeast Asia, Arab–Israeli conflict, the Balkans, apartheid and related UN efforts are examined only in Paper 2.",
+    "zh-HK": "七題論述題選答兩題。東南亞、阿以衝突、巴爾幹、南非種族隔離及相關聯合國行動只在卷二考核。",
+    "zh-CN": "七题论述题选答两题。东南亚、阿以冲突、巴尔干、南非种族隔离及相关联合国行动只在卷二考核。"
+  },
+  "framework": {
+    "en": "HKEAA assessment frameworks, 2026–2029",
+    "zh-HK": "考評局2026至2029年評核大綱",
+    "zh-CN": "考评局2026至2029年评核大纲"
+  },
+  "essays": {
+    "en": "Essay questions",
+    "zh-HK": "論述題",
+    "zh-CN": "论述题"
+  },
+  "essayTitle": {
+    "en": "Paper 2 • Essay practice",
+    "zh-HK": "卷二・論述題練習",
+    "zh-CN": "卷二・论述题练习"
+  },
+  "essayIntro": {
+    "en": "Pick two questions from the same set and allow 45 minutes for each. Plan a judgement, compare explanations with dated evidence and address a counterargument. The models illustrate one defensible approach. The 20-mark rubric is for self-assessment and is independent of HKEAA marking guidelines.",
+    "zh-HK": "每組七題，選答兩題，每題建議用45分鐘。先訂立判斷，引用有年份的證據比較解釋及回應反方。示例展示一種可成立的論證。20分準則供自評，並非考評局評卷指引。",
+    "zh-CN": "每组七题，选答两题，每题建议用45分钟。先订立判断，引用有年份的证据比较解释及回应反方。示例展示一种可成立的论证。20分准则供自评，并非考评局评卷指引。"
+  },
+  "essaySet": {
+    "en": "Practice set",
+    "zh-HK": "練習組別",
+    "zh-CN": "练习组别"
+  },
+  "essayWrite": {
+    "en": "Write your essay",
+    "zh-HK": "撰寫論述",
+    "zh-CN": "撰写论述"
+  },
+  "essayReview": {
+    "en": "Review the relevant chapters",
+    "zh-HK": "重溫相關課文",
+    "zh-CN": "重温相关课文"
+  },
+  "essayFocus": {
+    "en": "Argument",
+    "zh-HK": "論點",
+    "zh-CN": "论点"
+  },
+  "essayFocusText": {
+    "en": "Define the issue, the period and your test for importance or change. State a position that answers the exact question.",
+    "zh-HK": "界定議題、時段和衡量重要性或變化的準則，提出切合問題的立場。",
+    "zh-CN": "界定议题、时段和衡量重要性或变化的准则，提出切合问题的立场。"
+  },
+  "essayEvidence": {
+    "en": "Evidence",
+    "zh-HK": "史實",
+    "zh-CN": "史实"
+  },
+  "essayAnalysis": {
+    "en": "Analysis",
+    "zh-HK": "分析",
+    "zh-CN": "分析"
+  },
+  "essayJudgement": {
+    "en": "Judgement",
+    "zh-HK": "判斷",
+    "zh-CN": "判断"
+  },
+  "essayJudgeText": {
+    "en": "Answer a plausible objection and explain why the balance of evidence supports your final judgement across the period.",
+    "zh-HK": "回應合理反駁，解釋整段時期的證據為何支持最後判斷。",
+    "zh-CN": "回应合理反驳，解释整段时期的证据为何支持最后判断。"
+  },
+  "essayBands": {
+    "en": "Award zero for absent or irrelevant work. For each 4-mark category, give 1 for an assertion, 2 for partial support, 3 for clear reasoning and 4 for a sustained, precise case. For each 6-mark category, give 1–2 for isolated points, 3–4 for relevant developed examples and 5–6 for accurate, well-connected treatment across the question. Credit equivalent evidence and other supported conclusions.",
+    "zh-HK": "欠答或離題給零分。每項四分準則中，只下斷語得一分，局部支持得兩分，推理清晰得三分，貫徹而準確得四分。每項六分準則中，零散要點得一至兩分，切題並有例證發展得三至四分，準確連貫並涵蓋全題得五至六分。接受其他合適證據和有理據的結論。",
+    "zh-CN": "欠答或离题给零分。每项四分准则中，只下断语得一分，局部支持得两分，推理清晰得三分，贯彻而准确得四分。每项六分准则中，零散要点得一至两分，切题并有例证发展得三至四分，准确连贯并涵盖全题得五至六分。接受其他合适证据和有理据的结论。"
+  },
+  "essayPrint": {
+    "en": "Print question sets",
+    "zh-HK": "列印各組題目",
+    "zh-CN": "列印各组题目"
+  },
+  "courseRead": {
+    "en": "Chapter sections",
+    "zh-HK": "本章各節",
+    "zh-CN": "本章各节"
+  },
+  "coursePractice": {
+    "en": "Practise this topic",
+    "zh-HK": "課題練習",
+    "zh-CN": "课题练习"
+  },
+  "courseOutline": {
+    "en": "Find a chapter by syllabus section",
+    "zh-HK": "按課程分項找課文",
+    "zh-CN": "按课程分项找课文"
+  },
+  "year4": {
+    "en": "Foundations, Hong Kong, China and Japan",
+    "zh-HK": "導論、香港、中國及日本",
+    "zh-CN": "导论、香港、中国及日本"
+  },
+  "year5": {
+    "en": "Post-war Asia and the world wars",
+    "zh-HK": "戰後亞洲與兩次世界大戰",
+    "zh-CN": "战后亚洲与两次世界大战"
+  },
+  "year6": {
+    "en": "Conflict and cooperation since 1945",
+    "zh-HK": "1945年後的衝突與合作",
+    "zh-CN": "1945年后的冲突与合作"
+  },
+  "investigation": {
+    "en": "Source investigation",
+    "zh-HK": "史料探究",
+    "zh-CN": "史料探究"
+  },
+  "sourceText": {
+    "en": "Document",
+    "zh-HK": "文獻",
+    "zh-CN": "文献"
+  },
+  "caseNotes": {
+    "en": "Historical context",
+    "zh-HK": "歷史背景",
+    "zh-CN": "历史背景"
+  },
+  "caseTask": {
+    "en": "Attempt the question using all three sources and your own knowledge. Read the historical context below for help.",
+    "zh-HK": "運用全部三項資料及個人所知作答。如需提示，可參閱下方歷史背景。",
+    "zh-CN": "运用全部三项资料及个人所知作答。如需提示，可参阅下方历史背景。"
+  },
+  "longModels": {
+    "en": "Full-length model essays",
+    "zh-HK": "完整示範論文",
+    "zh-CN": "完整示范论文"
+  },
+  "shortModels": {
+    "en": "Concise model answers",
+    "zh-HK": "精簡示範答案",
+    "zh-CN": "精简示范答案"
+  },
+  "bookFurther": {
+    "en": "Further reading",
+    "zh-HK": "延伸閱讀",
+    "zh-CN": "延伸阅读"
+  },
+  "bookWiki": {
+    "en": "Wikipedia",
+    "zh-HK": "維基百科",
+    "zh-CN": "维基百科"
+  },
+  "bookWHORef": {
+    "en": "World Health Organization",
+    "zh-HK": "世界衞生組織",
+    "zh-CN": "世界卫生组织"
+  },
+  "bookTitle": {
+    "en": "Chapter studies",
+    "zh-HK": "分題研習",
+    "zh-CN": "分题研习"
+  },
+  "bookTimeline": {
+    "en": "Illustrated timeline",
+    "zh-HK": "圖解時序",
+    "zh-CN": "图解时序"
+  },
+  "bookOpen": {
+    "en": "Read and practise",
+    "zh-HK": "閱讀及練習",
+    "zh-CN": "阅读及练习"
+  },
+  "bookIntro": {
+    "en": "Trace the two events on the timeline. Use the readings and figures to decide which explanation fits the evidence.",
+    "zh-HK": "沿時間線追溯兩件史事，結合課文和統計資料，判斷哪個解釋較符合證據。",
+    "zh-CN": "沿时间线追溯两件史事，结合课文和统计资料，判断哪个解释较符合证据。"
+  },
+  "bookRead": {
+    "en": "Paired readings",
+    "zh-HK": "課文對讀",
+    "zh-CN": "课文对读"
+  },
+  "bookData": {
+    "en": "Statistical evidence",
+    "zh-HK": "統計資料",
+    "zh-CN": "统计资料"
+  },
+  "bookPoint": {
+    "en": "Historical argument",
+    "zh-HK": "歷史論證",
+    "zh-CN": "历史论证"
+  },
+  "bookMore": {
+    "en": "Historical background",
+    "zh-HK": "歷史脈絡",
+    "zh-CN": "历史脉络"
+  },
+  "bookPlace": {
+    "en": "Place",
+    "zh-HK": "地區",
+    "zh-CN": "地区"
+  },
+  "bookP": {
+    "en": "Estimated population · people",
+    "zh-HK": "估算人口・人",
+    "zh-CN": "估算人口・人"
+  },
+  "bookG": {
+    "en": "GDP per person · 2011 international dollars",
+    "zh-HK": "人均本地生產總值・2011年國際元",
+    "zh-CN": "人均本地生产总值・2011年国际元"
+  },
+  "bookL": {
+    "en": "Life expectancy at birth · years",
+    "zh-HK": "出生時預期壽命・年",
+    "zh-CN": "出生时预期寿命・年"
+  },
+  "bookScale": {
+    "en": "The numbered points match the columns in the table. They show approximate locations on a modern map. Historical borders and political control varied.",
+    "zh-HK": "地圖上的編號與表格各欄相符。圓點標示現代地圖上的大概位置。歷史上的疆界和管治範圍曾有變化。",
+    "zh-CN": "地图上的编号与表格各栏相符。圆点标示现代地图上的大概位置。历史上的疆界和管治范围曾有变化。"
+  },
+  "bookMap": {
+    "en": "Coastlines from Natural Earth. Figures compiled by Our World in Data. Early values are reconstructions. Figures are rounded.",
+    "zh-HK": "海岸線取自Natural Earth。數字由Our World in Data彙編，早期數據屬重建估算，已取近似值。",
+    "zh-CN": "海岸线取自Natural Earth。数字由Our World in Data汇编，早期数据属重建估算，已取近似值。"
+  },
+  "bookLimitP": {
+    "en": "A headcount combines births, deaths and migration. Use independent evidence before attributing a change to one policy or event.",
+    "zh-HK": "人口總數同受出生、死亡及遷移影響。歸因於單一政策或事件前，須有獨立證據。",
+    "zh-CN": "人口总数同受出生、死亡及迁移影响。归因於单一政策或事件前，须有独立证据。"
+  },
+  "bookLimitG": {
+    "en": "An inflation-adjusted average can rise even if industrial workers, farmers or particular regions lose income.",
+    "zh-HK": "即使工人、農民或某些地區收入下降，扣除通脹後的整體平均值仍可能上升。",
+    "zh-CN": "即使工人、农民或某些地区收入下降，扣除通胀后的整体平均值仍可能上升。"
+  },
+  "bookLimitL": {
+    "en": "The estimate summarises mortality at different ages in one period. It cannot isolate the contribution of medical care from food, sanitation or war.",
+    "zh-HK": "估算綜合某時期不同年齡的死亡情況，無法把醫療作用與食物、衞生及戰爭的影響分開。",
+    "zh-CN": "估算综合某时期不同年龄的死亡情况，无法把医疗作用与食物、衞生及战争的影响分开。"
+  },
+  "bookMapDate": {
+    "en": "Year",
+    "zh-HK": "年份",
+    "zh-CN": "年份"
+  },
+  "bookChange": {
+    "en": "Change over the period",
+    "zh-HK": "期內變動",
+    "zh-CN": "期内变动"
+  },
+  "bookUnits": {
+    "en": "years",
+    "zh-HK": "年",
+    "zh-CN": "年"
+  },
+  "bookEvidence": {
+    "en": "Use two dated details from A and B. Explain a link between them and consider a different interpretation.",
+    "zh-HK": "引用甲乙兩項有年份的細節，解釋兩者的關係，並考慮另一種詮釋。",
+    "zh-CN": "引用甲乙两项有年份的细节，解释两者的关系，并考虑另一种诠释。"
+  },
+  "bookCompare": {
+    "en": "Calculate the percentage change from the first year to the last for places 1 and 2 in C. Which change is greater? Keep the signs and show your working.",
+    "zh-HK": "計算資料丙中1號和2號地區由首年至末年的百分比變化。哪個變動值較大？保留正負號並列出算式。",
+    "zh-CN": "计算资料丙中1号和2号地区由首年至末年的百分比变化。哪个变动值较大？保留正负号并列出算式。"
+  },
+  "bookTrust": {
+    "en": "A classmate claims the figures alone establish the cause of the change. Assess that claim and suggest one additional source that would test it.",
+    "zh-HK": "同學聲稱單憑數字足以確定變化原因。評價此說，並提出一種可驗證的補充史料。",
+    "zh-CN": "同学声称单凭数字足以确定变化原因。评价此说，并提出一种可验证的补充史料。"
+  },
+  "bookBenchP": {
+    "en": "Compare migration records and birth and death registers for the same years. A net inflow could raise the total even during a mortality crisis.",
+    "zh-HK": "對照同期遷徙紀錄及出生死亡登記。即使死亡激增，人口淨流入也可能推高總數。",
+    "zh-CN": "对照同期迁徙纪录及出生死亡登记。即使死亡激增，人口净流入也可能推高总数。"
+  },
+  "bookBenchL": {
+    "en": "Compare ages and causes of death in local registers with the dates when water or health services reached each district. A trend already under way would weaken a claim about a new service.",
+    "zh-HK": "對照地方死亡登記的年齡及原因與各區供水或醫療服務開辦年份。若趨勢早已出現，歸功於新服務的說法便較弱。",
+    "zh-CN": "对照地方死亡登记的年龄及原因与各区供水或医疗服务开办年份。若趋势早已出现，归功于新服务的说法便较弱。"
+  },
+  "bookBenchG": {
+    "en": "Compare household budgets or wage records for the period with industrial output. If gains went mainly to owners, output per person could rise without equivalent real wage growth.",
+    "zh-HK": "比較同期家庭收支或工資紀錄與工業產量。若利益主要歸東主，人均產出可上升而實質工資未有同幅增長。",
+    "zh-CN": "比较同期家庭收支或工资纪录与工业产量。若利益主要归东主，人均产出可上升而实质工资未有同幅增长。"
+  },
+  "bookWinner": {
+    "en": "Larger percentage change",
+    "zh-HK": "較大的百分比變動",
+    "zh-CN": "较大的百分比变动"
+  },
+  "bookRubric1": {
+    "en": "One mark for each correct calculation and one for a valid comparison.",
+    "zh-HK": "每項正確計算各一分，有效比較一分。",
+    "zh-CN": "每项正确计算各一分，有效比较一分。"
+  },
+  "bookRubric2": {
+    "en": "Identify a limitation, explain its effect on the inference, name an independent record and specify what to check in it. One mark each.",
+    "zh-HK": "指出限制、解釋對推論的影響、提出獨立紀錄及指明核對內容，各一分。",
+    "zh-CN": "指出限制、解释对推论的影响、提出独立纪录及指明核对内容，各一分。"
+  },
+  "bookRubric3": {
+    "en": "Two marks each for explaining the first event, the second event, their relationship and a qualified judgement. Accept other supported interpretations.",
+    "zh-HK": "解釋首件事、次件事、兩者關係及有條件的判斷，各兩分。接受其他有理據的詮釋。",
+    "zh-CN": "解释首件事、次件事、两者关系及有条件的判断，各两分。接受其他有理据的诠释。"
+  },
+  "bookExercise": {
+    "en": "Document and data exercise",
+    "zh-HK": "文獻及數據練習",
+    "zh-CN": "文献及数据练习"
+  },
+  "bookReveal": {
+    "en": "Reveal the worked comparison and marking guide",
+    "zh-HK": "顯示示範比較及評分指引",
+    "zh-CN": "显示示范比较及评分指引"
+  },
+  "bookGuide": {
+    "en": "Read the photograph caption before using it as evidence. Later photographs can show commemoration or survival of a building, but cannot establish what people thought at the time.",
+    "zh-HK": "使用圖片作證前先閱讀圖說。後來照片可反映紀念方式或建築物留存，難以證明當時人的想法。",
+    "zh-CN": "使用图片作证前先阅读图说。后来照片可反映纪念方式或建筑物留存，难以证明当时人的想法。"
+  },
+  "synthBank": {
+    "en": "Guided essays",
+    "zh-HK": "導讀論述題",
+    "zh-CN": "导读论述题"
+  },
+  "synthIntro": {
+    "en": "Choose a chapter or compare across chapters. Each worked example combines the course’s dated explanations with an opening argument, a transition and a verdict written for the question. Follow the evidence links to check context. Comparisons are extension practice.",
+    "zh-HK": "選一章或跨章比較。每篇示例把課文的史實解說與為題目撰寫的立論、轉折和結論結合。可循史實連結查閱背景。跨章比較屬延伸練習。",
+    "zh-CN": "选一章或跨章比较。每篇示例把课文的史实解说与为题目撰写的立论、转折和结论结合。可循史实连结查阅背景。跨章比较属延伸练习。"
+  },
+  "synthSingle": {
+    "en": "Chapter arguments",
+    "zh-HK": "章節論證",
+    "zh-CN": "章节论证"
+  },
+  "synthCross": {
+    "en": "Cross-chapter comparisons",
+    "zh-HK": "跨章比較",
+    "zh-CN": "跨章比较"
+  },
+  "synthBridge": {
+    "en": "Develop the argument",
+    "zh-HK": "推進論證",
+    "zh-CN": "推进论证"
+  },
+  "synthClose": {
+    "en": "Weigh the evidence",
+    "zh-HK": "衡量證據",
+    "zh-CN": "衡量证据"
+  },
+  "synthFacts": {
+    "en": "Support each side of the argument with precise examples. Possible evidence includes",
+    "zh-HK": "運用準確例子支持論證各方。可引用的史實包括",
+    "zh-CN": "运用准确例子支持论证各方。可引用的史实包括"
+  },
+  "synthTest": {
+    "en": "Explain how the examples fit together. Address the following point or develop a supported alternative.",
+    "zh-HK": "解釋例子之間的關係。可回應以下觀點，或提出有史實支持的其他見解。",
+    "zh-CN": "解释例子之间的关系。可回应以下观点，或提出有史实支持的其他见解。"
+  },
+  "synthFilter": {
+    "en": "Find questions by chapter",
+    "zh-HK": "按章節篩選題目",
+    "zh-CN": "按章节筛选题目"
+  },
+  "synthAll": {
+    "en": "All chapters",
+    "zh-HK": "全部章節",
+    "zh-CN": "全部章节"
+  },
+  "synthNoResults": {
+    "en": "No matches in this section.",
+    "zh-HK": "此部分沒有相關題目。",
+    "zh-CN": "此部分没有相关题目。"
+  },
+  "synthMore": {
+    "en": "Explore other questions",
+    "zh-HK": "其他相關論述題",
+    "zh-CN": "其他相关论述题"
+  },
+  "caseInfer": {
+    "en": "Award 1 mark for the relevant detail or quantity, 1 for interpreting it accurately and 1 for a supported inference or completed calculation.",
+    "zh-HK": "相關細節或數量佔1分，準確解讀佔1分，有據推論或完成計算佔1分。",
+    "zh-CN": "相关细节或数量占1分，准确解读占1分，有据推论或完成计算占1分。"
+  },
+  "caseCompare": {
+    "en": "Award up to 2 marks for each of two distinct points. Give 1 for identifying a relevant feature or check and 1 for explaining how it affects the conclusion.",
+    "zh-HK": "兩個不同要點各佔2分。指出相關特徵或核實方法得1分，解釋如何影響結論再得1分。",
+    "zh-CN": "两个不同要点各占2分。指出相关特征或核实方法得1分，解释如何影响结论再得1分。"
+  },
+  "planTitle": {
+    "en": "Essay paragraphs",
+    "zh-HK": "論述分段示例",
+    "zh-CN": "论述分段示例"
+  },
+  "planIntro": {
+    "en": "Write a full answer first. The model develops one paragraph. Add a contrasting case from the linked studies, then explain which evidence carries more weight. Use the 20-mark scheme on your whole essay.",
+    "zh-HK": "先嘗試寫出完整答案。示例發展一段論證，請從所連結的分題加入對照例子，再解釋哪些證據較有力。以20分準則評估整篇文章。",
+    "zh-CN": "先尝试写出完整答案。示例发展一段论证，请从所连结的分题加入对照例子，再解释哪些证据较有力。以20分准则评估整篇文章。"
+  },
+  "planReview": {
+    "en": "Test this interpretation against the two linked studies. Explain one qualification and how it changes your judgement.",
+    "zh-HK": "用兩篇相關分題檢驗這個詮釋。解釋一項保留及其如何影響你的判斷。",
+    "zh-CN": "用两篇相关分题检验这个诠释。解释一项保留及其如何影响你的判断。"
+  },
+  "planAction": {
+    "en": "Practise a full response",
+    "zh-HK": "練習撰寫全文",
+    "zh-CN": "练习撰写全文"
+  },
+  "planSample": {
+    "en": "Sample paragraph",
+    "zh-HK": "示範段落",
+    "zh-CN": "示范段落"
+  },
+  "planStudy": {
+    "en": "Further arguments",
+    "zh-HK": "延伸論證",
+    "zh-CN": "延伸论证"
+  },
+  "planConnect": {
+    "en": "Connect these two studies",
+    "zh-HK": "聯繫兩篇分題",
+    "zh-CN": "联系两篇分题"
+  },
+  "bookList": {
+    "en": "Compare sources and practise",
+    "zh-HK": "比較史料及練習",
+    "zh-CN": "比较史料及练习"
+  },
+  "bookDrills": {
+    "en": "Each senior chapter also includes a 15-mark investigation and five exercises with historical readings and data. Check the syllabus label on each chapter for exam scope.",
+    "zh-HK": "高中每章另有一道15分史料探究和五道歷史閱讀及數據練習。考核範圍請參閱各章標示。",
+    "zh-CN": "高中每章另有一道15分史料探究和五道历史阅读及数据练习。考核范围请参阅各章标示。"
+  },
+  "bookSenior": {
+    "en": "Choose a chapter for the core text, five illustrated studies, a timeline, additional arguments and a source investigation.",
+    "zh-HK": "選擇章節，閱讀核心課文、五篇圖文分題、時序及延伸論證，再完成史料探究。",
+    "zh-CN": "选择章节，阅读核心课文、五篇图文分题、时序及延伸论证，再完成史料探究。"
+  },
+  "bookImageTask": {
+    "en": "Visual evidence",
+    "zh-HK": "圖像證據",
+    "zh-CN": "图像证据"
+  },
+  "bookImageMark": {
+    "en": "Award up to 2 marks for using precise details from the images or captions and up to 2 for explaining what the evidence can establish, its limits or how to test the inference. Credit other supported readings.",
+    "zh-HK": "準確運用圖片或圖說細節佔2分，解釋證據能確立的結論、局限或核實方法佔2分。接受其他有據解讀。",
+    "zh-CN": "准确运用图片或图说细节占2分，解释证据能确立的结论、局限或核实方法占2分。接受其他有据解读。"
+  },
+  "bookDelta": {
+    "en": "Using the first two locations on the map in C, subtract the first observation from the last for each place. Keep the signs. Which change is larger?",
+    "zh-HK": "按丙圖首兩地，各以末年數值減首年數值。保留正負號。哪個變動值較大？",
+    "zh-CN": "按丙图首两地，各以末年数值减首年数值。保留正负号。哪个变动值较大？"
+  },
+  "bookGap": {
+    "en": "Find the absolute gap between places 1 and 2 on the map in C in the first and last years shown. Did the gap widen, narrow or stay the same?",
+    "zh-HK": "計算丙圖1號與2號地區在首年和末年數值相差的絕對值。差距擴闊、收窄還是不變？",
+    "zh-CN": "计算丙图1号与2号地区在首年和末年数值相差的绝对值。差距扩阔、收窄还是不变？"
+  },
+  "bookRatio": {
+    "en": "Divide the figure for place 1 on map C by that for place 2, first in the earliest year and then in the latest. How did their relative position change?",
+    "zh-HK": "按丙圖以1號地區數值除以2號地區數值，分別計算首年及末年比率。兩地相對位置有何變化？",
+    "zh-CN": "按丙图以1号地区数值除以2号地区数值，分别计算首年及末年比率。两地相对位置有何变化？"
+  },
+  "bookRange": {
+    "en": "For each of places 1 and 2 on map C, subtract the lowest observation from the highest. Which place has the greater range in the original units?",
+    "zh-HK": "丙圖1號和2號地區各以最高觀測值減最低值。按原有單位，哪個地區的極差較大？",
+    "zh-CN": "丙图1号和2号地区各以最高观测值减最低值。按原有单位，哪个地区的极差较大？"
+  },
+  "bookRise": {
+    "en": "Increased",
+    "zh-HK": "上升",
+    "zh-CN": "上升"
+  },
+  "bookFall": {
+    "en": "Decreased",
+    "zh-HK": "下降",
+    "zh-CN": "下降"
+  },
+  "bookEven": {
+    "en": "Equal",
+    "zh-HK": "相等",
+    "zh-CN": "相等"
+  },
+  "bookHigher": {
+    "en": "Larger value",
+    "zh-HK": "數值較大",
+    "zh-CN": "数值较大"
+  },
+  "bookExtension": {
+    "en": "Further check on causation",
+    "zh-HK": "再檢驗因果關係",
+    "zh-CN": "再检验因果关系"
+  },
+  "bookInterpret": {
+    "en": "Interpret the figures",
+    "zh-HK": "解讀數字",
+    "zh-CN": "解读数字"
+  },
+  "bookImageHint": {
+    "en": "Study the two illustrations and their captions.",
+    "zh-HK": "研讀兩幅插圖及圖說。",
+    "zh-CN": "研读两幅插图及图说。"
+  },
+  "bookMatch": {
+    "en": "Link this to an essay",
+    "zh-HK": "以此撰寫論述",
+    "zh-CN": "以此撰写论述"
+  },
+  "bookIndexed": {
+    "en": "Relative change from the first observation",
+    "zh-HK": "相對首次觀測的變化",
+    "zh-CN": "相对首次观测的变化"
+  },
+  "bookIndexNote": {
+    "en": "The first year for each place equals 100. An index of 120 means a rise of 20% in that place. Compare rates of change here and actual levels in the table. Only the selected observations are shown.",
+    "zh-HK": "每地首年設為100，指數120表示該地上升20%。在此比較相對變化，實際水平見原表。只列選定觀測年份。",
+    "zh-CN": "每地首年设为100，指数120表示该地上升20%。在此比较相对变化，实际水平见原表。只列选定观测年份。"
+  },
+  "bookSearch": {
+    "en": "Find a chapter study",
+    "zh-HK": "搜尋分題",
+    "zh-CN": "搜寻分题"
+  },
+  "bookKeywords": {
+    "en": "Search by year, name or topic in English or Chinese",
+    "zh-HK": "按年份、人物或主題搜尋，可輸入中英文",
+    "zh-CN": "按年份、人物或主题搜寻，可输入中英文"
+  },
+  "bookExample": {
+    "en": "Try 1919, Locarno or Hong Kong",
+    "zh-HK": "試輸入1919、羅加諾或香港",
+    "zh-CN": "试输入1919、罗加诺或香港"
+  },
+  "bookFound": {
+    "en": "Matching studies",
+    "zh-HK": "符合的分題",
+    "zh-CN": "符合的分题"
+  },
+  "bookReset": {
+    "en": "Clear search",
+    "zh-HK": "清除搜尋",
+    "zh-CN": "清除搜寻"
+  },
+  "bookNothing": {
+    "en": "Try another name or year, or clear the filters to browse the full list.",
+    "zh-HK": "可試其他名稱或年份，或清除篩選瀏覽全部分題。",
+    "zh-CN": "可试其他名称或年份，或清除筛选浏览全部分题。"
+  },
+  "bookExercises": {
+    "en": "Source and data exercises",
+    "zh-HK": "史料及數據練習",
+    "zh-CN": "史料及数据练习"
+  },
+  "bookScope": {
+    "en": "Paper scope",
+    "zh-HK": "考核範圍",
+    "zh-CN": "考核范围"
+  },
+  "bookChoice": {
+    "en": "Study route",
+    "zh-HK": "學習途徑",
+    "zh-CN": "学习途径"
+  },
+  "bookDocuments": {
+    "en": "Compare the evidence",
+    "zh-HK": "比較證據",
+    "zh-CN": "比较证据"
+  },
+  "bookTest": {
+    "en": "Test an interpretation",
+    "zh-HK": "檢驗詮釋",
+    "zh-CN": "检验诠释"
+  },
+  "bookExplain": {
+    "en": "Show a worked explanation",
+    "zh-HK": "查看示範解說",
+    "zh-CN": "查看示范解说"
+  },
+  "bookWeigh": {
+    "en": "Weigh a second explanation",
+    "zh-HK": "衡量另一個解釋",
+    "zh-CN": "衡量另一个解释"
+  },
+  "bookMethod": {
+    "en": "Use one dated detail from each account. Explain how the events are connected, weigh the point below and give a reasoned judgement.",
+    "zh-HK": "從兩則記述各引用一項有年份的細節，解釋事件之間的關係，並考慮下列問題，作出有理據的判斷。",
+    "zh-CN": "从两则记述各引用一项有年份的细节，解释事件之间的关系，并考虑下列问题，作出有理据的判断。"
+  },
+  "bookRecall": {
+    "en": "Before checking, identify a detail that could change your answer.",
+    "zh-HK": "先找出一項可能改變你答案的細節，再核對解說。",
+    "zh-CN": "先找出一项可能改变你答案的细节，再核对解说。"
+  },
+  "bookBack": {
+    "en": "Back to the comparison",
+    "zh-HK": "返回比較",
+    "zh-CN": "返回比较"
+  },
+  "bookCheckSource": {
+    "en": "Review sources",
+    "zh-HK": "重溫資料",
+    "zh-CN": "重温资料"
+  },
+  "bookReturn": {
+    "en": "Return to my answer",
+    "zh-HK": "返回作答",
+    "zh-CN": "返回作答"
+  },
+  "bookDecision": {
+    "en": "Reach a judgement",
+    "zh-HK": "作出判斷",
+    "zh-CN": "作出判断"
+  },
+  "bookPrevious": {
+    "en": "Previous study",
+    "zh-HK": "上一分題",
+    "zh-CN": "上一分题"
+  },
+  "bookNext": {
+    "en": "Next study",
+    "zh-HK": "下一分題",
+    "zh-CN": "下一分题"
+  },
+  "bookViews": {
+    "en": "The dates in the comparison refer to events. Check each caption to see when the image was made. Distinguish the historical evidence from the author’s interpretation.",
+    "zh-HK": "對照欄的年份指事件發生的時間。請查看圖說，核對圖像的製作年代，並分辨史實與作者的詮釋。",
+    "zh-CN": "对照栏的年份指事件发生的时间。请查看图说，核对图像的制作年代，并分辨史实与作者的诠释。"
+  },
+  "bookTip": {
+    "en": "For each two-mark criterion, give one mark for a relevant point and the second for explaining it with evidence. Credit other supported interpretations.",
+    "zh-HK": "每項兩分準則中，提出切題論點得一分，以史實解釋再得一分。接受其他有理據的詮釋。",
+    "zh-CN": "每项两分准则中，提出切题论点得一分，以史实解释再得一分。接受其他有理据的诠释。"
+  },
+  "bookFirstMark": {
+    "en": "Explain how the first event bears on the question.",
+    "zh-HK": "解釋第一件事與問題的關係。",
+    "zh-CN": "解释第一件事与问题的关系。"
+  },
+  "bookSecondMark": {
+    "en": "Explain how the second event bears on the question.",
+    "zh-HK": "解釋第二件事與問題的關係。",
+    "zh-CN": "解释第二件事与问题的关系。"
+  },
+  "bookLinkMark": {
+    "en": "Explain a connection or difference between the two events.",
+    "zh-HK": "解釋兩件事的聯繫或分別。",
+    "zh-CN": "解释两件事的联系或分别。"
+  },
+  "bookVerdictMark": {
+    "en": "Weigh an alternative explanation and justify your judgement.",
+    "zh-HK": "衡量另一種解釋，並說明判斷的理據。",
+    "zh-CN": "衡量另一种解释，并说明判断的理据。"
+  },
+  "seniorNav": {
+    "en": "S4–S6",
+    "zh-HK": "中四至中六",
+    "zh-CN": "中四至中六"
+  },
+  "seniorTitle": {
+    "en": "HKDSE History • S4–S6",
+    "zh-HK": "高中歷史科・中四至中六",
+    "zh-CN": "高中历史科・中四至中六"
+  },
+  "seniorIntro": {
+    "en": "Start with the making of the modern world, then study twentieth-century Asia and international conflict and cooperation. The 20 chapters follow the curriculum guide, pages 8–14. The year groups suggest a reading order.",
+    "zh-HK": "由現代世界的形成開始，研習二十世紀亞洲發展及國際衝突與合作。20章按課程指引第8至14頁編排，年級為建議閱讀次序。",
+    "zh-CN": "由现代世界的形成开始，研习二十世纪亚洲发展及国际冲突与合作。20章按课程指引第8至14页编排，年级为建议阅读次序。"
+  },
+  "themeA": {
+    "en": "A · Modernisation and transformation in Asia",
+    "zh-HK": "甲・亞洲的現代化與蛻變",
+    "zh-CN": "甲・亚洲的现代化与蜕变"
+  },
+  "themeB": {
+    "en": "B · Conflict and cooperation in the world",
+    "zh-HK": "乙・世界的衝突與協作",
+    "zh-CN": "乙・世界的冲突与协作"
+  },
+  "seniorGuide": {
+    "en": "History Curriculum and Assessment Guide (S4–S6)",
+    "zh-HK": "《歷史科課程及評估指引》（中四至中六）",
+    "zh-CN": "《历史科课程及评估指引》（中四至中六）"
+  },
+  "dbqNav": {
+    "en": "Source papers",
+    "zh-HK": "資料題",
+    "zh-CN": "资料题"
+  },
+  "dbqTitle": {
+    "en": "Data-based questions",
+    "zh-HK": "歷史資料題",
+    "zh-CN": "历史资料题"
+  },
+  "dbqIntro": {
+    "en": "Study a picture, a map and a written or numerical source. Build an argument and check your work against a model answer and marking scheme. These original exercises use suggested marks and timings. They are not official HKEAA papers.",
+    "zh-HK": "研讀圖片、地圖及文字或數據資料，建立論點，再參考示例答案和評分準則核對。這些原創練習採用建議分數和時間，並非考評局官方試題。",
+    "zh-CN": "研读图片、地图及文字或数据资料，建立论点，再参考示例答案和评分准则核对。这些原创练习采用建议分数和时间，并非考评局官方试题。"
+  },
+  "dbqNotice": {
+    "en": "Original practice • Suggested marks and time",
+    "zh-HK": "原創練習・建議分數及時間",
+    "zh-CN": "原创练习・建议分数及时间"
+  },
+  "dbqGo": {
+    "en": "Attempt the data-based question",
+    "zh-HK": "作答資料題",
+    "zh-CN": "作答资料题"
+  },
+  "dbqLink": {
+    "en": "Practise with sources",
+    "zh-HK": "資料題練習",
+    "zh-CN": "资料题练习"
+  },
+  "optionalRead": {
+    "en": "Further reading (optional)",
+    "zh-HK": "延伸閱讀（選讀）",
+    "zh-CN": "延伸阅读（选读）"
+  },
+  "goSenior": {
+    "en": "Explore the senior topic",
+    "zh-HK": "延伸至高中專題",
+    "zh-CN": "延伸至高中专题"
+  },
+  "juniorReview": {
+    "en": "Revisit a junior lesson",
+    "zh-HK": "重溫初中課文",
+    "zh-CN": "重温初中课文"
+  },
+  "seniorStudy": {
+    "en": "Read the senior study",
+    "zh-HK": "閱讀高中專題",
+    "zh-CN": "阅读高中专题"
+  },
+  "dbqMark": {
+    "en": "marks",
+    "zh-HK": "分",
+    "zh-CN": "分"
+  },
+  "dbqTime": {
+    "en": "min",
+    "zh-HK": "分鐘",
+    "zh-CN": "分钟"
+  },
+  "dbqSource": {
+    "en": "Source",
+    "zh-HK": "資料",
+    "zh-CN": "资料"
+  },
+  "dbqMap": {
+    "en": "Study map using modern Natural Earth geography. Place markers are for comparison. They do not show political boundaries.",
+    "zh-HK": "教學示意圖以Natural Earth現代地理資料繪製，地點標記供比較，並不表示政治邊界。",
+    "zh-CN": "教学示意图以Natural Earth现代地理资料绘制，地点标记供比较，并不表示政治边界。"
+  },
+  "dbqRead": {
+    "en": "Read the sources",
+    "zh-HK": "研讀資料",
+    "zh-CN": "研读资料"
+  },
+  "dbqWrite": {
+    "en": "Write your answers",
+    "zh-HK": "撰寫答案",
+    "zh-CN": "撰写答案"
+  },
+  "dbqGuide": {
+    "en": "Cite a precise detail, explain what it suggests and consider what the source cannot establish. Use your own knowledge where asked.",
+    "zh-HK": "引述具體細節，解釋推論並考慮資料的局限。按題目要求運用所學知識。",
+    "zh-CN": "引述具体细节，解释推论并考虑资料的局限。按题目要求运用所学知识。"
+  },
+  "dbqDraft": {
+    "en": "Your response",
+    "zh-HK": "你的答案",
+    "zh-CN": "你的答案"
+  },
+  "dbqPrivacy": {
+    "en": "Answers and marks stay on this page until you leave or reload. Print your responses to keep a copy.",
+    "zh-HK": "答案和自評分數只保留至離開或重新載入本頁。可列印作答以保存副本。",
+    "zh-CN": "答案和自评分数只保留至离开或重新载入本页。可列印作答以保存副本。"
+  },
+  "dbqShow": {
+    "en": "Model answer and marking scheme",
+    "zh-HK": "示例答案及評分準則",
+    "zh-CN": "示例答案及评分准则"
+  },
+  "dbqModel": {
+    "en": "One possible answer",
+    "zh-HK": "參考答案",
+    "zh-CN": "参考答案"
+  },
+  "dbqScheme": {
+    "en": "Marking scheme",
+    "zh-HK": "評分準則",
+    "zh-CN": "评分准则"
+  },
+  "dbqCredit": {
+    "en": "Accept other conclusions supported by evidence. Award each point once. For a two-mark criterion give one for a relevant point and two when evidence and reasoning support it.",
+    "zh-HK": "接受有證據支持的其他結論。同一得分點只計一次。每項兩分準則，提出相關論點得一分，有證據及解釋支持得兩分。",
+    "zh-CN": "接受有证据支持的其他结论。同一得分点只计一次。每项两分准则，提出相关论点得一分，有证据及解释支持得两分。"
+  },
+  "dbqScore": {
+    "en": "Self-assessed total",
+    "zh-HK": "自評總分",
+    "zh-CN": "自评总分"
+  },
+  "dbqPaper": {
+    "en": "Print question paper",
+    "zh-HK": "列印題目",
+    "zh-CN": "列印题目"
+  },
+  "dbqKey": {
+    "en": "Print marking scheme",
+    "zh-HK": "列印評分準則",
+    "zh-CN": "列印评分准则"
+  },
+  "dbqCopy": {
+    "en": "Print my responses",
+    "zh-HK": "列印我的答案",
+    "zh-CN": "列印我的答案"
+  },
+  "dbqZoom": {
+    "en": "Open full-size image",
+    "zh-HK": "查看原大圖片",
+    "zh-CN": "查看原大图片"
+  },
+  "dbqMore": {
+    "en": "More papers",
+    "zh-HK": "更多資料題",
+    "zh-CN": "更多资料题"
+  },
+  "dbqGrade": {
+    "en": "S1–S3 practice",
+    "zh-HK": "中一至中三練習",
+    "zh-CN": "中一至中三练习"
+  },
+  "dbqExtract": {
+    "en": "Document extract and context",
+    "zh-HK": "文獻節錄及背景",
+    "zh-CN": "文献节录及背景"
+  },
+  "dbqPrimary": {
+    "en": "Source summary",
+    "zh-HK": "資料摘要",
+    "zh-CN": "资料摘要"
+  },
+  "dbqHome": {
+    "en": "Work with evidence",
+    "zh-HK": "史料研習",
+    "zh-CN": "史料研习"
+  },
+  "seniorHome": {
+    "en": "Study the S4–S6 syllabus in 20 chapters. Practise with historical sources or write an essay and use the marking scheme to check your argument.",
+    "zh-HK": "透過20章研習高中課程，運用史料作答或撰寫論述，參照評分準則檢視論證。",
+    "zh-CN": "透过20章研习高中课程，运用史料作答或撰写论述，参照评分准则检视论证。"
+  },
+  "dbqDoc": {
+    "en": "Read the source record",
+    "zh-HK": "查閱資料出處",
+    "zh-CN": "查阅资料出处"
+  },
+  "dbqBack": {
+    "en": "Back to sources",
+    "zh-HK": "返回資料",
+    "zh-CN": "返回资料"
+  },
+  "courses": {
+    "en": "Courses",
+    "zh-HK": "課程",
+    "zh-CN": "课程"
+  },
+  "practiceMenu": {
+    "en": "Practice",
+    "zh-HK": "練習",
+    "zh-CN": "练习"
+  },
+  "resourcesMenu": {
+    "en": "Resources",
+    "zh-HK": "資源",
+    "zh-CN": "资源"
+  },
+  "yearHeading": {
+    "en": "Browse by year",
+    "zh-HK": "按年級瀏覽",
+    "zh-CN": "按年级浏览"
+  },
+  "allChapters": {
+    "en": "All chapters",
+    "zh-HK": "所有章節",
+    "zh-CN": "所有章节"
+  },
+  "relatedChapters": {
+    "en": "Related chapters",
+    "zh-HK": "相關章節",
+    "zh-CN": "相关章节"
+  },
+  "filterLanguages": {
+    "en": "中文 / English",
+    "zh-HK": "中文 / English",
+    "zh-CN": "中文 / English"
+  },
+  "browseChapters": {
+    "en": "Chapters",
+    "zh-HK": "章節",
+    "zh-CN": "章节"
+  },
+  "yearPractice": {
+    "en": "Practice and revision",
+    "zh-HK": "練習與溫習",
+    "zh-CN": "练习与复习"
+  },
+  "studyTools": {
+    "en": "Study tools",
+    "zh-HK": "學習工具",
+    "zh-CN": "学习工具"
+  },
+  "courseSearch": {
+    "en": "Search topics and questions",
+    "zh-HK": "搜尋章節、人物及試題",
+    "zh-CN": "搜索章节、人物和试题"
+  },
+  "year-s1": {
+    "en": "The Ancient World",
+    "zh-HK": "古代世界",
+    "zh-CN": "古代世界"
+  },
+  "year-s2": {
+    "en": "The Modern World",
+    "zh-HK": "近代世界",
+    "zh-CN": "近代世界"
+  },
+  "year-s3": {
+    "en": "The World Since 1900",
+    "zh-HK": "當代世界",
+    "zh-CN": "当代世界"
+  },
+  "year-s4": {
+    "en": "Hong Kong and East Asia",
+    "zh-HK": "香港與東亞",
+    "zh-CN": "香港与东亚"
+  },
+  "year-s5": {
+    "en": "Asia and the World Wars",
+    "zh-HK": "亞洲與兩次世界大戰",
+    "zh-CN": "亚洲与两次世界大战"
+  },
+  "year-s6": {
+    "en": "Conflict and Cooperation",
+    "zh-HK": "衝突與合作",
+    "zh-CN": "冲突与合作"
+  },
+  "seniorSequence": {
+    "en": "The order of the HKDSE chapters across S4–S6 is a suggested study plan. Your school may teach them in a different order.",
+    "zh-HK": "中四至中六的章節按建議研習次序排列，學校可按需要調整教學進度。",
+    "zh-CN": "中四至中六的章节按建议研习次序排列，学校可按需要调整教学进度。"
+  },
+  "courseProgress": {
+    "en": "Course navigation",
+    "zh-HK": "課程導覽",
+    "zh-CN": "课程导航"
+  },
+  "s4Intro": {
+    "en": "Trace the making of the modern world and examine political and social change in Hong Kong, China and Japan.",
+    "zh-HK": "追溯現代世界的形成，探究香港、中國及日本的政治與社會變遷。",
+    "zh-CN": "追溯现代世界的形成，探究香港、中国及日本的政治与社会变迁。"
+  },
+  "s5Intro": {
+    "en": "Study Japan’s recovery and Southeast Asian independence, then investigate the origins and consequences of the two world wars.",
+    "zh-HK": "研習日本的復興與東南亞各國的獨立，再探究兩次世界大戰的成因與影響。",
+    "zh-CN": "研习日本的复兴与东南亚各国的独立，再探究两次世界大战的成因与影响。"
+  },
+  "s6Intro": {
+    "en": "Examine conflicts since 1945 and explore how countries worked together on peace, trade, health and the environment.",
+    "zh-HK": "探討1945年以來的衝突，以及各國如何在和平、貿易、衞生和環境方面合作。",
+    "zh-CN": "探讨1945年以来的冲突，以及各国如何在和平、贸易、卫生和环境方面合作。"
+  },
+  "siteTitle": {
+    "en": "Hong Kong World History",
+    "zh-HK": "香港世界歷史",
+    "zh-CN": "香港世界历史"
+  },
+  "siteByline": {
+    "en": "Secondary 1–6",
+    "zh-HK": "中一至中六",
+    "zh-CN": "中一至中六"
+  },
+  "skip": {
+    "en": "Skip to content",
+    "zh-HK": "跳至內容",
+    "zh-CN": "跳至内容"
+  },
+  "navS1": {
+    "en": "S1",
+    "zh-HK": "中一",
+    "zh-CN": "中一"
+  },
+  "navS2": {
+    "en": "S2",
+    "zh-HK": "中二",
+    "zh-CN": "中二"
+  },
+  "navS3": {
+    "en": "S3",
+    "zh-HK": "中三",
+    "zh-CN": "中三"
+  },
+  "navTimeline": {
+    "en": "Timeline",
+    "zh-HK": "年表",
+    "zh-CN": "年表"
+  },
+  "navFigures": {
+    "en": "Figures",
+    "zh-HK": "人物",
+    "zh-CN": "人物"
+  },
+  "navGlossary": {
+    "en": "Glossary",
+    "zh-HK": "詞彙",
+    "zh-CN": "词汇"
+  },
+  "navRevision": {
+    "en": "Revision & Quizzes",
+    "zh-HK": "溫習與自測",
+    "zh-CN": "温习与自测"
+  },
+  "language": {
+    "en": "Language",
+    "zh-HK": "語言",
+    "zh-CN": "语言"
+  },
+  "menu": {
+    "en": "Menu",
+    "zh-HK": "選單",
+    "zh-CN": "选单"
+  },
+  "levels": {
+    "en": "S1–S3",
+    "zh-HK": "中一至中三",
+    "zh-CN": "中一至中三"
+  },
+  "subject": {
+    "en": "World History",
+    "zh-HK": "世界歷史",
+    "zh-CN": "世界历史"
+  },
+  "homeKicker": {
+    "en": "EDB 2019 History Curriculum Guide",
+    "zh-HK": "教育局 2019《歷史科課程指引》",
+    "zh-CN": "教育局 2019《历史科课程指引》"
+  },
+  "homeTitle": {
+    "en": "World History (S1–S6)",
+    "zh-HK": "歷史科（中一至中六）",
+    "zh-CN": "历史科（中一至中六）"
+  },
+  "homeLede": {
+    "en": "Explore the ancient and modern world through maps, photographs and historical sources.",
+    "zh-HK": "從古代文明到現代世界，透過地圖、照片及歷史文獻，探索不同時代的故事。",
+    "zh-CN": "从古代文明到现代世界，透过地图、照片及历史文献，探索不同时代的故事。"
+  },
+  "startS1": {
+    "en": "Start S1 revision",
+    "zh-HK": "開始中一溫習",
+    "zh-CN": "开始中一温习"
+  },
+  "startS2": {
+    "en": "Start S2 revision",
+    "zh-HK": "開始中二溫習",
+    "zh-CN": "开始中二温习"
+  },
+  "startS3": {
+    "en": "Start S3 revision",
+    "zh-HK": "開始中三溫習",
+    "zh-CN": "开始中三温习"
+  },
+  "twelveTopics": {
+    "en": "Twelve curriculum topics",
+    "zh-HK": "十二個課程課題",
+    "zh-CN": "十二个课程课题"
+  },
+  "yearAllocation": {
+    "en": "About 50 lessons a year, or 150 lessons over three years. Suggested periods below follow the 2019 Guide.",
+    "zh-HK": "每年約 50 節，三年共 150 節。下列建議課節依據 2019 年課程指引。",
+    "zh-CN": "每年约 50 节，三年共 150 节。下列建议课节依据 2019 年课程指引。"
+  },
+  "lessons": {
+    "en": "lessons",
+    "zh-HK": "節",
+    "zh-CN": "节"
+  },
+  "suggestedLessons": {
+    "en": "Suggested",
+    "zh-HK": "建議",
+    "zh-CN": "建议"
+  },
+  "outline": {
+    "en": "Curriculum details",
+    "zh-HK": "學習要求與延伸內容",
+    "zh-CN": "学习要求与延伸内容"
+  },
+  "expected": {
+    "en": "Expected learning content",
+    "zh-HK": "預期學習內容",
+    "zh-CN": "预期学习内容"
+  },
+  "extended": {
+    "en": "Extended Part",
+    "zh-HK": "延伸部分",
+    "zh-CN": "延伸部分"
+  },
+  "foundation": {
+    "en": "Foundation Part",
+    "zh-HK": "基礎部分",
+    "zh-CN": "基础部分"
+  },
+  "extendedNote": {
+    "en": "Teachers may decide whether to teach this part, or guide students to learn it themselves, according to progress, ability and interest.",
+    "zh-HK": "教師可按教學進度、學生能力和興趣選擇是否教授，或協助學生自學。",
+    "zh-CN": "教师可按教学进度、学生能力和兴趣选择是否教授，或协助学生自学。"
+  },
+  "comingSoon": {
+    "en": "Coming soon",
+    "zh-HK": "即將推出",
+    "zh-CN": "即将推出"
+  },
+  "available": {
+    "en": "Available",
+    "zh-HK": "已推出",
+    "zh-CN": "已推出"
+  },
+  "print": {
+    "en": "Print study notes",
+    "zh-HK": "列印溫習筆記",
+    "zh-CN": "打印温习笔记"
+  },
+  "studyNotes": {
+    "en": "Study notes",
+    "zh-HK": "溫習筆記",
+    "zh-CN": "温习笔记"
+  },
+  "keyPoints": {
+    "en": "Key points",
+    "zh-HK": "溫習要點",
+    "zh-CN": "温习要点"
+  },
+  "relatedFigures": {
+    "en": "Related figures",
+    "zh-HK": "相關人物",
+    "zh-CN": "相关人物"
+  },
+  "relatedTopics": {
+    "en": "Related topics",
+    "zh-HK": "相關課題",
+    "zh-CN": "相关课题"
+  },
+  "topicQuiz": {
+    "en": "Topic self-check",
+    "zh-HK": "本課題自測",
+    "zh-CN": "本课题自测"
+  },
+  "filterGrade": {
+    "en": "Grade",
+    "zh-HK": "年級",
+    "zh-CN": "年级"
+  },
+  "filterTopic": {
+    "en": "Topic",
+    "zh-HK": "課題",
+    "zh-CN": "课题"
+  },
+  "filterAll": {
+    "en": "All",
+    "zh-HK": "全部",
+    "zh-CN": "全部"
+  },
+  "searchGlossary": {
+    "en": "Search glossary",
+    "zh-HK": "搜尋詞彙",
+    "zh-CN": "搜索词汇"
+  },
+  "searchPeople": {
+    "en": "Search names or deeds",
+    "zh-HK": "搜尋人物或事跡",
+    "zh-CN": "搜寻人物或事迹"
+  },
+  "searchEvents": {
+    "en": "Search events or dates",
+    "zh-HK": "搜尋事件或年份",
+    "zh-CN": "搜寻事件或年份"
+  },
+  "filterHelp": {
+    "en": "Search in English or Chinese",
+    "zh-HK": "可用繁體、簡體或英文搜尋",
+    "zh-CN": "可用繁体、简体或英文搜寻"
+  },
+  "filterClear": {
+    "en": "Clear filters",
+    "zh-HK": "清除篩選",
+    "zh-CN": "清除筛选"
+  },
+  "noResults": {
+    "en": "No matching items.",
+    "zh-HK": "沒有符合的項目。",
+    "zh-CN": "没有符合的项目。"
+  },
+  "checkAnswer": {
+    "en": "Check Answer",
+    "zh-HK": "核對答案",
+    "zh-CN": "核对答案"
+  },
+  "reset": {
+    "en": "Clear choice",
+    "zh-HK": "清除選擇",
+    "zh-CN": "清除选择"
+  },
+  "chooseFirst": {
+    "en": "Choose an option, then check again.",
+    "zh-HK": "請先選擇一個選項，再核對答案。",
+    "zh-CN": "请先选择一个选项，再核对答案。"
+  },
+  "correct": {
+    "en": "✓ Correct.",
+    "zh-HK": "✓ 正確。",
+    "zh-CN": "✓ 正确。"
+  },
+  "incorrect": {
+    "en": "Not quite. Read the explanation below.",
+    "zh-HK": "答錯了，請看下方的題解。",
+    "zh-CN": "答错了，请看下方的题解。"
+  },
+  "seeNotes": {
+    "en": "Back to the related notes",
+    "zh-HK": "返回相關筆記",
+    "zh-CN": "返回相关笔记"
+  },
+  "retryMissed": {
+    "en": "Retry missed questions",
+    "zh-HK": "重做本練習的錯題",
+    "zh-CN": "重做本练习的错题"
+  },
+  "clearProgress": {
+    "en": "Clear quiz results",
+    "zh-HK": "清除答題紀錄",
+    "zh-CN": "清除答题记录"
+  },
+  "progressSummary": {
+    "en": "Quiz progress",
+    "zh-HK": "答題紀錄",
+    "zh-CN": "答题记录"
+  },
+  "answered": {
+    "en": "Answered",
+    "zh-HK": "已作答",
+    "zh-CN": "已作答"
+  },
+  "missed": {
+    "en": "To retry",
+    "zh-HK": "待重溫",
+    "zh-CN": "待重温"
+  },
+  "s1Intro": {
+    "en": "Trace the first civilisations from prehistoric times to the 14th century. Explore how ideas travelled between Europe and Asia, and what early settlements reveal about Hong Kong.",
+    "zh-HK": "從史前時期到14世紀，追溯早期文明的興起，探討歐亞文化交流，並從聚落遺址認識早期香港。",
+    "zh-CN": "从史前时期到14世纪，追溯早期文明的兴起，探讨欧亚文化交流，并从聚落遗址认识早期香港。"
+  },
+  "s2Intro": {
+    "en": "Explore how new ideas and overseas expansion changed Europe from the 15th to the 19th century. Follow the founding of the United States and the growth of colonial Hong Kong.",
+    "zh-HK": "探討15至19世紀的新思潮和海外擴張如何改變歐洲，並追溯美國的建立和香港開埠後的發展。",
+    "zh-CN": "探讨15至19世纪的新思潮和海外扩张如何改变欧洲，并追溯美国的建立和香港开埠后的发展。"
+  },
+  "s3Intro": {
+    "en": "Examine how the world wars and the Cold War reshaped international relations. Explore how countries worked together for peace and how Hong Kong changed in the 20th century.",
+    "zh-HK": "探究兩次世界大戰和冷戰如何改變國際關係，了解各國如何合力維持和平，以及20世紀香港的轉變。",
+    "zh-CN": "探究两次世界大战和冷战如何改变国际关系，了解各国如何合力维持和平，以及20世纪香港的转变。"
+  },
+  "upcomingIntro": {
+    "en": "The official EDB topic titles, suggested periods, enquiry questions and expected learning content are listed below. Full study notes and quizzes are coming soon.",
+    "zh-HK": "以下列出教育局官方課題名稱、建議課節、探究問題及預期學習內容。完整溫習筆記與自測即將推出。",
+    "zh-CN": "以下列出教育局官方课题名称、建议课节、探究问题及预期学习内容。完整温习笔记与自测即将推出。"
+  },
+  "guideLinkEn": {
+    "en": "History Curriculum Guide (Secondary 1–3) (2019), English",
+    "zh-HK": "《歷史科課程指引（中一至中三）》（2019）英文版",
+    "zh-CN": "《历史科课程指引（中一至中三）》（2019）英文版"
+  },
+  "guideLinkZh": {
+    "en": "History Curriculum Guide (Secondary 1–3) (2019), Chinese",
+    "zh-HK": "《歷史科課程指引（中一至中三）》（2019）中文版",
+    "zh-CN": "《历史科课程指引（中一至中三）》（2019）中文版"
+  },
+  "glossaryLink": {
+    "en": "An English–Chinese Glossary of Terms Commonly Used in the Teaching of History",
+    "zh-HK": "《中學歷史科常用英漢辭彙》",
+    "zh-CN": "《中学历史科常用英汉辞汇》"
+  },
+  "footerNote": {
+    "en": "Junior lessons follow the EDB 2019 guide. The senior course follows the History Curriculum and Assessment Guide. Practice questions and marking schemes are original. Maps are schematic.",
+    "zh-HK": "初中課文依據教育局2019年指引，高中依據《歷史科課程及評估指引》。練習及評分準則為原創，地圖屬示意圖。",
+    "zh-CN": "初中课文依据教育局2019年指引，高中依据《历史科课程及评估指引》。练习及评分准则为原创，地图属示意图。"
+  },
+  "notFound": {
+    "en": "Page not found",
+    "zh-HK": "找不到此頁",
+    "zh-CN": "找不到此页"
+  },
+  "backHome": {
+    "en": "Back to home",
+    "zh-HK": "返回首頁",
+    "zh-CN": "返回首页"
+  },
+  "dates": {
+    "en": "Dates",
+    "zh-HK": "年代",
+    "zh-CN": "年代"
+  },
+  "role": {
+    "en": "Role",
+    "zh-HK": "身份",
+    "zh-CN": "身份"
+  },
+  "significance": {
+    "en": "Key deeds and significance",
+    "zh-HK": "重要事蹟與意義",
+    "zh-CN": "重要事迹与意义"
+  },
+  "caseStudy": {
+    "en": "Case study",
+    "zh-HK": "個案研習",
+    "zh-CN": "个案研习"
+  },
+  "allS1Quiz": {
+    "en": "S1 mixed self-check",
+    "zh-HK": "中一綜合自測",
+    "zh-CN": "中一综合自测"
+  },
+  "allS2Quiz": {
+    "en": "S2 mixed self-check",
+    "zh-HK": "中二綜合自測",
+    "zh-CN": "中二综合自测"
+  },
+  "allS3Quiz": {
+    "en": "S3 mixed self-check",
+    "zh-HK": "中三綜合自測",
+    "zh-CN": "中三综合自测"
+  },
+  "revisionIntro": {
+    "en": "Choose a year and topic to find quizzes, source papers and investigations. Quizzes save progress on this device. Use the marking schemes to check written answers.",
+    "zh-HK": "按年級及課題尋找自測、資料題和史料探究。自測進度儲存在本機，書面作答可參考評分準則自行核對。",
+    "zh-CN": "按年级及课题查找自测、资料题和史料探究。自测进度保存在本机，书面作答可参考评分标准自行核对。"
+  },
+  "timelineIntro": {
+    "en": "Explore events from S1 to S6. Open an entry to read the background or follow a link to the chapter. Approximate dates are marked “c.”",
+    "zh-HK": "瀏覽中一至中六的歷史事件。展開條目可閱讀背景或前往相關章節。「約」表示概略年代。",
+    "zh-CN": "浏览中一至中六的历史事件。展开条目可阅读背景或前往相关章节。“约”表示大致年代。"
+  },
+  "figuresIntro": {
+    "en": "Key S1–S3 figures from Topics 1–12. Filter by grade or topic, search in English or Chinese, and hide names to practise recall.",
+    "zh-HK": "中一至中三課題 1 至 12 的主要人物。可按年級或課題篩選，並隱藏姓名作回想練習。",
+    "zh-CN": "中一至中三课题 1 至 12 的主要人物。可按年级或课题筛选，并隐藏姓名作回想练习。"
+  },
+  "glossaryIntro": {
+    "en": "EDB-aligned S1–S3 terms. Search, filter by topic, and hide definitions to practise recall. Dotted terms in lessons open a short explanation.",
+    "zh-HK": "配合教育局辭彙的中一至中三詞語。可搜尋、按課題篩選，並隱藏解釋作回想練習。課題中有點線的詞語可即時查看簡釋。",
+    "zh-CN": "配合教育局辞汇的中一至中三词条。可搜索、按课题筛选，并隐藏解释作回想练习。课题中有点线的词语可即时查看简释。"
+  },
+  "breadcrumbHome": {
+    "en": "Home",
+    "zh-HK": "首頁",
+    "zh-CN": "首页"
+  },
+  "s1": {
+    "en": "S1",
+    "zh-HK": "中一",
+    "zh-CN": "中一"
+  },
+  "s2": {
+    "en": "S2",
+    "zh-HK": "中二",
+    "zh-CN": "中二"
+  },
+  "s3": {
+    "en": "S3",
+    "zh-HK": "中三",
+    "zh-CN": "中三"
+  },
+  "resultCount": {
+    "en": "Items shown",
+    "zh-HK": "顯示項目",
+    "zh-CN": "显示项目"
+  },
+  "termClose": {
+    "en": "Close definition",
+    "zh-HK": "關閉詞語解釋",
+    "zh-CN": "关闭词语解释"
+  },
+  "termFull": {
+    "en": "View full glossary entry",
+    "zh-HK": "查看完整詞條",
+    "zh-CN": "查看完整词条"
+  },
+  "termExample": {
+    "en": "Example",
+    "zh-HK": "例子",
+    "zh-CN": "例子"
+  },
+  "termHint": {
+    "en": "Select a term with a dotted underline to see its meaning and an example.",
+    "zh-HK": "點按有點線的詞語，查看解釋和例子。",
+    "zh-CN": "点按有点线的词语，查看解释和例子。"
+  },
+  "printScope": {
+    "en": "Only the questions shown will print.",
+    "zh-HK": "只列印目前顯示的題目。",
+    "zh-CN": "只打印当前显示的题目。"
+  },
+  "className": {
+    "en": "Class",
+    "zh-HK": "班別",
+    "zh-CN": "班别"
+  },
+  "studentName": {
+    "en": "Name",
+    "zh-HK": "姓名",
+    "zh-CN": "姓名"
+  },
+  "answerSheet": {
+    "en": "Answer key",
+    "zh-HK": "答案及題解",
+    "zh-CN": "答案及题解"
+  },
+  "worksheet": {
+    "en": "Practice sheet",
+    "zh-HK": "練習",
+    "zh-CN": "练习"
+  },
+  "printKey": {
+    "en": "Print answer key",
+    "zh-HK": "列印答案及題解",
+    "zh-CN": "打印答案及题解"
+  },
+  "printWorksheet": {
+    "en": "Print blank quiz",
+    "zh-HK": "列印空白練習",
+    "zh-CN": "打印空白练习"
+  },
+  "viewResults": {
+    "en": "See quiz progress",
+    "zh-HK": "查看答題紀錄",
+    "zh-CN": "查看答题记录"
+  },
+  "nextQuestion": {
+    "en": "Next question",
+    "zh-HK": "下一題",
+    "zh-CN": "下一题"
+  },
+  "wordNote": {
+    "en": "Words and context",
+    "zh-HK": "字詞與背景",
+    "zh-CN": "字词与背景"
+  },
+  "practiceAgain": {
+    "en": "Choose another quiz",
+    "zh-HK": "其他練習",
+    "zh-CN": "其他练习"
+  },
+  "rightAnswer": {
+    "en": "Correct answer",
+    "zh-HK": "正確答案",
+    "zh-CN": "正确答案"
+  },
+  "answerKey": {
+    "en": "Check against the answer",
+    "zh-HK": "參考答案",
+    "zh-CN": "参考答案"
+  },
+  "questions": {
+    "en": "questions",
+    "zh-HK": "題",
+    "zh-CN": "题"
+  },
+  "quizTopics": {
+    "en": "By topic",
+    "zh-HK": "分課題自測",
+    "zh-CN": "分课题自测"
+  },
+  "quizGroups": {
+    "en": "Skill sets",
+    "zh-HK": "技能練習",
+    "zh-CN": "技能练习"
+  },
+  "scriptNeeded": {
+    "en": "Enable JavaScript to save results and retry missed questions.",
+    "zh-HK": "請啟用 JavaScript 以儲存答題紀錄及重做錯題。",
+    "zh-CN": "请启用 JavaScript 以保存答题记录及重做错题。"
+  },
+  "saveWarning": {
+    "en": "This browser can’t save results. You can still check answers on this page.",
+    "zh-HK": "瀏覽器無法儲存紀錄。你仍可在本頁核對答案。",
+    "zh-CN": "浏览器无法保存记录。你仍可在本页核对答案。"
+  },
+  "progressNote": {
+    "en": "Each question counts once, using your latest checked answer. Results stay in this browser and carry across languages.",
+    "zh-HK": "每題只計最後一次核對的答案。紀錄只儲存在這個瀏覽器內，各語言版本共用。",
+    "zh-CN": "每题只计最后一次核对的答案。记录只保存在这个浏览器中，各语言版本共用。"
+  },
+  "correctCount": {
+    "en": "Correct",
+    "zh-HK": "答對",
+    "zh-CN": "答对"
+  },
+  "cancel": {
+    "en": "Cancel",
+    "zh-HK": "取消",
+    "zh-CN": "取消"
+  },
+  "clearYes": {
+    "en": "Clear all results",
+    "zh-HK": "確定清除",
+    "zh-CN": "确定清除"
+  },
+  "clearPrompt": {
+    "en": "Clear all results and missed questions in this browser?",
+    "zh-HK": "確定清除這個瀏覽器內所有答題紀錄和錯題嗎？",
+    "zh-CN": "确定清除这个浏览器内所有答题记录和错题吗？"
+  },
+  "cleared": {
+    "en": "Quiz results cleared from this browser.",
+    "zh-HK": "已清除本機的答題紀錄。",
+    "zh-CN": "已清除本机的答题记录。"
+  },
+  "redoMissed": {
+    "en": "Retry remaining questions",
+    "zh-HK": "重做餘下錯題",
+    "zh-CN": "重做余下错题"
+  },
+  "reviewDone": {
+    "en": "You’ve corrected every question in this review. You can still read the explanations below.",
+    "zh-HK": "已答對本次所有錯題。你仍可在下方查看題解。",
+    "zh-CN": "已答对本次所有错题。你仍可在下方查看题解。"
+  },
+  "noMissed": {
+    "en": "There are no missed questions to retry. Try the S1, S2 or S3 mixed quiz.",
+    "zh-HK": "目前沒有需要重溫的錯題。可試做中一、中二或中三綜合自測。",
+    "zh-CN": "目前没有需要重温的错题。可试做中一、中二或中三综合自测。"
+  },
+  "missedIntro": {
+    "en": "Here are the questions you last missed. After you get one right, its explanation stays here until you leave.",
+    "zh-HK": "這裏集合上次答錯的題目。答對後，題解會保留在本頁。",
+    "zh-CN": "这里集合上次答错的题目。答对后，题解会保留在本页。"
+  },
+  "allMissed": {
+    "en": "Review missed questions",
+    "zh-HK": "錯題重溫",
+    "zh-CN": "错题重温"
+  },
+  "resumeQuiz": {
+    "en": "Go to first unanswered question",
+    "zh-HK": "前往第一道未作答的題目",
+    "zh-CN": "前往第一道未作答的题目"
+  },
+  "forgetLesson": {
+    "en": "Remove last lesson from this device",
+    "zh-HK": "移除上次閱讀紀錄",
+    "zh-CN": "移除上次阅读记录"
+  },
+  "resume": {
+    "en": "Continue studying",
+    "zh-HK": "繼續上次的課題",
+    "zh-CN": "继续上次的课题"
+  },
+  "currentTopic": {
+    "en": "Topic",
+    "zh-HK": "課題",
+    "zh-CN": "课题"
+  },
+  "quizOnly": {
+    "en": "Open quiz separately",
+    "zh-HK": "另開自測頁",
+    "zh-CN": "另开自测页"
+  },
+  "toTop": {
+    "en": "Back to top",
+    "zh-HK": "返回頁首",
+    "zh-CN": "返回页首"
+  },
+  "topicNav": {
+    "en": "Topic navigation",
+    "zh-HK": "課題導覽",
+    "zh-CN": "课题导览"
+  },
+  "nextTopic": {
+    "en": "Next topic",
+    "zh-HK": "下一課題",
+    "zh-CN": "下一课题"
+  },
+  "previousTopic": {
+    "en": "Previous topic",
+    "zh-HK": "上一課題",
+    "zh-CN": "上一课题"
+  },
+  "terms": {
+    "en": "Key terms",
+    "zh-HK": "本課詞彙",
+    "zh-CN": "本课词汇"
+  },
+  "contents": {
+    "en": "In this lesson",
+    "zh-HK": "本課目錄",
+    "zh-CN": "本课目录"
+  },
+  "periodNav": {
+    "en": "Topic guide",
+    "zh-HK": "課題導覽",
+    "zh-CN": "课题导览"
+  },
+  "mapPin": {
+    "en": "Place",
+    "zh-HK": "地點",
+    "zh-CN": "地点"
+  },
+  "mapHint": {
+    "en": "Recall each place, then select a number to check.",
+    "zh-HK": "回想各個地名，再按編號核對。",
+    "zh-CN": "回想各个地名，再按编号核对。"
+  },
+  "mapRestore": {
+    "en": "Show all place names",
+    "zh-HK": "顯示全部地名",
+    "zh-CN": "显示全部地名"
+  },
+  "mapConceal": {
+    "en": "Hide place names",
+    "zh-HK": "隱藏地名",
+    "zh-CN": "隐藏地名"
+  },
+  "atlasTopic": {
+    "en": "View lesson map",
+    "zh-HK": "查看課題地圖",
+    "zh-CN": "查看课题地图"
+  },
+  "atlasTrade": {
+    "en": "Trade routes",
+    "zh-HK": "商路",
+    "zh-CN": "商路"
+  },
+  "atlasRoute": {
+    "en": "Route",
+    "zh-HK": "路線",
+    "zh-CN": "路线"
+  },
+  "atlasRiver": {
+    "en": "River",
+    "zh-HK": "河流",
+    "zh-CN": "河流"
+  },
+  "atlasMove": {
+    "en": "Movement",
+    "zh-HK": "移動方向",
+    "zh-CN": "移动方向"
+  },
+  "atlasTies": {
+    "en": "Links",
+    "zh-HK": "聯繫",
+    "zh-CN": "联系"
+  },
+  "atlasBattle": {
+    "en": "Conflict",
+    "zh-HK": "衝突",
+    "zh-CN": "冲突"
+  },
+  "atlasCapital": {
+    "en": "Capital or centre",
+    "zh-HK": "都城或中心",
+    "zh-CN": "都城或中心"
+  },
+  "atlasPlace": {
+    "en": "Place",
+    "zh-HK": "地點",
+    "zh-CN": "地点"
+  },
+  "atlasNorth": {
+    "en": "N",
+    "zh-HK": "北",
+    "zh-CN": "北"
+  },
+  "atlasStudy": {
+    "en": "Read the related notes",
+    "zh-HK": "閱讀相關筆記",
+    "zh-CN": "阅读相关笔记"
+  },
+  "atlasAnswer": {
+    "en": "Show explanation",
+    "zh-HK": "查看解說",
+    "zh-CN": "查看解说"
+  },
+  "atlasRead": {
+    "en": "Read the map",
+    "zh-HK": "讀圖思考",
+    "zh-CN": "读图思考"
+  },
+  "atlasTitle": {
+    "en": "Explore the maps",
+    "zh-HK": "歷史地圖研習",
+    "zh-CN": "历史地图研习"
+  },
+  "schematicNote": {
+    "en": "This is a schematic study diagram. It marks places and routes relevant to the topic and is not a to-scale map of historical borders.",
+    "zh-HK": "此圖為溫習用示意圖，只標示課題相關的方位與路線，並非按比例繪製的歷史疆界圖。",
+    "zh-CN": "此图为温习用示意图，只标示课题相关的方位与路线，并非按比例绘制的历史疆界图。"
+  },
+  "lessonMap": {
+    "en": "Lesson map",
+    "zh-HK": "課題地圖",
+    "zh-CN": "课题地图"
+  },
+  "pictureStudies": {
+    "en": "Picture studies",
+    "zh-HK": "圖像研習",
+    "zh-CN": "图像研习"
+  },
+  "pictureLead": {
+    "en": "Look at each photograph, read the caption, then open the study question. Credits and licences are listed under each image.",
+    "zh-HK": "先看每張照片和說明，再打開研習問題。每張圖片下方列明照片來源與授權。",
+    "zh-CN": "先看每张照片和说明，再打开研习问题。每张图片下方列明照片来源与授权。"
+  },
+  "studyDiagrams": {
+    "en": "Study diagrams",
+    "zh-HK": "溫習示意圖",
+    "zh-CN": "温习示意图"
+  },
+  "pictureQuizLead": {
+    "en": "Look at each photograph, then choose the statement that the picture can support.",
+    "zh-HK": "先看每張照片，再選出該圖片能夠支持的說法。",
+    "zh-CN": "先看每张照片，再选出该图片能够支持的说法。"
+  },
+  "tryMap": {
+    "en": "Try the self-check",
+    "zh-HK": "試做自測",
+    "zh-CN": "试做自测"
+  },
+  "checkedHint": {
+    "en": "Select one answer, then choose Check Answer.",
+    "zh-HK": "選擇一個答案，再按「核對答案」。",
+    "zh-CN": "选择一个答案，再按「核对答案」。"
+  },
+  "sourcePractice": {
+    "en": "Source study",
+    "zh-HK": "史料研習",
+    "zh-CN": "史料研习"
+  },
+  "sourceReading": {
+    "en": "Study note",
+    "zh-HK": "研習說明",
+    "zh-CN": "研习说明"
+  },
+  "sourceIntro": {
+    "en": "Read each short source extract, then choose the statement that the extract can support.",
+    "zh-HK": "先讀每段簡短史料，再選出該段文字能夠支持的說法。",
+    "zh-CN": "先读每段简短史料，再选出该段文字能够支持的说法。"
+  },
+  "sourceLead": {
+    "en": "Practise reading a short extract and deciding what it can support.",
+    "zh-HK": "練習閱讀簡短史料，判斷它能支持甚麼說法。",
+    "zh-CN": "练习阅读简短史料，判断它能支持什么说法。"
+  },
+  "mapQuizLead": {
+    "en": "Use the schematic maps to locate places, routes and regions.",
+    "zh-HK": "用地圖找出地點、路線和區域。",
+    "zh-CN": "用地图找出地点、路线和区域。"
+  },
+  "mapQuizIntro": {
+    "en": "Check north and the legend first. Historical locations are approximate.",
+    "zh-HK": "先看方位和圖例。歷史地點只標示大概位置。",
+    "zh-CN": "先看方位和图例。历史地点只标示大概位置。"
+  },
+  "causesLead": {
+    "en": "Choose the best explanation of a cause or a consequence.",
+    "zh-HK": "選出對原因或影響最合理的解釋。",
+    "zh-CN": "选出对原因或影响最合理的解释。"
+  },
+  "timelineQuizLead": {
+    "en": "Put events in order, then explain the links between them.",
+    "zh-HK": "先把事件由早到晚排列，再找出事件之間的聯繫。",
+    "zh-CN": "先把事件由早到晚排列，再找出事件之间的联系。"
+  },
+  "timelinePractice": {
+    "en": "Practise chronology",
+    "zh-HK": "時序練習",
+    "zh-CN": "时序练习"
+  },
+  "timelineConnections": {
+    "en": "Terms and people",
+    "zh-HK": "相關詞彙與人物",
+    "zh-CN": "相关词汇与人物"
+  },
+  "timelineOutcome": {
+    "en": "Events and consequences",
+    "zh-HK": "經過與影響",
+    "zh-CN": "经过与影响"
+  },
+  "timelineBackground": {
+    "en": "Background",
+    "zh-HK": "背景",
+    "zh-CN": "背景"
+  },
+  "timelineCollapse": {
+    "en": "Compact view",
+    "zh-HK": "精簡溫習",
+    "zh-CN": "精简温习"
+  },
+  "timelineExpand": {
+    "en": "Expand all",
+    "zh-HK": "詳讀全部",
+    "zh-CN": "详读全部"
+  },
+  "timelineExtension": {
+    "en": "Extension",
+    "zh-HK": "延伸",
+    "zh-CN": "延伸"
+  },
+  "timelineSupplement": {
+    "en": "Supplementary",
+    "zh-HK": "補充",
+    "zh-CN": "补充"
+  },
+  "timelineCore": {
+    "en": "Core",
+    "zh-HK": "重點",
+    "zh-CN": "重点"
+  },
+  "timelineLevel": {
+    "en": "Study focus",
+    "zh-HK": "溫習分類",
+    "zh-CN": "温习分类"
+  },
+  "timelineGuide": {
+    "en": "Use the year and topic filters to narrow the timeline. Core, supplementary and extension labels apply to S1–S3.",
+    "zh-HK": "按年級及課題篩選年表。「重點」、「補充」及「延伸」標籤適用於中一至中三。",
+    "zh-CN": "按年级及课题筛选年表。“重点”、“补充”及“延伸”标签适用于中一至中三。"
+  },
+  "sectionDates": {
+    "en": "Dates and events",
+    "zh-HK": "對照年表",
+    "zh-CN": "对照年表"
+  },
+  "allQuestions": {
+    "en": "Show all questions",
+    "zh-HK": "顯示全部題目",
+    "zh-CN": "显示全部题目"
+  },
+  "studySources": {
+    "en": "Start practice",
+    "zh-HK": "開始研習",
+    "zh-CN": "开始研习"
+  },
+  "hideDates": {
+    "en": "Hide dates",
+    "zh-HK": "隱藏年份",
+    "zh-CN": "隐藏年份"
+  },
+  "showDates": {
+    "en": "Show all dates",
+    "zh-HK": "顯示所有年份",
+    "zh-CN": "显示所有年份"
+  },
+  "showDate": {
+    "en": "Reveal date",
+    "zh-HK": "查看年份",
+    "zh-CN": "查看年份"
+  },
+  "hideNames": {
+    "en": "Hide names",
+    "zh-HK": "隱藏姓名",
+    "zh-CN": "隐藏姓名"
+  },
+  "showNames": {
+    "en": "Show all names",
+    "zh-HK": "顯示所有姓名",
+    "zh-CN": "显示所有姓名"
+  },
+  "showName": {
+    "en": "Reveal name",
+    "zh-HK": "查看姓名",
+    "zh-CN": "查看姓名"
+  },
+  "hideDefinitions": {
+    "en": "Hide definitions",
+    "zh-HK": "隱藏解釋",
+    "zh-CN": "隐藏解释"
+  },
+  "showDefinitions": {
+    "en": "Show all definitions",
+    "zh-HK": "顯示所有解釋",
+    "zh-CN": "显示所有解释"
+  },
+  "showDefinition": {
+    "en": "Reveal definition",
+    "zh-HK": "查看解釋",
+    "zh-CN": "查看解释"
+  },
+  "profile": {
+    "en": "View profile",
+    "zh-HK": "人物詳情",
+    "zh-CN": "人物详情"
+  },
+  "evidenceHint": {
+    "en": "Consider the evidence",
+    "zh-HK": "試想一想",
+    "zh-CN": "试想一想"
+  },
+  "inquiry": {
+    "en": "Source investigation",
+    "zh-HK": "史料探究",
+    "zh-CN": "史料探究"
+  },
+  "draftHint": {
+    "en": "Draft your response here. It disappears when you leave.",
+    "zh-HK": "在此草擬答案，離開網頁後不會保留。",
+    "zh-CN": "在此草拟答案，离开网页后不会保留。"
+  },
+  "model": {
+    "en": "Model response and marking guide",
+    "zh-HK": "參考答案及評分指引",
+    "zh-CN": "参考答案及评分指引"
+  },
+  "rubric": {
+    "en": "Self-assessment · 4 marks",
+    "zh-HK": "自評・共4分",
+    "zh-CN": "自评・共4分"
+  },
+  "claim": {
+    "en": "1 · State a conclusion that answers the question.",
+    "zh-HK": "1分・提出回應題目的結論。",
+    "zh-CN": "1分・提出回应题目的结论。"
+  },
+  "evidence": {
+    "en": "2 · Explain how two specific details support your reasoning (1 each).",
+    "zh-HK": "2分・解釋兩項具體細節如何支持論點（各1分）。",
+    "zh-CN": "2分・解释两项具体细节如何支持论点（各1分）。"
+  },
+  "limits": {
+    "en": "1 · Explain a limitation or an alternative interpretation.",
+    "zh-HK": "1分・解釋一項局限或另一種詮釋。",
+    "zh-CN": "1分・解释一项局限或另一种诠释。"
+  },
+  "collection": {
+    "en": "Study library",
+    "zh-HK": "學習資源庫",
+    "zh-CN": "学习资源库"
+  },
+  "filterLibrary": {
+    "en": "Search by title, place or topic",
+    "zh-HK": "搜尋標題、地點或課題",
+    "zh-CN": "搜寻标题、地点或课题"
+  },
+  "zoomMap": {
+    "en": "Enlarge map",
+    "zh-HK": "放大地圖",
+    "zh-CN": "放大地图"
+  },
+  "progressText": {
+    "en": "Reading progress",
+    "zh-HK": "閱讀進度",
+    "zh-CN": "阅读进度"
+  },
+  "anyTopic": {
+    "en": "All topics",
+    "zh-HK": "全部課題",
+    "zh-CN": "全部课题"
+  },
+  "allItems": {
+    "en": "All resources",
+    "zh-HK": "全部資源",
+    "zh-CN": "全部资源"
+  },
+  "closeImage": {
+    "en": "Close image",
+    "zh-HK": "關閉圖片",
+    "zh-CN": "关闭图片"
+  },
+  "evidenceLab": {
+    "en": "Written practice",
+    "zh-HK": "寫作練習",
+    "zh-CN": "写作练习"
+  },
+  "compareYears": {
+    "en": "Compare historical maps",
+    "zh-HK": "比較歷史地圖",
+    "zh-CN": "比较历史地图"
+  },
+  "layerGuide": {
+    "en": "Select a year, then zoom and scroll to inspect the original labels. The maps use different scales and projections. Compare places and boundaries rather than apparent size.",
+    "zh-HK": "選擇年份後放大及捲動，查看原圖標記。各圖的比例尺及投影方法不同，宜比較地名與邊界，避免直接比較圖上面積。",
+    "zh-CN": "选择年份后放大及卷动，查看原图标记。各图的比例尺及投影方法不同，宜比较地名与边界，避免直接比较图上面积。"
+  },
+  "simKicker": {
+    "en": "Interactive map",
+    "zh-HK": "互動地圖",
+    "zh-CN": "互动地图"
+  },
+  "simHubTitle": {
+    "en": "Map simulations",
+    "zh-HK": "地圖模擬",
+    "zh-CN": "地图模拟"
+  },
+  "simHubLede": {
+    "en": "Step through 10 S1 map simulations on Natural Earth bases, from early farming and river valleys to Greece, Rome, Islamic expansion, Eurasian routes and early Hong Kong.",
+    "zh-HK": "逐步查看中一10組地圖模擬。底圖採用 Natural Earth 地理資料，涵蓋早期農耕、河谷文明、希臘、羅馬、伊斯蘭擴張、歐亞路線與早期香港。",
+    "zh-CN": "逐步查看中一10组地图模拟。底图采用 Natural Earth 地理资料，涵盖早期农耕、河谷文明、希腊、罗马、伊斯兰扩张、欧亚路线与早期香港。"
+  },
+  "simHubNote": {
+    "en": "Coasts and rivers follow real geography. Coloured regions show relative extent for teaching, not precise ancient borders.",
+    "zh-HK": "海岸與河流按真實地理繪製。色塊只顯示教學用的相對範圍，並非精確古界。",
+    "zh-CN": "海岸与河流按真实地理绘制。色块只显示教学用的相对范围，并非精确古界。"
+  },
+  "simOpenLesson": {
+    "en": "Open the lesson",
+    "zh-HK": "回到課題",
+    "zh-CN": "回到课题"
+  },
+  "simShowMap": {
+    "en": "Open the map",
+    "zh-HK": "打開地圖",
+    "zh-CN": "打开地图"
+  },
+  "simExpand": {
+    "en": "Expand map",
+    "zh-HK": "放大檢視",
+    "zh-CN": "放大查看"
+  },
+  "simCollapse": {
+    "en": "Exit full view",
+    "zh-HK": "退出放大",
+    "zh-CN": "退出放大"
+  },
+  "simClickHint": {
+    "en": "Select any territory or place for details",
+    "zh-HK": "點按地圖上的地區或地點可查看詳情",
+    "zh-CN": "点按地图上的地区或地点可查看详情"
+  },
+  "simAllHeading": {
+    "en": "All simulations",
+    "zh-HK": "全部模擬一覽",
+    "zh-CN": "全部模拟一览"
+  },
+  "simPlay": {
+    "en": "Play",
+    "zh-HK": "播放",
+    "zh-CN": "播放"
+  },
+  "simPause": {
+    "en": "Pause",
+    "zh-HK": "暫停",
+    "zh-CN": "暂停"
+  },
+  "simPrev": {
+    "en": "Previous",
+    "zh-HK": "上一步",
+    "zh-CN": "上一步"
+  },
+  "simNext": {
+    "en": "Next",
+    "zh-HK": "下一步",
+    "zh-CN": "下一步"
+  },
+  "simReset": {
+    "en": "Reset",
+    "zh-HK": "重設",
+    "zh-CN": "重设"
+  },
+  "simTimeline": {
+    "en": "Timeline",
+    "zh-HK": "年表",
+    "zh-CN": "年表"
+  },
+  "simBalance": {
+    "en": "Balance",
+    "zh-HK": "勢力消長",
+    "zh-CN": "势力消长"
+  },
+  "simBalanceConflict": {
+    "en": "Active forces",
+    "zh-HK": "勢力分布",
+    "zh-CN": "势力分布"
+  },
+  "simBalanceNetwork": {
+    "en": "Network and scope",
+    "zh-HK": "覆蓋與貫通",
+    "zh-CN": "覆盖与贯通"
+  },
+  "simLegendCampaign": {
+    "en": "Campaign",
+    "zh-HK": "軍事進軍",
+    "zh-CN": "军事进军"
+  },
+  "simLegendCanal": {
+    "en": "Canal",
+    "zh-HK": "運河水道",
+    "zh-CN": "运河水道"
+  },
+  "simLegendSea": {
+    "en": "Sea route",
+    "zh-HK": "海上航線",
+    "zh-CN": "海上航线"
+  },
+  "simLegendTrade": {
+    "en": "Trade route",
+    "zh-HK": "商貿路線",
+    "zh-CN": "商贸路线"
+  },
+  "simLegendMigration": {
+    "en": "Migration",
+    "zh-HK": "遷徙",
+    "zh-CN": "迁徙"
+  },
+  "simLegendWall": {
+    "en": "Frontier wall",
+    "zh-HK": "防線",
+    "zh-CN": "防线"
+  },
+  "simLegendDivider": {
+    "en": "Frontline or split",
+    "zh-HK": "對峙分界",
+    "zh-CN": "对峙分界"
+  },
+  "simRemaining": {
+    "en": "{n} regions in play",
+    "zh-HK": "尚有 {n} 個地區",
+    "zh-CN": "尚有 {n} 个地区"
+  },
+  "simUnified": {
+    "en": "One connected pattern",
+    "zh-HK": "已連成一體",
+    "zh-CN": "已连成一体"
+  },
+  "simCapital": {
+    "en": "Place: ",
+    "zh-HK": "地點：",
+    "zh-CN": "地点："
+  },
+  "simAnnexed": {
+    "en": "Changed hands in {year} BCE.",
+    "zh-HK": "公元前 {year} 年易手。",
+    "zh-CN": "公元前 {year} 年易手。"
+  },
+  "simIndependent": {
+    "en": "Still held by its earlier controller at this step.",
+    "zh-HK": "此時仍由原來一方控制。",
+    "zh-CN": "此时仍由原来一方控制。"
+  },
+  "simBeforeWars": {
+    "en": "This was an original base area.",
+    "zh-HK": "此地是原來的根據地。",
+    "zh-CN": "此地是原来的根据地。"
+  },
+  "simAnnexedGenericYear": {
+    "en": "Changed hands around {year}.",
+    "zh-HK": "此地約於{year}易手。",
+    "zh-CN": "此地约于{year}易手。"
+  },
+  "simUnlinkedYet": {
+    "en": "Not yet linked or held at this step.",
+    "zh-HK": "此區域尚未接通或控制。",
+    "zh-CN": "此区域尚未接通或控制。"
+  },
+  "simIndependentGeneric": {
+    "en": "Still held by its earlier controller at this step.",
+    "zh-HK": "此時仍由原來一方控制。",
+    "zh-CN": "此时仍由原来一方控制。"
+  },
+  "simHomeBase": {
+    "en": "This was an original base area.",
+    "zh-HK": "此地是原來的根據地。",
+    "zh-CN": "此地是原来的根据地。"
+  },
+  "simCloseCard": {
+    "en": "Close",
+    "zh-HK": "關閉",
+    "zh-CN": "关闭"
+  },
+  "simRelated": {
+    "en": "Related people",
+    "zh-HK": "相關人物",
+    "zh-CN": "相关人物"
+  },
+  "simHubLink": {
+    "en": "Map simulations",
+    "zh-HK": "地圖模擬",
+    "zh-CN": "地图模拟"
+  },
+  "simSectionTitle": {
+    "en": "Interactive map simulations",
+    "zh-HK": "互動地圖模擬",
+    "zh-CN": "互动地图模拟"
+  },
+  "simAllLink": {
+    "en": "All map simulations",
+    "zh-HK": "全部地圖模擬",
+    "zh-CN": "全部地图模拟"
+  },
+  "simSeeInLesson": {
+    "en": "See this map in the lesson",
+    "zh-HK": "在課文中查看此地圖",
+    "zh-CN": "在课文中查看此地图"
+  },
+  "diagramKicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "diagramHubTitle": {
+    "en": "Interactive diagrams",
+    "zh-HK": "互動示意圖",
+    "zh-CN": "互动示意图"
+  },
+  "diagramHubLede": {
+    "en": "Step through 20 S1 diagrams. Some compare two ways of life or two political systems; others follow a process one card at a time.",
+    "zh-HK": "逐步查看中一20幅示意圖。有的比較兩種生活或兩種政體，有的按步驟逐張說明。",
+    "zh-CN": "逐步查看中一20幅示意图。有的比较两种生活或两种政体，有的按步骤逐张说明。"
+  },
+  "diagramHubNote": {
+    "en": "Each diagram follows the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "每幅圖配合中一課文。點選卡片可閱讀簡短說明。",
+    "zh-CN": "每幅图配合中一课文。点选卡片可阅读简短说明。"
+  },
+  "diagramHubLink": {
+    "en": "Interactive diagrams",
+    "zh-HK": "互動示意圖",
+    "zh-CN": "互动示意图"
+  },
+  "diagramAllHeading": {
+    "en": "All diagrams",
+    "zh-HK": "全部示意圖一覽",
+    "zh-CN": "全部示意图一览"
+  },
+  "diagramLessonLink": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意圖",
+    "zh-CN": "互动示意图"
+  },
+  "diagramModes": {
+    "en": "Diagram modes",
+    "zh-HK": "示意模式",
+    "zh-CN": "示意模式"
+  },
+  "diagramInspect": {
+    "en": "Read the note",
+    "zh-HK": "查看說明",
+    "zh-CN": "查看说明"
+  },
+  "diagramInspectHint": {
+    "en": "Select a part of the diagram",
+    "zh-HK": "點選圖中一方",
+    "zh-CN": "点选图中一方"
+  },
+  "diagramInspectBody": {
+    "en": "Select a card, rank or step in the diagram to read a short note here.",
+    "zh-HK": "點擊或用鍵盤選取圖中的卡片、等級或步驟，這裏會顯示簡短說明。",
+    "zh-CN": "点击或用键盘选取图中的卡片、等级或步骤，这里会显示简短说明。"
+  },
+  "diagramOpenLesson": {
+    "en": "Open the lesson",
+    "zh-HK": "回到課題",
+    "zh-CN": "回到课题"
+  },
+  "diagramShow": {
+    "en": "Open the diagram",
+    "zh-HK": "打開示意圖",
+    "zh-CN": "打开示意图"
+  },
+  "diagramScrollHint": {
+    "en": "On a narrow screen, swipe sideways to see the full diagram.",
+    "zh-HK": "窄螢幕可左右滑動查看全圖。",
+    "zh-CN": "窄屏幕可左右滑动查看全图。"
+  },
+  "diagramSeeInLesson": {
+    "en": "See this diagram in the lesson",
+    "zh-HK": "在課文中查看此圖",
+    "zh-CN": "在课文中查看此图"
+  },
+  "navSimulations": {
+    "en": "Map simulations",
+    "zh-HK": "地圖模擬",
+    "zh-CN": "地图模拟"
+  },
+  "navDiagrams": {
+    "en": "Interactive diagrams",
+    "zh-HK": "互動示意圖",
+    "zh-CN": "互动示意图"
+  }
 }

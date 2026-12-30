@@ -1,0 +1,590 @@
+{
+  "id": "islamic-caliphate-expansion",
+  "grade": "s1",
+  "topicId": "islamic-civilisation-eurasia",
+  "section": "islam-founding",
+  "baseMapId": "middle-east-silk-road",
+  "title": {
+    "en": "Rise and expansion of the caliphates",
+    "zh-HK": "伊斯蘭哈里發國的興起與擴張",
+    "zh-CN": "伊斯兰哈里发国的兴起与扩张"
+  },
+  "subtitle": {
+    "en": "From Mecca and Medina to Spain and Central Asia.",
+    "zh-HK": "由麥加、麥地那到西班牙和中亞。",
+    "zh-CN": "由麦加、麦地那到西班牙和中亚。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise ancient borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確古界。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确古界。"
+  },
+  "balanceMode": "conquest",
+  "homeFactionId": "islam",
+  "openingLabel": {
+    "en": "Arabia",
+    "zh-HK": "阿拉伯半島",
+    "zh-CN": "阿拉伯半岛"
+  },
+  "factions": [
+    {
+      "id": "islam",
+      "name": {
+        "en": "Islamic caliphate",
+        "zh-HK": "伊斯蘭哈里發",
+        "zh-CN": "伊斯兰哈里发"
+      },
+      "color": "#3d6b4f",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "byzantium",
+      "name": {
+        "en": "Byzantium",
+        "zh-HK": "拜占庭",
+        "zh-CN": "拜占庭"
+      },
+      "color": "#0e3d4a",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "persia",
+      "name": {
+        "en": "Sasanian Persia",
+        "zh-HK": "薩珊波斯",
+        "zh-CN": "萨珊波斯"
+      },
+      "color": "#c45c26",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "west",
+      "name": {
+        "en": "Visigothic Spain",
+        "zh-HK": "西哥德西班牙",
+        "zh-CN": "西哥特西班牙"
+      },
+      "color": "#8a6230",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "arabia",
+      "faction": "islam",
+      "name": {
+        "en": "Arabia",
+        "zh-HK": "阿拉伯",
+        "zh-CN": "阿拉伯"
+      },
+      "capitalId": "mecca",
+      "annexedYear": null,
+      "d": "M334.5 544.0L450.9 544.0L450.9 320.0L334.5 320.0Z",
+      "label": {
+        "x": 392.7,
+        "y": 382.7
+      },
+      "labelEn": {
+        "x": 392.7,
+        "y": 382.7
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Islam began in Mecca; the Hijra to Medina in 622 starts the Islamic calendar.",
+        "zh-HK": "伊斯蘭始於麥加；622年遷徙麥地那是伊斯蘭曆的起點。",
+        "zh-CN": "伊斯兰始于麦加；622年迁徙麦地那是伊斯兰历的起点。"
+      }
+    },
+    {
+      "id": "syria",
+      "faction": "byzantium",
+      "name": {
+        "en": "Syria",
+        "zh-HK": "敘利亞",
+        "zh-CN": "叙利亚"
+      },
+      "capitalId": "damascus",
+      "annexedYear": null,
+      "d": "M320.0 304.0L363.6 304.0L363.6 208.0L320.0 208.0Z",
+      "label": {
+        "x": 341.8,
+        "y": 234.9
+      },
+      "labelEn": {
+        "x": 341.8,
+        "y": 234.9
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Damascus later became the Umayyad capital.",
+        "zh-HK": "大馬士革後來成為倭馬亞朝都城。",
+        "zh-CN": "大马士革后来成为倭马亚朝都城。"
+      }
+    },
+    {
+      "id": "persia",
+      "faction": "persia",
+      "name": {
+        "en": "Persia",
+        "zh-HK": "波斯",
+        "zh-CN": "波斯"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M452.4 352.0L523.6 352.0L523.6 192.0L452.4 192.0Z",
+      "label": {
+        "x": 488.0,
+        "y": 214.0
+      },
+      "labelEn": {
+        "x": 488.0,
+        "y": 214.0
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Muslim armies took Sasanian lands in the 7th century.",
+        "zh-HK": "穆斯林軍隊在7世紀取得薩珊土地。",
+        "zh-CN": "穆斯林军队在7世纪取得萨珊土地。"
+      }
+    },
+    {
+      "id": "egypt",
+      "faction": "byzantium",
+      "name": {
+        "en": "Egypt",
+        "zh-HK": "埃及",
+        "zh-CN": "埃及"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M276.4 448.0L327.3 448.0L327.3 304.0L276.4 304.0Z",
+      "label": {
+        "x": 301.9,
+        "y": 326.0
+      },
+      "labelEn": {
+        "x": 301.9,
+        "y": 326.0
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Egypt became a major Islamic province; Cairo rose later.",
+        "zh-HK": "埃及成為重要伊斯蘭行省；開羅其後興起。",
+        "zh-CN": "埃及成为重要伊斯兰行省；开罗其后兴起。"
+      }
+    },
+    {
+      "id": "spain",
+      "faction": "west",
+      "name": {
+        "en": "Spain",
+        "zh-HK": "西班牙",
+        "zh-CN": "西班牙"
+      },
+      "capitalId": "cordoba",
+      "annexedYear": null,
+      "d": "M14.5 224.0L87.3 224.0L87.3 112.0L14.5 112.0Z",
+      "label": {
+        "x": 70,
+        "y": 143.4
+      },
+      "labelEn": {
+        "x": 70,
+        "y": 143.4
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Muslim rule reached Iberia in 711. Córdoba became a famous centre.",
+        "zh-HK": "穆斯林統治在711年到達伊比利亞。科爾多瓦成為著名中心。",
+        "zh-CN": "穆斯林统治在711年到达伊比利亚。科尔多瓦成为著名中心。"
+      }
+    },
+    {
+      "id": "central",
+      "faction": "persia",
+      "name": {
+        "en": "Central Asia",
+        "zh-HK": "中亞",
+        "zh-CN": "中亚"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M523.6 256.0L610.9 256.0L610.9 96.0L523.6 96.0Z",
+      "label": {
+        "x": 567.2,
+        "y": 118.0
+      },
+      "labelEn": {
+        "x": 567.2,
+        "y": 118.0
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Islam later spread into Central Asia along trade routes.",
+        "zh-HK": "伊斯蘭其後沿商路傳入中亞。",
+        "zh-CN": "伊斯兰其后沿商路传入中亚。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "mecca",
+      "faction": "islam",
+      "name": {
+        "en": "Mecca",
+        "zh-HK": "麥加",
+        "zh-CN": "麦加"
+      },
+      "x": 362.4,
+      "y": 457.3,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Birthplace of Muhammad and centre of pilgrimage.",
+        "zh-HK": "穆罕默德出生地，也是朝覲中心。",
+        "zh-CN": "穆罕默德出生地，也是朝觐中心。"
+      },
+      "territoryId": "arabia"
+    },
+    {
+      "id": "medina",
+      "faction": "islam",
+      "name": {
+        "en": "Medina",
+        "zh-HK": "麥地那",
+        "zh-CN": "麦地那"
+      },
+      "x": 360.8,
+      "y": 408.5,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "The Hijra community joined worship with public leadership.",
+        "zh-HK": "遷徙後的社群把崇拜與公共領導結合。",
+        "zh-CN": "迁徙后的社群把崇拜与公共领导结合。"
+      },
+      "territoryId": "arabia"
+    },
+    {
+      "id": "damascus",
+      "faction": "islam",
+      "name": {
+        "en": "Damascus",
+        "zh-HK": "大馬士革",
+        "zh-CN": "大马士革"
+      },
+      "x": 336.7,
+      "y": 264.0,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Umayyad capital after the first conquests.",
+        "zh-HK": "初期征服後的倭馬亞都城。",
+        "zh-CN": "初期征服后的倭马亚都城。"
+      },
+      "territoryId": "syria"
+    },
+    {
+      "id": "cordoba",
+      "faction": "islam",
+      "name": {
+        "en": "Córdoba",
+        "zh-HK": "科爾多瓦",
+        "zh-CN": "科尔多瓦"
+      },
+      "x": 48,
+      "y": 193.8,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "A western Islamic capital famed for learning.",
+        "zh-HK": "以學術聞名的西部伊斯蘭都城。",
+        "zh-CN": "以学术闻名的西部伊斯兰都城。"
+      },
+      "territoryId": "spain"
+    }
+  ],
+  "phases": [
+    {
+      "id": "p0",
+      "year": 622,
+      "yearLabel": {
+        "en": "622",
+        "zh-HK": "622年",
+        "zh-CN": "622年"
+      },
+      "stepLabel": {
+        "en": "Hijra",
+        "zh-HK": "遷徙麥地那",
+        "zh-CN": "迁徙麦地那"
+      },
+      "fallen": null,
+      "label": {
+        "en": "The Hijra and the first community",
+        "zh-HK": "遷徙與最初的穆斯林社群",
+        "zh-CN": "迁徙与最初的穆斯林社群"
+      },
+      "summary": {
+        "en": "Muhammad and his followers moved from Mecca to Medina.",
+        "zh-HK": "穆罕默德與追随者由麥加遷往麥地那。",
+        "zh-CN": "穆罕默德与追随者由麦加迁往麦地那。"
+      },
+      "keyTakeaway": {
+        "en": "The Quran, the Hijra and the Five Pillars are core to the lesson.",
+        "zh-HK": "《古蘭經》、遷徙和五功是本課核心。",
+        "zh-CN": "《古兰经》、迁徙和五功是本课核心。"
+      },
+      "ownership": {
+        "arabia": "islam",
+        "syria": "byzantium",
+        "persia": "persia",
+        "egypt": "byzantium",
+        "spain": "west",
+        "central": "persia"
+      },
+      "arrows": [
+        {
+          "id": "h1",
+          "from": [
+            362.4,
+            457.3
+          ],
+          "to": [
+            360.8,
+            408.5
+          ],
+          "controlPoint": [
+            361.6,
+            420.9
+          ],
+          "label": {
+            "en": "Hijra",
+            "zh-HK": "遷徙",
+            "zh-CN": "迁徙"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "migration"
+        }
+      ],
+      "highlightCapitals": [
+        "mecca",
+        "medina"
+      ],
+      "relatedFigures": [
+        "muhammad"
+      ]
+    },
+    {
+      "id": "p1",
+      "year": 661,
+      "yearLabel": {
+        "en": "632–750",
+        "zh-HK": "632–750年",
+        "zh-CN": "632–750年"
+      },
+      "stepLabel": {
+        "en": "Conquests",
+        "zh-HK": "向外擴張",
+        "zh-CN": "向外扩张"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Caliphs expand beyond Arabia",
+        "zh-HK": "哈里發向阿拉伯以外擴張",
+        "zh-CN": "哈里发向阿拉伯以外扩张"
+      },
+      "summary": {
+        "en": "After 632 Muslim rule spread into Syria, Egypt, Persia and North Africa.",
+        "zh-HK": "632年後穆斯林統治擴至敘利亞、埃及、波斯和北非。",
+        "zh-CN": "632年后穆斯林统治扩至叙利亚、埃及、波斯和北非。"
+      },
+      "keyTakeaway": {
+        "en": "Abu Bakr and Umar belong to the early caliphal leadership.",
+        "zh-HK": "阿布·伯克爾和歐麥爾屬於早期哈里發領導。",
+        "zh-CN": "阿布·伯克尔和欧麦尔属于早期哈里发领导。"
+      },
+      "ownership": {
+        "arabia": "islam",
+        "syria": "islam",
+        "persia": "islam",
+        "egypt": "islam",
+        "spain": "west",
+        "central": "persia"
+      },
+      "arrows": [
+        {
+          "id": "c1",
+          "from": [
+            360.7,
+            408.0
+          ],
+          "to": [
+            336.7,
+            264.0
+          ],
+          "controlPoint": [
+            348.7,
+            320.0
+          ],
+          "label": {
+            "en": "To Syria",
+            "zh-HK": "北上敘利亞",
+            "zh-CN": "北上叙利亚"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "campaign"
+        }
+      ],
+      "highlightCapitals": [
+        "damascus"
+      ],
+      "relatedFigures": [
+        "abu-bakr",
+        "umar"
+      ]
+    },
+    {
+      "id": "p2",
+      "year": 711,
+      "yearLabel": {
+        "en": "711–762",
+        "zh-HK": "711–762年",
+        "zh-CN": "711–762年"
+      },
+      "stepLabel": {
+        "en": "Spain Baghdad",
+        "zh-HK": "西班牙與巴格達",
+        "zh-CN": "西班牙与巴格达"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Iberia and the Abbasid capital",
+        "zh-HK": "伊比利亞與阿拔斯都城",
+        "zh-CN": "伊比利亚与阿拔斯都城"
+      },
+      "summary": {
+        "en": "Muslim rule reached Spain in 711. Baghdad was founded in 762 as the Abbasid capital.",
+        "zh-HK": "穆斯林統治於711年到達西班牙。巴格達於762年建成，成為阿拔斯都城。",
+        "zh-CN": "穆斯林统治于711年到达西班牙。巴格达于762年建成，成为阿拔斯都城。"
+      },
+      "keyTakeaway": {
+        "en": "The caliphate became a wide Afro-Eurasian civilisation.",
+        "zh-HK": "哈里發國成為橫跨亞非歐的文明。",
+        "zh-CN": "哈里发国成为横跨亚非欧的文明。"
+      },
+      "ownership": {
+        "arabia": "islam",
+        "syria": "islam",
+        "persia": "islam",
+        "egypt": "islam",
+        "spain": "islam",
+        "central": "islam"
+      },
+      "arrows": [
+        {
+          "id": "c2",
+          "from": [
+            336.7,
+            264.0
+          ],
+          "to": [
+            37.8,
+            193.6
+          ],
+          "controlPoint": [
+            187.2,
+            200.8
+          ],
+          "label": {
+            "en": "To Spain",
+            "zh-HK": "西至西班牙",
+            "zh-CN": "西至西班牙"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "campaign"
+        },
+        {
+          "id": "c3",
+          "from": [
+            395.6,
+            267.2
+          ],
+          "to": [
+            552.7,
+            160.0
+          ],
+          "controlPoint": [
+            474.2,
+            233.6
+          ],
+          "label": {
+            "en": "To Central Asia",
+            "zh-HK": "東至中亞",
+            "zh-CN": "东至中亚"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": 32
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": 32
+          },
+          "kind": "campaign"
+        }
+      ],
+      "highlightCapitals": [
+        "cordoba"
+      ],
+      "relatedFigures": [
+        "al-mansur",
+        "harun-al-rashid"
+      ]
+    }
+  ]
+}

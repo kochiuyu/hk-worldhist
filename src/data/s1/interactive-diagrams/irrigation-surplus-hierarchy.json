@@ -1,0 +1,374 @@
+{
+  "id": "irrigation-surplus-hierarchy",
+  "grade": "s1",
+  "topicId": "human-needs",
+  "section": "fertile-crescent",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Irrigation, surplus and hierarchy",
+    "zh-HK": "灌溉、餘糧與等級",
+    "zh-CN": "灌溉、余粮与等级"
+  },
+  "subtitle": {
+    "en": "How river farming supported ranked societies.",
+    "zh-HK": "河谷農耕如何支持等級社會。",
+    "zh-CN": "河谷农耕如何支持等级社会。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "river",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 350,
+      "y": 30,
+      "w": 260,
+      "h": 70,
+      "label": {
+        "en": "River flood",
+        "zh-HK": "河流泛濫",
+        "zh-CN": "河流泛滥"
+      },
+      "note": {
+        "en": "Floodwater and silt made farming possible.",
+        "zh-HK": "洪水和淤泥使農耕成為可能。",
+        "zh-CN": "洪水和淤泥使农耕成为可能。"
+      }
+    },
+    {
+      "id": "irrig",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 80,
+      "y": 160,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Irrigation",
+        "zh-HK": "灌溉",
+        "zh-CN": "灌溉"
+      },
+      "note": {
+        "en": "Canals and basins stored and shared water.",
+        "zh-HK": "渠道和水池儲水並分配用水。",
+        "zh-CN": "渠道和水池储水并分配用水。"
+      }
+    },
+    {
+      "id": "surplus",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 640,
+      "y": 160,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Grain surplus",
+        "zh-HK": "餘糧",
+        "zh-CN": "余粮"
+      },
+      "note": {
+        "en": "Extra food freed some people for other work.",
+        "zh-HK": "餘糧讓部分人可以從事其他工作。",
+        "zh-CN": "余粮让部分人可以从事其他工作。"
+      }
+    },
+    {
+      "id": "rank",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 350,
+      "y": 300,
+      "w": 260,
+      "h": 80,
+      "label": {
+        "en": "Social ranks",
+        "zh-HK": "社會等級",
+        "zh-CN": "社会等级"
+      },
+      "note": {
+        "en": "Rulers, priests, scribes, craft workers and farmers.",
+        "zh-HK": "統治者、祭司、書吏、工匠和農民。",
+        "zh-CN": "统治者、祭司、书吏、工匠和农民。"
+      }
+    },
+    {
+      "id": "fc",
+      "kind": "card",
+      "tone": "paper",
+      "x": 80,
+      "y": 430,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Fertile Crescent",
+        "zh-HK": "新月沃土",
+        "zh-CN": "新月沃土"
+      },
+      "note": {
+        "en": "Tigris and Euphrates floods were less regular.",
+        "zh-HK": "兩河泛濫較不規律。",
+        "zh-CN": "两河泛滥较不规律。"
+      }
+    },
+    {
+      "id": "nile",
+      "kind": "card",
+      "tone": "paper",
+      "x": 640,
+      "y": 430,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Nile Valley",
+        "zh-HK": "尼羅河谷",
+        "zh-CN": "尼罗河谷"
+      },
+      "note": {
+        "en": "The Nile flood was more regular and predictable.",
+        "zh-HK": "尼羅河泛濫較有規律、較可預測。",
+        "zh-CN": "尼罗河泛滥较有规律、较可预测。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "river",
+      "to": "irrig",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "river",
+      "to": "surplus",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "irrig",
+      "to": "rank",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "surplus",
+      "to": "rank",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "rank",
+      "to": "fc",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "rank",
+      "to": "nile",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "main",
+      "label": {
+        "en": "Fertile Crescent",
+        "zh-HK": "新月沃土",
+        "zh-CN": "新月沃土"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Water",
+            "zh-HK": "治水",
+            "zh-CN": "治水"
+          },
+          "summary": {
+            "en": "Farmers in the Fertile Crescent managed less predictable floods.",
+            "zh-HK": "新月沃土農民要應付較不規律的泛濫。",
+            "zh-CN": "新月沃土农民要应付较不规律的泛滥。"
+          },
+          "takeaway": {
+            "en": "Irrigation needed organised labour.",
+            "zh-HK": "灌溉需要有組織的勞動。",
+            "zh-CN": "灌溉需要有组织的劳动。"
+          },
+          "visibleNodes": [
+            "river",
+            "irrig",
+            "fc"
+          ],
+          "highlightNodes": [
+            "irrig"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e5"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Ranks",
+            "zh-HK": "等級",
+            "zh-CN": "等级"
+          },
+          "summary": {
+            "en": "Surplus and writing supported kings, priests and scribes.",
+            "zh-HK": "餘糧和文字支持君王、祭司和書吏。",
+            "zh-CN": "余粮和文字支持君王、祭司和书吏。"
+          },
+          "takeaway": {
+            "en": "Hierarchy grew with stored grain and cities.",
+            "zh-HK": "等級隨儲糧和城市而發展。",
+            "zh-CN": "等级随储粮和城市而发展。"
+          },
+          "visibleNodes": [
+            "river",
+            "irrig",
+            "surplus",
+            "rank",
+            "fc"
+          ],
+          "highlightNodes": [
+            "rank"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "highlightEdges": [
+            "e3",
+            "e4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": {
+        "en": "Nile Valley",
+        "zh-HK": "尼羅河谷",
+        "zh-CN": "尼罗河谷"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Nile flood",
+            "zh-HK": "尼羅泛濫",
+            "zh-CN": "尼罗泛滥"
+          },
+          "summary": {
+            "en": "The Nile’s regular flood helped Egyptian farming.",
+            "zh-HK": "尼羅河定期泛濫有助埃及農耕。",
+            "zh-CN": "尼罗河定期泛滥有助埃及农耕。"
+          },
+          "takeaway": {
+            "en": "A predictable flood favoured a united river kingdom.",
+            "zh-HK": "可預測的泛濫有利統一的河谷王國。",
+            "zh-CN": "可预测的泛滥有利统一的河谷王国。"
+          },
+          "visibleNodes": [
+            "river",
+            "irrig",
+            "nile"
+          ],
+          "highlightNodes": [
+            "nile"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e6"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Pharaoh",
+            "zh-HK": "法老",
+            "zh-CN": "法老"
+          },
+          "summary": {
+            "en": "Pharaohs stood at the top of a ranked Nile society.",
+            "zh-HK": "法老位居尼羅河等級社會的頂端。",
+            "zh-CN": "法老位居尼罗河等级社会的顶端。"
+          },
+          "takeaway": {
+            "en": "Compare flood patterns before comparing kings.",
+            "zh-HK": "比較君王之前，先比較泛濫形態。",
+            "zh-CN": "比较君王之前，先比较泛滥形态。"
+          },
+          "visibleNodes": [
+            "river",
+            "irrig",
+            "surplus",
+            "rank",
+            "nile"
+          ],
+          "highlightNodes": [
+            "rank",
+            "nile"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e4"
+          ]
+        }
+      ]
+    }
+  ],
+  "alsoSections": [
+    "nile"
+  ]
+}

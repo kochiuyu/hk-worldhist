@@ -1,0 +1,1758 @@
+---
+import { allFigures, uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import { arrowLabelPos, computeArrowGeometry } from '../lib/sim-geometry';
+import { getSimulationMap } from '../lib/simulations';
+import type {
+  Locale,
+  SimulationArrowKind,
+  SimulationInsetOverlay,
+  SimulationOverlay,
+  SimulationTerritory,
+  SimulationWallOverlay,
+  MapSimulationData,
+} from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  simulation: MapSimulationData;
+  headingLevel?: 'h2' | 'h3';
+}
+
+const { locale, simulation, headingLevel = 'h2' } = Astro.props;
+const map = getSimulationMap(simulation.baseMapId);
+const showPasses = simulation.showPasses ?? false;
+const base = import.meta.env.BASE_URL;
+const Heading = headingLevel;
+const factions = new Map(simulation.factions.map((faction) => [faction.id, faction]));
+const figures = new Map(allFigures.map((figure) => [figure.id, figure]));
+const first = simulation.phases[0];
+const uid = `sim-${simulation.id}`;
+const homeFactionId = simulation.homeFactionId ?? simulation.factions[0]?.id;
+const openingLabel = simulation.openingLabel ?? first.label;
+const balanceMode = simulation.balanceMode ?? 'conflict';
+const startCount = new Set(Object.values(first.ownership)).size;
+const firstRemain = startCount;
+const isQinConquest = false;
+
+const balanceHeading = simulation.balanceTitle?.[locale]
+  ?? (balanceMode === 'network'
+    ? uiText('simBalanceNetwork', locale)
+    : balanceMode === 'conflict'
+      ? uiText('simBalanceConflict', locale)
+      : uiText('simBalance', locale));
+
+const initialBalanceNote = first.balanceNote?.[locale]
+  ?? (firstRemain === 1 && balanceMode === 'conquest'
+    ? (simulation.unifiedNote?.[locale] ?? uiText('simUnified', locale))
+    : uiText('simRemaining', locale).replace('{n}', String(firstRemain)));
+
+const firstOwners = new Set(Object.values(first.ownership));
+const firstSeats = new Map<string, string>();
+for (const faction of simulation.factions) {
+  const owned = simulation.territories.filter((territory) => first.ownership[territory.id] === faction.id);
+  const seat = owned.find((territory) => territory.faction === faction.id) ?? owned[0];
+  if (seat) firstSeats.set(seat.id, faction.id);
+}
+
+const usedArrowKinds = new Set<SimulationArrowKind>();
+for (const phase of simulation.phases) {
+  for (const arrow of phase.arrows) usedArrowKinds.add(arrow.kind ?? 'campaign');
+}
+for (const ov of simulation.overlays ?? []) {
+  if (ov.type === 'inset') {
+    for (const item of ov.items ?? []) {
+      if (item.kind === 'arrow') usedArrowKinds.add(item.arrowKind ?? 'campaign');
+    }
+  }
+}
+const hasWallOverlay = (simulation.overlays ?? []).some((ov) => ov.type === 'wall' && (ov.style ?? 'wall') === 'wall');
+const hasDividerOverlay = (simulation.overlays ?? []).some((ov) => ov.type === 'wall' && ov.style === 'divider');
+
+const legendItems: { key: string; kind: string; label: string }[] = [];
+if (usedArrowKinds.has('campaign')) legendItems.push({ key: 'campaign', kind: 'campaign', label: uiText('simLegendCampaign', locale) });
+if (usedArrowKinds.has('canal')) legendItems.push({ key: 'canal', kind: 'canal', label: uiText('simLegendCanal', locale) });
+if (usedArrowKinds.has('sea')) legendItems.push({ key: 'sea', kind: 'sea', label: uiText('simLegendSea', locale) });
+if (usedArrowKinds.has('trade')) legendItems.push({ key: 'trade', kind: 'trade', label: uiText('simLegendTrade', locale) });
+if (usedArrowKinds.has('migration')) legendItems.push({ key: 'migration', kind: 'migration', label: uiText('simLegendMigration', locale) });
+if (hasWallOverlay) legendItems.push({ key: 'wall', kind: 'wall', label: uiText('simLegendWall', locale) });
+if (hasDividerOverlay) legendItems.push({ key: 'divider', kind: 'divider', label: uiText('simLegendDivider', locale) });
+
+const payload = {
+  locale,
+  simulation,
+  map,
+  balanceMode,
+  isQinConquest,
+  ui: {
+    play: uiText('simPlay', locale),
+    pause: uiText('simPause', locale),
+    remaining: uiText('simRemaining', locale),
+    unified: simulation.unifiedNote?.[locale] ?? uiText('simUnified', locale),
+    capital: uiText('simCapital', locale),
+    annexed: uiText('simAnnexed', locale),
+    annexedGenericYear: uiText('simAnnexedGenericYear', locale),
+    stillIndependent: isQinConquest ? uiText('simIndependent', locale) : uiText('simIndependentGeneric', locale),
+    unlinkedYet: uiText('simUnlinkedYet', locale),
+    close: uiText('simCloseCard', locale),
+    yearUnknown: isQinConquest ? uiText('simBeforeWars', locale) : uiText('simHomeBase', locale),
+  },
+  figures: Object.fromEntries(
+    [...new Set(simulation.phases.flatMap((phase) => phase.relatedFigures ?? []))].map((id) => {
+      const figure = figures.get(id);
+      return [id, figure ? { name: figure.name[locale], href: localeHref(locale, `figures/${id}`, base) } : null];
+    }),
+  ),
+};
+
+function mapLabel<T extends { label: unknown; labelEn?: unknown }>(item: T, loc: typeof locale) {
+  return loc === 'en' && item.labelEn ? item.labelEn : item.label;
+}
+
+function territoryLabelPos(territory: SimulationTerritory, loc: typeof locale) {
+  return loc === 'en' && territory.labelEn ? territory.labelEn : territory.label;
+}
+
+function territoryDisplayText(territory: SimulationTerritory, ownerId: string, isSeat: boolean, remain: number): string {
+  const owner = factions.get(ownerId)!;
+  if (remain === 1 && isSeat && simulation.unifiedLabel && balanceMode === 'conquest') return owner.name[locale];
+  if (territory.showLabel && territory.name) return territory.name[locale];
+  return '';
+}
+
+function overlayActive(ov: SimulationOverlay, phaseIdx: number) {
+  return !ov.phases || ov.phases.includes(phaseIdx);
+}
+
+function insetLeader(ov: SimulationInsetOverlay) {
+  if (!ov.anchor) return null;
+  const [ax, ay] = ov.anchor;
+  const { x, y, w, h } = ov.box;
+  const corners: [number, number][] = [
+    [x, y],
+    [x + w, y],
+    [x, y + h],
+    [x + w, y + h],
+    [x + w / 2, y],
+    [x + w / 2, y + h],
+    [x, y + h / 2],
+    [x + w, y + h / 2],
+  ];
+  let best = corners[0];
+  let bestD = Infinity;
+  for (const c of corners) {
+    const d = Math.hypot(c[0] - ax, c[1] - ay);
+    if (d < bestD) { bestD = d; best = c; }
+  }
+  return { x1: ax, y1: ay, x2: best[0], y2: best[1] };
+}
+
+function insetArrowHeadScale(ov: SimulationInsetOverlay) {
+  const vb = ov.viewBox.split(/\s+/).map(Number);
+  const vbW = vb[2] || ov.box.w;
+  return Math.max(0.28, Math.min(1, vbW / ov.box.w));
+}
+
+function isDashedKind(kind?: SimulationArrowKind) {
+  return kind === 'sea' || kind === 'trade' || kind === 'migration';
+}
+
+const coast = map.land.coast ?? map.land.d;
+const initialOverlays = (simulation.overlays ?? []).filter((ov) => overlayActive(ov, 0));
+const initialWalls = initialOverlays.filter((ov): ov is SimulationWallOverlay => ov.type === 'wall');
+const initialInsets = initialOverlays.filter((ov): ov is SimulationInsetOverlay => ov.type === 'inset');
+const initialNorthX = Math.min(map.width - 28, map.north.x);
+const initialNorthY = Math.max(32, map.north.y);
+---
+
+<section
+  class="map-sim"
+  id={uid}
+  data-map-sim={simulation.id}
+  data-phase="0"
+  data-home-faction={homeFactionId}
+  style={`--faction-count:${simulation.factions.length};--phase-count:${simulation.phases.length}`}
+  aria-labelledby={`${uid}-title`}
+>
+  <header class="map-sim-head">
+    <div class="map-sim-head-row">
+      <div class="map-sim-head-main">
+        <p class="kicker">{uiText('simKicker', locale)}</p>
+        <Heading id={`${uid}-title`}>{simulation.title[locale]}</Heading>
+        <p class="lede">{simulation.subtitle[locale]}</p>
+      </div>
+      <div class="map-sim-head-actions no-print">
+        <span class="phase-counter" data-phase-counter>{`1 / ${simulation.phases.length}`}</span>
+        <button
+          type="button"
+          class="secondary sim-expand-btn"
+          data-sim-expand
+          aria-expanded="false"
+          data-expand-label={uiText('simExpand', locale)}
+          data-collapse-label={uiText('simCollapse', locale)}
+        >
+          {uiText('simExpand', locale)}
+        </button>
+      </div>
+    </div>
+    <p class="note">{simulation.schematicDisclaimer[locale]}</p>
+  </header>
+
+  <div class="map-sim-layout">
+    <figure class="map-sim-map">
+      <div class="map-sim-svg-wrap">
+      <svg
+        viewBox={map.viewBox}
+        data-mobile-viewbox={map.mobileViewBox ?? '48 8 860 600'}
+        role="img"
+        aria-labelledby={`${uid}-map-title`}
+        aria-describedby={`${uid}-map-desc`}
+      >
+        <title id={`${uid}-map-title`}>{simulation.title[locale]}</title>
+        <desc id={`${uid}-map-desc`}>{map.disclaimer[locale]}</desc>
+        <defs>
+          <pattern id={`${uid}-parchment`} width="22" height="22" patternUnits="userSpaceOnUse">
+            <rect width="22" height="22" fill="#f4efe4"></rect>
+            <circle cx="4" cy="6" r="0.55" fill="#e7dcc6" opacity="0.55"></circle>
+            <circle cx="15" cy="16" r="0.45" fill="#eadfcb" opacity="0.4"></circle>
+          </pattern>
+          <clipPath id={`${uid}-land`}>
+            <path d={map.land.d}></path>
+          </clipPath>
+          <clipPath id={`${uid}-frame`}>
+            <rect width={map.width} height={map.height}></rect>
+          </clipPath>
+        </defs>
+
+        <g class="map-root">
+          <rect class="sea-bg" x="0" y="0" width={map.width} height={map.height} fill={map.sea.fill}></rect>
+          <path class="shallow-outer" d={coast} fill="none" stroke="#e4eef2" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"></path>
+          <path class="shallow" d={coast} fill="none" stroke={map.sea.shallow ?? '#c3d4dc'} stroke-width="11" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d={map.land.d} fill={`url(#${uid}-parchment)`}></path>
+          {map.grid.d && <path d={map.grid.d} fill="none" stroke={map.grid.stroke} stroke-opacity={map.grid.opacity} stroke-width="0.8"></path>}
+
+          <g class:list={['territories', { 'is-unified': firstRemain === 1 && balanceMode === 'conquest' }]} clip-path={`url(#${uid}-land)`}>
+            {simulation.territories.map((territory) => {
+              const owner = first.ownership[territory.id];
+              const faction = factions.get(owner)!;
+              const ariaName = territory.name?.[locale] ?? factions.get(territory.faction)!.name[locale];
+              return (
+                <path
+                  class="territory"
+                  data-territory={territory.id}
+                  data-owner={owner}
+                  d={territory.d}
+                  fill={faction.color}
+                  tabindex="0"
+                  role="button"
+                  aria-label={ariaName}
+                ></path>
+              );
+            })}
+            {simulation.territories.map((territory) => (
+              <path class="territory-ink" data-territory-ink={territory.id} d={territory.d}></path>
+            ))}
+          </g>
+
+          <path class="coast-ink" d={coast} fill="none" stroke={map.land.stroke} stroke-width={map.land.strokeWidth} stroke-linecap="round" stroke-linejoin="round"></path>
+
+          {(map.lakes ?? []).map((lake) => (
+            <path class="lake" d={lake.d}></path>
+          ))}
+          <g class="lake-labels" aria-hidden="true">
+            {(map.lakes ?? []).filter((lake) => lake.name && lake.label).map((lake) => (
+              <text x={lake.label!.x} y={lake.label!.y + 3} text-anchor="middle" font-size="10">{lake.name![locale]}</text>
+            ))}
+          </g>
+
+          <g class="terrain" clip-path={`url(#${uid}-land)`}>
+            {map.terrain.map((item) => {
+              const baseLbl = mapLabel(item, locale) as { x: number; y: number; angle?: number };
+              const nudge = simulation.terrainLabelOffsets?.[item.id];
+              const lbl = nudge
+                ? { ...baseLbl, x: baseLbl.x + (nudge.dx ?? 0), y: baseLbl.y + (nudge.dy ?? 0) }
+                : baseLbl;
+              return (
+                <>
+                  <path class="ridge" d={item.d}></path>
+                  {item.ticks && <path class="peaks" d={item.ticks}></path>}
+                  {!item.hideLabel && (
+                    <text
+                      x={lbl.x}
+                      y={lbl.y}
+                      font-size={locale === 'en' ? 11 : 13}
+                      transform={lbl.angle ? `rotate(${lbl.angle} ${lbl.x} ${lbl.y})` : undefined}
+                    >{item.name[locale]}</text>
+                  )}
+                </>
+              );
+            })}
+          </g>
+
+          <g class="rivers">
+            <g class="river-paths" clip-path={`url(#${uid}-land)`}>
+              {map.rivers.map((river) => (
+                <>
+                  {(river.segments ?? [{ d: river.d, strokeWidth: 2.4 }]).map((segment) => (
+                    <path class="river-case" d={segment.d} stroke-width={segment.strokeWidth + 1.7}></path>
+                  ))}
+                  {(river.segments ?? [{ d: river.d, strokeWidth: 2.4 }]).map((segment) => (
+                    <path d={segment.d} stroke-width={segment.strokeWidth}></path>
+                  ))}
+                </>
+              ))}
+            </g>
+            <g class="river-labels" aria-hidden="true">
+              {map.rivers.filter((river) => !river.hideLabel).map((river) => {
+                const lbl = mapLabel(river, locale) as { x: number; y: number; angle?: number };
+                return (
+                  <text
+                    x={lbl.x}
+                    y={lbl.y}
+                    font-size={locale === 'en' ? 11 : 13}
+                    transform={lbl.angle ? `rotate(${lbl.angle} ${lbl.x} ${lbl.y})` : undefined}
+                  >{river.name[locale]}</text>
+                );
+              })}
+            </g>
+          </g>
+
+          <g class="waters" aria-hidden="true">
+            {(map.waters ?? []).filter((water) => !water.hideLabel).map((water) => (
+              <text x={water.x} y={water.y} text-anchor="middle" font-size="13">{water.name[locale]}</text>
+            ))}
+          </g>
+
+          <g class="territory-labels" clip-path={`url(#${uid}-frame)`} aria-hidden="true">
+            {simulation.territories.map((territory) => {
+              const ownerId = first.ownership[territory.id];
+              const isSeat = firstSeats.get(territory.id) === ownerId;
+              const text = territoryDisplayText(territory, ownerId, isSeat, firstRemain);
+              const basePos = territoryLabelPos(territory, locale);
+              const showUnified = firstRemain === 1 && isSeat && simulation.unifiedLabel && balanceMode === 'conquest';
+              const lx = showUnified ? simulation.unifiedLabel!.x : basePos.x;
+              const ly = showUnified ? simulation.unifiedLabel!.y : basePos.y;
+              return (
+                <text
+                  class:list={['state-label', { 'is-hidden': !text }]}
+                  data-territory-label={territory.id}
+                  data-label-x={basePos.x}
+                  data-label-y={basePos.y}
+                  x={lx}
+                  y={ly}
+                  text-anchor="middle"
+                  font-size={locale === 'en' ? 19 : 25}
+                >
+                  {text}
+                </text>
+              );
+            })}
+          </g>
+
+          <g class="overlays-walls" data-overlays-walls>
+            {initialWalls.map((wall) => {
+              const styleClass = wall.style === 'divider' ? 'sim-divider' : 'sim-wall';
+              const lp = locale === 'en' && wall.labelPosEn ? wall.labelPosEn : wall.labelPos;
+              return (
+                <g class={styleClass} data-overlay={wall.id}>
+                  <path class="wall-halo" d={wall.d}></path>
+                  <path class="wall-line" d={wall.d}></path>
+                  {wall.label && lp && (
+                    <text x={lp.x} y={lp.y} text-anchor="middle" font-size={locale === 'en' ? 11 : 12}>{wall.label[locale]}</text>
+                  )}
+                </g>
+              );
+            })}
+          </g>
+
+          <g class="passes">
+            {(showPasses ? map.passes : []).map((pass) => {
+              const lbl = mapLabel(pass, locale) as { dx: number; dy: number };
+              return (
+                <g transform={`translate(${pass.x} ${pass.y})`}>
+                  <path d="M-6 5.5 L0 -6.5 L6 5.5 Z"></path>
+                  <text
+                    x={lbl.dx}
+                    y={lbl.dy}
+                    font-size={locale === 'en' ? 11 : 13}
+                    text-anchor={lbl.dx < 0 ? 'end' : lbl.dx > 0 ? 'start' : 'middle'}
+                  >{pass.name[locale]}</text>
+                </g>
+              );
+            })}
+          </g>
+
+          <g class="arrows" data-arrows>
+            {first.arrows.map((arrow) => {
+              const kind = arrow.kind ?? 'campaign';
+              const geom = computeArrowGeometry(arrow);
+              const lpos = arrowLabelPos(arrow, locale);
+              const dashed = isDashedKind(kind);
+              return (
+                <g
+                  class:list={['campaign-arrow', `kind-${kind}`, { 'is-canal': kind === 'canal', 'is-muted': Boolean(arrow.muted) }]}
+                  data-arrow={arrow.id}
+                  data-kind={kind}
+                >
+                  <path class="arrow-halo" d={geom.haloPath}></path>
+                  {dashed
+                    ? <path class="arrow-dash" d={geom.haloPath}></path>
+                    : <path class="arrow-stem" d={geom.stemPath}></path>}
+                  <path class="arrow-head" d={geom.headPath}></path>
+                  {arrow.label[locale] && (
+                    <text
+                      x={lpos.x}
+                      y={lpos.y}
+                      text-anchor="middle"
+                      font-size={locale === 'en' ? 11.5 : 13.5}
+                    >{arrow.label[locale]}</text>
+                  )}
+                </g>
+              );
+            })}
+          </g>
+
+          <g class="capitals">
+            {simulation.capitals.map((capital) => {
+              const lbl = mapLabel(capital, locale) as { dx: number; dy: number };
+              const isDim = Array.isArray(capital.phases) && !capital.phases.includes(0);
+              return (
+                <g
+                  class:list={['capital', { 'is-hot': first.highlightCapitals.includes(capital.id), 'is-dim': isDim }]}
+                  data-capital={capital.id}
+                  transform={`translate(${capital.x} ${capital.y})`}
+                  tabindex={isDim ? -1 : 0}
+                  role="button"
+                  aria-label={`${capital.name[locale]}`}
+                >
+                  <circle r="5.2"></circle>
+                  <text
+                    x={lbl.dx}
+                    y={lbl.dy}
+                    font-size={locale === 'en' ? 11 : 13}
+                    text-anchor={lbl.dx < 0 ? 'end' : lbl.dx > 0 ? 'start' : 'middle'}
+                  >
+                    {capital.name[locale]}
+                  </text>
+                </g>
+              );
+            })}
+          </g>
+
+          <g class="overlays-insets" data-overlays-insets>
+            {initialInsets.map((inset) => {
+              const leader = insetLeader(inset);
+              const headerH = 20;
+              const innerH = inset.box.h - headerH;
+              const headScale = insetArrowHeadScale(inset);
+              return (
+                <g class="sim-inset" data-inset={inset.id}>
+                  {leader && <line class="inset-leader" x1={leader.x1} y1={leader.y1} x2={leader.x2} y2={leader.y2}></line>}
+                  <rect class="inset-frame" x={inset.box.x} y={inset.box.y} width={inset.box.w} height={inset.box.h} rx="3"></rect>
+                  <rect class="inset-header" x={inset.box.x} y={inset.box.y} width={inset.box.w} height={headerH} rx="2"></rect>
+                  <text class="inset-title" x={inset.box.x + inset.box.w / 2} y={inset.box.y + 14} text-anchor="middle" font-size="11">{inset.title[locale]}</text>
+                  <svg class="inset-map" x={inset.box.x + 1} y={inset.box.y + headerH} width={inset.box.w - 2} height={innerH - 1} viewBox={inset.viewBox}>
+                    <rect x="-200" y="-200" width="1400" height="1040" fill={map.sea.fill}></rect>
+                    <path d={coast} fill="none" stroke="#e4eef2" stroke-width={12 * headScale} opacity="0.82"></path>
+                    <path d={map.land.d} fill="#f4efe4"></path>
+                    <path d={coast} fill="none" stroke={map.land.stroke} stroke-width={Math.max(0.5, 0.9 * headScale)}></path>
+                    {(map.lakes ?? []).map((lake) => <path class="lake" d={lake.d}></path>)}
+                    {map.rivers.map((river) => (
+                      <path class="inset-river" d={river.d} stroke-width={Math.max(0.8, 2.2 * headScale)}></path>
+                    ))}
+                    {(inset.items ?? []).filter((it) => it.kind === 'river' && it.d).map((it) => (
+                      <path class="inset-river" d={it.d!} stroke-width={it.strokeWidth ?? Math.max(0.8, 2 * headScale)}></path>
+                    ))}
+                    {(inset.items ?? []).filter((it) => it.kind === 'arrow').map((it) => {
+                      const kind = it.arrowKind ?? 'campaign';
+                      const geom = computeArrowGeometry({
+                        from: it.from ?? [0, 0],
+                        to: it.to ?? [0, 0],
+                        controlPoint: it.controlPoint ?? [0, 0],
+                        waypoints: it.waypoints,
+                        trimStart: false,
+                        trimEnd: false,
+                      }, headScale * 1.1);
+                      return (
+                        <g class:list={['campaign-arrow', `kind-${kind}`, { 'is-canal': kind === 'canal' }]}>
+                          <path class="arrow-halo" d={geom.haloPath} style={`stroke-width: ${(3.0 * headScale).toFixed(2)};`}></path>
+                          {isDashedKind(kind)
+                            ? <path class="arrow-dash" d={geom.haloPath} style={`stroke-width: ${(1.45 * headScale).toFixed(2)}; stroke-dasharray: ${(4.8 * headScale).toFixed(2)} ${(3.0 * headScale).toFixed(2)};`}></path>
+                            : <path class="arrow-stem" d={geom.stemPath}></path>}
+                          <path class="arrow-head" d={geom.headPath}></path>
+                        </g>
+                      );
+                    })}
+                    {(inset.items ?? []).filter((it) => it.kind === 'dot').map((it) => (
+                      <g class:list={['inset-dot', { 'is-hot': Boolean(it.hot) }]} transform={`translate(${it.x ?? 0} ${it.y ?? 0})`}>
+                        <circle r={Math.max(1.25, 3.2 * headScale)} stroke-width={Math.max(0.35, 0.9 * headScale)}></circle>
+                        {it.text && (
+                          <text
+                            class="inset-label"
+                            x={it.dx ?? 0}
+                            y={it.dy ?? -5}
+                            text-anchor={it.anchor ?? 'middle'}
+                            font-size={it.fontSize ?? Math.max(5.5, 10.5 * headScale)}
+                            stroke-width={Math.max(1.2, 2.2 * headScale)}
+                          >{it.text[locale]}</text>
+                        )}
+                      </g>
+                    ))}
+                    {(inset.items ?? []).filter((it) => it.kind === 'label' && it.text).map((it) => (
+                      <text
+                        class="inset-label is-note"
+                        x={it.x ?? 0}
+                        y={it.y ?? 0}
+                        text-anchor={it.anchor ?? 'middle'}
+                        font-size={it.fontSize ?? Math.max(5, 9.5 * headScale)}
+                        stroke-width={Math.max(1.2, 2.2 * headScale)}
+                      >{it.text![locale]}</text>
+                    ))}
+                  </svg>
+                </g>
+              );
+            })}
+          </g>
+
+          <g class="north" data-north-x={initialNorthX} data-north-y={initialNorthY} transform={`translate(${initialNorthX} ${initialNorthY})`} aria-hidden="true">
+            <path d="M0 -11 L-6 9 L0 4.5 L6 9 Z"></path>
+            <text text-anchor="middle" y="-15" font-size="14">{map.north.label[locale]}</text>
+          </g>
+
+          <g class="badge-mark" transform="translate(16 18)">
+            <rect width={locale === 'en' ? 214 : 148} height="26" rx="2"></rect>
+            <text x={locale === 'en' ? 107 : 74} y="18" text-anchor="middle" font-size="13">{map.badge[locale]}</text>
+          </g>
+          <rect class="neatline" x="1.2" y="1.2" width={map.width - 2.4} height={map.height - 2.4}></rect>
+        </g>
+      </svg>
+      </div>
+      <div class="map-sim-meta">
+        {legendItems.length > 0 && (
+          <ul class="sim-legend" aria-hidden="true">
+            {legendItems.map((item) => (
+              <li class={`legend-${item.kind}`}>
+                <span class="legend-swatch"></span>
+                <span>{item.label}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+        <p class="sim-click-hint no-print">{uiText('simClickHint', locale)}</p>
+      </div>
+      <figcaption>{map.disclaimer[locale]}</figcaption>
+    </figure>
+
+    <div class="map-sim-controls no-print">
+      <div class="toolbar">
+        <button type="button" data-sim-play>{uiText('simPlay', locale)}</button>
+        <button type="button" class="secondary" data-sim-prev disabled>{uiText('simPrev', locale)}</button>
+        <button type="button" class="secondary" data-sim-next disabled={simulation.phases.length <= 1}>{uiText('simNext', locale)}</button>
+        <button type="button" class="secondary" data-sim-reset>{uiText('simReset', locale)}</button>
+      </div>
+      <ol class="phase-scrubber" aria-label={uiText('simTimeline', locale)}>
+        {simulation.phases.map((phase, index) => (
+          <li>
+            <button
+              type="button"
+              class:list={['phase-step', { 'is-current': index === 0 }]}
+              data-phase-step={index}
+              aria-current={index === 0 ? 'step' : undefined}
+            >
+              <span class="phase-step-year">{phase.yearLabel[locale]}</span>
+              <span class="phase-step-label">{phase.stepLabel?.[locale] ?? (phase.fallen ? factions.get(phase.fallen)!.name[locale] : openingLabel[locale])}</span>
+            </button>
+          </li>
+        ))}
+      </ol>
+    </div>
+
+    <div class="map-sim-side">
+      <div class="phase-copy" aria-live="polite">
+        <p class="phase-year" data-phase-year>{first.yearLabel[locale]}</p>
+        <h3 data-phase-label>{first.label[locale]}</h3>
+        <p data-phase-summary>{first.summary[locale]}</p>
+        <p class="takeaway" data-phase-takeaway>{first.keyTakeaway[locale]}</p>
+      </div>
+
+      <div class="map-sim-details">
+        <aside class="info-card" data-info-card hidden>
+          <div class="info-card-head">
+            <h3 data-info-title></h3>
+            <button type="button" class="secondary" data-info-close>{uiText('simCloseCard', locale)}</button>
+          </div>
+          <p data-info-body></p>
+        </aside>
+
+        <div class="balance" aria-label={balanceHeading}>
+          <div class="balance-head">
+            <strong>{balanceHeading}</strong>
+            {balanceMode === 'conquest' && <span data-balance-count>{startCount} → {firstRemain}</span>}
+          </div>
+          <ol class="balance-bar">
+            {simulation.factions.map((faction) => {
+              const holdsNow = firstOwners.has(faction.id);
+              const isFallen = !holdsNow && first.fallen === faction.id;
+              const isFuture = !holdsNow && !isFallen;
+              return (
+                <li
+                  data-balance={faction.id}
+                  class:list={[{ 'is-fallen': isFallen, 'is-future': isFuture }]}
+                  style={`--swatch:${faction.color};--ink:${faction.ink}`}
+                >
+                  <span>{faction.name[locale]}</span>
+                </li>
+              );
+            })}
+          </ol>
+          <p class="note" data-balance-note>{initialBalanceNote}</p>
+        </div>
+
+        <div class="related" data-related>
+          <p class="related-label">{uiText('simRelated', locale)}</p>
+          <ul data-related-figures></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="application/json" data-sim-payload set:html={JSON.stringify(payload).replaceAll('<', '\\u003c')}></script>
+</section>
+
+<script>
+  import { arrowLabelPos, computeArrowGeometry, formatHistoricalYear } from '../lib/sim-geometry';
+  import type {
+    Locale,
+    SimulationArrow,
+    SimulationArrowKind,
+    SimulationInsetOverlay,
+    SimulationOverlay,
+    SimulationPoint,
+    SimulationWallOverlay,
+  } from '../lib/types';
+
+  type LocalizedPhase = {
+    id: string;
+    year: number;
+    yearLabel: Record<string, string>;
+    stepLabel?: Record<string, string>;
+    balanceNote?: Record<string, string>;
+    fallen: string | null;
+    label: Record<string, string>;
+    summary: Record<string, string>;
+    keyTakeaway: Record<string, string>;
+    ownership: Record<string, string>;
+    arrows: SimulationArrow[];
+    highlightCapitals: string[];
+    relatedFigures: string[];
+  };
+
+  type Payload = {
+    locale: Locale;
+    balanceMode: 'conquest' | 'conflict' | 'network';
+    isQinConquest: boolean;
+    map: {
+      width: number;
+      height: number;
+      sea: { fill: string; shallow?: string };
+      land: { d: string; coast?: string; stroke: string; strokeWidth: number };
+      lakes?: { id: string; d: string }[];
+      rivers: { id: string; d: string }[];
+      north: { x: number; y: number };
+    };
+    simulation: {
+      id: string;
+      factions: { id: string; name: Record<string, string>; color: string; ink: string }[];
+      territories: {
+        id: string;
+        faction: string;
+        name?: Record<string, string>;
+        capitalId?: string | null;
+        annexedYear: number | null;
+        label: SimulationPoint;
+        labelEn?: SimulationPoint;
+        showLabel?: boolean;
+        note: Record<string, string>;
+      }[];
+      unifiedLabel?: SimulationPoint;
+      homeFactionId?: string;
+      capitals: {
+        id: string;
+        faction: string;
+        territoryId?: string;
+        phases?: number[];
+        name: Record<string, string>;
+        note: Record<string, string>;
+      }[];
+      phases: LocalizedPhase[];
+      overlays?: SimulationOverlay[];
+    };
+    ui: Record<string, string>;
+    figures: Record<string, { name: string; href: string } | null>;
+  };
+
+  function isDashedKind(kind?: SimulationArrowKind) {
+    return kind === 'sea' || kind === 'trade' || kind === 'migration';
+  }
+
+  function insetLeader(ov: SimulationInsetOverlay) {
+    if (!ov.anchor) return null;
+    const [ax, ay] = ov.anchor;
+    const { x, y, w, h } = ov.box;
+    const corners: [number, number][] = [
+      [x, y], [x + w, y], [x, y + h], [x + w, y + h],
+      [x + w / 2, y], [x + w / 2, y + h], [x, y + h / 2], [x + w, y + h / 2],
+    ];
+    let best = corners[0];
+    let bestD = Infinity;
+    for (const c of corners) {
+      const d = Math.hypot(c[0] - ax, c[1] - ay);
+      if (d < bestD) { bestD = d; best = c; }
+    }
+    return { x1: ax, y1: ay, x2: best[0], y2: best[1] };
+  }
+
+  function boot(root: HTMLElement) {
+    const raw = root.querySelector('[data-sim-payload]')?.textContent;
+    if (!raw) return;
+    const payload = JSON.parse(raw) as Payload;
+    const { locale, simulation, map, ui, balanceMode, isQinConquest } = payload;
+    const factions = new Map(simulation.factions.map((faction) => [faction.id, faction]));
+    const territories = new Map(simulation.territories.map((territory) => [territory.id, territory]));
+    const capitals = new Map(simulation.capitals.map((capital) => [capital.id, capital]));
+    const homeFactionId = simulation.homeFactionId ?? simulation.factions[0]?.id;
+    const startCount = new Set(Object.values(simulation.phases[0].ownership)).size;
+    const playBtn = root.querySelector<HTMLButtonElement>('[data-sim-play]')!;
+    const prevBtn = root.querySelector<HTMLButtonElement>('[data-sim-prev]')!;
+    const nextBtn = root.querySelector<HTMLButtonElement>('[data-sim-next]')!;
+    const expandBtn = root.querySelector<HTMLButtonElement>('[data-sim-expand]');
+    const counterEl = root.querySelector<HTMLElement>('[data-phase-counter]');
+    const arrowsGroup = root.querySelector<SVGGElement>('[data-arrows]')!;
+    const wallsGroup = root.querySelector<SVGGElement>('[data-overlays-walls]');
+    const insetsGroup = root.querySelector<SVGGElement>('[data-overlays-insets]');
+    const territoriesGroup = root.querySelector<SVGGElement>('.territories');
+    const svg = root.querySelector('svg')!;
+    const scopeAttr = [...root.attributes, ...svg.attributes]
+      .map((attr) => attr.name)
+      .find((name) => name.startsWith('data-astro-cid-'));
+
+    function svgEl<K extends keyof SVGElementTagNameMap>(name: K) {
+      const node = document.createElementNS('http://www.w3.org/2000/svg', name);
+      if (scopeAttr) node.setAttribute(scopeAttr, '');
+      return node;
+    }
+
+    const fullViewBox = svg.getAttribute('viewBox') || '0 0 960 640';
+    const mobileViewBox = svg.dataset.mobileViewbox || '48 8 860 600';
+    const mobileQuery = matchMedia('(max-width: 28rem)');
+    const badge = svg.querySelector<SVGGElement>('.badge-mark');
+    const neatline = svg.querySelector<SVGRectElement>('.neatline');
+    const north = svg.querySelector<SVGGElement>('.north');
+    const baseNorthX = Number(north?.dataset.northX ?? map.north.x);
+    const baseNorthY = Number(north?.dataset.northY ?? map.north.y);
+
+    function syncViewBox() {
+      const expanded = root.classList.contains('is-expanded');
+      const mobile = mobileQuery.matches && !expanded;
+      const active = mobile ? mobileViewBox : fullViewBox;
+      svg.setAttribute('viewBox', active);
+      const [vx, vy, vw, vh] = active.split(/\s+/).map(Number);
+      badge?.setAttribute('transform', mobile ? `translate(${vx + 14} ${vy + 14})` : 'translate(16 18)');
+      if (neatline) {
+        neatline.setAttribute('x', String(vx + 1.2));
+        neatline.setAttribute('y', String(vy + 1.2));
+        neatline.setAttribute('width', String(vw - 2.4));
+        neatline.setAttribute('height', String(vh - 2.4));
+      }
+      if (north) {
+        const nx = Math.max(vx + 24, Math.min(vx + vw - 24, baseNorthX));
+        const ny = Math.max(vy + 32, Math.min(vy + vh - 16, baseNorthY));
+        north.setAttribute('transform', `translate(${nx} ${ny})`);
+      }
+    }
+
+    function setExpanded(open: boolean) {
+      root.classList.toggle('is-expanded', open);
+      document.documentElement.classList.toggle('has-expanded-sim', open);
+      if (expandBtn) {
+        expandBtn.setAttribute('aria-expanded', String(open));
+        expandBtn.textContent = open
+          ? (expandBtn.dataset.collapseLabel || ui.close)
+          : (expandBtn.dataset.expandLabel || '');
+      }
+      syncViewBox();
+    }
+
+    syncViewBox();
+    mobileQuery.addEventListener('change', syncViewBox);
+
+    let index = 0;
+    let timer: number | undefined;
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const coast = map.land.coast ?? map.land.d;
+
+    function remainingCount(phase: LocalizedPhase) {
+      return new Set(Object.values(phase.ownership)).size;
+    }
+
+    function stopPlay() {
+      if (timer) window.clearInterval(timer);
+      timer = undefined;
+      playBtn.textContent = ui.play;
+      playBtn.setAttribute('aria-pressed', 'false');
+    }
+
+    function renderArrows(phase: LocalizedPhase) {
+      arrowsGroup.replaceChildren();
+      for (const arrow of phase.arrows) {
+        const kind = arrow.kind ?? 'campaign';
+        const geom = computeArrowGeometry(arrow);
+        const lpos = arrowLabelPos(arrow, locale);
+        const group = svgEl('g');
+        const classes = ['campaign-arrow', `kind-${kind}`];
+        if (kind === 'canal') classes.push('is-canal');
+        if (arrow.muted) classes.push('is-muted');
+        group.setAttribute('class', classes.join(' '));
+        group.setAttribute('data-arrow', arrow.id);
+        group.setAttribute('data-kind', kind);
+
+        const halo = svgEl('path');
+        halo.setAttribute('class', 'arrow-halo');
+        halo.setAttribute('d', geom.haloPath);
+        group.append(halo);
+
+        if (isDashedKind(kind)) {
+          const dash = svgEl('path');
+          dash.setAttribute('class', 'arrow-dash');
+          dash.setAttribute('d', geom.haloPath);
+          group.append(dash);
+        } else {
+          const stem = svgEl('path');
+          stem.setAttribute('class', 'arrow-stem');
+          stem.setAttribute('d', geom.stemPath);
+          group.append(stem);
+        }
+
+        const head = svgEl('path');
+        head.setAttribute('class', 'arrow-head');
+        head.setAttribute('d', geom.headPath);
+        group.append(head);
+
+        const textStr = arrow.label[locale];
+        if (textStr) {
+          const text = svgEl('text');
+          text.setAttribute('x', String(lpos.x));
+          text.setAttribute('y', String(lpos.y));
+          text.setAttribute('text-anchor', 'middle');
+          text.setAttribute('font-size', locale === 'en' ? '11.5' : '13.5');
+          text.textContent = textStr;
+          group.append(text);
+        }
+        arrowsGroup.append(group);
+      }
+    }
+
+    function renderOverlays(phaseIdx: number) {
+      const overlays = (simulation.overlays ?? []).filter((ov) => !ov.phases || ov.phases.includes(phaseIdx));
+      if (wallsGroup) {
+        wallsGroup.replaceChildren();
+        for (const ov of overlays) {
+          if (ov.type !== 'wall') continue;
+          const wall = ov as SimulationWallOverlay;
+          const g = svgEl('g');
+          g.setAttribute('class', wall.style === 'divider' ? 'sim-divider' : 'sim-wall');
+          g.setAttribute('data-overlay', wall.id);
+          const halo = svgEl('path');
+          halo.setAttribute('class', 'wall-halo');
+          halo.setAttribute('d', wall.d);
+          const line = svgEl('path');
+          line.setAttribute('class', 'wall-line');
+          line.setAttribute('d', wall.d);
+          g.append(halo, line);
+          const lp = locale === 'en' && wall.labelPosEn ? wall.labelPosEn : wall.labelPos;
+          if (wall.label?.[locale] && lp) {
+            const t = svgEl('text');
+            t.setAttribute('x', String(lp.x));
+            t.setAttribute('y', String(lp.y));
+            t.setAttribute('text-anchor', 'middle');
+            t.setAttribute('font-size', locale === 'en' ? '11' : '12');
+            t.textContent = wall.label[locale];
+            g.append(t);
+          }
+          wallsGroup.append(g);
+        }
+      }
+      if (insetsGroup) {
+        insetsGroup.replaceChildren();
+        for (const ov of overlays) {
+          if (ov.type !== 'inset') continue;
+          const inset = ov as SimulationInsetOverlay;
+          const headerH = 20;
+          const innerH = inset.box.h - headerH;
+          const vb = inset.viewBox.split(/\s+/).map(Number);
+          const headScale = Math.max(0.28, Math.min(1, (vb[2] || inset.box.w) / inset.box.w));
+
+          const g = svgEl('g');
+          g.setAttribute('class', 'sim-inset');
+          g.setAttribute('data-inset', inset.id);
+
+          const leader = insetLeader(inset);
+          if (leader) {
+            const ln = svgEl('line');
+            ln.setAttribute('class', 'inset-leader');
+            ln.setAttribute('x1', String(leader.x1));
+            ln.setAttribute('y1', String(leader.y1));
+            ln.setAttribute('x2', String(leader.x2));
+            ln.setAttribute('y2', String(leader.y2));
+            g.append(ln);
+          }
+
+          const frame = svgEl('rect');
+          frame.setAttribute('class', 'inset-frame');
+          frame.setAttribute('x', String(inset.box.x));
+          frame.setAttribute('y', String(inset.box.y));
+          frame.setAttribute('width', String(inset.box.w));
+          frame.setAttribute('height', String(inset.box.h));
+          frame.setAttribute('rx', '3');
+          g.append(frame);
+
+          const header = svgEl('rect');
+          header.setAttribute('class', 'inset-header');
+          header.setAttribute('x', String(inset.box.x));
+          header.setAttribute('y', String(inset.box.y));
+          header.setAttribute('width', String(inset.box.w));
+          header.setAttribute('height', String(headerH));
+          header.setAttribute('rx', '2');
+          g.append(header);
+
+          const title = svgEl('text');
+          title.setAttribute('class', 'inset-title');
+          title.setAttribute('x', String(inset.box.x + inset.box.w / 2));
+          title.setAttribute('y', String(inset.box.y + 14));
+          title.setAttribute('text-anchor', 'middle');
+          title.setAttribute('font-size', '11');
+          title.textContent = inset.title[locale];
+          g.append(title);
+
+          const sub = svgEl('svg');
+          sub.setAttribute('class', 'inset-map');
+          sub.setAttribute('x', String(inset.box.x + 1));
+          sub.setAttribute('y', String(inset.box.y + headerH));
+          sub.setAttribute('width', String(inset.box.w - 2));
+          sub.setAttribute('height', String(innerH - 1));
+          sub.setAttribute('viewBox', inset.viewBox);
+
+          const sea = svgEl('rect');
+          sea.setAttribute('x', '-200');
+          sea.setAttribute('y', '-200');
+          sea.setAttribute('width', '1400');
+          sea.setAttribute('height', '1040');
+          sea.setAttribute('fill', map.sea.fill);
+          sub.append(sea);
+
+          const sh = svgEl('path');
+          sh.setAttribute('d', coast);
+          sh.setAttribute('fill', 'none');
+          sh.setAttribute('stroke', '#e4eef2');
+          sh.setAttribute('stroke-width', String(12 * headScale));
+          sh.setAttribute('opacity', '0.82');
+          sub.append(sh);
+
+          const land = svgEl('path');
+          land.setAttribute('d', map.land.d);
+          land.setAttribute('fill', '#f4efe4');
+          sub.append(land);
+
+          const cl = svgEl('path');
+          cl.setAttribute('d', coast);
+          cl.setAttribute('fill', 'none');
+          cl.setAttribute('stroke', map.land.stroke);
+          cl.setAttribute('stroke-width', String(Math.max(0.5, 0.9 * headScale)));
+          sub.append(cl);
+
+          for (const lake of map.lakes ?? []) {
+            const lk = svgEl('path');
+            lk.setAttribute('class', 'lake');
+            lk.setAttribute('d', lake.d);
+            sub.append(lk);
+          }
+          for (const river of map.rivers) {
+            const rv = svgEl('path');
+            rv.setAttribute('class', 'inset-river');
+            rv.setAttribute('d', river.d);
+            rv.setAttribute('stroke-width', String(Math.max(0.8, 2.2 * headScale)));
+            sub.append(rv);
+          }
+
+          for (const it of inset.items ?? []) {
+            if (it.kind === 'river' && it.d) {
+              const rv = svgEl('path');
+              rv.setAttribute('class', 'inset-river');
+              rv.setAttribute('d', it.d);
+              rv.setAttribute('stroke-width', String(it.strokeWidth ?? Math.max(0.8, 2 * headScale)));
+              sub.append(rv);
+            }
+          }
+          for (const it of inset.items ?? []) {
+            if (it.kind !== 'arrow') continue;
+            const kind = it.arrowKind ?? 'campaign';
+            const geom = computeArrowGeometry({
+              from: it.from ?? [0, 0],
+              to: it.to ?? [0, 0],
+              controlPoint: it.controlPoint ?? [0, 0],
+              waypoints: it.waypoints,
+              trimStart: false,
+              trimEnd: false,
+            }, headScale * 1.1);
+            const ag = svgEl('g');
+            ag.setAttribute('class', kind === 'canal' ? `campaign-arrow kind-${kind} is-canal` : `campaign-arrow kind-${kind}`);
+            const ah = svgEl('path');
+            ah.setAttribute('class', 'arrow-halo');
+            ah.setAttribute('d', geom.haloPath);
+            ah.setAttribute('style', `stroke-width: ${(3.0 * headScale).toFixed(2)};`);
+            ag.append(ah);
+            if (isDashedKind(kind)) {
+              const ad = svgEl('path');
+              ad.setAttribute('class', 'arrow-dash');
+              ad.setAttribute('d', geom.haloPath);
+              ad.setAttribute('style', `stroke-width: ${(1.45 * headScale).toFixed(2)}; stroke-dasharray: ${(4.8 * headScale).toFixed(2)} ${(3.0 * headScale).toFixed(2)};`);
+              ag.append(ad);
+            } else {
+              const as = svgEl('path');
+              as.setAttribute('class', 'arrow-stem');
+              as.setAttribute('d', geom.stemPath);
+              ag.append(as);
+            }
+            const hd = svgEl('path');
+            hd.setAttribute('class', 'arrow-head');
+            hd.setAttribute('d', geom.headPath);
+            ag.append(hd);
+            sub.append(ag);
+          }
+          for (const it of inset.items ?? []) {
+            if (it.kind !== 'dot') continue;
+            const dg = svgEl('g');
+            dg.setAttribute('class', it.hot ? 'inset-dot is-hot' : 'inset-dot');
+            dg.setAttribute('transform', `translate(${it.x ?? 0} ${it.y ?? 0})`);
+            const cr = svgEl('circle');
+            cr.setAttribute('r', String(Math.max(1.25, 3.2 * headScale)));
+            cr.setAttribute('stroke-width', String(Math.max(0.35, 0.9 * headScale)));
+            dg.append(cr);
+            if (it.text?.[locale]) {
+              const lb = svgEl('text');
+              lb.setAttribute('class', 'inset-label');
+              lb.setAttribute('x', String(it.dx ?? 0));
+              lb.setAttribute('y', String(it.dy ?? -5));
+              lb.setAttribute('text-anchor', it.anchor ?? 'middle');
+              lb.setAttribute('font-size', String(it.fontSize ?? Math.max(5.5, 10.5 * headScale)));
+              lb.setAttribute('stroke-width', String(Math.max(1.2, 2.2 * headScale)));
+              lb.textContent = it.text[locale];
+              dg.append(lb);
+            }
+            sub.append(dg);
+          }
+          for (const it of inset.items ?? []) {
+            if (it.kind !== 'label' || !it.text?.[locale]) continue;
+            const lb = svgEl('text');
+            lb.setAttribute('class', 'inset-label is-note');
+            lb.setAttribute('x', String(it.x ?? 0));
+            lb.setAttribute('y', String(it.y ?? 0));
+            lb.setAttribute('text-anchor', it.anchor ?? 'middle');
+            lb.setAttribute('font-size', String(it.fontSize ?? Math.max(5, 9.5 * headScale)));
+            lb.setAttribute('stroke-width', String(Math.max(1.2, 2.2 * headScale)));
+            lb.textContent = it.text[locale];
+            sub.append(lb);
+          }
+          g.append(sub);
+          insetsGroup.append(g);
+        }
+      }
+    }
+
+    function fillRelated(phase: LocalizedPhase) {
+      const figureList = root.querySelector('[data-related-figures]')!;
+      figureList.replaceChildren();
+      for (const id of phase.relatedFigures ?? []) {
+        const figure = payload.figures[id];
+        if (!figure) continue;
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = figure.href;
+        link.textContent = figure.name;
+        item.append(link);
+        figureList.append(item);
+      }
+      const related = root.querySelector<HTMLElement>('[data-related]')!;
+      related.hidden = figureList.childElementCount === 0;
+    }
+
+    function showCard(title: string, body: string) {
+      const card = root.querySelector<HTMLElement>('[data-info-card]')!;
+      card.hidden = false;
+      card.querySelector('[data-info-title]')!.textContent = title;
+      card.querySelector('[data-info-body]')!.textContent = body;
+    }
+
+    function applyPhase(next: number) {
+      index = Math.max(0, Math.min(simulation.phases.length - 1, next));
+      const phase = simulation.phases[index];
+      const remain = remainingCount(phase);
+      root.dataset.phase = String(index);
+      if (counterEl) counterEl.textContent = `${index + 1} / ${simulation.phases.length}`;
+      root.querySelector('[data-phase-year]')!.textContent = phase.yearLabel[locale];
+      root.querySelector('[data-phase-label]')!.textContent = phase.label[locale];
+      root.querySelector('[data-phase-summary]')!.textContent = phase.summary[locale];
+      root.querySelector('[data-phase-takeaway]')!.textContent = phase.keyTakeaway[locale];
+      prevBtn.disabled = index === 0;
+      nextBtn.disabled = index === simulation.phases.length - 1;
+      territoriesGroup?.classList.toggle('is-unified', remain === 1 && balanceMode === 'conquest');
+
+      const seats = new Map<string, string>();
+      for (const faction of simulation.factions) {
+        const owned = simulation.territories.filter((item) => phase.ownership[item.id] === faction.id);
+        const seat = owned.find((item) => item.faction === faction.id) ?? owned[0];
+        if (seat) seats.set(seat.id, faction.id);
+      }
+
+      for (const territory of simulation.territories) {
+        const ownerId = phase.ownership[territory.id];
+        const owner = factions.get(ownerId)!;
+        const path = root.querySelector<SVGPathElement>(`[data-territory="${territory.id}"]`)!;
+        path.dataset.owner = ownerId;
+        path.setAttribute('fill', owner.color);
+        const label = root.querySelector(`[data-territory-label="${territory.id}"]`);
+        if (label) {
+          const isSeat = seats.get(territory.id) === ownerId;
+          const showUnified = remain === 1 && isSeat && Boolean(simulation.unifiedLabel) && balanceMode === 'conquest';
+          const text = showUnified
+            ? owner.name[locale]
+            : (territory.showLabel && territory.name?.[locale])
+              ? territory.name[locale]
+              : '';
+          label.textContent = text;
+          label.classList.toggle('is-hidden', !text);
+          if (showUnified && simulation.unifiedLabel) {
+            label.setAttribute('x', String(simulation.unifiedLabel.x));
+            label.setAttribute('y', String(simulation.unifiedLabel.y));
+          } else {
+            label.setAttribute('x', label.getAttribute('data-label-x') || label.getAttribute('x') || '0');
+            label.setAttribute('y', label.getAttribute('data-label-y') || label.getAttribute('y') || '0');
+          }
+        }
+      }
+
+      for (const capital of simulation.capitals) {
+        const node = root.querySelector<SVGGElement>(`[data-capital="${capital.id}"]`);
+        if (!node) continue;
+        const isDim = Array.isArray(capital.phases) && !capital.phases.includes(index);
+        node.classList.toggle('is-hot', !isDim && phase.highlightCapitals.includes(capital.id));
+        node.classList.toggle('is-dim', isDim);
+        node.setAttribute('tabindex', isDim ? '-1' : '0');
+      }
+
+      renderArrows(phase);
+      renderOverlays(index);
+
+      const countEl = root.querySelector('[data-balance-count]');
+      if (countEl) countEl.textContent = `${startCount} → ${remain}`;
+      const noteText = phase.balanceNote?.[locale]
+        ?? (remain === 1 && balanceMode === 'conquest'
+          ? ui.unified
+          : ui.remaining.replace('{n}', String(remain)));
+      root.querySelector('[data-balance-note]')!.textContent = noteText;
+
+      for (const faction of simulation.factions) {
+        const item = root.querySelector<HTMLElement>(`[data-balance="${faction.id}"]`)!;
+        const holdsNow = Object.values(phase.ownership).includes(faction.id);
+        const heldEarlier = simulation.phases.slice(0, index + 1).some((p) => Object.values(p.ownership).includes(faction.id));
+        const isFallen = !holdsNow && (heldEarlier || phase.fallen === faction.id);
+        const isFuture = !holdsNow && !isFallen;
+        item.classList.toggle('is-fallen', isFallen);
+        item.classList.toggle('is-future', isFuture);
+        item.style.setProperty('--swatch', faction.color);
+        item.style.setProperty('--ink', faction.ink);
+      }
+
+      root.querySelectorAll<HTMLButtonElement>('[data-phase-step]').forEach((button) => {
+        const current = Number(button.dataset.phaseStep) === index;
+        button.classList.toggle('is-current', current);
+        if (current) button.setAttribute('aria-current', 'step');
+        else button.removeAttribute('aria-current');
+      });
+
+      fillRelated(phase);
+    }
+
+    playBtn.addEventListener('click', () => {
+      if (timer) {
+        stopPlay();
+        return;
+      }
+      if (index >= simulation.phases.length - 1) applyPhase(0);
+      playBtn.textContent = ui.pause;
+      playBtn.setAttribute('aria-pressed', 'true');
+      timer = window.setInterval(() => {
+        if (index >= simulation.phases.length - 1) {
+          stopPlay();
+          return;
+        }
+        applyPhase(index + 1);
+      }, reduceMotion ? 3200 : 2400);
+    });
+    root.addEventListener('map-sim:pause', () => {
+      stopPlay();
+      if (root.classList.contains('is-expanded')) setExpanded(false);
+    });
+    expandBtn?.addEventListener('click', () => {
+      setExpanded(!root.classList.contains('is-expanded'));
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && root.classList.contains('is-expanded')) {
+        event.preventDefault();
+        setExpanded(false);
+        expandBtn?.focus();
+      }
+    });
+    root.addEventListener('keydown', (event) => {
+      const target = event.target as HTMLElement | null;
+      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.tagName === 'SELECT')) return;
+      if (event.key === 'ArrowLeft' && index > 0) {
+        event.preventDefault();
+        stopPlay();
+        applyPhase(index - 1);
+      } else if (event.key === 'ArrowRight' && index < simulation.phases.length - 1) {
+        event.preventDefault();
+        stopPlay();
+        applyPhase(index + 1);
+      }
+    });
+    prevBtn.addEventListener('click', () => { stopPlay(); applyPhase(index - 1); });
+    nextBtn.addEventListener('click', () => { stopPlay(); applyPhase(index + 1); });
+    root.querySelector('[data-sim-reset]')!.addEventListener('click', () => { stopPlay(); applyPhase(0); });
+    root.querySelectorAll<HTMLButtonElement>('[data-phase-step]').forEach((button) => {
+      button.addEventListener('click', () => { stopPlay(); applyPhase(Number(button.dataset.phaseStep)); });
+    });
+    root.querySelector('[data-info-close]')!.addEventListener('click', () => {
+      root.querySelector<HTMLElement>('[data-info-card]')!.hidden = true;
+    });
+
+    function territoryCard(id: string) {
+      const territory = territories.get(id)!;
+      const phase = simulation.phases[index];
+      const ownerId = phase.ownership[id];
+      const owner = factions.get(ownerId)!;
+      const home = factions.get(territory.faction)!;
+      const regionTitle = territory.name?.[locale] ?? home.name[locale];
+      const sep = locale === 'en' ? '. ' : '。';
+      const endStop = locale === 'en' ? '' : '';
+
+      let capText = '';
+      const capital = territory.capitalId === null
+        ? undefined
+        : territory.capitalId
+          ? capitals.get(territory.capitalId)
+          : (isQinConquest ? simulation.capitals.find((item) => item.faction === territory.faction) : undefined);
+      if (capital) capText = `${ui.capital}${capital.name[locale]}${sep}`;
+
+      let statusText = '';
+      if (balanceMode === 'network' && ownerId === 'unlinked') {
+        statusText = ui.unlinkedYet;
+      } else if (territory.annexedYear == null) {
+        statusText = ui.yearUnknown;
+      } else if (isQinConquest) {
+        statusText = (territory.annexedYear <= phase.year && ownerId === homeFactionId && territory.faction !== homeFactionId)
+          ? ui.annexed.replace('{year}', String(Math.abs(territory.annexedYear)))
+          : ui.stillIndependent;
+      } else if (ownerId !== territory.faction) {
+        statusText = ui.annexedGenericYear.replace('{year}', formatHistoricalYear(territory.annexedYear, locale));
+      } else {
+        statusText = ui.stillIndependent;
+      }
+
+      showCard(
+        `${regionTitle} · ${owner.name[locale]}`,
+        `${capText}${statusText} ${territory.note[locale]}${endStop}`.trim(),
+      );
+    }
+
+    function capitalCard(id: string) {
+      const capital = capitals.get(id)!;
+      const faction = factions.get(capital.faction)!;
+      const territory = territories.get(capital.territoryId ?? capital.faction);
+      const body = territory && territory.note[locale] && territory.note[locale] !== capital.note[locale]
+        ? `${capital.note[locale]} ${territory.note[locale]}`
+        : capital.note[locale];
+      showCard(`${capital.name[locale]} · ${faction.name[locale]}`, body);
+    }
+
+    root.querySelectorAll<SVGElement>('[data-territory]').forEach((node) => {
+      node.addEventListener('click', () => territoryCard(node.getAttribute('data-territory')!));
+      node.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          territoryCard(node.getAttribute('data-territory')!);
+        }
+      });
+    });
+    root.querySelectorAll<SVGElement>('[data-capital]').forEach((node) => {
+      node.addEventListener('click', () => capitalCard(node.getAttribute('data-capital')!));
+      node.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          capitalCard(node.getAttribute('data-capital')!);
+        }
+      });
+    });
+
+    applyPhase(0);
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-map-sim]').forEach(boot);
+</script>
+
+<style>
+  .map-sim {
+    margin: 1.4rem 0 2rem;
+    padding: 1rem 1.15rem 1.25rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--brick);
+    border-radius: 3px;
+    box-shadow: 0 1px 3px rgba(26, 24, 20, 0.05);
+  }
+  .map-sim.is-expanded {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    margin: 0;
+    border: 0;
+    border-top: 4px solid var(--brick);
+    border-radius: 0;
+    overflow-y: auto;
+    background: var(--sheet);
+    padding: 0.9rem clamp(0.85rem, 2.5vw, 2rem) 1.5rem;
+    box-shadow: none;
+  }
+  .map-sim.is-expanded .map-sim-head { margin-bottom: 0.45rem; }
+  @media (min-width: 60rem) and (min-height: 44rem) {
+    .map-sim-map svg {
+      max-width: min(100%, 70rem, calc((100vh - 15.5rem) * 1.5));
+      margin-inline: auto;
+    }
+    .map-sim.is-expanded .map-sim-map svg {
+      max-width: min(100%, 84rem, calc((100vh - 11.5rem) * 1.5));
+      margin-inline: auto;
+    }
+  }
+  .map-sim-head { margin-bottom: 0.75rem; }
+  .map-sim-head-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 0.75rem 1rem;
+    flex-wrap: wrap;
+  }
+  .map-sim-head-main { flex: 1 1 18rem; min-width: 0; }
+  .map-sim-head-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+  .phase-counter {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.25rem;
+    padding: 0.2rem 0.65rem;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    color: var(--teal);
+    font-size: 0.88rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .sim-expand-btn {
+    min-height: 44px;
+    padding: 0.35rem 0.8rem;
+    font-size: 0.9rem;
+    font-weight: 650;
+    border-width: 1px;
+  }
+  .map-sim-head h2, .map-sim-head h3 { margin: 0 0 0.25rem; }
+  .map-sim-head .lede { margin: 0.2rem 0; }
+  .map-sim-head .note { margin: 0.25rem 0 0; font-size: 0.88rem; max-width: none; }
+  .map-sim-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .map-sim-map { margin: 0; min-width: 0; }
+  .map-sim-svg-wrap { width: 100%; }
+  .map-sim-map svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #dde7ec;
+    border: 1px solid #b7aa94;
+    border-radius: 2px;
+    box-shadow: 0 2px 10px rgba(26, 24, 20, 0.07);
+  }
+  .map-sim-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.2rem;
+    margin-top: 0.5rem;
+  }
+  .sim-click-hint {
+    margin: 0;
+    margin-inline-start: auto;
+    color: var(--muted);
+    font-size: 0.84rem;
+  }
+  .map-sim-map figcaption { margin-top: 0.28rem; color: var(--muted); font-size: 0.86rem; }
+  .sim-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+  .sim-legend li { display: inline-flex; align-items: center; gap: 0.4rem; }
+  .legend-swatch { display: inline-block; width: 1.5rem; height: 0; border-top: 3px solid #8a241c; }
+  .legend-canal .legend-swatch { border-top-color: #1f6f86; }
+  .legend-sea .legend-swatch { border-top: 2.5px dashed #1b5e8a; }
+  .legend-trade .legend-swatch { border-top: 2.5px dashed #8c5a18; }
+  .legend-migration .legend-swatch { border-top: 2.5px dashed #475675; }
+  .legend-wall .legend-swatch { border-top: 3.5px solid #5c3d28; }
+  .legend-divider .legend-swatch { border-top: 2.5px dashed #334155; }
+  .neatline { fill: none; stroke: #8e8575; stroke-width: 1.4; pointer-events: none; }
+  .territory {
+    fill-opacity: 0.74;
+    stroke: #efe6d4;
+    stroke-width: 1.1;
+    stroke-opacity: 0.65;
+    cursor: pointer;
+    transition: fill 0.55s ease, fill-opacity 0.2s ease;
+  }
+  .territory:hover, .territory:focus-visible { fill-opacity: 0.9; filter: brightness(1.06); }
+  .territory-ink {
+    fill: none;
+    stroke: #2c261e;
+    stroke-width: 0.9;
+    stroke-dasharray: 3.6 2.2;
+    stroke-opacity: 0.82;
+    pointer-events: none;
+    transition: stroke-opacity 0.35s ease;
+  }
+  .territories.is-unified .territory-ink { stroke-opacity: 0.24; }
+  .state-label {
+    font-family: var(--serif);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    fill: #fffdf8;
+    paint-order: stroke;
+    stroke: #2a241c;
+    stroke-width: 3.1px;
+    pointer-events: none;
+  }
+  .state-label.is-hidden { display: none; }
+  .lake, :global(.sim-inset .lake) { fill: #c5d7de; stroke: #7a9aa6; stroke-width: 0.7; }
+  .lake-labels text {
+    font-family: var(--serif);
+    font-style: italic;
+    fill: #3d6270;
+    paint-order: stroke;
+    stroke: #d7e4ea;
+    stroke-width: 2.6px;
+  }
+  .rivers path { fill: none; stroke: #3b7388; stroke-linecap: round; stroke-linejoin: round; }
+  .rivers .river-case { stroke: #d7e6ec; stroke-linecap: round; stroke-linejoin: round; }
+  .river-labels text, .terrain text, .passes text, .capital text, .campaign-arrow text, .north text, .badge-mark text, .waters text,
+  :global(.campaign-arrow text), :global(.sim-wall text), :global(.sim-divider text) {
+    font-family: var(--serif);
+    font-weight: 650;
+    fill: #1a3d4a;
+    paint-order: stroke;
+    stroke: #f7f1e4;
+    stroke-width: 2.7px;
+    stroke-linejoin: round;
+  }
+  .waters text { fill: #4d6d78; font-style: italic; font-weight: 600; letter-spacing: 0.08em; }
+  .terrain .ridge { fill: none; stroke: #c4ae8c; stroke-width: 4.4; stroke-linecap: round; opacity: 0.34; }
+  .terrain .peaks { fill: none; stroke: #8a7050; stroke-width: 0.95; stroke-linecap: round; opacity: 0.72; }
+  .terrain text { fill: #664923; }
+  .passes path { fill: #7a2e24; stroke: #f7f1e4; stroke-width: 1.3; }
+  .capital { cursor: pointer; transition: opacity 0.25s ease; }
+  .capital circle { fill: #7a2e24; stroke: #f7f1e4; stroke-width: 1.6; transition: fill 0.15s ease, stroke 0.15s ease; }
+  .capital.is-hot circle { fill: #a43e30; stroke: #f3e2b8; stroke-width: 2.4; }
+  .capital:hover circle, .capital:focus-visible circle { fill: #c43f2d; stroke: #fffdf8; stroke-width: 2.4; }
+  .capital.is-dim { opacity: 0.22; pointer-events: none; }
+  .capital.is-dim text { display: none; }
+  .capital text { fill: #6d2a22; font-weight: 700; }
+
+  .campaign-arrow.is-muted,
+  :global(.campaign-arrow.is-muted) { opacity: 0.56; }
+  .campaign-arrow.is-muted text,
+  :global(.campaign-arrow.is-muted text) { display: none; }
+  .campaign-arrow .arrow-halo,
+  :global(.campaign-arrow .arrow-halo) {
+    fill: none;
+    stroke: #f7f1e4;
+    stroke-width: 5.2;
+    stroke-linecap: round;
+    opacity: 0.94;
+  }
+  .campaign-arrow .arrow-stem,
+  .campaign-arrow .arrow-head,
+  :global(.campaign-arrow .arrow-stem),
+  :global(.campaign-arrow .arrow-head) {
+    fill: #8a241c;
+    stroke: #f7f1e4;
+    stroke-width: 0.55;
+    stroke-linejoin: round;
+  }
+  .campaign-arrow .arrow-dash,
+  :global(.campaign-arrow .arrow-dash) {
+    fill: none;
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-dasharray: 6.5 4.2;
+  }
+  .campaign-arrow text,
+  :global(.campaign-arrow text) { fill: #6d1c16; }
+
+  .campaign-arrow.is-canal .arrow-stem,
+  .campaign-arrow.is-canal .arrow-head,
+  :global(.campaign-arrow.is-canal .arrow-stem),
+  :global(.campaign-arrow.is-canal .arrow-head) {
+    fill: #1f6f86;
+    stroke: #e7f3f6;
+  }
+  .campaign-arrow.is-canal text,
+  :global(.campaign-arrow.is-canal text) { fill: #1a4d5c; }
+
+  .campaign-arrow.kind-sea .arrow-dash,
+  :global(.campaign-arrow.kind-sea .arrow-dash) { stroke: #1b5e8a; stroke-dasharray: 7 4.2; }
+  .campaign-arrow.kind-sea .arrow-head,
+  :global(.campaign-arrow.kind-sea .arrow-head) { fill: #1b5e8a; stroke: #e7f2f8; }
+  .campaign-arrow.kind-sea text,
+  :global(.campaign-arrow.kind-sea text) { fill: #164b70; }
+
+  .campaign-arrow.kind-trade .arrow-dash,
+  :global(.campaign-arrow.kind-trade .arrow-dash) { stroke: #8c5a18; stroke-dasharray: 6 3.8; }
+  .campaign-arrow.kind-trade .arrow-head,
+  :global(.campaign-arrow.kind-trade .arrow-head) { fill: #8c5a18; stroke: #fbf3e4; }
+  .campaign-arrow.kind-trade text,
+  :global(.campaign-arrow.kind-trade text) { fill: #6b420f; }
+
+  .campaign-arrow.kind-migration .arrow-dash,
+  :global(.campaign-arrow.kind-migration .arrow-dash) { stroke: #475675; stroke-dasharray: 5.5 4; }
+  .campaign-arrow.kind-migration .arrow-head,
+  :global(.campaign-arrow.kind-migration .arrow-head) { fill: #475675; stroke: #eef2f7; }
+  .campaign-arrow.kind-migration text,
+  :global(.campaign-arrow.kind-migration text) { fill: #334155; }
+
+  .sim-wall .wall-halo, :global(.sim-wall .wall-halo) { fill: none; stroke: #f7f1e4; stroke-width: 5.2; stroke-linecap: round; opacity: 0.9; }
+  .sim-wall .wall-line, :global(.sim-wall .wall-line) { fill: none; stroke: #5c3d28; stroke-width: 2.6; stroke-dasharray: 5 2 2 2; stroke-linecap: round; }
+  .sim-wall text, :global(.sim-wall text) { fill: #4a301e; }
+
+  .sim-divider .wall-halo, :global(.sim-divider .wall-halo) { fill: none; stroke: #f7f1e4; stroke-width: 4.8; stroke-linecap: round; opacity: 0.9; }
+  .sim-divider .wall-line, :global(.sim-divider .wall-line) { fill: none; stroke: #334155; stroke-width: 2.2; stroke-dasharray: 6 4; stroke-linecap: round; }
+  .sim-divider text, :global(.sim-divider text) { fill: #273445; }
+
+  .sim-inset .inset-leader, :global(.sim-inset .inset-leader) { stroke: #6e6352; stroke-width: 1.1; stroke-dasharray: 3 2.5; }
+  .sim-inset .inset-frame, :global(.sim-inset .inset-frame) { fill: #f4efe4; stroke: #6e6352; stroke-width: 1.4; }
+  .sim-inset .inset-header, :global(.sim-inset .inset-header) { fill: #0e3d4a; }
+  .sim-inset .inset-title, :global(.sim-inset .inset-title) { font-family: var(--sans); font-weight: 700; fill: #fffdf8; stroke: none; }
+  .sim-inset .inset-river, :global(.sim-inset .inset-river) { fill: none; stroke: #3b7388; stroke-linecap: round; stroke-linejoin: round; }
+  .sim-inset .campaign-arrow .arrow-stem,
+  .sim-inset .campaign-arrow .arrow-head,
+  :global(.sim-inset .campaign-arrow .arrow-stem),
+  :global(.sim-inset .campaign-arrow .arrow-head) {
+    stroke-width: 0.14;
+    paint-order: stroke;
+  }
+  .sim-inset .inset-dot circle, :global(.sim-inset .inset-dot circle) { fill: #7a2e24; stroke: #f7f1e4; }
+  .sim-inset .inset-dot.is-hot circle, :global(.sim-inset .inset-dot.is-hot circle) { fill: #a43e30; stroke: #f3e2b8; }
+  .sim-inset .inset-label, :global(.sim-inset .inset-label) {
+    font-family: var(--serif);
+    font-weight: 700;
+    fill: #5c1f19;
+    paint-order: stroke;
+    stroke: #f7f1e4;
+    stroke-linejoin: round;
+  }
+  .sim-inset .inset-label.is-note, :global(.sim-inset .inset-label.is-note) { fill: #1a3d4a; }
+
+  .north path { fill: #0a303b; }
+  .badge-mark rect { fill: #f3e2b8; stroke: #7a2e24; stroke-width: 1.1; }
+  .badge-mark text { fill: #1a1814; stroke: none; }
+  .map-sim-side {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 1rem 1.5rem;
+    align-items: start;
+    padding-top: 0.95rem;
+    border-top: 1px solid var(--line);
+  }
+  .map-sim-details { min-width: 0; }
+  .phase-year { margin: 0; color: var(--brick); font-weight: 700; letter-spacing: 0.04em; font-size: 0.92rem; }
+  .phase-copy h3 { margin: 0.15rem 0 0.4rem; color: var(--teal); font-size: 1.25rem; }
+  .phase-copy p { margin: 0.35rem 0; }
+  .takeaway {
+    margin-top: 0.6rem;
+    padding: 0.55rem 0.75rem;
+    background: #e3ebe7;
+    border-left: 3px solid var(--teal);
+    border-radius: 0 3px 3px 0;
+  }
+  .balance { margin-top: 0; }
+  .info-card:not([hidden]) + .balance { margin-top: 0.85rem; }
+  .balance-head { display: flex; justify-content: space-between; gap: 0.6rem; align-items: baseline; }
+  .balance-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0.45rem 0;
+    padding: 0;
+    list-style: none;
+  }
+  .balance-bar li {
+    flex: 0 1 auto;
+    min-width: 3.4rem;
+    min-height: 2.15rem;
+    padding: 0.28rem 0.65rem;
+    display: grid;
+    place-items: center;
+    background: var(--swatch);
+    color: var(--ink, #fffdf8);
+    border: 1px solid transparent;
+    border-radius: 3px;
+    font-size: 0.85rem;
+    line-height: 1.18;
+    font-weight: 700;
+    text-align: center;
+    transition: background 0.35s ease, color 0.35s ease, opacity 0.3s ease;
+  }
+  .balance-bar li.is-future {
+    background: var(--paper);
+    color: var(--muted);
+    border: 1px dashed #b7aa94;
+    font-weight: 600;
+  }
+  .balance-bar li.is-fallen {
+    background: color-mix(in srgb, var(--swatch) 22%, #efe9dc);
+    color: var(--muted);
+    border: 1px solid #c9bfae;
+    text-decoration: line-through;
+    opacity: 0.86;
+  }
+  .info-card {
+    margin: 0;
+    padding: 0.75rem 0.85rem;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--brick);
+    border-radius: 3px;
+  }
+  .info-card-head { display: flex; justify-content: space-between; gap: 0.6rem; align-items: start; }
+  .info-card h3 { margin: 0; font-size: 1.08rem; }
+  .info-card p { margin: 0.45rem 0 0; }
+  .related { margin-top: 0.8rem; }
+  .related-label { margin: 0 0 0.35rem; font-weight: 650; font-size: 0.92rem; color: var(--teal); }
+  .related ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.55rem;
+    margin: 0 0 0.35rem;
+    padding: 0;
+    list-style: none;
+  }
+  .related li a {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.18rem 0.55rem;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    font-size: 0.88rem;
+    text-decoration: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .related li a:hover, .related li a:focus-visible {
+    border-color: var(--teal);
+    background: #eef4f3;
+  }
+  .map-sim-controls { margin-top: 0; }
+  .phase-scrubber {
+    display: grid;
+    grid-template-columns: repeat(var(--phase-count, 7), minmax(0, 1fr));
+    gap: 0.35rem;
+    margin: 0.65rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .phase-step {
+    width: 100%;
+    min-height: 3.2rem;
+    padding: 0.32rem 0.3rem;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    flex-direction: column;
+    gap: 0.1rem;
+    font-size: 0.85rem;
+    line-height: 1.25;
+    text-align: center;
+  }
+  .phase-step:hover, .phase-step.is-current {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: var(--on-teal);
+  }
+  .phase-step.is-current { box-shadow: inset 0 3px 0 var(--sand); }
+  .phase-step-year { font-weight: 700; }
+  @media (max-width: 58rem) {
+    .map-sim { padding: 0.8rem 0.75rem 1rem; }
+  }
+  @media (max-width: 52rem) {
+    .map-sim-side { grid-template-columns: 1fr; gap: 0.85rem; }
+  }
+  @media (max-width: 46rem) {
+    .phase-scrubber { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sim-click-hint { margin-inline-start: 0; }
+  }
+  @media (max-width: 40rem) {
+    .map-sim.is-expanded .map-sim-svg-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    .map-sim.is-expanded .map-sim-map svg {
+      min-width: 44rem;
+      max-width: none;
+    }
+  }
+  @media (max-width: 28rem) {
+    .map-sim { padding: 0.65rem 0.5rem 0.85rem; }
+    .map-sim-head .lede, .map-sim-head .note { font-size: 0.9rem; }
+    .phase-scrubber { grid-template-columns: 1fr 1fr; }
+    .state-label { font-size: 26px; stroke-width: 3.2px; }
+    .capital text, .passes text { font-size: 12px; stroke-width: 2.6px; }
+    .campaign-arrow text, :global(.campaign-arrow text) { font-size: 12.5px; stroke-width: 2.6px; }
+    :global(html[lang="en"]) .state-label { font-size: 22px; }
+    :global(html[lang="en"]) .capital text,
+    :global(html[lang="en"]) .passes text { font-size: 11px; stroke-width: 2.4px; }
+    :global(html[lang="en"]) .campaign-arrow text { font-size: 11px; stroke-width: 2.3px; }
+    .river-labels, .river-labels text, .terrain text, .lake-labels, .lake-labels text, .waters text { display: none !important; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .territory, .balance-bar li, .territory-ink, .capital { transition: none; }
+  }
+</style>

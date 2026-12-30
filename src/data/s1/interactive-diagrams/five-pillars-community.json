@@ -1,0 +1,384 @@
+{
+  "id": "five-pillars-community",
+  "grade": "s1",
+  "topicId": "islamic-civilisation-eurasia",
+  "section": "islam-founding",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Five Pillars and the Islamic community",
+    "zh-HK": "五功與穆斯林社群",
+    "zh-CN": "五功与穆斯林社群"
+  },
+  "subtitle": {
+    "en": "Belief, practice and the Hijra community.",
+    "zh-HK": "信仰、實踐與遷徙後的社群。",
+    "zh-CN": "信仰、实践与迁徙后的社群。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "faith",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 28,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "Shahada",
+        "zh-HK": "清真言",
+        "zh-CN": "清真言"
+      },
+      "note": {
+        "en": "Declaration of faith in one God.",
+        "zh-HK": "宣示信仰獨一的真主。",
+        "zh-CN": "宣示信仰独一的真主。"
+      }
+    },
+    {
+      "id": "pray",
+      "kind": "card",
+      "tone": "jade",
+      "x": 40,
+      "y": 150,
+      "w": 200,
+      "h": 76,
+      "label": {
+        "en": "Prayer",
+        "zh-HK": "禮拜",
+        "zh-CN": "礼拜"
+      },
+      "note": {
+        "en": "Five daily prayers.",
+        "zh-HK": "每日五次禮拜。",
+        "zh-CN": "每日五次礼拜。"
+      }
+    },
+    {
+      "id": "zakat",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 270,
+      "y": 150,
+      "w": 200,
+      "h": 76,
+      "label": {
+        "en": "Almsgiving",
+        "zh-HK": "天課",
+        "zh-CN": "天课"
+      },
+      "note": {
+        "en": "Giving to those in need.",
+        "zh-HK": "賙濟有需要的人。",
+        "zh-CN": "周济有需要的人。"
+      }
+    },
+    {
+      "id": "fast",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500,
+      "y": 150,
+      "w": 200,
+      "h": 76,
+      "label": {
+        "en": "Fasting",
+        "zh-HK": "齋戒",
+        "zh-CN": "斋戒"
+      },
+      "note": {
+        "en": "Fasting in Ramadan.",
+        "zh-HK": "在齋月齋戒。",
+        "zh-CN": "在斋月斋戒。"
+      }
+    },
+    {
+      "id": "hajj",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 730,
+      "y": 150,
+      "w": 190,
+      "h": 76,
+      "label": {
+        "en": "Hajj",
+        "zh-HK": "朝覲",
+        "zh-CN": "朝觐"
+      },
+      "note": {
+        "en": "Pilgrimage to Mecca.",
+        "zh-HK": "前往麥加朝覲。",
+        "zh-CN": "前往麦加朝觐。"
+      }
+    },
+    {
+      "id": "umma",
+      "kind": "band",
+      "tone": "ink",
+      "x": 200,
+      "y": 300,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Umma",
+        "zh-HK": "穆斯林社群",
+        "zh-CN": "穆斯林社群"
+      },
+      "note": {
+        "en": "The community joined worship and public life.",
+        "zh-HK": "社群把崇拜與公共生活結合。",
+        "zh-CN": "社群把崇拜与公共生活结合。"
+      }
+    },
+    {
+      "id": "quran",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 510,
+      "y": 300,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Quran",
+        "zh-HK": "古蘭經",
+        "zh-CN": "古兰经"
+      },
+      "note": {
+        "en": "Muslims believe the Quran was revealed to Muhammad.",
+        "zh-HK": "穆斯林相信《古蘭經》啟示給穆罕默德。",
+        "zh-CN": "穆斯林相信《古兰经》启示给穆罕默德。"
+      }
+    },
+    {
+      "id": "hijra",
+      "kind": "card",
+      "tone": "paper",
+      "x": 355,
+      "y": 440,
+      "w": 250,
+      "h": 76,
+      "label": {
+        "en": "Hijra 622",
+        "zh-HK": "622年遷徙",
+        "zh-CN": "622年迁徙"
+      },
+      "note": {
+        "en": "The move to Medina starts the Islamic calendar.",
+        "zh-HK": "遷往麥地那是伊斯蘭曆的起點。",
+        "zh-CN": "迁往麦地那是伊斯兰历的起点。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "faith",
+      "to": "pray",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "faith",
+      "to": "zakat",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "faith",
+      "to": "fast",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "faith",
+      "to": "hajj",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "zakat",
+      "to": "umma",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "fast",
+      "to": "quran",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e7",
+      "from": "umma",
+      "to": "hijra",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e8",
+      "from": "quran",
+      "to": "hijra",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "pillars",
+      "label": {
+        "en": "Five Pillars",
+        "zh-HK": "五功",
+        "zh-CN": "五功"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Faith",
+            "zh-HK": "信仰",
+            "zh-CN": "信仰"
+          },
+          "summary": {
+            "en": "The first pillar is the declaration of faith.",
+            "zh-HK": "第一功是信仰宣言。",
+            "zh-CN": "第一功是信仰宣言。"
+          },
+          "takeaway": {
+            "en": "The pillars organise Muslim practice.",
+            "zh-HK": "五功組織穆斯林的宗教實踐。",
+            "zh-CN": "五功组织穆斯林的宗教实践。"
+          },
+          "visibleNodes": [
+            "faith"
+          ],
+          "highlightNodes": [
+            "faith"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Practices",
+            "zh-HK": "實踐",
+            "zh-CN": "实践"
+          },
+          "summary": {
+            "en": "Prayer, alms, fasting and Hajj follow from faith.",
+            "zh-HK": "禮拜、天課、齋戒和朝覲由信仰而來。",
+            "zh-CN": "礼拜、天课、斋戒和朝觐由信仰而来。"
+          },
+          "takeaway": {
+            "en": "Hajj links believers to Mecca.",
+            "zh-HK": "朝覲把信徒與麥加連在一起。",
+            "zh-CN": "朝觐把信徒与麦加连在一起。"
+          },
+          "visibleNodes": [
+            "faith",
+            "pray",
+            "zakat",
+            "fast",
+            "hajj"
+          ],
+          "highlightNodes": [
+            "hajj"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e4"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Community",
+            "zh-HK": "社群",
+            "zh-CN": "社群"
+          },
+          "summary": {
+            "en": "In Medina the community joined worship with leadership.",
+            "zh-HK": "在麥地那，社群把崇拜與領導結合。",
+            "zh-CN": "在麦地那，社群把崇拜与领导结合。"
+          },
+          "takeaway": {
+            "en": "The Hijra is dated 622.",
+            "zh-HK": "遷徙的年份是622年。",
+            "zh-CN": "迁徙的年份是622年。"
+          },
+          "visibleNodes": [
+            "faith",
+            "pray",
+            "zakat",
+            "fast",
+            "hajj",
+            "umma",
+            "quran",
+            "hijra"
+          ],
+          "highlightNodes": [
+            "umma",
+            "hijra"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8"
+          ],
+          "highlightEdges": [
+            "e7",
+            "e8"
+          ]
+        }
+      ]
+    }
+  ]
+}

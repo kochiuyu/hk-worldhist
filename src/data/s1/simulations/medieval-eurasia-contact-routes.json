@@ -1,0 +1,496 @@
+{
+  "id": "medieval-eurasia-contact-routes",
+  "grade": "s1",
+  "topicId": "islamic-civilisation-eurasia",
+  "section": "eurasia-contact",
+  "baseMapId": "middle-east-silk-road",
+  "title": {
+    "en": "Medieval Eurasian contact routes",
+    "zh-HK": "中古歐亞交流路線",
+    "zh-CN": "中古欧亚交流路线"
+  },
+  "subtitle": {
+    "en": "Silk Road, maritime spice routes and the Crusades.",
+    "zh-HK": "絲綢之路、海上香料航線與十字軍。",
+    "zh-CN": "丝绸之路、海上香料航线与十字军。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise ancient borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確古界。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确古界。"
+  },
+  "balanceMode": "network",
+  "openingLabel": {
+    "en": "Routes",
+    "zh-HK": "交流路線",
+    "zh-CN": "交流路线"
+  },
+  "factions": [
+    {
+      "id": "islam",
+      "name": {
+        "en": "Islamic lands",
+        "zh-HK": "伊斯蘭地區",
+        "zh-CN": "伊斯兰地区"
+      },
+      "color": "#3d6b4f",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "europe",
+      "name": {
+        "en": "Latin Europe",
+        "zh-HK": "拉丁歐洲",
+        "zh-CN": "拉丁欧洲"
+      },
+      "color": "#0e3d4a",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "asia",
+      "name": {
+        "en": "Asian markets",
+        "zh-HK": "亞洲市場",
+        "zh-CN": "亚洲市场"
+      },
+      "color": "#c45c26",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "levant",
+      "faction": "islam",
+      "name": {
+        "en": "Levant",
+        "zh-HK": "黎凡特",
+        "zh-CN": "黎凡特"
+      },
+      "capitalId": "jerusalem",
+      "annexedYear": null,
+      "d": "M320.0 304.0L349.1 304.0L349.1 224.0L320.0 224.0Z",
+      "label": {
+        "x": 334.6,
+        "y": 246.4
+      },
+      "labelEn": {
+        "x": 334.6,
+        "y": 246.4
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Crusader wars focused on Jerusalem and the eastern Mediterranean.",
+        "zh-HK": "十字軍戰爭集中在耶路撒冷和東地中海。",
+        "zh-CN": "十字军战争集中在耶路撒冷和东地中海。"
+      }
+    },
+    {
+      "id": "baghdad",
+      "faction": "islam",
+      "name": {
+        "en": "Iraq",
+        "zh-HK": "伊拉克",
+        "zh-CN": "伊拉克"
+      },
+      "capitalId": "baghdad",
+      "annexedYear": null,
+      "d": "M378.2 320.0L421.8 320.0L421.8 224.0L378.2 224.0Z",
+      "label": {
+        "x": 400.0,
+        "y": 295.2
+      },
+      "labelEn": {
+        "x": 400.0,
+        "y": 295.2
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Baghdad linked overland trade and Islamic learning.",
+        "zh-HK": "巴格達連接陸路貿易與伊斯蘭學術。",
+        "zh-CN": "巴格达连接陆路贸易与伊斯兰学术。"
+      }
+    },
+    {
+      "id": "europe",
+      "faction": "europe",
+      "name": {
+        "en": "Western Europe",
+        "zh-HK": "西歐",
+        "zh-CN": "西欧"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M72.7 128.0L174.5 128.0L174.5 0.0L72.7 0.0Z",
+      "label": {
+        "x": 168,
+        "y": 96
+      },
+      "labelEn": {
+        "x": 168,
+        "y": 96
+      },
+      "showLabel": true,
+      "note": {
+        "en": "European merchants and crusaders met Islamic and Byzantine worlds.",
+        "zh-HK": "歐洲商人和十字軍接觸伊斯蘭與拜占庭世界。",
+        "zh-CN": "欧洲商人和十字军接触伊斯兰与拜占庭世界。"
+      }
+    },
+    {
+      "id": "india",
+      "faction": "asia",
+      "name": {
+        "en": "Indian Ocean",
+        "zh-HK": "印度洋",
+        "zh-CN": "印度洋"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M581.8 512.0L654.5 512.0L654.5 352.0L581.8 352.0Z",
+      "label": {
+        "x": 618.1,
+        "y": 374.0
+      },
+      "labelEn": {
+        "x": 618.1,
+        "y": 374.0
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Maritime routes carried spices between Asia, Arabia and the Mediterranean.",
+        "zh-HK": "海上航線把香料運往亞洲、阿拉伯和地中海。",
+        "zh-CN": "海上航线把香料运往亚洲、阿拉伯和地中海。"
+      }
+    },
+    {
+      "id": "china",
+      "faction": "asia",
+      "name": {
+        "en": "China",
+        "zh-HK": "中國",
+        "zh-CN": "中国"
+      },
+      "capitalId": "changan",
+      "annexedYear": null,
+      "d": "M858.2 288.0L945.5 288.0L945.5 160.0L858.2 160.0Z",
+      "label": {
+        "x": 880,
+        "y": 195.8
+      },
+      "labelEn": {
+        "x": 880,
+        "y": 195.8
+      },
+      "showLabel": false,
+      "note": {
+        "en": "The overland Silk Road reached Chinese markets.",
+        "zh-HK": "陸上絲綢之路通往中國市場。",
+        "zh-CN": "陆上丝绸之路通往中国市场。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "jerusalem",
+      "faction": "islam",
+      "name": {
+        "en": "Jerusalem",
+        "zh-HK": "耶路撒冷",
+        "zh-CN": "耶路撒冷"
+      },
+      "x": 328.9,
+      "y": 291.5,
+      "label": {
+        "dx": 16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 18
+      },
+      "note": {
+        "en": "A holy city for Jews, Christians and Muslims, and a Crusade objective.",
+        "zh-HK": "猶太教、基督宗教和伊斯蘭的聖城，也是十字軍目標。",
+        "zh-CN": "犹太教、基督宗教和伊斯兰的圣城，也是十字军目标。"
+      },
+      "territoryId": "levant"
+    },
+    {
+      "id": "baghdad",
+      "faction": "islam",
+      "name": {
+        "en": "Baghdad",
+        "zh-HK": "巴格達",
+        "zh-CN": "巴格达"
+      },
+      "x": 395.6,
+      "y": 267.2,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Abbasid capital and a hub of translation.",
+        "zh-HK": "阿拔斯都城，也是翻譯中心。",
+        "zh-CN": "阿拔斯都城，也是翻译中心。"
+      },
+      "territoryId": "baghdad"
+    },
+    {
+      "id": "changan",
+      "faction": "asia",
+      "name": {
+        "en": "Chang’an",
+        "zh-HK": "長安",
+        "zh-CN": "长安"
+      },
+      "x": 865.0,
+      "y": 251.8,
+      "label": {
+        "dx": -16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Eastern end of the overland Silk Road in the Tang period.",
+        "zh-HK": "唐代陸上絲綢之路的東端。",
+        "zh-CN": "唐代陆上丝绸之路的东端。"
+      },
+      "territoryId": "china"
+    }
+  ],
+  "phases": [
+    {
+      "id": "p0",
+      "year": 800,
+      "yearLabel": {
+        "en": "Medieval trade",
+        "zh-HK": "中古貿易",
+        "zh-CN": "中古贸易"
+      },
+      "stepLabel": {
+        "en": "Silk Road",
+        "zh-HK": "絲綢之路",
+        "zh-CN": "丝绸之路"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Overland Silk Road",
+        "zh-HK": "陸上絲綢之路",
+        "zh-CN": "陆上丝绸之路"
+      },
+      "summary": {
+        "en": "Caravans carried silk, spices, metals and ideas across Central Asia.",
+        "zh-HK": "商隊把絲綢、香料、金屬和觀念運過中亞。",
+        "zh-CN": "商队把丝绸、香料、金属和观念运过中亚。"
+      },
+      "keyTakeaway": {
+        "en": "Zhang Qian’s earlier Han journeys belong to the pre-medieval background.",
+        "zh-HK": "張騫較早的漢代出使屬於前中古背景。",
+        "zh-CN": "张骞较早的汉代出使属于前中古背景。"
+      },
+      "ownership": {
+        "levant": "islam",
+        "baghdad": "islam",
+        "europe": "europe",
+        "india": "asia",
+        "china": "asia"
+      },
+      "arrows": [
+        {
+          "id": "s1",
+          "from": [
+            864.7,
+            251.2
+          ],
+          "to": [
+            395.6,
+            267.2
+          ],
+          "controlPoint": [
+            630.2,
+            229.2
+          ],
+          "label": {
+            "en": "Silk Road",
+            "zh-HK": "絲綢之路",
+            "zh-CN": "丝绸之路"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "trade"
+        }
+      ],
+      "highlightCapitals": [
+        "baghdad",
+        "changan"
+      ],
+      "relatedFigures": [
+        "zhang-qian",
+        "ibn-battuta"
+      ]
+    },
+    {
+      "id": "p1",
+      "year": 1000,
+      "yearLabel": {
+        "en": "Medieval sea trade",
+        "zh-HK": "中古海貿",
+        "zh-CN": "中古海贸"
+      },
+      "stepLabel": {
+        "en": "Sea routes",
+        "zh-HK": "海上航線",
+        "zh-CN": "海上航线"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Maritime spice routes",
+        "zh-HK": "海上香料航線",
+        "zh-CN": "海上香料航线"
+      },
+      "summary": {
+        "en": "Ships linked the Indian Ocean, Arabian ports and the Red Sea.",
+        "zh-HK": "船舶連接印度洋、阿拉伯港口和紅海。",
+        "zh-CN": "船舶连接印度洋、阿拉伯港口和红海。"
+      },
+      "keyTakeaway": {
+        "en": "Sea routes moved bulky goods more cheaply than desert caravans.",
+        "zh-HK": "海路運送大量貨物，往往比沙漠商隊更便利。",
+        "zh-CN": "海路运送大量货物，往往比沙漠商队更便利。"
+      },
+      "ownership": {
+        "levant": "islam",
+        "baghdad": "islam",
+        "europe": "europe",
+        "india": "asia",
+        "china": "asia"
+      },
+      "arrows": [
+        {
+          "id": "s2",
+          "from": [
+            618.2,
+            480.0
+          ],
+          "to": [
+            392.7,
+            576.0
+          ],
+          "controlPoint": [
+            505.5,
+            504.0
+          ],
+          "label": {
+            "en": "Spice route",
+            "zh-HK": "香料航線",
+            "zh-CN": "香料航线"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "sea"
+        }
+      ],
+      "highlightCapitals": [
+        "baghdad"
+      ],
+      "relatedFigures": [
+        "al-idrisi"
+      ]
+    },
+    {
+      "id": "p2",
+      "year": 1096,
+      "yearLabel": {
+        "en": "1096–1291",
+        "zh-HK": "1096–1291年",
+        "zh-CN": "1096–1291年"
+      },
+      "stepLabel": {
+        "en": "Crusades",
+        "zh-HK": "十字軍",
+        "zh-CN": "十字军"
+      },
+      "fallen": "islam",
+      "label": {
+        "en": "Crusades and cultural exchange",
+        "zh-HK": "十字軍與文化交流",
+        "zh-CN": "十字军与文化交流"
+      },
+      "summary": {
+        "en": "Urban II preached the First Crusade in 1095. Fighting continued into the 13th century.",
+        "zh-HK": "烏爾班二世在1095年號召第一次十字軍。戰事延續至13世紀。",
+        "zh-CN": "乌尔班二世在1095年号召第一次十字军。战事延续至13世纪。"
+      },
+      "keyTakeaway": {
+        "en": "War also moved goods, techniques and knowledge between Europe and Asia.",
+        "zh-HK": "戰爭也使貨物、技術和知識在歐亞之間流動。",
+        "zh-CN": "战争也使货物、技术和知识在欧亚之间流动。"
+      },
+      "ownership": {
+        "levant": "europe",
+        "baghdad": "islam",
+        "europe": "europe",
+        "india": "asia",
+        "china": "asia"
+      },
+      "arrows": [
+        {
+          "id": "s3",
+          "from": [
+            123.6,
+            64.0
+          ],
+          "to": [
+            328.7,
+            291.2
+          ],
+          "controlPoint": [
+            226.1,
+            151.6
+          ],
+          "label": {
+            "en": "Crusade route",
+            "zh-HK": "十字軍路線",
+            "zh-CN": "十字军路线"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "campaign"
+        }
+      ],
+      "highlightCapitals": [
+        "jerusalem"
+      ],
+      "relatedFigures": [
+        "urban-ii",
+        "saladin"
+      ]
+    }
+  ]
+}

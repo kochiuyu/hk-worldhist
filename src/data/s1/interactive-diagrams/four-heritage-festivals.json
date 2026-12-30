@@ -1,0 +1,377 @@
+{
+  "id": "four-heritage-festivals",
+  "grade": "s1",
+  "topicId": "early-hong-kong",
+  "section": "heritage",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Four living heritage festivals",
+    "zh-HK": "四項活態非遺節慶",
+    "zh-CN": "四项活态非遗节庆"
+  },
+  "subtitle": {
+    "en": "Jiao, fire dragon, Tai O parade and Yu Lan, step by step.",
+    "zh-HK": "逐步認識太平清醮、火龍、大澳遊涌和盂蘭。",
+    "zh-CN": "逐步认识太平清醮、火龙、大澳游涌和盂兰。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "jiao",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Cheung Chau Jiao",
+        "zh-HK": "長洲太平清醮",
+        "zh-CN": "长洲太平清醮"
+      },
+      "note": {
+        "en": "Pak Tai Temple, bun mountains and Piu Sik.",
+        "zh-HK": "北帝廟、包山與飄色。",
+        "zh-CN": "北帝庙、包山与飘色。"
+      }
+    },
+    {
+      "id": "fire",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 270,
+      "y": 40,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Tai Hang fire dragon",
+        "zh-HK": "大坑火龍",
+        "zh-CN": "大坑火龙"
+      },
+      "note": {
+        "en": "A fire-dragon dance linked with an 1880 plague story.",
+        "zh-HK": "與1880年瘟疫故事相關的火龍舞。",
+        "zh-CN": "与1880年瘟疫故事相关的火龙舞。"
+      }
+    },
+    {
+      "id": "taio",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500,
+      "y": 40,
+      "w": 200,
+      "h": 80,
+      "label": {
+        "en": "Tai O parade",
+        "zh-HK": "大澳遊涌",
+        "zh-CN": "大澳游涌"
+      },
+      "note": {
+        "en": "Dragon boats parade through the fishing harbour.",
+        "zh-HK": "龍舟在漁港遊涌。",
+        "zh-CN": "龙舟在渔港游涌。"
+      }
+    },
+    {
+      "id": "yulan",
+      "kind": "card",
+      "tone": "ink",
+      "x": 730,
+      "y": 40,
+      "w": 190,
+      "h": 80,
+      "label": {
+        "en": "Yu Lan",
+        "zh-HK": "盂蘭",
+        "zh-CN": "盂兰"
+      },
+      "note": {
+        "en": "Chiu Chow Hungry Ghost Festival in the seventh month.",
+        "zh-HK": "潮籍社群在七月舉行的盂蘭勝會。",
+        "zh-CN": "潮籍社群在七月举行的盂兰胜会。"
+      }
+    },
+    {
+      "id": "prep",
+      "kind": "band",
+      "tone": "paper",
+      "x": 200,
+      "y": 200,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Preparation",
+        "zh-HK": "籌備",
+        "zh-CN": "筹备"
+      },
+      "note": {
+        "en": "Communities raise funds, rehearse and set altars.",
+        "zh-HK": "社群籌款、綵排和設壇。",
+        "zh-CN": "社群筹款、彩排和设坛。"
+      }
+    },
+    {
+      "id": "rite",
+      "kind": "band",
+      "tone": "paper",
+      "x": 510,
+      "y": 200,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Main rites",
+        "zh-HK": "主要儀式",
+        "zh-CN": "主要仪式"
+      },
+      "note": {
+        "en": "Processions, offerings, opera or dragon dance.",
+        "zh-HK": "巡遊、祭祀、神功戲或舞龍。",
+        "zh-CN": "巡游、祭祀、神功戏或舞龙。"
+      }
+    },
+    {
+      "id": "share",
+      "kind": "card",
+      "tone": "jade",
+      "x": 355,
+      "y": 360,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Communal meal",
+        "zh-HK": "社群聚餐",
+        "zh-CN": "社群聚餐"
+      },
+      "note": {
+        "en": "Shared food renews belonging.",
+        "zh-HK": "共享食物重申歸屬。",
+        "zh-CN": "共享食物重申归属。"
+      }
+    },
+    {
+      "id": "live",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 470,
+      "w": 250,
+      "h": 60,
+      "label": {
+        "en": "Living heritage",
+        "zh-HK": "活態傳承",
+        "zh-CN": "活态传承"
+      },
+      "note": {
+        "en": "The festivals continue because communities keep them.",
+        "zh-HK": "節慶延續，因為社群仍然舉行。",
+        "zh-CN": "节庆延续，因为社群仍然举行。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "jiao",
+      "to": "prep",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "fire",
+      "to": "prep",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "taio",
+      "to": "rite",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "yulan",
+      "to": "rite",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "prep",
+      "to": "share",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "rite",
+      "to": "share",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e7",
+      "from": "share",
+      "to": "live",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "festivals",
+      "label": {
+        "en": "Festivals",
+        "zh-HK": "節慶",
+        "zh-CN": "节庆"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Four cases",
+            "zh-HK": "四個個案",
+            "zh-CN": "四个个案"
+          },
+          "summary": {
+            "en": "The lesson introduces all four official cases.",
+            "zh-HK": "課文介紹全部四個官方個案。",
+            "zh-CN": "课文介绍全部四个官方个案。"
+          },
+          "takeaway": {
+            "en": "Each festival belongs to a community.",
+            "zh-HK": "每項節慶都屬於一個社群。",
+            "zh-CN": "每项节庆都属于一个社群。"
+          },
+          "visibleNodes": [
+            "jiao",
+            "fire",
+            "taio",
+            "yulan"
+          ],
+          "highlightNodes": [
+            "jiao"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Prepare",
+            "zh-HK": "籌備",
+            "zh-CN": "筹备"
+          },
+          "summary": {
+            "en": "Preparation includes funds, rehearsal and altars.",
+            "zh-HK": "籌備包括籌款、綵排和設壇。",
+            "zh-CN": "筹备包括筹款、彩排和设坛。"
+          },
+          "takeaway": {
+            "en": "A festival is organised work, not only a parade.",
+            "zh-HK": "節慶是有組織的工作，不只是巡遊。",
+            "zh-CN": "节庆是有组织的工作，不只是巡游。"
+          },
+          "visibleNodes": [
+            "jiao",
+            "fire",
+            "taio",
+            "yulan",
+            "prep",
+            "rite"
+          ],
+          "highlightNodes": [
+            "prep",
+            "rite"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e1",
+            "e3"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Living",
+            "zh-HK": "活態",
+            "zh-CN": "活态"
+          },
+          "summary": {
+            "en": "Shared meals and repeated rites keep heritage alive.",
+            "zh-HK": "聚餐和重複的儀式使傳承保持活力。",
+            "zh-CN": "聚餐和重复的仪式使传承保持活力。"
+          },
+          "takeaway": {
+            "en": "Intangible heritage lives in practice.",
+            "zh-HK": "非物質文化遺產存在於實踐之中。",
+            "zh-CN": "非物质文化遗产存在于实践之中。"
+          },
+          "visibleNodes": [
+            "jiao",
+            "fire",
+            "taio",
+            "yulan",
+            "prep",
+            "rite",
+            "share",
+            "live"
+          ],
+          "highlightNodes": [
+            "live"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "highlightEdges": [
+            "e7"
+          ]
+        }
+      ]
+    }
+  ]
+}

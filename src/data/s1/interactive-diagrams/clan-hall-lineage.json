@@ -1,0 +1,326 @@
+{
+  "id": "clan-hall-lineage",
+  "grade": "s1",
+  "topicId": "early-hong-kong",
+  "section": "early-groups",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Ancestral hall, lineage and village order",
+    "zh-HK": "祠堂、宗族與村落秩序",
+    "zh-CN": "祠堂、宗族与村落秩序"
+  },
+  "subtitle": {
+    "en": "How clan institutions organised early Hong Kong villages.",
+    "zh-HK": "宗族制度如何組織早期香港村落。",
+    "zh-CN": "宗族制度如何组织早期香港村落。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "hall",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 28,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "Ancestral hall",
+        "zh-HK": "祠堂",
+        "zh-CN": "祠堂"
+      },
+      "note": {
+        "en": "The hall honoured ancestors and gathered the lineage.",
+        "zh-HK": "祠堂祭祀祖先並聚集宗族。",
+        "zh-CN": "祠堂祭祀祖先并聚集宗族。"
+      }
+    },
+    {
+      "id": "line",
+      "kind": "card",
+      "tone": "jade",
+      "x": 60,
+      "y": 160,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Lineage",
+        "zh-HK": "宗族",
+        "zh-CN": "宗族"
+      },
+      "note": {
+        "en": "Shared surname and descent organised village life.",
+        "zh-HK": "共同姓氏和世系組織村落生活。",
+        "zh-CN": "共同姓氏和世系组织村落生活。"
+      }
+    },
+    {
+      "id": "land",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 660,
+      "y": 160,
+      "w": 240,
+      "h": 80,
+      "label": {
+        "en": "Clan land",
+        "zh-HK": "族田",
+        "zh-CN": "族田"
+      },
+      "note": {
+        "en": "Shared land could support rites and schooling.",
+        "zh-HK": "族田可支持祭祀和教學。",
+        "zh-CN": "族田可支持祭祀和教学。"
+      }
+    },
+    {
+      "id": "elder",
+      "kind": "card",
+      "tone": "ink",
+      "x": 200,
+      "y": 310,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Elders",
+        "zh-HK": "父老",
+        "zh-CN": "父老"
+      },
+      "note": {
+        "en": "Village elders settled disputes and rites.",
+        "zh-HK": "村中父老處理糾紛和儀式。",
+        "zh-CN": "村中父老处理纠纷和仪式。"
+      }
+    },
+    {
+      "id": "gov",
+      "kind": "card",
+      "tone": "paper",
+      "x": 510,
+      "y": 310,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Village order",
+        "zh-HK": "村落秩序",
+        "zh-CN": "村落秩序"
+      },
+      "note": {
+        "en": "Custom and clan rules guided daily affairs.",
+        "zh-HK": "習俗和族規引導日常事務。",
+        "zh-CN": "习俗和族规引导日常事务。"
+      }
+    },
+    {
+      "id": "punti",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 355,
+      "y": 440,
+      "w": 250,
+      "h": 76,
+      "label": {
+        "en": "Punti clans",
+        "zh-HK": "本地宗族",
+        "zh-CN": "本地宗族"
+      },
+      "note": {
+        "en": "The Five Great Clans are Tang, Hau, Pang, Liu and Man.",
+        "zh-HK": "五大族是鄧、侯、彭、廖、文。",
+        "zh-CN": "五大族是邓、侯、彭、廖、文。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "hall",
+      "to": "line",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "hall",
+      "to": "land",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "line",
+      "to": "elder",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "land",
+      "to": "gov",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "elder",
+      "to": "punti",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "gov",
+      "to": "punti",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "clan",
+      "label": {
+        "en": "Clan",
+        "zh-HK": "宗族",
+        "zh-CN": "宗族"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Hall",
+            "zh-HK": "祠堂",
+            "zh-CN": "祠堂"
+          },
+          "summary": {
+            "en": "The ancestral hall was a ritual and social centre.",
+            "zh-HK": "祠堂是祭祀和社交中心。",
+            "zh-CN": "祠堂是祭祀和社交中心。"
+          },
+          "takeaway": {
+            "en": "Kam Tin remains linked with the Tang clan.",
+            "zh-HK": "錦田至今仍與鄧族相關。",
+            "zh-CN": "锦田至今仍与邓族相关。"
+          },
+          "visibleNodes": [
+            "hall",
+            "line"
+          ],
+          "highlightNodes": [
+            "hall"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Land",
+            "zh-HK": "族田",
+            "zh-CN": "族田"
+          },
+          "summary": {
+            "en": "Clan land supported worship and mutual help.",
+            "zh-HK": "族田支持祭祀和互助。",
+            "zh-CN": "族田支持祭祀和互助。"
+          },
+          "takeaway": {
+            "en": "Lineage was also an economic network.",
+            "zh-HK": "宗族也是經濟網絡。",
+            "zh-CN": "宗族也是经济网络。"
+          },
+          "visibleNodes": [
+            "hall",
+            "line",
+            "land",
+            "elder",
+            "gov"
+          ],
+          "highlightNodes": [
+            "land"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Five clans",
+            "zh-HK": "五大族",
+            "zh-CN": "五大族"
+          },
+          "summary": {
+            "en": "Punti clans settled the plains from Song–Yuan times.",
+            "zh-HK": "本地宗族自宋元時期定居平原。",
+            "zh-CN": "本地宗族自宋元时期定居平原。"
+          },
+          "takeaway": {
+            "en": "Village governance mixed custom, elders and clan rules.",
+            "zh-HK": "村落管治混合習俗、父老和族規。",
+            "zh-CN": "村落管治混合习俗、父老和族规。"
+          },
+          "visibleNodes": [
+            "hall",
+            "line",
+            "land",
+            "elder",
+            "gov",
+            "punti"
+          ],
+          "highlightNodes": [
+            "punti"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e5",
+            "e6"
+          ]
+        }
+      ]
+    }
+  ]
+}

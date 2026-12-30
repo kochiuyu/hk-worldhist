@@ -1,0 +1,376 @@
+{
+  "id": "germanic-invasions-feudal",
+  "grade": "s1",
+  "topicId": "european-civilisation",
+  "section": "classical-overview",
+  "alsoSections": [
+    "feudal"
+  ],
+  "baseMapId": "mediterranean-europe",
+  "title": {
+    "en": "Germanic kingdoms and feudal Europe",
+    "zh-HK": "日耳曼王國與封建歐洲",
+    "zh-CN": "日耳曼王国与封建欧洲"
+  },
+  "subtitle": {
+    "en": "From western Roman collapse to medieval lordship.",
+    "zh-HK": "由西羅馬瓦解到中世紀領主秩序。",
+    "zh-CN": "由西罗马瓦解到中世纪领主秩序。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise ancient borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確古界。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确古界。"
+  },
+  "balanceMode": "conflict",
+  "openingLabel": {
+    "en": "Late Rome",
+    "zh-HK": "羅馬晚期",
+    "zh-CN": "罗马晚期"
+  },
+  "factions": [
+    {
+      "id": "rome",
+      "name": {
+        "en": "Western Rome",
+        "zh-HK": "西羅馬",
+        "zh-CN": "西罗马"
+      },
+      "color": "#7a2e24",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "germans",
+      "name": {
+        "en": "Germanic kingdoms",
+        "zh-HK": "日耳曼王國",
+        "zh-CN": "日耳曼王国"
+      },
+      "color": "#c45c26",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "franks",
+      "name": {
+        "en": "Frankish realm",
+        "zh-HK": "法蘭克",
+        "zh-CN": "法兰克"
+      },
+      "color": "#0e3d4a",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "east",
+      "name": {
+        "en": "Byzantine East",
+        "zh-HK": "拜占庭東方",
+        "zh-CN": "拜占庭东方"
+      },
+      "color": "#3d6b4f",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "italy",
+      "faction": "rome",
+      "name": {
+        "en": "Italy",
+        "zh-HK": "意大利",
+        "zh-CN": "意大利"
+      },
+      "capitalId": "rome",
+      "annexedYear": null,
+      "d": "M377.1 426.7L514.3 426.7L514.3 277.3L377.1 277.3Z",
+      "label": {
+        "x": 445.7,
+        "y": 299.3
+      },
+      "labelEn": {
+        "x": 445.7,
+        "y": 299.3
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Germanic leaders took power in Italy in the 5th century.",
+        "zh-HK": "日耳曼領袖在5世紀取得意大利權力。",
+        "zh-CN": "日耳曼领袖在5世纪取得意大利权力。"
+      }
+    },
+    {
+      "id": "gaul",
+      "faction": "germans",
+      "name": {
+        "en": "Gaul",
+        "zh-HK": "高盧",
+        "zh-CN": "高卢"
+      },
+      "capitalId": "paris",
+      "annexedYear": null,
+      "d": "M171.4 320.0L342.9 320.0L342.9 170.7L171.4 170.7Z",
+      "label": {
+        "x": 257.1,
+        "y": 304.0
+      },
+      "labelEn": {
+        "x": 257.1,
+        "y": 304.0
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Franks and other groups formed kingdoms on former Roman land.",
+        "zh-HK": "法蘭克人和其他群體在舊羅馬土地上建立王國。",
+        "zh-CN": "法兰克人和其他群体在旧罗马土地上建立王国。"
+      }
+    },
+    {
+      "id": "iberia",
+      "faction": "germans",
+      "name": {
+        "en": "Iberia",
+        "zh-HK": "伊比利亞",
+        "zh-CN": "伊比利亚"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M51.4 448.0L188.6 448.0L188.6 320.0L51.4 320.0Z",
+      "label": {
+        "x": 120.0,
+        "y": 342.0
+      },
+      "labelEn": {
+        "x": 120.0,
+        "y": 342.0
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Visigothic rule replaced Roman administration in Spain.",
+        "zh-HK": "西哥德統治取代西班牙的羅馬行政。",
+        "zh-CN": "西哥特统治取代西班牙的罗马行政。"
+      }
+    },
+    {
+      "id": "east",
+      "faction": "east",
+      "name": {
+        "en": "Byzantine East",
+        "zh-HK": "拜占庭東方",
+        "zh-CN": "拜占庭东方"
+      },
+      "capitalId": "constantinople",
+      "annexedYear": null,
+      "d": "M582.9 469.3L754.3 469.3L754.3 341.3L582.9 341.3Z",
+      "label": {
+        "x": 668.6,
+        "y": 453.3
+      },
+      "labelEn": {
+        "x": 668.6,
+        "y": 453.3
+      },
+      "showLabel": true,
+      "note": {
+        "en": "The eastern Roman Empire continued after 476.",
+        "zh-HK": "476年後東羅馬帝國仍然延續。",
+        "zh-CN": "476年后东罗马帝国仍然延续。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "rome",
+      "faction": "rome",
+      "name": {
+        "en": "Rome",
+        "zh-HK": "羅馬",
+        "zh-CN": "罗马"
+      },
+      "x": 420.0,
+      "y": 343.5,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Western imperial rule ended in 476.",
+        "zh-HK": "西部帝國統治在476年結束。",
+        "zh-CN": "西部帝国统治在476年结束。"
+      },
+      "territoryId": "italy"
+    },
+    {
+      "id": "paris",
+      "faction": "franks",
+      "name": {
+        "en": "Paris",
+        "zh-HK": "巴黎",
+        "zh-CN": "巴黎"
+      },
+      "x": 246.0,
+      "y": 195.0,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "A later Frankish and Capetian centre.",
+        "zh-HK": "後來法蘭克和卡佩王朝的中心。",
+        "zh-CN": "后来法兰克和卡佩王朝的中心。"
+      },
+      "territoryId": "gaul"
+    },
+    {
+      "id": "constantinople",
+      "faction": "east",
+      "name": {
+        "en": "Constantinople",
+        "zh-HK": "君士坦丁堡",
+        "zh-CN": "君士坦丁堡"
+      },
+      "x": 702.5,
+      "y": 362.5,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Justinian later tried to recover western lands.",
+        "zh-HK": "查士丁尼後來曾試圖收復西部土地。",
+        "zh-CN": "查士丁尼后来曾试图收复西部土地。"
+      },
+      "territoryId": "east"
+    }
+  ],
+  "phases": [
+    {
+      "id": "p0",
+      "year": 376,
+      "yearLabel": {
+        "en": "4th–5th centuries",
+        "zh-HK": "4至5世紀",
+        "zh-CN": "4至5世纪"
+      },
+      "stepLabel": {
+        "en": "Invasions",
+        "zh-HK": "日耳曼南下",
+        "zh-CN": "日耳曼南下"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Germanic groups enter the West",
+        "zh-HK": "日耳曼群體進入西部",
+        "zh-CN": "日耳曼群体进入西部"
+      },
+      "summary": {
+        "en": "Pressure on the frontiers and settlement inside the empire weakened western Roman rule.",
+        "zh-HK": "邊疆壓力和帝國境內定居削弱了西羅馬統治。",
+        "zh-CN": "边疆压力和帝国境内定居削弱了西罗马统治。"
+      },
+      "keyTakeaway": {
+        "en": "Roman language, Church and roads did not vanish with the western throne.",
+        "zh-HK": "西部皇位消失後，羅馬語言、教會和道路並未消失。",
+        "zh-CN": "西部皇位消失后，罗马语言、教会和道路并未消失。"
+      },
+      "ownership": {
+        "italy": "rome",
+        "gaul": "germans",
+        "iberia": "germans",
+        "east": "east"
+      },
+      "arrows": [
+        {
+          "id": "g1",
+          "from": [
+            342.9,
+            170.7
+          ],
+          "to": [
+            245.1,
+            196.3
+          ],
+          "controlPoint": [
+            294.0,
+            167.5
+          ],
+          "label": {
+            "en": "Into Gaul",
+            "zh-HK": "進入高盧",
+            "zh-CN": "进入高卢"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "migration"
+        }
+      ],
+      "highlightCapitals": [
+        "rome"
+      ],
+      "relatedFigures": [
+        "theodoric"
+      ]
+    },
+    {
+      "id": "p1",
+      "year": 800,
+      "yearLabel": {
+        "en": "800",
+        "zh-HK": "800年",
+        "zh-CN": "800年"
+      },
+      "stepLabel": {
+        "en": "Charlemagne",
+        "zh-HK": "查理曼",
+        "zh-CN": "查理曼"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Frankish empire and feudal ties",
+        "zh-HK": "法蘭克帝國與封建關係",
+        "zh-CN": "法兰克帝国与封建关系"
+      },
+      "summary": {
+        "en": "Charlemagne was crowned in 800. Lords later granted land for loyalty and military service.",
+        "zh-HK": "查理曼在800年加冕。其後領主以土地換取效忠和軍役。",
+        "zh-CN": "查理曼在800年加冕。其后领主以土地换取效忠和军役。"
+      },
+      "keyTakeaway": {
+        "en": "Medieval western Europe became largely rural, feudal and manorial.",
+        "zh-HK": "中世紀西歐大致是農村、封建和莊園社會。",
+        "zh-CN": "中世纪西欧大致是农村、封建和庄园社会。"
+      },
+      "ownership": {
+        "italy": "franks",
+        "gaul": "franks",
+        "iberia": "germans",
+        "east": "east"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "paris",
+        "rome"
+      ],
+      "relatedFigures": [
+        "charlemagne",
+        "benedict"
+      ]
+    }
+  ]
+}

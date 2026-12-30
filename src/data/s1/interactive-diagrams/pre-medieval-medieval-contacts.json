@@ -1,0 +1,359 @@
+{
+  "id": "pre-medieval-medieval-contacts",
+  "grade": "s1",
+  "topicId": "islamic-civilisation-eurasia",
+  "section": "pre-medieval",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Pre-medieval and medieval contacts",
+    "zh-HK": "前中古與中古交流",
+    "zh-CN": "前中古与中古交流"
+  },
+  "subtitle": {
+    "en": "Compare earlier Eurasian links with medieval routes.",
+    "zh-HK": "比較較早的歐亞聯繫與中古路線。",
+    "zh-CN": "比较较早的欧亚联系与中古路线。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "alex",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 60,
+      "y": 40,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Hellenistic links",
+        "zh-HK": "希臘化聯繫",
+        "zh-CN": "希腊化联系"
+      },
+      "note": {
+        "en": "Alexander’s empire spread Greek culture east.",
+        "zh-HK": "亞歷山大帝國把希臘文化傳到東方。",
+        "zh-CN": "亚历山大帝国把希腊文化传到东方。"
+      }
+    },
+    {
+      "id": "han",
+      "kind": "card",
+      "tone": "jade",
+      "x": 650,
+      "y": 40,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Han Silk Road",
+        "zh-HK": "漢代絲路",
+        "zh-CN": "汉代丝路"
+      },
+      "note": {
+        "en": "Zhang Qian’s journeys opened western contacts.",
+        "zh-HK": "張騫出使打開西域往來。",
+        "zh-CN": "张骞出使西域打开西域往来。"
+      }
+    },
+    {
+      "id": "rome",
+      "kind": "band",
+      "tone": "ink",
+      "x": 355,
+      "y": 170,
+      "w": 250,
+      "h": 76,
+      "label": {
+        "en": "Roman trade",
+        "zh-HK": "羅馬貿易",
+        "zh-CN": "罗马贸易"
+      },
+      "note": {
+        "en": "Rome imported eastern goods through intermediaries.",
+        "zh-HK": "羅馬經中間商輸入東方貨物。",
+        "zh-CN": "罗马经中间商输入东方货物。"
+      }
+    },
+    {
+      "id": "silk",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 60,
+      "y": 320,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Medieval Silk Road",
+        "zh-HK": "中古絲路",
+        "zh-CN": "中古丝路"
+      },
+      "note": {
+        "en": "Islamic and Asian merchants kept overland routes alive.",
+        "zh-HK": "伊斯蘭和亞洲商人維持陸路。",
+        "zh-CN": "伊斯兰和亚洲商人维持陆路。"
+      }
+    },
+    {
+      "id": "sea",
+      "kind": "card",
+      "tone": "jade",
+      "x": 650,
+      "y": 320,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Sea spice routes",
+        "zh-HK": "海上香料路",
+        "zh-CN": "海上香料路"
+      },
+      "note": {
+        "en": "Indian Ocean ships linked Asia and the Mediterranean.",
+        "zh-HK": "印度洋船舶連接亞洲與地中海。",
+        "zh-CN": "印度洋船舶连接亚洲与地中海。"
+      }
+    },
+    {
+      "id": "crus",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 355,
+      "y": 450,
+      "w": 250,
+      "h": 70,
+      "label": {
+        "en": "Crusades",
+        "zh-HK": "十字軍",
+        "zh-CN": "十字军"
+      },
+      "note": {
+        "en": "War also became a channel of contact.",
+        "zh-HK": "戰爭也成為接觸的渠道。",
+        "zh-CN": "战争也成为接触的渠道。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "alex",
+      "to": "rome",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "han",
+      "to": "rome",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "rome",
+      "to": "silk",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e4",
+      "from": "rome",
+      "to": "sea",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e5",
+      "from": "silk",
+      "to": "crus",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e6",
+      "from": "sea",
+      "to": "crus",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "main",
+      "label": {
+        "en": "Before Medieval",
+        "zh-HK": "前中古",
+        "zh-CN": "前中古"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Hellenistic",
+            "zh-HK": "希臘化",
+            "zh-CN": "希腊化"
+          },
+          "summary": {
+            "en": "Alexander’s campaigns linked Greece with western Asia.",
+            "zh-HK": "亞歷山大的征戰把希臘與西亞連起來。",
+            "zh-CN": "亚历山大的征战把希腊与西亚连起来。"
+          },
+          "takeaway": {
+            "en": "Cultural mixing began long before the Crusades.",
+            "zh-HK": "文化交流早在十字軍之前已經開始。",
+            "zh-CN": "文化交流早在十字军之前已经开始。"
+          },
+          "visibleNodes": [
+            "alex",
+            "rome"
+          ],
+          "highlightNodes": [
+            "alex"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Han routes",
+            "zh-HK": "漢代路線",
+            "zh-CN": "汉代路线"
+          },
+          "summary": {
+            "en": "Han China contacted the western regions.",
+            "zh-HK": "漢朝與西域往來。",
+            "zh-CN": "汉朝与西域往来。"
+          },
+          "takeaway": {
+            "en": "Pre-medieval contacts used both land and sea.",
+            "zh-HK": "前中古交流兼用陸路和海路。",
+            "zh-CN": "前中古交流兼用陆路和海路。"
+          },
+          "visibleNodes": [
+            "alex",
+            "han",
+            "rome"
+          ],
+          "highlightNodes": [
+            "han"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": {
+        "en": "Medieval",
+        "zh-HK": "中古",
+        "zh-CN": "中古"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Trade",
+            "zh-HK": "貿易",
+            "zh-CN": "贸易"
+          },
+          "summary": {
+            "en": "Medieval merchants used the Silk Road and spice routes.",
+            "zh-HK": "中古商人使用絲綢之路和香料航線。",
+            "zh-CN": "中古商人使用丝绸之路和香料航线。"
+          },
+          "takeaway": {
+            "en": "Islamic lands sat between Europe and East Asia.",
+            "zh-HK": "伊斯蘭地區位於歐洲與東亞之間。",
+            "zh-CN": "伊斯兰地区位于欧洲与东亚之间。"
+          },
+          "visibleNodes": [
+            "silk",
+            "sea",
+            "rome"
+          ],
+          "highlightNodes": [
+            "silk",
+            "sea"
+          ],
+          "visibleEdges": [
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e3",
+            "e4"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Crusades",
+            "zh-HK": "十字軍",
+            "zh-CN": "十字军"
+          },
+          "summary": {
+            "en": "Crusading wars added a violent form of contact.",
+            "zh-HK": "十字軍戰爭增加了暴力形式的接觸。",
+            "zh-CN": "十字军战争增加了暴力形式的接触。"
+          },
+          "takeaway": {
+            "en": "Compare motives: trade, faith and power.",
+            "zh-HK": "比較動機：貿易、信仰與權力。",
+            "zh-CN": "比较动机：贸易、信仰与权力。"
+          },
+          "visibleNodes": [
+            "silk",
+            "sea",
+            "crus"
+          ],
+          "highlightNodes": [
+            "crus"
+          ],
+          "visibleEdges": [
+            "e5",
+            "e6"
+          ],
+          "highlightEdges": [
+            "e5"
+          ]
+        }
+      ]
+    }
+  ]
+}

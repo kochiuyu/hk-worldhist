@@ -1,0 +1,551 @@
+{
+  "id": "roman-expansion-split",
+  "grade": "s1",
+  "topicId": "european-civilisation",
+  "section": "rome",
+  "baseMapId": "mediterranean-europe",
+  "title": {
+    "en": "Rome from Republic to Empire",
+    "zh-HK": "羅馬由共和到帝國",
+    "zh-CN": "罗马由共和到帝国"
+  },
+  "subtitle": {
+    "en": "Mediterranean expansion and the later East–West split.",
+    "zh-HK": "地中海擴張與後來的東西分治。",
+    "zh-CN": "地中海扩张与后来的东西分治。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise ancient borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確古界。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确古界。"
+  },
+  "balanceMode": "conquest",
+  "homeFactionId": "rome",
+  "openingLabel": {
+    "en": "Republic",
+    "zh-HK": "共和起步",
+    "zh-CN": "共和起步"
+  },
+  "unifiedNote": {
+    "en": "Rome holds the Mediterranean ring shown here.",
+    "zh-HK": "羅馬控制圖中的地中海圈。",
+    "zh-CN": "罗马控制图中的地中海圈。"
+  },
+  "factions": [
+    {
+      "id": "rome",
+      "name": {
+        "en": "Rome",
+        "zh-HK": "羅馬",
+        "zh-CN": "罗马"
+      },
+      "color": "#7a2e24",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "carthage",
+      "name": {
+        "en": "Carthage",
+        "zh-HK": "迦太基",
+        "zh-CN": "迦太基"
+      },
+      "color": "#c45c26",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "greece",
+      "name": {
+        "en": "Greek East",
+        "zh-HK": "希臘東方",
+        "zh-CN": "希腊东方"
+      },
+      "color": "#0e3d4a",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "west",
+      "name": {
+        "en": "Western provinces",
+        "zh-HK": "西部行省",
+        "zh-CN": "西部行省"
+      },
+      "color": "#3d6b4f",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "italy",
+      "faction": "rome",
+      "name": {
+        "en": "Italy",
+        "zh-HK": "意大利",
+        "zh-CN": "意大利"
+      },
+      "capitalId": "rome",
+      "annexedYear": null,
+      "d": "M377.1 426.7L514.3 426.7L514.3 277.3L377.1 277.3Z",
+      "label": {
+        "x": 445.7,
+        "y": 299.3
+      },
+      "labelEn": {
+        "x": 445.7,
+        "y": 299.3
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Rome began as a city-state in Italy and became a republic in 509 BCE.",
+        "zh-HK": "羅馬起初是意大利城邦，公元前509年成為共和。",
+        "zh-CN": "罗马起初是意大利城邦，公元前509年成为共和。"
+      }
+    },
+    {
+      "id": "africa",
+      "faction": "carthage",
+      "name": {
+        "en": "North Africa",
+        "zh-HK": "北非",
+        "zh-CN": "北非"
+      },
+      "capitalId": "carthage",
+      "annexedYear": null,
+      "d": "M342.9 554.7L411.4 554.7L411.4 443.7L342.9 443.7Z",
+      "label": {
+        "x": 377.1,
+        "y": 474.8
+      },
+      "labelEn": {
+        "x": 377.1,
+        "y": 474.8
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Carthage was Rome’s rival in the Punic Wars.",
+        "zh-HK": "迦太基是羅馬在布匿戰爭中的對手。",
+        "zh-CN": "迦太基是罗马在布匿战争中的对手。"
+      }
+    },
+    {
+      "id": "hellas",
+      "faction": "greece",
+      "name": {
+        "en": "Greece",
+        "zh-HK": "希臘",
+        "zh-CN": "希腊"
+      },
+      "capitalId": "athens",
+      "annexedYear": null,
+      "d": "M548.6 469.3L685.7 469.3L685.7 362.7L548.6 362.7Z",
+      "label": {
+        "x": 617.2,
+        "y": 384.7
+      },
+      "labelEn": {
+        "x": 617.2,
+        "y": 384.7
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Rome later absorbed the Greek East.",
+        "zh-HK": "羅馬後來併入希臘東方。",
+        "zh-CN": "罗马后来并入希腊东方。"
+      }
+    },
+    {
+      "id": "gaul",
+      "faction": "west",
+      "name": {
+        "en": "Gaul",
+        "zh-HK": "高盧",
+        "zh-CN": "高卢"
+      },
+      "capitalId": null,
+      "annexedYear": null,
+      "d": "M171.4 320.0L342.9 320.0L342.9 170.7L171.4 170.7Z",
+      "label": {
+        "x": 257.1,
+        "y": 192.7
+      },
+      "labelEn": {
+        "x": 257.1,
+        "y": 192.7
+      },
+      "showLabel": true,
+      "note": {
+        "en": "Western provinces supplied soldiers, taxes and roads.",
+        "zh-HK": "西部行省提供士兵、稅收和道路。",
+        "zh-CN": "西部行省提供士兵、税收和道路。"
+      }
+    },
+    {
+      "id": "east",
+      "faction": "greece",
+      "name": {
+        "en": "Eastern Mediterranean",
+        "zh-HK": "東地中海",
+        "zh-CN": "东地中海"
+      },
+      "capitalId": "constantinople",
+      "annexedYear": null,
+      "d": "M689.1 392.5L768.0 392.5L768.0 332.8L689.1 332.8Z",
+      "label": {
+        "x": 728.5,
+        "y": 376.5
+      },
+      "labelEn": {
+        "x": 728.5,
+        "y": 376.5
+      },
+      "showLabel": false,
+      "note": {
+        "en": "The eastern empire later centred on Constantinople.",
+        "zh-HK": "東部帝國後來以君士坦丁堡為中心。",
+        "zh-CN": "东部帝国后来以君士坦丁堡为中心。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "rome",
+      "faction": "rome",
+      "name": {
+        "en": "Rome",
+        "zh-HK": "羅馬",
+        "zh-CN": "罗马"
+      },
+      "x": 420.0,
+      "y": 343.5,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Seat of the Republic and later the western emperors.",
+        "zh-HK": "共和與後來西部皇帝的中心。",
+        "zh-CN": "共和与后来西部皇帝的中心。"
+      },
+      "territoryId": "italy"
+    },
+    {
+      "id": "carthage",
+      "faction": "carthage",
+      "name": {
+        "en": "Carthage",
+        "zh-HK": "迦太基",
+        "zh-CN": "迦太基"
+      },
+      "x": 382.3,
+      "y": 451.2,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Defeated by Rome in the Punic Wars.",
+        "zh-HK": "在布匿戰爭中被羅馬擊敗。",
+        "zh-CN": "在布匿战争中被罗马击败。"
+      },
+      "territoryId": "africa"
+    },
+    {
+      "id": "athens",
+      "faction": "greece",
+      "name": {
+        "en": "Athens",
+        "zh-HK": "雅典",
+        "zh-CN": "雅典"
+      },
+      "x": 612.5,
+      "y": 427.1,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Greek learning continued under Roman rule.",
+        "zh-HK": "羅馬統治下希臘學術仍延續。",
+        "zh-CN": "罗马统治下希腊学术仍延续。"
+      },
+      "territoryId": "hellas"
+    },
+    {
+      "id": "constantinople",
+      "faction": "greece",
+      "name": {
+        "en": "Constantinople",
+        "zh-HK": "君士坦丁堡",
+        "zh-CN": "君士坦丁堡"
+      },
+      "x": 702.5,
+      "y": 362.5,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "en": "Constantine made this eastern capital in the 4th century.",
+        "zh-HK": "君士坦丁在4世紀以此為東部都城。",
+        "zh-CN": "君士坦丁在4世纪以此为东部都城。"
+      },
+      "territoryId": "east"
+    }
+  ],
+  "phases": [
+    {
+      "id": "p0",
+      "year": -509,
+      "yearLabel": {
+        "en": "509 BCE",
+        "zh-HK": "公元前509年",
+        "zh-CN": "公元前509年"
+      },
+      "stepLabel": {
+        "en": "Republic",
+        "zh-HK": "共和成立",
+        "zh-CN": "共和成立"
+      },
+      "fallen": null,
+      "label": {
+        "en": "The Roman Republic begins",
+        "zh-HK": "羅馬共和開始",
+        "zh-CN": "罗马共和开始"
+      },
+      "summary": {
+        "en": "Rome expelled its king and developed consuls, Senate and assemblies.",
+        "zh-HK": "羅馬驅逐國王，發展執政官、元老院和公民大會。",
+        "zh-CN": "罗马驱逐国王，发展执政官、元老院和公民大会。"
+      },
+      "keyTakeaway": {
+        "en": "Checks among offices limited any one man’s power.",
+        "zh-HK": "各官職互相制衡，限制一人獨攬大權。",
+        "zh-CN": "各官职互相制衡，限制一人独揽大权。"
+      },
+      "ownership": {
+        "italy": "rome",
+        "africa": "carthage",
+        "hellas": "greece",
+        "gaul": "west",
+        "east": "greece"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "rome"
+      ],
+      "relatedFigures": []
+    },
+    {
+      "id": "p1",
+      "year": -146,
+      "yearLabel": {
+        "en": "146 BCE",
+        "zh-HK": "公元前146年",
+        "zh-CN": "公元前146年"
+      },
+      "stepLabel": {
+        "en": "Punic Wars",
+        "zh-HK": "布匿戰爭",
+        "zh-CN": "布匿战争"
+      },
+      "fallen": "carthage",
+      "label": {
+        "en": "Rome defeats Carthage and Greece",
+        "zh-HK": "羅馬勝迦太基與希臘",
+        "zh-CN": "罗马胜迦太基与希腊"
+      },
+      "summary": {
+        "en": "Victory in the Punic Wars and the Greek East made Rome a Mediterranean power.",
+        "zh-HK": "布匿戰爭和希臘東方的勝利使羅馬成為地中海強權。",
+        "zh-CN": "布匿战争和希腊东方的胜利使罗马成为地中海强权。"
+      },
+      "keyTakeaway": {
+        "en": "Expansion strained republican institutions.",
+        "zh-HK": "擴張使共和制度承受壓力。",
+        "zh-CN": "扩张使共和制度承受压力。"
+      },
+      "ownership": {
+        "italy": "rome",
+        "africa": "rome",
+        "hellas": "rome",
+        "gaul": "west",
+        "east": "greece"
+      },
+      "arrows": [
+        {
+          "id": "r1",
+          "from": [
+            420.0,
+            343.5
+          ],
+          "to": [
+            382.3,
+            450.1
+          ],
+          "controlPoint": [
+            401.1,
+            378.8
+          ],
+          "label": {
+            "en": "Punic Wars",
+            "zh-HK": "布匿戰爭",
+            "zh-CN": "布匿战争"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": 32
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": 32
+          },
+          "kind": "campaign"
+        }
+      ],
+      "highlightCapitals": [
+        "rome",
+        "carthage"
+      ],
+      "relatedFigures": [
+        "julius-caesar"
+      ]
+    },
+    {
+      "id": "p2",
+      "year": -27,
+      "yearLabel": {
+        "en": "27 BCE",
+        "zh-HK": "公元前27年",
+        "zh-CN": "公元前27年"
+      },
+      "stepLabel": {
+        "en": "Empire",
+        "zh-HK": "帝國開始",
+        "zh-CN": "帝国开始"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Augustus and the Empire",
+        "zh-HK": "奧古斯都與帝國",
+        "zh-CN": "奥古斯都与帝国"
+      },
+      "summary": {
+        "en": "Augustus became the first emperor while keeping republican titles.",
+        "zh-HK": "奧古斯都成為首位皇帝，仍保留共和職銜。",
+        "zh-CN": "奥古斯都成为首位皇帝，仍保留共和职衔。"
+      },
+      "keyTakeaway": {
+        "en": "Roads, law and a standing army held the provinces together.",
+        "zh-HK": "道路、法律和常備軍把各行省連在一起。",
+        "zh-CN": "道路、法律和常备军把各行省连在一起。"
+      },
+      "ownership": {
+        "italy": "rome",
+        "africa": "rome",
+        "hellas": "rome",
+        "gaul": "rome",
+        "east": "rome"
+      },
+      "arrows": [
+        {
+          "id": "r2",
+          "from": [
+            420.0,
+            343.5
+          ],
+          "to": [
+            245.1,
+            196.3
+          ],
+          "controlPoint": [
+            332.6,
+            247.9
+          ],
+          "label": {
+            "en": "Western provinces",
+            "zh-HK": "西部行省",
+            "zh-CN": "西部行省"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -28
+          },
+          "kind": "campaign"
+        }
+      ],
+      "highlightCapitals": [
+        "rome"
+      ],
+      "relatedFigures": [
+        "augustus",
+        "trajan",
+        "hadrian"
+      ]
+    },
+    {
+      "id": "p3",
+      "year": 395,
+      "yearLabel": {
+        "en": "395 / 476",
+        "zh-HK": "395／476年",
+        "zh-CN": "395／476年"
+      },
+      "stepLabel": {
+        "en": "Split",
+        "zh-HK": "東西分治",
+        "zh-CN": "东西分治"
+      },
+      "fallen": null,
+      "label": {
+        "en": "East–West split and 476",
+        "zh-HK": "東西分治與476年",
+        "zh-CN": "东西分治与476年"
+      },
+      "summary": {
+        "en": "After 395 the empire was ruled in two halves. In 476 Odoacer removed the last western emperor.",
+        "zh-HK": "395年後帝國分東西而治。476年奧多亞塞廢黜最後一位西部皇帝。",
+        "zh-CN": "395年后帝国分东西而治。476年奥多亚塞废黜最后一位西部皇帝。"
+      },
+      "keyTakeaway": {
+        "en": "The eastern empire continued from Constantinople.",
+        "zh-HK": "東部帝國以君士坦丁堡繼續存在。",
+        "zh-CN": "东部帝国以君士坦丁堡继续存在。"
+      },
+      "ownership": {
+        "italy": "west",
+        "africa": "west",
+        "hellas": "greece",
+        "gaul": "west",
+        "east": "greece"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "rome",
+        "constantinople"
+      ],
+      "relatedFigures": [
+        "constantine-i",
+        "justinian"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "historical-sources-dating",
+  "grade": "s1",
+  "topicId": "human-needs",
+  "section": "sources",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Historical sources and dating",
+    "zh-HK": "史料與斷代",
+    "zh-CN": "史料与断代"
+  },
+  "subtitle": {
+    "en": "Primary and secondary sources, BCE and CE.",
+    "zh-HK": "原始與二手資料，以及公元前和公元。",
+    "zh-CN": "原始与二手资料，以及公元前和公元。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S1 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中一課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中一课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "primary",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 60,
+      "y": 50,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Primary sources",
+        "zh-HK": "原始資料",
+        "zh-CN": "原始资料"
+      },
+      "note": {
+        "en": "Objects, documents or traces from the time studied.",
+        "zh-HK": "來自所研究時代的器物、文獻或痕跡。",
+        "zh-CN": "来自所研究时代的器物、文献或痕迹。"
+      }
+    },
+    {
+      "id": "secondary",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 650,
+      "y": 50,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "Secondary sources",
+        "zh-HK": "二手資料",
+        "zh-CN": "二手资料"
+      },
+      "note": {
+        "en": "Later accounts that explain or interpret the past.",
+        "zh-HK": "後人解釋或整理過去的記述。",
+        "zh-CN": "后人解释或整理过去的记述。"
+      }
+    },
+    {
+      "id": "bce",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 60,
+      "y": 220,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "BCE dates",
+        "zh-HK": "公元前",
+        "zh-CN": "公元前"
+      },
+      "note": {
+        "en": "Years before the Common Era count backwards.",
+        "zh-HK": "公元前年份倒數計算。",
+        "zh-CN": "公元前年份倒数计算。"
+      }
+    },
+    {
+      "id": "ce",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 650,
+      "y": 220,
+      "w": 250,
+      "h": 80,
+      "label": {
+        "en": "CE dates",
+        "zh-HK": "公元",
+        "zh-CN": "公元"
+      },
+      "note": {
+        "en": "Years of the Common Era count forwards.",
+        "zh-HK": "公元年份順數計算。",
+        "zh-CN": "公元年份顺数计算。"
+      }
+    },
+    {
+      "id": "ask",
+      "kind": "band",
+      "tone": "ink",
+      "x": 355,
+      "y": 380,
+      "w": 250,
+      "h": 90,
+      "label": {
+        "en": "Ask the source",
+        "zh-HK": "追問史料",
+        "zh-CN": "追问史料"
+      },
+      "note": {
+        "en": "Who made it, when, and what can it prove?",
+        "zh-HK": "誰製作、何時、能證明甚麼？",
+        "zh-CN": "谁制作、何时、能证明甚么？"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "primary",
+      "to": "ask",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e2",
+      "from": "secondary",
+      "to": "ask",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "e3",
+      "from": "bce",
+      "to": "ask",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e4",
+      "from": "ce",
+      "to": "ask",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "left",
+      "toAnchor": "right"
+    }
+  ],
+  "modes": [
+    {
+      "id": "main",
+      "label": {
+        "en": "Sources",
+        "zh-HK": "史料",
+        "zh-CN": "史料"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Primary",
+            "zh-HK": "原始",
+            "zh-CN": "原始"
+          },
+          "summary": {
+            "en": "A pot from Sham Wan is a primary source.",
+            "zh-HK": "深灣出土的陶罐是原始資料。",
+            "zh-CN": "深湾出土的陶罐是原始资料。"
+          },
+          "takeaway": {
+            "en": "The object comes from the period itself.",
+            "zh-HK": "器物本身來自該時期。",
+            "zh-CN": "器物本身来自该时期。"
+          },
+          "visibleNodes": [
+            "primary",
+            "ask"
+          ],
+          "highlightNodes": [
+            "primary"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Secondary",
+            "zh-HK": "二手",
+            "zh-CN": "二手"
+          },
+          "summary": {
+            "en": "A museum panel explaining the site is secondary.",
+            "zh-HK": "解說遺址的博物館說明牌是二手資料。",
+            "zh-CN": "解说遗址的博物馆说明牌是二手资料。"
+          },
+          "takeaway": {
+            "en": "Later writers can still be useful if we check them.",
+            "zh-HK": "後人記述若經核對，仍然有用。",
+            "zh-CN": "后人记述若经核对，仍然有用。"
+          },
+          "visibleNodes": [
+            "primary",
+            "secondary",
+            "ask"
+          ],
+          "highlightNodes": [
+            "secondary"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": {
+        "en": "Dates",
+        "zh-HK": "年代",
+        "zh-CN": "年代"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "BCE",
+            "zh-HK": "公元前",
+            "zh-CN": "公元前"
+          },
+          "summary": {
+            "en": "10000 BCE is earlier than 3000 BCE.",
+            "zh-HK": "公元前10000年早於公元前3000年。",
+            "zh-CN": "公元前10000年早于公元前3000年。"
+          },
+          "takeaway": {
+            "en": "Larger BCE numbers are earlier.",
+            "zh-HK": "公元前數字愈大，年代愈早。",
+            "zh-CN": "公元前数字愈大，年代愈早。"
+          },
+          "visibleNodes": [
+            "bce",
+            "ask"
+          ],
+          "highlightNodes": [
+            "bce"
+          ],
+          "visibleEdges": [
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "CE",
+            "zh-HK": "公元",
+            "zh-CN": "公元"
+          },
+          "summary": {
+            "en": "476 CE is later than 27 BCE.",
+            "zh-HK": "公元476年晚於公元前27年。",
+            "zh-CN": "公元476年晚于公元前27年。"
+          },
+          "takeaway": {
+            "en": "Name the era before comparing years.",
+            "zh-HK": "比較年份前先說明紀元。",
+            "zh-CN": "比较年份前先说明纪元。"
+          },
+          "visibleNodes": [
+            "bce",
+            "ce",
+            "ask"
+          ],
+          "highlightNodes": [
+            "ce"
+          ],
+          "visibleEdges": [
+            "e3",
+            "e4"
+          ],
+          "highlightEdges": [
+            "e4"
+          ]
+        }
+      ]
+    }
+  ]
+}

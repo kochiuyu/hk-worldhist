@@ -17,7 +17,11 @@ import QuizBlock from '../components/QuizBlock.astro';
 import MapFigure from '../components/MapFigure.astro';
 import PictureStudy from '../components/PictureStudy.astro';
 import StudyDiagram from '../components/StudyDiagram.astro';
+import MapSimulation from '../components/MapSimulation.astro';
+import InteractiveDiagram from '../components/InteractiveDiagram.astro';
 import { localeHref } from '../lib/i18n';
+import { simulationsByTopic } from '../lib/simulations';
+import { interactiveDiagramsByTopic } from '../lib/interactive-diagrams';
 import {
   getCurriculumTopic, getQuizSet, getTopicContent,
   questionsForSet, allQuizSets, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic,
@@ -43,6 +47,8 @@ const termIds = new Set(content.sections.flatMap((section) => Object.keys(sectio
 const terms = allGlossary.filter((term) => termIds.has(term.id) || term.topicIds.includes(topicId));
 const tables = tablesByTopic.get(topicId) ?? [];
 const diagrams = diagramsByTopic.get(topicId) ?? [];
+const mapSims = simulationsByTopic.get(topicId) ?? [];
+const interactiveDiags = interactiveDiagramsByTopic.get(topicId) ?? [];
 const pictures = picturesByTopic.get(topicId) ?? [];
 const layers = pictures.filter(p=>p.layer).sort((a,b)=>Number(a.layer)-Number(b.layer));
 const quiz = getQuizSet(topicQuizId(topicId));
@@ -82,6 +88,14 @@ const orderSet = getQuizSet('order-' + topicId);
           {diagrams.map((diagram) => (
             <a href={`#diagram-${diagram.id}`}>{diagram.title[locale]}</a>
           ))}
+          {mapSims.map((simulation) => (
+            <a href={`#sim-${simulation.id}`}>{simulation.title[locale]}</a>
+          ))}
+          {interactiveDiags.map((diagram) => (
+            <a href={`#diag-${diagram.id}`}>{diagram.title[locale]}</a>
+          ))}
+          {mapSims.length > 0 && <a href={localeHref(locale, 'simulations', base)}>{uiText('simAllLink', locale)}</a>}
+          {interactiveDiags.length > 0 && <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)}</a>}
           {layers.length>0 && <a href="#period-title">{uiText('compareYears',locale)}</a>}
           <a href="#map">{uiText('lessonMap', locale)}</a>
           {pictures.length > 0 && <a href="#pictures">{uiText('pictureStudies', locale)}</a>}
@@ -149,6 +163,33 @@ const orderSet = getQuizSet('order-' + topicId);
             {diagrams.filter((diagram) => diagram.section === section.id).map((diagram) => (
               <StudyDiagram {diagram} {locale} />
             ))}
+            {mapSims.filter((simulation) => simulation.section === section.id).map((simulation) => (
+              <MapSimulation {locale} simulation={simulation} headingLevel="h3" />
+            ))}
+            {mapSims.filter((simulation) => (simulation.alsoSections ?? []).includes(section.id) && simulation.section !== section.id).map((simulation) => (
+              <p class="note no-print">
+                <a href={`#sim-${simulation.id}`}>{uiText('simSeeInLesson', locale)} · {simulation.title[locale]} →</a>
+              </p>
+            ))}
+            {interactiveDiags.filter((diagram) => diagram.section === section.id).map((diagram) => (
+              <InteractiveDiagram {locale} diagram={diagram} headingLevel="h3" />
+            ))}
+            {interactiveDiags.filter((diagram) => (diagram.alsoSections ?? []).includes(section.id) && diagram.section !== section.id).map((diagram) => (
+              <p class="note no-print">
+                <a href={`#diag-${diagram.id}`}>{uiText('diagramSeeInLesson', locale)} · {diagram.title[locale]} →</a>
+              </p>
+            ))}
+            {(mapSims.some((simulation) => simulation.section === section.id) || interactiveDiags.some((diagram) => diagram.section === section.id)) && (
+              <p class="note no-print">
+                {mapSims.some((simulation) => simulation.section === section.id) && (
+                  <a href={localeHref(locale, 'simulations', base)}>{uiText('simAllLink', locale)} →</a>
+                )}
+                {mapSims.some((simulation) => simulation.section === section.id) && interactiveDiags.some((diagram) => diagram.section === section.id) && ' · '}
+                {interactiveDiags.some((diagram) => diagram.section === section.id) && (
+                  <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)} →</a>
+                )}
+              </p>
+            )}
           </section>
           {section.comparison && (
             <aside class="compare" aria-labelledby={`compare-${section.id}`}>
