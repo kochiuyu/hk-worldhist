@@ -376,12 +376,12 @@
             "zh-CN": "前线"
           },
           "labelOffset": {
-            "x": 0,
-            "y": -16
+            "x": -46,
+            "y": -24
           },
           "labelOffsetEn": {
-            "x": 0,
-            "y": -16
+            "x": -46,
+            "y": -24
           },
           "kind": "campaign"
         }

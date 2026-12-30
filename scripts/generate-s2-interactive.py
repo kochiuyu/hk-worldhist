@@ -79,18 +79,19 @@ def capital(cid, faction_id, tid, lon, lat, boxmap, name, note, dx=12, dy=-12):
     }
 
 
-def arrow(aid, a, b, boxmap, label, kind="campaign", bend=18):
+def arrow(aid, a, b, boxmap, label, kind="campaign", bend=18, label_offset=None):
     x1, y1 = project(*a, boxmap)
     x2, y2 = project(*b, boxmap)
     mx, my = (x1 + x2) / 2, (y1 + y2) / 2 - bend
+    offset = label_offset or {"x": 0, "y": -16}
     return {
         "id": aid,
         "from": [x1, y1],
         "to": [x2, y2],
         "controlPoint": [round(mx, 1), round(my, 1)],
         "label": label,
-        "labelOffset": {"x": 0, "y": -16},
-        "labelOffsetEn": {"x": 0, "y": -16},
+        "labelOffset": dict(offset),
+        "labelOffsetEn": dict(offset),
         "kind": kind,
     }
 
@@ -371,7 +372,7 @@ def sim_industrial():
         "capitals": [
             capital("manchester", "britain", "britain", -2.24, 53.48, m, L("Manchester", "曼徹斯特", "曼彻斯特"), L("A fast-growing industrial town as workers left the countryside.", "工人離開農村後迅速擴張的工業城鎮。", "工人离开农村后迅速扩张的工业城镇。"), 12, -12),
             capital("paris", "france", "france", 2.35, 48.86, m, L("Paris", "巴黎", "巴黎"), L("Centre of the 1789 Revolution and later Napoleonic rule.", "1789 年革命與後來拿破崙統治的中心。", "1789 年革命与后来拿破仑统治的中心。"), 12, 16),
-            capital("brussels", "empire", "lowlands", 4.35, 50.85, m, L("Brussels", "布魯塞爾", "布鲁塞尔"), L("A Low Countries city on Napoleonic campaign routes.", "拿破崙戰役路線上的低地城市。", "拿破仑战役路线上的低地城市。"), 12, -12),
+            capital("brussels", "empire", "lowlands", 4.35, 50.85, m, L("Brussels", "布魯塞爾", "布鲁塞尔"), L("A Low Countries city on Napoleonic campaign routes.", "拿破崙戰役路線上的低地城市。", "拿破仑战役路线上的低地城市。"), -16, -16),
             capital("berlin", "revolt", "germany", 13.40, 52.52, m, L("Berlin", "柏林", "柏林"), L("A German centre touched by 1848 unrest.", "受 1848 年動盪影響的德意志中心。", "受 1848 年动荡影响的德意志中心。"), 12, -12),
             capital("milan", "revolt", "italy", 9.19, 45.46, m, L("Milan", "米蘭", "米兰"), L("A northern Italian city in the revolutionary age.", "革命時代的意大利北部城市。", "革命时代的意大利北部城市。"), 12, 14),
             capital("madrid", "empire", "iberia", -3.70, 40.42, m, L("Madrid", "馬德里", "马德里"), L("Iberian capital during the Napoleonic wars.", "拿破崙戰爭期間的伊比利亞都城。", "拿破仑战争期间的伊比利亚都城。"), 12, -12),
@@ -402,7 +403,7 @@ def sim_industrial():
                   L("A new wave of unrest crossed European cities in 1848.", "1848 年新一波動盪越過歐洲城市。", "1848 年新一波动荡越过欧洲城市。"),
                   L("Industrial towns and political demands met in the same century.", "工業城鎮與政治訴求在同一世紀相遇。", "工业城镇与政治诉求在同一世纪相遇。"),
                   own(tids, {"britain": "britain", "france": "revolt", "lowlands": "revolt", "germany": "revolt", "italy": "revolt", "iberia": "france"}),
-                  [arrow("a3", (2.35, 48.86), (13.40, 52.52), m, L("1848", "1848年", "1848年"), "migration", 14)],
+                  [arrow("a3", (2.35, 48.86), (13.40, 52.52), m, L("1848", "1848年", "1848年"), "migration", 14, {"x": 28, "y": -30})],
                   ["paris", "berlin", "milan"], []),
         ],
     }
@@ -585,7 +586,7 @@ def sim_colonial():
             capital("cape", "local", "africa", 18.42, -33.93, m, L("Cape Town", "開普敦", "开普敦"), L("A southern African port on European sea routes.", "歐洲航路上的南部非洲港口。", "欧洲航路上的南部非洲港口。"), 14, -14),
             capital("batavia", "company", "sea", 106.85, -6.21, m, L("Batavia", "巴達維亞", "巴达维亚"), L("A Dutch company port in Java.", "爪哇的荷蘭公司港口。", "爪哇的荷兰公司港口。"), 12, 14),
             capital("canton", "local", "china", 113.26, 23.13, m, L("Canton", "廣州", "广州"), L("The Qing port that long managed Western maritime trade.", "長期管理西方海上貿易的清代港口。", "长期管理西方海上贸易的清代港口。"), -16, -12),
-            capital("london", "europe", "europe", -0.13, 51.51, m, L("London", "倫敦", "伦敦"), L("An imperial capital directing overseas claims.", "指揮海外宣稱的帝國都城。", "指挥海外宣称的帝国都城。"), 14, 16),
+            capital("london", "europe", "europe", -0.13, 51.51, m, L("London", "倫敦", "伦敦"), L("An imperial capital directing overseas claims.", "指揮海外宣稱的帝國都城。", "指挥海外宣称的帝国都城。"), 92, 28),
         ],
         "phases": [
             phase("p1", 1600, L("17th century", "17 世紀", "17 世纪"), L("Posts", "貿易站", "贸易站"),
@@ -804,7 +805,7 @@ def sim_civilwar():
                   L("The American Civil War lasted from 1861 to 1865.", "南北戰爭由 1861 年打到 1865 年。", "南北战争由 1861 年打到 1865 年。"),
                   L("Secession turned a political crisis into war.", "脫離聯邦使政治危機變成戰爭。", "脱离联邦使政治危机变成战争。"),
                   own(tids, {"north": "union", "south": "confederacy", "border": "border", "west": "union"}),
-                  [arrow("a1", (-77.44, 37.54), (-77.04, 38.91), m, L("Front", "前線", "前线"), "campaign", 10)],
+                  [arrow("a1", (-77.44, 37.54), (-77.04, 38.91), m, L("Front", "前線", "前线"), "campaign", 10, {"x": -46, "y": -24})],
                   ["washington", "richmond"], ["abraham-lincoln"]),
             phase("p3", 1863, L("1863", "1863年", "1863年"), L("Gettysburg", "吉提斯堡", "葛底斯堡"),
                   L("Gettysburg and emancipation", "吉提斯堡與解放", "葛底斯堡与解放"),

@@ -292,12 +292,12 @@
       "x": 290.7,
       "y": 254.9,
       "label": {
-        "dx": 12,
-        "dy": -12
+        "dx": -16,
+        "dy": -16
       },
       "labelEn": {
-        "dx": 12,
-        "dy": -12
+        "dx": -16,
+        "dy": -16
       },
       "note": {
         "en": "A Low Countries city on Napoleonic campaign routes.",
@@ -634,12 +634,12 @@
             "zh-CN": "1848年"
           },
           "labelOffset": {
-            "x": 0,
-            "y": -16
+            "x": 28,
+            "y": -30
           },
           "labelOffsetEn": {
-            "x": 0,
-            "y": -16
+            "x": 28,
+            "y": -30
           },
           "kind": "migration"
         }
