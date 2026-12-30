@@ -58,9 +58,9 @@ def territory(tid, faction_id, name, note, capital=None):
     }
 
 
-def capital(cid, faction_id, tid, lon, lat, boxmap, name, note, dx=12, dy=-14):
+def capital(cid, faction_id, tid, lon, lat, boxmap, name, note, dx=12, dy=-14, phases=None):
     x, y = project(lon, lat, boxmap)
-    return {
+    data = {
         "id": cid,
         "faction": faction_id,
         "territoryId": tid,
@@ -70,6 +70,27 @@ def capital(cid, faction_id, tid, lon, lat, boxmap, name, note, dx=12, dy=-14):
         "label": {"dx": dx, "dy": dy},
         "labelEn": {"dx": dx, "dy": dy},
         "note": note,
+    }
+    if phases is not None:
+        data["phases"] = phases
+    return data
+
+
+def edge_arrow(aid, start, end, label, kind="campaign", label_offset=None, trim_start=True, trim_end=True):
+    offset = label_offset or {"x": 0, "y": -16}
+    mx = (start[0] + end[0]) / 2
+    my = (start[1] + end[1]) / 2 - 8
+    return {
+        "id": aid,
+        "from": [round(start[0], 1), round(start[1], 1)],
+        "to": [round(end[0], 1), round(end[1], 1)],
+        "controlPoint": [round(mx, 1), round(my, 1)],
+        "label": label,
+        "labelOffset": dict(offset),
+        "labelOffsetEn": dict(offset),
+        "trimStart": trim_start,
+        "trimEnd": trim_end,
+        "kind": kind,
     }
 
 
@@ -394,14 +415,20 @@ def sim_wwii():
                   L("Germany invaded Poland in 1939; France fell in 1940; Japan attacked Pearl Harbor in 1941.", "德國 1939 年入侵波蘭；法國 1940 年淪陷；日本 1941 年偷襲珍珠港。", "德国 1939 年入侵波兰；法国 1940 年沦陷；日本 1941 年偷袭珍珠港。"),
                   L("The war joined European and Asian theatres.", "戰爭把歐洲與亞洲戰場連在一起。", "战争把欧洲与亚洲战场连在一起。"),
                   own(tids, {"germany": "axis", "ussr": "ussr", "britain": "allies", "usa": "allies", "japan": "axis", "china": "allies"}),
-                  [arrow("c1", (139.69, 35.68), (-157.9, 21.3), m, L("1941", "1941年", "1941年"), bend=30)],
+                  [
+                      edge_arrow("c1", project(139.69, 35.68, m), (946, 198), L("1941", "1941年", "1941年"), label_offset={"x": -8, "y": -22}, trim_end=False),
+                      edge_arrow("c1b", (16, 286), project(-157.9, 21.3, m), L("Pacific", "太平洋", "太平洋"), label_offset={"x": 28, "y": 18}, trim_start=False),
+                  ],
                   ["berlin", "tokyo"], ["tojo", "winston-churchill"]),
             phase("p2", 1942, L("1942–43", "1942–43年", "1942–43年"), L("Turns", "轉折", "转折"),
                   L("Midway and Stalingrad", "中途島與斯大林格勒", "中途岛与斯大林格勒"),
                   L("Midway in 1942 and Stalingrad in 1943 were turning points in different theatres.", "1942 年中途島和 1943 年斯大林格勒是不同戰場的轉捩點。", "1942 年中途岛和 1943 年斯大林格勒是不同战场的转折点。"),
                   L("After these battles the Axis lost the initiative.", "這些戰役後軸心國失去主動。", "这些战役后轴心国失去主动。"),
                   own(tids, {"germany": "axis", "ussr": "ussr", "britain": "allies", "usa": "allies", "japan": "axis", "china": "allies"}),
-                  [arrow("c2", (-157.9, 28.2), (139.69, 35.68), m, L("Midway", "中途島", "中途岛"), bend=-20)],
+                  [
+                      edge_arrow("c2", project(-157.9, 28.2, m), (14, 236), L("Pacific", "太平洋", "太平洋"), label_offset={"x": 26, "y": -18}, trim_end=False),
+                      edge_arrow("c2b", (946, 196), project(139.69, 35.68, m), L("Midway", "中途島", "中途岛"), label_offset={"x": -18, "y": -24}, trim_start=False),
+                  ],
                   ["moscow", "washington"], ["joseph-stalin"]),
             phase("p3", 1944, L("1944", "1944年", "1944年"), L("Normandy", "諾曼第", "诺曼底"),
                   L("Normandy landings", "諾曼第登陸", "诺曼底登陆"),
@@ -791,6 +818,7 @@ def sim_hk_urban():
             faction("harbour", "Harbour core", "海港核心", "海港核心", 1),
             faction("towns", "New towns", "新市鎮", "新市镇", 0),
             faction("links", "New links", "新連繫", "新连系", 3),
+            faction("later", "Later growth", "其後發展", "其后发展", 4),
         ],
         [
             territory("island", "harbour", L("Hong Kong Island", "香港島", "香港岛"), L("The Island remained the colonial and later financial core.", "港島一直是殖民時期及後來的金融核心。", "港岛一直是殖民时期及后来的金融核心。"), "central"),
@@ -803,29 +831,29 @@ def sim_hk_urban():
         [
             capital("central", "harbour", "island", 114.158, 22.282, m, L("Central", "中環", "中环"), L("The harbour skyline later showed the financial city.", "維港天際線後來顯示金融城市。", "维港天际线后来显示金融城市。"), 12, 16),
             capital("tst", "harbour", "kowloon", 114.172, 22.298, m, L("Tsim Sha Tsui", "尖沙咀", "尖沙咀"), L("Kowloon faced the Island across Victoria Harbour.", "九龍隔維多利亞港與港島相對。", "九龙隔维多利亚港与港岛相对。"), 12, -16),
-            capital("tsuennwan", "towns", "tsuennwan", 114.114, 22.371, m, L("Tsuen Wan", "荃灣", "荃湾"), L("The Tsuen Wan line connected new housing to urban jobs.", "荃灣綫把新房屋連接市區職位。", "荃湾线把新房屋连接市区职位。"), 12, -16),
-            capital("shatin", "towns", "shatin", 114.188, 22.382, m, L("Sha Tin", "沙田", "沙田"), L("Sha Tin grew as a planned new town.", "沙田作為規劃新市鎮發展。", "沙田作为规划新市镇发展。"), 12, -16),
-            capital("tuenmun", "towns", "tuenmun", 113.977, 22.391, m, L("Tuen Mun", "屯門", "屯门"), L("Tuen Mun housed part of the growing population.", "屯門安置部分增長人口。", "屯门安置部分增长人口。"), 12, 16),
-            capital("clk", "links", "lantau", 113.915, 22.309, m, L("Chek Lap Kok", "赤鱲角", "赤鱲角"), L("Flights moved from Kai Tak to Chek Lap Kok in 1998.", "航班在 1998 年由啟德遷往赤鱲角。", "航班在 1998 年由启德迁往赤鱲角。"), 12, 16),
+            capital("tsuennwan", "towns", "tsuennwan", 114.114, 22.371, m, L("Tsuen Wan", "荃灣", "荃湾"), L("The Tsuen Wan line connected new housing to urban jobs.", "荃灣綫把新房屋連接市區職位。", "荃湾线把新房屋连接市区职位。"), 12, -16, [1, 2, 3]),
+            capital("shatin", "towns", "shatin", 114.188, 22.382, m, L("Sha Tin", "沙田", "沙田"), L("Sha Tin grew as a planned new town.", "沙田作為規劃新市鎮發展。", "沙田作为规划新市镇发展。"), 12, -16, [2, 3]),
+            capital("tuenmun", "towns", "tuenmun", 113.977, 22.391, m, L("Tuen Mun", "屯門", "屯门"), L("Tuen Mun housed part of the growing population.", "屯門安置部分增長人口。", "屯门安置部分增长人口。"), 12, 16, [2, 3]),
+            capital("clk", "links", "lantau", 113.915, 22.309, m, L("Chek Lap Kok", "赤鱲角", "赤鱲角"), L("Flights moved from Kai Tak to Chek Lap Kok in 1998.", "航班在 1998 年由啟德遷往赤鱲角。", "航班在 1998 年由启德迁往赤鱲角。"), 12, 16, [3]),
         ],
         [
             phase("p1", 1945, L("1945–53", "1945–53年", "1945–53年"), L("Recover", "恢復", "恢复"),
                   L("Harbour recovery", "海港恢復", "海港恢复"),
                   L("After 1945 Hong Kong recovered as a trading port. Refugees crowded hillside huts.", "1945 年後香港恢復為貿易港。難民擠在山邊寮屋。", "1945 年后香港恢复为贸易港。难民挤在山边寮屋。"),
                   L("Urban growth began from a crowded harbour city.", "城市發展從擠迫的海港城市開始。", "城市发展从挤迫的海港城市开始。"),
-                  own(tids, {"island": "harbour", "kowloon": "harbour", "tsuennwan": "harbour", "shatin": "harbour", "tuenmun": "harbour", "lantau": "harbour"}),
+                  own(tids, {"island": "harbour", "kowloon": "harbour", "tsuennwan": "later", "shatin": "later", "tuenmun": "later", "lantau": "later"}),
                   [], ["central", "tst"], []),
             phase("p2", 1953, L("1953–70s", "1953–70年代", "1953–70年代"), L("Housing", "房屋", "房屋"),
                   L("Public housing", "公營房屋", "公营房屋"),
                   L("The public housing programme began after the 1953 Shek Kip Mei fire.", "1953 年石硤尾大火後開始發展公營房屋。", "1953 年石硖尾大火后开始发展公营房屋。"),
                   L("Housing policy answered fire, refugees and crowding.", "房屋政策回應火災、難民和擠迫。", "房屋政策回应火灾、难民和挤迫。"),
-                  own(tids, {"island": "harbour", "kowloon": "harbour", "tsuennwan": "towns", "shatin": "harbour", "tuenmun": "harbour", "lantau": "harbour"}),
+                  own(tids, {"island": "harbour", "kowloon": "harbour", "tsuennwan": "towns", "shatin": "later", "tuenmun": "later", "lantau": "later"}),
                   [], ["tst", "tsuennwan"], ["murray-maclehose"]),
             phase("p3", 1973, L("1970s–80s", "1970–80年代", "1970–80年代"), L("Towns", "新市鎮", "新市镇"),
                   L("New towns and MTR", "新市鎮與地鐵", "新市镇与地铁"),
                   L("Sha Tin and Tuen Mun followed Tsuen Wan. Mass transit linked new towns to jobs.", "沙田和屯門繼荃灣之後發展。集體運輸把新市鎮連到職位。", "沙田和屯门继荃湾之后发展。集体运输把新市镇连到职位。"),
                   L("A single network of housing and transport linked the territory.", "房屋和交通網絡把全港連成一體。", "房屋和交通网络把全港连成一体。"),
-                  own(tids, {"island": "harbour", "kowloon": "harbour", "tsuennwan": "towns", "shatin": "towns", "tuenmun": "towns", "lantau": "harbour"}),
+                  own(tids, {"island": "harbour", "kowloon": "harbour", "tsuennwan": "towns", "shatin": "towns", "tuenmun": "towns", "lantau": "later"}),
                   [arrow("h1", (114.158, 22.282), (114.188, 22.382), m, L("MTR", "地鐵", "地铁"), "trade", 8)],
                   ["shatin", "tuenmun", "tsuennwan"], []),
             phase("p4", 1998, L("1990s", "1990年代", "1990年代"), L("Airport", "機場", "机场"),

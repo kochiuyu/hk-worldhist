@@ -56,6 +56,16 @@
       },
       "color": "#3d6b4f",
       "ink": "#fffdf8"
+    },
+    {
+      "id": "later",
+      "name": {
+        "en": "Later growth",
+        "zh-HK": "其後發展",
+        "zh-CN": "其后发展"
+      },
+      "color": "#8a6230",
+      "ink": "#fffdf8"
     }
   ],
   "territories": [
@@ -290,7 +300,12 @@
         "en": "The Tsuen Wan line connected new housing to urban jobs.",
         "zh-HK": "荃灣綫把新房屋連接市區職位。",
         "zh-CN": "荃湾线把新房屋连接市区职位。"
-      }
+      },
+      "phases": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "id": "shatin",
@@ -315,7 +330,11 @@
         "en": "Sha Tin grew as a planned new town.",
         "zh-HK": "沙田作為規劃新市鎮發展。",
         "zh-CN": "沙田作为规划新市镇发展。"
-      }
+      },
+      "phases": [
+        2,
+        3
+      ]
     },
     {
       "id": "tuenmun",
@@ -340,7 +359,11 @@
         "en": "Tuen Mun housed part of the growing population.",
         "zh-HK": "屯門安置部分增長人口。",
         "zh-CN": "屯门安置部分增长人口。"
-      }
+      },
+      "phases": [
+        2,
+        3
+      ]
     },
     {
       "id": "clk",
@@ -365,7 +388,10 @@
         "en": "Flights moved from Kai Tak to Chek Lap Kok in 1998.",
         "zh-HK": "航班在 1998 年由啟德遷往赤鱲角。",
         "zh-CN": "航班在 1998 年由启德迁往赤鱲角。"
-      }
+      },
+      "phases": [
+        3
+      ]
     }
   ],
   "phases": [
@@ -401,10 +427,10 @@
       "ownership": {
         "island": "harbour",
         "kowloon": "harbour",
-        "tsuennwan": "harbour",
-        "shatin": "harbour",
-        "tuenmun": "harbour",
-        "lantau": "harbour"
+        "tsuennwan": "later",
+        "shatin": "later",
+        "tuenmun": "later",
+        "lantau": "later"
       },
       "arrows": [],
       "highlightCapitals": [
@@ -446,9 +472,9 @@
         "island": "harbour",
         "kowloon": "harbour",
         "tsuennwan": "towns",
-        "shatin": "harbour",
-        "tuenmun": "harbour",
-        "lantau": "harbour"
+        "shatin": "later",
+        "tuenmun": "later",
+        "lantau": "later"
       },
       "arrows": [],
       "highlightCapitals": [
@@ -494,7 +520,7 @@
         "tsuennwan": "towns",
         "shatin": "towns",
         "tuenmun": "towns",
-        "lantau": "harbour"
+        "lantau": "later"
       },
       "arrows": [
         {

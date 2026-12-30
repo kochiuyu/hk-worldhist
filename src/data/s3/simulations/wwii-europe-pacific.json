@@ -414,12 +414,12 @@
             204.6
           ],
           "to": [
-            33.2,
-            279.4
+            946,
+            198
           ],
           "controlPoint": [
-            441.3,
-            212.0
+            897.7,
+            193.3
           ],
           "label": {
             "en": "1941",
@@ -427,13 +427,46 @@
             "zh-CN": "1941年"
           },
           "labelOffset": {
-            "x": 0,
-            "y": -16
+            "x": -8,
+            "y": -22
           },
           "labelOffsetEn": {
-            "x": 0,
-            "y": -16
+            "x": -8,
+            "y": -22
           },
+          "trimStart": true,
+          "trimEnd": false,
+          "kind": "campaign"
+        },
+        {
+          "id": "c1b",
+          "from": [
+            16,
+            286
+          ],
+          "to": [
+            33.2,
+            279.4
+          ],
+          "controlPoint": [
+            24.6,
+            274.7
+          ],
+          "label": {
+            "en": "Pacific",
+            "zh-HK": "太平洋",
+            "zh-CN": "太平洋"
+          },
+          "labelOffset": {
+            "x": 28,
+            "y": 18
+          },
+          "labelOffsetEn": {
+            "x": 28,
+            "y": 18
+          },
+          "trimStart": false,
+          "trimEnd": true,
           "kind": "campaign"
         }
       ],
@@ -491,12 +524,43 @@
             243.5
           ],
           "to": [
+            14,
+            236
+          ],
+          "controlPoint": [
+            23.6,
+            231.8
+          ],
+          "label": {
+            "en": "Pacific",
+            "zh-HK": "太平洋",
+            "zh-CN": "太平洋"
+          },
+          "labelOffset": {
+            "x": 26,
+            "y": -18
+          },
+          "labelOffsetEn": {
+            "x": 26,
+            "y": -18
+          },
+          "trimStart": true,
+          "trimEnd": false,
+          "kind": "campaign"
+        },
+        {
+          "id": "c2b",
+          "from": [
+            946,
+            196
+          ],
+          "to": [
             849.4,
             204.6
           ],
           "controlPoint": [
-            441.3,
-            244.1
+            897.7,
+            192.3
           ],
           "label": {
             "en": "Midway",
@@ -504,13 +568,15 @@
             "zh-CN": "中途岛"
           },
           "labelOffset": {
-            "x": 0,
-            "y": -16
+            "x": -18,
+            "y": -24
           },
           "labelOffsetEn": {
-            "x": 0,
-            "y": -16
+            "x": -18,
+            "y": -24
           },
+          "trimStart": false,
+          "trimEnd": true,
           "kind": "campaign"
         }
       ],
