@@ -1,0 +1,274 @@
+{
+  "id": "hk-entrepot-mechanics",
+  "grade": "s2",
+  "topicId": "hong-kong-late-19th",
+  "section": "economy-livelihood",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Free port and entrepôt mechanics",
+    "zh-HK": "自由港與轉口運作",
+    "zh-CN": "自由港与转口运作"
+  },
+  "subtitle": {
+    "en": "Compradors, godowns and shipping.",
+    "zh-HK": "買辦、貨倉與航運。",
+    "zh-CN": "买办、货仓与航运。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "t1",
+      "kind": "card",
+      "tone": "jade",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Free port",
+        "zh-HK": "自由港",
+        "zh-CN": "自由港"
+      },
+      "note": {
+        "en": "Most goods entered and left without customs duties.",
+        "zh-HK": "大部分貨物進出無須繳交關稅。",
+        "zh-CN": "大部分货物进出无须缴交关税。"
+      }
+    },
+    {
+      "id": "t2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Comprador",
+        "zh-HK": "買辦",
+        "zh-CN": "买办"
+      },
+      "note": {
+        "en": "A comprador introduced merchants and helped settle accounts.",
+        "zh-HK": "買辦介紹商人並協助結帳。",
+        "zh-CN": "买办介绍商人并协助结帐。"
+      }
+    },
+    {
+      "id": "t3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Godown",
+        "zh-HK": "貨倉",
+        "zh-CN": "货仓"
+      },
+      "note": {
+        "en": "Cargo waited in warehouses to fill a ship or be resold.",
+        "zh-HK": "貨物在貨倉等候滿船或再次出售。",
+        "zh-CN": "货物在货仓等候满船或再次出售。"
+      }
+    },
+    {
+      "id": "t4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Shipping",
+        "zh-HK": "航運",
+        "zh-CN": "航运"
+      },
+      "note": {
+        "en": "Steam, docks and banks such as HSBC in 1865 served the port.",
+        "zh-HK": "蒸汽、船塢和 1865 年滙豐等銀行服務港口。",
+        "zh-CN": "蒸汽、船坞和 1865 年汇丰等银行服务港口。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "t1",
+      "to": "t2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "t2",
+      "to": "t3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "t3",
+      "to": "t4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Free port",
+            "zh-HK": "自由港",
+            "zh-CN": "自由港"
+          },
+          "summary": {
+            "en": "Duty-free rules attracted merchants.",
+            "zh-HK": "免稅規則吸引商人。",
+            "zh-CN": "免税规则吸引商人。"
+          },
+          "takeaway": {
+            "en": "Free port is a customs rule.",
+            "zh-HK": "自由港是關稅規則。",
+            "zh-CN": "自由港是关税规则。"
+          },
+          "visibleNodes": [
+            "t1"
+          ],
+          "highlightNodes": [
+            "t1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Comprador",
+            "zh-HK": "買辦",
+            "zh-CN": "买办"
+          },
+          "summary": {
+            "en": "Language and credit needed intermediaries.",
+            "zh-HK": "語言和信用需要中介。",
+            "zh-CN": "语言和信用需要中介。"
+          },
+          "takeaway": {
+            "en": "Trade needed local knowledge.",
+            "zh-HK": "貿易需要本地知識。",
+            "zh-CN": "贸易需要本地知识。"
+          },
+          "visibleNodes": [
+            "t1",
+            "t2"
+          ],
+          "highlightNodes": [
+            "t2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Godown",
+            "zh-HK": "貨倉",
+            "zh-CN": "货仓"
+          },
+          "summary": {
+            "en": "Storage made indirect routes cheaper.",
+            "zh-HK": "倉存使間接路線更便宜。",
+            "zh-CN": "仓存使间接路线更便宜。"
+          },
+          "takeaway": {
+            "en": "An entrepôt stores as well as ships.",
+            "zh-HK": "轉口港既儲存也轉運。",
+            "zh-CN": "转口港既储存也转运。"
+          },
+          "visibleNodes": [
+            "t1",
+            "t2",
+            "t3"
+          ],
+          "highlightNodes": [
+            "t3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Shipping",
+            "zh-HK": "航運",
+            "zh-CN": "航运"
+          },
+          "summary": {
+            "en": "Hongkong and Whampoa Dock dated from 1863.",
+            "zh-HK": "香港黃埔船塢始於 1863 年。",
+            "zh-CN": "香港黄埔船坞始于 1863 年。"
+          },
+          "takeaway": {
+            "en": "A trading port also built its own services.",
+            "zh-HK": "貿易港也建立本身的服務。",
+            "zh-CN": "贸易港也建立本身的服务。"
+          },
+          "visibleNodes": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ],
+          "highlightNodes": [
+            "t4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

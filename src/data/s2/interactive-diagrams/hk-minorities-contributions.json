@@ -1,0 +1,274 @@
+{
+  "id": "hk-minorities-contributions",
+  "grade": "s2",
+  "topicId": "hong-kong-late-19th",
+  "section": "minorities",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Minorities in 19th-century Hong Kong",
+    "zh-HK": "19 世紀香港的少數族裔",
+    "zh-CN": "19 世纪香港的少数族裔"
+  },
+  "subtitle": {
+    "en": "Europeans, Americans, Eurasians, South Asians and Jewish families.",
+    "zh-HK": "歐美人士、歐亞裔、南亞裔與猶太家庭。",
+    "zh-CN": "欧美人士、欧亚裔、南亚裔与犹太家庭。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "m1",
+      "kind": "card",
+      "tone": "jade",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Firms",
+        "zh-HK": "洋行",
+        "zh-CN": "洋行"
+      },
+      "note": {
+        "en": "Europeans and Americans ran trading firms, banks and shipping.",
+        "zh-HK": "歐美人士經營洋行、銀行和航運。",
+        "zh-CN": "欧美人士经营洋行、银行和航运。"
+      }
+    },
+    {
+      "id": "m2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Chater",
+        "zh-HK": "遮打",
+        "zh-CN": "遮打"
+      },
+      "note": {
+        "en": "Catchick Paul Chater, an Armenian businessman, helped develop land and public works.",
+        "zh-HK": "亞美尼亞商人遮打協助發展土地和公共工程。",
+        "zh-CN": "亚美尼亚商人遮打协助发展土地和公共工程。"
+      }
+    },
+    {
+      "id": "m3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Star Ferry",
+        "zh-HK": "天星小輪",
+        "zh-CN": "天星小轮"
+      },
+      "note": {
+        "en": "The Star Ferry, linked with Dorabjee, connected the Island and Kowloon.",
+        "zh-HK": "與米泰華拉相關的天星小輪連接港島和九龍。",
+        "zh-CN": "与米泰华拉相关的天星小轮连接港岛和九龙。"
+      }
+    },
+    {
+      "id": "m4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Ho Tung",
+        "zh-HK": "何東",
+        "zh-CN": "何东"
+      },
+      "note": {
+        "en": "Sir Robert Ho Tung, of mixed parentage, became a leading businessman.",
+        "zh-HK": "有混血背景的何東成為重要商人。",
+        "zh-CN": "有混血背景的何东成为重要商人。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "m1",
+      "to": "m2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "m2",
+      "to": "m3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "m3",
+      "to": "m4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Firms",
+            "zh-HK": "洋行",
+            "zh-CN": "洋行"
+          },
+          "summary": {
+            "en": "Start with commercial elites, then look beyond them.",
+            "zh-HK": "先看商業精英，再看他們以外的人。",
+            "zh-CN": "先看商业精英，再看他们以外的人。"
+          },
+          "takeaway": {
+            "en": "A port connected distant markets.",
+            "zh-HK": "港口連繫遠方市場。",
+            "zh-CN": "港口连系远方市场。"
+          },
+          "visibleNodes": [
+            "m1"
+          ],
+          "highlightNodes": [
+            "m1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Chater",
+            "zh-HK": "遮打",
+            "zh-CN": "遮打"
+          },
+          "summary": {
+            "en": "The Praya reclamation created new harbour frontage.",
+            "zh-HK": "海旁填海造出新的海港臨街地。",
+            "zh-CN": "海旁填海造出新的海港临街地。"
+          },
+          "takeaway": {
+            "en": "Ask whose property gained value.",
+            "zh-HK": "要問誰的物業升值。",
+            "zh-CN": "要问谁的物业升值。"
+          },
+          "visibleNodes": [
+            "m1",
+            "m2"
+          ],
+          "highlightNodes": [
+            "m2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Star Ferry",
+            "zh-HK": "天星小輪",
+            "zh-CN": "天星小轮"
+          },
+          "summary": {
+            "en": "A timetable changed how people crossed the harbour.",
+            "zh-HK": "時間表改變人們過海的方式。",
+            "zh-CN": "时间表改变人们过海的方式。"
+          },
+          "takeaway": {
+            "en": "Transport and Kowloon growth reinforced each other.",
+            "zh-HK": "交通與九龍發展互相促進。",
+            "zh-CN": "交通与九龙发展互相促进。"
+          },
+          "visibleNodes": [
+            "m1",
+            "m2",
+            "m3"
+          ],
+          "highlightNodes": [
+            "m3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Ho Tung",
+            "zh-HK": "何東",
+            "zh-CN": "何东"
+          },
+          "summary": {
+            "en": "Indian police, Portuguese clerks and Jewish families such as the Kadoories also lived here.",
+            "zh-HK": "印度警員、葡裔文員和嘉道理等猶太家庭也住在這裏。",
+            "zh-CN": "印度警员、葡裔文员和嘉道理等犹太家庭也住在这里。"
+          },
+          "takeaway": {
+            "en": "Hong Kong was a multi-ethnic port under British rule.",
+            "zh-HK": "香港在英國統治下仍是多元族群港口。",
+            "zh-CN": "香港在英国统治下仍是多元族群港口。"
+          },
+          "visibleNodes": [
+            "m1",
+            "m2",
+            "m3",
+            "m4"
+          ],
+          "highlightNodes": [
+            "m4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

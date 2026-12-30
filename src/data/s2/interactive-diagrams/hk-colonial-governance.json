@@ -1,0 +1,274 @@
+{
+  "id": "hk-colonial-governance",
+  "grade": "s2",
+  "topicId": "hong-kong-late-19th",
+  "section": "colonial-rule",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Governor, ExecCo and LegCo",
+    "zh-HK": "總督、議政局與定例局",
+    "zh-CN": "总督、议政局与定例局"
+  },
+  "subtitle": {
+    "en": "Early British colonial government in Hong Kong.",
+    "zh-HK": "香港早期英國殖民政府。",
+    "zh-CN": "香港早期英国殖民政府。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "h1",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Governor",
+        "zh-HK": "總督",
+        "zh-CN": "总督"
+      },
+      "note": {
+        "en": "The governor headed colonial government.",
+        "zh-HK": "總督領導殖民政府。",
+        "zh-CN": "总督领导殖民政府。"
+      }
+    },
+    {
+      "id": "h2",
+      "kind": "card",
+      "tone": "jade",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "ExecCo",
+        "zh-HK": "議政局",
+        "zh-CN": "议政局"
+      },
+      "note": {
+        "en": "The Executive Council advised the governor.",
+        "zh-HK": "議政局向總督提供意見。",
+        "zh-CN": "议政局向总督提供意见。"
+      }
+    },
+    {
+      "id": "h3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "LegCo",
+        "zh-HK": "定例局",
+        "zh-CN": "定例局"
+      },
+      "note": {
+        "en": "The Legislative Council made laws.",
+        "zh-HK": "定例局立法。",
+        "zh-CN": "定例局立法。"
+      }
+    },
+    {
+      "id": "h4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Chinese majority",
+        "zh-HK": "華人多數",
+        "zh-CN": "华人多数"
+      },
+      "note": {
+        "en": "The Chinese majority had little formal political power.",
+        "zh-HK": "華人佔大多數，卻缺少正式政治權力。",
+        "zh-CN": "华人占大多数，却缺少正式政治权力。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "h1",
+      "to": "h2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "h2",
+      "to": "h3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "h3",
+      "to": "h4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Governor",
+            "zh-HK": "總督",
+            "zh-CN": "总督"
+          },
+          "summary": {
+            "en": "Start with the governor’s office.",
+            "zh-HK": "從總督職位開始。",
+            "zh-CN": "从总督职位开始。"
+          },
+          "takeaway": {
+            "en": "Executive power sat with the governor.",
+            "zh-HK": "行政權在總督。",
+            "zh-CN": "行政权在总督。"
+          },
+          "visibleNodes": [
+            "h1"
+          ],
+          "highlightNodes": [
+            "h1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "ExecCo",
+            "zh-HK": "議政局",
+            "zh-CN": "议政局"
+          },
+          "summary": {
+            "en": "Advice was not the same as elected control.",
+            "zh-HK": "提供意見不同於民選控制。",
+            "zh-CN": "提供意见不同于民选控制。"
+          },
+          "takeaway": {
+            "en": "Name the advisory council.",
+            "zh-HK": "指出諮詢機構。",
+            "zh-CN": "指出咨询机构。"
+          },
+          "visibleNodes": [
+            "h1",
+            "h2"
+          ],
+          "highlightNodes": [
+            "h2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "LegCo",
+            "zh-HK": "定例局",
+            "zh-CN": "定例局"
+          },
+          "summary": {
+            "en": "In the 19th century officials and appointed unofficials dominated.",
+            "zh-HK": "19 世紀由官員和委任非官守議員主導。",
+            "zh-CN": "19 世纪由官员和委任非官守议员主导。"
+          },
+          "takeaway": {
+            "en": "Law-making was not popular election.",
+            "zh-HK": "立法並非普選。",
+            "zh-CN": "立法并非普选。"
+          },
+          "visibleNodes": [
+            "h1",
+            "h2",
+            "h3"
+          ],
+          "highlightNodes": [
+            "h3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Chinese majority",
+            "zh-HK": "華人多數",
+            "zh-CN": "华人多数"
+          },
+          "summary": {
+            "en": "Chinese merchants still mattered to the economy.",
+            "zh-HK": "華商對經濟仍然重要。",
+            "zh-CN": "华商对经济仍然重要。"
+          },
+          "takeaway": {
+            "en": "Economic weight was not the same as political power.",
+            "zh-HK": "經濟分量不同於政治權力。",
+            "zh-CN": "经济分量不同于政治权力。"
+          },
+          "visibleNodes": [
+            "h1",
+            "h2",
+            "h3",
+            "h4"
+          ],
+          "highlightNodes": [
+            "h4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

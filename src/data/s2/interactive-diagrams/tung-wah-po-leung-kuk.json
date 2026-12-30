@@ -1,0 +1,274 @@
+{
+  "id": "tung-wah-po-leung-kuk",
+  "grade": "s2",
+  "topicId": "hong-kong-late-19th",
+  "section": "local-organisations",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Tung Wah and Po Leung Kuk",
+    "zh-HK": "東華與保良局",
+    "zh-CN": "东华与保良局"
+  },
+  "subtitle": {
+    "en": "Chinese organisations filling welfare gaps.",
+    "zh-HK": "填補福利空缺的華人組織。",
+    "zh-CN": "填补福利空缺的华人组织。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "w1",
+      "kind": "card",
+      "tone": "ink",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Limited welfare",
+        "zh-HK": "福利有限",
+        "zh-CN": "福利有限"
+      },
+      "note": {
+        "en": "Colonial government provided limited welfare.",
+        "zh-HK": "殖民地政府提供的福利有限。",
+        "zh-CN": "殖民地政府提供的福利有限。"
+      }
+    },
+    {
+      "id": "w2",
+      "kind": "card",
+      "tone": "jade",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Tung Wah",
+        "zh-HK": "東華",
+        "zh-CN": "东华"
+      },
+      "note": {
+        "en": "Tung Wah Hospital opened in 1872 for care and relief.",
+        "zh-HK": "東華醫院 1872 年開辦，提供醫療和救濟。",
+        "zh-CN": "东华医院 1872 年开办，提供医疗和救济。"
+      }
+    },
+    {
+      "id": "w3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Po Leung Kuk",
+        "zh-HK": "保良局",
+        "zh-CN": "保良局"
+      },
+      "note": {
+        "en": "Po Leung Kuk was founded in 1878 to protect women and children.",
+        "zh-HK": "保良局 1878 年成立，保護婦孺。",
+        "zh-CN": "保良局 1878 年成立，保护妇孺。"
+      }
+    },
+    {
+      "id": "w4",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Missions",
+        "zh-HK": "傳教",
+        "zh-CN": "传教"
+      },
+      "note": {
+        "en": "Missionaries founded churches, schools and clinics.",
+        "zh-HK": "傳教士開辦教堂、學校和診所。",
+        "zh-CN": "传教士开办教堂、学校和诊所。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "w1",
+      "to": "w2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "w2",
+      "to": "w3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "w3",
+      "to": "w4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Limited welfare",
+            "zh-HK": "福利有限",
+            "zh-CN": "福利有限"
+          },
+          "summary": {
+            "en": "Gaps created room for local bodies.",
+            "zh-HK": "空缺為本地組織留下空間。",
+            "zh-CN": "空缺为本地组织留下空间。"
+          },
+          "takeaway": {
+            "en": "Start with unmet needs.",
+            "zh-HK": "從未滿足的需要開始。",
+            "zh-CN": "从未满足的需要开始。"
+          },
+          "visibleNodes": [
+            "w1"
+          ],
+          "highlightNodes": [
+            "w1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Tung Wah",
+            "zh-HK": "東華",
+            "zh-CN": "东华"
+          },
+          "summary": {
+            "en": "An 1870 ordinance gave it a legal foundation.",
+            "zh-HK": "1870 年條例奠定法律基礎。",
+            "zh-CN": "1870 年条例奠定法律基础。"
+          },
+          "takeaway": {
+            "en": "Directors also became intermediaries with government.",
+            "zh-HK": "董事也成為與政府之間的中介。",
+            "zh-CN": "董事也成为与政府之间的中介。"
+          },
+          "visibleNodes": [
+            "w1",
+            "w2"
+          ],
+          "highlightNodes": [
+            "w2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Po Leung Kuk",
+            "zh-HK": "保良局",
+            "zh-CN": "保良局"
+          },
+          "summary": {
+            "en": "Shelter was needed beside police investigation.",
+            "zh-HK": "除了警方調查，還需要庇護。",
+            "zh-CN": "除了警方调查，还需要庇护。"
+          },
+          "takeaway": {
+            "en": "Care and policing could develop together.",
+            "zh-HK": "照顧與治安可以同時發展。",
+            "zh-CN": "照顾与治安可以同时发展。"
+          },
+          "visibleNodes": [
+            "w1",
+            "w2",
+            "w3"
+          ],
+          "highlightNodes": [
+            "w3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Missions",
+            "zh-HK": "傳教",
+            "zh-CN": "传教"
+          },
+          "summary": {
+            "en": "Alice Memorial Hospital opened in 1887.",
+            "zh-HK": "雅麗氏利濟醫院 1887 年開辦。",
+            "zh-CN": "雅丽氏利济医院 1887 年开办。"
+          },
+          "takeaway": {
+            "en": "Chinese charity and missions could overlap.",
+            "zh-HK": "華人慈善與傳教可以重疊。",
+            "zh-CN": "华人慈善与传教可以重叠。"
+          },
+          "visibleNodes": [
+            "w1",
+            "w2",
+            "w3",
+            "w4"
+          ],
+          "highlightNodes": [
+            "w4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

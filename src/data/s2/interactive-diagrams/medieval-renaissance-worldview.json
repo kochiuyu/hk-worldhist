@@ -1,0 +1,448 @@
+{
+  "id": "medieval-renaissance-worldview",
+  "grade": "s2",
+  "topicId": "rise-of-modern-europe",
+  "section": "renaissance",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Medieval and Renaissance worldviews",
+    "zh-HK": "中古與文藝復興世界觀",
+    "zh-CN": "中古与文艺复兴世界观"
+  },
+  "subtitle": {
+    "en": "God-centred habits and a new human-centred study.",
+    "zh-HK": "神本習慣與新的人本研究。",
+    "zh-CN": "神本习惯与新的人本研究。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "lt",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 50,
+      "y": 36,
+      "w": 400,
+      "h": 72,
+      "label": {
+        "en": "Medieval",
+        "zh-HK": "中古",
+        "zh-CN": "中古"
+      },
+      "note": {
+        "en": "Medieval",
+        "zh-HK": "中古",
+        "zh-CN": "中古"
+      }
+    },
+    {
+      "id": "rt",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 510,
+      "y": 36,
+      "w": 400,
+      "h": 72,
+      "label": {
+        "en": "Renaissance",
+        "zh-HK": "文藝復興",
+        "zh-CN": "文艺复兴"
+      },
+      "note": {
+        "en": "Renaissance",
+        "zh-HK": "文藝復興",
+        "zh-CN": "文艺复兴"
+      }
+    },
+    {
+      "id": "m1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 70,
+      "y": 140,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Church authority",
+        "zh-HK": "教會權威",
+        "zh-CN": "教会权威"
+      },
+      "note": {
+        "en": "Learning often served heaven and the Church.",
+        "zh-HK": "學問往往服務天堂和教會。",
+        "zh-CN": "学问往往服务天堂和教会。"
+      }
+    },
+    {
+      "id": "m2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 70,
+      "y": 260,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Manuscripts",
+        "zh-HK": "抄本",
+        "zh-CN": "抄本"
+      },
+      "note": {
+        "en": "Books were copied slowly in monasteries.",
+        "zh-HK": "書籍在修道院慢慢抄寫。",
+        "zh-CN": "书籍在修道院慢慢抄写。"
+      }
+    },
+    {
+      "id": "m3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 70,
+      "y": 380,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Ranked society",
+        "zh-HK": "等級社會",
+        "zh-CN": "等级社会"
+      },
+      "note": {
+        "en": "Birth and estate shaped a person’s place.",
+        "zh-HK": "出身和等級決定人的位置。",
+        "zh-CN": "出身和等级决定人的位置。"
+      }
+    },
+    {
+      "id": "r1",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 530,
+      "y": 140,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Humanism",
+        "zh-HK": "人文主義",
+        "zh-CN": "人文主义"
+      },
+      "note": {
+        "en": "Scholars recovered Greek and Roman texts.",
+        "zh-HK": "學者重新發現希臘羅馬文獻。",
+        "zh-CN": "学者重新发现希腊罗马文献。"
+      }
+    },
+    {
+      "id": "r2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 530,
+      "y": 260,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Print",
+        "zh-HK": "印刷",
+        "zh-CN": "印刷"
+      },
+      "note": {
+        "en": "Movable type spread books beyond monasteries.",
+        "zh-HK": "活字印刷使書籍傳播超出修道院。",
+        "zh-CN": "活字印刷使书籍传播超出修道院。"
+      }
+    },
+    {
+      "id": "r3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 530,
+      "y": 380,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "This world",
+        "zh-HK": "現世",
+        "zh-CN": "现世"
+      },
+      "note": {
+        "en": "Human talent, education and earthly life gained new value.",
+        "zh-HK": "人的才能、教育和現世生活得到新重視。",
+        "zh-CN": "人的才能、教育和现世生活得到新重视。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "el0",
+      "from": "lt",
+      "to": "m1",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "el1",
+      "from": "m1",
+      "to": "m2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "el2",
+      "from": "m2",
+      "to": "m3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "er0",
+      "from": "rt",
+      "to": "r1",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "er1",
+      "from": "r1",
+      "to": "r2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "er2",
+      "from": "r2",
+      "to": "r3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "left",
+      "label": {
+        "en": "Medieval",
+        "zh-HK": "中古",
+        "zh-CN": "中古"
+      },
+      "steps": [
+        {
+          "id": "l1",
+          "label": {
+            "en": "Medieval",
+            "zh-HK": "中古",
+            "zh-CN": "中古"
+          },
+          "summary": {
+            "en": "Learning often served heaven and the Church.",
+            "zh-HK": "學問往往服務天堂和教會。",
+            "zh-CN": "学问往往服务天堂和教会。"
+          },
+          "takeaway": {
+            "en": "Learning often served heaven and the Church.",
+            "zh-HK": "學問往往服務天堂和教會。",
+            "zh-CN": "学问往往服务天堂和教会。"
+          },
+          "visibleNodes": [
+            "lt",
+            "m1"
+          ],
+          "highlightNodes": [
+            "m1"
+          ],
+          "visibleEdges": [
+            "el0"
+          ],
+          "highlightEdges": [
+            "el0"
+          ]
+        },
+        {
+          "id": "l2",
+          "label": {
+            "en": "Ranked society",
+            "zh-HK": "等級社會",
+            "zh-CN": "等级社会"
+          },
+          "summary": {
+            "en": "Birth and estate shaped a person’s place.",
+            "zh-HK": "出身和等級決定人的位置。",
+            "zh-CN": "出身和等级决定人的位置。"
+          },
+          "takeaway": {
+            "en": "Birth and estate shaped a person’s place.",
+            "zh-HK": "出身和等級決定人的位置。",
+            "zh-CN": "出身和等级决定人的位置。"
+          },
+          "visibleNodes": [
+            "lt",
+            "m1",
+            "m2",
+            "m3"
+          ],
+          "highlightNodes": [
+            "m3"
+          ],
+          "visibleEdges": [
+            "el0",
+            "el1",
+            "el2"
+          ],
+          "highlightEdges": [
+            "el2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "label": {
+        "en": "Renaissance",
+        "zh-HK": "文藝復興",
+        "zh-CN": "文艺复兴"
+      },
+      "steps": [
+        {
+          "id": "r1",
+          "label": {
+            "en": "Renaissance",
+            "zh-HK": "文藝復興",
+            "zh-CN": "文艺复兴"
+          },
+          "summary": {
+            "en": "Scholars recovered Greek and Roman texts.",
+            "zh-HK": "學者重新發現希臘羅馬文獻。",
+            "zh-CN": "学者重新发现希腊罗马文献。"
+          },
+          "takeaway": {
+            "en": "Scholars recovered Greek and Roman texts.",
+            "zh-HK": "學者重新發現希臘羅馬文獻。",
+            "zh-CN": "学者重新发现希腊罗马文献。"
+          },
+          "visibleNodes": [
+            "rt",
+            "r1"
+          ],
+          "highlightNodes": [
+            "r1"
+          ],
+          "visibleEdges": [
+            "er0"
+          ],
+          "highlightEdges": [
+            "er0"
+          ]
+        },
+        {
+          "id": "r2",
+          "label": {
+            "en": "This world",
+            "zh-HK": "現世",
+            "zh-CN": "现世"
+          },
+          "summary": {
+            "en": "Human talent, education and earthly life gained new value.",
+            "zh-HK": "人的才能、教育和現世生活得到新重視。",
+            "zh-CN": "人的才能、教育和现世生活得到新重视。"
+          },
+          "takeaway": {
+            "en": "Human talent, education and earthly life gained new value.",
+            "zh-HK": "人的才能、教育和現世生活得到新重視。",
+            "zh-CN": "人的才能、教育和现世生活得到新重视。"
+          },
+          "visibleNodes": [
+            "rt",
+            "r1",
+            "r2",
+            "r3"
+          ],
+          "highlightNodes": [
+            "r3"
+          ],
+          "visibleEdges": [
+            "er0",
+            "er1",
+            "er2"
+          ],
+          "highlightEdges": [
+            "er2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": {
+        "en": "Compare",
+        "zh-HK": "比較",
+        "zh-CN": "比较"
+      },
+      "steps": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Both sides",
+            "zh-HK": "兩邊",
+            "zh-CN": "两边"
+          },
+          "summary": {
+            "en": "Read both columns before judging.",
+            "zh-HK": "判斷之前先讀兩邊。",
+            "zh-CN": "判断之前先读两边。"
+          },
+          "takeaway": {
+            "en": "Comparison needs both cases.",
+            "zh-HK": "比較需要兩個個案。",
+            "zh-CN": "比较需要两个个案。"
+          },
+          "visibleNodes": [
+            "lt",
+            "m1",
+            "m2",
+            "m3",
+            "rt",
+            "r1",
+            "r2",
+            "r3"
+          ],
+          "highlightNodes": [
+            "lt",
+            "rt"
+          ],
+          "visibleEdges": [
+            "el0",
+            "el1",
+            "el2",
+            "er0",
+            "er1",
+            "er2"
+          ],
+          "highlightEdges": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "id": "chinese-labourers-railroad",
+  "grade": "s2",
+  "topicId": "united-states",
+  "section": "chinese-labourers",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Chinese labourers and the railroad",
+    "zh-HK": "華工與鐵路",
+    "zh-CN": "华工与铁路"
+  },
+  "subtitle": {
+    "en": "Gold rush, Sierra work, Chinatowns and exclusion.",
+    "zh-HK": "淘金熱、內華達工程、唐人街與排華。",
+    "zh-CN": "淘金热、内华达工程、唐人街与排华。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "l1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1849",
+        "zh-HK": "1849年",
+        "zh-CN": "1849年"
+      },
+      "note": {
+        "en": "From the California gold rush, Chinese migrants crossed the Pacific.",
+        "zh-HK": "加州淘金熱起，華人移民橫渡太平洋。",
+        "zh-CN": "加州淘金热起，华人移民横渡太平洋。"
+      }
+    },
+    {
+      "id": "l2",
+      "kind": "card",
+      "tone": "jade",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Railroad",
+        "zh-HK": "鐵路",
+        "zh-CN": "铁路"
+      },
+      "note": {
+        "en": "Many Chinese labourers built the Central Pacific through the Sierra Nevada.",
+        "zh-HK": "許多華工修建穿越內華達山脈的中央太平洋鐵路。",
+        "zh-CN": "许多华工修建穿越内华达山脉的中央太平洋铁路。"
+      }
+    },
+    {
+      "id": "l3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Chinatowns",
+        "zh-HK": "唐人街",
+        "zh-CN": "唐人街"
+      },
+      "note": {
+        "en": "They formed Chinatowns, clan associations and shops, and sent money home.",
+        "zh-HK": "他們形成唐人街、宗親組織和店舖，並寄錢回家。",
+        "zh-CN": "他们形成唐人街、宗亲组织和店铺，并寄钱回家。"
+      }
+    },
+    {
+      "id": "l4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1882",
+        "zh-HK": "1882年",
+        "zh-CN": "1882年"
+      },
+      "note": {
+        "en": "The Chinese Exclusion Act of 1882 banned most Chinese labour immigration.",
+        "zh-HK": "1882 年《排華法案》禁止大部分華工入境。",
+        "zh-CN": "1882 年《排华法案》禁止大部分华工入境。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "l1",
+      "to": "l2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "l2",
+      "to": "l3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "l3",
+      "to": "l4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "1849",
+            "zh-HK": "1849年",
+            "zh-CN": "1849年"
+          },
+          "summary": {
+            "en": "Migration began with gold, not only railways.",
+            "zh-HK": "移民始於黃金，不只是鐵路。",
+            "zh-CN": "移民始于黄金，不只是铁路。"
+          },
+          "takeaway": {
+            "en": "Start with 1849.",
+            "zh-HK": "從 1849 年開始。",
+            "zh-CN": "从 1849 年开始。"
+          },
+          "visibleNodes": [
+            "l1"
+          ],
+          "highlightNodes": [
+            "l1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Railroad",
+            "zh-HK": "鐵路",
+            "zh-CN": "铁路"
+          },
+          "summary": {
+            "en": "The work was dangerous mountain construction.",
+            "zh-HK": "那是危險的山地工程。",
+            "zh-CN": "那是危险的山地工程。"
+          },
+          "takeaway": {
+            "en": "Official ceremony pictures often left them out.",
+            "zh-HK": "官方典禮照片常常省略他們。",
+            "zh-CN": "官方典礼照片常常省略他们。"
+          },
+          "visibleNodes": [
+            "l1",
+            "l2"
+          ],
+          "highlightNodes": [
+            "l2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Chinatowns",
+            "zh-HK": "唐人街",
+            "zh-CN": "唐人街"
+          },
+          "summary": {
+            "en": "Community grew beside labour.",
+            "zh-HK": "社群在勞動旁邊成長。",
+            "zh-CN": "社群在劳动旁边成长。"
+          },
+          "takeaway": {
+            "en": "Migrants built institutions, not only tracks.",
+            "zh-HK": "移民建立機構，不只是路軌。",
+            "zh-CN": "移民建立机构，不只是路轨。"
+          },
+          "visibleNodes": [
+            "l1",
+            "l2",
+            "l3"
+          ],
+          "highlightNodes": [
+            "l3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "1882",
+            "zh-HK": "1882年",
+            "zh-CN": "1882年"
+          },
+          "summary": {
+            "en": "Racist violence and legal discrimination followed.",
+            "zh-HK": "種族暴力和法律歧視隨之而來。",
+            "zh-CN": "种族暴力和法律歧视随之而来。"
+          },
+          "takeaway": {
+            "en": "Liberty for some arrived with exclusion for others.",
+            "zh-HK": "一些人的自由與另一些人的被排斥同時出現。",
+            "zh-CN": "一些人的自由与另一些人的被排斥同时出现。"
+          },
+          "visibleNodes": [
+            "l1",
+            "l2",
+            "l3",
+            "l4"
+          ],
+          "highlightNodes": [
+            "l4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

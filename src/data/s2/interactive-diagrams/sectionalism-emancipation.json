@@ -1,0 +1,274 @@
+{
+  "id": "sectionalism-emancipation",
+  "grade": "s2",
+  "topicId": "united-states",
+  "section": "civil-war",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Sectionalism and emancipation",
+    "zh-HK": "地方分裂與解放",
+    "zh-CN": "地方分裂与解放"
+  },
+  "subtitle": {
+    "en": "North, South, war and the limits of freedom.",
+    "zh-HK": "北方、南方、戰爭與自由的限度。",
+    "zh-CN": "北方、南方、战争与自由的限度。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "card",
+      "tone": "jade",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "North",
+        "zh-HK": "北方",
+        "zh-CN": "北方"
+      },
+      "note": {
+        "en": "The industrial North disagreed with the plantation South.",
+        "zh-HK": "工業北方與種植園南方意見分歧。",
+        "zh-CN": "工业北方与种植园南方意见分歧。"
+      }
+    },
+    {
+      "id": "n2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Slavery",
+        "zh-HK": "奴隸制",
+        "zh-CN": "奴隶制"
+      },
+      "note": {
+        "en": "Western territories raised the future of slavery.",
+        "zh-HK": "西部領地引出奴隸制度的前途。",
+        "zh-CN": "西部领地引出奴隶制度的前途。"
+      }
+    },
+    {
+      "id": "n3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1863",
+        "zh-HK": "1863年",
+        "zh-CN": "1863年"
+      },
+      "note": {
+        "en": "The Emancipation Proclamation declared enslaved people in rebel states free.",
+        "zh-HK": "《解放宣言》宣布叛亂州的奴隸自由。",
+        "zh-CN": "《解放宣言》宣布叛乱州的奴隶自由。"
+      }
+    },
+    {
+      "id": "n4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Amendment",
+        "zh-HK": "修正案",
+        "zh-CN": "修正案"
+      },
+      "note": {
+        "en": "The Thirteenth Amendment abolished slavery.",
+        "zh-HK": "第十三條修正案廢除奴隸制度。",
+        "zh-CN": "第十三修正案废除奴隶制度。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "n1",
+      "to": "n2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "n2",
+      "to": "n3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "n3",
+      "to": "n4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "North",
+            "zh-HK": "北方",
+            "zh-CN": "北方"
+          },
+          "summary": {
+            "en": "Economy and slavery divided the sections.",
+            "zh-HK": "經濟和奴隸制度分裂南北。",
+            "zh-CN": "经济和奴隶制度分裂南北。"
+          },
+          "takeaway": {
+            "en": "Name the two economies first.",
+            "zh-HK": "先指出兩種經濟。",
+            "zh-CN": "先指出两种经济。"
+          },
+          "visibleNodes": [
+            "n1"
+          ],
+          "highlightNodes": [
+            "n1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Slavery",
+            "zh-HK": "奴隸制",
+            "zh-CN": "奴隶制"
+          },
+          "summary": {
+            "en": "The quarrel was national, not only Southern.",
+            "zh-HK": "爭執是全國性的，不只是南方事務。",
+            "zh-CN": "争执是全国性的，不只是南方事务。"
+          },
+          "takeaway": {
+            "en": "Territory carried the slavery question west.",
+            "zh-HK": "領地問題把奴隸制爭議帶向西方。",
+            "zh-CN": "领地问题把奴隶制争议带向西方。"
+          },
+          "visibleNodes": [
+            "n1",
+            "n2"
+          ],
+          "highlightNodes": [
+            "n2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "1863",
+            "zh-HK": "1863年",
+            "zh-CN": "1863年"
+          },
+          "summary": {
+            "en": "Gettysburg was a turning-point Union victory.",
+            "zh-HK": "吉提斯堡是聯邦的轉折勝利。",
+            "zh-CN": "葛底斯堡是联邦的转折胜利。"
+          },
+          "takeaway": {
+            "en": "War aims widened to emancipation.",
+            "zh-HK": "戰爭目標擴展到解放。",
+            "zh-CN": "战争目标扩展到解放。"
+          },
+          "visibleNodes": [
+            "n1",
+            "n2",
+            "n3"
+          ],
+          "highlightNodes": [
+            "n3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Amendment",
+            "zh-HK": "修正案",
+            "zh-CN": "修正案"
+          },
+          "summary": {
+            "en": "Reconstruction still left violence and segregation.",
+            "zh-HK": "重建時期仍有暴力和種族隔離。",
+            "zh-CN": "重建时期仍有暴力和种族隔离。"
+          },
+          "takeaway": {
+            "en": "Abolition did not complete equal citizenship.",
+            "zh-HK": "廢奴沒有完成平等公民身分。",
+            "zh-CN": "废奴没有完成平等公民身份。"
+          },
+          "visibleNodes": [
+            "n1",
+            "n2",
+            "n3",
+            "n4"
+          ],
+          "highlightNodes": [
+            "n4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

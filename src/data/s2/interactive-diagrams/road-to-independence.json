@@ -1,0 +1,274 @@
+{
+  "id": "road-to-independence",
+  "grade": "s2",
+  "topicId": "united-states",
+  "section": "american-revolution",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Road to independence, 1776",
+    "zh-HK": "通往 1776 年獨立之路",
+    "zh-CN": "通往 1776 年独立之路"
+  },
+  "subtitle": {
+    "en": "Taxes, representation and the Declaration.",
+    "zh-HK": "稅項、代表權與《獨立宣言》。",
+    "zh-CN": "税项、代表权与《独立宣言》。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "a1",
+      "kind": "card",
+      "tone": "jade",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Assemblies",
+        "zh-HK": "議會",
+        "zh-CN": "议会"
+      },
+      "note": {
+        "en": "Thirteen colonies developed assemblies and self-government.",
+        "zh-HK": "十三殖民地發展出議會和自治。",
+        "zh-CN": "十三殖民地发展出议会和自治。"
+      }
+    },
+    {
+      "id": "a2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Taxes",
+        "zh-HK": "徵稅",
+        "zh-CN": "征税"
+      },
+      "note": {
+        "en": "After the Seven Years’ War, Britain tried to tax the colonies.",
+        "zh-HK": "七年戰爭後，英國試圖向殖民地徵稅。",
+        "zh-CN": "七年战争后，英国试图向殖民地征税。"
+      }
+    },
+    {
+      "id": "a3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "No taxation",
+        "zh-HK": "不納稅",
+        "zh-CN": "不纳税"
+      },
+      "note": {
+        "en": "Colonists protested no taxation without representation.",
+        "zh-HK": "殖民者抗議無代表，不納稅。",
+        "zh-CN": "殖民者抗议无代表，不纳税。"
+      }
+    },
+    {
+      "id": "a4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1776",
+        "zh-HK": "1776年",
+        "zh-CN": "1776年"
+      },
+      "note": {
+        "en": "On 4 July 1776 Congress adopted the Declaration of Independence.",
+        "zh-HK": "1776 年 7 月 4 日大陸會議通過《獨立宣言》。",
+        "zh-CN": "1776 年 7 月 4 日大陆会议通过《独立宣言》。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "a1",
+      "to": "a2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "a2",
+      "to": "a3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "a3",
+      "to": "a4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Assemblies",
+            "zh-HK": "議會",
+            "zh-CN": "议会"
+          },
+          "summary": {
+            "en": "Self-government was already a habit.",
+            "zh-HK": "自治已是習慣。",
+            "zh-CN": "自治已是习惯。"
+          },
+          "takeaway": {
+            "en": "Start before the new taxes.",
+            "zh-HK": "從新稅之前開始。",
+            "zh-CN": "从新税之前开始。"
+          },
+          "visibleNodes": [
+            "a1"
+          ],
+          "highlightNodes": [
+            "a1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Taxes",
+            "zh-HK": "徵稅",
+            "zh-CN": "征税"
+          },
+          "summary": {
+            "en": "War costs drove imperial taxation.",
+            "zh-HK": "戰爭費用推動帝國徵稅。",
+            "zh-CN": "战争费用推动帝国征税。"
+          },
+          "takeaway": {
+            "en": "Tax without a colonial vote caused protest.",
+            "zh-HK": "沒有殖民地投票的稅項引起抗議。",
+            "zh-CN": "没有殖民地投票的税项引起抗议。"
+          },
+          "visibleNodes": [
+            "a1",
+            "a2"
+          ],
+          "highlightNodes": [
+            "a2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "No taxation",
+            "zh-HK": "不納稅",
+            "zh-CN": "不纳税"
+          },
+          "summary": {
+            "en": "The slogan joined money and political rights.",
+            "zh-HK": "口號把金錢與政治權利連在一起。",
+            "zh-CN": "口号把金钱与政治权利连在一起。"
+          },
+          "takeaway": {
+            "en": "Representation was the core claim.",
+            "zh-HK": "代表權是核心主張。",
+            "zh-CN": "代表权是核心主张。"
+          },
+          "visibleNodes": [
+            "a1",
+            "a2",
+            "a3"
+          ],
+          "highlightNodes": [
+            "a3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "1776",
+            "zh-HK": "1776年",
+            "zh-CN": "1776年"
+          },
+          "summary": {
+            "en": "War had begun in 1775.",
+            "zh-HK": "戰爭已在 1775 年開始。",
+            "zh-CN": "战争已在 1775 年开始。"
+          },
+          "takeaway": {
+            "en": "The Declaration stated a case; victory came later.",
+            "zh-HK": "宣言提出理由；勝利在後來。",
+            "zh-CN": "宣言提出理由；胜利在后来。"
+          },
+          "visibleNodes": [
+            "a1",
+            "a2",
+            "a3",
+            "a4"
+          ],
+          "highlightNodes": [
+            "a4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

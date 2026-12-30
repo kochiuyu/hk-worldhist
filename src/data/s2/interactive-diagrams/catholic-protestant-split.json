@@ -1,0 +1,274 @@
+{
+  "id": "catholic-protestant-split",
+  "grade": "s2",
+  "topicId": "rise-of-modern-europe",
+  "section": "reformation",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Catholic Church and Protestant split",
+    "zh-HK": "天主教會與基督新教分裂",
+    "zh-CN": "天主教会与基督新教分裂"
+  },
+  "subtitle": {
+    "en": "From indulgence protest to Trent.",
+    "zh-HK": "由贖罪券抗議到特倫托。",
+    "zh-CN": "由赎罪券抗议到特伦托。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "c1",
+      "kind": "card",
+      "tone": "jade",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "One Church",
+        "zh-HK": "單一教會",
+        "zh-CN": "单一教会"
+      },
+      "note": {
+        "en": "Western Christians belonged to the Roman Catholic Church.",
+        "zh-HK": "西方基督徒屬於羅馬天主教會。",
+        "zh-CN": "西方基督徒属于罗马天主教会。"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Luther 1517",
+        "zh-HK": "路德 1517",
+        "zh-CN": "路德 1517"
+      },
+      "note": {
+        "en": "Luther protested indulgences at Wittenberg.",
+        "zh-HK": "路德在威登堡抗議贖罪券。",
+        "zh-CN": "路德在维滕贝格抗议赎罪券。"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Protestants",
+        "zh-HK": "基督新教",
+        "zh-CN": "基督新教"
+      },
+      "note": {
+        "en": "Reform spread to German, Swiss and northern churches.",
+        "zh-HK": "改革傳到德意志、瑞士和北方教會。",
+        "zh-CN": "改革传到德意志、瑞士和北方教会。"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Trent",
+        "zh-HK": "特倫托",
+        "zh-CN": "特伦托"
+      },
+      "note": {
+        "en": "The Council of Trent answered with Catholic reform.",
+        "zh-HK": "特倫托會議以天主教改革回應。",
+        "zh-CN": "特伦托会议以天主教改革回应。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "c1",
+      "to": "c2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "c2",
+      "to": "c3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "c3",
+      "to": "c4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "One Church",
+            "zh-HK": "單一教會",
+            "zh-CN": "单一教会"
+          },
+          "summary": {
+            "en": "Unity under the pope was the starting point.",
+            "zh-HK": "起點是教宗之下的合一。",
+            "zh-CN": "起点是教宗之下的合一。"
+          },
+          "takeaway": {
+            "en": "Name the shared Church before the split.",
+            "zh-HK": "分裂之前先指出共同的教會。",
+            "zh-CN": "分裂之前先指出共同的教会。"
+          },
+          "visibleNodes": [
+            "c1"
+          ],
+          "highlightNodes": [
+            "c1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Luther 1517",
+            "zh-HK": "路德 1517",
+            "zh-CN": "路德 1517"
+          },
+          "summary": {
+            "en": "He taught faith and Scripture, not payments.",
+            "zh-HK": "他教導信心和聖經，而不是付款。",
+            "zh-CN": "他教导信心和圣经，而不是付款。"
+          },
+          "takeaway": {
+            "en": "A local protest opened a European split.",
+            "zh-HK": "地方抗議打開歐洲分裂。",
+            "zh-CN": "地方抗议打开欧洲分裂。"
+          },
+          "visibleNodes": [
+            "c1",
+            "c2"
+          ],
+          "highlightNodes": [
+            "c2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Protestants",
+            "zh-HK": "基督新教",
+            "zh-CN": "基督新教"
+          },
+          "summary": {
+            "en": "Calvin’s Geneva was another Protestant tradition.",
+            "zh-HK": "卡爾文的日內瓦是另一基督新教傳統。",
+            "zh-CN": "加尔文的日内瓦是另一基督新教传统。"
+          },
+          "takeaway": {
+            "en": "Protestant is not one single church.",
+            "zh-HK": "基督新教不是單一教會。",
+            "zh-CN": "基督新教不是单一教会。"
+          },
+          "visibleNodes": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "highlightNodes": [
+            "c3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Trent",
+            "zh-HK": "特倫托",
+            "zh-CN": "特伦托"
+          },
+          "summary": {
+            "en": "Trent reaffirmed teachings and priest training.",
+            "zh-HK": "特倫托重申教義和神父訓練。",
+            "zh-CN": "特伦托重申教义和神父训练。"
+          },
+          "takeaway": {
+            "en": "Counter-Reformation was reform, not only repression.",
+            "zh-HK": "反宗教改革是改革，不只是鎮壓。",
+            "zh-CN": "反宗教改革是改革，不只是镇压。"
+          },
+          "visibleNodes": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "highlightNodes": [
+            "c4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}
