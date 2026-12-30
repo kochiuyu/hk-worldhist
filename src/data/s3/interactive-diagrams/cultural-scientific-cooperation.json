@@ -1,0 +1,277 @@
+{
+  "id": "cultural-scientific-cooperation",
+  "grade": "s3",
+  "topicId": "international-cooperation",
+  "section": "regional-ngos",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Culture, science, climate and sport",
+    "zh-HK": "文化、科學、氣候與體育",
+    "zh-CN": "文化、科学、气候与体育"
+  },
+  "subtitle": {
+    "en": "Heritage, environment, Olympics and shared research.",
+    "zh-HK": "遺產、環境、奧運與共同研究。",
+    "zh-CN": "遗产、环境、奥运与共同研究。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "alsoSections": [
+    "cooperation-background"
+  ],
+  "nodes": [
+    {
+      "id": "k1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Heritage",
+        "zh-HK": "遺產",
+        "zh-CN": "遗产"
+      },
+      "note": {
+        "en": "UNESCO and museums treat cultural sites as a shared human record.",
+        "zh-HK": "教科文組織和博物館把文化地點視為人類共同紀錄。",
+        "zh-CN": "教科文组织和博物馆把文化地点视为人类共同记录。"
+      }
+    },
+    {
+      "id": "k2",
+      "kind": "card",
+      "tone": "jade",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Climate",
+        "zh-HK": "氣候",
+        "zh-CN": "气候"
+      },
+      "note": {
+        "en": "Industrialisation damaged air, water and land, so states later wrote environmental agreements.",
+        "zh-HK": "工業化破壞空氣、水源和土地，各國後來訂立環境協議。",
+        "zh-CN": "工业化破坏空气、水源和土地，各国后来订立环境协议。"
+      }
+    },
+    {
+      "id": "k3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Olympics",
+        "zh-HK": "奧運",
+        "zh-CN": "奥运"
+      },
+      "note": {
+        "en": "The Olympic Games gather athletes across political divides.",
+        "zh-HK": "奧運會讓運動員跨越政治分歧聚在一起。",
+        "zh-CN": "奥运会让运动员跨越政治分歧聚在一起。"
+      }
+    },
+    {
+      "id": "k4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "NGOs",
+        "zh-HK": "非政府",
+        "zh-CN": "非政府"
+      },
+      "note": {
+        "en": "The Red Cross, Oxfam, Greenpeace and MSF work across borders.",
+        "zh-HK": "紅十字、樂施會、綠色和平和無國界醫生跨國工作。",
+        "zh-CN": "红十字、乐施会、绿色和平和无国界医生跨国工作。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "k1",
+      "to": "k2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "k2",
+      "to": "k3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "k3",
+      "to": "k4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Heritage",
+            "zh-HK": "遺產",
+            "zh-CN": "遗产"
+          },
+          "summary": {
+            "en": "Heritage work needs local consent and care.",
+            "zh-HK": "遺產工作需要地方同意和保護。",
+            "zh-CN": "遗产工作需要地方同意和保护。"
+          },
+          "takeaway": {
+            "en": "Culture is part of international cooperation.",
+            "zh-HK": "文化是國際合作的一部分。",
+            "zh-CN": "文化是国际合作的一部分。"
+          },
+          "visibleNodes": [
+            "k1"
+          ],
+          "highlightNodes": [
+            "k1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Climate",
+            "zh-HK": "氣候",
+            "zh-CN": "气候"
+          },
+          "summary": {
+            "en": "No one country can solve climate change alone.",
+            "zh-HK": "沒有一個國家可以單獨解決氣候變化。",
+            "zh-CN": "没有一个国家可以单独解决气候变化。"
+          },
+          "takeaway": {
+            "en": "Agreements still depend on national action.",
+            "zh-HK": "協議仍依靠各國行動。",
+            "zh-CN": "协议仍依靠各国行动。"
+          },
+          "visibleNodes": [
+            "k1",
+            "k2"
+          ],
+          "highlightNodes": [
+            "k2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Olympics",
+            "zh-HK": "奧運",
+            "zh-CN": "奥运"
+          },
+          "summary": {
+            "en": "Sport can symbolise peace, but boycotts also show conflict.",
+            "zh-HK": "體育可以象徵和平，抵制也顯示衝突。",
+            "zh-CN": "体育可以象征和平，抵制也显示冲突。"
+          },
+          "takeaway": {
+            "en": "Read ceremonies beside politics.",
+            "zh-HK": "把儀式與政治一起閱讀。",
+            "zh-CN": "把仪式与政治一起阅读。"
+          },
+          "visibleNodes": [
+            "k1",
+            "k2",
+            "k3"
+          ],
+          "highlightNodes": [
+            "k3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "NGOs",
+            "zh-HK": "非政府",
+            "zh-CN": "非政府"
+          },
+          "summary": {
+            "en": "ASEAN, founded in 1967, is a regional organisation of governments.",
+            "zh-HK": "1967 年成立的東盟是政府組成的區域組織。",
+            "zh-CN": "1967 年成立的东盟是政府组成的区域组织。"
+          },
+          "takeaway": {
+            "en": "Do not treat NGOs and regional bodies as the same kind of organisation.",
+            "zh-HK": "不要把非政府組織與區域機構視為同一類組織。",
+            "zh-CN": "不要把非政府组织与区域机构视为同一类组织。"
+          },
+          "visibleNodes": [
+            "k1",
+            "k2",
+            "k3",
+            "k4"
+          ],
+          "highlightNodes": [
+            "k4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

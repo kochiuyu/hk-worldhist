@@ -1,0 +1,277 @@
+{
+  "id": "un-humanitarian-agencies",
+  "grade": "s3",
+  "topicId": "international-cooperation",
+  "section": "united-nations",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "UN relief, health and children",
+    "zh-HK": "聯合國救援、衞生與兒童工作",
+    "zh-CN": "联合国救援、卫生与儿童工作"
+  },
+  "subtitle": {
+    "en": "WHO, UNICEF, refugees and education.",
+    "zh-HK": "世衞、兒童基金會、難民與教育。",
+    "zh-CN": "世卫、儿童基金会、难民与教育。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "alsoSections": [
+    "cooperation-background"
+  ],
+  "nodes": [
+    {
+      "id": "h1",
+      "kind": "card",
+      "tone": "jade",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "WHO",
+        "zh-HK": "世衞",
+        "zh-CN": "世卫"
+      },
+      "note": {
+        "en": "The World Health Organization works from Geneva on disease and health.",
+        "zh-HK": "世界衞生組織在日內瓦處理疾病與衞生。",
+        "zh-CN": "世界卫生组织在日内瓦处理疾病与卫生。"
+      }
+    },
+    {
+      "id": "h2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "UNICEF",
+        "zh-HK": "兒童基金",
+        "zh-CN": "儿童基金"
+      },
+      "note": {
+        "en": "UNICEF supports children’s welfare, schooling and emergency supplies.",
+        "zh-HK": "聯合國兒童基金會支援兒童福利、教育和緊急物資。",
+        "zh-CN": "联合国儿童基金会支援儿童福利、教育和紧急物资。"
+      }
+    },
+    {
+      "id": "h3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Refugees",
+        "zh-HK": "難民",
+        "zh-CN": "难民"
+      },
+      "note": {
+        "en": "UN refugee work seeks protection and humanitarian access.",
+        "zh-HK": "聯合國難民工作尋求保護和人道救援通道。",
+        "zh-CN": "联合国难民工作寻求保护和人道救援通道。"
+      }
+    },
+    {
+      "id": "h4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "UNESCO",
+        "zh-HK": "教科文",
+        "zh-CN": "教科文"
+      },
+      "note": {
+        "en": "UNESCO supports education, science and cultural heritage.",
+        "zh-HK": "教科文組織支援教育、科學和文化遺產。",
+        "zh-CN": "教科文组织支援教育、科学和文化遗产。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "h1",
+      "to": "h2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "h2",
+      "to": "h3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "h3",
+      "to": "h4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "WHO",
+            "zh-HK": "世衞",
+            "zh-CN": "世卫"
+          },
+          "summary": {
+            "en": "Epidemic disease crosses borders.",
+            "zh-HK": "傳染病跨越邊界。",
+            "zh-CN": "传染病跨越边界。"
+          },
+          "takeaway": {
+            "en": "Health cooperation is a practical need.",
+            "zh-HK": "衞生合作是實際需要。",
+            "zh-CN": "卫生合作是实际需要。"
+          },
+          "visibleNodes": [
+            "h1"
+          ],
+          "highlightNodes": [
+            "h1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "UNICEF",
+            "zh-HK": "兒童基金",
+            "zh-CN": "儿童基金"
+          },
+          "summary": {
+            "en": "A supply box is evidence of relief, not of every child’s life.",
+            "zh-HK": "物資箱是救援證據，不是每個兒童的全部生活。",
+            "zh-CN": "物资箱是救援证据，不是每个儿童的全部生活。"
+          },
+          "takeaway": {
+            "en": "Compare national data before generalising.",
+            "zh-HK": "概括之前先比較全國數據。",
+            "zh-CN": "概括之前先比较全国数据。"
+          },
+          "visibleNodes": [
+            "h1",
+            "h2"
+          ],
+          "highlightNodes": [
+            "h2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Refugees",
+            "zh-HK": "難民",
+            "zh-CN": "难民"
+          },
+          "summary": {
+            "en": "Displacement follows war and persecution.",
+            "zh-HK": "流離失所隨戰爭和迫害而來。",
+            "zh-CN": "流离失所随战争和迫害而来。"
+          },
+          "takeaway": {
+            "en": "Access depends on governments as well as agencies.",
+            "zh-HK": "進入當地取決於政府，也取決於機構。",
+            "zh-CN": "进入当地取决于政府，也取决于机构。"
+          },
+          "visibleNodes": [
+            "h1",
+            "h2",
+            "h3"
+          ],
+          "highlightNodes": [
+            "h3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "UNESCO",
+            "zh-HK": "教科文",
+            "zh-CN": "教科文"
+          },
+          "summary": {
+            "en": "The 1949 Geneva Conventions wrote shared rules after catastrophe.",
+            "zh-HK": "1949 年《日內瓦公約》在災難後訂立共同規則。",
+            "zh-CN": "1949 年《日内瓦公约》在灾难后订立共同规则。"
+          },
+          "takeaway": {
+            "en": "Relief and rules both belong to post-war cooperation.",
+            "zh-HK": "救援與規則都屬於戰後合作。",
+            "zh-CN": "救援与规则都属于战后合作。"
+          },
+          "visibleNodes": [
+            "h1",
+            "h2",
+            "h3",
+            "h4"
+          ],
+          "highlightNodes": [
+            "h4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

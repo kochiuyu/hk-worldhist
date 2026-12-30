@@ -2235,9 +2235,9 @@
     "zh-CN": "地图模拟"
   },
   "simHubLede": {
-    "en": "Step through S1 and S2 map simulations on Natural Earth bases, from early farming and river valleys to Renaissance Europe, colonial expansion, the United States and 19th-century Hong Kong.",
-    "zh-HK": "逐步查看中一及中二地圖模擬。底圖採用 Natural Earth 地理資料，涵蓋早期農耕、河谷文明、文藝復興歐洲、殖民擴張、美國與十九世紀香港。",
-    "zh-CN": "逐步查看中一及中二地图模拟。底图采用 Natural Earth 地理资料，涵盖早期农耕、河谷文明、文艺复兴欧洲、殖民扩张、美国与十九世纪香港。"
+    "en": "Step through S1, S2 and S3 map simulations on Natural Earth bases, from early farming and river valleys to the world wars, the Cold War, United Nations cooperation and 20th-century Hong Kong.",
+    "zh-HK": "逐步查看中一至中三地圖模擬。底圖採用 Natural Earth 地理資料，涵蓋早期農耕、河谷文明、兩次世界大戰、冷戰、聯合國合作與二十世紀香港。",
+    "zh-CN": "逐步查看中一至中三地图模拟。底图采用 Natural Earth 地理资料，涵盖早期农耕、河谷文明、两次世界大战、冷战、联合国合作与二十世纪香港。"
   },
   "simHubNote": {
     "en": "Coasts and rivers follow real geography. Coloured regions show relative extent for teaching, not precise historical borders.",
@@ -2445,14 +2445,14 @@
     "zh-CN": "互动示意图"
   },
   "diagramHubLede": {
-    "en": "Step through S1 and S2 diagrams. Some compare two worldviews or two empires; others follow a process one card at a time.",
-    "zh-HK": "逐步查看中一及中二示意圖。有的比較兩種世界觀或兩個帝國，有的按步驟逐張說明。",
-    "zh-CN": "逐步查看中一及中二示意图。有的比较两种世界观或两个帝国，有的按步骤逐张说明。"
+    "en": "Step through S1, S2 and S3 diagrams. Some compare two systems or two camps; others follow a process one card at a time.",
+    "zh-HK": "逐步查看中一至中三示意圖。有的比較兩種制度或兩個陣營，有的按步驟逐張說明。",
+    "zh-CN": "逐步查看中一至中三示意图。有的比较两种制度或两个阵营，有的按步骤逐张说明。"
   },
   "diagramHubNote": {
-    "en": "Each diagram follows the S1 or S2 lesson. Select a card to read a short note.",
-    "zh-HK": "每幅圖配合中一或中二課文。點選卡片可閱讀簡短說明。",
-    "zh-CN": "每幅图配合中一或中二课文。点选卡片可阅读简短说明。"
+    "en": "Each diagram follows the S1, S2 or S3 lesson. Select a card to read a short note.",
+    "zh-HK": "每幅圖配合中一、中二或中三課文。點選卡片可閱讀簡短說明。",
+    "zh-CN": "每幅图配合中一、中二或中三课文。点选卡片可阅读简短说明。"
   },
   "diagramHubLink": {
     "en": "Interactive diagrams",

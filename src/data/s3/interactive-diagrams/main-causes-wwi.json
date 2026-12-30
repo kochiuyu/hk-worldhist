@@ -1,0 +1,274 @@
+{
+  "id": "main-causes-wwi",
+  "grade": "s3",
+  "topicId": "two-world-wars",
+  "section": "pre-wwi-relations",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "MAIN causes of the First World War",
+    "zh-HK": "第一次世界大戰的 MAIN 起因",
+    "zh-CN": "第一次世界大战的 MAIN 起因"
+  },
+  "subtitle": {
+    "en": "Militarism, alliances, imperialism, nationalism and Sarajevo.",
+    "zh-HK": "軍國主義、同盟、帝國主義、民族主義與薩拉熱窩。",
+    "zh-CN": "军国主义、同盟、帝国主义、民族主义与萨拉热窝。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "m1",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Militarism",
+        "zh-HK": "軍國主義",
+        "zh-CN": "军国主义"
+      },
+      "note": {
+        "en": "Arms races, including the Anglo-German naval race, made leaders more willing to trust force.",
+        "zh-HK": "軍備競賽，包括英德海軍競賽，使領袖更願意依靠武力。",
+        "zh-CN": "军备竞赛，包括英德海军竞赛，使领袖更愿意依靠武力。"
+      }
+    },
+    {
+      "id": "m2",
+      "kind": "card",
+      "tone": "ink",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Alliances",
+        "zh-HK": "同盟",
+        "zh-CN": "同盟"
+      },
+      "note": {
+        "en": "The Triple Alliance and Triple Entente linked crises across Europe.",
+        "zh-HK": "三國同盟與三個協約把歐洲危機連在一起。",
+        "zh-CN": "三国同盟与三个协约把欧洲危机连在一起。"
+      }
+    },
+    {
+      "id": "m3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Empire",
+        "zh-HK": "帝國",
+        "zh-CN": "帝国"
+      },
+      "note": {
+        "en": "Great powers competed for colonies, markets and prestige.",
+        "zh-HK": "列強爭奪殖民地、市場和威望。",
+        "zh-CN": "列强争夺殖民地、市场和威望。"
+      }
+    },
+    {
+      "id": "m4",
+      "kind": "card",
+      "tone": "jade",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Sarajevo",
+        "zh-HK": "薩拉熱窩",
+        "zh-CN": "萨拉热窝"
+      },
+      "note": {
+        "en": "Nationalism in the Balkans met the assassination of 28 June 1914.",
+        "zh-HK": "巴爾幹民族主義遇上 1914 年 6 月 28 日的遇刺事件。",
+        "zh-CN": "巴尔干民族主义遇上 1914 年 6 月 28 日的遇刺事件。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "m1",
+      "to": "m2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "m2",
+      "to": "m3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "m3",
+      "to": "m4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Militarism",
+            "zh-HK": "軍國主義",
+            "zh-CN": "军国主义"
+          },
+          "summary": {
+            "en": "Militarism made war plans easier to use.",
+            "zh-HK": "軍國主義使戰爭計劃更容易被採用。",
+            "zh-CN": "军国主义使战争计划更容易被采用。"
+          },
+          "takeaway": {
+            "en": "Ask how far weapons caused the war.",
+            "zh-HK": "要問武器在多大程度上導致戰爭。",
+            "zh-CN": "要问武器在多大程度上导致战争。"
+          },
+          "visibleNodes": [
+            "m1"
+          ],
+          "highlightNodes": [
+            "m1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Alliances",
+            "zh-HK": "同盟",
+            "zh-CN": "同盟"
+          },
+          "summary": {
+            "en": "A local quarrel could draw in partners.",
+            "zh-HK": "地方爭執可以把伙伴捲入。",
+            "zh-CN": "地方争执可以把伙伴卷入。"
+          },
+          "takeaway": {
+            "en": "Italy’s 1914 neutrality shows treaties were not automatic.",
+            "zh-HK": "意大利 1914 年中立，說明條約並非自動生效。",
+            "zh-CN": "意大利 1914 年中立，说明条约并非自动生效。"
+          },
+          "visibleNodes": [
+            "m1",
+            "m2"
+          ],
+          "highlightNodes": [
+            "m2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Empire",
+            "zh-HK": "帝國",
+            "zh-CN": "帝国"
+          },
+          "summary": {
+            "en": "Imperial rivalry fed fear and pride.",
+            "zh-HK": "帝國競爭助長恐懼與自豪。",
+            "zh-CN": "帝国竞争助长恐惧与自豪。"
+          },
+          "takeaway": {
+            "en": "Overseas conflict was one strand, not the whole cause.",
+            "zh-HK": "海外衝突是其中一條線索，不是全部起因。",
+            "zh-CN": "海外冲突是其中一条线索，不是全部起因。"
+          },
+          "visibleNodes": [
+            "m1",
+            "m2",
+            "m3"
+          ],
+          "highlightNodes": [
+            "m3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Sarajevo",
+            "zh-HK": "薩拉熱窩",
+            "zh-CN": "萨拉热窝"
+          },
+          "summary": {
+            "en": "The July Crisis followed the assassination.",
+            "zh-HK": "遇刺之後出現七月危機。",
+            "zh-CN": "遇刺之后出现七月危机。"
+          },
+          "takeaway": {
+            "en": "Separate long-term causes from the trigger.",
+            "zh-HK": "把長期起因與導火線分開。",
+            "zh-CN": "把长期起因与导火线分开。"
+          },
+          "visibleNodes": [
+            "m1",
+            "m2",
+            "m3",
+            "m4"
+          ],
+          "highlightNodes": [
+            "m4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

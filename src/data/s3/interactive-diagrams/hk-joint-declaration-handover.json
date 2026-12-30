@@ -1,0 +1,274 @@
+{
+  "id": "hk-joint-declaration-handover",
+  "grade": "s3",
+  "topicId": "hong-kong-20th-century",
+  "section": "postwar-return",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Joint Declaration, Basic Law and 1997",
+    "zh-HK": "聯合聲明、基本法與 1997 年",
+    "zh-CN": "联合声明、基本法与 1997 年"
+  },
+  "subtitle": {
+    "en": "Three documents and the return under ‘one country, two systems’.",
+    "zh-HK": "三份文件，以及在「一國兩制」下回歸。",
+    "zh-CN": "三份文件，以及在「一国两制」下回归。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "j1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Lease 1997",
+        "zh-HK": "1997年租約",
+        "zh-CN": "1997年租约"
+      },
+      "note": {
+        "en": "The New Territories lease was due to expire in 1997.",
+        "zh-HK": "新界租約於 1997 年屆滿。",
+        "zh-CN": "新界租约于 1997 年届满。"
+      }
+    },
+    {
+      "id": "j2",
+      "kind": "card",
+      "tone": "jade",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1984",
+        "zh-HK": "1984年",
+        "zh-CN": "1984年"
+      },
+      "note": {
+        "en": "The Sino-British Joint Declaration of 1984 set out arrangements for the whole of Hong Kong.",
+        "zh-HK": "1984 年《中英聯合聲明》為整個香港作出安排。",
+        "zh-CN": "1984 年《中英联合声明》为整个香港作出安排。"
+      }
+    },
+    {
+      "id": "j3",
+      "kind": "card",
+      "tone": "ink",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1990",
+        "zh-HK": "1990年",
+        "zh-CN": "1990年"
+      },
+      "note": {
+        "en": "The National People’s Congress adopted the Basic Law in 1990.",
+        "zh-HK": "全國人民代表大會在 1990 年通過《基本法》。",
+        "zh-CN": "全国人民代表大会在 1990 年通过《基本法》。"
+      }
+    },
+    {
+      "id": "j4",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1 July 1997",
+        "zh-HK": "1997年7月1日",
+        "zh-CN": "1997年7月1日"
+      },
+      "note": {
+        "en": "The HKSAR was established on 1 July 1997 under ‘one country, two systems’.",
+        "zh-HK": "香港特別行政區在 1997 年 7 月 1 日在「一國兩制」下成立。",
+        "zh-CN": "香港特别行政区在 1997 年 7 月 1 日在「一国两制」下成立。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "j1",
+      "to": "j2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "j2",
+      "to": "j3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "j3",
+      "to": "j4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Lease 1997",
+            "zh-HK": "1997年租約",
+            "zh-CN": "1997年租约"
+          },
+          "summary": {
+            "en": "By the 1980s water, transport and housing already linked the whole territory.",
+            "zh-HK": "到 1980 年代，供水、交通和住屋已把全港連成一體。",
+            "zh-CN": "到 1980 年代，供水、交通和住屋已把全港连成一体。"
+          },
+          "takeaway": {
+            "en": "The date concerned more than one leased district.",
+            "zh-HK": "這個日期涉及的不只是一塊租地。",
+            "zh-CN": "这个日期涉及的不只是一块租地。"
+          },
+          "visibleNodes": [
+            "j1"
+          ],
+          "highlightNodes": [
+            "j1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "1984",
+            "zh-HK": "1984年",
+            "zh-CN": "1984年"
+          },
+          "summary": {
+            "en": "It stated China’s basic policies.",
+            "zh-HK": "聲明列出中國的基本方針政策。",
+            "zh-CN": "声明列出中国的基本方针政策。"
+          },
+          "takeaway": {
+            "en": "Distinguish the lease parties from the declaring governments.",
+            "zh-HK": "分辨訂立租約的雙方與發表聲明的政府。",
+            "zh-CN": "分辨订立租约的双方与发表声明的政府。"
+          },
+          "visibleNodes": [
+            "j1",
+            "j2"
+          ],
+          "highlightNodes": [
+            "j2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "1990",
+            "zh-HK": "1990年",
+            "zh-CN": "1990年"
+          },
+          "summary": {
+            "en": "The Basic Law is the constitutional document of the HKSAR.",
+            "zh-HK": "《基本法》是香港特別行政區的憲制文件。",
+            "zh-CN": "《基本法》是香港特别行政区的宪制文件。"
+          },
+          "takeaway": {
+            "en": "A legislature enacted the law; governments had made the declaration.",
+            "zh-HK": "立法機關制定法律；政府發表聲明。",
+            "zh-CN": "立法机关制定法律；政府发表声明。"
+          },
+          "visibleNodes": [
+            "j1",
+            "j2",
+            "j3"
+          ],
+          "highlightNodes": [
+            "j3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "1 July 1997",
+            "zh-HK": "1997年7月1日",
+            "zh-CN": "1997年7月1日"
+          },
+          "summary": {
+            "en": "The Basic Law came into effect that day.",
+            "zh-HK": "《基本法》在當天生效。",
+            "zh-CN": "《基本法》在当天生效。"
+          },
+          "takeaway": {
+            "en": "The return completed a political, not only a ceremonial, change.",
+            "zh-HK": "回歸完成的是政治轉變，不只是儀式。",
+            "zh-CN": "回归完成的是政治转变，不只是仪式。"
+          },
+          "visibleNodes": [
+            "j1",
+            "j2",
+            "j3",
+            "j4"
+          ],
+          "highlightNodes": [
+            "j4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

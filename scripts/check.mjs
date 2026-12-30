@@ -1023,25 +1023,31 @@ function loadInteractive(grade) {
 }
 const s1Interactive = loadInteractive('s1');
 const s2Interactive = loadInteractive('s2');
+const s3Interactive = loadInteractive('s3');
 const s1Sims = s1Interactive.sims;
 const s1Diags = s1Interactive.diags;
 const s2Sims = s2Interactive.sims;
 const s2Diags = s2Interactive.diags;
+const s3Sims = s3Interactive.sims;
+const s3Diags = s3Interactive.diags;
 if (s1Sims.length < 10) fail(`need 10+ S1 map simulations, got ${s1Sims.length}`);
 if (s1Diags.length < 20) fail(`need 20+ S1 interactive diagrams, got ${s1Diags.length}`);
 if (s1Sims.length + s1Diags.length < 30) fail(`need >= 30 unique S1 interactive SVGs, got ${s1Sims.length + s1Diags.length}`);
 if (s2Sims.length < 11) fail(`need 11+ S2 map simulations, got ${s2Sims.length}`);
 if (s2Diags.length < 19) fail(`need 19+ S2 interactive diagrams, got ${s2Diags.length}`);
 if (s2Sims.length + s2Diags.length < 30) fail(`need >= 30 unique S2 interactive SVGs, got ${s2Sims.length + s2Diags.length}`);
-if (s1Sims.length + s1Diags.length + s2Sims.length + s2Diags.length < 60) {
-  fail(`need >= 60 unique S1 and S2 interactive SVGs, got ${s1Sims.length + s1Diags.length + s2Sims.length + s2Diags.length}`);
+if (s3Sims.length < 11) fail(`need 11+ S3 map simulations, got ${s3Sims.length}`);
+if (s3Diags.length < 19) fail(`need 19+ S3 interactive diagrams, got ${s3Diags.length}`);
+if (s3Sims.length + s3Diags.length < 30) fail(`need >= 30 unique S3 interactive SVGs, got ${s3Sims.length + s3Diags.length}`);
+if (s1Sims.length + s1Diags.length + s2Sims.length + s2Diags.length + s3Sims.length + s3Diags.length < 90) {
+  fail(`need >= 90 unique S1, S2 and S3 interactive SVGs, got ${s1Sims.length + s1Diags.length + s2Sims.length + s2Diags.length + s3Sims.length + s3Diags.length}`);
 }
 const svgIds = new Set();
-const gradeTopics = { s1: topics, s2: s2Topics };
+const gradeTopics = { s1: topics, s2: s2Topics, s3: s3Topics };
 function inFrame(x, y, w, h, label) {
   if (![x, y].every(Number.isFinite) || x < 0 || y < 0 || x > w || y > h) fail(`${label} is outside the ${w}×${h} frame`);
 }
-for (const [grade, pack] of [['s1', s1Interactive], ['s2', s2Interactive]]) {
+for (const [grade, pack] of [['s1', s1Interactive], ['s2', s2Interactive], ['s3', s3Interactive]]) {
   const topicSections = Object.fromEntries(gradeTopics[grade].map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
   for (const sim of pack.sims) {
     walkLocalized(sim, `${grade}.sim.${sim.id}`);
@@ -1127,6 +1133,7 @@ for (const [grade, pack] of [['s1', s1Interactive], ['s2', s2Interactive]]) {
 }
 console.log(`${s1Sims.length} S1 map simulations and ${s1Diags.length} S1 interactive diagrams`);
 console.log(`${s2Sims.length} S2 map simulations and ${s2Diags.length} S2 interactive diagrams`);
+console.log(`${s3Sims.length} S3 map simulations and ${s3Diags.length} S3 interactive diagrams`);
 
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);

@@ -1,0 +1,278 @@
+{
+  "id": "hk-economic-transformation",
+  "grade": "s3",
+  "topicId": "hong-kong-20th-century",
+  "section": "postwar-return",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Hong Kong’s economic transformation",
+    "zh-HK": "香港經濟轉型",
+    "zh-CN": "香港经济转型"
+  },
+  "subtitle": {
+    "en": "Entrepôt, factories, then finance and services.",
+    "zh-HK": "轉口港、工廠，再到金融和服務業。",
+    "zh-CN": "转口港、工厂，再到金融和服务业。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "alsoSections": [
+    "interwar-hk",
+    "japanese-occupation"
+  ],
+  "nodes": [
+    {
+      "id": "e1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Entrepôt",
+        "zh-HK": "轉口港",
+        "zh-CN": "转口港"
+      },
+      "note": {
+        "en": "Between the wars Hong Kong remained a British colony and an entrepôt.",
+        "zh-HK": "兩次大戰之間香港仍是英國殖民地和轉口港。",
+        "zh-CN": "两次大战之间香港仍是英国殖民地和转口港。"
+      }
+    },
+    {
+      "id": "e2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Occupation",
+        "zh-HK": "日佔",
+        "zh-CN": "日占"
+      },
+      "note": {
+        "en": "Japanese occupation from 1941 to 1945 brought scarcity and military yen.",
+        "zh-HK": "1941 至 1945 年日佔時期帶來短缺和軍票。",
+        "zh-CN": "1941 至 1945 年日占时期带来短缺和军票。"
+      }
+    },
+    {
+      "id": "e3",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Industry",
+        "zh-HK": "工業",
+        "zh-CN": "工业"
+      },
+      "note": {
+        "en": "From the 1950s to the 1970s Hong Kong became an industrial centre.",
+        "zh-HK": "1950 至 1970 年代香港成為工業中心。",
+        "zh-CN": "1950 至 1970 年代香港成为工业中心。"
+      }
+    },
+    {
+      "id": "e4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Finance",
+        "zh-HK": "金融",
+        "zh-CN": "金融"
+      },
+      "note": {
+        "en": "From the 1970s the city shifted towards finance and services.",
+        "zh-HK": "1970 年代起香港轉向金融和服務業。",
+        "zh-CN": "1970 年代起香港转向金融和服务业。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "e1",
+      "to": "e2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "e2",
+      "to": "e3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "e3",
+      "to": "e4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Entrepôt",
+            "zh-HK": "轉口港",
+            "zh-CN": "转口港"
+          },
+          "summary": {
+            "en": "Local industry also grew in textiles, garments and food.",
+            "zh-HK": "紡織、成衣和食品等本地工業也有發展。",
+            "zh-CN": "纺织、成衣和食品等本地工业也有发展。"
+          },
+          "takeaway": {
+            "en": "A port economy was already changing before 1941.",
+            "zh-HK": "港口經濟在 1941 年前已經在變。",
+            "zh-CN": "港口经济在 1941 年前已经在变。"
+          },
+          "visibleNodes": [
+            "e1"
+          ],
+          "highlightNodes": [
+            "e1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Occupation",
+            "zh-HK": "日佔",
+            "zh-CN": "日占"
+          },
+          "summary": {
+            "en": "Hong Kong was liberated in August 1945.",
+            "zh-HK": "香港在 1945 年 8 月重光。",
+            "zh-CN": "香港在 1945 年 8 月重光。"
+          },
+          "takeaway": {
+            "en": "Recovery started from a damaged trading city.",
+            "zh-HK": "恢復從受損的貿易城市開始。",
+            "zh-CN": "恢复从受损的贸易城市开始。"
+          },
+          "visibleNodes": [
+            "e1",
+            "e2"
+          ],
+          "highlightNodes": [
+            "e2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Industry",
+            "zh-HK": "工業",
+            "zh-CN": "工业"
+          },
+          "summary": {
+            "en": "Labour and capital from the mainland mattered.",
+            "zh-HK": "來自內地的勞動力和資金很重要。",
+            "zh-CN": "来自内地的劳动力和资金很重要。"
+          },
+          "takeaway": {
+            "en": "Harbour, law and trade networks also counted.",
+            "zh-HK": "港口、法制和貿易網絡也很重要。",
+            "zh-CN": "港口、法制和贸易网络也很重要。"
+          },
+          "visibleNodes": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightNodes": [
+            "e3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Finance",
+            "zh-HK": "金融",
+            "zh-CN": "金融"
+          },
+          "summary": {
+            "en": "After 1978 some factories moved across the border.",
+            "zh-HK": "1978 年後部分工廠遷往境外。",
+            "zh-CN": "1978 年后部分工厂迁往境外。"
+          },
+          "takeaway": {
+            "en": "Falling factory jobs could sit beside rising trade.",
+            "zh-HK": "工廠職位減少可以與貿易上升同時出現。",
+            "zh-CN": "工厂职位减少可以与贸易上升同时出现。"
+          },
+          "visibleNodes": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightNodes": [
+            "e4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

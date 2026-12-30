@@ -190,15 +190,17 @@ function loadInteractive(grade) {
 }
 const s1Interactive = loadInteractive('s1');
 const s2Interactive = loadInteractive('s2');
+const s3Interactive = loadInteractive('s3');
 if (s1Interactive.sims.length + s1Interactive.diags.length < 30) fail(`need >= 30 unique S1 interactive SVGs, got ${s1Interactive.sims.length + s1Interactive.diags.length}`);
 if (s2Interactive.sims.length + s2Interactive.diags.length < 30) fail(`need >= 30 unique S2 interactive SVGs, got ${s2Interactive.sims.length + s2Interactive.diags.length}`);
-if (s1Interactive.sims.length + s1Interactive.diags.length + s2Interactive.sims.length + s2Interactive.diags.length < 60) {
-  fail(`need >= 60 unique S1 and S2 interactive SVGs, got ${s1Interactive.sims.length + s1Interactive.diags.length + s2Interactive.sims.length + s2Interactive.diags.length}`);
+if (s3Interactive.sims.length + s3Interactive.diags.length < 30) fail(`need >= 30 unique S3 interactive SVGs, got ${s3Interactive.sims.length + s3Interactive.diags.length}`);
+if (s1Interactive.sims.length + s1Interactive.diags.length + s2Interactive.sims.length + s2Interactive.diags.length + s3Interactive.sims.length + s3Interactive.diags.length < 90) {
+  fail(`need >= 90 unique S1, S2 and S3 interactive SVGs, got ${s1Interactive.sims.length + s1Interactive.diags.length + s2Interactive.sims.length + s2Interactive.diags.length + s3Interactive.sims.length + s3Interactive.diags.length}`);
 }
 for (const prefix of localePrefixes) {
   const simHub = readFileSync(join(DIST, `${prefix}simulations/index.html`), 'utf8');
   const diagHub = readFileSync(join(DIST, `${prefix}diagrams/index.html`), 'utf8');
-  for (const [grade, pack] of [['s1', s1Interactive], ['s2', s2Interactive]]) {
+  for (const [grade, pack] of [['s1', s1Interactive], ['s2', s2Interactive], ['s3', s3Interactive]]) {
     for (const sim of pack.sims) {
       if (!simHub.includes(`id="sim-${sim.id}"`) || !simHub.includes(`data-map-sim="${sim.id}"`)) fail(`${prefix}simulations/ missing ${sim.id}`);
       const lesson = readFileSync(join(DIST, `${prefix}${grade}/${sim.topicId}/index.html`), 'utf8');

@@ -1,0 +1,274 @@
+{
+  "id": "hk-cultural-identity",
+  "grade": "s3",
+  "topicId": "hong-kong-20th-century",
+  "section": "popular-culture",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Hong Kong popular culture",
+    "zh-HK": "香港普及文化",
+    "zh-CN": "香港普及文化"
+  },
+  "subtitle": {
+    "en": "East-meets-West film, songs, television and identity.",
+    "zh-HK": "中西交匯的電影、歌曲、電視與身份。",
+    "zh-CN": "中西交汇的电影、歌曲、电视与身份。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "p1",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Film",
+        "zh-HK": "電影",
+        "zh-CN": "电影"
+      },
+      "note": {
+        "en": "Cantonese and Mandarin films, later kung-fu cinema, reached local and overseas audiences.",
+        "zh-HK": "粵語和國語電影、後來的功夫片，接觸本地和海外觀眾。",
+        "zh-CN": "粤语和国语电影、后来的功夫片，接触本地和海外观众。"
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "TV 1967",
+        "zh-HK": "1967年電視",
+        "zh-CN": "1967年电视"
+      },
+      "note": {
+        "en": "Television Broadcasts Limited began free-to-air broadcasting in 1967.",
+        "zh-HK": "電視廣播有限公司在 1967 年開始免費電視廣播。",
+        "zh-CN": "电视广播有限公司在 1967 年开始免费电视广播。"
+      }
+    },
+    {
+      "id": "p3",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Songs",
+        "zh-HK": "流行曲",
+        "zh-CN": "流行曲"
+      },
+      "note": {
+        "en": "Popular songs mixed Chinese and Western styles.",
+        "zh-HK": "流行曲混合中西風格。",
+        "zh-CN": "流行曲混合中西风格。"
+      }
+    },
+    {
+      "id": "p4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Identity",
+        "zh-HK": "身份",
+        "zh-CN": "身份"
+      },
+      "note": {
+        "en": "Culture reflected refugee experience, factory work, youth life and a growing local identity.",
+        "zh-HK": "文化反映難民經驗、工廠工作、青年生活和逐漸形成的本地身份。",
+        "zh-CN": "文化反映难民经验、工厂工作、青年生活和逐渐形成的本地身份。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "p1",
+      "to": "p2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "p2",
+      "to": "p3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "p3",
+      "to": "p4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Film",
+            "zh-HK": "電影",
+            "zh-CN": "电影"
+          },
+          "summary": {
+            "en": "Cinema carried Hong Kong stories abroad.",
+            "zh-HK": "電影把香港故事帶到外地。",
+            "zh-CN": "电影把香港故事带到外地。"
+          },
+          "takeaway": {
+            "en": "A film still is evidence of taste, not of every viewer.",
+            "zh-HK": "電影劇照是口味的證據，不是每個觀眾的全部。",
+            "zh-CN": "电影剧照是口味的证据，不是每个观众的全部。"
+          },
+          "visibleNodes": [
+            "p1"
+          ],
+          "highlightNodes": [
+            "p1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "TV 1967",
+            "zh-HK": "1967年電視",
+            "zh-CN": "1967年电视"
+          },
+          "summary": {
+            "en": "Television dramas entered everyday leisure.",
+            "zh-HK": "電視劇進入日常消閒。",
+            "zh-CN": "电视剧进入日常消闲。"
+          },
+          "takeaway": {
+            "en": "Mass media helped form a shared city culture.",
+            "zh-HK": "大眾傳媒協助形成共同的城市文化。",
+            "zh-CN": "大众传媒协助形成共同的城市文化。"
+          },
+          "visibleNodes": [
+            "p1",
+            "p2"
+          ],
+          "highlightNodes": [
+            "p2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Songs",
+            "zh-HK": "流行曲",
+            "zh-CN": "流行曲"
+          },
+          "summary": {
+            "en": "Cantopop later became a local voice.",
+            "zh-HK": "粵語流行曲後來成為本地聲音。",
+            "zh-CN": "粤语流行曲后来成为本地声音。"
+          },
+          "takeaway": {
+            "en": "Listen for language as well as melody.",
+            "zh-HK": "既聽旋律，也聽語言。",
+            "zh-CN": "既听旋律，也听语言。"
+          },
+          "visibleNodes": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "highlightNodes": [
+            "p3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Identity",
+            "zh-HK": "身份",
+            "zh-CN": "身份"
+          },
+          "summary": {
+            "en": "East-meets-West was lived, not only advertised.",
+            "zh-HK": "中西交匯是生活經驗，不只是宣傳。",
+            "zh-CN": "中西交汇是生活经验，不只是宣传。"
+          },
+          "takeaway": {
+            "en": "Use culture as historical evidence, with care.",
+            "zh-HK": "小心把文化當作歷史證據。",
+            "zh-CN": "小心把文化当作历史证据。"
+          },
+          "visibleNodes": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "highlightNodes": [
+            "p4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "id": "nuclear-deterrence-arms",
+  "grade": "s3",
+  "topicId": "cold-war",
+  "section": "cold-war-developments",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Nuclear deterrence and arms talks",
+    "zh-HK": "核威懾與軍備談判",
+    "zh-CN": "核威慑与军备谈判"
+  },
+  "subtitle": {
+    "en": "Arms race, crisis and later limits.",
+    "zh-HK": "軍備競賽、危機與後來的限制。",
+    "zh-CN": "军备竞赛、危机与后来的限制。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Arms race",
+        "zh-HK": "軍備競賽",
+        "zh-CN": "军备竞赛"
+      },
+      "note": {
+        "en": "Both superpowers built nuclear weapons after 1945.",
+        "zh-HK": "1945 年後兩個超級大國都發展核武器。",
+        "zh-CN": "1945 年后两个超级大国都发展核武器。"
+      }
+    },
+    {
+      "id": "n2",
+      "kind": "card",
+      "tone": "ink",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Cuba 1962",
+        "zh-HK": "1962年古巴",
+        "zh-CN": "1962年古巴"
+      },
+      "note": {
+        "en": "Soviet missiles in Cuba brought the world close to nuclear war.",
+        "zh-HK": "蘇聯在古巴部署導彈，使世界瀕臨核戰。",
+        "zh-CN": "苏联在古巴部署导弹，使世界濒临核战。"
+      }
+    },
+    {
+      "id": "n3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Talks",
+        "zh-HK": "談判",
+        "zh-CN": "谈判"
+      },
+      "note": {
+        "en": "Later arms talks tried to limit the race without ending rivalry.",
+        "zh-HK": "後來的軍備談判試圖限制競賽，但沒有結束對峙。",
+        "zh-CN": "后来的军备谈判试图限制竞赛，但没有结束对峙。"
+      }
+    },
+    {
+      "id": "n4",
+      "kind": "card",
+      "tone": "jade",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Limits",
+        "zh-HK": "限度",
+        "zh-CN": "限度"
+      },
+      "note": {
+        "en": "Nuclear weapons did not prevent regional wars such as Korea or Vietnam.",
+        "zh-HK": "核武器並沒有阻止韓戰或越南等地區戰爭。",
+        "zh-CN": "核武器并没有阻止韩战或越南等地区战争。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "n1",
+      "to": "n2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "n2",
+      "to": "n3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "n3",
+      "to": "n4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Arms race",
+            "zh-HK": "軍備競賽",
+            "zh-CN": "军备竞赛"
+          },
+          "summary": {
+            "en": "Each side feared the other’s lead.",
+            "zh-HK": "雙方都害怕對方領先。",
+            "zh-CN": "双方都害怕对方领先。"
+          },
+          "takeaway": {
+            "en": "Deterrence rested on fear of retaliation.",
+            "zh-HK": "威懾建基於害怕報復。",
+            "zh-CN": "威慑建基于害怕报复。"
+          },
+          "visibleNodes": [
+            "n1"
+          ],
+          "highlightNodes": [
+            "n1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Cuba 1962",
+            "zh-HK": "1962年古巴",
+            "zh-CN": "1962年古巴"
+          },
+          "summary": {
+            "en": "Aerial reconnaissance supplied evidence.",
+            "zh-HK": "空中偵察提供證據。",
+            "zh-CN": "空中侦察提供证据。"
+          },
+          "takeaway": {
+            "en": "Crisis showed how quickly escalation could run.",
+            "zh-HK": "危機顯示升級可以多麼迅速。",
+            "zh-CN": "危机显示升级可以多么迅速。"
+          },
+          "visibleNodes": [
+            "n1",
+            "n2"
+          ],
+          "highlightNodes": [
+            "n2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Talks",
+            "zh-HK": "談判",
+            "zh-CN": "谈判"
+          },
+          "summary": {
+            "en": "Treaties recorded bargains, not trust.",
+            "zh-HK": "條約記錄討價還價，不是信任。",
+            "zh-CN": "条约记录讨价还价，不是信任。"
+          },
+          "takeaway": {
+            "en": "Ask what each side agreed to stop.",
+            "zh-HK": "要問雙方同意停止甚麼。",
+            "zh-CN": "要问双方同意停止什么。"
+          },
+          "visibleNodes": [
+            "n1",
+            "n2",
+            "n3"
+          ],
+          "highlightNodes": [
+            "n3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Limits",
+            "zh-HK": "限度",
+            "zh-CN": "限度"
+          },
+          "summary": {
+            "en": "Deterrence and hot war could exist together.",
+            "zh-HK": "威懾與熱戰可以同時存在。",
+            "zh-CN": "威慑与热战可以同时存在。"
+          },
+          "takeaway": {
+            "en": "Judge nuclear peace beside local wars.",
+            "zh-HK": "在地區戰爭旁邊判斷核和平。",
+            "zh-CN": "在地区战争旁边判断核和平。"
+          },
+          "visibleNodes": [
+            "n1",
+            "n2",
+            "n3",
+            "n4"
+          ],
+          "highlightNodes": [
+            "n4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "depression-totalitarianism",
+  "grade": "s3",
+  "topicId": "two-world-wars",
+  "section": "versailles-interwar",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Depression and totalitarianism",
+    "zh-HK": "經濟大衰退與極權主義",
+    "zh-CN": "经济大衰退与极权主义"
+  },
+  "subtitle": {
+    "en": "Fascism, Nazism and Japanese militarism.",
+    "zh-HK": "法西斯主義、納粹主義與日本軍國主義。",
+    "zh-CN": "法西斯主义、纳粹主义与日本军国主义。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "alsoSections": [
+    "totalitarianism-wwii"
+  ],
+  "nodes": [
+    {
+      "id": "d1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1929",
+        "zh-HK": "1929年",
+        "zh-CN": "1929年"
+      },
+      "note": {
+        "en": "The Great Depression began in 1929. Unemployment and fear weakened democracies.",
+        "zh-HK": "經濟大衰退在 1929 年開始。失業和恐懼削弱民主政體。",
+        "zh-CN": "经济大衰退在 1929 年开始。失业和恐惧削弱民主政体。"
+      }
+    },
+    {
+      "id": "d2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Fascism",
+        "zh-HK": "法西斯",
+        "zh-CN": "法西斯"
+      },
+      "note": {
+        "en": "Mussolini’s Fascists took power in Italy.",
+        "zh-HK": "墨索里尼的法西斯黨在意大利掌權。",
+        "zh-CN": "墨索里尼的法西斯党在意大利掌权。"
+      }
+    },
+    {
+      "id": "d3",
+      "kind": "card",
+      "tone": "ink",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Nazism",
+        "zh-HK": "納粹",
+        "zh-CN": "纳粹"
+      },
+      "note": {
+        "en": "Hitler’s Nazis took power in Germany in 1933.",
+        "zh-HK": "希特拉的納粹黨在 1933 年於德國掌權。",
+        "zh-CN": "希特勒的纳粹党在 1933 年于德国掌权。"
+      }
+    },
+    {
+      "id": "d4",
+      "kind": "card",
+      "tone": "jade",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Japan",
+        "zh-HK": "日本",
+        "zh-CN": "日本"
+      },
+      "note": {
+        "en": "Japanese militarists expanded in China, seizing Manchuria in 1931.",
+        "zh-HK": "日本軍國主義者在中國擴張，1931 年侵佔東北。",
+        "zh-CN": "日本军国主义者在中国扩张，1931 年侵占东北。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "d1",
+      "to": "d2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "d2",
+      "to": "d3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "d3",
+      "to": "d4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "1929",
+            "zh-HK": "1929年",
+            "zh-CN": "1929年"
+          },
+          "summary": {
+            "en": "Crisis made radical promises more attractive.",
+            "zh-HK": "危機使激進承諾更有吸引力。",
+            "zh-CN": "危机使激进承诺更有吸引力。"
+          },
+          "takeaway": {
+            "en": "Depression did not by itself cause the next war.",
+            "zh-HK": "大衰退本身並沒有造成下一場戰爭。",
+            "zh-CN": "大衰退本身并没有造成下一场战争。"
+          },
+          "visibleNodes": [
+            "d1"
+          ],
+          "highlightNodes": [
+            "d1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Fascism",
+            "zh-HK": "法西斯",
+            "zh-CN": "法西斯"
+          },
+          "summary": {
+            "en": "The March on Rome came in 1922.",
+            "zh-HK": "進軍羅馬發生在 1922 年。",
+            "zh-CN": "进军罗马发生在 1922 年。"
+          },
+          "takeaway": {
+            "en": "A one-party state crushed open opposition.",
+            "zh-HK": "一黨國家壓制公開反對。",
+            "zh-CN": "一党国家压制公开反对。"
+          },
+          "visibleNodes": [
+            "d1",
+            "d2"
+          ],
+          "highlightNodes": [
+            "d2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Nazism",
+            "zh-HK": "納粹",
+            "zh-CN": "纳粹"
+          },
+          "summary": {
+            "en": "The Nuremberg Laws of 1935 stripped Jews of civil rights.",
+            "zh-HK": "1935 年紐倫堡法案剝奪猶太人公民權利。",
+            "zh-CN": "1935 年纽伦堡法案剥夺犹太人公民权利。"
+          },
+          "takeaway": {
+            "en": "Totalitarianism joined racism to state power.",
+            "zh-HK": "極權主義把種族主義與國家權力結合。",
+            "zh-CN": "极权主义把种族主义与国家权力结合。"
+          },
+          "visibleNodes": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "highlightNodes": [
+            "d3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Japan",
+            "zh-HK": "日本",
+            "zh-CN": "日本"
+          },
+          "summary": {
+            "en": "These regimes later formed the Axis Powers.",
+            "zh-HK": "這些政權後來組成軸心國。",
+            "zh-CN": "这些政权后来组成轴心国。"
+          },
+          "takeaway": {
+            "en": "Compare ideology, but also each country’s path.",
+            "zh-HK": "比較意識形態，也要看各國自己的道路。",
+            "zh-CN": "比较意识形态，也要看各国自己的道路。"
+          },
+          "visibleNodes": [
+            "d1",
+            "d2",
+            "d3",
+            "d4"
+          ],
+          "highlightNodes": [
+            "d4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

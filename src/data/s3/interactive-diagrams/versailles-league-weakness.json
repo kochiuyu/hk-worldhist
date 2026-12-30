@@ -1,0 +1,274 @@
+{
+  "id": "versailles-league-weakness",
+  "grade": "s3",
+  "topicId": "two-world-wars",
+  "section": "versailles-interwar",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Versailles and the League of Nations",
+    "zh-HK": "凡爾賽與國際聯盟",
+    "zh-CN": "凡尔赛与国际联盟"
+  },
+  "subtitle": {
+    "en": "Blame, reparations and weak collective security.",
+    "zh-HK": "罪責、賠款與軟弱的集體安全。",
+    "zh-CN": "罪责、赔款与软弱的集体安全。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "v1",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1919 treaty",
+        "zh-HK": "1919年和約",
+        "zh-CN": "1919年和约"
+      },
+      "note": {
+        "en": "The Treaty of Versailles blamed Germany, took territory and colonies, and limited its army.",
+        "zh-HK": "《凡爾賽條約》歸咎德國，奪取其領土和殖民地，並限制其軍隊。",
+        "zh-CN": "《凡尔赛条约》归咎德国，夺取其领土和殖民地，并限制其军队。"
+      }
+    },
+    {
+      "id": "v2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Reparations",
+        "zh-HK": "賠款",
+        "zh-CN": "赔款"
+      },
+      "note": {
+        "en": "France needed money to rebuild. The 132 billion gold marks figure came later.",
+        "zh-HK": "法國需款重建。1320 億金馬克的總額其後才定。",
+        "zh-CN": "法国需款重建。1320 亿金马克的总额其后才定。"
+      }
+    },
+    {
+      "id": "v3",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "League",
+        "zh-HK": "國聯",
+        "zh-CN": "国联"
+      },
+      "note": {
+        "en": "The League was created to keep peace through collective security.",
+        "zh-HK": "國際聯盟旨在以集體安全維持和平。",
+        "zh-CN": "国际联盟旨在以集体安全维持和平。"
+      }
+    },
+    {
+      "id": "v4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Limits",
+        "zh-HK": "限制",
+        "zh-CN": "限制"
+      },
+      "note": {
+        "en": "The League had little power to stop aggression in Manchuria or Ethiopia.",
+        "zh-HK": "國聯缺乏力量阻止東北或埃塞俄比亞的侵略。",
+        "zh-CN": "国联缺乏力量阻止东北或埃塞俄比亚的侵略。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "v1",
+      "to": "v2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "v2",
+      "to": "v3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "v3",
+      "to": "v4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "1919 treaty",
+            "zh-HK": "1919年和約",
+            "zh-CN": "1919年和约"
+          },
+          "summary": {
+            "en": "Article 231 became the war-guilt clause.",
+            "zh-HK": "第 231 條成為戰爭罪責條款。",
+            "zh-CN": "第 231 条成为战争罪责条款。"
+          },
+          "takeaway": {
+            "en": "The treaty cannot by itself settle July 1914 responsibility.",
+            "zh-HK": "和約本身不能判定 1914 年七月的責任。",
+            "zh-CN": "和约本身不能判定 1914 年七月的责任。"
+          },
+          "visibleNodes": [
+            "v1"
+          ],
+          "highlightNodes": [
+            "v1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Reparations",
+            "zh-HK": "賠款",
+            "zh-CN": "赔款"
+          },
+          "summary": {
+            "en": "Germans resented both payment and guilt.",
+            "zh-HK": "德國人不滿付款，也不滿罪責。",
+            "zh-CN": "德国人不满付款，也不满罪责。"
+          },
+          "takeaway": {
+            "en": "Money and memory both shaped politics.",
+            "zh-HK": "金錢與記憶都塑造政治。",
+            "zh-CN": "金钱与记忆都塑造政治。"
+          },
+          "visibleNodes": [
+            "v1",
+            "v2"
+          ],
+          "highlightNodes": [
+            "v2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "League",
+            "zh-HK": "國聯",
+            "zh-CN": "国联"
+          },
+          "summary": {
+            "en": "The United States did not join.",
+            "zh-HK": "美國沒有加入。",
+            "zh-CN": "美国没有加入。"
+          },
+          "takeaway": {
+            "en": "A peace body without great-power unity stayed weak.",
+            "zh-HK": "沒有大國團結的和平機構仍然軟弱。",
+            "zh-CN": "没有大国团结的和平机构仍然软弱。"
+          },
+          "visibleNodes": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "highlightNodes": [
+            "v3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Limits",
+            "zh-HK": "限制",
+            "zh-CN": "限制"
+          },
+          "summary": {
+            "en": "Condemnation did not reverse occupation.",
+            "zh-HK": "譴責未能扭轉佔領。",
+            "zh-CN": "谴责未能扭转占领。"
+          },
+          "takeaway": {
+            "en": "Collective security needs means as well as words.",
+            "zh-HK": "集體安全需要手段，不只是言辭。",
+            "zh-CN": "集体安全需要手段，不只是言辞。"
+          },
+          "visibleNodes": [
+            "v1",
+            "v2",
+            "v3",
+            "v4"
+          ],
+          "highlightNodes": [
+            "v4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}
