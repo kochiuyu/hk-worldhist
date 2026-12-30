@@ -31,7 +31,7 @@ const uid = `sim-${simulation.id}`;
 const homeFactionId = simulation.homeFactionId ?? simulation.factions[0]?.id;
 const openingLabel = simulation.openingLabel ?? first.label;
 const balanceMode = simulation.balanceMode ?? 'conflict';
-const startCount = new Set(Object.values(first.ownership)).size;
+const startCount = new Set(Object.values(first.ownership).filter((id) => id !== 'later')).size;
 const firstRemain = startCount;
 const isQinConquest = false;
 
@@ -236,13 +236,14 @@ const initialNorthY = Math.max(32, map.north.y);
               const owner = first.ownership[territory.id];
               const faction = factions.get(owner)!;
               const ariaName = territory.name?.[locale] ?? factions.get(territory.faction)!.name[locale];
+              const later = owner === 'later';
               return (
                 <path
-                  class="territory"
+                  class:list={['territory', { 'is-later': later }]}
                   data-territory={territory.id}
                   data-owner={owner}
                   d={territory.d}
-                  fill={faction.color}
+                  fill={later ? 'transparent' : faction.color}
                   tabindex="0"
                   role="button"
                   aria-label={ariaName}
@@ -250,7 +251,7 @@ const initialNorthY = Math.max(32, map.north.y);
               );
             })}
             {simulation.territories.map((territory) => (
-              <path class="territory-ink" data-territory-ink={territory.id} d={territory.d}></path>
+              <path class:list={['territory-ink', { 'is-later': first.ownership[territory.id] === 'later' }]} data-territory-ink={territory.id} d={territory.d}></path>
             ))}
           </g>
 
@@ -590,7 +591,7 @@ const initialNorthY = Math.max(32, map.north.y);
             {balanceMode === 'conquest' && <span data-balance-count>{startCount} → {firstRemain}</span>}
           </div>
           <ol class="balance-bar">
-            {simulation.factions.map((faction) => {
+            {simulation.factions.filter((faction) => faction.id !== 'later').map((faction) => {
               const holdsNow = firstOwners.has(faction.id);
               const isFallen = !holdsNow && first.fallen === faction.id;
               const isFuture = !holdsNow && !isFallen;
@@ -721,7 +722,7 @@ const initialNorthY = Math.max(32, map.north.y);
     const territories = new Map(simulation.territories.map((territory) => [territory.id, territory]));
     const capitals = new Map(simulation.capitals.map((capital) => [capital.id, capital]));
     const homeFactionId = simulation.homeFactionId ?? simulation.factions[0]?.id;
-    const startCount = new Set(Object.values(simulation.phases[0].ownership)).size;
+    const startCount = new Set(Object.values(simulation.phases[0].ownership).filter((id) => id !== 'later')).size;
     const playBtn = root.querySelector<HTMLButtonElement>('[data-sim-play]')!;
     const prevBtn = root.querySelector<HTMLButtonElement>('[data-sim-prev]')!;
     const nextBtn = root.querySelector<HTMLButtonElement>('[data-sim-next]')!;
@@ -792,7 +793,7 @@ const initialNorthY = Math.max(32, map.north.y);
     const coast = map.land.coast ?? map.land.d;
 
     function remainingCount(phase: LocalizedPhase) {
-      return new Set(Object.values(phase.ownership)).size;
+      return new Set(Object.values(phase.ownership).filter((id) => id !== 'later')).size;
     }
 
     function stopPlay() {
@@ -1119,7 +1120,11 @@ const initialNorthY = Math.max(32, map.north.y);
         const owner = factions.get(ownerId)!;
         const path = root.querySelector<SVGPathElement>(`[data-territory="${territory.id}"]`)!;
         path.dataset.owner = ownerId;
-        path.setAttribute('fill', owner.color);
+        const later = ownerId === 'later';
+        path.classList.toggle('is-later', later);
+        path.setAttribute('fill', later ? 'transparent' : owner.color);
+        const ink = root.querySelector<SVGPathElement>(`[data-territory-ink="${territory.id}"]`);
+        ink?.classList.toggle('is-later', later);
         const label = root.querySelector(`[data-territory-label="${territory.id}"]`);
         if (label) {
           const isSeat = seats.get(territory.id) === ownerId;
@@ -1162,6 +1167,7 @@ const initialNorthY = Math.max(32, map.north.y);
       root.querySelector('[data-balance-note]')!.textContent = noteText;
 
       for (const faction of simulation.factions) {
+        if (faction.id === 'later') continue;
         const item = root.querySelector<HTMLElement>(`[data-balance="${faction.id}"]`)!;
         const holdsNow = Object.values(phase.ownership).includes(faction.id);
         const heldEarlier = simulation.phases.slice(0, index + 1).some((p) => Object.values(p.ownership).includes(faction.id));
@@ -1441,6 +1447,8 @@ const initialNorthY = Math.max(32, map.north.y);
     transition: fill 0.55s ease, fill-opacity 0.2s ease;
   }
   .territory:hover, .territory:focus-visible { fill-opacity: 0.9; filter: brightness(1.06); }
+  .territory.is-later { fill-opacity: 0; pointer-events: none; }
+  .territory-ink.is-later { stroke-opacity: 0; }
   .territory-ink {
     fill: none;
     stroke: #2c261e;

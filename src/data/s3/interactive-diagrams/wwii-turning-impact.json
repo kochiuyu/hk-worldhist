@@ -1,0 +1,279 @@
+{
+  "id": "wwii-turning-impact",
+  "grade": "s3",
+  "topicId": "two-world-wars",
+  "section": "totalitarianism-wwii",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Turning points and impact of WWII",
+    "zh-HK": "二戰轉捩點與影響",
+    "zh-CN": "二战转折点与影响"
+  },
+  "subtitle": {
+    "en": "Human cost, the UN and a bipolar order.",
+    "zh-HK": "人命代價、聯合國與兩極格局。",
+    "zh-CN": "人命代价、联合国与两极格局。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "alsoSections": [
+    "decolonisation",
+    "holocaust",
+    "wars-inventions"
+  ],
+  "nodes": [
+    {
+      "id": "w1",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Turns",
+        "zh-HK": "轉折",
+        "zh-CN": "转折"
+      },
+      "note": {
+        "en": "Midway, Stalingrad and Normandy shifted the initiative in different theatres.",
+        "zh-HK": "中途島、斯大林格勒和諾曼第在不同戰場扭轉主動。",
+        "zh-CN": "中途岛、斯大林格勒和诺曼底在不同战场扭转主动。"
+      }
+    },
+    {
+      "id": "w2",
+      "kind": "card",
+      "tone": "ink",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Human cost",
+        "zh-HK": "人命代價",
+        "zh-CN": "人命代价"
+      },
+      "note": {
+        "en": "The war killed soldiers and civilians. The Holocaust was the Nazi genocide of Jews.",
+        "zh-HK": "戰爭奪去軍人和平民的生命。猶太大屠殺是納粹對猶太人的種族滅絕。",
+        "zh-CN": "战争夺去军人和平民的生命。犹太大屠杀是纳粹对犹太人的种族灭绝。"
+      }
+    },
+    {
+      "id": "w3",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "UN 1945",
+        "zh-HK": "1945年聯合國",
+        "zh-CN": "1945年联合国"
+      },
+      "note": {
+        "en": "The United Nations began work in October 1945 to keep peace.",
+        "zh-HK": "聯合國在 1945 年 10 月開始工作，以維持和平。",
+        "zh-CN": "联合国在 1945 年 10 月开始工作，以维持和平。"
+      }
+    },
+    {
+      "id": "w4",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Two camps",
+        "zh-HK": "兩大陣營",
+        "zh-CN": "两大阵营"
+      },
+      "note": {
+        "en": "The United States and the Soviet Union emerged as superpowers.",
+        "zh-HK": "美國和蘇聯崛起為超級大國。",
+        "zh-CN": "美国和苏联崛起为超级大国。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "w1",
+      "to": "w2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "w2",
+      "to": "w3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "w3",
+      "to": "w4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Turns",
+            "zh-HK": "轉折",
+            "zh-CN": "转折"
+          },
+          "summary": {
+            "en": "Name which side could attack afterwards.",
+            "zh-HK": "指出其後哪一方能夠進攻。",
+            "zh-CN": "指出其后哪一方能够进攻。"
+          },
+          "takeaway": {
+            "en": "A turning point needs evidence of later offensives.",
+            "zh-HK": "轉捩點需要其後攻勢的證據。",
+            "zh-CN": "转折点需要其后攻势的证据。"
+          },
+          "visibleNodes": [
+            "w1"
+          ],
+          "highlightNodes": [
+            "w1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Human cost",
+            "zh-HK": "人命代價",
+            "zh-CN": "人命代价"
+          },
+          "summary": {
+            "en": "The Nuremberg Laws had already stripped rights in 1935.",
+            "zh-HK": "紐倫堡法案已在 1935 年剝奪權利。",
+            "zh-CN": "纽伦堡法案已在 1935 年剥夺权利。"
+          },
+          "takeaway": {
+            "en": "Count military and civilian suffering together.",
+            "zh-HK": "把軍人與平民的苦難一起計算。",
+            "zh-CN": "把军人与平民的苦难一起计算。"
+          },
+          "visibleNodes": [
+            "w1",
+            "w2"
+          ],
+          "highlightNodes": [
+            "w2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "UN 1945",
+            "zh-HK": "1945年聯合國",
+            "zh-CN": "1945年联合国"
+          },
+          "summary": {
+            "en": "The Charter replaced the weaker League.",
+            "zh-HK": "憲章取代較弱的國聯。",
+            "zh-CN": "宪章取代较弱的国联。"
+          },
+          "takeaway": {
+            "en": "A new organisation still depended on states.",
+            "zh-HK": "新組織仍然依靠各國。",
+            "zh-CN": "新组织仍然依靠各国。"
+          },
+          "visibleNodes": [
+            "w1",
+            "w2",
+            "w3"
+          ],
+          "highlightNodes": [
+            "w3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Two camps",
+            "zh-HK": "兩大陣營",
+            "zh-CN": "两大阵营"
+          },
+          "summary": {
+            "en": "Decolonisation and the Cold War both followed.",
+            "zh-HK": "非殖民地化與冷戰都隨之而來。",
+            "zh-CN": "非殖民地化与冷战都随之而来。"
+          },
+          "takeaway": {
+            "en": "1945 ended one war and opened new conflicts.",
+            "zh-HK": "1945 年結束一場戰爭，也開啟新的衝突。",
+            "zh-CN": "1945 年结束一场战争，也开启新的冲突。"
+          },
+          "visibleNodes": [
+            "w1",
+            "w2",
+            "w3",
+            "w4"
+          ],
+          "highlightNodes": [
+            "w4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

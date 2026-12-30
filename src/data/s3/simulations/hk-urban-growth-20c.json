@@ -1,0 +1,641 @@
+{
+  "id": "hk-urban-growth-20c",
+  "grade": "s3",
+  "topicId": "hong-kong-20th-century",
+  "section": "postwar-return",
+  "baseMapId": "hong-kong-prd",
+  "title": {
+    "en": "20th-century Hong Kong urban growth",
+    "zh-HK": "20 世紀香港城市發展",
+    "zh-CN": "20 世纪香港城市发展"
+  },
+  "subtitle": {
+    "en": "Harbour city, new towns, MTR and Chek Lap Kok.",
+    "zh-HK": "海港城市、新市鎮、地鐵與赤鱲角。",
+    "zh-CN": "海港城市、新市镇、地铁与赤鱲角。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise historical borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確歷史界線。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确历史界线。"
+  },
+  "balanceMode": "network",
+  "homeFactionId": "harbour",
+  "openingLabel": {
+    "en": "Harbour",
+    "zh-HK": "海港",
+    "zh-CN": "海港"
+  },
+  "factions": [
+    {
+      "id": "harbour",
+      "name": {
+        "en": "Harbour core",
+        "zh-HK": "海港核心",
+        "zh-CN": "海港核心"
+      },
+      "color": "#0e3d4a",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "towns",
+      "name": {
+        "en": "New towns",
+        "zh-HK": "新市鎮",
+        "zh-CN": "新市镇"
+      },
+      "color": "#c45c26",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "links",
+      "name": {
+        "en": "New links",
+        "zh-HK": "新連繫",
+        "zh-CN": "新连系"
+      },
+      "color": "#3d6b4f",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "later",
+      "name": {
+        "en": "Later growth",
+        "zh-HK": "其後發展",
+        "zh-CN": "其后发展"
+      },
+      "color": "#8a6230",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "island",
+      "faction": "harbour",
+      "name": {
+        "en": "Hong Kong Island",
+        "zh-HK": "香港島",
+        "zh-CN": "香港岛"
+      },
+      "capitalId": "central",
+      "annexedYear": null,
+      "d": "M670.3 381.4L664.0 380.4L669.5 387.9L671.9 387.9ZM633.1 402.0L638.3 397.3L640.4 386.9L648.2 391.1L648.2 386.9L644.8 380.5L624.5 385.7L623.7 397.7L628.4 405.3ZM707.5 399.4L685.1 384.0L673.2 382.0L685.3 400.9L696.2 415.0ZM640.5 471.6L639.4 483.4L648.2 485.6L648.3 486.1L660.9 484.2L693.2 464.7L707.4 445.1L701.0 438.8L693.1 420.4L685.3 416.1L678.8 418.3L672.6 409.6L663.3 405.9L653.6 400.9L644.9 407.4L635.5 418.3L622.2 418.3L613.5 415.0L606.2 409.6L595.3 405.3L588.0 408.4L574.0 425.7L573.0 431.5L574.8 432.4L579.6 443.3L581.1 449.8L585.2 460.7L592.2 465.0L608.5 466.1L617.4 472.5L619.1 482.4L620.9 488.5L624.0 489.5L627.7 482.4ZM598.4 470.4L600.7 477.9L606.4 483.5L610.8 485.0L612.7 484.5L612.7 474.7Z",
+      "label": {
+        "x": 643.1,
+        "y": 447.5
+      },
+      "labelEn": {
+        "x": 643.1,
+        "y": 447.5
+      },
+      "showLabel": false,
+      "note": {
+        "en": "The Island remained the colonial and later financial core.",
+        "zh-HK": "港島一直是殖民時期及後來的金融核心。",
+        "zh-CN": "港岛一直是殖民时期及后来的金融核心。"
+      }
+    },
+    {
+      "id": "kowloon",
+      "faction": "harbour",
+      "name": {
+        "en": "Kowloon",
+        "zh-HK": "九龍",
+        "zh-CN": "九龙"
+      },
+      "capitalId": "tst",
+      "annexedYear": null,
+      "d": "M652.3 364.2L660.6 375.6L664.9 372.9L671.0 350.6L654.8 336.7L632.6 339.5L612.4 350.6L611.0 352.8L615.9 358.6L615.9 368.4L621.4 368.4L622.2 374.9L624.7 381.9L624.5 385.7L644.8 380.5L645.6 381.9L643.2 377.4Z",
+      "label": {
+        "x": 642.0,
+        "y": 361.4
+      },
+      "labelEn": {
+        "x": 642.0,
+        "y": 361.4
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Kowloon grew as housing and industry spread north of the harbour.",
+        "zh-HK": "房屋和工業向海港以北擴展，九龍因而發展。",
+        "zh-CN": "房屋和工业向海港以北扩展，九龙因而发展。"
+      }
+    },
+    {
+      "id": "tsuennwan",
+      "faction": "towns",
+      "name": {
+        "en": "Tsuen Wan",
+        "zh-HK": "荃灣",
+        "zh-CN": "荃湾"
+      },
+      "capitalId": "tsuennwan",
+      "annexedYear": null,
+      "d": "M566.9 297.8L569.3 316.3L570.5 318.8L584.1 314.4L598.2 295.0L592.2 269.9L567.9 261.6L547.7 275.5L537.6 297.7L537.8 298.5L553.3 301.9L560.7 292.4ZM540.9 307.5L539.8 308.3L541.6 317.2L557.8 322.8L560.8 321.8L558.4 315.2L549.5 312.0Z",
+      "label": {
+        "x": 569.7,
+        "y": 283.9
+      },
+      "labelEn": {
+        "x": 569.7,
+        "y": 283.9
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Tsuen Wan was an early new town for a growing population.",
+        "zh-HK": "荃灣是安置增長人口的早期新市鎮。",
+        "zh-CN": "荃湾是安置增长人口的早期新市镇。"
+      }
+    },
+    {
+      "id": "shatin",
+      "faction": "towns",
+      "name": {
+        "en": "Sha Tin",
+        "zh-HK": "沙田",
+        "zh-CN": "沙田"
+      },
+      "capitalId": "shatin",
+      "annexedYear": null,
+      "d": "M668.3 247.1L642.7 242.1L620.5 261.6L614.4 286.6L624.5 303.3L642.7 311.7L671.0 300.5L683.1 275.5L672.1 250.2L666.3 252.3Z",
+      "label": {
+        "x": 648.1,
+        "y": 281.1
+      },
+      "labelEn": {
+        "x": 648.1,
+        "y": 281.1
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Sha Tin’s towers show planned housing and transport.",
+        "zh-HK": "沙田的高樓顯示規劃房屋和交通。",
+        "zh-CN": "沙田的高楼显示规划房屋和交通。"
+      }
+    },
+    {
+      "id": "tuenmun",
+      "faction": "towns",
+      "name": {
+        "en": "Tuen Mun",
+        "zh-HK": "屯門",
+        "zh-CN": "屯门"
+      },
+      "capitalId": "tuenmun",
+      "annexedYear": null,
+      "d": "M409.2 292.4L429.1 289.3L418.7 277.3L425.1 268.4L427.4 278.3L431.2 279.3L437.2 296.7L438.2 297.1L450.7 292.2L462.8 267.1L448.7 239.3L420.4 233.7L400.2 253.2L394.1 278.3L402.2 295.0L405.5 296.3Z",
+      "label": {
+        "x": 428.9,
+        "y": 260.1
+      },
+      "labelEn": {
+        "x": 428.9,
+        "y": 260.1
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Tuen Mun was another new town of the later 20th century.",
+        "zh-HK": "屯門是 20 世紀後期的另一新市鎮。",
+        "zh-CN": "屯门是 20 世纪后期的另一新市镇。"
+      }
+    },
+    {
+      "id": "lantau",
+      "faction": "links",
+      "name": {
+        "en": "Lantau",
+        "zh-HK": "大嶼山",
+        "zh-CN": "大屿山"
+      },
+      "capitalId": "clk",
+      "annexedYear": null,
+      "d": "M387.1 358.6L383.9 367.3L377.6 370.6L377.6 373.8L383.9 387.9L383.9 399.7L385.5 399.7L390.2 375.9L393.6 371.6L396.7 358.6L390.2 363.9ZM365.1 399.7L346.1 399.7L337.5 418.3L330.2 428.1L320.9 430.3L320.3 432.7L303.8 449.7L310.0 456.0L310.0 464.7L302.4 467.3L302.4 481.1L292.2 481.1L290.4 488.9L292.2 521.9L299.6 532.7L312.4 526.7L327.1 510.5L337.5 500.9L346.1 497.5L347.7 507.4L360.0 523.1L373.0 521.7L382.4 513.7L382.4 505.2L372.2 501.9L375.4 495.3L382.4 495.3L399.8 476.9L416.5 476.9L422.4 409.0L414.4 389.3L392.7 405.3L382.4 410.6L375.4 400.9Z",
+      "label": {
+        "x": 364.0,
+        "y": 460.4
+      },
+      "labelEn": {
+        "x": 364.0,
+        "y": 460.4
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Chek Lap Kok, west of Lantau, became the airport site.",
+        "zh-HK": "大嶼山以西的赤鱲角成為機場選址。",
+        "zh-CN": "大屿山以西的赤鱲角成为机场选址。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "central",
+      "faction": "harbour",
+      "territoryId": "island",
+      "name": {
+        "en": "Central",
+        "zh-HK": "中環",
+        "zh-CN": "中环"
+      },
+      "x": 643.1,
+      "y": 447.4,
+      "label": {
+        "dx": 12,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 12,
+        "dy": 16
+      },
+      "note": {
+        "en": "The harbour skyline later showed the financial city.",
+        "zh-HK": "維港天際線後來顯示金融城市。",
+        "zh-CN": "维港天际线后来显示金融城市。"
+      }
+    },
+    {
+      "id": "tst",
+      "faction": "harbour",
+      "territoryId": "kowloon",
+      "name": {
+        "en": "Tsim Sha Tsui",
+        "zh-HK": "尖沙咀",
+        "zh-CN": "尖沙咀"
+      },
+      "x": 642.0,
+      "y": 361.4,
+      "label": {
+        "dx": 12,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 12,
+        "dy": -16
+      },
+      "note": {
+        "en": "Kowloon faced the Island across Victoria Harbour.",
+        "zh-HK": "九龍隔維多利亞港與港島相對。",
+        "zh-CN": "九龙隔维多利亚港与港岛相对。"
+      }
+    },
+    {
+      "id": "tsuennwan",
+      "faction": "towns",
+      "territoryId": "tsuennwan",
+      "name": {
+        "en": "Tsuen Wan",
+        "zh-HK": "荃灣",
+        "zh-CN": "荃湾"
+      },
+      "x": 569.9,
+      "y": 290.8,
+      "label": {
+        "dx": 12,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 12,
+        "dy": -16
+      },
+      "note": {
+        "en": "The Tsuen Wan line connected new housing to urban jobs.",
+        "zh-HK": "荃灣綫把新房屋連接市區職位。",
+        "zh-CN": "荃湾线把新房屋连接市区职位。"
+      },
+      "phases": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "shatin",
+      "faction": "towns",
+      "territoryId": "shatin",
+      "name": {
+        "en": "Sha Tin",
+        "zh-HK": "沙田",
+        "zh-CN": "沙田"
+      },
+      "x": 644.7,
+      "y": 275.5,
+      "label": {
+        "dx": 12,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 12,
+        "dy": -16
+      },
+      "note": {
+        "en": "Sha Tin grew as a planned new town.",
+        "zh-HK": "沙田作為規劃新市鎮發展。",
+        "zh-CN": "沙田作为规划新市镇发展。"
+      },
+      "phases": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "tuenmun",
+      "faction": "towns",
+      "territoryId": "tuenmun",
+      "name": {
+        "en": "Tuen Mun",
+        "zh-HK": "屯門",
+        "zh-CN": "屯门"
+      },
+      "x": 431.5,
+      "y": 263.0,
+      "label": {
+        "dx": 12,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 12,
+        "dy": 16
+      },
+      "note": {
+        "en": "Tuen Mun housed part of the growing population.",
+        "zh-HK": "屯門安置部分增長人口。",
+        "zh-CN": "屯门安置部分增长人口。"
+      },
+      "phases": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "clk",
+      "faction": "links",
+      "territoryId": "lantau",
+      "name": {
+        "en": "Chek Lap Kok",
+        "zh-HK": "赤鱲角",
+        "zh-CN": "赤鱲角"
+      },
+      "x": 385.1,
+      "y": 381.9,
+      "label": {
+        "dx": 12,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 12,
+        "dy": 16
+      },
+      "note": {
+        "en": "Flights moved from Kai Tak to Chek Lap Kok in 1998.",
+        "zh-HK": "航班在 1998 年由啟德遷往赤鱲角。",
+        "zh-CN": "航班在 1998 年由启德迁往赤鱲角。"
+      },
+      "phases": [
+        3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "p1",
+      "year": 1945,
+      "yearLabel": {
+        "en": "1945–53",
+        "zh-HK": "1945–53年",
+        "zh-CN": "1945–53年"
+      },
+      "stepLabel": {
+        "en": "Recover",
+        "zh-HK": "恢復",
+        "zh-CN": "恢复"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Harbour recovery",
+        "zh-HK": "海港恢復",
+        "zh-CN": "海港恢复"
+      },
+      "summary": {
+        "en": "After 1945 Hong Kong recovered as a trading port. Refugees crowded hillside huts.",
+        "zh-HK": "1945 年後香港恢復為貿易港。難民擠在山邊寮屋。",
+        "zh-CN": "1945 年后香港恢复为贸易港。难民挤在山边寮屋。"
+      },
+      "keyTakeaway": {
+        "en": "Urban growth began from a crowded harbour city.",
+        "zh-HK": "城市發展從擠迫的海港城市開始。",
+        "zh-CN": "城市发展从挤迫的海港城市开始。"
+      },
+      "ownership": {
+        "island": "harbour",
+        "kowloon": "harbour",
+        "tsuennwan": "later",
+        "shatin": "later",
+        "tuenmun": "later",
+        "lantau": "later"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "central",
+        "tst"
+      ],
+      "relatedFigures": []
+    },
+    {
+      "id": "p2",
+      "year": 1953,
+      "yearLabel": {
+        "en": "1953–70s",
+        "zh-HK": "1953–70年代",
+        "zh-CN": "1953–70年代"
+      },
+      "stepLabel": {
+        "en": "Housing",
+        "zh-HK": "房屋",
+        "zh-CN": "房屋"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Public housing",
+        "zh-HK": "公營房屋",
+        "zh-CN": "公营房屋"
+      },
+      "summary": {
+        "en": "The public housing programme began after the 1953 Shek Kip Mei fire.",
+        "zh-HK": "1953 年石硤尾大火後開始發展公營房屋。",
+        "zh-CN": "1953 年石硖尾大火后开始发展公营房屋。"
+      },
+      "keyTakeaway": {
+        "en": "Housing policy answered fire, refugees and crowding.",
+        "zh-HK": "房屋政策回應火災、難民和擠迫。",
+        "zh-CN": "房屋政策回应火灾、难民和挤迫。"
+      },
+      "ownership": {
+        "island": "harbour",
+        "kowloon": "harbour",
+        "tsuennwan": "towns",
+        "shatin": "later",
+        "tuenmun": "later",
+        "lantau": "later"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "tst",
+        "tsuennwan"
+      ],
+      "relatedFigures": [
+        "murray-maclehose"
+      ]
+    },
+    {
+      "id": "p3",
+      "year": 1973,
+      "yearLabel": {
+        "en": "1970s–80s",
+        "zh-HK": "1970–80年代",
+        "zh-CN": "1970–80年代"
+      },
+      "stepLabel": {
+        "en": "Towns",
+        "zh-HK": "新市鎮",
+        "zh-CN": "新市镇"
+      },
+      "fallen": null,
+      "label": {
+        "en": "New towns and MTR",
+        "zh-HK": "新市鎮與地鐵",
+        "zh-CN": "新市镇与地铁"
+      },
+      "summary": {
+        "en": "Sha Tin and Tuen Mun followed Tsuen Wan. Mass transit linked new towns to jobs.",
+        "zh-HK": "沙田和屯門繼荃灣之後發展。集體運輸把新市鎮連到職位。",
+        "zh-CN": "沙田和屯门继荃湾之后发展。集体运输把新市镇连到职位。"
+      },
+      "keyTakeaway": {
+        "en": "A single network of housing and transport linked the territory.",
+        "zh-HK": "房屋和交通網絡把全港連成一體。",
+        "zh-CN": "房屋和交通网络把全港连成一体。"
+      },
+      "ownership": {
+        "island": "harbour",
+        "kowloon": "harbour",
+        "tsuennwan": "towns",
+        "shatin": "towns",
+        "tuenmun": "towns",
+        "lantau": "later"
+      },
+      "arrows": [
+        {
+          "id": "h1",
+          "from": [
+            614.4,
+            414.6
+          ],
+          "to": [
+            644.7,
+            275.5
+          ],
+          "controlPoint": [
+            629.5,
+            337.1
+          ],
+          "label": {
+            "en": "MTR",
+            "zh-HK": "地鐵",
+            "zh-CN": "地铁"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -16
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -16
+          },
+          "kind": "trade"
+        }
+      ],
+      "highlightCapitals": [
+        "shatin",
+        "tuenmun",
+        "tsuennwan"
+      ],
+      "relatedFigures": []
+    },
+    {
+      "id": "p4",
+      "year": 1998,
+      "yearLabel": {
+        "en": "1990s",
+        "zh-HK": "1990年代",
+        "zh-CN": "1990年代"
+      },
+      "stepLabel": {
+        "en": "Airport",
+        "zh-HK": "機場",
+        "zh-CN": "机场"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Chek Lap Kok",
+        "zh-HK": "赤鱲角",
+        "zh-CN": "赤鱲角"
+      },
+      "summary": {
+        "en": "Kai Tak’s harbour runway faced limits. Flights moved to Chek Lap Kok in 1998.",
+        "zh-HK": "啟德海港跑道受到限制。航班在 1998 年遷往赤鱲角。",
+        "zh-CN": "启德海港跑道受到限制。航班在 1998 年迁往赤鱲角。"
+      },
+      "keyTakeaway": {
+        "en": "Air links supported Hong Kong as a regional hub.",
+        "zh-HK": "航空連繫支持香港作為區域樞紐。",
+        "zh-CN": "航空连系支持香港作为区域枢纽。"
+      },
+      "ownership": {
+        "island": "harbour",
+        "kowloon": "harbour",
+        "tsuennwan": "towns",
+        "shatin": "towns",
+        "tuenmun": "towns",
+        "lantau": "links"
+      },
+      "arrows": [
+        {
+          "id": "h2",
+          "from": [
+            628.5,
+            392.3
+          ],
+          "to": [
+            368.8,
+            377.0
+          ],
+          "controlPoint": [
+            498.6,
+            394.6
+          ],
+          "label": {
+            "en": "Airport",
+            "zh-HK": "機場",
+            "zh-CN": "机场"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -16
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -16
+          },
+          "kind": "trade"
+        }
+      ],
+      "highlightCapitals": [
+        "clk",
+        "central"
+      ],
+      "relatedFigures": []
+    }
+  ],
+  "alsoSections": [
+    "interwar-hk"
+  ]
+}

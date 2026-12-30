@@ -1,0 +1,274 @@
+{
+  "id": "hk-housing-welfare-gov",
+  "grade": "s3",
+  "topicId": "hong-kong-20th-century",
+  "section": "postwar-return",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Housing, education and clean government",
+    "zh-HK": "房屋、教育與廉潔政府",
+    "zh-CN": "房屋、教育与廉洁政府"
+  },
+  "subtitle": {
+    "en": "Shek Kip Mei, new towns, free education and the ICAC.",
+    "zh-HK": "石硤尾、新市鎮、免費教育與廉政公署。",
+    "zh-CN": "石硖尾、新市镇、免费教育与廉政公署。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "s1",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1953 fire",
+        "zh-HK": "1953年大火",
+        "zh-CN": "1953年大火"
+      },
+      "note": {
+        "en": "The public housing programme began after the 1953 Shek Kip Mei fire.",
+        "zh-HK": "1953 年石硤尾大火後開始發展公營房屋。",
+        "zh-CN": "1953 年石硖尾大火后开始发展公营房屋。"
+      }
+    },
+    {
+      "id": "s2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "New towns",
+        "zh-HK": "新市鎮",
+        "zh-CN": "新市镇"
+      },
+      "note": {
+        "en": "Tsuen Wan, Sha Tin and Tuen Mun housed a growing population.",
+        "zh-HK": "荃灣、沙田和屯門安置增長的人口。",
+        "zh-CN": "荃湾、沙田和屯门安置增长的人口。"
+      }
+    },
+    {
+      "id": "s3",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Education",
+        "zh-HK": "教育",
+        "zh-CN": "教育"
+      },
+      "note": {
+        "en": "Nine-year free education began in 1978.",
+        "zh-HK": "九年免費教育在 1978 年開始。",
+        "zh-CN": "九年免费教育在 1978 年开始。"
+      }
+    },
+    {
+      "id": "s4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "ICAC 1974",
+        "zh-HK": "1974年廉署",
+        "zh-CN": "1974年廉署"
+      },
+      "note": {
+        "en": "The ICAC was set up in 1974.",
+        "zh-HK": "廉政公署在 1974 年成立。",
+        "zh-CN": "廉政公署在 1974 年成立。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "s1",
+      "to": "s2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "s2",
+      "to": "s3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "s3",
+      "to": "s4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "1953 fire",
+            "zh-HK": "1953年大火",
+            "zh-CN": "1953年大火"
+          },
+          "summary": {
+            "en": "Refugees and crowding had already strained housing.",
+            "zh-HK": "難民和擠迫早已令房屋緊張。",
+            "zh-CN": "难民和挤迫早已令房屋紧张。"
+          },
+          "takeaway": {
+            "en": "A fire photograph is evidence of a turning point.",
+            "zh-HK": "火災照片是轉捩點的證據。",
+            "zh-CN": "火灾照片是转折点的证据。"
+          },
+          "visibleNodes": [
+            "s1"
+          ],
+          "highlightNodes": [
+            "s1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "New towns",
+            "zh-HK": "新市鎮",
+            "zh-CN": "新市镇"
+          },
+          "summary": {
+            "en": "Planned towns needed transport as well as flats.",
+            "zh-HK": "規劃市鎮需要交通，也不只是樓宇。",
+            "zh-CN": "规划市镇需要交通，也不只是楼宇。"
+          },
+          "takeaway": {
+            "en": "Ask who moved and what they left behind.",
+            "zh-HK": "要問誰遷入、誰留下甚麼。",
+            "zh-CN": "要问谁迁入、谁留下什么。"
+          },
+          "visibleNodes": [
+            "s1",
+            "s2"
+          ],
+          "highlightNodes": [
+            "s2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Education",
+            "zh-HK": "教育",
+            "zh-CN": "教育"
+          },
+          "summary": {
+            "en": "Free education expanded in the 1970s.",
+            "zh-HK": "免費教育在 1970 年代擴展。",
+            "zh-CN": "免费教育在 1970 年代扩展。"
+          },
+          "takeaway": {
+            "en": "Schooling changed life chances for factory families.",
+            "zh-HK": "教育改變工廠家庭的出路。",
+            "zh-CN": "教育改变工厂家庭的出路。"
+          },
+          "visibleNodes": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "highlightNodes": [
+            "s3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "ICAC 1974",
+            "zh-HK": "1974年廉署",
+            "zh-CN": "1974年廉署"
+          },
+          "summary": {
+            "en": "Clean government became a public demand.",
+            "zh-HK": "廉潔政府成為公眾要求。",
+            "zh-CN": "廉洁政府成为公众要求。"
+          },
+          "takeaway": {
+            "en": "Governance reform sat beside housing and schools.",
+            "zh-HK": "管治改革與房屋、學校並行。",
+            "zh-CN": "管治改革与房屋、学校并行。"
+          },
+          "visibleNodes": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "highlightNodes": [
+            "s4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "gorbachev-soviet-collapse",
+  "grade": "s3",
+  "topicId": "cold-war",
+  "section": "end-and-post",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Gorbachev’s reforms to Soviet collapse",
+    "zh-HK": "戈巴卓夫改革到蘇聯解體",
+    "zh-CN": "戈尔巴乔夫改革到苏联解体"
+  },
+  "subtitle": {
+    "en": "Openness, Eastern Europe and 1991.",
+    "zh-HK": "開放、東歐與 1991 年。",
+    "zh-CN": "开放、东欧与 1991 年。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "alsoSections": [
+    "cold-war-leaders"
+  ],
+  "nodes": [
+    {
+      "id": "g1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Reform",
+        "zh-HK": "改革",
+        "zh-CN": "改革"
+      },
+      "note": {
+        "en": "Gorbachev wanted to revitalise the Soviet economy.",
+        "zh-HK": "戈巴卓夫希望振興蘇聯經濟。",
+        "zh-CN": "戈尔巴乔夫希望振兴苏联经济。"
+      }
+    },
+    {
+      "id": "g2",
+      "kind": "card",
+      "tone": "jade",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Openness",
+        "zh-HK": "開放",
+        "zh-CN": "开放"
+      },
+      "note": {
+        "en": "Greater openness let people discuss shortages and past state violence.",
+        "zh-HK": "較大的開放讓人們討論物資短缺和過去的國家暴力。",
+        "zh-CN": "较大的开放让人们讨论物资短缺和过去的国家暴力。"
+      }
+    },
+    {
+      "id": "g3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1989",
+        "zh-HK": "1989年",
+        "zh-CN": "1989年"
+      },
+      "note": {
+        "en": "Eastern European communist governments fell. The Berlin Wall opened in November.",
+        "zh-HK": "東歐共產黨政府倒台。柏林圍牆在 11 月開放。",
+        "zh-CN": "东欧共产党政府倒台。柏林墙在 11 月开放。"
+      }
+    },
+    {
+      "id": "g4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1991",
+        "zh-HK": "1991年",
+        "zh-CN": "1991年"
+      },
+      "note": {
+        "en": "A failed August coup weakened Moscow. The USSR ceased to exist in December 1991.",
+        "zh-HK": "八月政變失敗削弱莫斯科。蘇聯在 1991 年 12 月不復存在。",
+        "zh-CN": "八月政变失败削弱莫斯科。苏联在 1991 年 12 月不复存在。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "g1",
+      "to": "g2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "g2",
+      "to": "g3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "g3",
+      "to": "g4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Reform",
+            "zh-HK": "改革",
+            "zh-CN": "改革"
+          },
+          "summary": {
+            "en": "Glasnost and perestroika are the usual names.",
+            "zh-HK": "這些改革通常稱為開放政策和改革政策。",
+            "zh-CN": "这些改革通常称为开放政策和改革政策。"
+          },
+          "takeaway": {
+            "en": "Separate original aims from later results.",
+            "zh-HK": "把原意與後來結果分開。",
+            "zh-CN": "把原意与后来结果分开。"
+          },
+          "visibleNodes": [
+            "g1"
+          ],
+          "highlightNodes": [
+            "g1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Openness",
+            "zh-HK": "開放",
+            "zh-CN": "开放"
+          },
+          "summary": {
+            "en": "Critics gained a platform.",
+            "zh-HK": "批評者得到發聲平台。",
+            "zh-CN": "批评者得到发声平台。"
+          },
+          "takeaway": {
+            "en": "Openness weakened central control.",
+            "zh-HK": "開放削弱中央控制。",
+            "zh-CN": "开放削弱中央控制。"
+          },
+          "visibleNodes": [
+            "g1",
+            "g2"
+          ],
+          "highlightNodes": [
+            "g2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "1989",
+            "zh-HK": "1989年",
+            "zh-CN": "1989年"
+          },
+          "summary": {
+            "en": "Solidarity and civic protest both mattered.",
+            "zh-HK": "團結工聯與公民抗議都重要。",
+            "zh-CN": "团结工会与公民抗议都重要。"
+          },
+          "takeaway": {
+            "en": "Connect the Wall to the wider collapse.",
+            "zh-HK": "把圍牆與全面瓦解連起來。",
+            "zh-CN": "把围墙与全面瓦解连起来。"
+          },
+          "visibleNodes": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "highlightNodes": [
+            "g3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "1991",
+            "zh-HK": "1991年",
+            "zh-CN": "1991年"
+          },
+          "summary": {
+            "en": "Republics demanded independence.",
+            "zh-HK": "加盟共和國要求獨立。",
+            "zh-CN": "加盟共和国要求独立。"
+          },
+          "takeaway": {
+            "en": "Economic trouble and nationalism also count.",
+            "zh-HK": "經濟困難與民族主義也要計算。",
+            "zh-CN": "经济困难与民族主义也要计算。"
+          },
+          "visibleNodes": [
+            "g1",
+            "g2",
+            "g3",
+            "g4"
+          ],
+          "highlightNodes": [
+            "g4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

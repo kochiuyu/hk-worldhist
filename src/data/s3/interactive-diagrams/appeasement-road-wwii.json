@@ -1,0 +1,274 @@
+{
+  "id": "appeasement-road-wwii",
+  "grade": "s3",
+  "topicId": "two-world-wars",
+  "section": "totalitarianism-wwii",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Appeasement and the road to war",
+    "zh-HK": "綏靖與戰爭之路",
+    "zh-CN": "绥靖与战争之路"
+  },
+  "subtitle": {
+    "en": "From Manchuria to Poland, 1931–1939.",
+    "zh-HK": "由東北到波蘭，1931–1939 年。",
+    "zh-CN": "由东北到波兰，1931–1939 年。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "a1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1931",
+        "zh-HK": "1931年",
+        "zh-CN": "1931年"
+      },
+      "note": {
+        "en": "Japan seized Manchuria. The League could not reverse the occupation.",
+        "zh-HK": "日本侵佔東北。國聯未能扭轉佔領。",
+        "zh-CN": "日本侵占东北。国联未能扭转占领。"
+      }
+    },
+    {
+      "id": "a2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1935",
+        "zh-HK": "1935年",
+        "zh-CN": "1935年"
+      },
+      "note": {
+        "en": "Italy invaded Ethiopia. Sanctions excluded oil.",
+        "zh-HK": "意大利入侵埃塞俄比亞。制裁不包括石油。",
+        "zh-CN": "意大利入侵埃塞俄比亚。制裁不包括石油。"
+      }
+    },
+    {
+      "id": "a3",
+      "kind": "card",
+      "tone": "ink",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Munich",
+        "zh-HK": "慕尼黑",
+        "zh-CN": "慕尼黑"
+      },
+      "note": {
+        "en": "The Munich Agreement of 1938 accepted German demands on Czechoslovakia.",
+        "zh-HK": "1938 年《慕尼黑協定》接受德國對捷克斯洛伐克的要求。",
+        "zh-CN": "1938 年《慕尼黑协定》接受德国对捷克斯洛伐克的要求。"
+      }
+    },
+    {
+      "id": "a4",
+      "kind": "card",
+      "tone": "jade",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1939",
+        "zh-HK": "1939年",
+        "zh-CN": "1939年"
+      },
+      "note": {
+        "en": "Germany invaded Poland on 1 September 1939.",
+        "zh-HK": "德國在 1939 年 9 月 1 日入侵波蘭。",
+        "zh-CN": "德国在 1939 年 9 月 1 日入侵波兰。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "a1",
+      "to": "a2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "a2",
+      "to": "a3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "a3",
+      "to": "a4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "1931",
+            "zh-HK": "1931年",
+            "zh-CN": "1931年"
+          },
+          "summary": {
+            "en": "The victim gained condemnation without protection.",
+            "zh-HK": "受害者得到譴責，卻沒有保護。",
+            "zh-CN": "受害者得到谴责，却没有保护。"
+          },
+          "takeaway": {
+            "en": "Start the road to war in Asia, not only in 1939.",
+            "zh-HK": "戰爭之路應從亞洲說起，不只從 1939 年。",
+            "zh-CN": "战争之路应从亚洲说起，不只从 1939 年。"
+          },
+          "visibleNodes": [
+            "a1"
+          ],
+          "highlightNodes": [
+            "a1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "1935",
+            "zh-HK": "1935年",
+            "zh-CN": "1935年"
+          },
+          "summary": {
+            "en": "Britain and France feared losing Italy.",
+            "zh-HK": "英法擔心失去意大利。",
+            "zh-CN": "英法担心失去意大利。"
+          },
+          "takeaway": {
+            "en": "Fear of a wider war shaped weak responses.",
+            "zh-HK": "害怕更大戰爭塑造了軟弱回應。",
+            "zh-CN": "害怕更大战争塑造了软弱回应。"
+          },
+          "visibleNodes": [
+            "a1",
+            "a2"
+          ],
+          "highlightNodes": [
+            "a2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Munich",
+            "zh-HK": "慕尼黑",
+            "zh-CN": "慕尼黑"
+          },
+          "summary": {
+            "en": "Appeasement hoped to avoid another war.",
+            "zh-HK": "綏靖政策希望避免再戰。",
+            "zh-CN": "绥靖政策希望避免再战。"
+          },
+          "takeaway": {
+            "en": "Czechoslovakia was not at the table.",
+            "zh-HK": "捷克斯洛伐克並不在談判桌上。",
+            "zh-CN": "捷克斯洛伐克并不在谈判桌上。"
+          },
+          "visibleNodes": [
+            "a1",
+            "a2",
+            "a3"
+          ],
+          "highlightNodes": [
+            "a3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "1939",
+            "zh-HK": "1939年",
+            "zh-CN": "1939年"
+          },
+          "summary": {
+            "en": "The European war then began.",
+            "zh-HK": "歐洲戰事由此開始。",
+            "zh-CN": "欧洲战事由此开始。"
+          },
+          "takeaway": {
+            "en": "Ask whether 1939 continued 1914, or opened a new war.",
+            "zh-HK": "要問 1939 年是延續 1914 年，還是另一場戰爭。",
+            "zh-CN": "要问 1939 年是延续 1914 年，还是另一场战争。"
+          },
+          "visibleNodes": [
+            "a1",
+            "a2",
+            "a3",
+            "a4"
+          ],
+          "highlightNodes": [
+            "a4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

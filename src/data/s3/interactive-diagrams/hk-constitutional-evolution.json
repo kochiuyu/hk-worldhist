@@ -1,0 +1,277 @@
+{
+  "id": "hk-constitutional-evolution",
+  "grade": "s3",
+  "topicId": "hong-kong-20th-century",
+  "section": "postwar-return",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Hong Kong government, 1900–1997",
+    "zh-HK": "1900–1997 年香港政制",
+    "zh-CN": "1900–1997 年香港政制"
+  },
+  "subtitle": {
+    "en": "Governor, councils, district administration and return.",
+    "zh-HK": "總督、兩局、地方行政與回歸。",
+    "zh-CN": "总督、两局、地方行政与回归。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "alsoSections": [
+    "interwar-hk"
+  ],
+  "nodes": [
+    {
+      "id": "b1",
+      "kind": "card",
+      "tone": "ink",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Governor",
+        "zh-HK": "總督",
+        "zh-CN": "总督"
+      },
+      "note": {
+        "en": "A British governor headed the colonial government.",
+        "zh-HK": "英國總督領導殖民地政府。",
+        "zh-CN": "英国总督领导殖民地政府。"
+      }
+    },
+    {
+      "id": "b2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Districts",
+        "zh-HK": "地方",
+        "zh-CN": "地方"
+      },
+      "note": {
+        "en": "District administration developed in the 1960s.",
+        "zh-HK": "地方行政在 1960 年代發展。",
+        "zh-CN": "地方行政在 1960 年代发展。"
+      }
+    },
+    {
+      "id": "b3",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1980s",
+        "zh-HK": "1980年代",
+        "zh-CN": "1980年代"
+      },
+      "note": {
+        "en": "Representative government developed in the 1980s.",
+        "zh-HK": "代議政制在 1980 年代發展。",
+        "zh-CN": "代议政制在 1980 年代发展。"
+      }
+    },
+    {
+      "id": "b4",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1997",
+        "zh-HK": "1997年",
+        "zh-CN": "1997年"
+      },
+      "note": {
+        "en": "The HKSAR was established on 1 July 1997.",
+        "zh-HK": "香港特別行政區在 1997 年 7 月 1 日成立。",
+        "zh-CN": "香港特别行政区在 1997 年 7 月 1 日成立。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "b1",
+      "to": "b2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "b2",
+      "to": "b3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "b3",
+      "to": "b4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Governor",
+            "zh-HK": "總督",
+            "zh-CN": "总督"
+          },
+          "summary": {
+            "en": "Executive and Legislative Councils advised and passed laws.",
+            "zh-HK": "行政局和立法局提供意見並通過法例。",
+            "zh-CN": "行政局和立法局提供意见并通过法例。"
+          },
+          "takeaway": {
+            "en": "Chinese unofficial members gained a larger public role.",
+            "zh-HK": "華人非官守議員的公共角色擴大。",
+            "zh-CN": "华人非官守议员的公共角色扩大。"
+          },
+          "visibleNodes": [
+            "b1"
+          ],
+          "highlightNodes": [
+            "b1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Districts",
+            "zh-HK": "地方",
+            "zh-CN": "地方"
+          },
+          "summary": {
+            "en": "Local boards brought government closer to neighbourhoods.",
+            "zh-HK": "地方委員會使政府更接近社區。",
+            "zh-CN": "地方委员会使政府更接近社区。"
+          },
+          "takeaway": {
+            "en": "Ask who could vote or be consulted.",
+            "zh-HK": "要問誰可以投票或被諮詢。",
+            "zh-CN": "要问谁可以投票或被咨询。"
+          },
+          "visibleNodes": [
+            "b1",
+            "b2"
+          ],
+          "highlightNodes": [
+            "b2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "1980s",
+            "zh-HK": "1980年代",
+            "zh-CN": "1980年代"
+          },
+          "summary": {
+            "en": "The ICAC had already been set up in 1974.",
+            "zh-HK": "廉政公署已在 1974 年成立。",
+            "zh-CN": "廉政公署已在 1974 年成立。"
+          },
+          "takeaway": {
+            "en": "Clean government and elections were separate reforms.",
+            "zh-HK": "廉潔政府與選舉是不同改革。",
+            "zh-CN": "廉洁政府与选举是不同改革。"
+          },
+          "visibleNodes": [
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "highlightNodes": [
+            "b3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "1997",
+            "zh-HK": "1997年",
+            "zh-CN": "1997年"
+          },
+          "summary": {
+            "en": "The Basic Law came into effect that day.",
+            "zh-HK": "《基本法》在當天生效。",
+            "zh-CN": "《基本法》在当天生效。"
+          },
+          "takeaway": {
+            "en": "Colonial institutions ended; ‘one country, two systems’ began.",
+            "zh-HK": "殖民體制結束；「一國兩制」開始。",
+            "zh-CN": "殖民体制结束；「一国两制」开始。"
+          },
+          "visibleNodes": [
+            "b1",
+            "b2",
+            "b3",
+            "b4"
+          ],
+          "highlightNodes": [
+            "b4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

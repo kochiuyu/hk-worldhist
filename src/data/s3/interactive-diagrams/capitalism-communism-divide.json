@@ -1,0 +1,274 @@
+{
+  "id": "capitalism-communism-divide",
+  "grade": "s3",
+  "topicId": "cold-war",
+  "section": "cold-war-causes",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Capitalism and communism",
+    "zh-HK": "資本主義與共產主義",
+    "zh-CN": "资本主义与共产主义"
+  },
+  "subtitle": {
+    "en": "Ideology, economy and the post-war split.",
+    "zh-HK": "意識形態、經濟與戰後分裂。",
+    "zh-CN": "意识形态、经济与战后分裂。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "c1",
+      "kind": "card",
+      "tone": "jade",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Allies",
+        "zh-HK": "盟友",
+        "zh-CN": "盟友"
+      },
+      "note": {
+        "en": "The United States and the Soviet Union had been wartime allies.",
+        "zh-HK": "美國和蘇聯曾是戰時盟友。",
+        "zh-CN": "美国和苏联曾是战时盟友。"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Markets",
+        "zh-HK": "市場",
+        "zh-CN": "市场"
+      },
+      "note": {
+        "en": "Capitalism trusted private property and markets.",
+        "zh-HK": "資本主義信任私有財產和市場。",
+        "zh-CN": "资本主义信任私有财产和市场。"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Planning",
+        "zh-HK": "計劃",
+        "zh-CN": "计划"
+      },
+      "note": {
+        "en": "Communism stressed state planning and party rule.",
+        "zh-HK": "共產主義強調國家計劃和一黨統治。",
+        "zh-CN": "共产主义强调国家计划和一党统治。"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Split",
+        "zh-HK": "分裂",
+        "zh-CN": "分裂"
+      },
+      "note": {
+        "en": "Disagreement over Germany and Eastern Europe deepened the Cold War.",
+        "zh-HK": "在德國和東歐問題上的分歧加深冷戰。",
+        "zh-CN": "在德国和东欧问题上的分歧加深冷战。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "c1",
+      "to": "c2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "c2",
+      "to": "c3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "c3",
+      "to": "c4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Allies",
+            "zh-HK": "盟友",
+            "zh-CN": "盟友"
+          },
+          "summary": {
+            "en": "Victory did not keep the partnership.",
+            "zh-HK": "勝利並沒有保住伙伴關係。",
+            "zh-CN": "胜利并没有保住伙伴关系。"
+          },
+          "takeaway": {
+            "en": "Start from wartime cooperation.",
+            "zh-HK": "從戰時合作說起。",
+            "zh-CN": "从战时合作说起。"
+          },
+          "visibleNodes": [
+            "c1"
+          ],
+          "highlightNodes": [
+            "c1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Markets",
+            "zh-HK": "市場",
+            "zh-CN": "市场"
+          },
+          "summary": {
+            "en": "US aid came with a trading system Moscow distrusted.",
+            "zh-HK": "美國援助伴隨莫斯科不信任的貿易體系。",
+            "zh-CN": "美国援助伴随莫斯科不信任的贸易体系。"
+          },
+          "takeaway": {
+            "en": "Economics and security mixed.",
+            "zh-HK": "經濟與安全混合在一起。",
+            "zh-CN": "经济与安全混合在一起。"
+          },
+          "visibleNodes": [
+            "c1",
+            "c2"
+          ],
+          "highlightNodes": [
+            "c2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Planning",
+            "zh-HK": "計劃",
+            "zh-CN": "计划"
+          },
+          "summary": {
+            "en": "Stalin saw control of neighbours as a safeguard.",
+            "zh-HK": "斯大林視控制鄰國為保障。",
+            "zh-CN": "斯大林视控制邻国为保障。"
+          },
+          "takeaway": {
+            "en": "Ideology sat beside fear of invasion.",
+            "zh-HK": "意識形態與被入侵的恐懼並存。",
+            "zh-CN": "意识形态与被入侵的恐惧并存。"
+          },
+          "visibleNodes": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "highlightNodes": [
+            "c3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Split",
+            "zh-HK": "分裂",
+            "zh-CN": "分裂"
+          },
+          "summary": {
+            "en": "The Cold War was a long confrontation without full-scale war between the superpowers.",
+            "zh-HK": "冷戰是超級大國之間的長期對峙，但沒有全面開戰。",
+            "zh-CN": "冷战是超级大国之间的长期对峙，但没有全面开战。"
+          },
+          "takeaway": {
+            "en": "Note propaganda on both sides.",
+            "zh-HK": "留意雙方都使用宣傳。",
+            "zh-CN": "留意双方都使用宣传。"
+          },
+          "visibleNodes": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "highlightNodes": [
+            "c4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

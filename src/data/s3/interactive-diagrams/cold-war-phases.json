@@ -1,0 +1,277 @@
+{
+  "id": "cold-war-phases",
+  "grade": "s3",
+  "topicId": "cold-war",
+  "section": "cold-war-developments",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Phases of the Cold War",
+    "zh-HK": "冷戰的階段",
+    "zh-CN": "冷战的阶段"
+  },
+  "subtitle": {
+    "en": "Containment, coexistence, detente and the end.",
+    "zh-HK": "圍堵、共處、緩和與結束。",
+    "zh-CN": "围堵、共处、缓和与结束。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "alsoSections": [
+    "end-and-post"
+  ],
+  "nodes": [
+    {
+      "id": "p1",
+      "kind": "card",
+      "tone": "ink",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Containment",
+        "zh-HK": "圍堵",
+        "zh-CN": "围堵"
+      },
+      "note": {
+        "en": "The Truman Doctrine, Marshall Plan and NATO sought to stop Soviet expansion.",
+        "zh-HK": "杜魯門主義、馬歇爾計劃和北約旨在阻止蘇聯擴張。",
+        "zh-CN": "杜鲁门主义、马歇尔计划和北约旨在阻止苏联扩张。"
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Crises",
+        "zh-HK": "危機",
+        "zh-CN": "危机"
+      },
+      "note": {
+        "en": "Berlin, Korea, Cuba and Vietnam tested the two camps.",
+        "zh-HK": "柏林、韓戰、古巴和越南考驗兩大陣營。",
+        "zh-CN": "柏林、韩战、古巴和越南考验两大阵营。"
+      }
+    },
+    {
+      "id": "p3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Detente",
+        "zh-HK": "緩和",
+        "zh-CN": "缓和"
+      },
+      "note": {
+        "en": "Nixon’s 1972 visits to Beijing and Moscow used the Sino-Soviet split.",
+        "zh-HK": "尼克遜 1972 年訪問北京和莫斯科，利用了中蘇分裂。",
+        "zh-CN": "尼克松 1972 年访问北京和莫斯科，利用了中苏分裂。"
+      }
+    },
+    {
+      "id": "p4",
+      "kind": "card",
+      "tone": "jade",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "End",
+        "zh-HK": "結束",
+        "zh-CN": "结束"
+      },
+      "note": {
+        "en": "1989 in Eastern Europe, 1990 German unity and 1991 Soviet collapse ended the bipolar order.",
+        "zh-HK": "1989 年東歐轉變、1990 年德國統一和 1991 年蘇聯解體結束兩極格局。",
+        "zh-CN": "1989 年东欧转变、1990 年德国统一和 1991 年苏联解体结束两极格局。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "p1",
+      "to": "p2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "p2",
+      "to": "p3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "p3",
+      "to": "p4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Containment",
+            "zh-HK": "圍堵",
+            "zh-CN": "围堵"
+          },
+          "summary": {
+            "en": "Containment did not mean invading the USSR.",
+            "zh-HK": "圍堵不一定表示入侵蘇聯。",
+            "zh-CN": "围堵不一定表示入侵苏联。"
+          },
+          "takeaway": {
+            "en": "Link speeches, aid and alliances.",
+            "zh-HK": "把演說、援助和同盟連起來。",
+            "zh-CN": "把演说、援助和同盟连起来。"
+          },
+          "visibleNodes": [
+            "p1"
+          ],
+          "highlightNodes": [
+            "p1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Crises",
+            "zh-HK": "危機",
+            "zh-CN": "危机"
+          },
+          "summary": {
+            "en": "Some crises became hot wars.",
+            "zh-HK": "有些危機變成熱戰。",
+            "zh-CN": "有些危机变成热战。"
+          },
+          "takeaway": {
+            "en": "A divided city or peninsula could become a world crisis.",
+            "zh-HK": "分裂的城市或半島可以變成世界危機。",
+            "zh-CN": "分裂的城市或半岛可以变成世界危机。"
+          },
+          "visibleNodes": [
+            "p1",
+            "p2"
+          ],
+          "highlightNodes": [
+            "p2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Detente",
+            "zh-HK": "緩和",
+            "zh-CN": "缓和"
+          },
+          "summary": {
+            "en": "Talks did not end rivalry.",
+            "zh-HK": "會談並沒有結束對峙。",
+            "zh-CN": "会谈并没有结束对峙。"
+          },
+          "takeaway": {
+            "en": "The 1979 Afghan war showed the limits of detente.",
+            "zh-HK": "1979 年阿富汗戰爭顯示緩和的限度。",
+            "zh-CN": "1979 年阿富汗战争显示缓和的限度。"
+          },
+          "visibleNodes": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "highlightNodes": [
+            "p3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "End",
+            "zh-HK": "結束",
+            "zh-CN": "结束"
+          },
+          "summary": {
+            "en": "Different dates answer different questions.",
+            "zh-HK": "不同日期回答不同問題。",
+            "zh-CN": "不同日期回答不同问题。"
+          },
+          "takeaway": {
+            "en": "The post-Cold War world was no longer bipolar.",
+            "zh-HK": "後冷戰世界不再是兩極格局。",
+            "zh-CN": "后冷战世界不再是两极格局。"
+          },
+          "visibleNodes": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "highlightNodes": [
+            "p4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

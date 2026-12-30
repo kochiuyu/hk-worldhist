@@ -1,0 +1,274 @@
+{
+  "id": "un-principal-organs",
+  "grade": "s3",
+  "topicId": "international-cooperation",
+  "section": "united-nations",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "UN principal organs",
+    "zh-HK": "聯合國主要機關",
+    "zh-CN": "联合国主要机关"
+  },
+  "subtitle": {
+    "en": "Assembly, Security Council and the wider system.",
+    "zh-HK": "大會、安全理事會與整個體系。",
+    "zh-CN": "大会、安全理事会与整个体系。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S3 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中三課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中三课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "u1",
+      "kind": "card",
+      "tone": "jade",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Assembly",
+        "zh-HK": "大會",
+        "zh-CN": "大会"
+      },
+      "note": {
+        "en": "Each member has one General Assembly vote.",
+        "zh-HK": "大會每個會員國有一票。",
+        "zh-CN": "大会每个会员国有一票。"
+      }
+    },
+    {
+      "id": "u2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Council",
+        "zh-HK": "安理會",
+        "zh-CN": "安理会"
+      },
+      "note": {
+        "en": "A permanent member can block a substantive resolution.",
+        "zh-HK": "常任理事國可否決實質議案。",
+        "zh-CN": "常任理事国可否决实质议案。"
+      }
+    },
+    {
+      "id": "u3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Court",
+        "zh-HK": "國際法院",
+        "zh-CN": "国际法院"
+      },
+      "note": {
+        "en": "The International Court of Justice settles legal disputes between states.",
+        "zh-HK": "國際法院解決國家之間的法律爭端。",
+        "zh-CN": "国际法院解决国家之间的法律争端。"
+      }
+    },
+    {
+      "id": "u4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Secretariat",
+        "zh-HK": "秘書處",
+        "zh-CN": "秘书处"
+      },
+      "note": {
+        "en": "The Secretary-General and Secretariat carry out daily work.",
+        "zh-HK": "秘書長和秘書處執行日常工作。",
+        "zh-CN": "秘书长和秘书处执行日常工作。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "u1",
+      "to": "u2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "u2",
+      "to": "u3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "u3",
+      "to": "u4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Assembly",
+            "zh-HK": "大會",
+            "zh-CN": "大会"
+          },
+          "summary": {
+            "en": "Formal equality is not the same as equal influence.",
+            "zh-HK": "形式上的平等不等於影響力相等。",
+            "zh-CN": "形式上的平等不等于影响力相等。"
+          },
+          "takeaway": {
+            "en": "Read Article 18 beside Security Council rules.",
+            "zh-HK": "把第十八條與安理會規則一起讀。",
+            "zh-CN": "把第十八条与安全理事会规则一起读。"
+          },
+          "visibleNodes": [
+            "u1"
+          ],
+          "highlightNodes": [
+            "u1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Council",
+            "zh-HK": "安理會",
+            "zh-CN": "安理会"
+          },
+          "summary": {
+            "en": "Nine votes are not enough if a veto is used.",
+            "zh-HK": "如果使用否決權，九票贊成仍不足夠。",
+            "zh-CN": "如果使用否决权，九票赞成仍不足够。"
+          },
+          "takeaway": {
+            "en": "Great-power disagreement can limit action.",
+            "zh-HK": "大國分歧可以限制行動。",
+            "zh-CN": "大国分歧可以限制行动。"
+          },
+          "visibleNodes": [
+            "u1",
+            "u2"
+          ],
+          "highlightNodes": [
+            "u2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Court",
+            "zh-HK": "國際法院",
+            "zh-CN": "国际法院"
+          },
+          "summary": {
+            "en": "Law is one UN tool among several.",
+            "zh-HK": "法律是聯合國多種工具之一。",
+            "zh-CN": "法律是联合国多种工具之一。"
+          },
+          "takeaway": {
+            "en": "A judgment still needs states to comply.",
+            "zh-HK": "判決仍需要國家遵守。",
+            "zh-CN": "判决仍需要国家遵守。"
+          },
+          "visibleNodes": [
+            "u1",
+            "u2",
+            "u3"
+          ],
+          "highlightNodes": [
+            "u3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Secretariat",
+            "zh-HK": "秘書處",
+            "zh-CN": "秘书处"
+          },
+          "summary": {
+            "en": "ECOSOC and the Trusteeship Council also share the Charter’s work.",
+            "zh-HK": "經濟及社會理事會和托管理事會也分擔憲章工作。",
+            "zh-CN": "经济及社会理事会和托管理事会也分担宪章工作。"
+          },
+          "takeaway": {
+            "en": "Organs share tasks; they do not replace states.",
+            "zh-HK": "各機關分擔工作，但不能取代國家。",
+            "zh-CN": "各机关分担工作，但不能取代国家。"
+          },
+          "visibleNodes": [
+            "u1",
+            "u2",
+            "u3",
+            "u4"
+          ],
+          "highlightNodes": [
+            "u4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

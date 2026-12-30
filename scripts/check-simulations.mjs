@@ -1,4 +1,4 @@
-// Automated visual, geometric, and interactive QA for all S1 and S2 SVG simulations.
+// Automated visual, geometric, and interactive QA for all S1, S2 and S3 SVG simulations.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:net';
 import { once } from 'node:events';
@@ -32,13 +32,26 @@ const simIds = [
   'american-civil-war',
   'hk-territorial-expansion',
   'hk-victoria-entrepot',
+  'wwi-alliances-fronts',
+  'interwar-aggression-1930s',
+  'wwii-europe-pacific',
+  'post-1945-settlement',
+  'iron-curtain-nato',
+  'cold-war-flashpoints',
+  'sino-soviet-detente',
+  'eastern-bloc-collapse',
+  'un-cooperation-network',
+  'hk-urban-growth-20c',
+  'hk-regional-global-role',
 ];
 
 function simFile(simId) {
   const s1 = path.join('src/data/s1/simulations', `${simId}.json`);
   const s2 = path.join('src/data/s2/simulations', `${simId}.json`);
+  const s3 = path.join('src/data/s3/simulations', `${simId}.json`);
   if (existsSync(s1)) return s1;
   if (existsSync(s2)) return s2;
+  if (existsSync(s3)) return s3;
   return '';
 }
 
