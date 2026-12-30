@@ -6,7 +6,7 @@ import type {
   Locale,
 } from './types';
 
-const modules = import.meta.glob('../data/s1/interactive-diagrams/*.json', { eager: true });
+const modules = import.meta.glob(['../data/s1/interactive-diagrams/*.json', '../data/s2/interactive-diagrams/*.json'], { eager: true });
 
 export const interactiveDiagrams: InteractiveDiagramData[] = Object.values(modules)
   .map((mod) => ((mod as { default: InteractiveDiagramData }).default ?? mod) as InteractiveDiagramData)

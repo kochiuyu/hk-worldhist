@@ -1,0 +1,474 @@
+{
+  "id": "us-separation-of-powers",
+  "grade": "s2",
+  "topicId": "united-states",
+  "section": "american-revolution",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "US separation of powers",
+    "zh-HK": "美國權力分立",
+    "zh-CN": "美国权力分立"
+  },
+  "subtitle": {
+    "en": "Three branches, then the checks between them.",
+    "zh-HK": "先看三個部門，再看部門之間的制衡。",
+    "zh-CN": "先看三个部门，再看部门之间的制衡。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "c0",
+      "kind": "seal",
+      "tone": "ink",
+      "x": 330,
+      "y": 36,
+      "w": 300,
+      "h": 78,
+      "label": {
+        "en": "Constitution",
+        "zh-HK": "憲法",
+        "zh-CN": "宪法"
+      },
+      "note": {
+        "en": "The Constitution of 1787 created a federal republic.",
+        "zh-HK": "1787 年憲法建立聯邦共和。",
+        "zh-CN": "1787 年宪法建立联邦共和。"
+      }
+    },
+    {
+      "id": "leg",
+      "kind": "card",
+      "tone": "jade",
+      "x": 40,
+      "y": 200,
+      "w": 260,
+      "h": 110,
+      "label": {
+        "en": "Congress",
+        "zh-HK": "國會",
+        "zh-CN": "国会"
+      },
+      "note": {
+        "en": "Congress makes federal law.",
+        "zh-HK": "國會制定聯邦法律。",
+        "zh-CN": "国会制定联邦法律。"
+      }
+    },
+    {
+      "id": "exe",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 350,
+      "y": 200,
+      "w": 260,
+      "h": 110,
+      "label": {
+        "en": "President",
+        "zh-HK": "總統",
+        "zh-CN": "总统"
+      },
+      "note": {
+        "en": "The president executes the law.",
+        "zh-HK": "總統執行法律。",
+        "zh-CN": "总统执行法律。"
+      }
+    },
+    {
+      "id": "jud",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 660,
+      "y": 200,
+      "w": 260,
+      "h": 110,
+      "label": {
+        "en": "Courts",
+        "zh-HK": "法院",
+        "zh-CN": "法院"
+      },
+      "note": {
+        "en": "Courts judge disputes under the Constitution.",
+        "zh-HK": "法院按憲法裁決爭議。",
+        "zh-CN": "法院按宪法裁决争议。"
+      }
+    },
+    {
+      "id": "veto",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 40,
+      "y": 390,
+      "w": 280,
+      "h": 110,
+      "label": {
+        "en": "Veto",
+        "zh-HK": "否決",
+        "zh-CN": "否决"
+      },
+      "note": {
+        "en": "The president may veto a bill passed by Congress.",
+        "zh-HK": "總統可以否決國會通過的法案。",
+        "zh-CN": "总统可以否决国会通过的法案。"
+      }
+    },
+    {
+      "id": "over",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340,
+      "y": 390,
+      "w": 280,
+      "h": 110,
+      "label": {
+        "en": "Override",
+        "zh-HK": "推翻否決",
+        "zh-CN": "推翻否决"
+      },
+      "note": {
+        "en": "Each chamber can override a veto by a two-thirds vote.",
+        "zh-HK": "兩院各以三分之二票可推翻否決。",
+        "zh-CN": "两院各以三分之二票可推翻否决。"
+      }
+    },
+    {
+      "id": "review",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 640,
+      "y": 390,
+      "w": 280,
+      "h": 110,
+      "label": {
+        "en": "Court review",
+        "zh-HK": "法院審查",
+        "zh-CN": "法院审查"
+      },
+      "note": {
+        "en": "A court hearing a suitable case may find a law unconstitutional.",
+        "zh-HK": "法院審理合適案件時可判法例違憲。",
+        "zh-CN": "法院审理合适案件时可判法例违宪。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "b1",
+      "from": "c0",
+      "to": "leg",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "b2",
+      "from": "c0",
+      "to": "exe",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "b3",
+      "from": "c0",
+      "to": "jud",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "k1",
+      "from": "leg",
+      "to": "veto",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "k2",
+      "from": "veto",
+      "to": "over",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "k3",
+      "from": "over",
+      "to": "review",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "branches",
+      "label": {
+        "en": "Branches",
+        "zh-HK": "部門",
+        "zh-CN": "部门"
+      },
+      "steps": [
+        {
+          "id": "b1",
+          "label": {
+            "en": "Frame",
+            "zh-HK": "框架",
+            "zh-CN": "框架"
+          },
+          "summary": {
+            "en": "The 1787 Constitution organised a federal republic.",
+            "zh-HK": "1787 年憲法組織了聯邦共和。",
+            "zh-CN": "1787 年宪法组织了联邦共和。"
+          },
+          "takeaway": {
+            "en": "Power is divided, not held by one office.",
+            "zh-HK": "權力分開，不由一個職位獨掌。",
+            "zh-CN": "权力分开，不由一个职位独掌。"
+          },
+          "visibleNodes": [
+            "c0"
+          ],
+          "highlightNodes": [
+            "c0"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "b2",
+          "label": {
+            "en": "Congress",
+            "zh-HK": "國會",
+            "zh-CN": "国会"
+          },
+          "summary": {
+            "en": "Congress makes federal law.",
+            "zh-HK": "國會制定聯邦法律。",
+            "zh-CN": "国会制定联邦法律。"
+          },
+          "takeaway": {
+            "en": "Law-making is the legislative branch.",
+            "zh-HK": "立法屬於立法部門。",
+            "zh-CN": "立法属于立法部门。"
+          },
+          "visibleNodes": [
+            "c0",
+            "leg"
+          ],
+          "highlightNodes": [
+            "leg"
+          ],
+          "visibleEdges": [
+            "b1"
+          ],
+          "highlightEdges": [
+            "b1"
+          ]
+        },
+        {
+          "id": "b3",
+          "label": {
+            "en": "President",
+            "zh-HK": "總統",
+            "zh-CN": "总统"
+          },
+          "summary": {
+            "en": "The president executes the law.",
+            "zh-HK": "總統執行法律。",
+            "zh-CN": "总统执行法律。"
+          },
+          "takeaway": {
+            "en": "Execution is separate from making law.",
+            "zh-HK": "執法與立法分開。",
+            "zh-CN": "执法与立法分开。"
+          },
+          "visibleNodes": [
+            "c0",
+            "leg",
+            "exe"
+          ],
+          "highlightNodes": [
+            "exe"
+          ],
+          "visibleEdges": [
+            "b1",
+            "b2"
+          ],
+          "highlightEdges": [
+            "b2"
+          ]
+        },
+        {
+          "id": "b4",
+          "label": {
+            "en": "Courts",
+            "zh-HK": "法院",
+            "zh-CN": "法院"
+          },
+          "summary": {
+            "en": "Courts judge disputes; Montesquieu’s idea appeared in this frame.",
+            "zh-HK": "法院裁決爭議；孟德斯鳩的思想出現在這個框架中。",
+            "zh-CN": "法院裁决争议；孟德斯鸠的思想出现在这个框架中。"
+          },
+          "takeaway": {
+            "en": "Three branches share the federal government.",
+            "zh-HK": "三個部門共同構成聯邦政府。",
+            "zh-CN": "三个部门共同构成联邦政府。"
+          },
+          "visibleNodes": [
+            "c0",
+            "leg",
+            "exe",
+            "jud"
+          ],
+          "highlightNodes": [
+            "jud"
+          ],
+          "visibleEdges": [
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "highlightEdges": [
+            "b3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "label": {
+        "en": "Checks",
+        "zh-HK": "制衡",
+        "zh-CN": "制衡"
+      },
+      "steps": [
+        {
+          "id": "k1",
+          "label": {
+            "en": "Veto",
+            "zh-HK": "否決",
+            "zh-CN": "否决"
+          },
+          "summary": {
+            "en": "A president may veto a bill, so Congress does not rule alone.",
+            "zh-HK": "總統可以否決法案，國會不能獨斷。",
+            "zh-CN": "总统可以否决法案，国会不能独断。"
+          },
+          "takeaway": {
+            "en": "The veto limits the legislature.",
+            "zh-HK": "否決權限制立法部門。",
+            "zh-CN": "否决权限制立法部门。"
+          },
+          "visibleNodes": [
+            "leg",
+            "exe",
+            "veto"
+          ],
+          "highlightNodes": [
+            "veto"
+          ],
+          "visibleEdges": [
+            "k1"
+          ],
+          "highlightEdges": [
+            "k1"
+          ]
+        },
+        {
+          "id": "k2",
+          "label": {
+            "en": "Override",
+            "zh-HK": "推翻否決",
+            "zh-CN": "推翻否决"
+          },
+          "summary": {
+            "en": "A two-thirds vote in each chamber can override the veto.",
+            "zh-HK": "兩院各以三分之二票可以推翻否決。",
+            "zh-CN": "两院各以三分之二票可以推翻否决。"
+          },
+          "takeaway": {
+            "en": "Congress can still check the president.",
+            "zh-HK": "國會仍可制衡總統。",
+            "zh-CN": "国会仍可制衡总统。"
+          },
+          "visibleNodes": [
+            "leg",
+            "exe",
+            "veto",
+            "over"
+          ],
+          "highlightNodes": [
+            "over"
+          ],
+          "visibleEdges": [
+            "k1",
+            "k2"
+          ],
+          "highlightEdges": [
+            "k2"
+          ]
+        },
+        {
+          "id": "k3",
+          "label": {
+            "en": "Review",
+            "zh-HK": "審查",
+            "zh-CN": "审查"
+          },
+          "summary": {
+            "en": "A court hearing a suitable case may find the law unconstitutional.",
+            "zh-HK": "法院審理合適案件時可判法例違憲。",
+            "zh-CN": "法院审理合适案件时可判法例违宪。"
+          },
+          "takeaway": {
+            "en": "Separation without checks is incomplete.",
+            "zh-HK": "只有分立而沒有制衡並不完整。",
+            "zh-CN": "只有分立而没有制衡并不完整。"
+          },
+          "visibleNodes": [
+            "leg",
+            "exe",
+            "jud",
+            "veto",
+            "over",
+            "review"
+          ],
+          "highlightNodes": [
+            "review"
+          ],
+          "visibleEdges": [
+            "k1",
+            "k2",
+            "k3"
+          ],
+          "highlightEdges": [
+            "k3"
+          ]
+        }
+      ]
+    }
+  ]
+}

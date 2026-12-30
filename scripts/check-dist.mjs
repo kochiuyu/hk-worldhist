@@ -183,21 +183,32 @@ for (const map of maps) {
   if (!existsSync(asset) || statSync(asset).size === 0) fail(`dist missing map ${map.base}.svg`);
 }
 
-const s1Sims = readdirSync('src/data/s1/simulations').filter((name) => name.endsWith('.json')).map((name) => JSON.parse(readFileSync(join('src/data/s1/simulations', name), 'utf8')));
-const s1Diags = readdirSync('src/data/s1/interactive-diagrams').filter((name) => name.endsWith('.json')).map((name) => JSON.parse(readFileSync(join('src/data/s1/interactive-diagrams', name), 'utf8')));
-if (s1Sims.length + s1Diags.length < 30) fail(`need >= 30 unique S1 interactive SVGs, got ${s1Sims.length + s1Diags.length}`);
+function loadInteractive(grade) {
+  const sims = readdirSync(`src/data/${grade}/simulations`).filter((name) => name.endsWith('.json')).map((name) => JSON.parse(readFileSync(join(`src/data/${grade}/simulations`, name), 'utf8')));
+  const diags = readdirSync(`src/data/${grade}/interactive-diagrams`).filter((name) => name.endsWith('.json')).map((name) => JSON.parse(readFileSync(join(`src/data/${grade}/interactive-diagrams`, name), 'utf8')));
+  return { sims, diags };
+}
+const s1Interactive = loadInteractive('s1');
+const s2Interactive = loadInteractive('s2');
+if (s1Interactive.sims.length + s1Interactive.diags.length < 30) fail(`need >= 30 unique S1 interactive SVGs, got ${s1Interactive.sims.length + s1Interactive.diags.length}`);
+if (s2Interactive.sims.length + s2Interactive.diags.length < 30) fail(`need >= 30 unique S2 interactive SVGs, got ${s2Interactive.sims.length + s2Interactive.diags.length}`);
+if (s1Interactive.sims.length + s1Interactive.diags.length + s2Interactive.sims.length + s2Interactive.diags.length < 60) {
+  fail(`need >= 60 unique S1 and S2 interactive SVGs, got ${s1Interactive.sims.length + s1Interactive.diags.length + s2Interactive.sims.length + s2Interactive.diags.length}`);
+}
 for (const prefix of localePrefixes) {
   const simHub = readFileSync(join(DIST, `${prefix}simulations/index.html`), 'utf8');
   const diagHub = readFileSync(join(DIST, `${prefix}diagrams/index.html`), 'utf8');
-  for (const sim of s1Sims) {
-    if (!simHub.includes(`id="sim-${sim.id}"`) || !simHub.includes(`data-map-sim="${sim.id}"`)) fail(`${prefix}simulations/ missing ${sim.id}`);
-    const lesson = readFileSync(join(DIST, `${prefix}s1/${sim.topicId}/index.html`), 'utf8');
-    if (!lesson.includes(`id="sim-${sim.id}"`) || !lesson.includes(`data-map-sim="${sim.id}"`)) fail(`${prefix}s1/${sim.topicId}/ missing simulation ${sim.id}`);
-  }
-  for (const diagram of s1Diags) {
-    if (!diagHub.includes(`id="diag-${diagram.id}"`) || !diagHub.includes(`data-interactive-diagram="${diagram.id}"`)) fail(`${prefix}diagrams/ missing ${diagram.id}`);
-    const lesson = readFileSync(join(DIST, `${prefix}s1/${diagram.topicId}/index.html`), 'utf8');
-    if (!lesson.includes(`id="diag-${diagram.id}"`) || !lesson.includes(`data-interactive-diagram="${diagram.id}"`)) fail(`${prefix}s1/${diagram.topicId}/ missing diagram ${diagram.id}`);
+  for (const [grade, pack] of [['s1', s1Interactive], ['s2', s2Interactive]]) {
+    for (const sim of pack.sims) {
+      if (!simHub.includes(`id="sim-${sim.id}"`) || !simHub.includes(`data-map-sim="${sim.id}"`)) fail(`${prefix}simulations/ missing ${sim.id}`);
+      const lesson = readFileSync(join(DIST, `${prefix}${grade}/${sim.topicId}/index.html`), 'utf8');
+      if (!lesson.includes(`id="sim-${sim.id}"`) || !lesson.includes(`data-map-sim="${sim.id}"`)) fail(`${prefix}${grade}/${sim.topicId}/ missing simulation ${sim.id}`);
+    }
+    for (const diagram of pack.diags) {
+      if (!diagHub.includes(`id="diag-${diagram.id}"`) || !diagHub.includes(`data-interactive-diagram="${diagram.id}"`)) fail(`${prefix}diagrams/ missing ${diagram.id}`);
+      const lesson = readFileSync(join(DIST, `${prefix}${grade}/${diagram.topicId}/index.html`), 'utf8');
+      if (!lesson.includes(`id="diag-${diagram.id}"`) || !lesson.includes(`data-interactive-diagram="${diagram.id}"`)) fail(`${prefix}${grade}/${diagram.topicId}/ missing diagram ${diagram.id}`);
+    }
   }
 }
 

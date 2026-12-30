@@ -1,0 +1,274 @@
+{
+  "id": "hk-segregation-plague",
+  "grade": "s2",
+  "topicId": "hong-kong-late-19th",
+  "section": "economy-livelihood",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Segregation, plague and sanitary reform",
+    "zh-HK": "分隔、鼠疫與衞生改革",
+    "zh-CN": "分隔、鼠疫与卫生改革"
+  },
+  "subtitle": {
+    "en": "Crowded districts, 1894 plague and later clearance.",
+    "zh-HK": "擠迫地區、1894 年鼠疫與後來清拆。",
+    "zh-CN": "挤迫地区、1894 年鼠疫与后来清拆。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "u1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Crowding",
+        "zh-HK": "擠迫",
+        "zh-CN": "挤迫"
+      },
+      "note": {
+        "en": "Many Chinese residents lived in crowded districts with poor sanitation.",
+        "zh-HK": "許多華人居民住在擠迫、衛生惡劣的地區。",
+        "zh-CN": "许多华人居民住在挤迫、卫生恶劣的地区。"
+      }
+    },
+    {
+      "id": "u2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1894 plague",
+        "zh-HK": "1894 鼠疫",
+        "zh-CN": "1894 鼠疫"
+      },
+      "note": {
+        "en": "Plague in 1894 exposed those conditions.",
+        "zh-HK": "1894 年鼠疫暴露這些狀況。",
+        "zh-CN": "1894 年鼠疫暴露这些状况。"
+      }
+    },
+    {
+      "id": "u3",
+      "kind": "card",
+      "tone": "ink",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Searches",
+        "zh-HK": "搜查",
+        "zh-CN": "搜查"
+      },
+      "note": {
+        "en": "Officials ordered searches, removal of patients and disinfection.",
+        "zh-HK": "官員下令搜查、移走病人及消毒。",
+        "zh-CN": "官员下令搜查、移走病人及消毒。"
+      }
+    },
+    {
+      "id": "u4",
+      "kind": "card",
+      "tone": "jade",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Clearance",
+        "zh-HK": "清拆",
+        "zh-CN": "清拆"
+      },
+      "note": {
+        "en": "The government later cleared a badly affected area; part became Blake Garden.",
+        "zh-HK": "政府後來清拆重災區，部分成為卜公花園。",
+        "zh-CN": "政府后来清拆重灾区，部分成为卜公花园。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "u1",
+      "to": "u2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "u2",
+      "to": "u3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "u3",
+      "to": "u4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Crowding",
+            "zh-HK": "擠迫",
+            "zh-CN": "挤迫"
+          },
+          "summary": {
+            "en": "Tai Ping Shan had steep, dense streets.",
+            "zh-HK": "太平山區街道陡斜而密集。",
+            "zh-CN": "太平山区街道陡斜而密集。"
+          },
+          "takeaway": {
+            "en": "Waterfront photos hide uphill conditions.",
+            "zh-HK": "海旁照片掩蓋山上居住環境。",
+            "zh-CN": "海旁照片掩盖山上居住环境。"
+          },
+          "visibleNodes": [
+            "u1"
+          ],
+          "highlightNodes": [
+            "u1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "1894 plague",
+            "zh-HK": "1894 鼠疫",
+            "zh-CN": "1894 鼠疫"
+          },
+          "summary": {
+            "en": "Disease made inequality visible.",
+            "zh-HK": "疾病使不平等變得可見。",
+            "zh-CN": "疾病使不平等变得可见。"
+          },
+          "takeaway": {
+            "en": "Public health is a historical question.",
+            "zh-HK": "公共衞生是歷史問題。",
+            "zh-CN": "公共衞生是历史问题。"
+          },
+          "visibleNodes": [
+            "u1",
+            "u2"
+          ],
+          "highlightNodes": [
+            "u2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Searches",
+            "zh-HK": "搜查",
+            "zh-CN": "搜查"
+          },
+          "summary": {
+            "en": "Residents feared separation and loss of belongings.",
+            "zh-HK": "居民害怕骨肉分離和失去財物。",
+            "zh-CN": "居民害怕骨肉分离和失去财物。"
+          },
+          "takeaway": {
+            "en": "Trust mattered as well as enforcement.",
+            "zh-HK": "信任與執法同樣重要。",
+            "zh-CN": "信任与执法同样重要。"
+          },
+          "visibleNodes": [
+            "u1",
+            "u2",
+            "u3"
+          ],
+          "highlightNodes": [
+            "u3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Clearance",
+            "zh-HK": "清拆",
+            "zh-CN": "清拆"
+          },
+          "summary": {
+            "en": "Sanitary reform followed crisis.",
+            "zh-HK": "衞生改革在危機之後出現。",
+            "zh-CN": "卫生改革在危机之后出现。"
+          },
+          "takeaway": {
+            "en": "Ask who was moved and who decided.",
+            "zh-HK": "要問誰被遷走、誰作決定。",
+            "zh-CN": "要问谁被迁走、谁作决定。"
+          },
+          "visibleNodes": [
+            "u1",
+            "u2",
+            "u3",
+            "u4"
+          ],
+          "highlightNodes": [
+            "u4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

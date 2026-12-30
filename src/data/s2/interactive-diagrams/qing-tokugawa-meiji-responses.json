@@ -1,0 +1,448 @@
+{
+  "id": "qing-tokugawa-meiji-responses",
+  "grade": "s2",
+  "topicId": "european-colonial-expansion",
+  "section": "east-asia",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "China and Japan face expansion",
+    "zh-HK": "中國與日本面對擴張",
+    "zh-CN": "中国与日本面对扩张"
+  },
+  "subtitle": {
+    "en": "Qing limits and Japanese seclusion then Meiji change.",
+    "zh-HK": "清朝限制，以及日本鎖國再到明治轉變。",
+    "zh-CN": "清朝限制，以及日本锁国再到明治转变。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "lt",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 50,
+      "y": 36,
+      "w": 400,
+      "h": 72,
+      "label": {
+        "en": "Qing China",
+        "zh-HK": "清朝中國",
+        "zh-CN": "清朝中国"
+      },
+      "note": {
+        "en": "Qing China",
+        "zh-HK": "清朝中國",
+        "zh-CN": "清朝中国"
+      }
+    },
+    {
+      "id": "rt",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 510,
+      "y": 36,
+      "w": 400,
+      "h": 72,
+      "label": {
+        "en": "Japan",
+        "zh-HK": "日本",
+        "zh-CN": "日本"
+      },
+      "note": {
+        "en": "Japan",
+        "zh-HK": "日本",
+        "zh-CN": "日本"
+      }
+    },
+    {
+      "id": "q1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 70,
+      "y": 140,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Canton trade",
+        "zh-HK": "廣州貿易",
+        "zh-CN": "广州贸易"
+      },
+      "note": {
+        "en": "Western maritime trade was long concentrated at Canton.",
+        "zh-HK": "西方海上貿易長期集中於廣州。",
+        "zh-CN": "西方海上贸易长期集中于广州。"
+      }
+    },
+    {
+      "id": "q2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 70,
+      "y": 260,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Macau",
+        "zh-HK": "澳門",
+        "zh-CN": "澳门"
+      },
+      "note": {
+        "en": "Portuguese Macau became a trading and missionary base.",
+        "zh-HK": "葡萄牙人的澳門成為貿易和傳教基地。",
+        "zh-CN": "葡萄牙人的澳门成为贸易和传教基地。"
+      }
+    },
+    {
+      "id": "q3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 70,
+      "y": 380,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Treaties",
+        "zh-HK": "條約",
+        "zh-CN": "条约"
+      },
+      "note": {
+        "en": "After the Opium Wars, unequal treaties opened treaty ports.",
+        "zh-HK": "鴉片戰爭後，不平等條約開放通商口岸。",
+        "zh-CN": "鸦片战争后，不平等条约开放通商口岸。"
+      }
+    },
+    {
+      "id": "j1",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 530,
+      "y": 140,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Sakoku",
+        "zh-HK": "鎖國",
+        "zh-CN": "锁国"
+      },
+      "note": {
+        "en": "Tokugawa Japan limited most foreign contact.",
+        "zh-HK": "德川日本限制大部分對外接觸。",
+        "zh-CN": "德川日本限制大部分对外接触。"
+      }
+    },
+    {
+      "id": "j2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 530,
+      "y": 260,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Dejima",
+        "zh-HK": "出島",
+        "zh-CN": "出岛"
+      },
+      "note": {
+        "en": "Dutch trade was confined to Dejima at Nagasaki.",
+        "zh-HK": "荷蘭貿易限於長崎出島。",
+        "zh-CN": "荷兰贸易限于长崎出岛。"
+      }
+    },
+    {
+      "id": "j3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 530,
+      "y": 380,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Meiji",
+        "zh-HK": "明治",
+        "zh-CN": "明治"
+      },
+      "note": {
+        "en": "After 1850s treaties, Meiji Japan modernised rapidly.",
+        "zh-HK": "1850 年代條約之後，明治日本迅速現代化。",
+        "zh-CN": "1850 年代条约之后，明治日本迅速现代化。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "el0",
+      "from": "lt",
+      "to": "q1",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "el1",
+      "from": "q1",
+      "to": "q2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "el2",
+      "from": "q2",
+      "to": "q3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "er0",
+      "from": "rt",
+      "to": "j1",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "er1",
+      "from": "j1",
+      "to": "j2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "er2",
+      "from": "j2",
+      "to": "j3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "left",
+      "label": {
+        "en": "Qing China",
+        "zh-HK": "清朝中國",
+        "zh-CN": "清朝中国"
+      },
+      "steps": [
+        {
+          "id": "l1",
+          "label": {
+            "en": "Qing China",
+            "zh-HK": "清朝中國",
+            "zh-CN": "清朝中国"
+          },
+          "summary": {
+            "en": "Western maritime trade was long concentrated at Canton.",
+            "zh-HK": "西方海上貿易長期集中於廣州。",
+            "zh-CN": "西方海上贸易长期集中于广州。"
+          },
+          "takeaway": {
+            "en": "Western maritime trade was long concentrated at Canton.",
+            "zh-HK": "西方海上貿易長期集中於廣州。",
+            "zh-CN": "西方海上贸易长期集中于广州。"
+          },
+          "visibleNodes": [
+            "lt",
+            "q1"
+          ],
+          "highlightNodes": [
+            "q1"
+          ],
+          "visibleEdges": [
+            "el0"
+          ],
+          "highlightEdges": [
+            "el0"
+          ]
+        },
+        {
+          "id": "l2",
+          "label": {
+            "en": "Treaties",
+            "zh-HK": "條約",
+            "zh-CN": "条约"
+          },
+          "summary": {
+            "en": "After the Opium Wars, unequal treaties opened treaty ports.",
+            "zh-HK": "鴉片戰爭後，不平等條約開放通商口岸。",
+            "zh-CN": "鸦片战争后，不平等条约开放通商口岸。"
+          },
+          "takeaway": {
+            "en": "After the Opium Wars, unequal treaties opened treaty ports.",
+            "zh-HK": "鴉片戰爭後，不平等條約開放通商口岸。",
+            "zh-CN": "鸦片战争后，不平等条约开放通商口岸。"
+          },
+          "visibleNodes": [
+            "lt",
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "highlightNodes": [
+            "q3"
+          ],
+          "visibleEdges": [
+            "el0",
+            "el1",
+            "el2"
+          ],
+          "highlightEdges": [
+            "el2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "label": {
+        "en": "Japan",
+        "zh-HK": "日本",
+        "zh-CN": "日本"
+      },
+      "steps": [
+        {
+          "id": "r1",
+          "label": {
+            "en": "Japan",
+            "zh-HK": "日本",
+            "zh-CN": "日本"
+          },
+          "summary": {
+            "en": "Tokugawa Japan limited most foreign contact.",
+            "zh-HK": "德川日本限制大部分對外接觸。",
+            "zh-CN": "德川日本限制大部分对外接触。"
+          },
+          "takeaway": {
+            "en": "Tokugawa Japan limited most foreign contact.",
+            "zh-HK": "德川日本限制大部分對外接觸。",
+            "zh-CN": "德川日本限制大部分对外接触。"
+          },
+          "visibleNodes": [
+            "rt",
+            "j1"
+          ],
+          "highlightNodes": [
+            "j1"
+          ],
+          "visibleEdges": [
+            "er0"
+          ],
+          "highlightEdges": [
+            "er0"
+          ]
+        },
+        {
+          "id": "r2",
+          "label": {
+            "en": "Meiji",
+            "zh-HK": "明治",
+            "zh-CN": "明治"
+          },
+          "summary": {
+            "en": "After 1850s treaties, Meiji Japan modernised rapidly.",
+            "zh-HK": "1850 年代條約之後，明治日本迅速現代化。",
+            "zh-CN": "1850 年代条约之后，明治日本迅速现代化。"
+          },
+          "takeaway": {
+            "en": "After 1850s treaties, Meiji Japan modernised rapidly.",
+            "zh-HK": "1850 年代條約之後，明治日本迅速現代化。",
+            "zh-CN": "1850 年代条约之后，明治日本迅速现代化。"
+          },
+          "visibleNodes": [
+            "rt",
+            "j1",
+            "j2",
+            "j3"
+          ],
+          "highlightNodes": [
+            "j3"
+          ],
+          "visibleEdges": [
+            "er0",
+            "er1",
+            "er2"
+          ],
+          "highlightEdges": [
+            "er2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": {
+        "en": "Compare",
+        "zh-HK": "比較",
+        "zh-CN": "比较"
+      },
+      "steps": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Both sides",
+            "zh-HK": "兩邊",
+            "zh-CN": "两边"
+          },
+          "summary": {
+            "en": "Read both columns before judging.",
+            "zh-HK": "判斷之前先讀兩邊。",
+            "zh-CN": "判断之前先读两边。"
+          },
+          "takeaway": {
+            "en": "Comparison needs both cases.",
+            "zh-HK": "比較需要兩個個案。",
+            "zh-CN": "比较需要两个个案。"
+          },
+          "visibleNodes": [
+            "lt",
+            "q1",
+            "q2",
+            "q3",
+            "rt",
+            "j1",
+            "j2",
+            "j3"
+          ],
+          "highlightNodes": [
+            "lt",
+            "rt"
+          ],
+          "visibleEdges": [
+            "el0",
+            "el1",
+            "el2",
+            "er0",
+            "er1",
+            "er2"
+          ],
+          "highlightEdges": []
+        }
+      ]
+    }
+  ]
+}

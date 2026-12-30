@@ -1,0 +1,530 @@
+{
+  "id": "hk-victoria-entrepot",
+  "grade": "s2",
+  "topicId": "hong-kong-late-19th",
+  "section": "economy-livelihood",
+  "baseMapId": "hong-kong-prd",
+  "title": {
+    "en": "Victoria, the harbour and Pearl River trade",
+    "zh-HK": "維多利亞城、海港與珠江貿易",
+    "zh-CN": "维多利亚城、海港与珠江贸易"
+  },
+  "subtitle": {
+    "en": "A free-port entrepôt facing the delta.",
+    "zh-HK": "面向三角洲的自由轉口港。",
+    "zh-CN": "面向三角洲的自由转口港。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise historical borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確歷史界線。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确历史界线。"
+  },
+  "balanceMode": "network",
+  "homeFactionId": "port",
+  "openingLabel": {
+    "en": "Harbour",
+    "zh-HK": "海港",
+    "zh-CN": "海港"
+  },
+  "factions": [
+    {
+      "id": "port",
+      "name": {
+        "en": "Hong Kong port",
+        "zh-HK": "香港港口",
+        "zh-CN": "香港港口"
+      },
+      "color": "#7a2e24",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "delta",
+      "name": {
+        "en": "Pearl River",
+        "zh-HK": "珠江",
+        "zh-CN": "珠江"
+      },
+      "color": "#0e3d4a",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "qing",
+      "name": {
+        "en": "Qing shore",
+        "zh-HK": "清朝沿岸",
+        "zh-CN": "清朝沿岸"
+      },
+      "color": "#3d6b4f",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "victoria",
+      "faction": "port",
+      "name": {
+        "en": "Victoria City",
+        "zh-HK": "維多利亞城",
+        "zh-CN": "维多利亚城"
+      },
+      "capitalId": "victoria",
+      "annexedYear": null,
+      "d": "M606.4 483.5L600.7 477.9L598.4 471.4L598.4 470.4L612.7 474.7L612.7 484.5L610.8 485.0ZM619.1 482.4L617.4 472.5L608.5 466.1L592.2 465.0L585.2 460.7L581.1 449.8L579.6 443.3L574.8 432.4L573.0 431.5L574.0 425.7L588.0 408.4L595.3 405.3L606.2 409.6L613.5 415.0L622.2 418.3L635.5 418.3L644.9 407.4L653.6 400.9L663.3 405.9L672.6 409.6L678.8 418.3L685.3 416.1L693.1 420.4L701.0 438.8L707.4 445.1L693.2 464.7L660.9 484.2L648.3 486.1L648.2 485.6L639.4 483.4L640.5 471.6L627.7 482.4L624.0 489.5L620.9 488.5ZM673.2 382.0L685.1 384.0L707.5 399.4L696.2 415.0L685.3 400.9ZM664.0 380.4L670.3 381.4L671.9 387.9L669.5 387.9ZM624.5 385.7L644.8 380.5L648.2 386.9L648.2 391.1L640.4 386.9L638.3 397.3L633.1 402.0L628.4 405.3L623.7 397.7Z",
+      "label": {
+        "x": 643.1,
+        "y": 447.5
+      },
+      "labelEn": {
+        "x": 643.1,
+        "y": 447.5
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Victoria City grew along the northern shore of Hong Kong Island.",
+        "zh-HK": "維多利亞城沿香港島北岸擴展。",
+        "zh-CN": "维多利亚城沿香港岛北岸扩展。"
+      }
+    },
+    {
+      "id": "kowloon",
+      "faction": "port",
+      "name": {
+        "en": "Kowloon shore",
+        "zh-HK": "九龍海岸",
+        "zh-CN": "九龙海岸"
+      },
+      "capitalId": "kowloon",
+      "annexedYear": null,
+      "d": "M643.2 377.4L652.3 364.2L660.6 375.6L664.9 372.9L671.0 350.6L654.8 336.7L632.6 339.5L612.4 350.6L611.0 352.8L615.9 358.6L615.9 368.4L621.4 368.4L622.2 374.9L624.7 381.9L624.5 385.7L644.8 380.5L645.6 381.9Z",
+      "label": {
+        "x": 642.0,
+        "y": 361.4
+      },
+      "labelEn": {
+        "x": 642.0,
+        "y": 361.4
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Kowloon faced Victoria across the harbour.",
+        "zh-HK": "九龍隔海與維多利亞城相望。",
+        "zh-CN": "九龙隔海与维多利亚城相望。"
+      }
+    },
+    {
+      "id": "west",
+      "faction": "delta",
+      "name": {
+        "en": "Western approaches",
+        "zh-HK": "西面水道",
+        "zh-CN": "西面水道"
+      },
+      "capitalId": "lantau",
+      "annexedYear": null,
+      "d": "M310.0 456.0L310.0 464.7L302.4 467.3L302.4 481.1L292.2 481.1L290.4 488.9L290.9 503.7L292.2 521.9L299.6 532.7L312.4 526.7L327.1 510.5L337.5 500.9L346.1 497.5L347.7 507.4L360.0 523.1L373.0 521.7L382.4 513.7L382.4 505.2L372.2 501.9L375.4 495.3L382.4 495.3L399.8 476.9L405.0 476.9L400.2 448.0L371.9 425.7L335.5 434.1L309.3 455.3Z",
+      "label": {
+        "x": 350.1,
+        "y": 479.0
+      },
+      "labelEn": {
+        "x": 350.1,
+        "y": 479.0
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Small boats used shallow Pearl River channels.",
+        "zh-HK": "小船使用珠江淺水河道。",
+        "zh-CN": "小船使用珠江浅水河道。"
+      }
+    },
+    {
+      "id": "delta",
+      "faction": "qing",
+      "name": {
+        "en": "Delta shore",
+        "zh-HK": "三角洲沿岸",
+        "zh-CN": "三角洲沿岸"
+      },
+      "capitalId": "nanto",
+      "annexedYear": null,
+      "d": "M353.7 77.9L415.5 68.2L418.2 58.3L425.1 64.4L439.0 64.4L442.1 67.0L454.8 69.2L495.2 72.3L547.7 61.2L535.6 41.7L454.7 30.6L373.9 22.3L299.2 27.4L333.4 60.3L346.4 80.2ZM48.8 20.5L22.2 25.0L8.1 55.7L6.1 125.2L3.9 170.6L12.6 138.6L45.2 78.8ZM100.6 196.8L85.8 197.5L74.2 195.0L62.5 208.0L61.1 231.9L62.9 253.3L67.9 258.3L93.4 237.4L93.4 234.5L99.2 232.8L105.5 228.0L109.0 217.4L109.0 205.9ZM1.6 256.2L0.4 243.2L0.0 294.3L24.6 286.2L8.2 277.2Z",
+      "label": {
+        "x": 431.7,
+        "y": 50.0
+      },
+      "labelEn": {
+        "x": 431.7,
+        "y": 50.0
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Goods moved from the Pearl River toward the entrepôt.",
+        "zh-HK": "貨物由珠江運向轉口港。",
+        "zh-CN": "货物由珠江运向转口港。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "victoria",
+      "faction": "port",
+      "territoryId": "victoria",
+      "name": {
+        "en": "Victoria",
+        "zh-HK": "維多利亞城",
+        "zh-CN": "维多利亚城"
+      },
+      "x": 611.4,
+      "y": 428.5,
+      "label": {
+        "dx": 14,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 16
+      },
+      "note": {
+        "en": "Core of the harbour city and godowns.",
+        "zh-HK": "海港城市和貨倉的核心。",
+        "zh-CN": "海港城市和货仓的核心。"
+      }
+    },
+    {
+      "id": "kowloon",
+      "faction": "port",
+      "territoryId": "kowloon",
+      "name": {
+        "en": "Kowloon",
+        "zh-HK": "九龍",
+        "zh-CN": "九龙"
+      },
+      "x": 628.5,
+      "y": 364.5,
+      "label": {
+        "dx": 14,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -16
+      },
+      "note": {
+        "en": "Opposite shore of the entrepôt harbour.",
+        "zh-HK": "轉口港的對岸。",
+        "zh-CN": "转口港的对岸。"
+      }
+    },
+    {
+      "id": "lantau",
+      "faction": "delta",
+      "territoryId": "west",
+      "name": {
+        "en": "Western waters",
+        "zh-HK": "西面水域",
+        "zh-CN": "西面水域"
+      },
+      "x": 373.9,
+      "y": 452.2,
+      "label": {
+        "dx": -18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 14
+      },
+      "note": {
+        "en": "Approaches used by coastal craft.",
+        "zh-HK": "沿岸船隻使用的水道。",
+        "zh-CN": "沿岸船只使用的水道。"
+      }
+    },
+    {
+      "id": "nanto",
+      "faction": "qing",
+      "territoryId": "delta",
+      "name": {
+        "en": "Delta",
+        "zh-HK": "三角洲",
+        "zh-CN": "三角洲"
+      },
+      "x": 80.8,
+      "y": 222.6,
+      "label": {
+        "dx": 14,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -12
+      },
+      "note": {
+        "en": "Pearl River hinterland feeding the port.",
+        "zh-HK": "供應港口的珠江腹地。",
+        "zh-CN": "供应港口的珠江腹地。"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "p1",
+      "year": 1842,
+      "yearLabel": {
+        "en": "1840s",
+        "zh-HK": "1840 年代",
+        "zh-CN": "1840 年代"
+      },
+      "stepLabel": {
+        "en": "Free port",
+        "zh-HK": "自由港",
+        "zh-CN": "自由港"
+      },
+      "fallen": null,
+      "label": {
+        "en": "A free-port harbour",
+        "zh-HK": "自由港海港",
+        "zh-CN": "自由港海港"
+      },
+      "summary": {
+        "en": "Hong Kong developed as a free port and an entrepôt.",
+        "zh-HK": "香港發展為自由港和轉口港。",
+        "zh-CN": "香港发展为自由港和转口港。"
+      },
+      "keyTakeaway": {
+        "en": "Most goods could enter and leave without customs duties.",
+        "zh-HK": "大部分貨物進出無須繳交關稅。",
+        "zh-CN": "大部分货物进出无须缴交关税。"
+      },
+      "ownership": {
+        "victoria": "port",
+        "kowloon": "qing",
+        "west": "delta",
+        "delta": "qing"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "victoria"
+      ],
+      "relatedFigures": []
+    },
+    {
+      "id": "p2",
+      "year": 1860,
+      "yearLabel": {
+        "en": "1860s",
+        "zh-HK": "1860 年代",
+        "zh-CN": "1860 年代"
+      },
+      "stepLabel": {
+        "en": "Kowloon",
+        "zh-HK": "九龍",
+        "zh-CN": "九龙"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Harbour on both shores",
+        "zh-HK": "兩岸海港",
+        "zh-CN": "两岸海港"
+      },
+      "summary": {
+        "en": "After 1860 Kowloon faced Victoria across the harbour.",
+        "zh-HK": "1860 年後九龍隔海與維多利亞城相望。",
+        "zh-CN": "1860 年后九龙隔海与维多利亚城相望。"
+      },
+      "keyTakeaway": {
+        "en": "A deep harbour mattered for ocean steamers.",
+        "zh-HK": "水深港闊對遠洋輪船很重要。",
+        "zh-CN": "水深港阔对远洋轮船很重要。"
+      },
+      "ownership": {
+        "victoria": "port",
+        "kowloon": "port",
+        "west": "delta",
+        "delta": "qing"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "victoria",
+        "kowloon"
+      ],
+      "relatedFigures": []
+    },
+    {
+      "id": "p3",
+      "year": 1865,
+      "yearLabel": {
+        "en": "1860s",
+        "zh-HK": "1860 年代",
+        "zh-CN": "1860 年代"
+      },
+      "stepLabel": {
+        "en": "Delta",
+        "zh-HK": "珠江",
+        "zh-CN": "珠江"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Pearl River feeders",
+        "zh-HK": "珠江支線",
+        "zh-CN": "珠江支线"
+      },
+      "summary": {
+        "en": "Ships carried tea, silk, opium, rice and manufactured goods.",
+        "zh-HK": "船隻運送茶葉、絲綢、鴉片、稻米和製成品。",
+        "zh-CN": "船只运送茶叶、丝绸、鸦片、稻米和制成品。"
+      },
+      "keyTakeaway": {
+        "en": "Small boats used shallow channels where large steamers risked grounding.",
+        "zh-HK": "小船走淺水河道，大型輪船可能擱淺。",
+        "zh-CN": "小船走浅水河道，大型轮船可能搁浅。"
+      },
+      "ownership": {
+        "victoria": "port",
+        "kowloon": "port",
+        "west": "delta",
+        "delta": "delta"
+      },
+      "arrows": [
+        {
+          "id": "a1",
+          "from": [
+            80.8,
+            222.6
+          ],
+          "to": [
+            611.4,
+            428.5
+          ],
+          "controlPoint": [
+            346.1,
+            315.6
+          ],
+          "label": {
+            "en": "Tea, silk",
+            "zh-HK": "茶絲",
+            "zh-CN": "茶丝"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -16
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -16
+          },
+          "kind": "trade"
+        },
+        {
+          "id": "a2",
+          "from": [
+            373.9,
+            452.2
+          ],
+          "to": [
+            611.4,
+            428.5
+          ],
+          "controlPoint": [
+            492.6,
+            428.4
+          ],
+          "label": {
+            "en": "Feeders",
+            "zh-HK": "支線",
+            "zh-CN": "支线"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -16
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -16
+          },
+          "kind": "sea"
+        }
+      ],
+      "highlightCapitals": [
+        "victoria",
+        "nanto"
+      ],
+      "relatedFigures": [
+        "thomas-sutherland"
+      ]
+    },
+    {
+      "id": "p4",
+      "year": 1890,
+      "yearLabel": {
+        "en": "late 19th c.",
+        "zh-HK": "19 世紀末",
+        "zh-CN": "19 世纪末"
+      },
+      "stepLabel": {
+        "en": "Entrepôt",
+        "zh-HK": "轉口",
+        "zh-CN": "转口"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Regional entrepôt",
+        "zh-HK": "區域轉口港",
+        "zh-CN": "区域转口港"
+      },
+      "summary": {
+        "en": "Godowns stored cargo until a vessel was full or goods were resold.",
+        "zh-HK": "貨倉存放貨物，直至滿船或再次出售。",
+        "zh-CN": "货仓存放货物，直至满船或再次出售。"
+      },
+      "keyTakeaway": {
+        "en": "Chinese workers, boat people and shopkeepers formed the majority.",
+        "zh-HK": "華人工人、艇戶和店主構成人口大多數。",
+        "zh-CN": "华人工人、艇户和店主构成人口大多数。"
+      },
+      "ownership": {
+        "victoria": "port",
+        "kowloon": "port",
+        "west": "delta",
+        "delta": "delta"
+      },
+      "arrows": [
+        {
+          "id": "a3",
+          "from": [
+            611.4,
+            428.5
+          ],
+          "to": [
+            858.9,
+            528.7
+          ],
+          "controlPoint": [
+            735.1,
+            464.6
+          ],
+          "label": {
+            "en": "Ocean",
+            "zh-HK": "遠洋",
+            "zh-CN": "远洋"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -16
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -16
+          },
+          "kind": "sea"
+        }
+      ],
+      "highlightCapitals": [
+        "victoria"
+      ],
+      "relatedFigures": [
+        "paul-chater"
+      ]
+    }
+  ]
+}

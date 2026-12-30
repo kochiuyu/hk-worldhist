@@ -1,0 +1,448 @@
+{
+  "id": "mughal-ottoman-governance",
+  "grade": "s2",
+  "topicId": "rise-of-modern-europe",
+  "section": "asian-empires",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Mughal and Ottoman governance",
+    "zh-HK": "蒙兀兒與鄂圖曼管治",
+    "zh-CN": "莫卧儿与奥斯曼管治"
+  },
+  "subtitle": {
+    "en": "Two Asian empires while Europe rose.",
+    "zh-HK": "歐洲興起之際的兩個亞洲帝國。",
+    "zh-CN": "欧洲兴起之际的两个亚洲帝国。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "lt",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 50,
+      "y": 36,
+      "w": 400,
+      "h": 72,
+      "label": {
+        "en": "Mughal India",
+        "zh-HK": "蒙兀兒印度",
+        "zh-CN": "莫卧儿印度"
+      },
+      "note": {
+        "en": "Mughal India",
+        "zh-HK": "蒙兀兒印度",
+        "zh-CN": "莫卧儿印度"
+      }
+    },
+    {
+      "id": "rt",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 510,
+      "y": 36,
+      "w": 400,
+      "h": 72,
+      "label": {
+        "en": "Ottoman Empire",
+        "zh-HK": "鄂圖曼帝國",
+        "zh-CN": "奥斯曼帝国"
+      },
+      "note": {
+        "en": "Ottoman Empire",
+        "zh-HK": "鄂圖曼帝國",
+        "zh-CN": "奥斯曼帝国"
+      }
+    },
+    {
+      "id": "g1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 70,
+      "y": 140,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Akbar",
+        "zh-HK": "阿克巴",
+        "zh-CN": "阿克巴"
+      },
+      "note": {
+        "en": "Akbar expanded the state and used religious accommodation.",
+        "zh-HK": "阿克巴擴張國家，並採取宗教包容政策。",
+        "zh-CN": "阿克巴扩张国家，并采取宗教包容政策。"
+      }
+    },
+    {
+      "id": "g2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 70,
+      "y": 260,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "North India",
+        "zh-HK": "北印度",
+        "zh-CN": "北印度"
+      },
+      "note": {
+        "en": "The Mughal Empire ruled much of northern India.",
+        "zh-HK": "蒙兀兒帝國統治印度北部大部分地區。",
+        "zh-CN": "莫卧儿帝国统治印度北部大部分地区。"
+      }
+    },
+    {
+      "id": "g3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 70,
+      "y": 380,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Taj Mahal",
+        "zh-HK": "泰姬陵",
+        "zh-CN": "泰姬陵"
+      },
+      "note": {
+        "en": "Later emperors built monuments such as the Taj Mahal at Agra.",
+        "zh-HK": "後來的皇帝興建阿格拉泰姬陵等建築。",
+        "zh-CN": "后来的皇帝兴建阿格拉泰姬陵等建筑。"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 530,
+      "y": 140,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "1453",
+        "zh-HK": "1453年",
+        "zh-CN": "1453年"
+      },
+      "note": {
+        "en": "The Ottomans took Constantinople in 1453.",
+        "zh-HK": "鄂圖曼在 1453 年攻取君士坦丁堡。",
+        "zh-CN": "奥斯曼在 1453 年攻取君士坦丁堡。"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 530,
+      "y": 260,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Many lands",
+        "zh-HK": "廣闊土地",
+        "zh-CN": "广阔土地"
+      },
+      "note": {
+        "en": "They controlled Anatolia, the Balkans, the Middle East and North Africa.",
+        "zh-HK": "他們控制安納托利亞、巴爾幹、中東和北非。",
+        "zh-CN": "他们控制安纳托利亚、巴尔干、中东和北非。"
+      }
+    },
+    {
+      "id": "o3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 530,
+      "y": 380,
+      "w": 360,
+      "h": 96,
+      "label": {
+        "en": "Suleiman",
+        "zh-HK": "蘇萊曼",
+        "zh-CN": "苏莱曼"
+      },
+      "note": {
+        "en": "Suleiman I ruled a multi-religious empire at its 16th-century height.",
+        "zh-HK": "蘇萊曼一世在 16 世紀鼎盛時期統治宗教多元的帝國。",
+        "zh-CN": "苏莱曼一世在 16 世纪鼎盛时期统治宗教多元的帝国。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "el0",
+      "from": "lt",
+      "to": "g1",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "el1",
+      "from": "g1",
+      "to": "g2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "el2",
+      "from": "g2",
+      "to": "g3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "er0",
+      "from": "rt",
+      "to": "o1",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "er1",
+      "from": "o1",
+      "to": "o2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "er2",
+      "from": "o2",
+      "to": "o3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "left",
+      "label": {
+        "en": "Mughal India",
+        "zh-HK": "蒙兀兒印度",
+        "zh-CN": "莫卧儿印度"
+      },
+      "steps": [
+        {
+          "id": "l1",
+          "label": {
+            "en": "Mughal India",
+            "zh-HK": "蒙兀兒印度",
+            "zh-CN": "莫卧儿印度"
+          },
+          "summary": {
+            "en": "Akbar expanded the state and used religious accommodation.",
+            "zh-HK": "阿克巴擴張國家，並採取宗教包容政策。",
+            "zh-CN": "阿克巴扩张国家，并采取宗教包容政策。"
+          },
+          "takeaway": {
+            "en": "Akbar expanded the state and used religious accommodation.",
+            "zh-HK": "阿克巴擴張國家，並採取宗教包容政策。",
+            "zh-CN": "阿克巴扩张国家，并采取宗教包容政策。"
+          },
+          "visibleNodes": [
+            "lt",
+            "g1"
+          ],
+          "highlightNodes": [
+            "g1"
+          ],
+          "visibleEdges": [
+            "el0"
+          ],
+          "highlightEdges": [
+            "el0"
+          ]
+        },
+        {
+          "id": "l2",
+          "label": {
+            "en": "Taj Mahal",
+            "zh-HK": "泰姬陵",
+            "zh-CN": "泰姬陵"
+          },
+          "summary": {
+            "en": "Later emperors built monuments such as the Taj Mahal at Agra.",
+            "zh-HK": "後來的皇帝興建阿格拉泰姬陵等建築。",
+            "zh-CN": "后来的皇帝兴建阿格拉泰姬陵等建筑。"
+          },
+          "takeaway": {
+            "en": "Later emperors built monuments such as the Taj Mahal at Agra.",
+            "zh-HK": "後來的皇帝興建阿格拉泰姬陵等建築。",
+            "zh-CN": "后来的皇帝兴建阿格拉泰姬陵等建筑。"
+          },
+          "visibleNodes": [
+            "lt",
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "highlightNodes": [
+            "g3"
+          ],
+          "visibleEdges": [
+            "el0",
+            "el1",
+            "el2"
+          ],
+          "highlightEdges": [
+            "el2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "label": {
+        "en": "Ottoman Empire",
+        "zh-HK": "鄂圖曼帝國",
+        "zh-CN": "奥斯曼帝国"
+      },
+      "steps": [
+        {
+          "id": "r1",
+          "label": {
+            "en": "Ottoman Empire",
+            "zh-HK": "鄂圖曼帝國",
+            "zh-CN": "奥斯曼帝国"
+          },
+          "summary": {
+            "en": "The Ottomans took Constantinople in 1453.",
+            "zh-HK": "鄂圖曼在 1453 年攻取君士坦丁堡。",
+            "zh-CN": "奥斯曼在 1453 年攻取君士坦丁堡。"
+          },
+          "takeaway": {
+            "en": "The Ottomans took Constantinople in 1453.",
+            "zh-HK": "鄂圖曼在 1453 年攻取君士坦丁堡。",
+            "zh-CN": "奥斯曼在 1453 年攻取君士坦丁堡。"
+          },
+          "visibleNodes": [
+            "rt",
+            "o1"
+          ],
+          "highlightNodes": [
+            "o1"
+          ],
+          "visibleEdges": [
+            "er0"
+          ],
+          "highlightEdges": [
+            "er0"
+          ]
+        },
+        {
+          "id": "r2",
+          "label": {
+            "en": "Suleiman",
+            "zh-HK": "蘇萊曼",
+            "zh-CN": "苏莱曼"
+          },
+          "summary": {
+            "en": "Suleiman I ruled a multi-religious empire at its 16th-century height.",
+            "zh-HK": "蘇萊曼一世在 16 世紀鼎盛時期統治宗教多元的帝國。",
+            "zh-CN": "苏莱曼一世在 16 世纪鼎盛时期统治宗教多元的帝国。"
+          },
+          "takeaway": {
+            "en": "Suleiman I ruled a multi-religious empire at its 16th-century height.",
+            "zh-HK": "蘇萊曼一世在 16 世紀鼎盛時期統治宗教多元的帝國。",
+            "zh-CN": "苏莱曼一世在 16 世纪鼎盛时期统治宗教多元的帝国。"
+          },
+          "visibleNodes": [
+            "rt",
+            "o1",
+            "o2",
+            "o3"
+          ],
+          "highlightNodes": [
+            "o3"
+          ],
+          "visibleEdges": [
+            "er0",
+            "er1",
+            "er2"
+          ],
+          "highlightEdges": [
+            "er2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": {
+        "en": "Compare",
+        "zh-HK": "比較",
+        "zh-CN": "比较"
+      },
+      "steps": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Both sides",
+            "zh-HK": "兩邊",
+            "zh-CN": "两边"
+          },
+          "summary": {
+            "en": "Read both columns before judging.",
+            "zh-HK": "判斷之前先讀兩邊。",
+            "zh-CN": "判断之前先读两边。"
+          },
+          "takeaway": {
+            "en": "Comparison needs both cases.",
+            "zh-HK": "比較需要兩個個案。",
+            "zh-CN": "比较需要两个个案。"
+          },
+          "visibleNodes": [
+            "lt",
+            "g1",
+            "g2",
+            "g3",
+            "rt",
+            "o1",
+            "o2",
+            "o3"
+          ],
+          "highlightNodes": [
+            "lt",
+            "rt"
+          ],
+          "visibleEdges": [
+            "el0",
+            "el1",
+            "el2",
+            "er0",
+            "er1",
+            "er2"
+          ],
+          "highlightEdges": []
+        }
+      ]
+    }
+  ]
+}

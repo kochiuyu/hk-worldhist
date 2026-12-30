@@ -1,7 +1,7 @@
 import type { MapSimulationData, SimulationBaseMap } from './types';
 
 const mapModules = import.meta.glob('../data/simulations/*-base-map.json', { eager: true });
-const simModules = import.meta.glob('../data/s1/simulations/*.json', { eager: true });
+const simModules = import.meta.glob(['../data/s1/simulations/*.json', '../data/s2/simulations/*.json'], { eager: true });
 
 function unwrap<T>(mod: unknown): T {
   return ((mod as { default?: T }).default ?? mod) as T;

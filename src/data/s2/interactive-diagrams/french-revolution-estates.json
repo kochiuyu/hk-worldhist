@@ -1,0 +1,274 @@
+{
+  "id": "french-revolution-estates",
+  "grade": "s2",
+  "topicId": "rise-of-modern-europe",
+  "section": "french-revolution",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "French Revolution to Napoleonic Code",
+    "zh-HK": "法國大革命到拿破崙法典",
+    "zh-CN": "法国大革命到拿破仑法典"
+  },
+  "subtitle": {
+    "en": "Three estates, republic and later empire.",
+    "zh-HK": "三個等級、共和與後來的帝國。",
+    "zh-CN": "三个等级、共和与后来的帝国。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "f1",
+      "kind": "card",
+      "tone": "ink",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Three Estates",
+        "zh-HK": "三個等級",
+        "zh-CN": "三个等级"
+      },
+      "note": {
+        "en": "Clergy and nobles held privileges; the Third Estate paid most taxes.",
+        "zh-HK": "教士和貴族享有特權；第三等級負擔大部分稅項。",
+        "zh-CN": "教士和贵族享有特权；第三等级负担大部分税项。"
+      }
+    },
+    {
+      "id": "f2",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "1789",
+        "zh-HK": "1789年",
+        "zh-CN": "1789年"
+      },
+      "note": {
+        "en": "Estates-General, Tennis Court Oath and the Bastille.",
+        "zh-HK": "三級會議、網球場宣誓和巴士底監獄。",
+        "zh-CN": "三级会议、网球场宣誓和巴士底狱。"
+      }
+    },
+    {
+      "id": "f3",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Republic",
+        "zh-HK": "共和",
+        "zh-CN": "共和"
+      },
+      "note": {
+        "en": "The monarchy fell; Louis XVI was executed in 1793.",
+        "zh-HK": "君主制倒台；路易十六在 1793 年被處死。",
+        "zh-CN": "君主制倒台；路易十六在 1793 年被处死。"
+      }
+    },
+    {
+      "id": "f4",
+      "kind": "card",
+      "tone": "jade",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Napoleon",
+        "zh-HK": "拿破崙",
+        "zh-CN": "拿破仑"
+      },
+      "note": {
+        "en": "Napoleon became emperor in 1804; the Code spread legal reform.",
+        "zh-HK": "拿破崙 1804 年稱帝；法典傳播法律改革。",
+        "zh-CN": "拿破仑 1804 年称帝；法典传播法律改革。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "f1",
+      "to": "f2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "f2",
+      "to": "f3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "f3",
+      "to": "f4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Three Estates",
+            "zh-HK": "三個等級",
+            "zh-CN": "三个等级"
+          },
+          "summary": {
+            "en": "1789 France faced debt and food shortage.",
+            "zh-HK": "1789 年法國面對債務和糧食短缺。",
+            "zh-CN": "1789 年法国面对债务和粮食短缺。"
+          },
+          "takeaway": {
+            "en": "Inequality was a political fact, not only a social one.",
+            "zh-HK": "不平等是政治事實，不只是社會現象。",
+            "zh-CN": "不平等是政治事实，不只是社会现象。"
+          },
+          "visibleNodes": [
+            "f1"
+          ],
+          "highlightNodes": [
+            "f1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "1789",
+            "zh-HK": "1789年",
+            "zh-CN": "1789年"
+          },
+          "summary": {
+            "en": "The Declaration of the Rights of Man proclaimed liberty.",
+            "zh-HK": "《人權宣言》宣布自由。",
+            "zh-CN": "《人权宣言》宣布自由。"
+          },
+          "takeaway": {
+            "en": "Revolution began as a crisis of the old order.",
+            "zh-HK": "革命始於舊制度危機。",
+            "zh-CN": "革命始于旧制度危机。"
+          },
+          "visibleNodes": [
+            "f1",
+            "f2"
+          ],
+          "highlightNodes": [
+            "f2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Republic",
+            "zh-HK": "共和",
+            "zh-CN": "共和"
+          },
+          "summary": {
+            "en": "The Terror followed the fall of the king.",
+            "zh-HK": "國王倒台後出現恐怖統治。",
+            "zh-CN": "国王倒台后出现恐怖统治。"
+          },
+          "takeaway": {
+            "en": "Rights language and violence arrived together.",
+            "zh-HK": "權利語言與暴力同時出現。",
+            "zh-CN": "权利语言与暴力同时出现。"
+          },
+          "visibleNodes": [
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "highlightNodes": [
+            "f3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Napoleon",
+            "zh-HK": "拿破崙",
+            "zh-CN": "拿破仑"
+          },
+          "summary": {
+            "en": "Defeat came at Waterloo in 1815.",
+            "zh-HK": "1815 年敗於滑鐵盧。",
+            "zh-CN": "1815 年败于滑铁卢。"
+          },
+          "takeaway": {
+            "en": "Ideas of rights and nation outlasted the wars.",
+            "zh-HK": "權利和民族思想在戰爭之後仍然存在。",
+            "zh-CN": "权利和民族思想在战争之后仍然存在。"
+          },
+          "visibleNodes": [
+            "f1",
+            "f2",
+            "f3",
+            "f4"
+          ],
+          "highlightNodes": [
+            "f4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

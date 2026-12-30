@@ -1,0 +1,274 @@
+{
+  "id": "expansion-motives-enablers",
+  "grade": "s2",
+  "topicId": "european-colonial-expansion",
+  "section": "reasons",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Motives and enablers of expansion",
+    "zh-HK": "擴張的動機與條件",
+    "zh-CN": "扩张的动机与条件"
+  },
+  "subtitle": {
+    "en": "Gold, God, glory and navigation.",
+    "zh-HK": "黃金、宗教、榮譽與航海。",
+    "zh-CN": "黄金、宗教、荣誉与航海。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "x1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Gold",
+        "zh-HK": "黃金",
+        "zh-CN": "黄金"
+      },
+      "note": {
+        "en": "Portugal and Spain wanted gold, spices and new routes.",
+        "zh-HK": "葡萄牙和西班牙尋求黃金、香料和新航路。",
+        "zh-CN": "葡萄牙和西班牙寻求黄金、香料和新航路。"
+      }
+    },
+    {
+      "id": "x2",
+      "kind": "card",
+      "tone": "jade",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "God",
+        "zh-HK": "宗教",
+        "zh-CN": "宗教"
+      },
+      "note": {
+        "en": "They also sought Christian allies against Muslim powers.",
+        "zh-HK": "他們也尋求對抗穆斯林勢力的基督徒盟友。",
+        "zh-CN": "他们也寻求对抗穆斯林势力的基督徒盟友。"
+      }
+    },
+    {
+      "id": "x3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Glory",
+        "zh-HK": "榮譽",
+        "zh-CN": "荣誉"
+      },
+      "note": {
+        "en": "Crowns treated distant claims as royal honour.",
+        "zh-HK": "王室把遠方宣稱視為王室榮譽。",
+        "zh-CN": "王室把远方宣称视为王室荣誉。"
+      }
+    },
+    {
+      "id": "x4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Navigation",
+        "zh-HK": "航海",
+        "zh-CN": "航海"
+      },
+      "note": {
+        "en": "Better ships, compasses and maps made longer voyages possible.",
+        "zh-HK": "較好的船隻、指南針和地圖使更長航程成為可能。",
+        "zh-CN": "较好的船只、指南针和地图使更长航程成为可能。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "x1",
+      "to": "x2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "x2",
+      "to": "x3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "x3",
+      "to": "x4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Gold",
+            "zh-HK": "黃金",
+            "zh-CN": "黄金"
+          },
+          "summary": {
+            "en": "Profit was a stated motive.",
+            "zh-HK": "利潤是公開的動機。",
+            "zh-CN": "利润是公开的动机。"
+          },
+          "takeaway": {
+            "en": "Ask who expected to gain.",
+            "zh-HK": "要問誰預期得益。",
+            "zh-CN": "要问谁预期得益。"
+          },
+          "visibleNodes": [
+            "x1"
+          ],
+          "highlightNodes": [
+            "x1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "God",
+            "zh-HK": "宗教",
+            "zh-CN": "宗教"
+          },
+          "summary": {
+            "en": "Faith and strategy mixed.",
+            "zh-HK": "信仰與戰略混合。",
+            "zh-CN": "信仰与战略混合。"
+          },
+          "takeaway": {
+            "en": "Mission language travelled with ships.",
+            "zh-HK": "傳教語言隨船同行。",
+            "zh-CN": "传教语言随船同行。"
+          },
+          "visibleNodes": [
+            "x1",
+            "x2"
+          ],
+          "highlightNodes": [
+            "x2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Glory",
+            "zh-HK": "榮譽",
+            "zh-CN": "荣誉"
+          },
+          "summary": {
+            "en": "Glory justified risk and conquest.",
+            "zh-HK": "榮譽為冒險和征服辯護。",
+            "zh-CN": "荣誉为冒险和征服辩护。"
+          },
+          "takeaway": {
+            "en": "National pride later joined this motive.",
+            "zh-HK": "民族自豪後來加入這個動機。",
+            "zh-CN": "民族自豪后来加入这个动机。"
+          },
+          "visibleNodes": [
+            "x1",
+            "x2",
+            "x3"
+          ],
+          "highlightNodes": [
+            "x3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Navigation",
+            "zh-HK": "航海",
+            "zh-CN": "航海"
+          },
+          "summary": {
+            "en": "Motives needed tools.",
+            "zh-HK": "動機需要工具。",
+            "zh-CN": "动机需要工具。"
+          },
+          "takeaway": {
+            "en": "Technology enabled expansion; it did not excuse invasion.",
+            "zh-HK": "技術使擴張成為可能，但不能為入侵開脫。",
+            "zh-CN": "技术使扩张成为可能，但不能为入侵开脱。"
+          },
+          "visibleNodes": [
+            "x1",
+            "x2",
+            "x3",
+            "x4"
+          ],
+          "highlightNodes": [
+            "x4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

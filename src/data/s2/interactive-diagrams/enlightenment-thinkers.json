@@ -1,0 +1,274 @@
+{
+  "id": "enlightenment-thinkers",
+  "grade": "s2",
+  "topicId": "rise-of-modern-europe",
+  "section": "science-enlightenment",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Locke, Montesquieu, Rousseau, Voltaire",
+    "zh-HK": "洛克、孟德斯鳩、盧騷、伏爾泰",
+    "zh-CN": "洛克、孟德斯鸠、卢梭、伏尔泰"
+  },
+  "subtitle": {
+    "en": "Enlightenment ideas about government and society.",
+    "zh-HK": "啟蒙運動關於政府和社會的思想。",
+    "zh-CN": "启蒙运动关于政府和社会的思想。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "e1",
+      "kind": "card",
+      "tone": "jade",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Locke",
+        "zh-HK": "洛克",
+        "zh-CN": "洛克"
+      },
+      "note": {
+        "en": "Locke argued that government needs consent and should protect property.",
+        "zh-HK": "洛克主張政府需要同意，並應保障財產。",
+        "zh-CN": "洛克主张政府需要同意，并应保障财产。"
+      }
+    },
+    {
+      "id": "e2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Montesquieu",
+        "zh-HK": "孟德斯鳩",
+        "zh-CN": "孟德斯鸠"
+      },
+      "note": {
+        "en": "Montesquieu discussed separation of powers.",
+        "zh-HK": "孟德斯鳩討論權力分立。",
+        "zh-CN": "孟德斯鸠讨论权力分立。"
+      }
+    },
+    {
+      "id": "e3",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Rousseau",
+        "zh-HK": "盧騷",
+        "zh-CN": "卢梭"
+      },
+      "note": {
+        "en": "Rousseau wrote about the general will.",
+        "zh-HK": "盧騷論述公意。",
+        "zh-CN": "卢梭论述公意。"
+      }
+    },
+    {
+      "id": "e4",
+      "kind": "card",
+      "tone": "ink",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Voltaire",
+        "zh-HK": "伏爾泰",
+        "zh-CN": "伏尔泰"
+      },
+      "note": {
+        "en": "Voltaire criticised intolerance.",
+        "zh-HK": "伏爾泰批評不寬容。",
+        "zh-CN": "伏尔泰批评不宽容。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "e1",
+      "to": "e2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "e2",
+      "to": "e3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "e3",
+      "to": "e4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Locke",
+            "zh-HK": "洛克",
+            "zh-CN": "洛克"
+          },
+          "summary": {
+            "en": "Ask who authorised a tax.",
+            "zh-HK": "追問誰授權徵稅。",
+            "zh-CN": "追问谁授权征税。"
+          },
+          "takeaway": {
+            "en": "Consent became a language of reform.",
+            "zh-HK": "同意成為改革的語言。",
+            "zh-CN": "同意成为改革的语言。"
+          },
+          "visibleNodes": [
+            "e1"
+          ],
+          "highlightNodes": [
+            "e1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Montesquieu",
+            "zh-HK": "孟德斯鳩",
+            "zh-CN": "孟德斯鸠"
+          },
+          "summary": {
+            "en": "Law, enforcement and judgment should not sit in one hand.",
+            "zh-HK": "立法、執法和裁判不應集中於一手。",
+            "zh-CN": "立法、执法和裁判不应集中于一手。"
+          },
+          "takeaway": {
+            "en": "Checks limit abuse of office.",
+            "zh-HK": "制衡限制濫用職權。",
+            "zh-CN": "制衡限制滥用职权。"
+          },
+          "visibleNodes": [
+            "e1",
+            "e2"
+          ],
+          "highlightNodes": [
+            "e2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Rousseau",
+            "zh-HK": "盧騷",
+            "zh-CN": "卢梭"
+          },
+          "summary": {
+            "en": "The general will is not the same as one ruler’s wish.",
+            "zh-HK": "公意不同於一位統治者的意願。",
+            "zh-CN": "公意不同于一位统治者的意愿。"
+          },
+          "takeaway": {
+            "en": "Political community needs a shared public claim.",
+            "zh-HK": "政治共同體需要共同的公共主張。",
+            "zh-CN": "政治共同体需要共同的公共主张。"
+          },
+          "visibleNodes": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightNodes": [
+            "e3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Voltaire",
+            "zh-HK": "伏爾泰",
+            "zh-CN": "伏尔泰"
+          },
+          "summary": {
+            "en": "Criticism of church and state spread in print.",
+            "zh-HK": "對教會和國家的批評經印刷傳播。",
+            "zh-CN": "对教会和国家的批评经印刷传播。"
+          },
+          "takeaway": {
+            "en": "These ideas did not immediately create democracy.",
+            "zh-HK": "這些思想沒有立刻造成民主。",
+            "zh-CN": "这些思想没有立刻造成民主。"
+          },
+          "visibleNodes": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "highlightNodes": [
+            "e4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

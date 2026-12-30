@@ -1,4 +1,4 @@
-// Automated visual, geometric, and interactive QA for all S1 SVG simulations.
+// Automated visual, geometric, and interactive QA for all S1 and S2 SVG simulations.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:net';
 import { once } from 'node:events';
@@ -21,7 +21,26 @@ const simIds = [
   'medieval-eurasia-contact-routes',
   'early-hk-clans-communities',
   'early-hk-heritage-sites',
+  'renaissance-printing-spread',
+  'reformation-religious-map',
+  'industrial-napoleonic-europe',
+  'voyages-tordesillas',
+  'atlantic-triangular-trade',
+  'colonial-africa-asia',
+  'thirteen-colonies-revolution',
+  'us-westward-monroe',
+  'american-civil-war',
+  'hk-territorial-expansion',
+  'hk-victoria-entrepot',
 ];
+
+function simFile(simId) {
+  const s1 = path.join('src/data/s1/simulations', `${simId}.json`);
+  const s2 = path.join('src/data/s2/simulations', `${simId}.json`);
+  if (existsSync(s1)) return s1;
+  if (existsSync(s2)) return s2;
+  return '';
+}
 
 const locales = [
   ['en', ''],
@@ -157,8 +176,8 @@ function pointInMulti(x, y, rings) {
 function checkStaticGeometry() {
   const issues = [];
   for (const simId of simIds) {
-    const file = path.join('src/data/s1/simulations', `${simId}.json`);
-    if (!existsSync(file)) {
+    const file = simFile(simId);
+    if (!file) {
       issues.push(`missing simulation json for ${simId}`);
       continue;
     }
@@ -542,7 +561,7 @@ async function auditInteractions(page, simId, locale, annexedYears) {
 
 const staticIssues = checkStaticGeometry();
 const annexedBySim = Object.fromEntries(simIds.map((simId) => {
-  const file = path.join('src/data/s1/simulations', `${simId}.json`);
+  const file = simFile(simId);
   const sim = JSON.parse(readFileSync(file, 'utf8'));
   return [simId, Object.fromEntries(sim.territories.map((t) => [t.id, t.annexedYear]))];
 }));

@@ -1,0 +1,274 @@
+{
+  "id": "scientific-revolution-method",
+  "grade": "s2",
+  "topicId": "rise-of-modern-europe",
+  "section": "science-enlightenment",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "en": "Interactive diagram",
+    "zh-HK": "互動示意",
+    "zh-CN": "互动示意"
+  },
+  "title": {
+    "en": "Scientific method and heliocentrism",
+    "zh-HK": "科學方法與日心說",
+    "zh-CN": "科学方法与日心说"
+  },
+  "subtitle": {
+    "en": "Observation, mathematics and a sun-centred system.",
+    "zh-HK": "觀察、數學與以太陽為中心的體系。",
+    "zh-CN": "观察、数学与以太阳为中心的体系。"
+  },
+  "disclaimer": {
+    "en": "Teaching diagram aligned with the S2 lesson. Select a card to read a short note.",
+    "zh-HK": "配合中二課文的教學示意。點選卡片可閱讀簡短說明。",
+    "zh-CN": "配合中二课文的教学示意。点选卡片可阅读简短说明。"
+  },
+  "nodes": [
+    {
+      "id": "s1",
+      "kind": "card",
+      "tone": "ink",
+      "x": 50,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Old books",
+        "zh-HK": "古代典籍",
+        "zh-CN": "古代典籍"
+      },
+      "note": {
+        "en": "Ancient books long held authority in explaining nature.",
+        "zh-HK": "古代典籍長期在解釋自然上擁有權威。",
+        "zh-CN": "古代典籍长期在解释自然上拥有权威。"
+      }
+    },
+    {
+      "id": "s2",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 275,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Copernicus",
+        "zh-HK": "哥白尼",
+        "zh-CN": "哥白尼"
+      },
+      "note": {
+        "en": "Copernicus proposed a sun-centred system.",
+        "zh-HK": "哥白尼提出以太陽為中心的體系。",
+        "zh-CN": "哥白尼提出以太阳为中心的体系。"
+      }
+    },
+    {
+      "id": "s3",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Galileo",
+        "zh-HK": "伽利略",
+        "zh-CN": "伽利略"
+      },
+      "note": {
+        "en": "Galileo used observation and a telescope.",
+        "zh-HK": "伽利略運用觀察和望遠鏡。",
+        "zh-CN": "伽利略运用观察和望远镜。"
+      }
+    },
+    {
+      "id": "s4",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 725,
+      "y": 180,
+      "w": 200,
+      "h": 96,
+      "label": {
+        "en": "Newton",
+        "zh-HK": "牛頓",
+        "zh-CN": "牛顿"
+      },
+      "note": {
+        "en": "Newton described motion and gravity in mathematical laws.",
+        "zh-HK": "牛頓以數學定律描述運動和引力。",
+        "zh-CN": "牛顿以数学定律描述运动和引力。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "s1",
+      "to": "s2",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e2",
+      "from": "s2",
+      "to": "s3",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "e3",
+      "from": "s3",
+      "to": "s4",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "flow",
+      "label": {
+        "en": "Steps",
+        "zh-HK": "步驟",
+        "zh-CN": "步骤"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "label": {
+            "en": "Old books",
+            "zh-HK": "古代典籍",
+            "zh-CN": "古代典籍"
+          },
+          "summary": {
+            "en": "Start from inherited authority.",
+            "zh-HK": "從承襲的權威開始。",
+            "zh-CN": "从承袭的权威开始。"
+          },
+          "takeaway": {
+            "en": "Science later placed experiment beside books.",
+            "zh-HK": "科學後來把實驗放在典籍旁邊。",
+            "zh-CN": "科学后来把实验放在典籍旁边。"
+          },
+          "visibleNodes": [
+            "s1"
+          ],
+          "highlightNodes": [
+            "s1"
+          ],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "Copernicus",
+            "zh-HK": "哥白尼",
+            "zh-CN": "哥白尼"
+          },
+          "summary": {
+            "en": "A model is a claim that needs evidence.",
+            "zh-HK": "模型是需要證據的主張。",
+            "zh-CN": "模型是需要证据的主张。"
+          },
+          "takeaway": {
+            "en": "Heliocentrism challenged Earth-centred teaching.",
+            "zh-HK": "日心說挑戰地心教導。",
+            "zh-CN": "日心说挑战地心教导。"
+          },
+          "visibleNodes": [
+            "s1",
+            "s2"
+          ],
+          "highlightNodes": [
+            "s2"
+          ],
+          "visibleEdges": [
+            "e1"
+          ],
+          "highlightEdges": [
+            "e1"
+          ]
+        },
+        {
+          "id": "s3",
+          "label": {
+            "en": "Galileo",
+            "zh-HK": "伽利略",
+            "zh-CN": "伽利略"
+          },
+          "summary": {
+            "en": "Jupiter’s moons showed not every body circled Earth.",
+            "zh-HK": "木星的衞星顯示並非所有天體都繞地球。",
+            "zh-CN": "木星的卫星显示并非所有天体都绕地球。"
+          },
+          "takeaway": {
+            "en": "Observation can eliminate one explanation.",
+            "zh-HK": "觀察可以排除一種解釋。",
+            "zh-CN": "观察可以排除一种解释。"
+          },
+          "visibleNodes": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "highlightNodes": [
+            "s3"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2"
+          ],
+          "highlightEdges": [
+            "e2"
+          ]
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "Newton",
+            "zh-HK": "牛頓",
+            "zh-CN": "牛顿"
+          },
+          "summary": {
+            "en": "Measurement gained authority beside ancient books.",
+            "zh-HK": "測量在古代典籍之外取得權威。",
+            "zh-CN": "测量在古代典籍之外取得权威。"
+          },
+          "takeaway": {
+            "en": "The Scientific Revolution changed how nature was explained.",
+            "zh-HK": "科學革命改變解釋自然的方法。",
+            "zh-CN": "科学革命改变解释自然的方法。"
+          },
+          "visibleNodes": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "highlightNodes": [
+            "s4"
+          ],
+          "visibleEdges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "highlightEdges": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "id": "hk-territorial-expansion",
+  "grade": "s2",
+  "topicId": "hong-kong-late-19th",
+  "section": "colonial-rule",
+  "baseMapId": "hong-kong-prd",
+  "title": {
+    "en": "Hong Kong territory, 1842–1898",
+    "zh-HK": "香港領土，1842–1898 年",
+    "zh-CN": "香港领土，1842–1898 年"
+  },
+  "subtitle": {
+    "en": "Island, Kowloon and the New Territories.",
+    "zh-HK": "香港島、九龍與新界。",
+    "zh-CN": "香港岛、九龙与新界。"
+  },
+  "schematicDisclaimer": {
+    "en": "Teaching schematic on a Natural Earth base. Regions show relative extent, not precise historical borders.",
+    "zh-HK": "以 Natural Earth 底圖繪成的教學示意。色塊顯示相對範圍，並非精確歷史界線。",
+    "zh-CN": "以 Natural Earth 底图绘成的教学示意。色块显示相对范围，并非精确历史界线。"
+  },
+  "balanceMode": "conquest",
+  "homeFactionId": "britain",
+  "openingLabel": {
+    "en": "1842",
+    "zh-HK": "1842年",
+    "zh-CN": "1842年"
+  },
+  "factions": [
+    {
+      "id": "qing",
+      "name": {
+        "en": "Qing China",
+        "zh-HK": "清朝",
+        "zh-CN": "清朝"
+      },
+      "color": "#3d6b4f",
+      "ink": "#fffdf8"
+    },
+    {
+      "id": "britain",
+      "name": {
+        "en": "British Hong Kong",
+        "zh-HK": "英屬香港",
+        "zh-CN": "英属香港"
+      },
+      "color": "#7a2e24",
+      "ink": "#fffdf8"
+    }
+  ],
+  "territories": [
+    {
+      "id": "island",
+      "faction": "qing",
+      "name": {
+        "en": "Hong Kong Island",
+        "zh-HK": "香港島",
+        "zh-CN": "香港岛"
+      },
+      "capitalId": "victoria",
+      "annexedYear": 1842,
+      "d": "M606.4 483.5L600.7 477.9L598.4 471.4L598.4 470.4L612.7 474.7L612.7 484.5L610.8 485.0ZM619.1 482.4L617.4 472.5L608.5 466.1L592.2 465.0L585.2 460.7L581.1 449.8L579.6 443.3L574.8 432.4L573.0 431.5L574.0 425.7L588.0 408.4L595.3 405.3L606.2 409.6L613.5 415.0L622.2 418.3L635.5 418.3L644.9 407.4L653.6 400.9L663.3 405.9L672.6 409.6L678.8 418.3L685.3 416.1L693.1 420.4L701.0 438.8L707.4 445.1L693.2 464.7L660.9 484.2L648.3 486.1L648.2 485.6L639.4 483.4L640.5 471.6L627.7 482.4L624.0 489.5L620.9 488.5ZM673.2 382.0L685.1 384.0L707.5 399.4L696.2 415.0L685.3 400.9ZM664.0 380.4L670.3 381.4L671.9 387.9L669.5 387.9ZM624.5 385.7L644.8 380.5L648.2 386.9L648.2 391.1L640.4 386.9L638.3 397.3L633.1 402.0L628.4 405.3L623.7 397.7Z",
+      "label": {
+        "x": 643.1,
+        "y": 447.5
+      },
+      "labelEn": {
+        "x": 643.1,
+        "y": 447.5
+      },
+      "showLabel": false,
+      "note": {
+        "en": "Ceded to Britain by the Treaty of Nanking in 1842.",
+        "zh-HK": "1842 年《南京條約》割讓給英國。",
+        "zh-CN": "1842 年《南京条约》割让给英国。"
+      }
+    },
+    {
+      "id": "kowloon",
+      "faction": "qing",
+      "name": {
+        "en": "Kowloon",
+        "zh-HK": "九龍",
+        "zh-CN": "九龙"
+      },
+      "capitalId": "tsimshatsui",
+      "annexedYear": 1860,
+      "d": "M643.2 377.4L652.3 364.2L660.6 375.6L664.9 372.9L671.0 350.6L654.8 336.7L632.6 339.5L612.4 350.6L611.0 352.8L615.9 358.6L615.9 368.4L621.4 368.4L622.2 374.9L624.7 381.9L624.5 385.7L644.8 380.5L645.6 381.9Z",
+      "label": {
+        "x": 642.0,
+        "y": 361.4
+      },
+      "labelEn": {
+        "x": 642.0,
+        "y": 361.4
+      },
+      "showLabel": false,
+      "note": {
+        "en": "The 1860 convention added Kowloon south of Boundary Street and Stonecutters Island.",
+        "zh-HK": "1860 年條約加上界限街以南的九龍和昂船洲。",
+        "zh-CN": "1860 年条约加上界限街以南的九龙和昂船洲。"
+      }
+    },
+    {
+      "id": "nt",
+      "faction": "qing",
+      "name": {
+        "en": "New Territories",
+        "zh-HK": "新界",
+        "zh-CN": "新界"
+      },
+      "capitalId": "taipo",
+      "annexedYear": 1898,
+      "d": "M633.1 190.3L624.0 183.6L643.4 178.4L647.3 171.8L659.1 169.6L661.7 171.6L667.3 166.3L666.3 158.9L668.7 152.3L674.2 156.7L678.6 155.7L693.2 141.9L725.6 108.5L735.6 93.5L737.5 83.9L737.5 75.1L735.7 69.8L727.6 75.7L722.7 71.7L723.2 62.2L716.7 54.5L710.7 56.4L715.1 44.7L712.0 40.4L706.4 44.7L703.3 40.4L699.3 41.5L691.5 59.9L687.6 65.5L675.7 69.8L675.0 75.1L666.3 78.3L666.9 63.3L671.9 63.3L679.3 53.6L691.5 33.8L644.7 44.5L598.2 66.8L553.8 94.6L511.3 128.0L472.9 164.2L436.5 197.6L400.2 228.2L368.1 259.4L372.2 267.3L368.2 283.7L379.9 293.4L384.7 293.4L399.0 303.2L409.2 292.4L429.1 289.3L418.7 277.3L425.1 268.4L427.4 278.3L431.2 279.3L437.2 296.7L446.5 300.4L453.3 307.5L469.9 307.5L469.9 309.8L503.2 289.4L541.6 261.6L580.0 239.3L618.4 211.5L637.4 194.1Z",
+      "label": {
+        "x": 553.2,
+        "y": 175.1
+      },
+      "labelEn": {
+        "x": 553.2,
+        "y": 175.1
+      },
+      "showLabel": false,
+      "note": {
+        "en": "In 1898 Britain leased the New Territories for 99 years.",
+        "zh-HK": "1898 年英國租借新界 99 年。",
+        "zh-CN": "1898 年英国租借新界 99 年。"
+      }
+    },
+    {
+      "id": "mainland",
+      "faction": "qing",
+      "name": {
+        "en": "Xin’an shore",
+        "zh-HK": "新安沿岸",
+        "zh-CN": "新安沿岸"
+      },
+      "capitalId": "nanto",
+      "annexedYear": null,
+      "d": "M353.7 77.9L415.5 68.2L418.2 58.3L425.1 64.4L439.0 64.4L442.1 67.0L454.8 69.2L495.2 72.3L547.7 61.2L535.6 41.7L454.7 30.6L373.9 22.3L299.2 27.4L333.4 60.3L346.4 80.2ZM48.8 20.5L22.2 25.0L8.1 55.7L6.1 125.2L3.9 170.6L12.6 138.6L45.2 78.8ZM100.6 196.8L85.8 197.5L74.2 195.0L62.5 208.0L61.1 231.9L62.9 253.3L67.9 258.3L93.4 237.4L93.4 234.5L99.2 232.8L105.5 228.0L109.0 217.4L109.0 205.9ZM1.6 256.2L0.4 243.2L0.0 294.3L24.6 286.2L8.2 277.2Z",
+      "label": {
+        "x": 431.7,
+        "y": 50.0
+      },
+      "labelEn": {
+        "x": 431.7,
+        "y": 50.0
+      },
+      "showLabel": false,
+      "note": {
+        "en": "The mainland shore remained Qing territory beyond the leased area.",
+        "zh-HK": "租借地以外的大陸沿岸仍屬清朝。",
+        "zh-CN": "租借地以外的大陆沿岸仍属清朝。"
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "victoria",
+      "faction": "britain",
+      "territoryId": "island",
+      "name": {
+        "en": "Victoria",
+        "zh-HK": "維多利亞城",
+        "zh-CN": "维多利亚城"
+      },
+      "x": 611.4,
+      "y": 428.5,
+      "label": {
+        "dx": 14,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 16
+      },
+      "note": {
+        "en": "Colonial city on the northern shore of Hong Kong Island.",
+        "zh-HK": "香港島北岸的殖民地城市。",
+        "zh-CN": "香港岛北岸的殖民地城市。"
+      }
+    },
+    {
+      "id": "tsimshatsui",
+      "faction": "britain",
+      "territoryId": "kowloon",
+      "name": {
+        "en": "Kowloon",
+        "zh-HK": "九龍",
+        "zh-CN": "九龙"
+      },
+      "x": 628.5,
+      "y": 364.5,
+      "label": {
+        "dx": 14,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -16
+      },
+      "note": {
+        "en": "Peninsula facing the harbour after 1860.",
+        "zh-HK": "1860 年後面向海港的半島。",
+        "zh-CN": "1860 年后面向海港的半岛。"
+      }
+    },
+    {
+      "id": "taipo",
+      "faction": "britain",
+      "territoryId": "nt",
+      "name": {
+        "en": "New Territories",
+        "zh-HK": "新界",
+        "zh-CN": "新界"
+      },
+      "x": 576.0,
+      "y": 222.6,
+      "label": {
+        "dx": 14,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -12
+      },
+      "note": {
+        "en": "Leased hinterland after 1898.",
+        "zh-HK": "1898 年後租借的腹地。",
+        "zh-CN": "1898 年后租借的腹地。"
+      }
+    },
+    {
+      "id": "nanto",
+      "faction": "qing",
+      "territoryId": "mainland",
+      "name": {
+        "en": "Mainland",
+        "zh-HK": "大陸",
+        "zh-CN": "大陆"
+      },
+      "x": 80.8,
+      "y": 222.6,
+      "label": {
+        "dx": 14,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -12
+      },
+      "note": {
+        "en": "Qing shore beyond the colony.",
+        "zh-HK": "殖民地以外的清朝沿岸。",
+        "zh-CN": "殖民地以外的清朝沿岸。"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "p1",
+      "year": 1841,
+      "yearLabel": {
+        "en": "before 1842",
+        "zh-HK": "1842 年前",
+        "zh-CN": "1842 年前"
+      },
+      "stepLabel": {
+        "en": "Qing",
+        "zh-HK": "清朝",
+        "zh-CN": "清朝"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Qing coastal islands",
+        "zh-HK": "清朝沿岸島嶼",
+        "zh-CN": "清朝沿岸岛屿"
+      },
+      "summary": {
+        "en": "Before the treaty, Hong Kong Island was part of Qing Xin’an County.",
+        "zh-HK": "條約之前，香港島屬清朝新安縣。",
+        "zh-CN": "条约之前，香港岛属清朝新安县。"
+      },
+      "keyTakeaway": {
+        "en": "A harbour anchorage later became a colonial claim.",
+        "zh-HK": "海港錨地後來成為殖民宣稱。",
+        "zh-CN": "海港锚地后来成为殖民宣称。"
+      },
+      "ownership": {
+        "island": "qing",
+        "kowloon": "qing",
+        "nt": "qing",
+        "mainland": "qing"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "nanto"
+      ],
+      "relatedFigures": [
+        "lin-zexu"
+      ]
+    },
+    {
+      "id": "p2",
+      "year": 1842,
+      "yearLabel": {
+        "en": "1842",
+        "zh-HK": "1842年",
+        "zh-CN": "1842年"
+      },
+      "stepLabel": {
+        "en": "Island",
+        "zh-HK": "香港島",
+        "zh-CN": "香港岛"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Treaty of Nanking",
+        "zh-HK": "《南京條約》",
+        "zh-CN": "《南京条约》"
+      },
+      "summary": {
+        "en": "After the First Opium War the Treaty of Nanking ceded Hong Kong Island to Britain in 1842.",
+        "zh-HK": "第一次鴉片戰爭後，1842 年《南京條約》把香港島割讓給英國。",
+        "zh-CN": "第一次鸦片战争后，1842 年《南京条约》把香港岛割让给英国。"
+      },
+      "keyTakeaway": {
+        "en": "The island gave British ships a place to take on supplies.",
+        "zh-HK": "島嶼讓英艦有補給之地。",
+        "zh-CN": "岛屿让英舰有补给之地。"
+      },
+      "ownership": {
+        "island": "britain",
+        "kowloon": "qing",
+        "nt": "qing",
+        "mainland": "qing"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "victoria"
+      ],
+      "relatedFigures": [
+        "henry-pottinger"
+      ]
+    },
+    {
+      "id": "p3",
+      "year": 1860,
+      "yearLabel": {
+        "en": "1860",
+        "zh-HK": "1860年",
+        "zh-CN": "1860年"
+      },
+      "stepLabel": {
+        "en": "Kowloon",
+        "zh-HK": "九龍",
+        "zh-CN": "九龙"
+      },
+      "fallen": null,
+      "label": {
+        "en": "Convention of Peking",
+        "zh-HK": "《北京條約》",
+        "zh-CN": "《北京条约》"
+      },
+      "summary": {
+        "en": "The Convention of Peking added Kowloon south of Boundary Street and Stonecutters Island in 1860.",
+        "zh-HK": "1860 年《北京條約》加上界限街以南的九龍和昂船洲。",
+        "zh-CN": "1860 年《北京条约》加上界限街以南的九龙和昂船洲。"
+      },
+      "keyTakeaway": {
+        "en": "The opposite shore could still threaten the shipping lanes.",
+        "zh-HK": "對岸仍可威脅航道。",
+        "zh-CN": "对岸仍可威胁航道。"
+      },
+      "ownership": {
+        "island": "britain",
+        "kowloon": "britain",
+        "nt": "qing",
+        "mainland": "qing"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "tsimshatsui"
+      ],
+      "relatedFigures": []
+    },
+    {
+      "id": "p4",
+      "year": 1898,
+      "yearLabel": {
+        "en": "1898",
+        "zh-HK": "1898年",
+        "zh-CN": "1898年"
+      },
+      "stepLabel": {
+        "en": "Lease",
+        "zh-HK": "租借",
+        "zh-CN": "租借"
+      },
+      "fallen": null,
+      "label": {
+        "en": "New Territories lease",
+        "zh-HK": "租借新界",
+        "zh-CN": "租借新界"
+      },
+      "summary": {
+        "en": "In 1898 Britain leased the New Territories for 99 years.",
+        "zh-HK": "1898 年英國租借新界 99 年。",
+        "zh-CN": "1898 年英国租借新界 99 年。"
+      },
+      "keyTakeaway": {
+        "en": "The lease sought defensive depth, including hills overlooking the harbour.",
+        "zh-HK": "租借是為了防衞縱深，包括俯瞰海港的山地。",
+        "zh-CN": "租借是为了防卫纵深，包括俯瞰海港的山地。"
+      },
+      "ownership": {
+        "island": "britain",
+        "kowloon": "britain",
+        "nt": "britain",
+        "mainland": "qing"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "taipo",
+        "victoria"
+      ],
+      "relatedFigures": []
+    }
+  ]
+}
